@@ -44552,3 +44552,4 @@
 {"fee": 0.0016, "outcome": "No", "price": 0.966, "shares": 5, "title": "Will the highest temperature in Los Angeles be between 74-75\u00b0F on November 29?", "token": "108550522224253966141081940019815175585382105419439777314732729875835476172820", "track": "endgame_sell98", "ts": "2026-11-28T18:44:29Z", "type": "paper_buy"}
 {"filled": 10.0, "price": 0.95, "side": "no", "through": true, "ticker": "KXF1RACE-QATA26-NOR", "track": "kalshi_patient", "ts": "2026-11-28T18:44:50Z", "type": "kpatient_fill"}
 {"filled": 2.48, "price": 0.97, "side": "yes", "through": true, "ticker": "KXRAINPVDM-26NOV-8", "track": "kalshi_patient", "ts": "2026-11-28T18:44:54Z", "type": "kpatient_fill"}
+{"pnl": 12.69, "side": "yes", "ticker": "KXWTACHALLENGERMATCH-26NOV28ERJRIE-ERJ", "track": "tennis_set", "ts": "2026-11-28T18:50:53Z", "type": "econ_settle"}
