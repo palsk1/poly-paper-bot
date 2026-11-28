@@ -44549,3 +44549,6 @@
 {"kind": "other", "price": 0.93, "shares": 10, "side": "yes", "ticker": "KXCOPPERD-26NOV3017-T5.42", "track": "kalshi_patient", "ts": "2026-11-28T18:33:45Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXLUVCC-26DEC05-T118.5", "track": "kalshi_patient", "ts": "2026-11-28T18:33:45Z", "type": "kpatient_order"}
 {"fee": 0.0016, "outcome": "No", "price": 0.966, "shares": 5, "title": "Will the highest temperature in Chicago be between 48-49\u00b0F on November 29?", "token": "91720887550099103589132553162848431296500403241419104700972855006740503449354", "track": "endgame_sell98", "ts": "2026-11-28T18:37:59Z", "type": "paper_buy"}
+{"fee": 0.0016, "outcome": "No", "price": 0.966, "shares": 5, "title": "Will the highest temperature in Los Angeles be between 74-75\u00b0F on November 29?", "token": "108550522224253966141081940019815175585382105419439777314732729875835476172820", "track": "endgame_sell98", "ts": "2026-11-28T18:44:29Z", "type": "paper_buy"}
+{"filled": 10.0, "price": 0.95, "side": "no", "through": true, "ticker": "KXF1RACE-QATA26-NOR", "track": "kalshi_patient", "ts": "2026-11-28T18:44:50Z", "type": "kpatient_fill"}
+{"filled": 2.48, "price": 0.97, "side": "yes", "through": true, "ticker": "KXRAINPVDM-26NOV-8", "track": "kalshi_patient", "ts": "2026-11-28T18:44:54Z", "type": "kpatient_fill"}
