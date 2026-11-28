@@ -44888,3 +44888,19 @@
 {"kind": "other", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXNAMEDSTORM-26DEC01EPACTOT-20", "track": "kalshi_patient", "ts": "2026-11-28T21:29:45Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.95, "shares": 10, "side": "yes", "ticker": "KXNICOTINEARRAY-26DEC03-T130", "track": "kalshi_patient", "ts": "2026-11-28T21:29:45Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXSAGDPQOQ-26DEC01-T1.0", "track": "kalshi_patient", "ts": "2026-11-28T21:29:45Z", "type": "kpatient_order"}
+{"cost": 4.5045, "title": "Will the price of Ethereum be above $1,800 on December 4?", "token": "90564225807070620938414561828473714180394928162688121684335221614723377929308", "track": "crypto_no", "ts": "2026-11-28T21:39:27Z", "type": "skip_no_cash"}
+{"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "no", "through": true, "ticker": "KXNEAR15M-26NOV281630-30", "track": "kc_maker_safe_usd_new", "ts": "2026-11-28T21:40:04Z", "type": "kmaker_fill"}
+{"minutes_left": 4.92, "price": 0.964, "queue": 1024.26, "shares": 10, "side": "no", "ticker": "KXBTC15M-26NOV281645-45", "track": "kc_maker", "ts": "2026-11-28T21:40:06Z", "type": "kmaker_order"}
+{"minutes_left": 4.92, "price": 0.964, "queue": 1024.26, "shares": 10, "side": "no", "ticker": "KXBTC15M-26NOV281645-45", "track": "kc_maker_mid", "ts": "2026-11-28T21:40:07Z", "type": "kmaker_order"}
+{"minutes_left": 4.92, "price": 0.964, "queue": 1024.26, "shares": 31, "side": "no", "ticker": "KXBTC15M-26NOV281645-45", "track": "kc_maker_pct", "ts": "2026-11-28T21:40:07Z", "type": "kmaker_order"}
+{"minutes_left": 4.92, "price": 0.964, "queue": 1024.26, "shares": 10, "side": "no", "ticker": "KXBTC15M-26NOV281645-45", "track": "kc_maker_safe_kprice", "ts": "2026-11-28T21:40:07Z", "type": "kmaker_order"}
+{"minutes_left": 4.92, "price": 0.951, "queue": 0, "shares": 10, "side": "no", "ticker": "KXDOGE15M-26NOV281645-45", "track": "kc_maker", "ts": "2026-11-28T21:40:08Z", "type": "kmaker_order"}
+{"minutes_left": 4.92, "price": 0.951, "queue": 0, "shares": 10, "side": "no", "ticker": "KXDOGE15M-26NOV281645-45", "track": "kc_maker_mid", "ts": "2026-11-28T21:40:08Z", "type": "kmaker_order"}
+{"minutes_left": 4.92, "price": 0.951, "queue": 0, "shares": 31, "side": "no", "ticker": "KXDOGE15M-26NOV281645-45", "track": "kc_maker_pct", "ts": "2026-11-28T21:40:08Z", "type": "kmaker_order"}
+{"minutes_left": 4.92, "price": 0.951, "queue": 0, "shares": 10, "side": "no", "ticker": "KXDOGE15M-26NOV281645-45", "track": "kc_maker_safe_kprice", "ts": "2026-11-28T21:40:09Z", "type": "kmaker_order"}
+{"minutes_left": 4.92, "price": 0.99, "queue": 904.0, "shares": 10, "side": "no", "ticker": "KXETH15M-26NOV281645-45", "track": "kc_maker", "ts": "2026-11-28T21:40:09Z", "type": "kmaker_order"}
+{"minutes_left": 4.92, "price": 0.99, "queue": 904.0, "shares": 10, "side": "no", "ticker": "KXETH15M-26NOV281645-45", "track": "kc_maker_mid", "ts": "2026-11-28T21:40:09Z", "type": "kmaker_order"}
+{"minutes_left": 4.92, "price": 0.99, "queue": 904.0, "shares": 30, "side": "no", "ticker": "KXETH15M-26NOV281645-45", "track": "kc_maker_pct", "ts": "2026-11-28T21:40:09Z", "type": "kmaker_order"}
+{"minutes_left": 4.92, "price": 0.99, "queue": 904.0, "shares": 10, "side": "no", "ticker": "KXETH15M-26NOV281645-45", "track": "kc_maker_safe_kprice", "ts": "2026-11-28T21:40:10Z", "type": "kmaker_order"}
+{"pnl": 0.4, "price": 0.96, "shares": 10.0, "side": "no", "ticker": "KXLALIGASPREAD-26NOV28ELCATM-ELC2", "track": "kalshi_patient", "ts": "2026-11-28T21:40:16Z", "type": "kpatient_result"}
+{"filled": 10.0, "price": 0.92, "side": "no", "through": false, "ticker": "KXNBATOTAL-26NOV28ORLWAS-244", "track": "kalshi_patient", "ts": "2026-11-28T21:40:19Z", "type": "kpatient_fill"}
