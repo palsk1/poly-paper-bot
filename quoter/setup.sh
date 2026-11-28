@@ -23,7 +23,9 @@ User=$USER
 WorkingDirectory=$HOME/poly-paper-bot
 EnvironmentFile=$HOME/.quoter.env
 Environment=DATA_DIR=$HOME/quoter-data
-ExecStartPre=-/usr/bin/git -C $HOME/poly-paper-bot pull -q
+# The pull gets at most 10 min; if it is cut off, the bot starts on the code it has (the - ignores the failure).
+ExecStartPre=-/usr/bin/timeout 600 /usr/bin/git -C $HOME/poly-paper-bot pull -q
+TimeoutStartSec=700
 ExecStart=$HOME/qenv/bin/python -u quoter/quoter.py run
 Restart=always
 RestartSec=60

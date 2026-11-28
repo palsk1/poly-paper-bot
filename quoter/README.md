@@ -64,6 +64,13 @@ comes in for an hour, Polymarket doesn't send requests to quoters that never quo
 them, several a second.)
 
 Updating: `sudo systemctl restart quoter` (it pulls the latest code on start).
+
+**Stuck on "start-pre operation timed out" (28 Nov 2026):** a box made from an old snapshot has days of the paper
+bot's 5-minute state commits to download, and the old setup gave the start-up `git pull` only systemd's 90 s, so it
+was cut off and retried forever. Fix once by hand: `sudo systemctl stop quoter`, `cd ~/poly-paper-bot && git pull`
+(wait for the prompt), `sudo systemctl start quoter`. Setups from 28 Nov on give the pull 10 min and start anyway if it
+fails. To give an older box the new limit, re-run the `setup.sh` curl line (safe to repeat; it keeps the login and settings file), then
+`sudo systemctl restart quoter`; for the speed box, `bash ~/poly-paper-bot/quoter/speed_setup.sh`.
 Stopping for good: `sudo systemctl disable --now quoter`, then delete the server in Lightsail so it stops billing.
 
 ## Files
