@@ -44251,3 +44251,5 @@
 {"fee": 0.001, "outcome": "No", "price": 0.979, "shares": 5, "title": "Will \"I Play Rocky\" 2nd Weekend Box Office be between 8m and 8.5m?", "token": "93189331880977545267246660550460326967199042918381428736374380765835213200874", "track": "endgame_sell98", "ts": "2026-11-28T16:13:59Z", "type": "paper_buy"}
 {"minutes_left": 0.93, "price": 0.998, "queue": 3354.2, "shares": 10, "side": "no", "ticker": "KXDOGE15M-26NOV281115-15", "track": "kc_maker", "ts": "2026-11-28T16:14:04Z", "type": "kmaker_order"}
 {"minutes_left": 0.93, "price": 0.998, "queue": 3354.2, "shares": 28, "side": "no", "ticker": "KXDOGE15M-26NOV281115-15", "track": "kc_maker_pct", "ts": "2026-11-28T16:14:05Z", "type": "kmaker_order"}
+{"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "no", "through": true, "ticker": "KXDOGE15M-26NOV281115-15", "track": "kc_maker", "ts": "2026-11-28T16:19:31Z", "type": "kmaker_fill"}
+{"filled": 28.0, "pnl": 0.056, "price": 0.998, "side": "no", "through": true, "ticker": "KXDOGE15M-26NOV281115-15", "track": "kc_maker_pct", "ts": "2026-11-28T16:19:31Z", "type": "kmaker_fill"}
