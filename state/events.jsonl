@@ -44774,3 +44774,4 @@
 {"pnl": -9.4, "price": 0.94, "shares": 10.0, "side": "yes", "ticker": "KXNCAAFTEAMTOTAL-26NOV28MICHOSU-MICH3", "track": "kalshi_patient", "ts": "2026-11-28T20:36:20Z", "type": "kpatient_result"}
 {"filled": 10.0, "price": 0.95, "side": "no", "through": true, "ticker": "KXNHLFIRSTGOAL-26NOV28MTLVGK-MTLJSLAFKOVSK20", "track": "kalshi_patient", "ts": "2026-11-28T20:36:21Z", "type": "kpatient_fill"}
 {"outcome": "FC Emmen: Yes", "pnl": -2.1609, "price": 0.0, "reason": "resolved", "title": "Will FC Emmen win on 2026-11-28?", "token": "90513947501041826615868502071173714825606873276165495496021412862330425889329", "track": "sharp_pinnacle", "ts": "2026-11-28T20:36:57Z", "type": "paper_close"}
+{"minutes_left": 1.01, "price": 0.998, "queue": 0, "shares": 10, "side": "no", "ticker": "KXZEC15M-26NOV281545-45", "track": "kc_maker_safe_usd_new", "ts": "2026-11-28T20:44:04Z", "type": "kmaker_order"}
