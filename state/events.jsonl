@@ -44224,3 +44224,12 @@
 {"kind": "other", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXUSDJPYEVENT-03DEC261100-T16175", "track": "kalshi_patient", "ts": "2026-11-28T15:43:13Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXNCAAMBSPREAD-26NOV28UTUSCU-SCU41", "track": "kalshi_patient", "ts": "2026-11-28T15:43:13Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.93, "shares": 10, "side": "yes", "ticker": "KXCOUPEDEFRANCETOTAL-26NOV28BBPTHI-1", "track": "kalshi_patient", "ts": "2026-11-28T15:43:13Z", "type": "kpatient_order"}
+{"filled": 2.83, "pnl": 0.0906, "price": 0.968, "side": "no", "through": true, "ticker": "KXBNB15M-26NOV281045-45", "track": "kc_maker", "ts": "2026-11-28T15:48:43Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "no", "through": true, "ticker": "KXHYPE15M-26NOV281045-45", "track": "kc_maker", "ts": "2026-11-28T15:48:43Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.17, "price": 0.983, "side": "no", "through": true, "ticker": "KXSOL15M-26NOV281045-45", "track": "kc_maker", "ts": "2026-11-28T15:48:44Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "no", "through": true, "ticker": "KXHYPE15M-26NOV281045-45", "track": "kc_maker_mid", "ts": "2026-11-28T15:48:44Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.17, "price": 0.983, "side": "no", "through": true, "ticker": "KXSOL15M-26NOV281045-45", "track": "kc_maker_mid", "ts": "2026-11-28T15:48:44Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "no", "through": false, "ticker": "KXNEAR15M-26NOV281045-45", "track": "kc_maker_safe_usd_new", "ts": "2026-11-28T15:48:44Z", "type": "kmaker_fill"}
+{"filled": 28.0, "pnl": 0.14, "price": 0.995, "side": "no", "through": true, "ticker": "KXHYPE15M-26NOV281045-45", "track": "kc_maker_pct", "ts": "2026-11-28T15:48:44Z", "type": "kmaker_fill"}
+{"filled": 28.0, "pnl": 0.476, "price": 0.983, "side": "no", "through": true, "ticker": "KXSOL15M-26NOV281045-45", "track": "kc_maker_pct", "ts": "2026-11-28T15:48:44Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "no", "through": true, "ticker": "KXHYPE15M-26NOV281045-45", "track": "kc_maker_safe_kprice", "ts": "2026-11-28T15:48:44Z", "type": "kmaker_fill"}
