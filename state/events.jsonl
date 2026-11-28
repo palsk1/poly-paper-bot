@@ -44554,3 +44554,10 @@
 {"filled": 2.48, "price": 0.97, "side": "yes", "through": true, "ticker": "KXRAINPVDM-26NOV-8", "track": "kalshi_patient", "ts": "2026-11-28T18:44:54Z", "type": "kpatient_fill"}
 {"pnl": 12.69, "side": "yes", "ticker": "KXWTACHALLENGERMATCH-26NOV28ERJRIE-ERJ", "track": "tennis_set", "ts": "2026-11-28T18:50:53Z", "type": "econ_settle"}
 {"fee": 0.0011, "outcome": "No", "price": 0.978, "shares": 5, "title": "Will the price of XRP be between $1.00 and $1.10 on November 29?", "token": "113178997862140711746397979506022162049896805455990198915303279288910369744660", "track": "endgame_sell98", "ts": "2026-11-28T18:54:10Z", "type": "paper_buy"}
+{"minutes_left": 0.76, "price": 0.996, "queue": 407.64, "shares": 10, "side": "yes", "ticker": "KXBNB15M-26NOV281400-00", "track": "kc_maker", "ts": "2026-11-28T18:59:15Z", "type": "kmaker_order"}
+{"minutes_left": 0.76, "price": 0.996, "queue": 407.64, "shares": 10, "side": "yes", "ticker": "KXBNB15M-26NOV281400-00", "track": "kc_maker_safe", "ts": "2026-11-28T18:59:15Z", "type": "kmaker_order"}
+{"minutes_left": 0.76, "price": 0.996, "queue": 407.64, "shares": 10, "side": "yes", "ticker": "KXBNB15M-26NOV281400-00", "track": "kc_maker_mid", "ts": "2026-11-28T18:59:15Z", "type": "kmaker_order"}
+{"minutes_left": 0.76, "price": 0.996, "queue": 407.64, "shares": 29, "side": "yes", "ticker": "KXBNB15M-26NOV281400-00", "track": "kc_maker_pct", "ts": "2026-11-28T18:59:15Z", "type": "kmaker_order"}
+{"minutes_left": 0.76, "price": 0.958, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26NOV281400-00", "track": "kc_maker", "ts": "2026-11-28T18:59:16Z", "type": "kmaker_order"}
+{"minutes_left": 0.76, "price": 0.958, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26NOV281400-00", "track": "kc_maker_safe", "ts": "2026-11-28T18:59:16Z", "type": "kmaker_order"}
+{"minutes_left": 0.76, "price": 0.958, "queue": 0, "shares": 30, "side": "yes", "ticker": "KXBTC15M-26NOV281400-00", "track": "kc_maker_pct", "ts": "2026-11-28T18:59:16Z", "type": "kmaker_order"}
