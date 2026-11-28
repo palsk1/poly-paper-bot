@@ -45140,3 +45140,22 @@
 {"filled": 26.86, "pnl": 0.2149, "price": 0.992, "side": "no", "through": false, "ticker": "KXDOGE15M-26NOV281830-30", "track": "kc_maker_pct", "ts": "2026-11-28T23:33:08Z", "type": "kmaker_fill"}
 {"filled": 30.0, "pnl": 0.27, "price": 0.991, "side": "no", "through": true, "ticker": "KXETH15M-26NOV281830-30", "track": "kc_maker_pct", "ts": "2026-11-28T23:33:08Z", "type": "kmaker_fill"}
 {"filled": 31.0, "pnl": 0.558, "price": 0.982, "side": "no", "through": true, "ticker": "KXSOL15M-26NOV281830-30", "track": "kc_maker_pct", "ts": "2026-11-28T23:33:08Z", "type": "kmaker_fill"}
+{"outcome": "Draw", "pnl": -1.3481, "price": 0.0, "reason": "resolved", "title": "Will Lommel SK vs. SV Zulte Waregem end in a draw?", "token": "13690168176304246529656072668271064892125373939232588589813095271812866957742", "track": "soccer_draw", "ts": "2026-11-28T23:40:40Z", "type": "paper_close"}
+{"minutes_left": 2.5, "price": 0.964, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXDOGE15M-26NOV281845-45", "track": "kc_maker", "ts": "2026-11-28T23:42:30Z", "type": "kmaker_order"}
+{"minutes_left": 2.5, "price": 0.964, "queue": 0, "shares": 31, "side": "yes", "ticker": "KXDOGE15M-26NOV281845-45", "track": "kc_maker_pct", "ts": "2026-11-28T23:42:31Z", "type": "kmaker_order"}
+{"minutes_left": 2.5, "price": 0.957, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXETH15M-26NOV281845-45", "track": "kc_maker", "ts": "2026-11-28T23:42:31Z", "type": "kmaker_order"}
+{"minutes_left": 2.5, "price": 0.957, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXETH15M-26NOV281845-45", "track": "kc_maker_safe", "ts": "2026-11-28T23:42:32Z", "type": "kmaker_order"}
+{"minutes_left": 2.5, "price": 0.957, "queue": 0, "shares": 32, "side": "yes", "ticker": "KXETH15M-26NOV281845-45", "track": "kc_maker_pct", "ts": "2026-11-28T23:42:32Z", "type": "kmaker_order"}
+{"minutes_left": 2.5, "price": 0.984, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26NOV281845-45", "track": "kc_maker", "ts": "2026-11-28T23:42:32Z", "type": "kmaker_order"}
+{"minutes_left": 2.5, "price": 0.984, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26NOV281845-45", "track": "kc_maker_safe", "ts": "2026-11-28T23:42:33Z", "type": "kmaker_order"}
+{"minutes_left": 2.5, "price": 0.984, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26NOV281845-45", "track": "kc_maker_mid", "ts": "2026-11-28T23:42:33Z", "type": "kmaker_order"}
+{"minutes_left": 2.5, "price": 0.984, "queue": 0, "shares": 31, "side": "yes", "ticker": "KXHYPE15M-26NOV281845-45", "track": "kc_maker_pct", "ts": "2026-11-28T23:42:33Z", "type": "kmaker_order"}
+{"minutes_left": 2.5, "price": 0.984, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26NOV281845-45", "track": "kc_maker_safe_kprice", "ts": "2026-11-28T23:42:33Z", "type": "kmaker_order"}
+{"minutes_left": 2.5, "price": 0.998, "queue": 22.0, "shares": 10, "side": "yes", "ticker": "KXNEAR15M-26NOV281845-45", "track": "kc_maker_safe_usd_new", "ts": "2026-11-28T23:42:34Z", "type": "kmaker_order"}
+{"minutes_left": 2.5, "price": 0.976, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26NOV281845-45", "track": "kc_maker", "ts": "2026-11-28T23:42:35Z", "type": "kmaker_order"}
+{"minutes_left": 2.5, "price": 0.976, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26NOV281845-45", "track": "kc_maker_safe", "ts": "2026-11-28T23:42:35Z", "type": "kmaker_order"}
+{"minutes_left": 2.5, "price": 0.976, "queue": 0, "shares": 31, "side": "yes", "ticker": "KXSOL15M-26NOV281845-45", "track": "kc_maker_pct", "ts": "2026-11-28T23:42:35Z", "type": "kmaker_order"}
+{"minutes_left": 2.5, "price": 0.992, "queue": 740.38, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26NOV281845-45", "track": "kc_maker", "ts": "2026-11-28T23:42:36Z", "type": "kmaker_order"}
+{"minutes_left": 2.5, "price": 0.992, "queue": 740.38, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26NOV281845-45", "track": "kc_maker_safe", "ts": "2026-11-28T23:42:36Z", "type": "kmaker_order"}
+{"minutes_left": 2.5, "price": 0.992, "queue": 740.38, "shares": 30, "side": "yes", "ticker": "KXXRP15M-26NOV281845-45", "track": "kc_maker_pct", "ts": "2026-11-28T23:42:36Z", "type": "kmaker_order"}
+{"minutes_left": 2.5, "price": 0.992, "queue": 740.38, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26NOV281845-45", "track": "kc_maker_safe_kprice", "ts": "2026-11-28T23:42:37Z", "type": "kmaker_order"}
