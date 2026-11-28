@@ -44766,3 +44766,10 @@
 {"kind": "sports", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXNFLSFTY-26NOV29BALHOU-Y", "track": "kalshi_patient", "ts": "2026-11-28T20:32:04Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXNFLSFTY-26NOV29NYGIND-Y", "track": "kalshi_patient", "ts": "2026-11-28T20:32:04Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXNBATOTAL-26NOV28ORLWAS-244", "track": "kalshi_patient", "ts": "2026-11-28T20:32:04Z", "type": "kpatient_order"}
+{"outcome": "No", "pnl": 0.1021, "price": 0.981, "reason": "take profit (now 99c), book", "title": "Will the highest temperature in Atlanta be between 64-65\u00b0F on November 28?", "token": "10795844536734028650851460588881782199115097966130533142097704256572635475451", "track": "endgame_sell98", "ts": "2026-11-28T20:32:57Z", "type": "paper_close"}
+{"filled": 10.0, "price": 0.97, "side": "no", "through": true, "ticker": "KXHIGHMIA-26NOV28-B75.5", "track": "kalshi_patient", "ts": "2026-11-28T20:36:19Z", "type": "kpatient_fill"}
+{"pnl": 0.5, "price": 0.95, "shares": 10.0, "side": "no", "ticker": "KXNCAAFOT-26NOV28LOUUK-1", "track": "kalshi_patient", "ts": "2026-11-28T20:36:19Z", "type": "kpatient_result"}
+{"pnl": 0.4586, "price": 0.94, "shares": 7.81, "side": "no", "ticker": "KXNCAAFSPREAD-26NOV28MICHOSU-MICH10", "track": "kalshi_patient", "ts": "2026-11-28T20:36:20Z", "type": "kpatient_result"}
+{"pnl": 0.88, "price": 0.91, "shares": 10.0, "side": "no", "ticker": "KXNCAAFSPREAD-26NOV28NAVYCHAR-NAVY36", "track": "kalshi_patient", "ts": "2026-11-28T20:36:20Z", "type": "kpatient_result"}
+{"pnl": -9.4, "price": 0.94, "shares": 10.0, "side": "yes", "ticker": "KXNCAAFTEAMTOTAL-26NOV28MICHOSU-MICH3", "track": "kalshi_patient", "ts": "2026-11-28T20:36:20Z", "type": "kpatient_result"}
+{"filled": 10.0, "price": 0.95, "side": "no", "through": true, "ticker": "KXNHLFIRSTGOAL-26NOV28MTLVGK-MTLJSLAFKOVSK20", "track": "kalshi_patient", "ts": "2026-11-28T20:36:21Z", "type": "kpatient_fill"}
