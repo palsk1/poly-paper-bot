@@ -44736,3 +44736,14 @@
 {"fee": 0.0163, "outcome": "Yes", "price": 0.07, "shares": 5, "title": "Will PSOE win 102-107 seats in the 2026 Spanish general election?", "token": "58631559296796972360355637144309418431997400949791576298391585510217721569804", "track": "wb_bigggggggg", "ts": "2026-11-28T20:01:10Z", "type": "paper_buy"}
 {"pnl": 0.153, "price": 0.94, "shares": 2.55, "side": "yes", "ticker": "KXNCAAWBGAME-26NOV28VCUOSU-OSU", "track": "kalshi_patient", "ts": "2026-11-28T20:03:10Z", "type": "kpatient_result"}
 {"pnl": 0.4, "price": 0.96, "shares": 10.0, "side": "no", "ticker": "KXSERIEASCORE-26NOV28TORLAZ-TOR1LAZ3", "track": "kalshi_patient", "ts": "2026-11-28T20:03:10Z", "type": "kpatient_result"}
+{"minutes_left": 1.23, "price": 0.961, "queue": 0, "shares": 10, "side": "no", "ticker": "KXBNB15M-26NOV281515-15", "track": "kc_maker", "ts": "2026-11-28T20:13:46Z", "type": "kmaker_order"}
+{"minutes_left": 1.23, "price": 0.961, "queue": 0, "shares": 30, "side": "no", "ticker": "KXBNB15M-26NOV281515-15", "track": "kc_maker_pct", "ts": "2026-11-28T20:13:47Z", "type": "kmaker_order"}
+{"minutes_left": 1.23, "price": 0.998, "queue": 192.08, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26NOV281515-15", "track": "kc_maker", "ts": "2026-11-28T20:13:48Z", "type": "kmaker_order"}
+{"minutes_left": 1.23, "price": 0.998, "queue": 192.08, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26NOV281515-15", "track": "kc_maker_mid", "ts": "2026-11-28T20:13:49Z", "type": "kmaker_order"}
+{"minutes_left": 1.23, "price": 0.998, "queue": 192.08, "shares": 29, "side": "no", "ticker": "KXHYPE15M-26NOV281515-15", "track": "kc_maker_pct", "ts": "2026-11-28T20:13:49Z", "type": "kmaker_order"}
+{"minutes_left": 1.23, "price": 0.995, "queue": 0, "shares": 10, "side": "no", "ticker": "KXSOL15M-26NOV281515-15", "track": "kc_maker", "ts": "2026-11-28T20:13:50Z", "type": "kmaker_order"}
+{"minutes_left": 1.23, "price": 0.995, "queue": 0, "shares": 10, "side": "no", "ticker": "KXSOL15M-26NOV281515-15", "track": "kc_maker_mid", "ts": "2026-11-28T20:13:50Z", "type": "kmaker_order"}
+{"minutes_left": 1.23, "price": 0.995, "queue": 0, "shares": 29, "side": "no", "ticker": "KXSOL15M-26NOV281515-15", "track": "kc_maker_pct", "ts": "2026-11-28T20:13:50Z", "type": "kmaker_order"}
+{"minutes_left": 1.23, "price": 0.986, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26NOV281515-15", "track": "kc_maker", "ts": "2026-11-28T20:13:51Z", "type": "kmaker_order"}
+{"minutes_left": 1.23, "price": 0.986, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26NOV281515-15", "track": "kc_maker_safe", "ts": "2026-11-28T20:13:51Z", "type": "kmaker_order"}
+{"minutes_left": 1.23, "price": 0.986, "queue": 0, "shares": 29, "side": "yes", "ticker": "KXXRP15M-26NOV281515-15", "track": "kc_maker_pct", "ts": "2026-11-28T20:13:51Z", "type": "kmaker_order"}
