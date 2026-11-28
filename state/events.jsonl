@@ -44285,3 +44285,6 @@
 {"filled": 10.0, "pnl": 0.24, "price": 0.976, "side": "no", "through": true, "ticker": "KXBNB15M-26NOV281130-30", "track": "kc_maker_safe_kprice", "ts": "2026-11-28T16:35:05Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.19, "price": 0.981, "side": "no", "through": true, "ticker": "KXDOGE15M-26NOV281130-30", "track": "kc_maker_safe_kprice", "ts": "2026-11-28T16:35:05Z", "type": "kmaker_fill"}
 {"pnl": 0.5, "price": 0.95, "shares": 10.0, "side": "no", "ticker": "KXEFLCHAMPIONSHIPTOTAL-26NOV28LICWOL-6", "track": "kalshi_patient", "ts": "2026-11-28T16:35:12Z", "type": "kpatient_result"}
+{"kind": "sports", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXNFLSPREAD-26NOV29TENJAC-TEN8", "track": "kalshi_patient", "ts": "2026-11-28T16:38:14Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXROCKSTARPOS-26DEC03-T93.5", "track": "kalshi_patient", "ts": "2026-11-28T16:38:14Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXNCAAMBGAME-26NOV29PORTSTAN-PORT", "track": "kalshi_patient", "ts": "2026-11-28T16:38:14Z", "type": "kpatient_order"}
