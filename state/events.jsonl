@@ -44061,3 +44061,12 @@
 {"minutes_left": 1.24, "price": 0.996, "queue": 44.0, "shares": 28, "side": "no", "ticker": "KXHYPE15M-26NOV280945-45", "track": "kc_maker_pct", "ts": "2026-11-28T14:43:48Z", "type": "kmaker_order"}
 {"minutes_left": 1.24, "price": 0.996, "queue": 44.0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26NOV280945-45", "track": "kc_maker_safe_kprice", "ts": "2026-11-28T14:43:49Z", "type": "kmaker_order"}
 {"kind": "sports", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXNFLFIRSTTD-26NOV29WASARI-WASAWILLIAMS14", "track": "kalshi_patient", "ts": "2026-11-28T14:44:22Z", "type": "kpatient_order"}
+{"cost": 4.2067, "title": "Will the price of Bitcoin be above $62,000 on December 1?", "token": "77903723508976373828150418145300993379996246685814396647724328432819972306530", "track": "crypto_no", "ts": "2026-11-28T14:55:54Z", "type": "skip_no_cash"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "no", "through": true, "ticker": "KXHYPE15M-26NOV280945-45", "track": "kc_maker", "ts": "2026-11-28T14:56:20Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "no", "through": true, "ticker": "KXHYPE15M-26NOV280945-45", "track": "kc_maker_mid", "ts": "2026-11-28T14:56:20Z", "type": "kmaker_fill"}
+{"filled": 28.0, "pnl": 0.112, "price": 0.996, "side": "no", "through": true, "ticker": "KXHYPE15M-26NOV280945-45", "track": "kc_maker_pct", "ts": "2026-11-28T14:56:20Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "no", "through": true, "ticker": "KXHYPE15M-26NOV280945-45", "track": "kc_maker_safe_kprice", "ts": "2026-11-28T14:56:20Z", "type": "kmaker_fill"}
+{"minutes_left": 3.65, "price": 0.982, "queue": 0, "shares": 10, "side": "no", "ticker": "KXSOL15M-26NOV281000-00", "track": "kc_maker", "ts": "2026-11-28T14:56:27Z", "type": "kmaker_order"}
+{"minutes_left": 3.65, "price": 0.982, "queue": 0, "shares": 28, "side": "no", "ticker": "KXSOL15M-26NOV281000-00", "track": "kc_maker_pct", "ts": "2026-11-28T14:56:27Z", "type": "kmaker_order"}
+{"filled": 1.37, "price": 0.96, "side": "no", "through": true, "ticker": "KXBIGBENDRESUME-27-26DEC01", "track": "kalshi_patient", "ts": "2026-11-28T14:56:31Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.93, "side": "no", "through": true, "ticker": "KXHIGHTOKC-26NOV28-B61.5", "track": "kalshi_patient", "ts": "2026-11-28T14:56:33Z", "type": "kpatient_fill"}
