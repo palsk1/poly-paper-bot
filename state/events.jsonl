@@ -43825,3 +43825,4 @@
 {"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXNATGASD-26NOV3017-T3.850", "track": "kalshi_patient", "ts": "2026-11-28T12:40:14Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXNATGASMON-26NOV3017-T3.799", "track": "kalshi_patient", "ts": "2026-11-28T12:40:14Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXAFTERPAYCC-26DEC05-T95", "track": "kalshi_patient", "ts": "2026-11-28T12:40:14Z", "type": "kpatient_order"}
+{"outcome": "Draw", "pnl": -1.3481, "price": 0.0, "reason": "resolved", "title": "Will Central Coast Mariners FC vs. Auckland FC end in a draw?", "token": "82504125378401742095336764778786130942343056127666251893363947505968429908557", "track": "soccer_draw", "ts": "2026-11-28T12:42:13Z", "type": "paper_close"}
