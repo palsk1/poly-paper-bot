@@ -44052,3 +44052,5 @@
 {"filled": 28.0, "pnl": 0.112, "price": 0.996, "side": "yes", "through": true, "ticker": "KXSOL15M-26NOV280930-30", "track": "kc_maker_pct", "ts": "2026-11-28T14:33:59Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "yes", "through": true, "ticker": "KXBNB15M-26NOV280930-30", "track": "kc_maker_safe_kprice", "ts": "2026-11-28T14:33:59Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXSOL15M-26NOV280930-30", "track": "kc_maker_safe_kprice", "ts": "2026-11-28T14:33:59Z", "type": "kmaker_fill"}
+{"fee": 0.003, "outcome": "Yes", "price": 0.064, "shares": 5, "title": "Will Bitcoin dip to $52,500 in November?", "token": "57262514223782033093240713701226939851669731050011954521827566775962691875445", "track": "w_tokor", "ts": "2026-11-28T14:35:34Z", "type": "paper_buy"}
+{"fee": 0.003, "outcome": "Yes", "price": 0.065, "shares": 5, "title": "Will Bitcoin dip to $52,500 in November?", "token": "57262514223782033093240713701226939851669731050011954521827566775962691875445", "track": "wb_tokor", "ts": "2026-11-28T14:35:34Z", "type": "paper_buy"}
