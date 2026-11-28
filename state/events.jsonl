@@ -43755,3 +43755,8 @@
 {"filled": 30.0, "pnl": 0.18, "price": 0.994, "side": "yes", "through": true, "ticker": "KXXRP15M-26NOV280700-00", "track": "kc_maker_pct", "ts": "2026-11-28T12:04:21Z", "type": "kmaker_fill"}
 {"pnl": 0.9, "price": 0.91, "shares": 10.0, "side": "no", "ticker": "KXHIGHTATL-26NOV27-B47.5", "track": "kalshi_patient", "ts": "2026-11-28T12:04:27Z", "type": "kpatient_result"}
 {"pnl": 0.4, "price": 0.96, "shares": 10.0, "side": "no", "ticker": "KXLOWTATL-26NOV27-B35.5", "track": "kalshi_patient", "ts": "2026-11-28T12:04:27Z", "type": "kpatient_result"}
+{"fee": 0.0018, "outcome": "No", "price": 0.962, "shares": 5, "title": "Will the highest temperature in London be 10\u00b0C on November 29?", "token": "9243526214162714375266653510634036649983299970543704958956822800758133570343", "track": "endgame_sell98", "ts": "2026-11-28T12:09:55Z", "type": "paper_buy"}
+{"minutes_left": 5.02, "price": 0.956, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXETH15M-26NOV280715-15", "track": "kc_maker", "ts": "2026-11-28T12:10:00Z", "type": "kmaker_order"}
+{"minutes_left": 5.02, "price": 0.956, "queue": 0, "shares": 31, "side": "yes", "ticker": "KXETH15M-26NOV280715-15", "track": "kc_maker_pct", "ts": "2026-11-28T12:10:01Z", "type": "kmaker_order"}
+{"minutes_left": 5.02, "price": 0.979, "queue": 384.2, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26NOV280715-15", "track": "kc_maker", "ts": "2026-11-28T12:10:03Z", "type": "kmaker_order"}
+{"minutes_left": 5.02, "price": 0.979, "queue": 384.2, "shares": 30, "side": "yes", "ticker": "KXXRP15M-26NOV280715-15", "track": "kc_maker_pct", "ts": "2026-11-28T12:10:04Z", "type": "kmaker_order"}
