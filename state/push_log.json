@@ -77,17 +77,11 @@
   },
   "2026-11-28": {
    "failed": 0,
-   "muted": 93,
-   "sent": 6
+   "muted": 94,
+   "sent": 7
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[panic_fade] bought 1 (practice money)",
-   "track": "panic_fade",
-   "ts": "2026-11-20T03:03:32Z"
-  },
   {
    "result": "sent",
    "title": "[panic_fade_4c] bought 1 (practice money)",
@@ -1281,6 +1275,12 @@
    "title": "[panic_fade_4c] bought 1 (practice money)",
    "track": "panic_fade_4c",
    "ts": "2026-11-28T15:00:31Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] bought 1 (practice money)",
+   "track": "panic_fade_4c",
+   "ts": "2026-11-28T16:59:43Z"
   }
  ]
 }
