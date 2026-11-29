@@ -1,8 +1,8 @@
 {
  "delta": {
   "G": [
-   126,
-   293
+   131,
+   311
   ],
   "S:andy burnham": [
    8,
@@ -58,7 +58,7 @@
   ],
   "S:nyt front page headlines": [
    3,
-   17
+   25
   ],
   "S:palo alto networks": [
    3,
@@ -69,8 +69,8 @@
    8
   ],
   "S:trump": [
-   23,
-   55
+   28,
+   65
   ],
   "S:trump or melania": [
    7,
@@ -726,13 +726,17 @@
   ],
   "ST:nyt front page headlines|anthropic/claude": [
    1,
-   1
+   2
   ],
   "ST:nyt front page headlines|bitcoin/crypto": [
    0,
    1
   ],
   "ST:nyt front page headlines|blockade": [
+   0,
+   1
+  ],
+  "ST:nyt front page headlines|china/chinese": [
    0,
    1
   ],
@@ -748,12 +752,24 @@
    0,
    1
   ],
+  "ST:nyt front page headlines|gemini/google": [
+   0,
+   1
+  ],
+  "ST:nyt front page headlines|huang/jensen/nvidia": [
+   0,
+   1
+  ],
   "ST:nyt front page headlines|iran/iranian": [
    1,
    1
   ],
   "ST:nyt front page headlines|israel/israeli": [
    1,
+   2
+  ],
+  "ST:nyt front page headlines|market": [
+   0,
    1
   ],
   "ST:nyt front page headlines|ocean": [
@@ -772,7 +788,15 @@
    0,
    1
   ],
+  "ST:nyt front page headlines|russia/ukraine": [
+   0,
+   1
+  ],
   "ST:nyt front page headlines|talarico": [
+   0,
+   1
+  ],
+  "ST:nyt front page headlines|thanksgiving/turkey": [
    0,
    1
   ],
@@ -912,6 +936,10 @@
    0,
    1
   ],
+  "ST:trump|artificial": [
+   0,
+   1
+  ],
   "ST:trump|ballroom": [
    0,
    1
@@ -961,8 +989,8 @@
    1
   ],
   "ST:trump|election": [
-   0,
-   1
+   1,
+   2
   ],
   "ST:trump|fake news": [
    0,
@@ -989,8 +1017,8 @@
    1
   ],
   "ST:trump|huang/jensen": [
-   0,
-   1
+   1,
+   2
   ],
   "ST:trump|illegal alien": [
    1,
@@ -1036,11 +1064,19 @@
    1,
    1
   ],
+  "ST:trump|nuclear": [
+   1,
+   1
+  ],
   "ST:trump|nuclear/nuke": [
    2,
    2
   ],
   "ST:trump|nvidia": [
+   0,
+   1
+  ],
+  "ST:trump|palestine": [
    0,
    1
   ],
@@ -1050,6 +1086,10 @@
   ],
   "ST:trump|putin/xi (3+ times)": [
    1,
+   1
+  ],
+  "ST:trump|rare earth": [
+   0,
    1
   ],
   "ST:trump|rigged": [
@@ -1064,13 +1104,21 @@
    0,
    1
   ],
+  "ST:trump|soybean": [
+   0,
+   1
+  ],
+  "ST:trump|spy": [
+   1,
+   1
+  ],
   "ST:trump|stock market": [
    1,
    1
   ],
   "ST:trump|taiwan": [
    0,
-   1
+   2
   ],
   "ST:trump|tariff": [
    0,
@@ -1085,8 +1133,8 @@
    1
   ],
   "ST:trump|ukraine": [
-   2,
-   2
+   3,
+   3
   ],
   "ST:trump|veto": [
    1,
@@ -1206,7 +1254,7 @@
   ],
   "T:anthropic/claude": [
    1,
-   1
+   2
   ],
   "T:apple/tim cook": [
    0,
@@ -1214,6 +1262,10 @@
   ],
   "T:arr": [
    1,
+   1
+  ],
+  "T:artificial": [
+   0,
    1
   ],
   "T:auction": [
@@ -1358,7 +1410,7 @@
   ],
   "T:china/chinese": [
    1,
-   1
+   2
   ],
   "T:china/russia (15+ times)": [
    0,
@@ -1485,8 +1537,8 @@
    2
   ],
   "T:election": [
-   0,
-   1
+   1,
+   2
   ],
   "T:elon/musk": [
    0,
@@ -1568,6 +1620,10 @@
    0,
    1
   ],
+  "T:gemini/google": [
+   0,
+   1
+  ],
   "T:grand theft auto/gta": [
    0,
    1
@@ -1613,6 +1669,10 @@
    1
   ],
   "T:huang/jensen": [
+   1,
+   2
+  ],
+  "T:huang/jensen/nvidia": [
    0,
    1
   ],
@@ -1706,7 +1766,7 @@
   ],
   "T:israel/israeli": [
    1,
-   1
+   2
   ],
   "T:japan": [
    0,
@@ -1741,6 +1801,10 @@
    1
   ],
   "T:macroeconomy": [
+   0,
+   1
+  ],
+  "T:market": [
    0,
    1
   ],
@@ -1784,6 +1848,10 @@
    1,
    1
   ],
+  "T:nuclear": [
+   1,
+   1
+  ],
   "T:nuclear#20+": [
    1,
    1
@@ -1807,6 +1875,10 @@
   "T:openai": [
    1,
    2
+  ],
+  "T:palestine": [
+   0,
+   1
   ],
   "T:parker/peter": [
    0,
@@ -1896,6 +1968,10 @@
    0,
    1
   ],
+  "T:rare earth": [
+   0,
+   1
+  ],
   "T:reform": [
    2,
    2
@@ -1926,7 +2002,7 @@
   ],
   "T:russia/ukraine": [
    1,
-   1
+   2
   ],
   "T:safe/safer/safety": [
    1,
@@ -1968,6 +2044,10 @@
    0,
    1
   ],
+  "T:soybean": [
+   0,
+   1
+  ],
   "T:space": [
    1,
    2
@@ -1977,6 +2057,10 @@
    1
   ],
   "T:sponsor/sponsored": [
+   1,
+   1
+  ],
+  "T:spy": [
    1,
    1
   ],
@@ -2006,7 +2090,7 @@
   ],
   "T:taiwan": [
    0,
-   2
+   3
   ],
   "T:talarico": [
    0,
@@ -2036,6 +2120,10 @@
    0,
    1
   ],
+  "T:thanksgiving/turkey": [
+   0,
+   1
+  ],
   "T:token#25+": [
    0,
    1
@@ -2061,8 +2149,8 @@
    1
   ],
   "T:ukraine": [
-   2,
-   2
+   3,
+   3
   ],
   "T:united nations": [
    0,
@@ -2130,7 +2218,7 @@
   ],
   "W:nyt-headlines": [
    3,
-   17
+   25
   ],
   "W:rogan-mentions": [
    7,
@@ -2147,6 +2235,10 @@
   "W:what will trump or melania say thanksgiving turkey pardon": [
    7,
    12
+  ],
+  "W:what will trump say china": [
+   5,
+   10
   ],
   "W:what will trump say news conference": [
    9,
@@ -2794,13 +2886,17 @@
   ],
   "WT:nyt-headlines|anthropic/claude": [
    1,
-   1
+   2
   ],
   "WT:nyt-headlines|bitcoin/crypto": [
    0,
    1
   ],
   "WT:nyt-headlines|blockade": [
+   0,
+   1
+  ],
+  "WT:nyt-headlines|china/chinese": [
    0,
    1
   ],
@@ -2816,12 +2912,24 @@
    0,
    1
   ],
+  "WT:nyt-headlines|gemini/google": [
+   0,
+   1
+  ],
+  "WT:nyt-headlines|huang/jensen/nvidia": [
+   0,
+   1
+  ],
   "WT:nyt-headlines|iran/iranian": [
    1,
    1
   ],
   "WT:nyt-headlines|israel/israeli": [
    1,
+   2
+  ],
+  "WT:nyt-headlines|market": [
+   0,
    1
   ],
   "WT:nyt-headlines|ocean": [
@@ -2840,7 +2948,15 @@
    0,
    1
   ],
+  "WT:nyt-headlines|russia/ukraine": [
+   0,
+   1
+  ],
   "WT:nyt-headlines|talarico": [
+   0,
+   1
+  ],
+  "WT:nyt-headlines|thanksgiving/turkey": [
    0,
    1
   ],
@@ -3037,6 +3153,46 @@
    1
   ],
   "WT:what will trump or melania say thanksgiving turkey pardon|west virginia": [
+   1,
+   1
+  ],
+  "WT:what will trump say china|artificial": [
+   0,
+   1
+  ],
+  "WT:what will trump say china|election": [
+   1,
+   1
+  ],
+  "WT:what will trump say china|huang/jensen": [
+   1,
+   1
+  ],
+  "WT:what will trump say china|nuclear": [
+   1,
+   1
+  ],
+  "WT:what will trump say china|palestine": [
+   0,
+   1
+  ],
+  "WT:what will trump say china|rare earth": [
+   0,
+   1
+  ],
+  "WT:what will trump say china|soybean": [
+   0,
+   1
+  ],
+  "WT:what will trump say china|spy": [
+   1,
+   1
+  ],
+  "WT:what will trump say china|taiwan": [
+   0,
+   1
+  ],
+  "WT:what will trump say china|ukraine": [
    1,
    1
   ],
@@ -3468,6 +3624,16 @@
   "7106889": 1795132740,
   "7106890": 1795132740,
   "7106891": 1795132740,
+  "7121868": 1796101140,
+  "7121869": 1796101140,
+  "7121870": 1796101140,
+  "7121871": 1796101140,
+  "7121872": 1796101140,
+  "7121873": 1796101140,
+  "7121874": 1796101140,
+  "7121875": 1796101140,
+  "7121876": 1796101140,
+  "7121877": 1796101140,
   "7177979": 1795219140,
   "7177980": 1795219140,
   "7177981": 1795219140,
@@ -3514,7 +3680,15 @@
   "7288813": 1795478340,
   "7288814": 1795478340,
   "7288815": 1795478340,
-  "7288816": 1795478340
+  "7288816": 1795478340,
+  "7371780": 1796014740,
+  "7371781": 1796014740,
+  "7371782": 1796014740,
+  "7371783": 1796014740,
+  "7371784": 1796014740,
+  "7371785": 1796014740,
+  "7371786": 1796014740,
+  "7371787": 1796014740
  },
- "synced": 1795940840
+ "synced": 1795943178
 }
