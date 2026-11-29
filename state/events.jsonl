@@ -47398,3 +47398,10 @@
 {"filled": 10.0, "price": 0.95, "side": "no", "through": true, "ticker": "KXNFLFIRSTTD-26NOV29NYJMIA-NYJKSADIQ16", "track": "kalshi_patient", "ts": "2026-11-29T15:50:40Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.94, "side": "no", "through": true, "ticker": "KXNFLRSHYDS-26NOV29BALHOU-BALJHILL43-50", "track": "kalshi_patient", "ts": "2026-11-29T15:50:40Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.94, "side": "no", "through": true, "ticker": "KXNFLRSHYDS-26NOV29NOCIN-CINCBROWN30-100", "track": "kalshi_patient", "ts": "2026-11-29T15:50:42Z", "type": "kpatient_fill"}
+{"fee": 0.0012, "outcome": "No", "price": 0.975, "shares": 5, "title": "Will the highest temperature in Karachi be 29\u00b0C on November 30?", "token": "14069652982519611323094277984343755932929558286634530408380133365363294597096", "track": "endgame_sell98", "ts": "2026-11-29T15:57:37Z", "type": "paper_buy"}
+{"minutes_left": 2.3, "price": 0.977, "queue": 0, "shares": 10, "side": "no", "ticker": "KXDOGE15M-26NOV291100-00", "track": "kc_maker", "ts": "2026-11-29T15:57:42Z", "type": "kmaker_order"}
+{"minutes_left": 2.3, "price": 0.977, "queue": 0, "shares": 24, "side": "no", "ticker": "KXDOGE15M-26NOV291100-00", "track": "kc_maker_pct", "ts": "2026-11-29T15:57:43Z", "type": "kmaker_order"}
+{"minutes_left": 2.3, "price": 0.98, "queue": 0, "shares": 10, "side": "no", "ticker": "KXSOL15M-26NOV291100-00", "track": "kc_maker", "ts": "2026-11-29T15:57:44Z", "type": "kmaker_order"}
+{"minutes_left": 2.3, "price": 0.98, "queue": 0, "shares": 24, "side": "no", "ticker": "KXSOL15M-26NOV291100-00", "track": "kc_maker_pct", "ts": "2026-11-29T15:57:44Z", "type": "kmaker_order"}
+{"player": "Brandon Perez", "price": 0.5, "set1": "6-2", "set2_games": 1, "shares": 50, "ticker": "KXATPCHALLENGERMATCH-26NOV29PERREN-PER", "track": "tennis_set", "ts": "2026-11-29T15:57:46Z", "type": "ktennis_buy"}
+{"player": "Patrik Homola", "price": 0.62, "set1": "6-3", "set2_games": 0, "shares": 40, "ticker": "KXATPCHALLENGERMATCH-26NOV29HOMBAU-HOM", "track": "tennis_set", "ts": "2026-11-29T15:57:46Z", "type": "ktennis_buy"}
