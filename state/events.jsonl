@@ -46734,3 +46734,5 @@
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": true, "ticker": "KXBNB15M-26NOV290600-00", "track": "kc_maker_safe_kprice", "ts": "2026-11-29T11:03:05Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "yes", "through": true, "ticker": "KXBTC15M-26NOV290600-00", "track": "kc_maker_safe_kprice", "ts": "2026-11-29T11:03:05Z", "type": "kmaker_fill"}
 {"pnl": 0.8, "price": 0.92, "shares": 10.0, "side": "no", "ticker": "KXATPCHALLENGERMATCH-26NOV29CHAKOU-CHA", "track": "kalshi_patient", "ts": "2026-11-29T11:03:11Z", "type": "kpatient_result"}
+{"cost": 4.5541, "title": "Will the price of Ethereum be above $1,800 on December 5?", "token": "73132797783358736275741463593999758165293726380965036538179211628005025750669", "track": "crypto_no", "ts": "2026-11-29T11:15:57Z", "type": "skip_no_cash"}
+{"fee": 0.0369, "outcome": "Draw", "price": 0.18, "shares": 5, "title": "Will FK Kudrivka vs. FK Kharkiv end in a draw?", "token": "49568535360653731525622671972770362116364364837121900073310859772489243727101", "track": "soccer_draw", "ts": "2026-11-29T11:16:13Z", "type": "paper_buy"}
