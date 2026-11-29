@@ -83,16 +83,10 @@
   "2026-11-29": {
    "failed": 0,
    "muted": 100,
-   "sent": 16
+   "sent": 17
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[stock_no] bought 2 (practice money)",
-   "track": "stock_no",
-   "ts": "2026-11-20T17:03:26Z"
-  },
   {
    "result": "sent",
    "title": "[panic_fade_4c] bought 1 (practice money)",
@@ -1286,6 +1280,12 @@
    "title": "[kalshi_patient] FLIP: a nearly-sure bet lost ($-9.30)",
    "track": "kalshi_patient",
    "ts": "2026-11-29T13:32:09Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kalshi_patient] FLIP: a nearly-sure bet lost ($-9.60)",
+   "track": "kalshi_patient",
+   "ts": "2026-11-29T17:32:51Z"
   }
  ]
 }
