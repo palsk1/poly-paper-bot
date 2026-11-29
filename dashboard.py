@@ -568,8 +568,13 @@ def live_rows(tracks):
         bal_since = [x for x in bal if str(x[0]) >= str(since or "")]
         recent = []
         for r in real[::-1][:10]:
+            # Jan, 29 Nov: "I cant see what the live bot paid in last bets just how much. In paper I can see that".
+            # Same "(N shares at Xc)" as the paper cards: the bid price (Kalshi) or the ask bought at (Polymarket).
+            n = float(r.get("filled") or r.get("shares") or 0)
+            p = r.get("price") if r.get("price") is not None else r.get("ask")
             recent.append({"t": r.get("title") or r.get("ticker") or r.get("slug"), "at": str(r.get("t", ""))[:16],
-                           "cost": r2(cost(r)), "pnl": r2(float(r.get("pnl") or 0))})
+                           "cost": r2(cost(r)), "pnl": r2(float(r.get("pnl") or 0)),
+                           "n": r2(n) if n else None, "p": r2(float(p) * 100) if p is not None else None})
         # Jan, 22 Nov: "a graph over time for the live bots like I have with the paper strategies". Same step line as
         # the paper cards: P&L after each finished real bet, with the paper twin over the same time as a second line.
         # (Balance is not graphed: it jumps when money is added or a bet is placed.)
