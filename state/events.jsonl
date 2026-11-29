@@ -47742,3 +47742,4 @@
 {"filled": 20.0, "pnl": 0.5, "price": 0.975, "side": "yes", "through": true, "ticker": "KXSOL15M-26NOV291330-30", "track": "kc_maker_pct", "ts": "2026-11-29T18:34:08Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXBTC15M-26NOV291330-30", "track": "kc_maker_safe_kprice", "ts": "2026-11-29T18:34:08Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": -9.93, "price": 0.993, "side": "no", "through": true, "ticker": "KXHYPE15M-26NOV291330-30", "track": "kc_maker_safe_kprice", "ts": "2026-11-29T18:34:08Z", "type": "kmaker_fill"}
+{"fee": 0.0, "outcome": "Yes", "price": 0.88, "shares": 5, "title": "US x Iran Effective Ceasefire by November 30?", "token": "107102341432820172235727295109322197050430707851832930994589374523183241130402", "track": "consensus_3", "ts": "2026-11-29T18:35:33Z", "type": "paper_buy"}
