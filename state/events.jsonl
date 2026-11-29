@@ -46906,3 +46906,4 @@
 {"pnl": 0.3, "price": 0.97, "shares": 10.0, "side": "no", "ticker": "KXHIGHMIA-26NOV28-B75.5", "track": "kalshi_patient", "ts": "2026-11-29T12:04:12Z", "type": "kpatient_result"}
 {"filled": 1.01, "price": 0.91, "side": "no", "through": true, "ticker": "KXHIGHTSAN-26NOV29-T71", "track": "kalshi_patient", "ts": "2026-11-29T12:04:13Z", "type": "kpatient_fill"}
 {"pnl": 0.6, "price": 0.94, "shares": 10.0, "side": "no", "ticker": "KXLOWTNYC-26NOV28-B40.5", "track": "kalshi_patient", "ts": "2026-11-29T12:04:13Z", "type": "kpatient_result"}
+{"pnl": -25.29, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26NOV29FEKBOZ-FEK", "track": "tennis_set", "ts": "2026-11-29T12:07:05Z", "type": "econ_settle"}
