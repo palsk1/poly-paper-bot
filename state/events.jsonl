@@ -45498,3 +45498,7 @@
 {"kind": "sports", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXNFLRECYDS-26NOV29BALHOU-HOUTDELL1-90", "track": "kalshi_patient", "ts": "2026-11-29T02:21:33Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXBUNDESLIGA1HSCORE-26NOV29SCFRBL-SCF2RBL0", "track": "kalshi_patient", "ts": "2026-11-29T02:21:33Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.97, "shares": 10, "side": "yes", "ticker": "KXANTHVSPEND-30NOV26-T36P8", "track": "kalshi_patient", "ts": "2026-11-29T02:21:33Z", "type": "kpatient_order"}
+{"filled": 10.0, "price": 0.92, "side": "no", "through": true, "ticker": "KXF1BIGGESTMOVER-QATA26-VER", "track": "kalshi_patient", "ts": "2026-11-29T02:26:32Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.91, "side": "no", "through": true, "ticker": "KXF1RACEPODIUM-QATA26-LEC", "track": "kalshi_patient", "ts": "2026-11-29T02:26:32Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.95, "side": "no", "through": true, "ticker": "KXNCAAFOT-26NOV28ORSTFRES-1", "track": "kalshi_patient", "ts": "2026-11-29T02:26:33Z", "type": "kpatient_fill"}
+{"filled": 2.14, "price": 0.92, "side": "yes", "through": true, "ticker": "KXSRBSLTOTAL-26NOV28ZEMRKG-1", "track": "kalshi_patient", "ts": "2026-11-29T02:26:36Z", "type": "kpatient_fill"}
