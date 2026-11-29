@@ -46907,3 +46907,9 @@
 {"filled": 1.01, "price": 0.91, "side": "no", "through": true, "ticker": "KXHIGHTSAN-26NOV29-T71", "track": "kalshi_patient", "ts": "2026-11-29T12:04:13Z", "type": "kpatient_fill"}
 {"pnl": 0.6, "price": 0.94, "shares": 10.0, "side": "no", "ticker": "KXLOWTNYC-26NOV28-B40.5", "track": "kalshi_patient", "ts": "2026-11-29T12:04:13Z", "type": "kpatient_result"}
 {"pnl": -25.29, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26NOV29FEKBOZ-FEK", "track": "tennis_set", "ts": "2026-11-29T12:07:05Z", "type": "econ_settle"}
+{"fee": 0.0017, "outcome": "No", "price": 0.965, "shares": 5, "title": "Will the highest temperature in Busan be 19\u00b0C on November 30?", "token": "92602312759009012063732730414029988164288355318239081811471162478192014216316", "track": "endgame_sell98", "ts": "2026-11-29T12:13:25Z", "type": "paper_buy"}
+{"minutes_left": 1.09, "price": 0.994, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXDOGE15M-26NOV290715-15", "track": "kc_maker", "ts": "2026-11-29T12:13:57Z", "type": "kmaker_order"}
+{"minutes_left": 1.09, "price": 0.994, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXDOGE15M-26NOV290715-15", "track": "kc_maker_safe", "ts": "2026-11-29T12:13:57Z", "type": "kmaker_order"}
+{"minutes_left": 1.09, "price": 0.994, "queue": 0, "shares": 32, "side": "yes", "ticker": "KXDOGE15M-26NOV290715-15", "track": "kc_maker_pct", "ts": "2026-11-29T12:13:57Z", "type": "kmaker_order"}
+{"minutes_left": 1.09, "price": 0.952, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26NOV290715-15", "track": "kc_maker", "ts": "2026-11-29T12:14:00Z", "type": "kmaker_order"}
+{"minutes_left": 1.09, "price": 0.952, "queue": 0, "shares": 33, "side": "yes", "ticker": "KXSOL15M-26NOV290715-15", "track": "kc_maker_pct", "ts": "2026-11-29T12:14:00Z", "type": "kmaker_order"}
