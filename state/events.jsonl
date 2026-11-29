@@ -47149,3 +47149,14 @@
 {"minutes_left": 2.19, "price": 0.976, "queue": 4705.91, "shares": 24, "side": "no", "ticker": "KXBTC15M-26NOV290845-45", "track": "kc_maker_pct", "ts": "2026-11-29T13:42:49Z", "type": "kmaker_order"}
 {"minutes_left": 2.19, "price": 0.984, "queue": 0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26NOV290845-45", "track": "kc_maker", "ts": "2026-11-29T13:42:50Z", "type": "kmaker_order"}
 {"minutes_left": 2.19, "price": 0.984, "queue": 0, "shares": 23, "side": "no", "ticker": "KXHYPE15M-26NOV290845-45", "track": "kc_maker_pct", "ts": "2026-11-29T13:42:51Z", "type": "kmaker_order"}
+{"outcome": "Draw", "pnl": -1.4504, "price": 0.0, "reason": "resolved", "title": "Will Udinese Calcio vs. ACF Fiorentina end in a draw?", "token": "71493005094242283091345867360462380013065452160718866436403918419997180767692", "track": "soccer_draw", "ts": "2026-11-29T13:45:50Z", "type": "paper_close"}
+{"filled": 10.0, "pnl": 0.24, "price": 0.976, "side": "no", "through": true, "ticker": "KXBTC15M-26NOV290845-45", "track": "kc_maker", "ts": "2026-11-29T13:48:28Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.16, "price": 0.984, "side": "no", "through": true, "ticker": "KXHYPE15M-26NOV290845-45", "track": "kc_maker", "ts": "2026-11-29T13:48:29Z", "type": "kmaker_fill"}
+{"filled": 24.0, "pnl": 0.576, "price": 0.976, "side": "no", "through": true, "ticker": "KXBTC15M-26NOV290845-45", "track": "kc_maker_pct", "ts": "2026-11-29T13:48:29Z", "type": "kmaker_fill"}
+{"filled": 23.0, "pnl": 0.368, "price": 0.984, "side": "no", "through": true, "ticker": "KXHYPE15M-26NOV290845-45", "track": "kc_maker_pct", "ts": "2026-11-29T13:48:29Z", "type": "kmaker_fill"}
+{"kind": "other", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXDALCC-26DEC05-T107.5", "track": "kalshi_patient", "ts": "2026-11-29T13:49:33Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.96, "shares": 10, "side": "yes", "ticker": "KXVIDEOGAMESADS-26DEC06-T88", "track": "kalshi_patient", "ts": "2026-11-29T13:49:33Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXRAINPHXM-26NOV-2", "track": "kalshi_patient", "ts": "2026-11-29T13:49:33Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXNFL1HFT-26NOV29TENJAC-TENJAC", "track": "kalshi_patient", "ts": "2026-11-29T13:49:33Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXLUCEDELIVERY-27-26DEC01", "track": "kalshi_patient", "ts": "2026-11-29T13:49:33Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.92, "shares": 10, "side": "yes", "ticker": "KXNCAAWBGAME-26DEC01NORFISU-ISU", "track": "kalshi_patient", "ts": "2026-11-29T13:49:33Z", "type": "kpatient_order"}
