@@ -46891,3 +46891,18 @@
 {"minutes_left": 1.73, "price": 0.998, "queue": 7550.83, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26NOV290700-00", "track": "kc_maker_mid", "ts": "2026-11-29T11:58:26Z", "type": "kmaker_order"}
 {"minutes_left": 1.73, "price": 0.998, "queue": 7550.83, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26NOV290700-00", "track": "kc_maker_safe_usd_nobtc", "ts": "2026-11-29T11:58:26Z", "type": "kmaker_order"}
 {"minutes_left": 1.73, "price": 0.998, "queue": 7550.83, "shares": 32, "side": "yes", "ticker": "KXXRP15M-26NOV290700-00", "track": "kc_maker_pct", "ts": "2026-11-29T11:58:26Z", "type": "kmaker_order"}
+{"fee": 0.0015, "outcome": "No", "price": 0.97, "shares": 5, "title": "Will the highest temperature in Seoul (Incheon) be 13\u00b0C on November 30?", "token": "53648872393265973141748386671426091484708586068795032123632630527125760252003", "track": "endgame_sell98", "ts": "2026-11-29T12:03:58Z", "type": "paper_buy"}
+{"fee": 0.0012, "outcome": "No", "price": 0.976, "shares": 5, "title": "Will the highest temperature in London be 12\u00b0C on November 30?", "token": "89099087057173582974985112404385717868108552202323368932284904530541594517974", "track": "endgame_sell98", "ts": "2026-11-29T12:03:58Z", "type": "paper_buy"}
+{"filled": 10.0, "pnl": 0.19, "price": 0.981, "side": "yes", "through": true, "ticker": "KXBTC15M-26NOV290700-00", "track": "kc_maker", "ts": "2026-11-29T12:04:03Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXSOL15M-26NOV290700-00", "track": "kc_maker", "ts": "2026-11-29T12:04:05Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.19, "price": 0.981, "side": "yes", "through": true, "ticker": "KXBTC15M-26NOV290700-00", "track": "kc_maker_safe", "ts": "2026-11-29T12:04:05Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXSOL15M-26NOV290700-00", "track": "kc_maker_safe", "ts": "2026-11-29T12:04:05Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.19, "price": 0.981, "side": "yes", "through": true, "ticker": "KXBTC15M-26NOV290700-00", "track": "kc_maker_mid", "ts": "2026-11-29T12:04:05Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXSOL15M-26NOV290700-00", "track": "kc_maker_mid", "ts": "2026-11-29T12:04:05Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "yes", "through": true, "ticker": "KXNEAR15M-26NOV290700-00", "track": "kc_maker_safe_usd_new", "ts": "2026-11-29T12:04:06Z", "type": "kmaker_fill"}
+{"filled": 32.0, "pnl": 0.608, "price": 0.981, "side": "yes", "through": true, "ticker": "KXBTC15M-26NOV290700-00", "track": "kc_maker_pct", "ts": "2026-11-29T12:04:06Z", "type": "kmaker_fill"}
+{"filled": 32.0, "pnl": 0.128, "price": 0.996, "side": "yes", "through": true, "ticker": "KXSOL15M-26NOV290700-00", "track": "kc_maker_pct", "ts": "2026-11-29T12:04:06Z", "type": "kmaker_fill"}
+{"filled": 10.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXBTC-26DEC0417-B61250", "track": "kalshi_patient", "ts": "2026-11-29T12:04:11Z", "type": "kpatient_fill"}
+{"pnl": 0.3, "price": 0.97, "shares": 10.0, "side": "no", "ticker": "KXHIGHMIA-26NOV28-B75.5", "track": "kalshi_patient", "ts": "2026-11-29T12:04:12Z", "type": "kpatient_result"}
+{"filled": 1.01, "price": 0.91, "side": "no", "through": true, "ticker": "KXHIGHTSAN-26NOV29-T71", "track": "kalshi_patient", "ts": "2026-11-29T12:04:13Z", "type": "kpatient_fill"}
+{"pnl": 0.6, "price": 0.94, "shares": 10.0, "side": "no", "ticker": "KXLOWTNYC-26NOV28-B40.5", "track": "kalshi_patient", "ts": "2026-11-29T12:04:13Z", "type": "kpatient_result"}
