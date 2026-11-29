@@ -456,6 +456,22 @@
    "poly_outcome_for_kalshi_yes": "Yes",
    "note": "Same person/year; both count multiple winners and people pictured on the cover when a group/concept wins (same template as the other approved KXTIME-26 pairs); both end Dec 31 2026.",
    "approved": "2026-11-28"
+  },
+  {
+   "id": "KXTIME-26-TRO|will-troy-jackson-be-time-person-of-the-year-2026",
+   "kalshi": "KXTIME-26-TRO",
+   "poly_slug": "will-troy-jackson-be-time-person-of-the-year-2026",
+   "poly_outcome_for_kalshi_yes": "Yes",
+   "note": "Same person/year (Troy Jackson); same TIME template as the approved KXTIME-26 pairs (multiple winners and cover-pictured group members count on both); both end Dec 31 11:59 PM ET.",
+   "approved": "2026-11-29"
+  },
+  {
+   "id": "KXTIME-26-MARY|will-mary-peltola-be-time-person-of-the-year-2026",
+   "kalshi": "KXTIME-26-MARY",
+   "poly_slug": "will-mary-peltola-be-time-person-of-the-year-2026",
+   "poly_outcome_for_kalshi_yes": "Yes",
+   "note": "Same person/year (Mary Peltola); same TIME template as the approved KXTIME-26 pairs (multiple winners and cover-pictured group members count on both); both end Dec 31 11:59 PM ET.",
+   "approved": "2026-11-29"
   }
  ],
  "rejected": [
@@ -5273,6 +5289,141 @@
    "id": "KXCS2QUALIFIERS-26PGLSGS3-FLY|will-vitality-win-the-pgl-major-singapore-2026-1793811600000",
    "reason": "Different teams and outcome: FlyQuest reaches Stage 3 vs Vitality wins.",
    "date": "2026-11-28"
+  },
+  {
+   "id": "KXNETFLIXRANKMOVIEGLOBAL2-26NOV30-MOS|will-the-mosquito-bowl-be-the-top-global-netflix-movie-this-week",
+   "reason": "Different place: Kalshi #2 global movie, Polymarket #1 global movie.",
+   "date": "2026-11-29"
+  },
+  {
+   "id": "KXCS2QUALIFIERS-26PGLSGS3-G2|will-g2-win-the-pgl-major-singapore-2026-1793811600000",
+   "reason": "Different events: Kalshi reach Stage 3, Polymarket win the Major.",
+   "date": "2026-11-29"
+  },
+  {
+   "id": "KXTIME-26-AI|time-person-of-the-year-2026-released-by-december-31",
+   "reason": "Different questions: AI as Person of the Year vs whether TIME releases its pick by Dec 31.",
+   "date": "2026-11-29"
+  },
+  {
+   "id": "KXCBDECISIONCANADA-26DEC-H25|will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
+   "reason": "Different central banks: Bank of Canada vs the Fed.",
+   "date": "2026-11-29"
+  },
+  {
+   "id": "KXALBUMRELEASE-26-CHAP|will-chappell-roan-be-the-1-searched-person-on-google-in-the-us-this-year-20260730192940414",
+   "reason": "Different events: album release vs #1 Google search.",
+   "date": "2026-11-29"
+  },
+  {
+   "id": "KXTIME-26-ROY|will-roy-cooper-announce-a-presidential-run-before-2027",
+   "reason": "Different events: TIME Person of the Year vs a presidential run announcement.",
+   "date": "2026-11-29"
+  },
+  {
+   "id": "KXALBUMRELEASE-26-NIC|will-nicki-minaj-release-a-new-song-in-2026",
+   "reason": "Different events: Kalshi new album (own definition) vs Polymarket new song.",
+   "date": "2026-11-29"
+  },
+  {
+   "id": "KXNETFLIXRANKMOVIEGLOBAL2-26NOV30-GUA|will-guarding-stars-be-the-top-global-netflix-movie-this-week-20261201",
+   "reason": "Different place: Kalshi #2 global movie, Polymarket #1 global movie.",
+   "date": "2026-11-29"
+  },
+  {
+   "id": "KXNETFLIXRANKSHOWGLOBAL-26NOV30-TRI|will-the-trials-of-karen-read-limited-series-be-the-top-global-netflix-show-this-week",
+   "reason": "Netflix pair: Kalshi has no English-list, alphabetical tie-break or 'Other'-if-no-update rule; title wording differs ('season 1' vs 'Limited Series').",
+   "date": "2026-11-29"
+  },
+  {
+   "id": "KXRT-VIO-80|will-violent-night-2-score-at-least-75-on-the-rotten-tomatoes-tomatometer-20261207",
+   "reason": "Different strikes: Kalshi above 80, Polymarket at least 75.",
+   "date": "2026-11-29"
+  },
+  {
+   "id": "KXMEASLES-26-9000|will-there-be-at-least-9000-measles-cases-in-the-uptspt-in-2026",
+   "reason": "Different strike: Kalshi more than 9000, Polymarket at least 9000 (split at exactly 9000).",
+   "date": "2026-11-29"
+  },
+  {
+   "id": "KXSERIEATOP-27TOP4-ROM|will-sassuolo-finish-in-the-top-4-of-the-2026-27-serie-a-season",
+   "reason": "Different teams: Roma vs Sassuolo.",
+   "date": "2026-11-29"
+  },
+  {
+   "id": "KXMEDIAGUESTKIMMEL-27-TIM|will-timothee-chalamet-be-the-1-searched-person-on-google-in-the-us-this-year-20260730192940411",
+   "reason": "Different events: Jimmy Kimmel appearance vs #1 Google search.",
+   "date": "2026-11-29"
+  },
+  {
+   "id": "KXFEATURE-26GTA6SCORE-FREDA|will-grand-theft-auto-vi-win-game-of-the-year-at-the-2026-game-awards-20260804145651075",
+   "reason": "Different events: Fred again.. on the GTA VI score vs GTA VI Game of the Year.",
+   "date": "2026-11-29"
+  },
+  {
+   "id": "KXCPIYOY-26NOV-T3.4|will-annual-inflation-be-3pt4-in-november",
+   "reason": "Different outcome: Kalshi above 3.4%, Polymarket exactly 3.4%.",
+   "date": "2026-11-29"
+  },
+  {
+   "id": "KXNHLPACIFIC-27-VGK|will-the-vegas-golden-knights-record-110-points",
+   "reason": "Different events: win the Pacific Division vs 110+ points.",
+   "date": "2026-11-29"
+  },
+  {
+   "id": "KXECONSTATCORECPIYOY-26NOV-T2.7|will-november-2026-core-cpi-yoy-be-2pt7",
+   "reason": "Kalshi gives no source, rounding or delayed-release rules (same as rejected core CPI events).",
+   "date": "2026-11-29"
+  },
+  {
+   "id": "KXHUANGNW-26NOV30-T140|will-solana-reach-140-in-november-2026",
+   "reason": "Different events: Jensen Huang net worth vs Solana price.",
+   "date": "2026-11-29"
+  },
+  {
+   "id": "KXDFBPOKAL-27-BMU|will-bayern-munich-be-the-2026-27-bundesliga-champion-20260708164840304",
+   "reason": "Different competitions: DFB Pokal vs Bundesliga.",
+   "date": "2026-11-29"
+  },
+  {
+   "id": "KXTRUMPVISITCAMPDAVID-26OCT01-JAN01|will-donald-trump-visit-russia-in-2026",
+   "reason": "Different places: Camp David vs Russia.",
+   "date": "2026-11-29"
+  },
+  {
+   "id": "KXMODELHIGH-27-1550-CLAU|will-deepseek-be-the-first-company-to-have-an-ai-model-hit-1550-on-chatbot-arena-in-2026",
+   "reason": "Different companies: Anthropic vs DeepSeek.",
+   "date": "2026-11-29"
+  },
+  {
+   "id": "KXNHLCENTRAL-27-UTA|will-the-utah-mammoth-record-110-points",
+   "reason": "Different events: win the Central Division vs 110+ points.",
+   "date": "2026-11-29"
+  },
+  {
+   "id": "KXTOP3WEALTH-26DEC31-JEFF|will-jeff-bezos-be-richest-person-on-december-31-243",
+   "reason": "Different outcome: top 3 wealthiest vs #1 richest.",
+   "date": "2026-11-29"
+  },
+  {
+   "id": "KXNHLHART-27-MCELEBRINI71|will-kirill-kaprizov-win-the-2026-27-hart-memorial-trophy",
+   "reason": "Different players: Celebrini vs Kaprizov.",
+   "date": "2026-11-29"
+  },
+  {
+   "id": "KXALBUMRELEASE-26-COL|will-drake-release-a-new-album-by-december-31",
+   "reason": "Different artists: Coldplay vs Drake.",
+   "date": "2026-11-29"
+  },
+  {
+   "id": "KXRT-DUNE-65|will-dune-part-three-be-delayed-20260720163825706",
+   "reason": "Different events: Rotten Tomatoes score vs release delay.",
+   "date": "2026-11-29"
+  },
+  {
+   "id": "KXFIRSTSUPERBOWLSONG-JAYZ27FEB15-RUN|will-jay-z-appear-at-the-2027-big-game-halftime-show",
+   "reason": "Different events: first song performed vs appearing at all.",
+   "date": "2026-11-29"
   }
  ],
  "rejected_events": [
@@ -5470,6 +5621,11 @@
    "event": "KXGAMEAWARDS-BMOB",
    "reason": "Polymarket breaks ties alphabetically and has a no-winner-by-Dec-31 rule; Kalshi has neither (same as the BMUL Marathon rejection).",
    "date": "2026-11-23"
+  },
+  {
+   "event": "KXECONSTATCORECPIYOY-26NOV",
+   "reason": "Kalshi gives no source, rounding or delayed-release rules (every bucket).",
+   "date": "2026-11-29"
   }
  ]
 }
