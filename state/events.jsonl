@@ -46292,3 +46292,4 @@
 {"kind": "other", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXWTIW-26DEC0414-T95.99", "track": "kalshi_patient", "ts": "2026-11-29T08:03:31Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXNFLRECYDSPROT-26NOV29ATLMIN-MINJJEFFERSON18-160", "track": "kalshi_patient", "ts": "2026-11-29T08:03:31Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXAUTBUNDESTOTAL-26NOV29SVRHTB-6", "track": "kalshi_patient", "ts": "2026-11-29T08:03:31Z", "type": "kpatient_order"}
+{"outcome": "Draw", "pnl": -1.5525, "price": 0.0, "reason": "resolved", "title": "Will Vanraure Hachinohe FC vs. Fujieda MYFC end in a draw?", "token": "33329959281795505540847259833270221606485537019872436945250564291987951227265", "track": "soccer_draw", "ts": "2026-11-29T08:05:47Z", "type": "paper_close"}
