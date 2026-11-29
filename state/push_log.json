@@ -82,29 +82,11 @@
   },
   "2026-11-29": {
    "failed": 0,
-   "muted": 102,
-   "sent": 21
+   "muted": 103,
+   "sent": 24
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[endgame_sell98] FLIP: a 'sure thing' lost ($-4.81)",
-   "track": null,
-   "ts": "2026-11-20T17:35:50Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 2 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-20T18:14:06Z"
-  },
-  {
-   "result": "sent",
-   "title": "[momentum_week] sold No at 38c (-$0.90)",
-   "track": "momentum_week",
-   "ts": "2026-11-20T18:17:04Z"
-  },
   {
    "result": "sent",
    "title": "[panic_fade_4c] bought 1 (practice money)",
@@ -1286,6 +1268,24 @@
    "title": "[kc_maker_mid] FLIP: a late favorite lost ($-9.91)",
    "track": "kc_maker_mid",
    "ts": "2026-11-29T18:18:45Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.93)",
+   "track": "kc_maker",
+   "ts": "2026-11-29T18:34:07Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_mid] FLIP: a late favorite lost ($-9.93)",
+   "track": "kc_maker_mid",
+   "ts": "2026-11-29T18:34:08Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_safe_kprice] FLIP: a late favorite lost ($-9.93)",
+   "track": "kc_maker_safe_kprice",
+   "ts": "2026-11-29T18:34:09Z"
   }
  ]
 }

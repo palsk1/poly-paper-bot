@@ -47729,3 +47729,16 @@
 {"minutes_left": 2.68, "price": 0.993, "queue": 0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26NOV291330-30", "track": "kc_maker_safe_kprice", "ts": "2026-11-29T18:27:21Z", "type": "kmaker_order"}
 {"minutes_left": 2.68, "price": 0.975, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26NOV291330-30", "track": "kc_maker", "ts": "2026-11-29T18:27:22Z", "type": "kmaker_order"}
 {"minutes_left": 2.68, "price": 0.975, "queue": 0, "shares": 20, "side": "yes", "ticker": "KXSOL15M-26NOV291330-30", "track": "kc_maker_pct", "ts": "2026-11-29T18:27:23Z", "type": "kmaker_order"}
+{"fee": 0.0075, "outcome": "No", "price": 0.815, "shares": 5, "title": "Will Elon Musk post 140-164 tweets from November 28 to November 30, 2026?", "token": "95760609516305049994753661919496897018027977219836924943868973842268525018671", "track": "postcount_no", "ts": "2026-11-29T18:34:00Z", "type": "paper_buy"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXBTC15M-26NOV291330-30", "track": "kc_maker", "ts": "2026-11-29T18:34:05Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": -9.93, "price": 0.993, "side": "no", "through": true, "ticker": "KXHYPE15M-26NOV291330-30", "track": "kc_maker", "ts": "2026-11-29T18:34:07Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.25, "price": 0.975, "side": "yes", "through": true, "ticker": "KXSOL15M-26NOV291330-30", "track": "kc_maker", "ts": "2026-11-29T18:34:08Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXBTC15M-26NOV291330-30", "track": "kc_maker_safe", "ts": "2026-11-29T18:34:08Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXBTC15M-26NOV291330-30", "track": "kc_maker_safe_usd", "ts": "2026-11-29T18:34:08Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXBTC15M-26NOV291330-30", "track": "kc_maker_mid", "ts": "2026-11-29T18:34:08Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": -9.93, "price": 0.993, "side": "no", "through": true, "ticker": "KXHYPE15M-26NOV291330-30", "track": "kc_maker_mid", "ts": "2026-11-29T18:34:08Z", "type": "kmaker_fill"}
+{"filled": 20.0, "pnl": 0.08, "price": 0.996, "side": "yes", "through": true, "ticker": "KXBTC15M-26NOV291330-30", "track": "kc_maker_pct", "ts": "2026-11-29T18:34:08Z", "type": "kmaker_fill"}
+{"filled": 20.0, "pnl": -19.86, "price": 0.993, "side": "no", "through": true, "ticker": "KXHYPE15M-26NOV291330-30", "track": "kc_maker_pct", "ts": "2026-11-29T18:34:08Z", "type": "kmaker_fill"}
+{"filled": 20.0, "pnl": 0.5, "price": 0.975, "side": "yes", "through": true, "ticker": "KXSOL15M-26NOV291330-30", "track": "kc_maker_pct", "ts": "2026-11-29T18:34:08Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXBTC15M-26NOV291330-30", "track": "kc_maker_safe_kprice", "ts": "2026-11-29T18:34:08Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": -9.93, "price": 0.993, "side": "no", "through": true, "ticker": "KXHYPE15M-26NOV291330-30", "track": "kc_maker_safe_kprice", "ts": "2026-11-29T18:34:08Z", "type": "kmaker_fill"}
