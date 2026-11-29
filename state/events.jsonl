@@ -48344,3 +48344,9 @@
 {"minutes_left": 1.82, "price": 0.984, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26NOV291800-00", "track": "kc_maker", "ts": "2026-11-29T22:58:17Z", "type": "kmaker_order"}
 {"minutes_left": 1.82, "price": 0.984, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26NOV291800-00", "track": "kc_maker_safe", "ts": "2026-11-29T22:58:17Z", "type": "kmaker_order"}
 {"minutes_left": 1.82, "price": 0.984, "queue": 0, "shares": 19, "side": "yes", "ticker": "KXSOL15M-26NOV291800-00", "track": "kc_maker_pct", "ts": "2026-11-29T22:58:17Z", "type": "kmaker_order"}
+{"fee": 0.0553, "outcome": "Yes", "price": 0.67, "shares": 5, "title": "Will AI solve the Riemann Hypothesis in 2026?", "token": "20749841130196303837148426451451645883604233475151483773090206836677732642979", "track": "w_groth", "ts": "2026-11-29T23:01:18Z", "type": "paper_buy"}
+{"fee": 0.0553, "outcome": "Yes", "price": 0.67, "shares": 5, "title": "Will AI solve the Riemann Hypothesis in 2026?", "token": "20749841130196303837148426451451645883604233475151483773090206836677732642979", "track": "wb_groth", "ts": "2026-11-29T23:01:18Z", "type": "paper_buy"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXGBPUSD15M-26NOV291800-30", "track": "kc_maker_fxmetal", "ts": "2026-11-29T23:04:45Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.16, "price": 0.984, "side": "yes", "through": true, "ticker": "KXSOL15M-26NOV291800-00", "track": "kc_maker", "ts": "2026-11-29T23:04:46Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.16, "price": 0.984, "side": "yes", "through": true, "ticker": "KXSOL15M-26NOV291800-00", "track": "kc_maker_safe", "ts": "2026-11-29T23:04:46Z", "type": "kmaker_fill"}
+{"filled": 19.0, "pnl": 0.304, "price": 0.984, "side": "yes", "through": true, "ticker": "KXSOL15M-26NOV291800-00", "track": "kc_maker_pct", "ts": "2026-11-29T23:04:46Z", "type": "kmaker_fill"}
