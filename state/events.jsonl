@@ -46582,3 +46582,11 @@
 {"filled": 4.01, "price": 0.91, "side": "yes", "through": true, "ticker": "KXITFWMATCH-26NOV29EASGLU-GLU", "track": "kalshi_patient", "ts": "2026-11-29T10:11:35Z", "type": "kpatient_fill"}
 {"filled": 2.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXLOWTHOU-26NOV29-T55", "track": "kalshi_patient", "ts": "2026-11-29T10:11:36Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.95, "side": "no", "through": true, "ticker": "KXNFLREC-26NOV29NOCIN-NOJTYSON0-9", "track": "kalshi_patient", "ts": "2026-11-29T10:11:40Z", "type": "kpatient_fill"}
+{"filled": 10.0, "pnl": 0.42, "price": 0.958, "side": "no", "through": true, "ticker": "KXDOGE15M-26NOV290515-15", "track": "kc_maker", "ts": "2026-11-29T10:16:29Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.17, "price": 0.983, "side": "no", "through": true, "ticker": "KXETH15M-26NOV290515-15", "track": "kc_maker", "ts": "2026-11-29T10:16:29Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.46, "price": 0.954, "side": "no", "through": true, "ticker": "KXHYPE15M-26NOV290515-15", "track": "kc_maker", "ts": "2026-11-29T10:16:29Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.17, "price": 0.983, "side": "no", "through": true, "ticker": "KXETH15M-26NOV290515-15", "track": "kc_maker_mid", "ts": "2026-11-29T10:16:29Z", "type": "kmaker_fill"}
+{"filled": 32.0, "pnl": 1.344, "price": 0.958, "side": "no", "through": true, "ticker": "KXDOGE15M-26NOV290515-15", "track": "kc_maker_pct", "ts": "2026-11-29T10:16:29Z", "type": "kmaker_fill"}
+{"filled": 32.0, "pnl": 0.544, "price": 0.983, "side": "no", "through": true, "ticker": "KXETH15M-26NOV290515-15", "track": "kc_maker_pct", "ts": "2026-11-29T10:16:29Z", "type": "kmaker_fill"}
+{"filled": 32.0, "pnl": 1.472, "price": 0.954, "side": "no", "through": true, "ticker": "KXHYPE15M-26NOV290515-15", "track": "kc_maker_pct", "ts": "2026-11-29T10:16:29Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.17, "price": 0.983, "side": "no", "through": true, "ticker": "KXETH15M-26NOV290515-15", "track": "kc_maker_safe_kprice", "ts": "2026-11-29T10:16:29Z", "type": "kmaker_fill"}
