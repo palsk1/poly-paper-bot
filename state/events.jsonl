@@ -47505,3 +47505,6 @@
 {"filled": 10.0, "pnl": 0.29, "price": 0.971, "side": "yes", "through": true, "ticker": "KXSOL15M-26NOV291130-30", "track": "kc_maker_safe_kprice", "ts": "2026-11-29T16:34:07Z", "type": "kmaker_fill"}
 {"pnl": 24.12, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26NOV29PERREN-PER", "track": "tennis_set", "ts": "2026-11-29T16:34:10Z", "type": "econ_settle"}
 {"outcome": "Draw", "pnl": -1.04, "price": 0.0, "reason": "resolved", "title": "Will 1. FC Magdeburg vs. FC Energie Cottbus end in a draw?", "token": "26527822492524778086375461757907084601467562531781013054246379464806655103030", "track": "soccer_draw", "ts": "2026-11-29T16:35:42Z", "type": "paper_close"}
+{"minutes_left": 2.52, "price": 0.986, "queue": 2667.18, "shares": 10, "side": "no", "ticker": "KXETH15M-26NOV291145-45", "track": "kc_maker", "ts": "2026-11-29T16:42:30Z", "type": "kmaker_order"}
+{"minutes_left": 2.52, "price": 0.986, "queue": 2667.18, "shares": 24, "side": "no", "ticker": "KXETH15M-26NOV291145-45", "track": "kc_maker_pct", "ts": "2026-11-29T16:42:31Z", "type": "kmaker_order"}
+{"minutes_left": 2.52, "price": 0.998, "queue": 1392.67, "shares": 10, "side": "no", "ticker": "KXZEC15M-26NOV291145-45", "track": "kc_maker_safe_usd_new", "ts": "2026-11-29T16:42:34Z", "type": "kmaker_order"}
