@@ -82,17 +82,11 @@
   },
   "2026-11-29": {
    "failed": 0,
-   "muted": 111,
-   "sent": 25
+   "muted": 113,
+   "sent": 26
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[endgame_sell98] FLIP: a 'sure thing' lost ($-4.81)",
-   "track": null,
-   "ts": "2026-11-20T19:25:59Z"
-  },
   {
    "result": "sent",
    "title": "[panic_fade] sold No at 84c (+$0.19)",
@@ -1286,6 +1280,12 @@
    "title": "[kalshi_patient] FLIP: a nearly-sure bet lost ($-9.40)",
    "track": "kalshi_patient",
    "ts": "2026-11-29T20:13:12Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] sold Yes at 98c (+$0.55)",
+   "track": "panic_fade_4c",
+   "ts": "2026-11-29T20:14:05Z"
   }
  ]
 }
