@@ -45688,3 +45688,7 @@
 {"kind": "sports", "price": 0.95, "shares": 10, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26NOV29CIZKAL-CIZ", "track": "kalshi_patient", "ts": "2026-11-29T04:13:04Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXEPLSCORE-26NOV29BRINEW-BRI3NEW2", "track": "kalshi_patient", "ts": "2026-11-29T04:13:04Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.95, "shares": 10, "side": "yes", "ticker": "KXNFL1HTOTAL-26NOV29NOCIN-11", "track": "kalshi_patient", "ts": "2026-11-29T04:13:04Z", "type": "kpatient_order"}
+{"filled": 10.0, "price": 0.92, "side": "no", "through": true, "ticker": "KXATPCHALLENGERMATCH-26NOV29CHAKOU-CHA", "track": "kalshi_patient", "ts": "2026-11-29T04:24:17Z", "type": "kpatient_fill"}
+{"filled": 3.63, "price": 0.93, "side": "no", "through": true, "ticker": "KXATPCHALLENGERMATCH-26NOV29SCIAGO-AGO", "track": "kalshi_patient", "ts": "2026-11-29T04:24:18Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.93, "side": "no", "through": true, "ticker": "KXGROUNDSTOPCAUSE-26DEC01-HUMN", "track": "kalshi_patient", "ts": "2026-11-29T04:24:19Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.97, "side": "no", "through": true, "ticker": "KXNETFLIXRANKMOVIEGLOBAL-26NOV30-GUA", "track": "kalshi_patient", "ts": "2026-11-29T04:24:21Z", "type": "kpatient_fill"}
