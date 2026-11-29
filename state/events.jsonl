@@ -47145,3 +47145,7 @@
 {"pnl": 0.2541, "price": 0.93, "shares": 3.63, "side": "no", "ticker": "KXATPCHALLENGERMATCH-26NOV29SCIAGO-AGO", "track": "kalshi_patient", "ts": "2026-11-29T13:32:09Z", "type": "kpatient_result"}
 {"pnl": -9.3, "price": 0.93, "shares": 10.0, "side": "no", "ticker": "KXHIGHTOKC-26NOV28-B61.5", "track": "kalshi_patient", "ts": "2026-11-29T13:32:09Z", "type": "kpatient_result"}
 {"fee": 0.0015, "outcome": "No", "price": 0.97, "shares": 5, "title": "Will the price of Ethereum be above $1,700 on November 29?", "token": "11150113490256296640796900042828863151155052795308883898914433793048267663178", "track": "endgame_sell98", "ts": "2026-11-29T13:39:16Z", "type": "paper_buy"}
+{"minutes_left": 2.19, "price": 0.976, "queue": 4705.91, "shares": 10, "side": "no", "ticker": "KXBTC15M-26NOV290845-45", "track": "kc_maker", "ts": "2026-11-29T13:42:49Z", "type": "kmaker_order"}
+{"minutes_left": 2.19, "price": 0.976, "queue": 4705.91, "shares": 24, "side": "no", "ticker": "KXBTC15M-26NOV290845-45", "track": "kc_maker_pct", "ts": "2026-11-29T13:42:49Z", "type": "kmaker_order"}
+{"minutes_left": 2.19, "price": 0.984, "queue": 0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26NOV290845-45", "track": "kc_maker", "ts": "2026-11-29T13:42:50Z", "type": "kmaker_order"}
+{"minutes_left": 2.19, "price": 0.984, "queue": 0, "shares": 23, "side": "no", "ticker": "KXHYPE15M-26NOV290845-45", "track": "kc_maker_pct", "ts": "2026-11-29T13:42:51Z", "type": "kmaker_order"}
