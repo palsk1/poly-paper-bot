@@ -47851,3 +47851,4 @@
 {"filled": 18.0, "pnl": 0.036, "price": 0.998, "side": "no", "through": false, "ticker": "KXDOGE15M-26NOV291430-30", "track": "kc_maker_pct", "ts": "2026-11-29T19:32:28Z", "type": "kmaker_fill"}
 {"filled": 18.0, "pnl": 0.054, "price": 0.997, "side": "no", "through": true, "ticker": "KXHYPE15M-26NOV291430-30", "track": "kc_maker_pct", "ts": "2026-11-29T19:32:28Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "no", "through": true, "ticker": "KXHYPE15M-26NOV291430-30", "track": "kc_maker_safe_kprice", "ts": "2026-11-29T19:32:28Z", "type": "kmaker_fill"}
+{"player": "Benjamin Perez Mora", "price": 0.67, "set1": "6-4", "set2_games": 1, "shares": 37, "ticker": "KXATPCHALLENGERMATCH-26NOV29VILPER-PER", "track": "tennis_set", "ts": "2026-11-29T19:37:26Z", "type": "ktennis_buy"}
