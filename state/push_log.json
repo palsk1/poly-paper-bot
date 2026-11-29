@@ -82,17 +82,11 @@
   },
   "2026-11-29": {
    "failed": 0,
-   "muted": 24,
-   "sent": 2
+   "muted": 36,
+   "sent": 3
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "Paper top 10",
-   "track": null,
-   "ts": "2026-11-20T05:14:21Z"
-  },
   {
    "result": "sent",
    "title": "[momentum_week] sold Yes at 93c (+$0.35)",
@@ -1286,6 +1280,12 @@
    "title": "[kalshi_patient] FLIP: a nearly-sure bet lost ($-9.40)",
    "track": "kalshi_patient",
    "ts": "2026-11-29T04:40:00Z"
+  },
+  {
+   "result": "sent",
+   "title": "Paper top 10",
+   "track": null,
+   "ts": "2026-11-29T05:08:05Z"
   }
  ]
 }
