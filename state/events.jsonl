@@ -45438,3 +45438,11 @@
 {"player": "Dane Sweeny", "price": 0.76, "set1": "6-4", "set2_games": 0, "shares": 32, "ticker": "KXATPCHALLENGERMATCH-26NOV28SWESCH-SWE", "track": "tennis_set", "ts": "2026-11-29T01:27:10Z", "type": "ktennis_buy"}
 {"filled": 1.0, "price": 0.97, "side": "no", "through": false, "ticker": "KXNHLFIRSTGOAL-26NOV28EDMSEA-SEABCATTON27", "track": "kalshi_patient", "ts": "2026-11-29T01:27:13Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.91, "side": "no", "through": true, "ticker": "KXTRUTHSOCIALD-26NOV28-B17", "track": "kalshi_patient", "ts": "2026-11-29T01:27:13Z", "type": "kpatient_fill"}
+{"outcome": "No", "pnl": 0.0223, "price": 0.975, "reason": "take profit (now 99c), book", "title": "Will XRP dip to $0.90 on November 28?", "token": "72633849212839500649149962248366321646871051208924017896074458879872732760066", "track": "endgame_sell98", "ts": "2026-11-29T01:31:04Z", "type": "paper_close"}
+{"filled": 10.0, "pnl": 0.06, "price": 0.994, "side": "no", "through": true, "ticker": "KXHYPE15M-26NOV282030-30", "track": "kc_maker", "ts": "2026-11-29T01:33:10Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.15, "price": 0.985, "side": "no", "through": true, "ticker": "KXXRP15M-26NOV282030-30", "track": "kc_maker", "ts": "2026-11-29T01:33:10Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "no", "through": true, "ticker": "KXNEAR15M-26NOV282030-30", "track": "kc_maker_safe_usd_new", "ts": "2026-11-29T01:33:10Z", "type": "kmaker_fill"}
+{"filled": 28.0, "pnl": 0.168, "price": 0.994, "side": "no", "through": true, "ticker": "KXHYPE15M-26NOV282030-30", "track": "kc_maker_pct", "ts": "2026-11-29T01:33:10Z", "type": "kmaker_fill"}
+{"filled": 28.0, "pnl": 0.42, "price": 0.985, "side": "no", "through": true, "ticker": "KXXRP15M-26NOV282030-30", "track": "kc_maker_pct", "ts": "2026-11-29T01:33:10Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.06, "price": 0.994, "side": "no", "through": true, "ticker": "KXHYPE15M-26NOV282030-30", "track": "kc_maker_safe_kprice", "ts": "2026-11-29T01:33:10Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.15, "price": 0.985, "side": "no", "through": true, "ticker": "KXXRP15M-26NOV282030-30", "track": "kc_maker_safe_kprice", "ts": "2026-11-29T01:33:10Z", "type": "kmaker_fill"}
