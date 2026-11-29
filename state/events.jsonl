@@ -47165,3 +47165,5 @@
 {"filled": 10.0, "price": 0.93, "side": "no", "through": true, "ticker": "KXMILLERLITEPOS-26DEC03-T89.5", "track": "kalshi_patient", "ts": "2026-11-29T13:59:49Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.97, "side": "no", "through": false, "ticker": "KXNFLFIRSTTD-26NOV29BALHOU-BALMANDREWS89", "track": "kalshi_patient", "ts": "2026-11-29T13:59:50Z", "type": "kpatient_fill"}
 {"filled": 0.9, "price": 0.91, "side": "no", "through": false, "ticker": "KXNHLGOAL-26NOV29MINCHI-MINNFOLIGNO71-1", "track": "kalshi_patient", "ts": "2026-11-29T13:59:54Z", "type": "kpatient_fill"}
+{"fee": 0.0019, "outcome": "Yes", "price": 0.96, "shares": 5, "title": "Will the price of Solana be above $70 on November 29?", "token": "11825163237113259277322730058607704717371384592466984432498051081469111286207", "track": "endgame_sell98", "ts": "2026-11-29T14:03:57Z", "type": "paper_buy"}
+{"pnl": 0.5, "price": 0.95, "shares": 10.0, "side": "no", "ticker": "KXLOWTDEN-26NOV28-B30.5", "track": "kalshi_patient", "ts": "2026-11-29T14:04:06Z", "type": "kpatient_result"}
