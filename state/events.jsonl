@@ -46456,3 +46456,8 @@
 {"minutes_left": 1.53, "price": 0.977, "queue": 0, "shares": 31, "side": "no", "ticker": "KXDOGE15M-26NOV290415-15", "track": "kc_maker_pct", "ts": "2026-11-29T09:13:30Z", "type": "kmaker_order"}
 {"minutes_left": 1.53, "price": 0.996, "queue": 673.57, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26NOV290415-15", "track": "kc_maker", "ts": "2026-11-29T09:13:33Z", "type": "kmaker_order"}
 {"minutes_left": 1.53, "price": 0.996, "queue": 673.57, "shares": 30, "side": "yes", "ticker": "KXSOL15M-26NOV290415-15", "track": "kc_maker_pct", "ts": "2026-11-29T09:13:33Z", "type": "kmaker_order"}
+{"outcome": "Draw", "pnl": -1.3481, "price": 0.0, "reason": "resolved", "title": "Will FC Machida Zelvia vs. T\u014dky\u014d Verdy end in a draw?", "token": "85614477815211248158644539362120339116459224686223281369255317139623494867654", "track": "soccer_draw", "ts": "2026-11-29T09:15:53Z", "type": "paper_close"}
+{"filled": 10.0, "pnl": 0.23, "price": 0.977, "side": "no", "through": true, "ticker": "KXDOGE15M-26NOV290415-15", "track": "kc_maker", "ts": "2026-11-29T09:18:26Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXSOL15M-26NOV290415-15", "track": "kc_maker", "ts": "2026-11-29T09:18:26Z", "type": "kmaker_fill"}
+{"filled": 31.0, "pnl": 0.713, "price": 0.977, "side": "no", "through": true, "ticker": "KXDOGE15M-26NOV290415-15", "track": "kc_maker_pct", "ts": "2026-11-29T09:18:26Z", "type": "kmaker_fill"}
+{"filled": 30.0, "pnl": 0.12, "price": 0.996, "side": "yes", "through": true, "ticker": "KXSOL15M-26NOV290415-15", "track": "kc_maker_pct", "ts": "2026-11-29T09:18:26Z", "type": "kmaker_fill"}
