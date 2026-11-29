@@ -46736,3 +46736,5 @@
 {"pnl": 0.8, "price": 0.92, "shares": 10.0, "side": "no", "ticker": "KXATPCHALLENGERMATCH-26NOV29CHAKOU-CHA", "track": "kalshi_patient", "ts": "2026-11-29T11:03:11Z", "type": "kpatient_result"}
 {"cost": 4.5541, "title": "Will the price of Ethereum be above $1,800 on December 5?", "token": "73132797783358736275741463593999758165293726380965036538179211628005025750669", "track": "crypto_no", "ts": "2026-11-29T11:15:57Z", "type": "skip_no_cash"}
 {"fee": 0.0369, "outcome": "Draw", "price": 0.18, "shares": 5, "title": "Will FK Kudrivka vs. FK Kharkiv end in a draw?", "token": "49568535360653731525622671972770362116364364837121900073310859772489243727101", "track": "soccer_draw", "ts": "2026-11-29T11:16:13Z", "type": "paper_buy"}
+{"minutes_left": 5.49, "price": 0.954, "queue": 290.35, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26NOV290630-30", "track": "kc_maker", "ts": "2026-11-29T11:24:34Z", "type": "kmaker_order"}
+{"minutes_left": 5.49, "price": 0.954, "queue": 290.35, "shares": 33, "side": "yes", "ticker": "KXXRP15M-26NOV290630-30", "track": "kc_maker_pct", "ts": "2026-11-29T11:24:34Z", "type": "kmaker_order"}
