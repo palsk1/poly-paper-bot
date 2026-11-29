@@ -85,11 +85,28 @@ details summary { cursor: pointer; color: var(--ink2); font-size: 13px; margin: 
 .vd { display: inline-block; font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 10px; border: 1px solid var(--border); color: var(--ink2); white-space: nowrap; }
 .vd.good { color: var(--good); border-color: var(--good); } .vd.bad { color: var(--bad); border-color: var(--bad); }
 .vd.future, .tag.future { color: var(--ink2); border-color: var(--ink2); border-style: dotted; }
+.vd.future { white-space: normal; }
 .vd.maybe { color: var(--s2); border-color: var(--s2); } .vd.unlucky { color: var(--s2); border-color: var(--bad); border-style: dashed; } .vd.luck { color: var(--ink2); border-style: dashed; }
 .vrow { display: flex; align-items: center; gap: 8px; padding: 7px 0; border-bottom: 1px solid var(--grid); cursor: pointer; font-size: 13px; }
 .vrow:last-child { border-bottom: 0; }
 .vrow .n { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; }
 .vrow .m { color: var(--ink2); white-space: nowrap; text-align: right; }
+/* Jan, 29 Nov: "it's a bit all over the place". A jump bar that stays on top, and the side sections folded. */
+.jump { position: sticky; top: 0; z-index: 5; display: flex; gap: 6px; overflow-x: auto; margin: 8px -16px 0; padding: 8px 16px;
+  background: var(--page); border-bottom: 1px solid var(--border); scrollbar-width: none; }
+.jump::-webkit-scrollbar { display: none; }
+.jump a { flex: none; font-size: 13px; text-decoration: none; color: var(--ink); background: var(--surface); border: 1px solid var(--axis); border-radius: 999px; padding: 5px 11px; }
+h2, details.sec { scroll-margin-top: 52px; }
+details.sec { margin: 28px 0 6px; }
+details.sec > summary { font-size: 18px; font-weight: 700; color: var(--ink); margin: 0; list-style: none; display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+details.sec > summary::-webkit-details-marker { display: none; }
+details.sec > summary::after { content: "show ▾"; font-size: 13px; font-weight: 400; color: var(--muted); flex: none; }
+details.sec[open] > summary::after { content: "hide ▴"; }
+details.sec > summary small { display: block; font-size: 13px; font-weight: 400; color: var(--ink2); margin-top: 2px; }
+.realsum { display: flex; justify-content: space-between; gap: 10px; padding: 7px 0; border-bottom: 1px solid var(--border); font-size: 14px; text-decoration: none; color: var(--ink); }
+.realsum:last-child { border-bottom: 0; }
+.realsum .sub { display: block; }
+details.realfold > summary { font-size: 14px; color: var(--ink); margin: 0; }
 .counts { display: flex; gap: 6px; flex-wrap: wrap; margin: 6px 0; }
 .warn { border-left: 3px solid var(--s2); padding-left: 10px; }
 .plain { border-left: 3px solid var(--s1); padding: 2px 0 2px 10px; margin: 8px 0; font-size: 14px; }
@@ -112,8 +129,8 @@ details summary { cursor: pointer; color: var(--ink2); font-size: 13px; margin: 
   <h1>Paper bot</h1>
   <div class="sub" id="updated"></div>
   <div class="tiles" id="tiles"></div>
+  <nav class="jump" aria-label="Jump to"><a href="#real">Real money</a><a href="#top-h">Top 10</a><a href="#luck-h">Skill or luck</a><a href="#detail-h">One strategy</a><a href="#all-h">All strategies</a><a href="#ext-h">Other tests</a><a href="#costs-h">Hidden costs</a></nav>
   <div id="real"></div>
-  <p class="note" style="margin-top:8px"><a href="#all-h">Jump to all strategies ↓</a></p>
 
   <details class="card" id="primer"><summary><b>New here? How these bets work, in 30 seconds</b></summary>
   <p class="sub">Every market is a yes-or-no question, like <i>"Will it snow in Stockholm on Friday?"</i></p>
@@ -124,16 +141,13 @@ details summary { cursor: pointer; color: var(--ink2); font-size: 13px; margin: 
   <p class="sub"><b>The score:</b> "per $100" means: for every $100 it bet, how much it made or lost. <b>Worst case per $100</b> is the careful version: it assumes some of the wins were luck. If even the worst case is above $0, the strategy is probably real.</p>
   </details>
 
-  <h2>Top 10 today</h2>
+  <h2 id="top-h">Top 10 today</h2>
   <p class="note">The 10 strategies we trust most right now. We rank by how sure we are, not by who made the most, because a big win can be pure luck. To get on the list, a strategy needs at least 3 finished bets and must be ahead. Only these 10 send pushes to your phone. Tap one for details.</p>
   <div id="top"></div>
 
-  <h2>Tests outside the paper bot</h2>
-  <p class="note">These run on their own: the combo house on your AWS server, the fast Kalshi bot in its own nonstop job. Practice money only. The combo house cards say <b>FUTURE</b>: it needs thousands of dollars tied up, so it's parked for now. They get the same card, verdict and graph as every other strategy. Tap one for details.</p>
-  <div id="ext"></div>
-
-  <h2>Skill or luck?</h2>
+  <h2 id="luck-h">Skill or luck?</h2>
   <p class="note">A quick verdict for every strategy that has finished at least 3 bets.</p>
+  <details><summary>What the tags and "worst case per $100" mean</summary>
   <p class="note"><b class="pos">Looks real</b>: it keeps winning, even if we assume some bad luck. That's what we're looking for.<br>
   <b style="color:var(--s2)">Ahead, but could be luck</b>: it's making money, but its worst case per $100 is still below $0.<br>
   <b style="color:var(--s2)">Behind, but could be bad luck</b>: it's losing money, but not by enough to rule out bad luck yet.<br>
@@ -142,12 +156,14 @@ details summary { cursor: pointer; color: var(--ink2); font-size: 13px; margin: 
   <p class="note"><b>What "worst case per $100" means:</b> it is <i>not</i> "what if every open bet loses". It looks only at finished bets, adds one made-up bet that lost everything, and asks: how bad could this strategy really be and still give the results we saw? We set that bar high because we run over 100 strategies at once. <b>−$100 is the floor.</b> It usually means "too few bets to say", or bets that swing a lot (cheap long shots), not "this is a disaster". "Best case" is the other end: if even that is below $0, the losses aren't just bad luck.</p>
   <p class="note"><b>Do the tags change?</b> Yes, they are worked out again every 5 minutes. They just move slowly, on purpose. A strategy that makes 20 cents per $100 needs thousands of bets before luck is ruled out, while one that makes $5 per $100 needs a few hundred. So each strategy now says how many more finished bets it needs (and roughly how many days) before its tag would change, if it keeps going the way it has so far.</p>
   <p class="note">We also run random buyers that pick bets by coin flip. A strategy that can't beat them is just luck.</p>
+  </details>
   <div class="counts" id="luckcounts"></div>
   <div class="card" id="luck"></div>
   <div class="controls"><button id="luckmore">Show all</button></div>
 
-  <h2>Main tracks</h2>
+  <details class="sec" id="main-h"><summary><span>Main tracks<small>The hand-built strategies in one short table.</small></span></summary>
   <div class="card scroll" id="main"></div>
+  </details>
 
   <h2 id="detail-h">Look at one strategy</h2>
   <div class="controls">
@@ -155,18 +171,24 @@ details summary { cursor: pointer; color: var(--ink2); font-size: 13px; margin: 
   </div>
   <div id="detail"></div>
 
-  <h2>Hidden costs</h2>
-  <p class="note"><b>Copying late:</b> when we copy a wallet, we always buy after it did. By then the price has often gone up, so we pay a bit more than they did. That extra comes straight out of our profit. <span class="neg">Red</span> means it cost us money.</p>
-  <p class="note"><b>Bigger bets:</b> our practice bets are tiny (5 shares). A real $25 or $100 bet has to buy from more sellers at worse prices, so it earns less. This table shows what each bet size would have made for every $100 bet.</p>
-  <div class="card scroll" id="late"></div>
-  <div class="card scroll" id="rs"></div>
-
   <h2 id="all-h">All strategies</h2>
   <p class="note">Everything at a glance. "P&amp;L" (profit or loss) includes open bets at today's price. Tap a column name to sort, tap a row for details.</p>
   <p class="note" id="hiddennote"></p>
   <div class="controls" id="allfilter"></div>
   <div class="tiles" id="allsum" style="margin:4px 0 8px"></div>
   <div class="card scroll" id="all"></div>
+
+  <details class="sec" id="ext-h"><summary><span>Other tests<small>The parked combo house and the 4 fast Kalshi tests. Practice money.</small></span></summary>
+  <p class="note">These run on their own: the combo house on your AWS server, the fast Kalshi bot in its own nonstop job. Practice money only. The combo house cards say <b>FUTURE</b>: it needs thousands of dollars tied up, so it's parked for now. They get the same card, verdict and graph as every other strategy. Tap one for details.</p>
+  <div id="ext"></div>
+  </details>
+
+  <details class="sec" id="costs-h"><summary><span>Hidden costs<small>What copying late and bigger bets would cost.</small></span></summary>
+  <p class="note"><b>Copying late:</b> when we copy a wallet, we always buy after it did. By then the price has often gone up, so we pay a bit more than they did. That extra comes straight out of our profit. <span class="neg">Red</span> means it cost us money.</p>
+  <p class="note"><b>Bigger bets:</b> our practice bets are tiny (5 shares). A real $25 or $100 bet has to buy from more sellers at worse prices, so it earns less. This table shows what each bet size would have made for every $100 bet.</p>
+  <div class="card scroll" id="late"></div>
+  <div class="card scroll" id="rs"></div>
+  </details>
 
   <p class="note" style="margin-top:28px">Practice money only, no real trades. Updated after every bot run. All the numbers: <a id="summary-link" href="#">summary.md</a>. With this few bets, most results are still luck.</p>
 </main>
@@ -371,6 +393,9 @@ function miniCard(t, rank) {
   document.querySelectorAll(".top").forEach(e => e.onclick = () => openDetail(e.dataset.n));
 })();
 
+// Jan, 29 Nov: the jump bar opens a folded section when it takes you there.
+document.querySelectorAll("nav.jump a").forEach(a => a.addEventListener("click", () => { const d = document.querySelector(a.getAttribute("href")); if (d && d.tagName === "DETAILS") d.open = true; }));
+
 // Jan, 22 Nov: "clean up the dashboard". Say what's left off the page, so nothing looks like it vanished.
 $("hiddennote").innerHTML = (D.n_stopped || D.n_hidden) ? `Not shown here: ${D.n_stopped || 0} stopped strategies and ${D.n_hidden || 0} clear losers ` +
   `(enough finished bets, and losing even at the lucky end). The losers still run in the background, so the lab test stays clean until 1 Jan. ` +
@@ -420,16 +445,25 @@ $("hiddennote").innerHTML = (D.n_stopped || D.n_hidden) ? `Not shown here: ${D.n
     };
     const open = b.open_list.length ? `<details><summary>Open bets (${b.open_n}), soonest first</summary>` + b.open_list.map(openLine).join("") +
       (b.open_n > b.open_list.length ? `<p class="note">Showing ${b.open_list.length} of ${b.open_n}.</p>` : "") + `</details>` : "";
-    return `<div class="card realcard"><div class="realhead">REAL-MONEY BOT · on your server</div>
-      <div class="name" style="font-size:16px;margin-top:2px">${esc(b.label)}</div>
-      <div class="oneliner">${esc(b.say)}</div>
-      <div style="margin-top:6px">${mode}</div>${late}
-      <div class="kv">${rows.map(([k, v]) => `<div>${esc(k)}</div><div>${v}</div>`).join("")}</div>
+    const body = `<div class="oneliner">${esc(b.say)}</div>
+      <div style="margin-top:6px">${mode}</div>${late}`;
+    const rest = `
+<div class="kv">${rows.map(([k, v]) => `<div>${esc(k)}</div><div>${v}</div>`).join("")}</div>
       ${b.finished && b.curve && b.curve.length > 1 ? `<div class="realchart" data-bot="${esc(b.bot)}" style="margin-top:8px"></div>` : ""}
       ${recent}${open}
-      <p class="sub">Counted since ${esc(stockholm(String(b.since || "").slice(0, 16)))}. Last news from the server ${esc(ago(b.last_seen))}. ${b.twin ? `Paper twin: <a href="#detail-h" data-twin="${esc(b.twin)}">${esc(b.twin)}</a>.` : "Paper twin: the speed check box (listen only)."} With this few bets, the result is mostly luck.</p></div>`;
+      <p class="sub">Counted since ${esc(stockholm(String(b.since || "").slice(0, 16)))}. Last news from the server ${esc(ago(b.last_seen))}. ${b.twin ? `Paper twin: <a href="#detail-h" data-twin="${esc(b.twin)}">${esc(b.twin)}</a>.` : "Paper twin: the speed check box (listen only)."} With this few bets, the result is mostly luck.</p>`;
+    // Jan, 29 Nov: a bot that isn't betting folds to one line, so the one that is betting comes first and stays short.
+    const head = `<div class="realhead">REAL-MONEY BOT · on your server</div>`;
+    return off(b) ? `<div class="card realcard" id="real-${esc(b.bot)}">${head}<details class="realfold"><summary><b>${esc(b.label)}</b> · ${b.stopped ? "stopped" : "paused"} · ${M(b.pnl)} <span class="sub">(tap for everything)</span></summary>${body}${rest}</details></div>`
+      : `<div class="card realcard" id="real-${esc(b.bot)}">${head}<div class="name" style="font-size:16px;margin-top:2px">${esc(b.label)}</div>${body}${rest}</div>`;
   };
-  $("real").innerHTML = `<h2>Real money</h2><p class="note">Your two small bots with real money, on your AWS server. Updated about once an hour.</p>` + L.map(card).join("");
+  const off = b => !!(b.stopped || b.paused);
+  const state = b => b.stopped ? "stopped" : b.paused ? "paused" : b.live ? "betting now" : "practice run";
+  const total = L.reduce((a, b) => a + (b.live ? b.pnl || 0 : 0), 0);
+  const sum = `<div class="card realcard">` + L.map(b => `<a class="realsum" href="#real-${esc(b.bot)}"><span>${esc(b.label)}<span class="sub">${state(b)} · ${b.finished} finished bets</span></span><span>${M(b.pnl)}</span></a>`).join("") +
+    (L.length > 1 ? `<div class="realsum"><b>All real bets together</b><b>${M(total)}</b></div>` : "") + `</div>`;
+  L.sort((a, b) => off(a) - off(b));
+  $("real").innerHTML = `<h2>Real money</h2><p class="note">Your small bots with real money, on your AWS server. Updated about once an hour.</p>` + sum + L.map(card).join("");
   document.querySelectorAll("#real a[data-twin]").forEach(a => a.onclick = ev => { ev.preventDefault(); openDetail(a.dataset.twin); });
   // Jan, 22 Nov: "a graph over time for the live bots like I have with the paper strategies"
   const draw = () => document.querySelectorAll("#real .realchart").forEach(el => {
@@ -438,6 +472,8 @@ $("hiddennote").innerHTML = (D.n_stopped || D.n_hidden) ? `Not shown here: ${D.n
       legendHtml: `<span><b style="color:var(--s1)">━</b> real money: P&L after each finished bet</span><span><b style="color:var(--s2)">╍</b> paper twin, same time</span>`});
   });
   draw(); addEventListener("resize", draw);
+  document.querySelectorAll("#real details.realfold").forEach(d => d.addEventListener("toggle", draw));
+  document.querySelectorAll("#real a.realsum").forEach(a => a.addEventListener("click", () => { const d = document.querySelector(a.getAttribute("href") + " details.realfold"); if (d) d.open = true; }));
 })();
 
 // ---------- skill or luck: one plain verdict per strategy
