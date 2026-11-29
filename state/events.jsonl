@@ -48268,3 +48268,7 @@
 {"outcome": "Draw", "pnl": -1.3993, "price": 0.0, "reason": "resolved", "title": "Will Real Sociedad de F\u00fatbol vs. Sevilla FC end in a draw?", "token": "34324528756612244876509712860372276651051265110935381835845397336560656123675", "track": "soccer_draw", "ts": "2026-11-29T22:23:03Z", "type": "paper_close"}
 {"minutes_left": 5.11, "price": 0.966, "queue": 292.0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26NOV291730-30", "track": "kc_maker", "ts": "2026-11-29T22:24:58Z", "type": "kmaker_order"}
 {"minutes_left": 5.11, "price": 0.966, "queue": 292.0, "shares": 19, "side": "yes", "ticker": "KXXRP15M-26NOV291730-30", "track": "kc_maker_pct", "ts": "2026-11-29T22:24:58Z", "type": "kmaker_order"}
+{"minutes_left": 2.75, "price": 0.972, "queue": 1065.5, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26NOV291730-30", "track": "kc_maker", "ts": "2026-11-29T22:27:16Z", "type": "kmaker_order"}
+{"minutes_left": 2.75, "price": 0.972, "queue": 1065.5, "shares": 19, "side": "yes", "ticker": "KXBTC15M-26NOV291730-30", "track": "kc_maker_pct", "ts": "2026-11-29T22:27:17Z", "type": "kmaker_order"}
+{"minutes_left": 2.75, "price": 0.965, "queue": 424.13, "shares": 10, "side": "yes", "ticker": "KXETH15M-26NOV291730-30", "track": "kc_maker", "ts": "2026-11-29T22:27:17Z", "type": "kmaker_order"}
+{"minutes_left": 2.75, "price": 0.965, "queue": 424.13, "shares": 19, "side": "yes", "ticker": "KXETH15M-26NOV291730-30", "track": "kc_maker_pct", "ts": "2026-11-29T22:27:18Z", "type": "kmaker_order"}
