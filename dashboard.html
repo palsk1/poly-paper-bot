@@ -433,7 +433,7 @@ $("hiddennote").innerHTML = (D.n_stopped || D.n_hidden) ? `Not shown here: ${D.n
       ["Paper twin, same time", b.twin_n ? `${M(b.twin_pnl)} on ${b.twin_n} bets, ${per1(b.twin_per1)}` : "no finished bets yet"],
     ].filter(Boolean);
     const recent = b.recent.length ? `<details><summary>Last ${b.recent.length} finished bets</summary>` + b.recent.map(r =>
-      `<div class="bet"><div class="t">${esc(r.t)}</div><div class="m">${esc(stockholm(r.at))} · bet ${money(r.cost, false)} · ${M(r.pnl)}</div></div>`).join("") + `</details>` : "";
+      `<div class="bet"><div class="t">${esc(r.t)}</div><div class="m">${esc(stockholm(r.at))} · bet ${money(r.cost, false)}${r.n && r.p ? ` (${+r.n.toFixed(2)} shares at ${cents(r.p)})` : ""} · ${M(r.pnl)}</div></div>`).join("") + `</details>` : "";
     // Jan, 23 Nov: when does each open bet end, and how much is on it. A soccer game is over about 2 hours after
     // kickoff; the bot books the result at its next look after Polymarket settles it.
     const plus2h = iso => new Date(new Date(iso + ":00Z").getTime() + 2 * 3600e3).toISOString().slice(0, 16);
