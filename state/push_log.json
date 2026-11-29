@@ -82,17 +82,11 @@
   },
   "2026-11-29": {
    "failed": 0,
-   "muted": 127,
-   "sent": 26
+   "muted": 132,
+   "sent": 27
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[panic_fade] sold No at 84c (+$0.19)",
-   "track": "panic_fade",
-   "ts": "2026-11-20T19:50:44Z"
-  },
   {
    "result": "sent",
    "title": "[panic_fade_4c] sold No at 84c (+$0.19)",
@@ -1286,6 +1280,12 @@
    "title": "[panic_fade_4c] sold Yes at 98c (+$0.55)",
    "track": "panic_fade_4c",
    "ts": "2026-11-29T20:14:05Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] sold No at 91c (+$0.30)",
+   "track": "panic_fade_4c",
+   "ts": "2026-11-29T22:45:50Z"
   }
  ]
 }
