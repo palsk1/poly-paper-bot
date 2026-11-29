@@ -457,11 +457,17 @@ def live_files(bot):
     raw = read(f"{bot}-state.json")
     state = json.loads(raw) if raw else None
     rows = []
-    for back in range(3):   # this month's log and the two before (a new month starts a new file)
-        t = time.gmtime(time.time() - back * 28 * 86400)
-        raw = read(f"{bot}-{t.tm_year}{t.tm_mon:02d}.jsonl")
+    # this month's log and the two before (a new month starts a new file). Count months, not days: stepping back
+    # 28 days landed in the same month on the 29th-31st, so that month's log was read twice and every real bet counted
+    # double (Jan, 29 Nov: "finished bets was around 1000 before 12 am", then 1962).
+    t = time.gmtime()
+    for back in range(2, -1, -1):
+        y, m = t.tm_year, t.tm_mon - back
+        if m < 1:
+            y, m = y - 1, m + 12
+        raw = read(f"{bot}-{y}{m:02d}.jsonl")
         if raw:
-            rows = [json.loads(x) for x in raw.decode().splitlines() if x.strip()] + rows
+            rows += [json.loads(x) for x in raw.decode().splitlines() if x.strip()]
     rows.sort(key=lambda r: r.get("t") or "")
     return state, rows
 
