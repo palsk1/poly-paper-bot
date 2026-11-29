@@ -45692,3 +45692,5 @@
 {"filled": 3.63, "price": 0.93, "side": "no", "through": true, "ticker": "KXATPCHALLENGERMATCH-26NOV29SCIAGO-AGO", "track": "kalshi_patient", "ts": "2026-11-29T04:24:18Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.93, "side": "no", "through": true, "ticker": "KXGROUNDSTOPCAUSE-26DEC01-HUMN", "track": "kalshi_patient", "ts": "2026-11-29T04:24:19Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.97, "side": "no", "through": true, "ticker": "KXNETFLIXRANKMOVIEGLOBAL-26NOV30-GUA", "track": "kalshi_patient", "ts": "2026-11-29T04:24:21Z", "type": "kpatient_fill"}
+{"cost": 3.9086, "title": "Will the price of Bitcoin be above $62,000 on December 5?", "token": "11553523278982037160907246412491273281677639073729329555103408123888282367342", "track": "crypto_no", "ts": "2026-11-29T04:34:37Z", "type": "skip_no_cash"}
+{"pnl": 7.81, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26NOV28MATIMA-IMA", "track": "tennis_set", "ts": "2026-11-29T04:35:27Z", "type": "econ_settle"}
