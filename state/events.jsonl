@@ -47658,3 +47658,9 @@
 {"minutes_left": 4.48, "price": 0.964, "queue": 322.22, "shares": 10, "side": "yes", "ticker": "KXETH15M-26NOV291300-00", "track": "kc_maker_safe", "ts": "2026-11-29T17:55:32Z", "type": "kmaker_order"}
 {"minutes_left": 4.48, "price": 0.964, "queue": 322.22, "shares": 25, "side": "yes", "ticker": "KXETH15M-26NOV291300-00", "track": "kc_maker_pct", "ts": "2026-11-29T17:55:32Z", "type": "kmaker_order"}
 {"kind": "other", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXSOLD-26NOV2917-T73.9999", "track": "kalshi_patient", "ts": "2026-11-29T17:56:02Z", "type": "kpatient_order"}
+{"outcome": "Yes", "pnl": 1.7917, "price": 1.0, "reason": "resolved", "title": "Will Halmstads BK win on 2026-11-29?", "token": "80042941298131463446260327566516441532564596927303776862683213314331384004065", "track": "w_rabbitfoot1", "ts": "2026-11-29T17:57:44Z", "type": "paper_close"}
+{"outcome": "Yes", "pnl": 1.7917, "price": 1.0, "reason": "resolved", "title": "Will Halmstads BK win on 2026-11-29?", "token": "80042941298131463446260327566516441532564596927303776862683213314331384004065", "track": "wb_rabbitfoot1", "ts": "2026-11-29T17:57:44Z", "type": "paper_close"}
+{"filled": 10.0, "price": 0.91, "side": "no", "through": true, "ticker": "KXHUANGNW-26NOV30-T140", "track": "kalshi_patient", "ts": "2026-11-29T18:00:19Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.97, "side": "no", "through": true, "ticker": "KXLIGAMX1HSPREAD-26NOV29CDGPAC-PAC2", "track": "kalshi_patient", "ts": "2026-11-29T18:00:19Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.97, "side": "no", "through": true, "ticker": "KXRAINNOLAM-26NOV-2", "track": "kalshi_patient", "ts": "2026-11-29T18:00:20Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.96, "side": "yes", "through": true, "ticker": "KXTOKENUSE-26NOV30-T248", "track": "kalshi_patient", "ts": "2026-11-29T18:00:23Z", "type": "kpatient_fill"}
