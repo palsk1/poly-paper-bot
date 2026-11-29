@@ -45682,3 +45682,9 @@
 {"pnl": 0.68, "price": 0.93, "shares": 10.0, "side": "no", "ticker": "KXNCAAFSPREAD-26NOV28KUOKST-KU15", "track": "kalshi_patient", "ts": "2026-11-29T04:03:11Z", "type": "kpatient_result"}
 {"fee": 0.0112, "outcome": "Yes", "price": 0.66, "shares": 5, "title": "Will the price of Bitcoin be above $58,000 on December 3?", "token": "29358300171194103535923327122412127237379904665056480863849176979302963442435", "track": "w_tokor", "ts": "2026-11-29T04:05:36Z", "type": "paper_buy"}
 {"fee": 0.0112, "outcome": "Yes", "price": 0.66, "shares": 5, "title": "Will the price of Bitcoin be above $58,000 on December 3?", "token": "29358300171194103535923327122412127237379904665056480863849176979302963442435", "track": "wb_tokor", "ts": "2026-11-29T04:05:37Z", "type": "paper_buy"}
+{"kind": "sports", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXNFL1HSPREAD-26NOV29NOCIN-CIN21", "track": "kalshi_patient", "ts": "2026-11-29T04:13:04Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.93, "shares": 10, "side": "yes", "ticker": "KXUST10AM-26NOV30-T4.68", "track": "kalshi_patient", "ts": "2026-11-29T04:13:04Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.93, "shares": 10, "side": "yes", "ticker": "KXRAINBOSM-26NOV-7", "track": "kalshi_patient", "ts": "2026-11-29T04:13:04Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.95, "shares": 10, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26NOV29CIZKAL-CIZ", "track": "kalshi_patient", "ts": "2026-11-29T04:13:04Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXEPLSCORE-26NOV29BRINEW-BRI3NEW2", "track": "kalshi_patient", "ts": "2026-11-29T04:13:04Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.95, "shares": 10, "side": "yes", "ticker": "KXNFL1HTOTAL-26NOV29NOCIN-11", "track": "kalshi_patient", "ts": "2026-11-29T04:13:04Z", "type": "kpatient_order"}
