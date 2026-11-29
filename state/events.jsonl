@@ -45875,3 +45875,4 @@
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": true, "ticker": "KXBNB15M-26NOV290015-15", "track": "kc_maker_safe_kprice", "ts": "2026-11-29T05:16:30Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXBTC15M-26NOV290015-15", "track": "kc_maker_safe_kprice", "ts": "2026-11-29T05:16:30Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "yes", "through": true, "ticker": "KXETH15M-26NOV290015-15", "track": "kc_maker_safe_kprice", "ts": "2026-11-29T05:16:30Z", "type": "kmaker_fill"}
+{"fee": 0.0022, "outcome": "No", "price": 0.954, "shares": 5, "title": "Will Bitcoin dip to $56,000 on November 29?", "token": "18440360984361564376478417296452823802370766098848735872702171123412423397847", "track": "endgame_sell98", "ts": "2026-11-29T05:22:12Z", "type": "paper_buy"}
