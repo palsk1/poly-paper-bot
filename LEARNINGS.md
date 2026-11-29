@@ -87,7 +87,7 @@ Jan, 23 Nov: "I wish I heard these numbers sooner". Every lead, candidate and re
 | `tennis_set` (Kalshi, paper) | about $10 | about $180 out at once | about $25 a bet (gone at 2c more a share) | about -$75 (3 lost bets) | ~17 bets a day x $25 x $2.45 per $100 (`backtest/tennis.md`) |
 | `trump_week_k` (Kalshi, paper) | about $2 (about $63 a month) | about $100-300 | about $25 a bet (a third of signals find no seller) | about -$25 a week | `backtest/speeches_kalshi.md` |
 | Album ladders, Yes at 10-90c on Saturday night (Kalshi, lead only, no track) | about $2 (about $13 a week, Saturdays only) | about $125 | about $25-50 a bet (median $35 sold at our price in 2 hours) | about -$50 | 49 history bets, `backtest/music.md` |
-| Combo house (Polymarket, paper, on hold) | about $20 at $1 a parlay, about $100 at $5 | about $300 at $1 (takes 3 sales in 4), $1,000 for every sale; $5,000 at $5 | unknown, should scale to about $5-10 a parlay (we can fill part of a ticket) | about -$40 at $1, -$200 at $5; worst drop -$100 at $1 | +$1.61 per $100 on 8,527 paper parlays, 1,377 sales a day (`backtest/combo_money.md`) |
+| Combo house (Polymarket, running on paper since 25 Nov, no real money yet) | about $20 at $1 a parlay, about $100 at $5 | about $300 at $1 (takes 3 sales in 4), $1,000 for every sale; $5,000 at $5 | unknown, should scale to about $5-10 a parlay (we can fill part of a ticket) | about -$40 at $1, -$200 at $5; worst drop -$100 at $1 | +$1.61 per $100 on 8,527 paper parlays, 1,377 sales a day (`backtest/combo_money.md`) |
 | Real Kalshi rule on the new **currency and metals 15-minute windows** (paper track `kc_maker_fxmetal` since 28 Nov; `backtest/k15x.md`) | about $20 at $50 bids, $30 at $100 bids ($5 at $10) | about $300-500 at $50 bids | about $50-100 a bid (3 of 4 bids fill whole at $100) | about -$64 at $50 bids | 5,402 history bets in 57 days, +$0.60 per $100, "Looks real" (27 Nov) |
 
 More bots or accounts don't raise a ceiling: they stand in the same line for the same sellers (and Kalshi allows one account per person). Only new kinds of markets do (research thread "Grow the Kalshi crypto bot to hourly and daily rounds", 23 Nov).
@@ -270,13 +270,13 @@ Numbers at $25 a bet, from 22 Nov. "Lucky end" = the best it could really be, gi
 - In the 21 Dec holdout or still being scored, not touched: `crypto_no` (20 bets, -$20.25), `boring_no`, `soccer_draw`, `panic_fade_10c`, `postcount_no` (29 bets, too early), the `kc_maker*` tracks and the real-money bots in `live/`.
 - Never bet in 2 weeks (clutter, not losers): `w_flawfence`, `w_railcool`, `wb_railcool`, `w_youngalphagoat`, `sab_big`.
 
-**Combo house: parked as a future idea (22 Nov).** On paper it is ahead (6,612 finished parlays, about +$3 per $100),
+**Combo house: running on paper again since 25 Nov (own AWS box, since 28 Nov the $24 box "combo-check-24plan"); real money not in it yet. It was parked 22-25 Nov.** On paper it is ahead (6,612 finished parlays, about +$3 per $100),
 but it needs money tied up in every parlay until the games end. On full days (17-22 Nov, about 1,400 sales a day) up
 to about 950 parlays waited at once: about $4,800 at $5 a parlay, or about $950 at $1 (the "1,984 waiting" on the card
 also counts finished parlays whose results the scorer hadn't looked up yet). Replaying those days at $1 a parlay:
 a $300 pot takes about 3 sales in 4, $500 about 9 in 10, $1,000 all of them. Jan can't fund that now.
 
-**On hold (Jan, 22 Nov 16:32 Stockholm): "hold off on combo house altogether, just document it, bring it back if other
+**Was on hold 22-25 Nov, real money still on hold (Jan, 22 Nov 16:32 Stockholm): "hold off on combo house altogether, just document it, bring it back if other
 strategies make us enough money to expand."** The listener (`quoter` service) is switched off; no paper logging until
 then. Where it stood: 6,612 finished parlays at about +$3 per $100 ("Ahead, but could be luck"; the locked 1,000-bet test
 in PROTOCOL 5c passed on 18 Nov), the pre-kick-off side scorecard behind, the $100 pot at $5 a parlay down $76.
@@ -294,7 +294,7 @@ To bring it back:
   how many of our sales a last-look pro would have refused and what they cost. Still listen only, no money.
 - **Where:** either an AWS box (`quoter/README.md`, `setup.sh`), or GitHub Actions like `kfastlive.yml` (nonstop
   6-hour shifts, free on a public repo) with the empty wallet's login put in repo secrets by Jan. Jan's call.
-- **Real quoting** needs a funded wallet and a quote bot that answers in under 0.4 s, on Jan's server only. Its 3 dashboard cards now say **FUTURE: too much money for now**, and the server moved to
+- **Real quoting** needs a funded wallet and a quote bot that answers in under 0.4 s, on Jan's server only. Its 3 dashboard cards say **PAPER ONLY** (until 29 Nov: "FUTURE"), and the server moved to
 the two small real-money bots the same day.
 
 ## Tried and dropped (one line each)

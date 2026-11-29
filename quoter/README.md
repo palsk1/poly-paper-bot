@@ -25,6 +25,10 @@ key. It only has an API login, which can't move money by itself.
 
 ## Back on, on its own box (25 Nov 2026)
 
+**Now (since 28 Nov): the $24 box "combo-check-24plan" in Stockholm.** The first $12 box "combo-check" ran out of CPU
+allowance on 27 Nov and was deleted. Check it is alive: `state/quoter.json` `last_seen`, or the newest file in the
+release `quoter-data`.
+
 Jan put the combo house on hold on 22 Nov and the old box now runs the real bots. On 25 Nov Jan asked what more
 testing would help (`backtest/combo_money.md`): more days, and a "last look" check. So the listener goes back on, on a
 **new $12 box of its own** (paid from AWS credit), so the real bots aren't slowed down. Same setup as below

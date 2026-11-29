@@ -178,8 +178,8 @@ details.realfold > summary { font-size: 14px; color: var(--ink); margin: 0; }
   <div class="tiles" id="allsum" style="margin:4px 0 8px"></div>
   <div class="card scroll" id="all"></div>
 
-  <details class="sec" id="ext-h"><summary><span>Other tests<small>The parked combo house and the 4 fast Kalshi tests. Practice money.</small></span></summary>
-  <p class="note">These run on their own: the combo house on your AWS server, the fast Kalshi bot in its own nonstop job. Practice money only. The combo house cards say <b>FUTURE</b>: it needs thousands of dollars tied up, so it's parked for now. They get the same card, verdict and graph as every other strategy. Tap one for details.</p>
+  <details class="sec" id="ext-h"><summary><span>Other tests<small>The combo house (listening on your AWS server) and the 4 fast Kalshi tests. Practice money.</small></span></summary>
+  <p class="note">These run on their own: the combo house on your AWS server, the fast Kalshi bot in its own nonstop job. Practice money only. The combo house is <b>running on paper</b> again since 25 Nov, on its own AWS server (since 28 Nov the bigger one, "combo-check-24plan"). Its cards say <b>PAPER ONLY</b>: no real money in it yet. They get the same card, verdict and graph as every other strategy. Tap one for details.</p>
   <div id="ext"></div>
   </details>
 
@@ -374,7 +374,7 @@ const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","
 const stopDay = t => t.stopped && t.stopped.on ? ` ${+t.stopped.on.slice(8, 10)} ${MON[+t.stopped.on.slice(5, 7) - 1]}` : "";
 const stopTag = t => t.stopped ? `<span class="tag stop">STOPPED${stopDay(t)}</span>` : "";
 const stopCls = t => t.stopped ? " isstop" : "";
-const tags = t => (t.lab ? '<span class="tag">lab</span>' : "") + stopTag(t) + (t.ext ? '<span class="tag">own test</span>' : "") + (t.future ? '<span class="tag future">FUTURE</span>' : "");
+const tags = t => (t.lab ? '<span class="tag">lab</span>' : "") + stopTag(t) + (t.ext ? '<span class="tag">own test</span>' : "") + (t.future ? '<span class="tag future">PAPER ONLY</span>' : "");
 function miniCard(t, rank) {
   return `<div class="card top${stopCls(t)}" data-n="${esc(t.name)}"><div class="row">
       ${rank ? `<div class="rank">${rank}</div>` : ""}
@@ -518,7 +518,7 @@ const VMEAN = {
   "Ahead, but could be luck": "It's making money, but not enough bets yet to know if that's skill or luck. Wait.",
   "Behind, but could be bad luck": "It's losing a bit, but that could still be bad luck. Wait.",
   "Losing": "Bad: it's losing, and that's not just bad luck.",
-  "Future idea: too much money for now": "Parked: it may work, but it needs far more money than we want to put in now."};
+  "Future idea: too much money for now": "Running on paper only: it may work, but real money is not in it yet."};
 function scoreLine(t) {
   const tr = t.trust, v = t.pv[1], mean = VMEAN[v] || (t.pv[0] === "early" ? "Too few finished bets to say anything yet. Ignore the numbers for now." : t.pv[0] === "luck" ? "This one is luck on purpose, to compare against." : "");
   if (!tr.finished) return `No bet has finished yet${endTxt(t)}. ${mean}`;
