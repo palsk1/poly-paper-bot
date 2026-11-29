@@ -82,23 +82,11 @@
   },
   "2026-11-29": {
    "failed": 0,
-   "muted": 22,
-   "sent": 0
+   "muted": 24,
+   "sent": 2
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[fav_short_90_95] bought 3 (practice money)",
-   "track": "fav_short_90_95",
-   "ts": "2026-11-20T05:11:36Z"
-  },
-  {
-   "result": "sent",
-   "title": "[momentum_week] bought 2 (practice money)",
-   "track": "momentum_week",
-   "ts": "2026-11-20T05:11:39Z"
-  },
   {
    "result": "sent",
    "title": "Paper top 10",
@@ -1286,6 +1274,18 @@
    "title": "[kc_maker_pct] FLIP: a late favorite lost ($-29.88)",
    "track": "kc_maker_pct",
    "ts": "2026-11-28T23:49:11Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] sold No at 86c (+$0.15)",
+   "track": "panic_fade_4c",
+   "ts": "2026-11-29T04:38:07Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kalshi_patient] FLIP: a nearly-sure bet lost ($-9.40)",
+   "track": "kalshi_patient",
+   "ts": "2026-11-29T04:40:00Z"
   }
  ]
 }
