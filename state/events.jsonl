@@ -49204,3 +49204,6 @@
 {"minutes_left": 2.99, "price": 0.991, "queue": 3656.57, "shares": 17, "side": "yes", "ticker": "KXETH15M-26NOV292345-45", "track": "kc_maker_pct", "ts": "2026-11-30T04:42:03Z", "type": "kmaker_order"}
 {"minutes_left": 2.99, "price": 0.991, "queue": 973.12, "shares": 10, "side": "yes", "ticker": "KXGOLD15M-26NOV292345-45", "track": "kc_maker_fxmetal", "ts": "2026-11-30T04:42:04Z", "type": "kmaker_order"}
 {"minutes_left": 2.99, "price": 0.991, "queue": 100.0, "shares": 10, "side": "yes", "ticker": "KXSILVER15M-26NOV292345-45", "track": "kc_maker_fxmetal", "ts": "2026-11-30T04:42:05Z", "type": "kmaker_order"}
+{"cost": 4.4053, "title": "Will the price of Solana be above $80 on December 6?", "token": "7090619353456231394139243857628235060500347434086618978123021980957982286737", "track": "crypto_no", "ts": "2026-11-30T04:50:29Z", "type": "skip_no_cash"}
+{"filled": 10.0, "pnl": 0.09, "price": 0.991, "side": "yes", "through": true, "ticker": "KXGOLD15M-26NOV292345-45", "track": "kc_maker_fxmetal", "ts": "2026-11-30T04:50:48Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.09, "price": 0.991, "side": "yes", "through": true, "ticker": "KXSILVER15M-26NOV292345-45", "track": "kc_maker_fxmetal", "ts": "2026-11-30T04:50:48Z", "type": "kmaker_fill"}
