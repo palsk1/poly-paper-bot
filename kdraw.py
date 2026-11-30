@@ -479,6 +479,14 @@ def report(log=True):
     w(f"Leagues: {len(lg)}. Biggest: " + ", ".join(f"{k} {v}" for k, v in lg.most_common(25)) + "\n")
     w("Buy = Kalshi's real sell offer (hourly candle close) at that hour + Kalshi's fee, $10 a game, held to the result. "
       "Draw = full time (90 min + stoppage). One game = one bet.\n")
+    w("**Verdict (30 Nov): dropped, no track.** Buying the draw on Kalshi loses about $9-10 per $100 "
+      "at every time, price band and league group; the draw comes in about as often as Kalshi's middle price says, "
+      "so the sell offer plus the fee is a pure cost. The waiting bid (no fee) is about even and fills mostly when "
+      "the draw gets cheaper. Unlike Polymarket, the smaller leagues do not carry a profit here. "
+      "League rows above $0 are 3-5 of 94 tried, the usual luck. "
+      "**Traps:** 'busy game' (+$25) and 'thin game' (-$75) use the draw market's FINAL volume, which is high when "
+      "the game stays level late (in-play trading), so they peek at the result; 'price rose / fell by kickoff' uses later prices. "
+      "None of them can be bought.\n")
     # ---- the Polymarket rule copied
     w("## 1. Our Polymarket rule, copied to Kalshi (draw at 15-50c, 24 h before kickoff)\n")
     w(HEAD)
