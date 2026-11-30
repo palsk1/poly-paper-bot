@@ -88,28 +88,10 @@
   "2026-11-30": {
    "failed": 0,
    "muted": 9,
-   "sent": 1
+   "sent": 4
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[endgame_sell98] FLIP: a 'sure thing' lost ($-4.87)",
-   "track": null,
-   "ts": "2026-11-20T21:43:57Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kalshi_patient] FLIP: a nearly-sure bet lost ($-9.20)",
-   "track": "kalshi_patient",
-   "ts": "2026-11-20T22:34:59Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 4 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-20T22:49:20Z"
-  },
   {
    "result": "sent",
    "title": "[panic_fade] bought 1 (practice money)",
@@ -1291,6 +1273,24 @@
    "title": "[panic_fade_4c] bought 1 (practice money)",
    "track": "panic_fade_4c",
    "ts": "2026-11-30T00:49:04Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.74)",
+   "track": "kc_maker",
+   "ts": "2026-11-30T02:02:45Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.77)",
+   "track": "kc_maker",
+   "ts": "2026-11-30T02:02:46Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_safe] FLIP: a late favorite lost ($-9.74)",
+   "track": "kc_maker_safe",
+   "ts": "2026-11-30T02:02:48Z"
   }
  ]
 }
