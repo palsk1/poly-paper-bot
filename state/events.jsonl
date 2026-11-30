@@ -52221,3 +52221,8 @@
 {"kind": "other", "price": 0.91, "shares": 10, "side": "yes", "ticker": "KXFLCC-26DEC05-T79", "track": "kalshi_patient", "ts": "2026-11-30T23:14:08Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.94, "shares": 10, "side": "yes", "ticker": "KXWENCC-26DEC07-T86.5", "track": "kalshi_patient", "ts": "2026-11-30T23:14:08Z", "type": "kpatient_order"}
 {"pnl": 0.04, "price": 0.96, "shares": 1.0, "side": "no", "ticker": "KXUST10AD-26NOV30-T5.00", "track": "kalshi_patient", "ts": "2026-11-30T23:16:59Z", "type": "kpatient_result"}
+{"cost": 4.008, "title": "Will the price of Bitcoin be above $62,000 on December 4?", "token": "105892337929394448054796733742475400060067781164674910006275738431081984651999", "track": "crypto_no", "ts": "2026-11-30T23:31:16Z", "type": "skip_no_cash"}
+{"fee": 0.0415, "outcome": "Draw", "price": 0.21, "shares": 5, "title": "Will Reading FC vs. Doncaster Rovers FC end in a draw?", "token": "102426284981846389169823789659678948372780475124808761087480321624254334487048", "track": "soccer_draw", "ts": "2026-11-30T23:31:34Z", "type": "paper_buy"}
+{"filled": 9.37, "price": 0.96, "side": "no", "through": true, "ticker": "KXNBA2D-26NOV30WASCHA-CHABMILLER24", "track": "kalshi_patient", "ts": "2026-11-30T23:31:50Z", "type": "kpatient_fill"}
+{"filled": 7.7, "price": 0.9796, "side": "no", "through": true, "ticker": "KXNBAESCALATORPTS-26NOV30DENDET-DENAGORDON32", "track": "kalshi_patient", "ts": "2026-11-30T23:31:53Z", "type": "kpatient_fill"}
+{"filled": 2.0, "price": 0.91, "side": "no", "through": true, "ticker": "KXNBAWINMARGIN-26NOV30WASCHA-WAS11TO20", "track": "kalshi_patient", "ts": "2026-11-30T23:31:53Z", "type": "kpatient_fill"}
