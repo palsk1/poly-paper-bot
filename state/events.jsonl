@@ -51533,3 +51533,11 @@
 {"outcome": "No", "pnl": 0.9175, "price": 1.0, "reason": "resolved", "title": "Will Elon Musk post 140-164 tweets from November 28 to November 30, 2026?", "token": "95760609516305049994753661919496897018027977219836924943868973842268525018671", "track": "postcount_no", "ts": "2026-11-30T19:09:16Z", "type": "paper_close"}
 {"minutes_left": 4.2, "price": 0.96, "queue": 57.0, "shares": 10, "side": "no", "ticker": "KXUSDJPY15M-26NOV301415-30", "track": "kc_maker_fxmetal", "ts": "2026-11-30T19:10:52Z", "type": "kmaker_order"}
 {"player": "Matt Kuhar", "price": 0.77, "set1": "6-4", "set2_games": 0, "shares": 32, "ticker": "KXATPCHALLENGERMATCH-26NOV30DUTKUH-KUH", "track": "tennis_set", "ts": "2026-11-30T19:10:53Z", "type": "ktennis_buy"}
+{"minutes_left": 1.59, "price": 0.973, "queue": 0, "shares": 10, "side": "no", "ticker": "KXBNB15M-26NOV301415-15", "track": "kc_maker", "ts": "2026-11-30T19:13:25Z", "type": "kmaker_order"}
+{"minutes_left": 1.59, "price": 0.973, "queue": 0, "shares": 16, "side": "no", "ticker": "KXBNB15M-26NOV301415-15", "track": "kc_maker_pct", "ts": "2026-11-30T19:13:25Z", "type": "kmaker_order"}
+{"minutes_left": 1.59, "price": 0.973, "queue": 0, "shares": 10, "side": "no", "ticker": "KXBNB15M-26NOV301415-15", "track": "kc_maker_safe_kprice", "ts": "2026-11-30T19:13:26Z", "type": "kmaker_order"}
+{"minutes_left": 1.59, "price": 0.98, "queue": 4659.9, "shares": 10, "side": "yes", "ticker": "KXCOPPER15M-26NOV301415-15", "track": "kc_maker_fxmetal", "ts": "2026-11-30T19:13:27Z", "type": "kmaker_order"}
+{"minutes_left": 1.59, "price": 0.987, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26NOV301415-15", "track": "kc_maker", "ts": "2026-11-30T19:13:32Z", "type": "kmaker_order"}
+{"minutes_left": 1.59, "price": 0.987, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26NOV301415-15", "track": "kc_maker_safe", "ts": "2026-11-30T19:13:33Z", "type": "kmaker_order"}
+{"minutes_left": 1.59, "price": 0.987, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26NOV301415-15", "track": "kc_maker_mid", "ts": "2026-11-30T19:13:33Z", "type": "kmaker_order"}
+{"minutes_left": 1.59, "price": 0.987, "queue": 0, "shares": 16, "side": "yes", "ticker": "KXXRP15M-26NOV301415-15", "track": "kc_maker_pct", "ts": "2026-11-30T19:13:33Z", "type": "kmaker_order"}
