@@ -219,7 +219,8 @@ def crow(c):
             None if last in (None, "") else round(float(last) * 100, 2), px("yes_ask", "low"), px("yes_bid", "high")]
 
 
-def fetch(only=None):
+def fetch(only=None, sides=False):
+    """sides=True: also the two team markets of older (historical) games, one call each."""
     ser = soccer_series()
     mp = os.path.join(CACHE, "markets.json.gz")
     mk = rj(mp, {}) or {}
@@ -257,8 +258,8 @@ def fetch(only=None):
             if m["t"] not in cs and m["start"] and m["open"]:
                 want.append(m)
     live = sorted([m for m in want if m["close"] >= cut], key=lambda m: m["start"])
-    old = sorted([m for m in want if m["close"] < cut and m["tie"]], key=lambda m: m["start"])  # older: Tie only, one call each
-    print(f"candles to fetch: {len(live)} live (batched), {len(old)} historical Tie markets", flush=True)
+    old = sorted([m for m in want if m["close"] < cut and (m["tie"] or sides)], key=lambda m: m["start"])  # older: Tie only, one call each
+    print(f"candles to fetch: {len(live)} live (batched), {len(old)} historical {'markets' if sides else 'Tie markets'}", flush=True)
     groups = [live[i:i + 25] for i in range(0, len(live), 25)]
 
     def one(g):
@@ -584,7 +585,8 @@ def main():
     if a[0] == "peek":
         peek()
     elif a[0] == "fetch":
-        fetch(a[1:] or None)
+        sides = "sides" in a[1:]
+        fetch([x for x in a[1:] if x != "sides"] or None, sides=sides)
     elif a[0] == "report":
         report()
 
