@@ -94,32 +94,32 @@ More bots or accounts don't raise a ceiling: they stand in the same line for the
 
 <!-- AUTO:START (learnings.py writes this part every morning, don't edit by hand) -->
 
-## Live numbers (updated 2026-11-29)
+## Live numbers (updated 2026-11-30)
 
-**33 days left** until the money decision on 1 Jan 2027.
-Ideas tried so far: **340**. Dropped: 270. Still in play: 70. Looking real: **12**.
+**32 days left** until the money decision on 1 Jan 2027.
+Ideas tried so far: **343**. Dropped: 271. Still in play: 72. Looking real: **14**.
 
 | Candidate | Finished bets | Won / lost | P&L per $100 | What it means | Check |
 |---|---|---|---|---|---|
-| Kalshi 15-min crypto bids, spot check (`kc_maker_safe`) | 2329 | 2317 / 12 | +$0.53 | Ahead, but could be luck | 1 Dec (2 days): after 2,500 bets: pass if above +$0.22 per $100 |
-| NO on 'will X say Y' (`mention_no`) | 15 | 9 / 6 | +$4.68 | Ahead, but could be luck | 21 Dec (22 days): holdout, scored once |
-| Boring side after a 10c scare (`panic_fade_10c`) | 33 | 24 / 9 | +$0.92 | Ahead, but could be luck | 21 Dec (22 days): holdout, scored once |
-| NO at 90-97c, 30+ days out (`boring_no`) | 7 | 7 / 0 | +$5.74 | Too early to tell (7 finished) | 21 Dec (22 days): holdout, scored once |
-| NO on crypto price, 70-90c, 3-7 days out (`crypto_no`) | 27 | 19 / 8 | -$14.79 | Behind, but could be bad luck | 21 Dec (22 days): holdout, scored once |
+| Kalshi 15-min crypto bids, spot check (`kc_maker_safe`) | 2448 | 2434 / 14 | +$0.48 | Ahead, but could be luck | 1 Dec (1 days): after 2,500 bets: pass if above +$0.22 per $100 |
+| NO on 'will X say Y' (`mention_no`) | 15 | 9 / 6 | +$4.68 | Ahead, but could be luck | 21 Dec (21 days): holdout, scored once |
+| Boring side after a 10c scare (`panic_fade_10c`) | 35 | 26 / 9 | +$1.45 | Ahead, but could be luck | 21 Dec (21 days): holdout, scored once |
+| NO at 90-97c, 30+ days out (`boring_no`) | 7 | 7 / 0 | +$5.74 | Too early to tell (7 finished) | 21 Dec (21 days): holdout, scored once |
+| NO on crypto price, 70-90c, 3-7 days out (`crypto_no`) | 30 | 22 / 8 | -$10.83 | Behind, but could be bad luck | 21 Dec (21 days): holdout, scored once |
 | Economy favorites the forecast backs (`econ_fav`) | 0 | 0 / 0 | - | Too early to tell (0 finished) | no date: not registered yet |
-| Kalshi patient buyer, nearly-sure side (untested) (`kalshi_patient`) | 946 | 895 / 51 | +$0.47 | Ahead, but could be luck | 1 Jan (33 days): 1,000+ bets, ahead, low end of the luck range above $0 |
-| NO on post counts the counter says are overpriced (untested) (`postcount_no`) | 63 | 45 / 18 | +$0.06 | Ahead, but could be luck | 1 Jan (33 days): 150+ bets, ahead, low end of the luck range above -$5 per $100 (proposed, not locked) |
-| NO on mention words priced far above the word's own record (untested) (`word_no`) | 4 | 2 / 2 | +$136.54 | Too early to tell (4 finished) | 1 Jan (33 days): 150+ bets, ahead, low end of the luck range above -$5 per $100 (proposed, not locked) |
-| NO on stock long shots in the afternoon (untested) (`stock_no`) | 68 | 58 / 10 | -$4.69 | Behind, but could be bad luck | 1 Jan (33 days): 150+ bets, ahead, low end of the luck range above -$5 per $100 (proposed, not locked) |
-| Tennis, winner of set 1, women's main tour on Kalshi (untested) (`tennis_set_w`) | 0 | 0 / 0 | - | Too early to tell (0 finished) | 1 Jan (33 days): first look only; verdict at 300 bets: ahead, low end of the luck range above -$5 per $100 (proposed, not locked) |
-| Tennis, winner of set 1, all four tours on Kalshi (untested) (`tennis_set`) | 80 | 57 / 23 | +$0.74 | Ahead, but could be luck | 1 Jan (33 days): first look only; verdict at 1,000 bets: ahead, low end of the luck range above -$2 per $100 (proposed, not locked) |
-| YES on words Trump says most weeks, Kalshi (untested) (`trump_week_k`) | 0 | 0 / 0 | - | Too early to tell (0 finished) | 1 Jan (33 days): first look only; verdict at 100 bets with trump_week: ahead, low end of the luck range above -$5 per $100 (proposed, not locked) |
-| YES on words Trump says most weeks, Polymarket (untested) (`trump_week`) | 0 | 0 / 0 | - | Too early to tell (0 finished) | 1 Jan (33 days): first look only; counted together with trump_week_k (proposed, not locked) |
-| Same question on Kalshi and Polymarket (`arb`) | 0 | - | +$3.96 locked in | 36 sets cost $173.15 and pay $180.00 if both sites agree. Nothing to judge before then. | 1 Jan (33 days): pays out on 1 Jan |
+| Kalshi patient buyer, nearly-sure side (untested) (`kalshi_patient`) | 1005 | 947 / 58 | +$0.07 | Ahead, but could be luck | 1 Jan (32 days): 1,000+ bets, ahead, low end of the luck range above $0 |
+| NO on post counts the counter says are overpriced (untested) (`postcount_no`) | 66 | 48 / 18 | +$1.43 | Ahead, but could be luck | 1 Jan (32 days): 150+ bets, ahead, low end of the luck range above -$5 per $100 (proposed, not locked) |
+| NO on mention words priced far above the word's own record (untested) (`word_no`) | 4 | 2 / 2 | +$136.54 | Too early to tell (4 finished) | 1 Jan (32 days): 150+ bets, ahead, low end of the luck range above -$5 per $100 (proposed, not locked) |
+| NO on stock long shots in the afternoon (untested) (`stock_no`) | 68 | 58 / 10 | -$4.69 | Behind, but could be bad luck | 1 Jan (32 days): 150+ bets, ahead, low end of the luck range above -$5 per $100 (proposed, not locked) |
+| Tennis, winner of set 1, women's main tour on Kalshi (untested) (`tennis_set_w`) | 0 | 0 / 0 | - | Too early to tell (0 finished) | 1 Jan (32 days): first look only; verdict at 300 bets: ahead, low end of the luck range above -$5 per $100 (proposed, not locked) |
+| Tennis, winner of set 1, all four tours on Kalshi (untested) (`tennis_set`) | 94 | 65 / 29 | -$1.82 | Behind, but could be bad luck | 1 Jan (32 days): first look only; verdict at 1,000 bets: ahead, low end of the luck range above -$2 per $100 (proposed, not locked) |
+| YES on words Trump says most weeks, Kalshi (untested) (`trump_week_k`) | 0 | 0 / 0 | - | Too early to tell (0 finished) | 1 Jan (32 days): first look only; verdict at 100 bets with trump_week: ahead, low end of the luck range above -$5 per $100 (proposed, not locked) |
+| YES on words Trump says most weeks, Polymarket (untested) (`trump_week`) | 0 | 0 / 0 | - | Too early to tell (0 finished) | 1 Jan (32 days): first look only; counted together with trump_week_k (proposed, not locked) |
+| Same question on Kalshi and Polymarket (`arb`) | 0 | - | +$3.96 locked in | 36 sets cost $173.15 and pay $180.00 if both sites agree. Nothing to judge before then. | 1 Jan (32 days): pays out on 1 Jan |
 
-**kc_maker_safe toward its locked test:** 2,329 of 2,500 bets, 12 lost, +$118.24 so far (+$0.52 per $100; the bar is +$0.22). About 117 bets a day, so the look is due about 30 Nov. This is only a peek: the number counts once, at 2,500.
-**Fast Kalshi bot, last 45 seconds** (main test "Wait at 99.8c, 45 s left (z 2+) (main)", 10 contracts): 1859 bought, 24 lost, -$47.83 (-$0.26 per $100). Full table: `state/kfast_live/report.md`.
-**Combo house on Jan's AWS server (Stockholm)**, paper, rule `main`: 11,390 parlays finished, the house won 9,198, +$1.67 per $100 at risk (Looks real), 1416 still waiting. Only a peek: it counts once, at 1 Jan or 1,000 finished parlays. `state/quoter.json`.
+**kc_maker_safe toward its locked test:** 2,448 of 2,500 bets, 14 lost, +$113.31 so far (+$0.47 per $100; the bar is +$0.22). About 117 bets a day, so the look is due about 30 Nov. This is only a peek: the number counts once, at 2,500.
+**Fast Kalshi bot, last 45 seconds** (main test "Wait at 99.8c, 45 s left (z 2+) (main)", 10 contracts): 1981 bought, 24 lost, -$35.02 (-$0.18 per $100). Full table: `state/kfast_live/report.md`.
+**Combo house on Jan's AWS server (Stockholm)**, paper, rule `main`: 13,476 parlays finished, the house won 10,844, +$0.93 per $100 at risk (Ahead, but could be luck), 820 still waiting. Only a peek: it counts once, at 1 Jan or 1,000 finished parlays. `state/quoter.json`.
 
 ### Week by week (numbers as of the last day of each week, all bets so far)
 
@@ -128,6 +128,7 @@ Ideas tried so far: **340**. Dropped: 270. Still in play: 70. Looking real: **12
 | 2026-W46 | 760 bets, +$0.44 | 5 bets, -$17.04 | 9 bets, -$14.34 | 1 bets, +$7.15 | 6 bets, -$37.80 | 0 bets | 135 bets, +$1.34 | 6 bets, +$2.98 | 0 bets | 16 bets, -$4.34 | - | - | - | - |
 | 2026-W47 | 1582 bets, +$0.45 | 12 bets, -$36.70 | 19 bets, -$1.73 | 5 bets, +$5.78 | 20 bets, -$19.90 | 0 bets | 565 bets, +$0.49 | 29 bets, -$5.84 | 3 bets, -$52.95 | 48 bets, +$0.99 | - | - | 0 bets | 0 bets |
 | 2026-W48 | 2329 bets, +$0.53 | 15 bets, +$4.68 | 33 bets, +$0.92 | 7 bets, +$5.74 | 27 bets, -$14.79 | 0 bets | 946 bets, +$0.47 | 63 bets, +$0.06 | 4 bets, +$136.54 | 68 bets, -$4.69 | 0 bets | 80 bets, +$0.74 | 0 bets | 0 bets |
+| 2026-W49 | 2448 bets, +$0.48 | 15 bets, +$4.68 | 35 bets, +$1.45 | 7 bets, +$5.74 | 30 bets, -$10.83 | 0 bets | 1005 bets, +$0.07 | 66 bets, +$1.43 | 4 bets, +$136.54 | 68 bets, -$4.69 | 0 bets | 94 bets, -$1.82 | 0 bets | 0 bets |
 
 Too few bets means luck. A row only matters once a track has 30+ finished bets.
 
