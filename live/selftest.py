@@ -126,6 +126,7 @@ def test_kalshi():
 
     # live: the order body, caps and the real fill read
     os.environ["LIVE"] = "yes"
+    os.environ["KALSHI_BID_SHARE"] = "0"          # the fixed $4 bid first; the share bid has its own checks below
     sent = []
 
     def kreq(method, path, body=None, params=None):
@@ -175,6 +176,45 @@ def test_kalshi():
           "money in the wrong part of the Kalshi account: no bid is sent (and the phone hears why)")
     BREAK[0] = [{"exchange_index": 0, "balance": "0.0000"}, {"exchange_index": 2, "balance": "30.0000"}]
 
+    # Jan, 1 Dec: every bid is a tenth of the account (cash + money in our own bids), never above the top bid
+    del os.environ["KALSHI_BID_SHARE"]
+    check(K.bid_usd(C.Book("kalshi-s0"), 53.10) == (5.31, 53.1), "share bid: $53.10 in the account gives a $5.31 bid")
+    bs = C.Book("kalshi-s1")
+    bs.state["open"]["X"] = {"cost": 6.9}
+    check(K.bid_usd(bs, 46.2) == (5.31, 53.1), "share bid counts the money waiting in our own bids as ours")
+    check(K.bid_usd(C.Book("kalshi-s2"), 500.0)[0] == 20.0, "share bid never goes above the $20 top bid")
+    os.environ["KALSHI_BID_SHARE"] = "0.5"
+    check(abs(K.bid_usd(C.Book("kalshi-s3"), 70.0)[0] - 10.0) < 1e-9,
+          "share bid never takes more than a seventh of the account (7 coins can be open at once)")
+    del os.environ["KALSHI_BID_SHARE"]
+    BREAK[0] = [{"exchange_index": 0, "balance": "0.0000"}, {"exchange_index": 2, "balance": "60.0000"}]
+    bsh = C.Book("kalshi-share")
+    at(26, 0)
+    kalshi_fakes(at(26, 0).replace(minute=30))
+    n_post = len([1 for m, p, b in sent if m == "POST"])
+    K.place(bsh)
+    post = [b for m, p, b in sent if m == "POST"]
+    o = bsh.state["open"].get("KXBTC15M-T1") or {}
+    check(len(post) == n_post + 1 and post[-1]["count"] == "6.00" and o.get("bid_usd") == 6.0 and o.get("account") == 60.0,
+          "Kalshi live bid with $60 in the Crypto part: 6 contracts (a tenth), written in the notebook")
+    BREAK[0] = [{"exchange_index": 0, "balance": "0.0000"}, {"exchange_index": 2, "balance": "30.0000"}]
+    os.environ["KALSHI_BID_SHARE"] = "0"
+
+    # Jan, 1 Dec: the Kalshi bot pauses for the day after 2 lost bids (not after a dollar amount)
+    bl = C.Book("kalshi-lost")
+    bl.state["open"] = {k: {"cost": 5.0} for k in ("a", "b", "c", "d")}
+    bl.settle("a", -4.95, filled=5)
+    bl.day()["pnl"] = -50.0
+    check(C.stop_reason("kalshi", bl) is None, "one lost Kalshi bid does not stop the day, whatever its size")
+    bl.settle("b", 0.0, filled=0)
+    bl.settle("c", -4.95, filled=5)
+    check("2 lost bets today" in (C.stop_reason("kalshi", bl) or ""), "two lost Kalshi bids pause it until tomorrow")
+    check(C.fresh_day_cap("kalshi", bl) and C.stop_reason("kalshi", bl) is None and not C.fresh_day_cap("kalshi", bl),
+          "'start' from the phone allows two more lost bids that day")
+    os.environ["KALSHI_DAY_LOST_BETS"] = "0"
+    check("today" in (C.stop_reason("kalshi", bl) or ""), "KALSHI_DAY_LOST_BETS=0 brings the dollar day stop back")
+    del os.environ["KALSHI_DAY_LOST_BETS"]
+
     # caps: open-money cap and the total-loss stop
     os.environ["KALSHI_MAX_OPEN_USD"] = "3"
     book3 = C.Book("kalshi3")
@@ -192,6 +232,7 @@ def test_kalshi():
     check("switch" in (C.stop_reason("kalshi", C.Book("kalshi4")) or ""), "the repo switch can turn Kalshi off")
     C._switch["val"] = {"kalshi": "on", "poly": "on"}
     os.environ.pop("LIVE")
+    os.environ.pop("KALSHI_BID_SHARE", None)
 
 
 # ---------------------------------------------------------------- Polymarket place + settle

@@ -545,6 +545,9 @@ def live_rows(tracks):
         opn = state.get("open") or {}
         logins = [r for r in rows if r.get("k") == "login"]
         bet = last_start.get("usd_per_order") or last_start.get("max_bet")
+        if float(last_start.get("bid_share") or 0) > 0:     # Jan, 1 Dec: the Kalshi bid is a tenth of the account,
+            sized = [r for r in rows if r.get("bid_usd")]   # so show the size of the newest bid, not the fixed $4
+            bet = sized[-1]["bid_usd"] if sized else bet
         since = (first_live if live else (starts[0]["t"] if starts else state.get("started"))) or state.get("started")
         # the paper twin over the same stretch (bets opened since the real bot started in this mode)
         tw = [c for c in (tracks.get(b["twin"]) or {}).get("closed", []) if str(c.get("opened") or "") >= str(since or "")]
