@@ -121,8 +121,10 @@ def combo_line(q, now_ts):
         return None
     txt = (f"**Combo house on Jan's AWS server (Stockholm)**, paper, rule `main`: {q.get('settled', 0):,} parlays "
            f"finished, the house won {q.get('won_by_house', 0):,}, {usd(q.get('per100') or 0)} per $100 at risk "
-           f"({q.get('verdict') or 'too early'}), {q.get('waiting', 0)} still waiting. Only a peek: it counts once, "
-           f"at 1 Jan or 1,000 finished parlays. `state/quoter.json`.")
+           f"({q.get('verdict') or 'too early'}), {q.get('waiting', 0)} still waiting. Its locked test was read once, on "
+           f"17 Nov at the first 1,000 parlays (passed, +$1.56 per $100). This is the running score since the start"
+           f"{'; it is now under the +$1.00 bar of that test' if (q.get('per100') or 0) <= 1 else ''}. "
+           f"`state/quoter.json`.")
     seen = q.get("last_seen")
     if seen and now_ts - seen > 3 * 3600:
         txt += f" **Warning: no new data from the server for {(now_ts - seen) / 3600:.0f} hours. Ask Jan to check it runs.**"

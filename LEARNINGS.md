@@ -7,17 +7,68 @@ move its line, and change the candidate table if it changed. The "Live numbers" 
 Deeper detail: every idea tried is in `backtest/ledger.md` (kept by `exam.py`), the test rules in
 `backtest/PROTOCOL.md`, every live track in `state/summary.md`.
 
-**What's running right now, and where:** see the top of `CLAUDE.md` ("Running right now"). In short: the paper bot
-runs on GitHub; the combo "house" listener runs nonstop on **Jan's own AWS server in Stockholm** (paper, listen only,
-since 11 Nov); a **$25 real-money bot** on that server is agreed (Jan, 12 Nov) but not built, and its strategy isn't
-picked yet. 12 tracks were stopped on 12 Nov.
+**What's running right now, and where:** see the top of `CLAUDE.md` ("Running right now"). In short (30 Nov): the paper
+bot runs on GitHub; three real-money bots sit on Jan's AWS server (Kalshi bid running, soccer draws and the speed bot
+stopped by their loss caps); the combo "house" listener runs on paper on its own AWS box; a speed-check box runs too.
 
 ## The goal
 
-- Paper money only, until **1 Jan 2027**.
-- On 1 Jan, Jan either puts **$300-500 into ONE strategy**, or we say **"keep your money"**.
+- Until **1 Jan 2027** this is a test: paper money, plus tiny real-money bots to see if real fills match paper.
+- On 1 Jan, Jan either puts **$300-500 into one or two strategies** (checklist below), or we say **"keep your money"**.
 - A strategy only gets the money if we're about 90% sure it really makes money (Jan's line).
 - "Keep your money" is a fine answer. Losing $300 on a lucky-looking fake is not.
+
+## Fresh-eyes review of the whole project (30 Nov)
+
+A full read of the repo, the real bots' logs and the shared folder, one month before the decision. Ranked by how much it matters.
+
+1. **Only one thing has made real money: the Kalshi 15-minute bid.** Real bot, 22-30 Nov, $4 bids: 1,290 filled bids,
+   4 lost, **+$23.10** (+$0.45 per $100). Its paper twin says +$0.48 and the 4-month history +$0.52, so real, paper and
+   history agree. The bot's own books match the Kalshi balance to the cent ($39.97 on 27 Nov + $13.13 booked = $53.10).
+   The other two real tests lost: soccer draws -$18.70 (63 bets, stopped by its cap, the paper twin lost the same on
+   those games) and the speed bot -$15.04 (19 bets, 146 orders killed: paper said "Looks real", real said no).
+   All three together: about **-$10.60**.
+2. **Why paper dollars look bigger than history tests.** For the Kalshi bid the per-$100 numbers agree (above). The
+   dollars differ because of how many bets each one makes: the history test bids about 73 times a day, the real bot
+   (a look every 15 seconds) about 208. And a handful of lost bids decides everything: the paper twin lost 1 bid in
+   1,379, the real bot 4 in 1,290. One lost bid eats about 130 wins. Read per-$100 and lost bids, not paper dollars.
+3. **The combo house is getting weaker, not stronger.** 13,681 finished paper parlays: +$0.97 per $100 at risk, now
+   under its own +$1.00 bar, and the luck range reaches below $0 (-$0.16). It was +$1.70 on 28 Nov. 26-29 Nov were
+   four losing days in a row. The "sold before kick-off" side is -$1.73 per $100 on 3,853. The $100-pot version has
+   lost $75 of its $100. Its 17 Nov pass was on a night-only first 1,000. And paper can't see the pros' "last look".
+   Not ready for the skins money (plan of 28 Nov); wait for the stale-quote check and more days.
+4. **The 1 Jan checklist has a hole.** Check 1 says "passed its locked test", but the rule Jan would really fund
+   (`kc_maker_safe_usd`, the real bot) has no locked test: only its cousin `kc_maker_safe` has one (2,480 of 2,500
+   bets, +$0.47 per $100, bar +$0.22, due about 1 Dec). And nothing is written down for the real bot itself.
+   Proposed, needs Jan's OK before the result: by 1 Jan the real bot has 4,000+ filled bids, is ahead, has lost no
+   more than 1 bid in 160, and has run at least a week at a bid of $10 or more with real profit per $100 at least
+   half its paper twin's.
+5. **Check 3 ("bigger bets fit") can only be answered with real bids.** The bot has $53, enough for about $7 bids
+   (money needed is about 7 times the bid). To know by 1 Jan whether $20-30 bids fill like $4 bids, the bid has to
+   step up in December ($4, $7, $10, $20, a week each), which needs about $150 in the account. When the bid goes up
+   the loss caps in `~/.live.env` must go up with it (unless Jan changed them: -$10 a day, -$20 in total; one lost $20 bid would stop
+   the day). The total stop counts from the start, so after +$23 of profit it now sits $43 below today.
+6. **Everything that works is one bet on one site.** 7 of the dashboard's top 10 are the same Kalshi bid in different
+   coats. If Kalshi adds its maker fee to these windows (1c an order would eat a third of a $4 bid's profit), shuts
+   Swedish accounts (the ESMA note of 3 Jul 2026, still open, check 5), or more bots queue in front, the plan is gone.
+   So: keep little money on the site, take profit out now and then, and **try one small withdrawal now** to see that
+   cash really comes back to a Swedish bank.
+7. **Server costs can end the free ride mid-January.** Three or four AWS boxes run ($12 real bots, $12 speed check,
+   $24 combo listener, maybe the old $12 "combo-check"): about $48-60 a month from a $100 credit, about $84 left
+   (rough guess, not read from the bill). If the account is on AWS's free plan, it may close when the credit is gone,
+   with the real bots on it. Jan: look at AWS Billing > Credits. The speed box can go after its 2 Dec score; delete
+   the old combo box if it still exists.
+8. **"14 look real" is really two or three ideas.** Of the 14 ledger lines rated "Looks real", 7 are the Kalshi bid,
+   5 are the speed idea (which failed with real money), 1 is Kalshi mention words (faded to about $0 since July) and
+   2 are history only (women's tennis, CS2 small leagues). After 343 ideas, new digs almost never survive. December
+   is better spent on real tests of what we have (bid step-up, `kc_maker_fxmetal` paper then tiny real, combo
+   stale-quote check) than on more new digs.
+9. **Paper tracks to watch.** `kc_maker_pct` (a tenth of the pot per bid, no check) lost $82 of $250 in 3 days.
+   `tennis_set` is -$105 on 99 bets (history said a small plus). `kalshi_patient` is behind (-$0.27 per $100 on 1,016)
+   and will most likely fail its 1 Jan test. All "could be bad luck" so far, none is a candidate today.
+10. **Housekeeping.** Six research PRs are still open and not merged (#232, #233, #236, #240, #243, #249), so their
+    lessons are not on this page. The real Kalshi bot has no guard against an old Binance price (if Binance's feed
+    stalls, the bot would trust the last number): a small fix, waiting for Jan's go since it touches the real bot.
 
 ## Where we stand (12 Nov, hand-written)
 
