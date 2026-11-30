@@ -5424,6 +5424,216 @@
    "id": "KXFIRSTSUPERBOWLSONG-JAYZ27FEB15-RUN|will-jay-z-appear-at-the-2027-big-game-halftime-show",
    "reason": "Different events: first song performed vs appearing at all.",
    "date": "2026-11-29"
+  },
+  {
+   "id": "KXUE-CAN26NOV-6.6|will-canadas-november-2026-unemployment-rate-be-6pt6",
+   "reason": "Kalshi 'above 6.6%' vs Polymarket 'exactly 6.6%': different outcome",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXUAPFILES-26NOV23-27JAN01|trump-declassifies-new-ufo-files-by-december-31-20261120",
+   "reason": "Kalshi: any federal release of new UAP files incl. Congress; Polymarket: Trump administration declassifies, consensus reporting; different scope",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXTRUTHSOCIAL-26DEC05-B89|donald-trump-of-truth-social-posts-december-1-december-8-2026-80-99",
+   "reason": "Different windows: Kalshi Nov 29-Dec 5 ET, Polymarket Dec 1 noon-Dec 8 noon ET; also Roll Call vs xtracker and 80-99 bucket only on one side",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXRT-VIO-70|will-violent-night-2-score-at-least-75-on-the-rotten-tomatoes-tomatometer-20261207",
+   "reason": "Kalshi above 70 vs Polymarket at least 75: different threshold",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXTRUTHSOCIAL-26DEC05-T160|donald-trump-of-truth-social-posts-december-1-december-8-2026-160-179",
+   "reason": "Different windows (Nov 29-Dec 5 vs Dec 1-8 noon ET) and Kalshi 160+ vs Polymarket 160-179; sources Roll Call vs xtracker",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXSP500WHEN-8000-27JAN01|spx-hit-8000-high-dec-2026",
+   "reason": "Kalshi: above 8,000 any time incl. outside regular hours, through Dec 31; Polymarket: 1-min high >= 8,000 in regular hours, December only (Yahoo)",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXUE-CAN26NOV-6.8|will-canadas-november-2026-unemployment-rate-be-6pt8",
+   "reason": "Kalshi 'above 6.8%' vs Polymarket 'exactly 6.8%': different outcome",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXTIME-26-GIN|will-gina-hinojosa-be-time-person-of-the-year-2026",
+   "reason": "Time POY: Polymarket counts people tied to a named group pictured on the cover; Kalshi wording differs; Polymarket market name/criteria not identical, reject when in doubt",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXTIME-26-JOS|will-joshua-turek-be-time-person-of-the-year-2026",
+   "reason": "Time POY: Polymarket counts people associated with a named concept/group on the cover; Kalshi rule differs; reject when in doubt",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXALBUMRELEASE-26-RIH|will-rihanna-release-an-album-in-2026",
+   "reason": "Kalshi 'new album' includes new singles/EPs; Polymarket needs an album with 50%+ new tracks; deadline PT vs ET",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXALBUMRELEASE-26-TRA|will-travis-scott-release-an-album-in-2026",
+   "reason": "Kalshi 'new album' includes new singles/EPs; Polymarket needs an album with 50%+ new tracks; deadline PT vs ET",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXFDAANNOUNCE-BPC-27JAN01|will-the-fda-reclassify-bpc-157-to-category-1-of-the-bulk-drug-substances-list-by-december-31-2026-20260622202336522",
+   "reason": "Kalshi counts Category 1 'under evaluation'; Polymarket counts announcements of future intent; different criteria",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXTRUTHSOCIAL-26DEC05-B149|donald-trump-of-truth-social-posts-december-1-december-8-2026-140-159",
+   "reason": "Different windows (Nov 29-Dec 5 vs Dec 1-8 noon ET), Roll Call vs xtracker",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXTRUTHSOCIAL-26DEC05-B129|donald-trump-of-truth-social-posts-december-1-december-8-2026-120-139",
+   "reason": "Different windows (Nov 29-Dec 5 vs Dec 1-8 noon ET), Roll Call vs xtracker",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXTRUTHSOCIAL-26DEC05-B109|donald-trump-of-truth-social-posts-december-1-december-8-2026-100-119",
+   "reason": "Different windows (Nov 29-Dec 5 vs Dec 1-8 noon ET), Roll Call vs xtracker",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXUFCWELTERWEIGHTTITLE-26-CPRA|will-carlos-prates-be-the-ufc-welterweight-champion-on-december-31-2026",
+   "reason": "Vacant belt: Polymarket resolves 'Other', Kalshi wording differs; interim champions excluded only on Polymarket",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXTRUTHSOCIAL-26DEC05-B69|donald-trump-of-truth-social-posts-december-1-december-8-2026-60-79",
+   "reason": "Different windows (Nov 29-Dec 5 vs Dec 1-8 noon ET), Roll Call vs xtracker",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXMUSKPUTIN-26DEC-26DEC|will-trump-meet-with-vladimir-putin-by-december-31-2026",
+   "reason": "Different people: Musk-Putin meeting (incl. calls) vs Trump-Putin in person",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXNVDABOARDTESTIFY-28JAN-27JAN|will-jensen-huang-publicly-testify-before-congress-by-december-31-2026",
+   "reason": "Different people: any Nvidia director other than Huang vs Jensen Huang",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXSERIEATOP-27TOP4-ROM|will-udinese-finish-in-the-top-4-of-the-2026-27-serie-a-season",
+   "reason": "Different teams: Roma vs Udinese",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXTOPARTISTRUNNERUP-26-TAY|will-taylor-swift-be-the-third-most-streamed-spotify-artist-for-2026-20260609190656419",
+   "reason": "Different rank: #2 (Kalshi) vs #3 (Polymarket) most streamed artist",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXHEISMAN-27-DDAM|will-devon-dampier-be-the-2026-d1-passing-yards-leader-20260803212136505",
+   "reason": "Different question: Heisman winner vs D1 passing yards leader",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXFEATURE-26GTA6SCORE-PIN|will-grand-theft-auto-vi-win-game-of-the-year-at-the-2026-game-awards-20260804145651075",
+   "reason": "Different question: PinkPantheress on GTA VI score vs GTA VI Game of the Year",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXNHLPACIFIC-27-EDM|will-the-edmonton-oilers-record-110-points",
+   "reason": "Different question: win Pacific Division vs 110+ points",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXBABELMANDEBWEEKLY-26DEC06-T175|will-175-ships-transit-the-bab-el-mandeb-strait-week-of-november-30",
+   "reason": "Kalshi 'above 175' vs Polymarket 'at least 175' (175 exactly differs); Polymarket counts only listed ship types and has its own data rules",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXUSACOMPANYSTAKE-27JAN01-ANTH|will-the-us-federal-government-take-a-stake-in-spacex",
+   "reason": "Different companies: Anthropic vs SpaceX",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXNCAAFSF-27-BYU|will-byu-make-the-2027-college-football-playoff-national-championship-game-20260803190747161",
+   "reason": "Different stage: CFP semifinals vs national championship game",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXCPI-26NOV-T0.1|will-november-2026-cpi-mom-be-0pt1",
+   "reason": "Kalshi 'above 0.1%' vs Polymarket 'exactly 0.1%'",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXBILLS-TV|will-filmtv-production-expensing-become-law-this-year",
+   "reason": "Kalshi has added clarifications and 'after Issuance'; Polymarket names H.R. 4787 and pocket veto rule; reject when in doubt",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXPREMIERLEAGUE-27-MCI|will-manchester-united-finish-in-last-place-in-the-2026-27-english-premier-league-season",
+   "reason": "Different question: Man City champion vs Man United last place",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXH200MS-26DEC-6.500|h200-average-rental-price-in-december-2026-above-6pt50",
+   "reason": "Kalshi: mean of hourly Ornn values; Polymarket: mean of finalized daily settled values; can differ near the strike",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXH200MS-27JAN-6.000|h200-average-rental-price-in-january-2027-above-6pt00",
+   "reason": "Kalshi: mean of hourly Ornn values; Polymarket: mean of finalized daily settled values; can differ near the strike",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXANTHPERSONALAGENT-27JAN01-27JAN01|will-anthropic-have-the-best-ai-agent-at-the-end-of-december-2026",
+   "reason": "Different question: Anthropic personal agent release vs best model on Agent Arena",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXCBDHUNGARY-26DEC15-C25|will-the-central-bank-of-colombia-decrease-the-monetary-policy-interest-rate-by-25-bps-at-the-december-2026-meeting",
+   "reason": "Different central banks: Hungary vs Colombia",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXARTISTCOLLABDRAKEPLAYBOICARTI-2027|will-playboi-carti-release-an-album-in-2026",
+   "reason": "Different question: Drake x Playboi Carti song vs Playboi Carti album",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXLIGUE1-27-PSG|will-monaco-win-the-2026-27-ligue-1-championship-20260701201053344",
+   "reason": "Different teams: PSG vs Monaco",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXALBUMRELEASE-26-MAR|will-mariah-carey-have-a-1-song-on-the-billboard-hot-100-in-2026",
+   "reason": "Different question: Mariah Carey album release vs #1 on Billboard Hot 100",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXRT-DUNE-97|will-dune-part-three-be-delayed-20260720163825706",
+   "reason": "Different question: Dune 3 RT score above 97 vs Dune 3 delayed",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXTIME-26-HAK|time-person-of-the-year-2026-released-by-december-31",
+   "reason": "Different question: Hakeem Jeffries POY vs whether POY is released by Dec 31",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXALBUMRELEASE-26-PIN|will-drake-release-a-new-album-by-december-31",
+   "reason": "Different artists: PinkPantheress vs Drake",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXMODELHIGH-27-1550-GEMI|will-google-be-the-first-company-to-have-an-ai-model-hit-1550-on-chatbot-arena-in-2026",
+   "reason": "Kalshi Text Arena (style control default?) vs Polymarket style control unchecked; 'None'/'Other' outcomes; reject when in doubt",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "KXEPLTEAMPOINTS-27-LEE50|will-leeds-united-finish-in-the-top-6-of-the-2026-27-english-premier-league-season",
+   "reason": "Different question: 50+ points vs top 6 finish",
+   "date": "2026-11-30"
   }
  ],
  "rejected_events": [
