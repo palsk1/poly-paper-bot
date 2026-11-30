@@ -808,5 +808,25 @@
   "title": "Will PSOE win the most seats in Catalonia in the 2026 Spanish general election?",
   "token": "77208161052684562339247724656031542155739447181857093149235837678547120401252",
   "ts": "2026-11-30T06:25:26Z"
+ },
+ {
+  "days_left": -0.3,
+  "early": false,
+  "end": "2026-11-30",
+  "event_slug": "spain-general-election-pp-vox-majority",
+  "exit_price": 1.0,
+  "first_seen": null,
+  "his_avg": 0.8495,
+  "kind": "redeemed",
+  "left_on_table_per_share": 0.0,
+  "outcome": "Yes",
+  "price_source": "settled price",
+  "profit_per_share": 0.1505,
+  "profit_usd": 196.94,
+  "shares": 1308.57,
+  "slug": "spain-general-election-pp-vox-majority",
+  "title": "Spain General Election: PP + Vox Majority?",
+  "token": "33496498519970071859313820280326245409180928812008476783909543753184880734152",
+  "ts": "2026-11-30T06:50:38Z"
  }
 ]
