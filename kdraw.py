@@ -309,6 +309,268 @@ def fetch(only=None):
             return
 
 
+# ================================================================ analysis (offline)
+BIG = {"KXEPLGAME", "KXLALIGAGAME", "KXSERIEAGAME", "KXBUNDESLIGAGAME", "KXLIGUE1GAME", "KXUCLGAME", "KXUELGAME"}
+HOLD = int(dt.datetime(2026, 11, 10, tzinfo=dt.timezone.utc).timestamp())   # soccer_draw's 21 Dec holdout starts here
+STAKE = 10.0
+TRIES = collections.Counter()
+
+
+def fixq(rows):
+    vals = [x for r in rows for x in (r[1], r[2]) if x is not None]
+    if vals and any(0 < x < 0.99 for x in vals) and max(vals) <= 1.01:
+        for r in rows:
+            for i in (1, 2, 4, 5, 6):
+                if r[i] is not None:
+                    r[i] = round(r[i] * 100, 2)
+
+
+def at(rows, T):
+    """bid, ask (cents) of the last candle ending at or before T (a real quote), and its time."""
+    q = None
+    for r in rows:
+        if r[0] > T:
+            break
+        if r[1] is not None and r[2] is not None and r[2] > 0:
+            q = (r[1], r[2], r[0])
+    return q
+
+
+def kfee(C, p, mult=1.0):
+    return math.ceil(0.07 * mult * C * p * (1 - p) * 100 - 1e-9) / 100
+
+
+def bet(g, t, price_c, won, extra=0.0, maker=False):
+    p = min(0.99, (price_c + extra) / 100)
+    C = max(1, int(STAKE / p))
+    fee = 0.0 if maker else kfee(C, p, g.get("fm", 1.0))
+    return dict(ev=g["ev"], t=t, cost=round(C * p + fee, 4), pay=float(C if won else 0), sh=C, px=p, lg=g["s"], fee=fee)
+
+
+def load():
+    mk = rj(os.path.join(CACHE, "markets.json.gz"), {}) or {}
+    cs = rj(os.path.join(CACHE, "candles.json.gz"), {}) or {}
+    ser = rj(os.path.join(CACHE, "series.json.gz"), {}) or {}
+    evs = collections.defaultdict(list)
+    for m in mk.values():
+        evs[m["ev"]].append(m)
+    games, skip = [], collections.Counter()
+    for ev, ms in evs.items():
+        tie = [m for m in ms if m["tie"]]
+        sides = [m for m in ms if not m["tie"]]
+        if len(tie) != 1 or len(sides) != 2 or sum(m["res"] == "yes" for m in ms) != 1:
+            skip["shape"] += 1
+            continue
+        tm = tie[0]
+        rows = cs.get(tm["t"])
+        if not rows:
+            skip["no candles"] += 1
+            continue
+        fixq(rows)
+        s = ev.split("-")[0]
+        g = {"ev": ev, "s": s, "start": tm["start"], "won": tm["res"] == "yes", "rows": rows, "vol": tm["vol"],
+             "fm": float((ser.get(s) or {}).get("fee_mult") or 1.0), "big": s in BIG, "sides": []}
+        for m in sides:
+            r2 = cs.get(m["t"]) or []
+            fixq(r2)
+            g["sides"].append({"name": m["name"], "won": m["res"] == "yes", "rows": r2})
+        games.append(g)
+    games.sort(key=lambda g: g["start"])
+    return games, skip
+
+
+def p100(bets):
+    c = sum(b["cost"] for b in bets)
+    return 100 * sum(b["pay"] - b["cost"] for b in bets) / c if c else 0.0
+
+
+def band(bets, z=1.645):
+    """90% luck range per $100, one game = one bet."""
+    if len(bets) < 3:
+        return None
+    c = [b["cost"] for b in bets]
+    pr = [b["pay"] - b["cost"] for b in bets]
+    mc = sum(c) / len(c)
+    r = sum(pr) / sum(c)
+    var = sum((x - r * y) ** 2 for x, y in zip(pr, c)) / (len(c) - 1)
+    se = math.sqrt(var / len(c)) / mc
+    return 100 * (r - z * se), 100 * (r + z * se)
+
+
+def rowtxt(name, bets, mid=None):
+    if not bets:
+        return f"| {name} | 0 | | | | |"
+    won = sum(1 for b in bets if b["pay"] > 0)
+    avg = sum(b["px"] for b in bets) / len(bets) * 100
+    bd = band(bets)
+    bds = f"{bd[0]:+.2f} to {bd[1]:+.2f}" if bd else ""
+    if mid is None:
+        ts = sorted(b["t"] for b in bets)
+        mid = ts[len(ts) // 2]
+    h1 = [b for b in bets if b["t"] < mid]
+    h2 = [b for b in bets if b["t"] >= mid]
+    return f"| {name} | {len(bets)} | {won} | {avg:.0f}c | {p100(bets):+.2f} | {bds} | {p100(h1):+.2f} / {p100(h2):+.2f} |"
+
+
+HEAD = ("| What | Games | Draw won | Avg price | Per $100 | 90% luck range | 1st half / 2nd half |\n"
+        "|---|---|---|---|---|---|---|")
+
+
+def snap(g, hours, maxspr=None):
+    """Draw quote `hours` before kickoff; None when the book is empty or the quote is older than 6 h."""
+    T = g["start"] - hours * 3600
+    q = at(g["rows"], T)
+    if not q or T - q[2] > 6 * 3600:
+        return None
+    if maxspr is not None and q[1] - q[0] > maxspr:
+        return None
+    return q
+
+
+def rule(games, hours=24, lo=15, hi=50, extra=0.0, maxspr=None, pick=None, maker=False):
+    out = []
+    for g in games:
+        if pick and not pick(g):
+            continue
+        q = snap(g, hours, maxspr)
+        if not q:
+            continue
+        bid, ask, _ = q
+        if maker:
+            b = bid + 1
+            if b >= ask or not (lo <= b < hi):
+                continue
+            T = g["start"] - hours * 3600
+            filled = any(r[5] is not None and r[5] <= b for r in g["rows"] if T + 1 <= r[0] <= g["start"])
+            if not filled:
+                continue
+            out.append(bet(g, T, b, g["won"], maker=True))
+            continue
+        if not (lo <= ask < hi):
+            continue
+        out.append(bet(g, g["start"] - hours * 3600, ask, g["won"], extra))
+    return out
+
+
+def fav(g, hours=24):
+    """the dearer side's mid price at the snapshot (how lopsided the game is)."""
+    best = None
+    for X in g["sides"]:
+        q = at(X["rows"], g["start"] - hours * 3600)
+        if q:
+            m = (q[0] + q[1]) / 2
+            best = m if best is None else max(best, m)
+    return best
+
+
+def report(log=True):
+    import exam
+    games, skip = load()
+    seen = [g for g in games if g["start"] < HOLD]
+    later = [g for g in games if g["start"] >= HOLD]
+    L = []
+    w = L.append
+    w("# Soccer draws on Kalshi (kdraw.py)\n")
+    w(f"Generated {dt.datetime.now(dt.timezone.utc):%Y-%m-%dT%H:%MZ}. Research only, paper only.\n")
+    t0 = dt.datetime.fromtimestamp(seen[0]["start"], dt.timezone.utc) if seen else None
+    w(f"Games with a Tie market and hourly prices: {len(games)} ({len(seen)} before 10 Nov 2026 used here, "
+      f"{len(later)} from 10 Nov on kept unseen for soccer_draw's 21 Dec holdout). First game {t0:%Y-%m-%d}. Skipped: {dict(skip)}.\n")
+    lg = collections.Counter(g["s"] for g in seen)
+    w(f"Leagues: {len(lg)}. Biggest: " + ", ".join(f"{k} {v}" for k, v in lg.most_common(25)) + "\n")
+    w("Buy = Kalshi's real sell offer (hourly candle close) at that hour + Kalshi's fee, $10 a game, held to the result. "
+      "Draw = full time (90 min + stoppage). One game = one bet.\n")
+    # ---- the Polymarket rule copied
+    w("## 1. Our Polymarket rule, copied to Kalshi (draw at 15-50c, 24 h before kickoff)\n")
+    w(HEAD)
+    base = rule(seen)
+    TRIES["base"] += 1
+    w(rowtxt("24 h before, at the offer + fee", base))
+    for x in (1, 2):
+        w(rowtxt(f"24 h before, {x}c more a share", rule(seen, extra=x)))
+    for h in (6, 1):
+        w(rowtxt(f"{h} h before", rule(seen, hours=h)))
+        TRIES["hours"] += 1
+    w(rowtxt("24 h, offer-bid gap at most 3c", rule(seen, maxspr=3)))
+    w(rowtxt("24 h, waiting bid 1c above the best bid, no fee (fills when the offer later reaches our bid)", rule(seen, maker=True)))
+    TRIES["variants"] += 4
+    w("")
+    w("## 2. Where it lives\n")
+    w("### By draw price (24 h before)\n")
+    w(HEAD)
+    for lo, hi in ((15, 22), (22, 27), (27, 32), (32, 50)):
+        w(rowtxt(f"{lo}-{hi}c", rule(seen, lo=lo, hi=hi)))
+        TRIES["price"] += 1
+    w("\n### Big leagues vs the rest (24 h before, 15-50c)\n")
+    w(HEAD)
+    w(rowtxt("Big 7 (EPL, La Liga, Serie A, Bundesliga, Ligue 1, UCL, UEL)", rule(seen, pick=lambda g: g["big"])))
+    w(rowtxt("All other leagues", rule(seen, pick=lambda g: not g["big"])))
+    w(rowtxt("Other leagues, 22-32c", rule(seen, lo=22, hi=32, pick=lambda g: not g["big"])))
+    TRIES["league"] += 3
+    w("\n### By league (24 h before, 15-50c, leagues with 40+ bets)\n")
+    w(HEAD)
+    bl = collections.defaultdict(list)
+    for b in base:
+        bl[b["lg"]].append(b)
+    for k, v in sorted(bl.items(), key=lambda kv: -len(kv[1])):
+        if len(v) >= 40:
+            w(rowtxt(k, v))
+            TRIES["league1"] += 1
+    w("\n### By month (24 h before, 15-50c)\n")
+    w(HEAD)
+    bm = collections.defaultdict(list)
+    for b in base:
+        bm[dt.datetime.fromtimestamp(b["t"], dt.timezone.utc).strftime("%Y-%m")].append(b)
+    for k in sorted(bm):
+        w(rowtxt(k, bm[k]))
+    # ---- backward look
+    w("\n## 3. Backward look: what did the draws that came in have in common?\n")
+    w("Each cut = draws bought 24 h before at the offer + fee, 15-50c. Cuts found this way are 'found by looking'.\n")
+    w(HEAD)
+    cuts = []
+
+    def addcut(name, pick):
+        bs = rule(seen, pick=pick)
+        TRIES["backward"] += 1
+        cuts.append((name, bs))
+        w(rowtxt(name, bs))
+    for lo, hi in ((0, 55), (55, 65), (65, 75), (75, 101)):
+        addcut(f"favourite at {lo}-{hi}c", lambda g, lo=lo, hi=hi: (fav(g) or 0) >= lo and (fav(g) or 0) < hi)
+
+    def move(g):
+        a = snap(g, 24)
+        b = snap(g, 1)
+        return (b[1] - a[1]) if a and b else None
+    addcut("draw price rose 2c+ by kickoff (later info)", lambda g: (move(g) or 0) >= 2)
+    addcut("draw price fell 2c+ by kickoff (later info)", lambda g: (move(g) or 0) <= -2)
+    for d, nm in ((5, "Saturday"), (6, "Sunday")):
+        addcut(nm, lambda g, d=d: dt.datetime.fromtimestamp(g["start"], dt.timezone.utc).weekday() == d)
+    addcut("weekday (Mon-Fri)", lambda g: dt.datetime.fromtimestamp(g["start"], dt.timezone.utc).weekday() < 5)
+    addcut("thin game (under 5,000 contracts traded in all)", lambda g: g["vol"] < 5000)
+    addcut("busy game (50,000+ contracts)", lambda g: g["vol"] >= 50000)
+    addcut("women's leagues", lambda g: g["s"].endswith("WGAME") or "WSL" in g["s"] or "NWSL" in g["s"] or "SWPL" in g["s"] or "FRAPLW" in g["s"])
+    addcut("cups (CUP / POKAL / COPA / TACA)", lambda g: any(x in g["s"] for x in ("CUP", "POKAL", "COPA", "TACA", "TROPHY")))
+    w("")
+    w("## 4. The exam\n")
+    w("```")
+    ntries = sum(TRIES.values())
+    card = exam.score(base, "Kalshi soccer draw at 15-50c, 24h before (soccer_draw copied)", tries=ntries,
+                      src="kdraw.py report", log=log, quiet=True)
+    w(json.dumps({k: card.get(k) for k in ("bets", "groups", "per100", "verdict", "luck_tries")}, default=str))
+    other = rule(seen, pick=lambda g: not g["big"])
+    card2 = exam.score(other, "Kalshi soccer draw, smaller leagues only, 15-50c 24h before", tries=ntries,
+                       src="kdraw.py report", log=log, quiet=True)
+    w(json.dumps({k: card2.get(k) for k in ("bets", "groups", "per100", "verdict", "luck_tries")}, default=str))
+    w("```")
+    w(f"\nVersions looked at: {ntries} ({dict(TRIES)}).\n")
+    w("## 5. Biggest single results (24 h rule)\n")
+    for b in sorted(base, key=lambda b: -(b["pay"] - b["cost"]))[:5]:
+        w(f"- {b['ev']} bought at {b['px'] * 100:.0f}c, cost ${b['cost']:.2f}, back ${b['pay']:.2f}")
+    os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    with open(OUT, "w") as f:
+        f.write("\n".join(L) + "\n")
+    print("\n".join(L))
+
+
 def main():
     a = sys.argv[1:] or ["peek"]
     if a[0] == "peek":
