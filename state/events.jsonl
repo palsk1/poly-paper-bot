@@ -48585,3 +48585,6 @@
 {"filled": 19.0, "pnl": 0.266, "price": 0.986, "side": "yes", "through": true, "ticker": "KXETH15M-26NOV291915-15", "track": "kc_maker_pct", "ts": "2026-11-30T00:17:52Z", "type": "kmaker_fill"}
 {"filled": 19.0, "pnl": 0.152, "price": 0.992, "side": "yes", "through": true, "ticker": "KXSOL15M-26NOV291915-15", "track": "kc_maker_pct", "ts": "2026-11-30T00:17:52Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": false, "ticker": "KXBNB15M-26NOV291915-15", "track": "kc_maker_safe_kprice", "ts": "2026-11-30T00:17:52Z", "type": "kmaker_fill"}
+{"cost": 4.5045, "title": "Will the price of Bitcoin be above $64,000 on December 3?", "token": "34367337259139006734973085218175864242889557048743268839414250504388177698517", "track": "crypto_no", "ts": "2026-11-30T00:30:44Z", "type": "skip_no_cash"}
+{"pnl": 0.9, "price": 0.91, "shares": 10.0, "side": "no", "ticker": "KXLIGAPORTUGALSPREAD-26NOV29FCPSPO-FCP3", "track": "kalshi_patient", "ts": "2026-11-30T00:31:06Z", "type": "kpatient_result"}
+{"pnl": 0.8, "price": 0.92, "shares": 10.0, "side": "no", "ticker": "KXNFL1H-26NOV29SEASF-TIE", "track": "kalshi_patient", "ts": "2026-11-30T00:31:06Z", "type": "kpatient_result"}
