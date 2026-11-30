@@ -1,10 +1,10 @@
 # Any pattern in Kalshi soccer games (kteams.py)
 
-Generated 2026-11-30T17:48Z. Research only, paper only.
+Generated 2026-11-30T20:16Z. Research only, paper only.
 
 Games with all three markets priced: 22108 before 10 Nov 2026 (9926 before 1 Jul 2026 to look in, 12182 from 1 Jul to 9 Nov to check). Games from 10 Nov stay unseen. Buy Yes = the real sell offer; buy No = 100 minus the real best bid; Kalshi's fee; $10 a bet; one game = one bet per line; favourite / underdog = the dearer / cheaper team at that hour; home = first team in Kalshi's ticker.
 
-**Verdict (30 Nov): one thin lean, the long-shot team's No. No track unless Jan says go.**
+**Verdict (30 Nov): one thin lean, the long-shot team's No. Dropped (Jan: "Doesn't seem worth it"), no track. Don't redo.**
 
 - Kalshi prices soccer games well. Favourites win a hair more than their price, and teams priced under 10c win about 4 in 100 against the 7 the price says. That is the only crack.
 - The lean: 6 hours before kickoff, buy No on a team whose middle price is under 10c (you pay about 94c and get $1 if they don't win). All 1,747 games before 10 Nov: +$1.16 per $100, 11 of 17 months ahead (all 6 behind months were small or early), $192 profit on $16,500 bet at $10 a game. Away long shots: look games +$1.91, check games +$0.68 (695 bets), exam "Promising, needs more bets".

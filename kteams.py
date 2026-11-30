@@ -30,7 +30,7 @@ HOURS = (24, 6, 1)
 BANDS = [(0, 10), (10, 20), (20, 30), (30, 40), (40, 50), (50, 60), (60, 70), (70, 80), (80, 90), (90, 100)]
 TRIES = collections.Counter()
 
-VERDICT = """**Verdict (30 Nov): one thin lean, the long-shot team's No. No track unless Jan says go.**
+VERDICT = """**Verdict (30 Nov): one thin lean, the long-shot team's No. Dropped (Jan: "Doesn't seem worth it"), no track. Don't redo.**
 
 - Kalshi prices soccer games well. Favourites win a hair more than their price, and teams priced under 10c win about 4 in 100 against the 7 the price says. That is the only crack.
 - The lean: 6 hours before kickoff, buy No on a team whose middle price is under 10c (you pay about 94c and get $1 if they don't win). All 1,747 games before 10 Nov: +$1.16 per $100, 11 of 17 months ahead (all 6 behind months were small or early), $192 profit on $16,500 bet at $10 a game. Away long shots: look games +$1.91, check games +$0.68 (695 bets), exam "Promising, needs more bets".
