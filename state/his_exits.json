@@ -767,5 +767,25 @@
   "title": "Strait of Hormuz traffic returns to normal by November 30?",
   "token": "106375876055695859045413141458606643340242853794519126089005356920987236120368",
   "ts": "2026-11-26T16:44:16Z"
+ },
+ {
+  "days_left": -0.2,
+  "early": false,
+  "end": "2026-11-30",
+  "event_slug": "spain-general-election-winner",
+  "exit_price": 1.0,
+  "first_seen": null,
+  "his_avg": 0.8099,
+  "kind": "redeemed",
+  "left_on_table_per_share": 0.0,
+  "outcome": "Yes",
+  "price_source": "settled price",
+  "profit_per_share": 0.1901,
+  "profit_usd": 97.25,
+  "shares": 511.58,
+  "slug": "will-pp-win-the-most-seats-in-the-2026-spanish-general-election",
+  "title": "Will PP win the most seats in the 2026 Spanish general election?",
+  "token": "16776682188052117519689891208085293054849422310072397287583657274883056961244",
+  "ts": "2026-11-30T05:35:27Z"
  }
 ]
