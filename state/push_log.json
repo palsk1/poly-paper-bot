@@ -88,16 +88,10 @@
   "2026-11-30": {
    "failed": 0,
    "muted": 56,
-   "sent": 6
+   "sent": 7
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[endgame_sell98] FLIP: a 'sure thing' lost ($-4.88)",
-   "track": null,
-   "ts": "2026-11-21T03:50:59Z"
-  },
   {
    "result": "sent",
    "title": "[momentum_week] bought 2 (practice money)",
@@ -1291,6 +1285,12 @@
    "title": "Paper top 10",
    "track": null,
    "ts": "2026-11-30T05:06:23Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] bought 1 (practice money)",
+   "track": "panic_fade_4c",
+   "ts": "2026-11-30T08:56:58Z"
   }
  ]
 }
