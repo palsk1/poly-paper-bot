@@ -48743,3 +48743,26 @@
 {"minutes_left": 3.26, "price": 0.993, "queue": 2312.88, "shares": 10, "side": "no", "ticker": "KXXRP15M-26NOV292030-30", "track": "kc_maker_safe_usd_nobtc", "ts": "2026-11-30T01:26:52Z", "type": "kmaker_order"}
 {"minutes_left": 3.26, "price": 0.993, "queue": 2312.88, "shares": 20, "side": "no", "ticker": "KXXRP15M-26NOV292030-30", "track": "kc_maker_pct", "ts": "2026-11-30T01:26:52Z", "type": "kmaker_order"}
 {"minutes_left": 3.26, "price": 0.993, "queue": 2312.88, "shares": 10, "side": "no", "ticker": "KXXRP15M-26NOV292030-30", "track": "kc_maker_safe_kprice", "ts": "2026-11-30T01:26:52Z", "type": "kmaker_order"}
+{"outcome": "No", "pnl": -0.3485, "price": 0.86, "reason": "wallet exit (book)", "title": "Will Anthropic have the best AI model on December 15, 2026?", "token": "34734042939138770617081621928869036911560401726205493008417666884079997569134", "track": "w_lpgb", "ts": "2026-11-30T01:30:55Z", "type": "paper_close"}
+{"outcome": "No", "pnl": -0.3485, "price": 0.86, "reason": "wallet exit (book)", "title": "Will Anthropic have the best AI model on December 15, 2026?", "token": "34734042939138770617081621928869036911560401726205493008417666884079997569134", "track": "wb_lpgb", "ts": "2026-11-30T01:30:56Z", "type": "paper_close"}
+{"cost": 4.5541, "title": "Will the price of Solana be above $80 on December 6?", "token": "7090619353456231394139243857628235060500347434086618978123021980957982286737", "track": "crypto_no", "ts": "2026-11-30T01:35:22Z", "type": "skip_no_cash"}
+{"filled": 10.0, "pnl": 0.17, "price": 0.983, "side": "no", "through": true, "ticker": "KXBNB15M-26NOV292030-30", "track": "kc_maker", "ts": "2026-11-30T01:35:36Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.21, "price": 0.979, "side": "no", "through": true, "ticker": "KXBTC15M-26NOV292030-30", "track": "kc_maker", "ts": "2026-11-30T01:35:39Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.13, "price": 0.987, "side": "no", "through": true, "ticker": "KXDOGE15M-26NOV292030-30", "track": "kc_maker", "ts": "2026-11-30T01:35:40Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.11, "price": 0.989, "side": "no", "through": true, "ticker": "KXETH15M-26NOV292030-30", "track": "kc_maker", "ts": "2026-11-30T01:35:40Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.17, "price": 0.983, "side": "no", "through": true, "ticker": "KXHYPE15M-26NOV292030-30", "track": "kc_maker", "ts": "2026-11-30T01:35:40Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.17, "price": 0.983, "side": "no", "through": true, "ticker": "KXBNB15M-26NOV292030-30", "track": "kc_maker_mid", "ts": "2026-11-30T01:35:41Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.21, "price": 0.979, "side": "no", "through": true, "ticker": "KXBTC15M-26NOV292030-30", "track": "kc_maker_mid", "ts": "2026-11-30T01:35:41Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.13, "price": 0.987, "side": "no", "through": true, "ticker": "KXDOGE15M-26NOV292030-30", "track": "kc_maker_mid", "ts": "2026-11-30T01:35:41Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.11, "price": 0.989, "side": "no", "through": true, "ticker": "KXETH15M-26NOV292030-30", "track": "kc_maker_mid", "ts": "2026-11-30T01:35:41Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.17, "price": 0.983, "side": "no", "through": true, "ticker": "KXHYPE15M-26NOV292030-30", "track": "kc_maker_mid", "ts": "2026-11-30T01:35:41Z", "type": "kmaker_fill"}
+{"filled": 20.0, "pnl": 0.34, "price": 0.983, "side": "no", "through": true, "ticker": "KXBNB15M-26NOV292030-30", "track": "kc_maker_pct", "ts": "2026-11-30T01:35:41Z", "type": "kmaker_fill"}
+{"filled": 20.0, "pnl": 0.42, "price": 0.979, "side": "no", "through": true, "ticker": "KXBTC15M-26NOV292030-30", "track": "kc_maker_pct", "ts": "2026-11-30T01:35:41Z", "type": "kmaker_fill"}
+{"filled": 20.0, "pnl": 0.26, "price": 0.987, "side": "no", "through": true, "ticker": "KXDOGE15M-26NOV292030-30", "track": "kc_maker_pct", "ts": "2026-11-30T01:35:41Z", "type": "kmaker_fill"}
+{"filled": 20.0, "pnl": 0.22, "price": 0.989, "side": "no", "through": true, "ticker": "KXETH15M-26NOV292030-30", "track": "kc_maker_pct", "ts": "2026-11-30T01:35:41Z", "type": "kmaker_fill"}
+{"filled": 20.0, "pnl": 0.34, "price": 0.983, "side": "no", "through": true, "ticker": "KXHYPE15M-26NOV292030-30", "track": "kc_maker_pct", "ts": "2026-11-30T01:35:41Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.11, "price": 0.989, "side": "no", "through": true, "ticker": "KXETH15M-26NOV292030-30", "track": "kc_maker_safe_kprice", "ts": "2026-11-30T01:35:41Z", "type": "kmaker_fill"}
+{"kind": "other", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXONPOS-26DEC03-T125.5", "track": "kalshi_patient", "ts": "2026-11-30T01:36:08Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.97, "shares": 10, "side": "yes", "ticker": "KXALANIPOS-26DEC03-T150", "track": "kalshi_patient", "ts": "2026-11-30T01:36:08Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.92, "shares": 10, "side": "yes", "ticker": "KXALDICC-26DEC05-T89", "track": "kalshi_patient", "ts": "2026-11-30T01:36:08Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXBTC-26NOV3017-B59125", "track": "kalshi_patient", "ts": "2026-11-30T01:36:08Z", "type": "kpatient_order"}
