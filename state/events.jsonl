@@ -51784,3 +51784,17 @@
 {"fee": 0.0015, "outcome": "No", "price": 0.969, "shares": 5, "title": "Will Ethereum reach $1,700 in November?", "token": "99673215638058215945289160336712292480813217824173550857815208900223175680910", "track": "endgame_sell98", "ts": "2026-11-30T21:25:09Z", "type": "paper_buy"}
 {"minutes_left": 4.84, "price": 0.982, "queue": 8.0, "shares": 10, "side": "no", "ticker": "KXBNB15M-26NOV301630-30", "track": "kc_maker", "ts": "2026-11-30T21:25:10Z", "type": "kmaker_order"}
 {"minutes_left": 4.84, "price": 0.982, "queue": 8.0, "shares": 16, "side": "no", "ticker": "KXBNB15M-26NOV301630-30", "track": "kc_maker_pct", "ts": "2026-11-30T21:25:10Z", "type": "kmaker_order"}
+{"outcome": "No", "pnl": 0.9115, "price": 1.0, "reason": "resolved", "title": "Will Microsoft (MSFT) close above $495 end of November?", "token": "17463072171191637740962809821265441343935331615925175431783030957648038735383", "track": "stock_no", "ts": "2026-11-30T21:26:14Z", "type": "paper_close"}
+{"minutes_left": 2.64, "price": 0.988, "queue": 657.03, "shares": 10, "side": "no", "ticker": "KXBTC15M-26NOV301630-30", "track": "kc_maker", "ts": "2026-11-30T21:27:21Z", "type": "kmaker_order"}
+{"minutes_left": 2.64, "price": 0.988, "queue": 657.03, "shares": 16, "side": "no", "ticker": "KXBTC15M-26NOV301630-30", "track": "kc_maker_pct", "ts": "2026-11-30T21:27:22Z", "type": "kmaker_order"}
+{"minutes_left": 2.64, "price": 0.996, "queue": 478.41, "shares": 10, "side": "no", "ticker": "KXDOGE15M-26NOV301630-30", "track": "kc_maker", "ts": "2026-11-30T21:27:22Z", "type": "kmaker_order"}
+{"minutes_left": 2.64, "price": 0.996, "queue": 478.41, "shares": 10, "side": "no", "ticker": "KXDOGE15M-26NOV301630-30", "track": "kc_maker_mid", "ts": "2026-11-30T21:27:23Z", "type": "kmaker_order"}
+{"minutes_left": 2.64, "price": 0.996, "queue": 478.41, "shares": 16, "side": "no", "ticker": "KXDOGE15M-26NOV301630-30", "track": "kc_maker_pct", "ts": "2026-11-30T21:27:23Z", "type": "kmaker_order"}
+{"minutes_left": 2.64, "price": 0.991, "queue": 267.98, "shares": 10, "side": "no", "ticker": "KXETH15M-26NOV301630-30", "track": "kc_maker", "ts": "2026-11-30T21:27:23Z", "type": "kmaker_order"}
+{"minutes_left": 2.64, "price": 0.991, "queue": 267.98, "shares": 16, "side": "no", "ticker": "KXETH15M-26NOV301630-30", "track": "kc_maker_pct", "ts": "2026-11-30T21:27:24Z", "type": "kmaker_order"}
+{"minutes_left": 2.64, "price": 0.98, "queue": 0.01, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26NOV301630-30", "track": "kc_maker", "ts": "2026-11-30T21:27:24Z", "type": "kmaker_order"}
+{"minutes_left": 2.64, "price": 0.98, "queue": 0.01, "shares": 16, "side": "no", "ticker": "KXHYPE15M-26NOV301630-30", "track": "kc_maker_pct", "ts": "2026-11-30T21:27:25Z", "type": "kmaker_order"}
+{"minutes_left": 2.64, "price": 0.958, "queue": 73.0, "shares": 10, "side": "no", "ticker": "KXSOL15M-26NOV301630-30", "track": "kc_maker", "ts": "2026-11-30T21:27:26Z", "type": "kmaker_order"}
+{"minutes_left": 2.64, "price": 0.958, "queue": 73.0, "shares": 16, "side": "no", "ticker": "KXSOL15M-26NOV301630-30", "track": "kc_maker_pct", "ts": "2026-11-30T21:27:26Z", "type": "kmaker_order"}
+{"minutes_left": 2.64, "price": 0.982, "queue": 0, "shares": 10, "side": "no", "ticker": "KXXRP15M-26NOV301630-30", "track": "kc_maker", "ts": "2026-11-30T21:27:27Z", "type": "kmaker_order"}
+{"minutes_left": 2.64, "price": 0.982, "queue": 0, "shares": 16, "side": "no", "ticker": "KXXRP15M-26NOV301630-30", "track": "kc_maker_pct", "ts": "2026-11-30T21:27:27Z", "type": "kmaker_order"}
