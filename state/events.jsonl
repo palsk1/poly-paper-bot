@@ -51005,3 +51005,4 @@
 {"fee": 0.0, "outcome": "Yes", "price": 0.8, "shares": 5, "title": "Will the average Ornn B300 rental price in March 2027 be above $9.00?", "token": "10592460036198542182060614292695980670958932255468017415049077038188574248841", "track": "wb_underperformingforal", "ts": "2026-11-30T15:05:41Z", "type": "paper_buy"}
 {"pnl": 0.9, "price": 0.91, "shares": 10.0, "side": "no", "ticker": "KXBTC-26NOV3010-B58750", "track": "kalshi_patient", "ts": "2026-11-30T15:07:49Z", "type": "kpatient_result"}
 {"pnl": 0.4, "price": 0.96, "shares": 10.0, "side": "no", "ticker": "KXSOLD-26NOV3010-T71.4999", "track": "kalshi_patient", "ts": "2026-11-30T15:07:49Z", "type": "kpatient_result"}
+{"minutes_left": 2.09, "price": 0.998, "queue": 30537.04, "shares": 10, "side": "no", "ticker": "KXGOLD15M-26NOV301015-15", "track": "kc_maker_fxmetal", "ts": "2026-11-30T15:12:59Z", "type": "kmaker_order"}
