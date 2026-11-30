@@ -512,6 +512,104 @@ def run():
     print("\n".join(L))
 
 
+def plain():
+    """30 Nov, Jan: was plain kc_maker's good live run (9-29 Nov) luck? Same 126 days and same windows as `run`,
+    plain kc_maker vs kc_maker_safe vs kc_maker_safe_usd, split by month and halves, plus a 'live-like' pool where
+    each window gets one minute from 1-5 (the live track bids whenever its 5-minute run lands). backtest/kplain.md."""
+    import hashlib
+    import exam
+    import kcrypto as kc
+    kx = load_kidx()
+    windows = [w for w in kc.load_windows() if kx.get(w["s"]) and kx[w["s"]][0]]
+    day = lambda x: dt.datetime.fromtimestamp(x, UTC).date().isoformat()
+    first, last = min(w["close"] for w in windows), max(w["close"] for w in windows)
+    names = ("plain kc_maker (no check)", "kc_maker_safe (Binance)", "kc_maker_safe_usd (Binance + gap)")
+    per_min = {}
+    for m in (1, 2, 3, 4, 5):
+        sigs = kc.signals(windows, m)
+        bys = {s["w"]["t"]: s for s in sigs}
+        f = []
+        for r in kc.variant_trades(sigs, "improve", 0.95, None):
+            if not r["fills"][1]:
+                continue
+            s = bys[r["tk"]]
+            r["z"] = kc.zscore(s["w"], s["t"], m, s["side"])
+            r["zu"] = kc.zscore_usd(s["w"], s["t"], m, s["side"])
+            r["m"] = m
+            if None not in (r["z"], r["zu"]):
+                f.append(r)
+        per_min[m] = {names[0]: f, names[1]: [r for r in f if r["z"] >= 2],
+                      names[2]: [r for r in f if r["z"] >= 2 and r["zu"] >= 2]}
+    # live-like: each window uses one minute picked from its ticker (fixed, not looked at)
+    pick = lambda tk: 1 + int(hashlib.sha1(tk.encode()).hexdigest(), 16) % 5
+    mix = {n: [r for m in per_min for r in per_min[m][n] if pick(r["tk"]) == m] for n in names}
+    L = ["# Plain kc_maker over 4 months: was the good live run luck?", "",
+         f"Generated {bot.iso()}. Code `kdocs.py plain`. Paper only. Jan (30 Nov) said yes to running plain "
+         "kc_maker over the same 4 months the checked versions were tested on.", "",
+         f"{len(windows)} windows, closing {day(first)} to {day(last)}, all 7 coins: the same windows and the same "
+         "bid as `backtest/kprice.md` (one tick in front of the best bid on the leading side, 95c+, filled only from "
+         "real trades). '$10 a day' = average profit a day with $10 bids.", ""]
+    ndays = (last - first) / 86400
+    L += ["## By minutes left", "", "| Minutes left | Track | Bets | Lost | Per $100 | $10 a day |", "|---|---|---|---|---|---|"]
+    for m in per_min:
+        for n in names:
+            row = _row(per_min[m][n])
+            L.append(f"| {m} | {n} | {row['bets']} | {row['lost']} | {money(row['per100'])} | {money(row['usd10'] / ndays)} |")
+    L += ["", "## Live-like mix (each window gets one minute from 1 to 5)", "",
+          "| Track | Bets | Lost | Per $100 | $10 a day |", "|---|---|---|---|---|"]
+    for n in names:
+        row = _row(mix[n])
+        L.append(f"| {n} | {row['bets']} | {row['lost']} | {money(row['per100'])} | {money(row['usd10'] / ndays)} |")
+    # by month and by 2-week block, live-like mix
+    def blocks(key):
+        out = {}
+        for n in names:
+            for r in mix[n]:
+                out.setdefault(key(r["t"]), {}).setdefault(n, []).append(r)
+        return out
+    month = blocks(lambda t: dt.datetime.fromtimestamp(t, UTC).strftime("%Y-%m"))
+    L += ["", "## By month (live-like mix, $10 bets, profit in the month / lost bets)", "",
+          "| Month | " + " | ".join(names) + " |", "|---|---|---|---|"]
+    for k in sorted(month):
+        cells = []
+        for n in names:
+            row = _row(month[k].get(n, []))
+            cells.append(f"{money(row['usd10'])} ({row['bets']} bets, {row['lost']} lost, {money(row['per100'])} per $100)")
+        L.append(f"| {k} | " + " | ".join(cells) + " |")
+    t0 = first
+    two = blocks(lambda t: int((t - t0) // (14 * 86400)))
+    L += ["", "## By 2-week block (live-like mix, profit at $10 bets)", "",
+          "| Block starting | " + " | ".join(names) + " |", "|---|---|---|---|"]
+    ahead = {n: 0 for n in names}
+    for k in sorted(two):
+        cells = []
+        for n in names:
+            row = _row(two[k].get(n, []))
+            ahead[n] += row["usd10"] > 0
+            cells.append(money(row["usd10"]))
+        L.append(f"| {day(t0 + k * 14 * 86400)} | " + " | ".join(cells) + " |")
+    L += ["", "Blocks ahead: " + ", ".join(f"{n} {ahead[n]} of {len(two)}" for n in names), ""]
+    # worst days
+    L += ["## Worst days (live-like mix, $10 bets)", ""]
+    for n in names:
+        d = {}
+        for r in mix[n]:
+            d[day(r["t"])] = d.get(day(r["t"]), 0.0) + ((1.0 if r["won"] else 0.0) - r["price"]) / r["price"] * 10
+        worst = sorted(d.items(), key=lambda x: x[1])[:3]
+        L.append(f"- {n}: " + ", ".join(f"{k} {money(v)}" for k, v in worst)
+                 + f"; days behind {sum(1 for v in d.values() if v < 0)} of {len(d)}")
+    L += ["", "## Exam (live-like mix, $10 bets)", ""]
+    for n in names:
+        bets = [{"cost": r["price"] * 10, "pay": 10.0 if r["won"] else 0.0, "t": r["t"], "ev": r["tk"]} for r in mix[n]]
+        v = exam.score(bets, f"{n}, 126-day re-test, live-like mix", tries=3, src="kdocs.py plain",
+                       note="30 Nov, Jan: was plain kc_maker's good 3 live weeks luck? Same windows as kprice.md.")
+        L.append(f"- {n}: {json.dumps(v, default=str)[:700]}")
+    L.append("")
+    with open(os.path.join(bot.ROOT, "backtest", "kplain.md"), "w") as fh:
+        fh.write("\n".join(L) + "\n")
+    print("\n".join(L))
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "check"
     if cmd == "retest":   # probe kd_retest: kcrypto 125 days + Kalshi's number + kfast tapes, then the report
@@ -522,4 +620,4 @@ if __name__ == "__main__":
         kfast.fetch(int(os.environ.get("KF_DAYS", 14)))
         run()
     else:
-        {"check": check, "depth": depth, "agree": agree, "fetch": fetch, "run": run}[cmd]()
+        {"check": check, "depth": depth, "agree": agree, "fetch": fetch, "run": run, "plain": plain}[cmd]()

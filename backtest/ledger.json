@@ -4387,6 +4387,45 @@
    "verdict": "Losing",
    "status": "dropped",
    "src": "kdraw.py report"
+  },
+  {
+   "id": "plain_kc_maker_no_check_126_day_re_test_live_like_mix",
+   "date": "2026-11-30",
+   "what": "plain kc_maker (no check), 126-day re-test, live-like mix",
+   "tries": 3,
+   "bets": 25284,
+   "groups": 25284,
+   "per100": 0.12,
+   "floor100": -0.16,
+   "verdict": "Ahead, but could be luck",
+   "status": "dropped",
+   "src": "kdocs.py plain"
+  },
+  {
+   "id": "kc_maker_safe_binance_126_day_re_test_live_like_mix",
+   "date": "2026-11-30",
+   "what": "kc_maker_safe (Binance), 126-day re-test, live-like mix",
+   "tries": 3,
+   "bets": 13556,
+   "groups": 13556,
+   "per100": 0.36,
+   "floor100": 0.06,
+   "verdict": "Looks real",
+   "status": "open",
+   "src": "kdocs.py plain"
+  },
+  {
+   "id": "kc_maker_safe_usd_binance_gap_126_day_re_test_live_like_mix",
+   "date": "2026-11-30",
+   "what": "kc_maker_safe_usd (Binance + gap), 126-day re-test, live-like mix",
+   "tries": 3,
+   "bets": 9649,
+   "groups": 9649,
+   "per100": 0.52,
+   "floor100": 0.27,
+   "verdict": "Looks real",
+   "status": "open",
+   "src": "kdocs.py plain"
   }
  ]
 }
