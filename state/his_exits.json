@@ -828,5 +828,25 @@
   "title": "Spain General Election: PP + Vox Majority?",
   "token": "33496498519970071859313820280326245409180928812008476783909543753184880734152",
   "ts": "2026-11-30T06:50:38Z"
+ },
+ {
+  "days_left": -0.8,
+  "early": true,
+  "end": "2026-11-30",
+  "event_slug": "next-prime-minister-of-spain-20260625005215443",
+  "exit_price": 0.996,
+  "first_seen": null,
+  "his_avg": 0.9066,
+  "kind": "sold",
+  "left_on_table_per_share": 0.004,
+  "outcome": "No",
+  "price_source": "his trades",
+  "profit_per_share": 0.0894,
+  "profit_usd": 35.52,
+  "shares": 397.34,
+  "slug": "will-pedro-sanchez-be-the-next-prime-minister-of-spain-20260625005710096",
+  "title": "Will Pedro S\u00e1nchez be the next Prime Minister of Spain?",
+  "token": "35291645172588917457521605652032084946130296187859859151580316412122619317107",
+  "ts": "2026-11-30T18:50:38Z"
  }
 ]
