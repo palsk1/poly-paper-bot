@@ -2981,6 +2981,8 @@ KMAKER_SPOT = {"KXBTC15M": "BTCUSDT", "KXETH15M": "ETHUSDT", "KXSOL15M": "SOLUSD
                "KXDOGE15M": "DOGEUSDT", "KXHYPE15M": "HYPEUSDT", "KXBNB15M": "BNBUSDT",
                "KXNEAR15M": "NEARUSDT", "KXZEC15M": "ZECUSDT"}   # NEAR / Zcash: paper only (27 Nov, backtest/kgrow15.md)
 _kmaker_spot = {}
+KMAKER_SPOT_MAX_AGE_S = 150   # the newest 1-minute candle starts at most ~60 s ago when the feed is alive; older than
+                              # this and the price is stale, so every kc_maker z check answers None (no bid)
 
 
 def kmaker_z(series, strike, minutes_left, side, open_ts=None):
@@ -2998,7 +3000,12 @@ def kmaker_z(series, strike, minutes_left, side, open_ts=None):
             closes = [fnum(k[4]) for k in ks]
             rets = [math.log(b / a) for a, b in zip(closes[:-1], closes[1:]) if a > 0 and b > 0][-60:]
             by_t = {int(fnum(k[0])) // 1000: fnum(k[4]) for k in ks}
-            _kmaker_spot[sym] = (closes[-1], math.sqrt(sum(r * r for r in rets) / len(rets)), by_t) if len(rets) >= 30 else None
+            age = now().timestamp() - max(by_t) if by_t else 1e9
+            if age > KMAKER_SPOT_MAX_AGE_S:   # 1 Dec, Jan: "go". Binance's feed is frozen: no price, no bid
+                print(f"binance 1m klines for {sym} are {age:.0f} s old: no z, no bid")
+                _kmaker_spot[sym] = None
+            else:
+                _kmaker_spot[sym] = (closes[-1], math.sqrt(sum(r * r for r in rets) / len(rets)), by_t) if len(rets) >= 30 else None
         except Exception as e:
             print(f"binance 1m klines failed for {sym}: {e}")
             _kmaker_spot[sym] = None

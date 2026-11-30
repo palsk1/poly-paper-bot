@@ -65,10 +65,15 @@ def test_sign():
 BREAK = [[{"exchange_index": 0, "balance": "0.0000"}, {"exchange_index": 2, "balance": "30.0000"}]]
 
 
+STALE = [0]      # seconds the fake Binance feed is behind (0 = alive)
+
+
 def kalshi_fakes(t_close):
     def http_json(url, params=None, retries=3):
         if "/klines" in url:      # Binance: price far above the strike, small moves -> big z
-            t0 = int((t_close - dt.timedelta(minutes=70)).timestamp()) // 60 * 60
+            t0 = (int(bot.now().timestamp()) // 60 - 61) * 60      # newest candle = the running minute (a live feed)
+            if STALE[0]:
+                t0 -= STALE[0]
             op = int((t_close - dt.timedelta(minutes=15)).timestamp())
             return [[(t0 + 60 * i) * 1000, 0, 0, 0, str((101000 if t0 + 60 * i >= op else 100500) + (i % 2))]
                     for i in range(62)]
@@ -107,6 +112,13 @@ def test_kalshi():
     del os.environ["KALSHI_MIN_Z_USD"]
     K.place(book)
     check(len(book.state["open"]) == 1, "Kalshi places one bid per window, not one per loop")
+    stale_book = C.Book("kalshi_stale")
+    STALE[0] = 600
+    K.place(stale_book)
+    STALE[0] = 0
+    check(not stale_book.state["open"], "Kalshi makes no bid when Binance's newest price is 10 minutes old")
+    K.place(stale_book)
+    check(len(stale_book.state["open"]) == 1, "and bids again once Binance's price is fresh")
     at(16, 30)
     K.settle(book)
     check(not book.state["open"] and abs(book.state["realized"] - 4 * (1 - 0.971)) < 1e-6,

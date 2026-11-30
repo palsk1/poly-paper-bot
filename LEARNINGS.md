@@ -67,8 +67,10 @@ A full read of the repo, the real bots' logs and the shared folder, one month be
    `tennis_set` is -$105 on 99 bets (history said a small plus). `kalshi_patient` is behind (-$0.27 per $100 on 1,016)
    and will most likely fail its 1 Jan test. All "could be bad luck" so far, none is a candidate today.
 10. **Housekeeping.** Six research PRs are still open and not merged (#232, #233, #236, #240, #243, #249), so their
-    lessons are not on this page. The real Kalshi bot has no guard against an old Binance price (if Binance's feed
-    stalls, the bot would trust the last number): a small fix, waiting for Jan's go since it touches the real bot.
+    lessons are not on this page. The real Kalshi bot had no guard against an old Binance price (if Binance's feed
+    stalls, the bot would trust the last number). **Fixed 1 Dec (Jan: "go"):** when Binance's newest 1-minute price
+    is more than 150 seconds old, every kc_maker check answers "no price" and no bid is made, paper and real
+    (`bot.KMAKER_SPOT_MAX_AGE_S`). It can only skip bids, never add one.
 
 ## Where we stand (12 Nov, hand-written)
 
