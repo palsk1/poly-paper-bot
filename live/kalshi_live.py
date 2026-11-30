@@ -18,9 +18,14 @@ Settings in ~/.live.env (Jan's file on the server; none of this is in the repo):
   KALSHI_KEY_ID=...                 the API key id from kalshi.com (Account, API keys)
   KALSHI_KEY_FILE=~/.kalshi.key     the private key file kalshi.com gave you (chmod 600)
   LIVE=yes                          without this line it only writes down what it WOULD do
-  KALSHI_USD_PER_ORDER=4            money per bid
-  KALSHI_MAX_OPEN_USD=30            most money in bids at once
-  KALSHI_DAY_LOSS_STOP=10           stop new bids for the rest of the day (UTC) after losing this much
+  KALSHI_BID_SHARE=0.1              every bid is this share of the Crypto money (cash + money in our own bids); a tenth
+                                    since 1 Dec (Jan). 0 = a fixed bid of KALSHI_USD_PER_ORDER
+  KALSHI_MAX_BID_USD=20             a share bid never goes above this (bigger bids are untested)
+  KALSHI_USD_PER_ORDER=4            money per bid when KALSHI_BID_SHARE=0, and in a dry run
+  KALSHI_MAX_OPEN_USD=30            most money in bids at once (with a share bid: this or 7 bids, whichever is more)
+  KALSHI_DAY_LOST_BETS=2            stop new bids for the rest of the day (UTC) after this many lost bids (1 Dec, Jan);
+                                    0 = use KALSHI_DAY_LOSS_STOP dollars instead
+  KALSHI_DAY_LOSS_STOP=10           only when KALSHI_DAY_LOST_BETS=0: stop for the day after losing this much
   KALSHI_MIN_Z_USD=2.3              safety bar after the Binance-vs-Kalshi gap correction (paper twin uses 2.0)
   KALSHI_TOTAL_LOSS_STOP=20         stop for good (writes ~/live-data/STOP-kalshi) after losing this much in total
 """
@@ -207,13 +212,28 @@ def cancel_all(book, why):
     book.save()
 
 
+COINS_AT_ONCE = 7       # one bid per coin can be open in the same round
+
+
+def bid_usd(book, cash):
+    """Money for one bid. Jan, 1 Dec: a tenth of the account, so the bid grows (and shrinks) with the money without
+    him changing it by hand. Account = the Crypto part's cash + what sits in our own open bids (Kalshi's balance
+    leaves that out). Never above KALSHI_MAX_BID_USD. A dry run, or share 0, uses the fixed KALSHI_USD_PER_ORDER."""
+    share = C.envf("KALSHI_BID_SHARE", 0.1)
+    if not C.is_live() or share <= 0 or cash is None:
+        return C.envf("KALSHI_USD_PER_ORDER", 4), None
+    account = cash + book.open_cost()
+    usd = min(C.envf("KALSHI_MAX_BID_USD", 20), min(share, 1.0 / COINS_AT_ONCE) * account)
+    return int(usd * 100) / 100, round(account, 2)
+
+
 def place(book):
     left_q = minutes_to_close()
     r = bot.rules_for(TRACK)
     if not (r.get("min_minutes_left", 0.75) <= left_q <= r.get("max_minutes_left", 5.5) + 0.05):
         return
     bot._kmaker_spot.clear()          # the paper bot keeps these for one run; here every loop needs fresh prices
-    usd = C.envf("KALSHI_USD_PER_ORDER", 4)
+    usd = account = None              # set at the first coin that passes every check (needs the balance)
     max_open = C.envf("KALSHI_MAX_OPEN_USD", 30)
     cash = None
     tries = book.state.setdefault("tries", {})
@@ -250,6 +270,12 @@ def place(book):
             if zu is None or zu < max(r["min_spot_z"], C.envf("KALSHI_MIN_Z_USD", 2.3)):
                 continue                   # real bot only (Jan, 23 Nov): it looks every 15 s, so it caught coins the
                                            # moment they first cleared 2.0; all 3 first real losses sat at 2.1-2.26
+            if usd is None:
+                if C.is_live():
+                    cash = balance()
+                usd, account = bid_usd(book, cash)
+                if account is not None:
+                    max_open = max(max_open, COINS_AT_ONCE * usd)
             shares = max(1, int(usd / price + 1e-9))
             cost = round(shares * price, 4)
             if cost > usd + 1e-6:
@@ -262,9 +288,9 @@ def place(book):
                    "close": C.iso(close), "placed": C.iso(), "minutes_left": round(left, 2), "bid": bid, "ask": ask,
                    "front": front, "queue": round(queue, 2), "spot_z": round(z, 2), "spot_z_usd": round(zu, 2),
                    "day": C.today()}
+            if account is not None:
+                rec["bid_usd"], rec["account"] = usd, account
             if C.is_live():
-                if cash is None:
-                    cash = balance()
                 if cash < cost:
                     tied = round(book.open_cost(), 2)   # money waiting in our own bids comes back within 15 min
                     book.log("skip_no_cash", ticker=tk, crypto_cash=round(cash, 2), cost=cost, in_bids=tied)
@@ -302,6 +328,8 @@ def run():
         C.need("KALSHI_KEY_ID")
     book = C.Book("kalshi")
     book.log("start", rule=TRACK, usd_per_order=C.envf("KALSHI_USD_PER_ORDER", 4),
+             bid_share=C.envf("KALSHI_BID_SHARE", 0.1), max_bid=C.envf("KALSHI_MAX_BID_USD", 20),
+             day_lost_bets=C.day_lost_bets("kalshi"),
              max_open=C.envf("KALSHI_MAX_OPEN_USD", 30), mode="LIVE (real money)" if C.is_live() else "dry run",
              **C.read_balance(balance_log))
     last_up, was_stopped = 0, None

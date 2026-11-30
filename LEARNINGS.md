@@ -48,6 +48,9 @@ A full read of the repo, the real bots' logs and the shared folder, one month be
    step up in December ($4, $7, $10, $20, a week each), which needs about $150 in the account. When the bid goes up
    the loss caps in `~/.live.env` must go up with it (unless Jan changed them: -$10 a day, -$20 in total; one lost $20 bid would stop
    the day). The total stop counts from the start, so after +$23 of profit it now sits $43 below today.
+   **1 Dec, Jan: "set it to 10%", "go with two":** the real bot now bids a tenth of its account by itself (top bid $20,
+   never more than a seventh) and pauses for the day after 2 lost bids. So the bid steps up as the money grows, with
+   no new money needed: $53 gives a $5.31 bid. A lost bid costs a tenth of the account. The total stop is unchanged.
 6. **Everything that works is one bet on one site.** 7 of the dashboard's top 10 are the same Kalshi bid in different
    coats. If Kalshi adds its maker fee to these windows (1c an order would eat a third of a $4 bid's profit), shuts
    Swedish accounts (the ESMA note of 3 Jul 2026, still open, check 5), or more bots queue in front, the plan is gone.
@@ -67,8 +70,10 @@ A full read of the repo, the real bots' logs and the shared folder, one month be
    `tennis_set` is -$105 on 99 bets (history said a small plus). `kalshi_patient` is behind (-$0.27 per $100 on 1,016)
    and will most likely fail its 1 Jan test. All "could be bad luck" so far, none is a candidate today.
 10. **Housekeeping.** Six research PRs are still open and not merged (#232, #233, #236, #240, #243, #249), so their
-    lessons are not on this page. The real Kalshi bot has no guard against an old Binance price (if Binance's feed
-    stalls, the bot would trust the last number): a small fix, waiting for Jan's go since it touches the real bot.
+    lessons are not on this page. The real Kalshi bot had no guard against an old Binance price (if Binance's feed
+    stalls, the bot would trust the last number). **Fixed 1 Dec (Jan: "go"):** when Binance's newest 1-minute price
+    is more than 150 seconds old, every kc_maker check answers "no price" and no bid is made, paper and real
+    (`bot.KMAKER_SPOT_MAX_AGE_S`). It can only skip bids, never add one.
 
 ## Where we stand (12 Nov, hand-written)
 
