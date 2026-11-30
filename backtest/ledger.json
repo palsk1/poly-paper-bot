@@ -4426,6 +4426,45 @@
    "verdict": "Looks real",
    "status": "open",
    "src": "kdocs.py plain"
+  },
+  {
+   "id": "kalshi_soccer_no_on_dog_away_0_10c_6h_before",
+   "date": "2026-11-30",
+   "what": "Kalshi soccer no on dog (away) 0-10c 6h before",
+   "tries": 215,
+   "bets": 1315,
+   "groups": 1315,
+   "per100": 1.26,
+   "floor100": -0.96,
+   "verdict": "Promising, needs more bets",
+   "status": "dropped",
+   "src": "kteams.py report"
+  },
+  {
+   "id": "kalshi_soccer_no_on_dog_home_0_10c_1h_before",
+   "date": "2026-11-30",
+   "what": "Kalshi soccer no on dog (home) 0-10c 1h before",
+   "tries": 215,
+   "bets": 465,
+   "groups": 465,
+   "per100": 0.9,
+   "floor100": -3.05,
+   "verdict": "Ahead, but could be luck",
+   "status": "dropped",
+   "src": "kteams.py report"
+  },
+  {
+   "id": "kalshi_soccer_no_on_dog_home_0_10c_6h_before",
+   "date": "2026-11-30",
+   "what": "Kalshi soccer no on dog (home) 0-10c 6h before",
+   "tries": 215,
+   "bets": 431,
+   "groups": 431,
+   "per100": 1.11,
+   "floor100": -2.96,
+   "verdict": "Ahead, but could be luck",
+   "status": "dropped",
+   "src": "kteams.py report"
   }
  ]
 }

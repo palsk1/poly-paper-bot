@@ -374,7 +374,7 @@ def load():
         for m in sides:
             r2 = cs.get(m["t"]) or []
             fixq(r2)
-            g["sides"].append({"name": m["name"], "won": m["res"] == "yes", "rows": r2})
+            g["sides"].append({"t": m["t"], "name": m["name"], "won": m["res"] == "yes", "rows": r2})
         games.append(g)
     games.sort(key=lambda g: g["start"])
     return games, skip
