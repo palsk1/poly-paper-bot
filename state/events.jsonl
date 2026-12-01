@@ -54072,3 +54072,11 @@
 {"minutes_left": 7.27, "price": 0.983, "queue": 372.0, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC010415-15", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-01T09:07:47Z", "type": "kmaker_order"}
 {"minutes_left": 7.27, "price": 0.984, "queue": 42.06, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC010415-15", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-01T09:07:50Z", "type": "kmaker_order"}
 {"minutes_left": 7.27, "price": 0.991, "queue": 447.0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC010415-15", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-01T09:07:51Z", "type": "kmaker_order"}
+{"fee": 0.001, "outcome": "No", "price": 0.979, "shares": 5, "title": "Will the price of Ethereum be above $1,800 on December 1?", "token": "109545169792593519400279210298934000782434691983119874947597725922116660935368", "track": "endgame_sell98", "ts": "2026-12-01T09:12:51Z", "type": "paper_buy"}
+{"minutes_left": 2.09, "price": 0.996, "queue": 2292.04, "shares": 10, "side": "yes", "ticker": "KXGOLD15M-26DEC010415-15", "track": "kc_maker_fxmetal", "ts": "2026-12-01T09:12:58Z", "type": "kmaker_order"}
+{"minutes_left": 2.09, "price": 0.958, "queue": 0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC010415-15", "track": "kc_maker", "ts": "2026-12-01T09:12:58Z", "type": "kmaker_order"}
+{"minutes_left": 2.09, "price": 0.958, "queue": 0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC010415-15", "track": "kc_maker_mid", "ts": "2026-12-01T09:12:59Z", "type": "kmaker_order"}
+{"minutes_left": 2.09, "price": 0.958, "queue": 0, "shares": 18, "side": "no", "ticker": "KXHYPE15M-26DEC010415-15", "track": "kc_maker_pct", "ts": "2026-12-01T09:12:59Z", "type": "kmaker_order"}
+{"minutes_left": 2.09, "price": 0.98, "queue": 131.92, "shares": 10, "side": "yes", "ticker": "KXPLATINUM15M-26DEC010415-15", "track": "kc_maker_fxmetal", "ts": "2026-12-01T09:13:01Z", "type": "kmaker_order"}
+{"minutes_left": 2.09, "price": 0.996, "queue": 805.54, "shares": 10, "side": "yes", "ticker": "KXSILVER15M-26DEC010415-15", "track": "kc_maker_fxmetal", "ts": "2026-12-01T09:13:02Z", "type": "kmaker_order"}
+{"minutes_left": 2.09, "price": 0.997, "queue": 154.0, "shares": 10, "side": "yes", "ticker": "KXZEC15M-26DEC010415-15", "track": "kc_maker_safe_usd_new", "ts": "2026-12-01T09:13:04Z", "type": "kmaker_order"}
