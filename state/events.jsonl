@@ -56143,3 +56143,7 @@
 {"filled": 19.0, "pnl": 0.038, "price": 0.998, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC011800-00", "track": "kc_maker_pct", "ts": "2026-12-01T23:02:50Z", "type": "kmaker_fill"}
 {"pnl": 0.0927, "price": 0.91, "shares": 1.03, "side": "no", "ticker": "KXCOPADELREYGAME-26DEC01NUMATH-NUM", "track": "kalshi_patient", "ts": "2026-12-01T23:02:55Z", "type": "kpatient_result"}
 {"filled": 1.0, "price": 0.95, "side": "no", "through": true, "ticker": "KXHYPED-26DEC0118-T67.7499", "track": "kalshi_patient", "ts": "2026-12-01T23:02:55Z", "type": "kpatient_fill"}
+{"outcome": "Yes", "pnl": 1.94, "price": 1.0, "reason": "resolved", "title": "Albacete Balompi\u00e9 vs. UD Las Palmas: Both Teams to Score", "token": "67558528985714117875637918877490815408724812518415155633685406001914750111673", "track": "w_rabbitfoot1", "ts": "2026-12-01T23:05:38Z", "type": "paper_close"}
+{"outcome": "Yes", "pnl": 1.94, "price": 1.0, "reason": "resolved", "title": "Albacete Balompi\u00e9 vs. UD Las Palmas: Both Teams to Score", "token": "67558528985714117875637918877490815408724812518415155633685406001914750111673", "track": "wb_rabbitfoot1", "ts": "2026-12-01T23:05:38Z", "type": "paper_close"}
+{"pnl": -25.85, "side": "yes", "ticker": "KXWTACHALLENGERMATCH-26NOV30REAOSB-OSB", "track": "tennis_set", "ts": "2026-12-01T23:07:49Z", "type": "econ_settle"}
+{"pnl": 0.05, "price": 0.95, "shares": 1.0, "side": "no", "ticker": "KXHYPED-26DEC0118-T67.7499", "track": "kalshi_patient", "ts": "2026-12-01T23:07:51Z", "type": "kpatient_result"}
