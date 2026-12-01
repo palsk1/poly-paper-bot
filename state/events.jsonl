@@ -53487,3 +53487,21 @@
 {"pnl": 0.3, "price": 0.97, "shares": 10.0, "side": "no", "ticker": "KXNBAAST-26NOV30LALHOU-HOUMSMART36-6", "track": "kalshi_patient", "ts": "2026-12-01T06:32:29Z", "type": "kpatient_result"}
 {"pnl": 0.0548, "price": 0.96, "shares": 1.37, "side": "no", "ticker": "KXBIGBENDRESUME-27-26DEC01", "track": "kalshi_patient", "ts": "2026-12-01T06:36:40Z", "type": "kpatient_result"}
 {"pnl": 0.7, "price": 0.93, "shares": 10.0, "side": "no", "ticker": "KXDJTATTACKVANCE-26NOV-26DEC01", "track": "kalshi_patient", "ts": "2026-12-01T06:36:40Z", "type": "kpatient_result"}
+{"minutes_left": 2.76, "price": 0.998, "queue": 887.31, "shares": 10, "side": "no", "ticker": "KXBNB15M-26DEC010145-45", "track": "kc_maker", "ts": "2026-12-01T06:42:14Z", "type": "kmaker_order"}
+{"minutes_left": 2.76, "price": 0.998, "queue": 887.31, "shares": 10, "side": "no", "ticker": "KXBNB15M-26DEC010145-45", "track": "kc_maker_mid", "ts": "2026-12-01T06:42:15Z", "type": "kmaker_order"}
+{"minutes_left": 2.76, "price": 0.998, "queue": 887.31, "shares": 16, "side": "no", "ticker": "KXBNB15M-26DEC010145-45", "track": "kc_maker_pct", "ts": "2026-12-01T06:42:15Z", "type": "kmaker_order"}
+{"minutes_left": 2.76, "price": 0.998, "queue": 887.31, "shares": 10, "side": "no", "ticker": "KXBNB15M-26DEC010145-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-01T06:42:15Z", "type": "kmaker_order"}
+{"minutes_left": 2.76, "price": 0.963, "queue": 0.02, "shares": 10, "side": "no", "ticker": "KXBTC15M-26DEC010145-45", "track": "kc_maker", "ts": "2026-12-01T06:42:15Z", "type": "kmaker_order"}
+{"minutes_left": 2.76, "price": 0.963, "queue": 0.02, "shares": 10, "side": "no", "ticker": "KXBTC15M-26DEC010145-45", "track": "kc_maker_mid", "ts": "2026-12-01T06:42:16Z", "type": "kmaker_order"}
+{"minutes_left": 2.76, "price": 0.963, "queue": 0.02, "shares": 17, "side": "no", "ticker": "KXBTC15M-26DEC010145-45", "track": "kc_maker_pct", "ts": "2026-12-01T06:42:16Z", "type": "kmaker_order"}
+{"minutes_left": 2.76, "price": 0.959, "queue": 0, "shares": 10, "side": "no", "ticker": "KXDOGE15M-26DEC010145-45", "track": "kc_maker", "ts": "2026-12-01T06:42:22Z", "type": "kmaker_order"}
+{"minutes_left": 2.76, "price": 0.959, "queue": 0, "shares": 10, "side": "no", "ticker": "KXDOGE15M-26DEC010145-45", "track": "kc_maker_mid", "ts": "2026-12-01T06:42:22Z", "type": "kmaker_order"}
+{"minutes_left": 2.76, "price": 0.959, "queue": 0, "shares": 17, "side": "no", "ticker": "KXDOGE15M-26DEC010145-45", "track": "kc_maker_pct", "ts": "2026-12-01T06:42:22Z", "type": "kmaker_order"}
+{"minutes_left": 2.76, "price": 0.994, "queue": 104.49, "shares": 10, "side": "no", "ticker": "KXETH15M-26DEC010145-45", "track": "kc_maker", "ts": "2026-12-01T06:42:23Z", "type": "kmaker_order"}
+{"minutes_left": 2.76, "price": 0.994, "queue": 104.49, "shares": 10, "side": "no", "ticker": "KXETH15M-26DEC010145-45", "track": "kc_maker_mid", "ts": "2026-12-01T06:42:23Z", "type": "kmaker_order"}
+{"minutes_left": 2.76, "price": 0.994, "queue": 104.49, "shares": 16, "side": "no", "ticker": "KXETH15M-26DEC010145-45", "track": "kc_maker_pct", "ts": "2026-12-01T06:42:23Z", "type": "kmaker_order"}
+{"minutes_left": 2.76, "price": 0.994, "queue": 104.49, "shares": 10, "side": "no", "ticker": "KXETH15M-26DEC010145-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-01T06:42:24Z", "type": "kmaker_order"}
+{"minutes_left": 2.76, "price": 0.97, "queue": 566.26, "shares": 10, "side": "yes", "ticker": "KXEURUSD15M-26DEC010145-30", "track": "kc_maker_fxmetal", "ts": "2026-12-01T06:42:24Z", "type": "kmaker_order"}
+{"minutes_left": 2.76, "price": 0.962, "queue": 0, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC010145-45", "track": "kc_maker", "ts": "2026-12-01T06:42:28Z", "type": "kmaker_order"}
+{"minutes_left": 2.76, "price": 0.962, "queue": 0, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC010145-45", "track": "kc_maker_mid", "ts": "2026-12-01T06:42:29Z", "type": "kmaker_order"}
+{"minutes_left": 2.76, "price": 0.962, "queue": 0, "shares": 17, "side": "no", "ticker": "KXXRP15M-26DEC010145-45", "track": "kc_maker_pct", "ts": "2026-12-01T06:42:29Z", "type": "kmaker_order"}
