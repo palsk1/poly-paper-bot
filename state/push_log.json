@@ -92,17 +92,11 @@
   },
   "2026-12-01": {
    "failed": 0,
-   "muted": 5,
-   "sent": 0
+   "muted": 6,
+   "sent": 1
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[endgame_sell98] FLIP: a 'sure thing' lost ($-4.85)",
-   "track": null,
-   "ts": "2026-11-21T18:11:38Z"
-  },
   {
    "result": "sent",
    "title": "[kc_maker] FLIP: a late favorite lost ($-9.91)",
@@ -1296,6 +1290,12 @@
    "title": "[panic_fade_4c] bought 1 (practice money)",
    "track": "panic_fade_4c",
    "ts": "2026-11-30T20:44:40Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] bought 2 (practice money)",
+   "track": "panic_fade_4c",
+   "ts": "2026-12-01T00:43:00Z"
   }
  ]
 }
