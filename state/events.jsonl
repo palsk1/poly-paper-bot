@@ -55379,3 +55379,4 @@
 {"filled": 18.0, "pnl": 0.324, "price": 0.982, "side": "yes", "through": false, "ticker": "KXBTC15M-26DEC011330-30", "track": "kc_maker_pct", "ts": "2026-12-01T18:32:21Z", "type": "kmaker_fill"}
 {"filled": 18.0, "pnl": 0.324, "price": 0.982, "side": "yes", "through": true, "ticker": "KXDOGE15M-26DEC011330-30", "track": "kc_maker_pct", "ts": "2026-12-01T18:32:21Z", "type": "kmaker_fill"}
 {"pnl": 13.79, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26NOV30TSISAK-TSI", "track": "tennis_set", "ts": "2026-12-01T18:32:25Z", "type": "econ_settle"}
+{"minutes_left": 6.9, "price": 0.993, "queue": 660.44, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC011345-45", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-01T18:38:11Z", "type": "kmaker_order"}
