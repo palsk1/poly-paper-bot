@@ -52993,3 +52993,13 @@
 {"fee": 0.0, "outcome": "No", "price": 0.5, "shares": 5, "title": "Will the average Ornn B300 rental price in February 2027 be above $11.00?", "token": "60264078889174576404301781233915081279449680172027118015131648130288765310869", "track": "wb_underperformingforal", "ts": "2026-12-01T03:20:46Z", "type": "paper_buy"}
 {"filled": 10.0, "price": 0.92, "side": "no", "through": true, "ticker": "KXBUDLIGHTPOS-26DEC03-T85.5", "track": "kalshi_patient", "ts": "2026-12-01T03:22:43Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.95, "side": "no", "through": true, "ticker": "KXITFWMATCH-26DEC01ALLJAN-JAN", "track": "kalshi_patient", "ts": "2026-12-01T03:22:44Z", "type": "kpatient_fill"}
+{"minutes_left": 3.15, "price": 0.982, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXBNB15M-26NOV302230-30", "track": "kc_maker", "ts": "2026-12-01T03:26:51Z", "type": "kmaker_order"}
+{"minutes_left": 3.15, "price": 0.982, "queue": 0, "shares": 17, "side": "yes", "ticker": "KXBNB15M-26NOV302230-30", "track": "kc_maker_pct", "ts": "2026-12-01T03:26:52Z", "type": "kmaker_order"}
+{"minutes_left": 3.15, "price": 0.958, "queue": 7252.77, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26NOV302230-30", "track": "kc_maker", "ts": "2026-12-01T03:26:52Z", "type": "kmaker_order"}
+{"minutes_left": 3.15, "price": 0.958, "queue": 7252.77, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26NOV302230-30", "track": "kc_maker_safe", "ts": "2026-12-01T03:26:53Z", "type": "kmaker_order"}
+{"minutes_left": 3.15, "price": 0.958, "queue": 7252.77, "shares": 18, "side": "yes", "ticker": "KXBTC15M-26NOV302230-30", "track": "kc_maker_pct", "ts": "2026-12-01T03:26:53Z", "type": "kmaker_order"}
+{"minutes_left": 3.15, "price": 0.989, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXETH15M-26NOV302230-30", "track": "kc_maker", "ts": "2026-12-01T03:26:53Z", "type": "kmaker_order"}
+{"minutes_left": 3.15, "price": 0.989, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXETH15M-26NOV302230-30", "track": "kc_maker_safe", "ts": "2026-12-01T03:26:54Z", "type": "kmaker_order"}
+{"minutes_left": 3.15, "price": 0.989, "queue": 0, "shares": 17, "side": "yes", "ticker": "KXETH15M-26NOV302230-30", "track": "kc_maker_pct", "ts": "2026-12-01T03:26:54Z", "type": "kmaker_order"}
+{"minutes_left": 3.15, "price": 0.968, "queue": 5.0, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26NOV302230-30", "track": "kc_maker", "ts": "2026-12-01T03:26:56Z", "type": "kmaker_order"}
+{"minutes_left": 3.15, "price": 0.968, "queue": 5.0, "shares": 18, "side": "yes", "ticker": "KXSOL15M-26NOV302230-30", "track": "kc_maker_pct", "ts": "2026-12-01T03:26:57Z", "type": "kmaker_order"}
