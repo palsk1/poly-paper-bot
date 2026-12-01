@@ -1,8 +1,8 @@
 {
  "delta": {
   "G": [
-   143,
-   335
+   147,
+   345
   ],
   "S:andy burnham": [
    8,
@@ -45,8 +45,8 @@
    15
   ],
   "S:mamdani": [
-   9,
-   26
+   13,
+   36
   ],
   "S:mrbeast": [
    7,
@@ -537,12 +537,12 @@
    1
   ],
   "ST:mamdani|afford/affordability/affordable": [
-   1,
-   2
+   2,
+   3
   ],
   "ST:mamdani|ai/artificial intelligence": [
    0,
-   2
+   3
   ],
   "ST:mamdani|billionaire": [
    0,
@@ -551,6 +551,14 @@
   "ST:mamdani|budget": [
    0,
    2
+  ],
+  "ST:mamdani|christmas": [
+   0,
+   1
+  ],
+  "ST:mamdani|citi bike": [
+   0,
+   1
   ],
   "ST:mamdani|community": [
    2,
@@ -564,6 +572,14 @@
    1,
    2
   ],
+  "ST:mamdani|five borough": [
+   1,
+   1
+  ],
+  "ST:mamdani|governor/hochul": [
+   0,
+   1
+  ],
   "ST:mamdani|grocery": [
    0,
    1
@@ -576,13 +592,17 @@
    0,
    2
   ],
+  "ST:mamdani|jewish": [
+   0,
+   1
+  ],
   "ST:mamdani|nypd": [
    0,
-   2
+   3
   ],
   "ST:mamdani|president/trump": [
-   1,
-   2
+   2,
+   3
   ],
   "ST:mamdani|safe/safer/safety": [
    1,
@@ -591,6 +611,10 @@
   "ST:mamdani|school": [
    1,
    2
+  ],
+  "ST:mamdani|surgery": [
+   1,
+   1
   ],
   "ST:mrbeast|africa": [
    0,
@@ -1289,8 +1313,8 @@
    1
   ],
   "T:afford/affordability/affordable": [
-   1,
-   2
+   2,
+   3
   ],
   "T:affordability/affordable": [
    1,
@@ -1318,7 +1342,7 @@
   ],
   "T:ai/artificial intelligence": [
    0,
-   4
+   5
   ],
   "T:ai/artificial intelligence#10+": [
    1,
@@ -1520,7 +1544,15 @@
    0,
    1
   ],
+  "T:christmas": [
+   0,
+   1
+  ],
   "T:churn": [
+   0,
+   1
+  ],
+  "T:citi bike": [
    0,
    1
   ],
@@ -1704,6 +1736,10 @@
    0,
    1
   ],
+  "T:five borough": [
+   1,
+   1
+  ],
   "T:football/nfl": [
    0,
    1
@@ -1750,6 +1786,10 @@
   ],
   "T:golden dome": [
    1,
+   1
+  ],
+  "T:governor/hochul": [
+   0,
    1
   ],
   "T:grand theft auto/gta": [
@@ -1908,6 +1948,10 @@
    0,
    1
   ],
+  "T:jewish": [
+   0,
+   1
+  ],
   "T:kang": [
    0,
    1
@@ -2018,7 +2062,7 @@
   ],
   "T:nypd": [
    0,
-   2
+   3
   ],
   "T:ocean": [
    0,
@@ -2081,8 +2125,8 @@
    1
   ],
   "T:president/trump": [
-   1,
-   2
+   2,
+   3
   ],
   "T:price#5+": [
    1,
@@ -2276,6 +2320,10 @@
    0,
    1
   ],
+  "T:surgery": [
+   1,
+   1
+  ],
   "T:taiwan": [
    0,
    3
@@ -2393,8 +2441,8 @@
    107
   ],
   "W:mamdani-announcement-mentions": [
-   9,
-   26
+   13,
+   36
   ],
   "W:movie-trailer-mention": [
    1,
@@ -2849,12 +2897,12 @@
    1
   ],
   "WT:mamdani-announcement-mentions|afford/affordability/affordable": [
-   1,
-   2
+   2,
+   3
   ],
   "WT:mamdani-announcement-mentions|ai/artificial intelligence": [
    0,
-   2
+   3
   ],
   "WT:mamdani-announcement-mentions|billionaire": [
    0,
@@ -2863,6 +2911,14 @@
   "WT:mamdani-announcement-mentions|budget": [
    0,
    2
+  ],
+  "WT:mamdani-announcement-mentions|christmas": [
+   0,
+   1
+  ],
+  "WT:mamdani-announcement-mentions|citi bike": [
+   0,
+   1
   ],
   "WT:mamdani-announcement-mentions|community": [
    2,
@@ -2876,6 +2932,14 @@
    1,
    2
   ],
+  "WT:mamdani-announcement-mentions|five borough": [
+   1,
+   1
+  ],
+  "WT:mamdani-announcement-mentions|governor/hochul": [
+   0,
+   1
+  ],
   "WT:mamdani-announcement-mentions|grocery": [
    0,
    1
@@ -2888,13 +2952,17 @@
    0,
    2
   ],
+  "WT:mamdani-announcement-mentions|jewish": [
+   0,
+   1
+  ],
   "WT:mamdani-announcement-mentions|nypd": [
    0,
-   2
+   3
   ],
   "WT:mamdani-announcement-mentions|president/trump": [
-   1,
-   2
+   2,
+   3
   ],
   "WT:mamdani-announcement-mentions|safe/safer/safety": [
    1,
@@ -2903,6 +2971,10 @@
   "WT:mamdani-announcement-mentions|school": [
    1,
    2
+  ],
+  "WT:mamdani-announcement-mentions|surgery": [
+   1,
+   1
   ],
   "WT:movie-trailer-mention|avenger": [
    0,
@@ -4004,7 +4076,17 @@
   "7371784": 1796014740,
   "7371785": 1796014740,
   "7371786": 1796014740,
-  "7371787": 1796014740
+  "7371787": 1796014740,
+  "7371877": 1798779540,
+  "7371878": 1798779540,
+  "7371879": 1798779540,
+  "7371880": 1798779540,
+  "7371881": 1798779540,
+  "7371882": 1798779540,
+  "7371883": 1798779540,
+  "7371884": 1798779540,
+  "7371885": 1798779540,
+  "7371886": 1798779540
  },
- "synced": 1796161166
+ "synced": 1796163159
 }
