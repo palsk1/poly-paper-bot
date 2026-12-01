@@ -52371,3 +52371,22 @@
 {"kind": "other", "price": 0.94, "shares": 10, "side": "yes", "ticker": "KXKRCC-26DEC05-T90", "track": "kalshi_patient", "ts": "2026-12-01T00:13:50Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXNBASPREAD-26NOV30NOPSAC-SAC21", "track": "kalshi_patient", "ts": "2026-12-01T00:13:50Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.95, "shares": 10, "side": "yes", "ticker": "KXTALARICOCOUNTIES-26NOV03-AL40", "track": "kalshi_patient", "ts": "2026-12-01T00:13:50Z", "type": "kpatient_order"}
+{"outcome": "Draw", "pnl": -1.7561, "price": 0.0, "reason": "resolved", "title": "Will IR Tanger vs. HUS Agadir end in a draw?", "token": "99057116027418136957303658627445496650946729276432134398342482968450888787739", "track": "soccer_draw", "ts": "2026-12-01T00:15:50Z", "type": "paper_close"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "no", "through": true, "ticker": "KXGOLD15M-26NOV301915-15", "track": "kc_maker_fxmetal", "ts": "2026-12-01T00:17:18Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.13, "price": 0.987, "side": "no", "through": true, "ticker": "KXSILVER15M-26NOV301915-15", "track": "kc_maker_fxmetal", "ts": "2026-12-01T00:17:18Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "no", "through": false, "ticker": "KXBNB15M-26NOV301915-15", "track": "kc_maker", "ts": "2026-12-01T00:17:18Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.11, "price": 0.989, "side": "no", "through": true, "ticker": "KXBTC15M-26NOV301915-15", "track": "kc_maker", "ts": "2026-12-01T00:17:21Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "no", "through": true, "ticker": "KXDOGE15M-26NOV301915-15", "track": "kc_maker", "ts": "2026-12-01T00:17:21Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "no", "through": true, "ticker": "KXSOL15M-26NOV301915-15", "track": "kc_maker", "ts": "2026-12-01T00:17:21Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "no", "through": false, "ticker": "KXBNB15M-26NOV301915-15", "track": "kc_maker_mid", "ts": "2026-12-01T00:17:21Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.11, "price": 0.989, "side": "no", "through": true, "ticker": "KXBTC15M-26NOV301915-15", "track": "kc_maker_mid", "ts": "2026-12-01T00:17:21Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "no", "through": true, "ticker": "KXDOGE15M-26NOV301915-15", "track": "kc_maker_mid", "ts": "2026-12-01T00:17:21Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "no", "through": true, "ticker": "KXSOL15M-26NOV301915-15", "track": "kc_maker_mid", "ts": "2026-12-01T00:17:21Z", "type": "kmaker_fill"}
+{"filled": 16.0, "pnl": 0.032, "price": 0.998, "side": "no", "through": false, "ticker": "KXBNB15M-26NOV301915-15", "track": "kc_maker_pct", "ts": "2026-12-01T00:17:21Z", "type": "kmaker_fill"}
+{"filled": 17.0, "pnl": 0.187, "price": 0.989, "side": "no", "through": true, "ticker": "KXBTC15M-26NOV301915-15", "track": "kc_maker_pct", "ts": "2026-12-01T00:17:21Z", "type": "kmaker_fill"}
+{"filled": 16.0, "pnl": 0.064, "price": 0.996, "side": "no", "through": true, "ticker": "KXDOGE15M-26NOV301915-15", "track": "kc_maker_pct", "ts": "2026-12-01T00:17:21Z", "type": "kmaker_fill"}
+{"filled": 16.0, "pnl": 0.032, "price": 0.998, "side": "no", "through": true, "ticker": "KXSOL15M-26NOV301915-15", "track": "kc_maker_pct", "ts": "2026-12-01T00:17:21Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "no", "through": false, "ticker": "KXBNB15M-26NOV301915-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-01T00:17:21Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.11, "price": 0.989, "side": "no", "through": true, "ticker": "KXBTC15M-26NOV301915-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-01T00:17:22Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "no", "through": true, "ticker": "KXSOL15M-26NOV301915-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-01T00:17:22Z", "type": "kmaker_fill"}
+{"pnl": 0.5, "price": 0.95, "shares": 10.0, "side": "no", "ticker": "KXINX-26NOV30H1600-B7412", "track": "kalshi_patient", "ts": "2026-12-01T00:17:28Z", "type": "kpatient_result"}
