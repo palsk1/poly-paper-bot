@@ -1445,13 +1445,13 @@
     "annual": -0.333,
     "edge": -0.0327,
     "opportunity": false,
-    "ts": "2026-12-01T00:02:14Z"
+    "ts": "2026-12-01T00:06:40Z"
    },
    "KX10YRDIRHM-27JAN01H-T5.49|will-the-10-year-treasury-yield-hit-5pt5-before-2027-997-245": {
-    "annual": -0.291,
-    "edge": -0.0283,
+    "annual": -0.261,
+    "edge": -0.0254,
     "opportunity": false,
-    "ts": "2026-12-01T00:02:12Z"
+    "ts": "2026-12-01T00:06:38Z"
    },
    "KX30YRDIRHM-26NOV30H-T5.52|will-the-30-year-treasury-yield-hit-5pt53-in-november": {
     "annual": -11.542,
@@ -1463,157 +1463,157 @@
     "annual": -0.001,
     "edge": -0.0001,
     "opportunity": false,
-    "ts": "2026-12-01T00:01:54Z"
+    "ts": "2026-12-01T00:06:26Z"
    },
    "KXAOCRUN-28-27APR01|will-aoc-announce-a-presidential-run-by-march-31-2027": {
     "annual": -0.024,
     "edge": -0.0082,
     "opportunity": false,
-    "ts": "2026-12-01T00:02:00Z"
+    "ts": "2026-12-01T00:06:30Z"
    },
    "KXAOCRUN-28-27JAN01|will-alexandria-ocasio-cortez-announce-a-presidential-run-before-2027": {
     "annual": 0.03,
     "edge": 0.0029,
     "opportunity": false,
-    "ts": "2026-12-01T00:02:03Z"
+    "ts": "2026-12-01T00:06:32Z"
    },
    "KXAOCRUN-28-27JUL01|will-aoc-announce-a-presidential-run-by-june-30-2027": {
     "annual": -0.018,
     "edge": -0.0105,
     "opportunity": false,
-    "ts": "2026-12-01T00:02:08Z"
+    "ts": "2026-12-01T00:06:35Z"
    },
    "KXBESHEARRUN-28-27JAN01|will-andy-beshear-announce-a-presidential-run-before-2027": {
     "annual": -0.169,
     "edge": -0.0163,
     "opportunity": false,
-    "ts": "2026-12-01T00:01:55Z"
+    "ts": "2026-12-01T00:06:26Z"
    },
    "KXBUTTIGIEGRUN-28-27JAN01|will-pete-buttigieg-announce-a-presidential-run-before-2027": {
     "annual": -0.232,
     "edge": -0.0225,
     "opportunity": false,
-    "ts": "2026-12-01T00:01:58Z"
+    "ts": "2026-12-01T00:06:28Z"
    },
    "KXCOMMISHFDA-26AUG20-DEC01|will-heidi-overton-be-confirmed-as-fda-commissioner-by-november-30": {
     "annual": -0.905,
     "edge": -0.01,
     "opportunity": false,
-    "ts": "2026-12-01T00:02:11Z"
+    "ts": "2026-12-01T00:06:37Z"
    },
    "KXCRYPTOSTRUCTURE-26JAN-27|crypto-market-structure-legislation-becomes-law-in-2026-20260727223933088": {
-    "annual": -0.054,
-    "edge": -0.0051,
+    "annual": -0.085,
+    "edge": -0.0081,
     "opportunity": false,
-    "ts": "2026-12-01T00:02:00Z"
+    "ts": "2026-12-01T00:06:30Z"
    },
    "KXDESANTISRUN-28-27JAN01|will-ron-desantis-announce-a-presidential-run-before-2027": {
     "annual": -0.045,
     "edge": -0.0043,
     "opportunity": false,
-    "ts": "2026-12-01T00:01:56Z"
+    "ts": "2026-12-01T00:06:27Z"
    },
    "KXEMANUELRUN-28-27JAN01|will-rahm-emanuel-announce-a-presidential-run-before-2027": {
-    "annual": -0.416,
-    "edge": -0.0411,
+    "annual": -0.503,
+    "edge": -0.0501,
     "opportunity": false,
-    "ts": "2026-12-01T00:01:56Z"
+    "ts": "2026-12-01T00:06:27Z"
    },
    "KXKAMALARUN-28-27JAN01|will-kamala-harris-announce-a-presidential-run-before-2027": {
     "annual": -0.086,
     "edge": -0.0083,
     "opportunity": false,
-    "ts": "2026-12-01T00:01:57Z"
+    "ts": "2026-12-01T00:06:28Z"
    },
    "KXKELLYRUN-28-27JAN01|will-mark-kelly-announce-a-presidential-run-before-2027": {
     "annual": -0.264,
     "edge": -0.0257,
     "opportunity": false,
-    "ts": "2026-12-01T00:02:05Z"
+    "ts": "2026-12-01T00:06:33Z"
    },
    "KXNEWSOMRUN-28-27APR01|will-gavin-newsom-announce-a-presidential-run-by-march-31-2027": {
     "annual": -0.482,
     "edge": -0.1971,
     "opportunity": false,
-    "ts": "2026-12-01T00:02:21Z"
+    "ts": "2026-12-01T00:06:44Z"
    },
    "KXNEWSOMRUN-28-27JAN01|will-gavin-newsom-announce-a-presidential-run-before-2027": {
     "annual": -0.22,
     "edge": -0.0213,
     "opportunity": false,
-    "ts": "2026-12-01T00:02:07Z"
+    "ts": "2026-12-01T00:06:35Z"
    },
    "KXNYSECIRCUIT-27|nyse-marketwide-circuit-breaker-before-2027": {
     "annual": -0.079,
     "edge": -0.0076,
     "opportunity": false,
-    "ts": "2026-12-01T00:02:19Z"
+    "ts": "2026-12-01T00:06:43Z"
    },
    "KXOSSOFFRUN-28-27APR01|will-jon-ossoff-announce-a-presidential-run-by-march-31-2027": {
     "annual": 0.012,
     "edge": 0.0042,
     "opportunity": false,
-    "ts": "2026-12-01T00:01:59Z"
+    "ts": "2026-12-01T00:06:29Z"
    },
    "KXOSSOFFRUN-28-27JUL01|will-jon-ossoff-announce-a-presidential-run-by-june-30-2027": {
     "annual": -0.018,
     "edge": -0.0107,
     "opportunity": false,
-    "ts": "2026-12-01T00:02:01Z"
+    "ts": "2026-12-01T00:06:31Z"
    },
    "KXREACTOR-26DEC31|us-grants-license-for-new-nuclear-reactor-in-2026": {
     "annual": -0.178,
     "edge": -0.017,
     "opportunity": false,
-    "ts": "2026-12-01T00:02:04Z"
+    "ts": "2026-12-01T00:06:32Z"
    },
    "KXRECOGSOMALI-29-27|will-trump-recognize-somaliland-before-2027": {
     "annual": -0.042,
     "edge": -0.004,
     "opportunity": false,
-    "ts": "2026-12-01T00:01:55Z"
+    "ts": "2026-12-01T00:06:26Z"
    },
    "KXRUBIORUN-28-27APR01|will-marco-rubio-announce-a-presidential-run-by-march-31-2027": {
     "annual": -0.09,
     "edge": -0.0315,
     "opportunity": false,
-    "ts": "2026-12-01T00:01:59Z"
+    "ts": "2026-12-01T00:06:29Z"
    },
    "KXRUBIORUN-28-27JAN01|will-marco-rubio-announce-a-presidential-run-before-2027": {
-    "annual": -0.28,
-    "edge": -0.0273,
+    "annual": -0.27,
+    "edge": -0.0263,
     "opportunity": false,
-    "ts": "2026-12-01T00:02:22Z"
+    "ts": "2026-12-01T00:06:45Z"
    },
    "KXRUBIORUN-28-27JUL01|will-marco-rubio-announce-a-presidential-run-by-june-30-2027": {
     "annual": -0.034,
     "edge": -0.0205,
     "opportunity": false,
-    "ts": "2026-12-01T00:02:02Z"
+    "ts": "2026-12-01T00:06:31Z"
    },
    "KXSATOSHIBTCYEAR-27|will-satoshi-move-any-bitcoin-in-2026": {
     "annual": -0.065,
     "edge": -0.0062,
     "opportunity": false,
-    "ts": "2026-12-01T00:01:38Z"
+    "ts": "2026-12-01T00:06:14Z"
    },
    "KXSENATEREC-26JUN-27JAN01|will-the-senate-pass-a-reconciliation-bill-by-december-31-20260626182136411": {
     "annual": -0.24,
     "edge": -0.0233,
     "opportunity": false,
-    "ts": "2026-12-01T00:02:15Z"
+    "ts": "2026-12-01T00:06:40Z"
    },
    "KXSP500ADDQ-26DEC31-ALAB|will-astera-labs-alab-be-added-to-the-sp-500-by-december-31-2026": {
-    "annual": -0.438,
+    "annual": -0.439,
     "edge": -0.0429,
     "opportunity": false,
-    "ts": "2026-12-01T00:02:20Z"
+    "ts": "2026-12-01T00:06:43Z"
    },
    "KXSP500ADDQ-26DEC31-LNG|will-cheniere-energy-lng-be-added-to-the-sp-500-by-december-31-2026": {
     "annual": -0.207,
     "edge": -0.0198,
     "opportunity": false,
-    "ts": "2026-12-01T00:02:10Z"
+    "ts": "2026-12-01T00:06:37Z"
    },
    "KXSWEDENPMVOTE-27JUL01-26DEC01|riksdag-approves-swedish-prime-minister-by-november-30-2026-20261106": {
     "annual": -34.327,
@@ -1622,172 +1622,172 @@
     "ts": "2026-11-30T13:06:07Z"
    },
    "KXTIME-26-ABD|will-abdul-el-sayed-be-time-person-of-the-year-2026": {
-    "annual": -0.246,
-    "edge": -0.0236,
+    "annual": -0.143,
+    "edge": -0.0135,
     "opportunity": false,
-    "ts": "2026-12-01T00:01:53Z"
+    "ts": "2026-12-01T00:06:25Z"
    },
    "KXTIME-26-ALE|will-alexandria-ocasio-cortez-be-time-person-of-the-year-2026": {
     "annual": -0.079,
     "edge": -0.0074,
     "opportunity": false,
-    "ts": "2026-12-01T00:01:50Z"
+    "ts": "2026-12-01T00:06:23Z"
    },
    "KXTIME-26-BER|will-bernie-sanders-be-time-person-of-the-year-2026": {
     "annual": -0.045,
     "edge": -0.0042,
     "opportunity": false,
-    "ts": "2026-12-01T00:01:41Z"
+    "ts": "2026-12-01T00:06:16Z"
    },
    "KXTIME-26-CHR|will-christina-koch-be-time-person-of-the-year-2026": {
     "annual": -0.119,
     "edge": -0.0113,
     "opportunity": false,
-    "ts": "2026-12-01T00:01:45Z"
+    "ts": "2026-12-01T00:06:19Z"
    },
    "KXTIME-26-DAR|will-dario-amodei-be-time-person-of-the-year-2026": {
     "annual": 0.005,
     "edge": 0.0005,
     "opportunity": false,
-    "ts": "2026-12-01T00:01:39Z"
+    "ts": "2026-12-01T00:06:15Z"
    },
    "KXTIME-26-DT|will-donald-trump-be-time-person-of-the-year-2026": {
     "annual": -0.102,
     "edge": -0.0096,
     "opportunity": false,
-    "ts": "2026-12-01T00:01:51Z"
+    "ts": "2026-12-01T00:06:24Z"
    },
    "KXTIME-26-JAM|will-james-talarico-be-time-person-of-the-year-2026": {
     "annual": -0.085,
     "edge": -0.008,
     "opportunity": false,
-    "ts": "2026-12-01T00:01:40Z"
+    "ts": "2026-12-01T00:06:16Z"
    },
    "KXTIME-26-JEN|will-jensen-huang-be-time-person-of-the-year-2026": {
     "annual": -0.112,
     "edge": -0.0106,
     "opportunity": false,
-    "ts": "2026-12-01T00:02:09Z"
+    "ts": "2026-12-01T00:06:36Z"
    },
    "KXTIME-26-JON|will-jon-ossoff-be-time-person-of-the-year-2026": {
     "annual": -0.014,
     "edge": -0.0013,
     "opportunity": false,
-    "ts": "2026-12-01T00:02:13Z"
+    "ts": "2026-12-01T00:06:39Z"
    },
    "KXTIME-26-LUI|will-lula-da-silva-be-time-person-of-the-year-2026": {
     "annual": -0.046,
     "edge": -0.0043,
     "opportunity": false,
-    "ts": "2026-12-01T00:02:06Z"
+    "ts": "2026-12-01T00:06:34Z"
    },
    "KXTIME-26-MARK|will-mark-carney-be-time-person-of-the-year-2026": {
     "annual": -0.154,
     "edge": -0.0147,
     "opportunity": false,
-    "ts": "2026-12-01T00:01:48Z"
+    "ts": "2026-12-01T00:06:21Z"
    },
    "KXTIME-26-MARY|will-mary-peltola-be-time-person-of-the-year-2026": {
     "annual": -0.324,
     "edge": -0.0313,
     "opportunity": false,
-    "ts": "2026-12-01T00:02:25Z"
+    "ts": "2026-12-01T00:06:47Z"
    },
    "KXTIME-26-MAR|will-marco-rubio-be-time-person-of-the-year-2026": {
     "annual": -0.055,
     "edge": -0.0052,
     "opportunity": false,
-    "ts": "2026-12-01T00:01:49Z"
+    "ts": "2026-12-01T00:06:22Z"
    },
    "KXTIME-26-MOH|will-mohammad-bagher-ghalibaf-be-time-person-of-the-year-2026": {
     "annual": 0.041,
     "edge": 0.0038,
     "opportunity": false,
-    "ts": "2026-12-01T00:01:47Z"
+    "ts": "2026-12-01T00:06:21Z"
    },
    "KXTIME-26-MOJ|will-mojtaba-khamenei-be-time-person-of-the-year-2026": {
     "annual": -0.053,
     "edge": -0.005,
     "opportunity": false,
-    "ts": "2026-12-01T00:01:51Z"
+    "ts": "2026-12-01T00:06:23Z"
    },
    "KXTIME-26-PET|will-pter-magyar-be-time-person-of-the-year-2026": {
     "annual": -0.077,
     "edge": -0.0072,
     "opportunity": false,
-    "ts": "2026-12-01T00:01:44Z"
+    "ts": "2026-12-01T00:06:18Z"
    },
    "KXTIME-26-PHEG|will-pete-hegseth-be-time-person-of-the-year-2026": {
     "annual": -0.077,
     "edge": -0.0073,
     "opportunity": false,
-    "ts": "2026-12-01T00:02:17Z"
+    "ts": "2026-12-01T00:06:42Z"
    },
    "KXTIME-26-POP|will-pope-leo-xiv-be-time-person-of-the-year-2026": {
     "annual": -0.048,
     "edge": -0.0046,
     "opportunity": false,
-    "ts": "2026-12-01T00:01:42Z"
+    "ts": "2026-12-01T00:06:17Z"
    },
    "KXTIME-26-REI|will-reid-wiseman-be-time-person-of-the-year-2026": {
     "annual": -0.088,
     "edge": -0.0083,
     "opportunity": false,
-    "ts": "2026-12-01T00:01:52Z"
+    "ts": "2026-12-01T00:06:25Z"
    },
    "KXTIME-26-SA|will-sam-altman-be-time-person-of-the-year-2026": {
     "annual": -0.221,
     "edge": -0.0211,
     "opportunity": false,
-    "ts": "2026-12-01T00:01:45Z"
+    "ts": "2026-12-01T00:06:19Z"
    },
    "KXTIME-26-SCO|will-scott-colom-be-time-person-of-the-year-2026": {
     "annual": -0.143,
     "edge": -0.0135,
     "opportunity": false,
-    "ts": "2026-12-01T00:02:23Z"
+    "ts": "2026-12-01T00:06:45Z"
    },
    "KXTIME-26-SHE|will-shehbaz-sharif-be-time-person-of-the-year-2026": {
     "annual": -0.055,
     "edge": -0.0052,
     "opportunity": false,
-    "ts": "2026-12-01T00:02:18Z"
+    "ts": "2026-12-01T00:06:42Z"
    },
    "KXTIME-26-TRO|will-troy-jackson-be-time-person-of-the-year-2026": {
     "annual": -0.301,
     "edge": -0.029,
     "opportunity": false,
-    "ts": "2026-12-01T00:02:24Z"
+    "ts": "2026-12-01T00:06:46Z"
    },
    "KXTIME-26-VIC|will-victor-glover-be-time-person-of-the-year-2026": {
     "annual": -0.078,
     "edge": -0.0074,
     "opportunity": false,
-    "ts": "2026-12-01T00:01:46Z"
+    "ts": "2026-12-01T00:06:20Z"
    },
    "KXTIME-26-ZOH|will-zohran-mamdani-be-time-person-of-the-year-2026": {
     "annual": -0.143,
     "edge": -0.0136,
     "opportunity": false,
-    "ts": "2026-12-01T00:01:43Z"
+    "ts": "2026-12-01T00:06:17Z"
    },
    "KXTRUMPFLAVIOMEET-26DEC01-JAN01|will-trump-meet-with-flavio-bolsonaro-in-2026": {
     "annual": -0.351,
     "edge": -0.034,
     "opportunity": false,
-    "ts": "2026-12-01T00:02:06Z"
+    "ts": "2026-12-01T00:06:34Z"
    },
    "KXTRUMPKIMMEET-29JAN01-27JAN01|will-trump-meet-with-kim-jong-un-in-2026": {
     "annual": -0.126,
     "edge": -0.0123,
     "opportunity": false,
-    "ts": "2026-12-01T00:02:09Z"
+    "ts": "2026-12-01T00:06:36Z"
    },
    "KXTRUMPKIMMEET-29JAN01-27JUL01|trump-meets-with-kim-jong-un-by-june-30-2027": {
     "annual": -0.019,
     "edge": -0.0114,
     "opportunity": false,
-    "ts": "2026-12-01T00:02:16Z"
+    "ts": "2026-12-01T00:06:41Z"
    }
   },
   "min_cash": 0.0,
@@ -7251,14 +7251,14 @@
   "skipped_no_cash": 0,
   "start_cash": 50,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Picks once a day at the morning run (about 06:00 Stockholm); no pick yet today.",
    "skips": {}
   },
   "unlimited": false
  },
  "consensus_2": {
-  "cash": -163.225409,
+  "cash": -167.977784,
   "closed": [
    {
     "closed_at": "2026-11-12T15:20:36Z",
@@ -9753,6 +9753,80 @@
     "title": "Will NVIDIA be the largest company in the world by market cap on November 30, 2026?",
     "token": "75398186021635837729760976154379610577335735183348237214911178817152271429073",
     "wallets": 3
+   },
+   {
+    "closed_at": "2026-12-01T00:05:58Z",
+    "end": "2026-12-01",
+    "entry": 0.259,
+    "entry_fee": 0.04798,
+    "event_slug": "what-price-will-xagusd-hit-in-november-2026",
+    "exit": 0.0,
+    "exit_fee": 0.0,
+    "late": {
+     "px": 0.249,
+     "s": 166
+    },
+    "opened": "2026-11-24T17:11:00Z",
+    "outcome": "Yes",
+    "pnl": -1.34298,
+    "price_source": "book",
+    "reason": "resolved",
+    "rs": {
+     "how": "book",
+     "rate": 0.05,
+     "s": {
+      "10": [
+       38.573,
+       10.3704,
+       true
+      ],
+      "100": [
+       129.07,
+       34.7701,
+       false
+      ],
+      "25": [
+       96.266,
+       25.9254,
+       true
+      ],
+      "50": [
+       129.07,
+       34.7701,
+       false
+      ]
+     }
+    },
+    "rs_pnl": {
+     "10": [
+      10.3704,
+      -10.3704,
+      true
+     ],
+     "100": [
+      34.7701,
+      -34.7701,
+      false
+     ],
+     "25": [
+      25.9254,
+      -25.9254,
+      true
+     ],
+     "50": [
+      34.7701,
+      -34.7701,
+      false
+     ]
+    },
+    "shares": 5,
+    "slug": "will-xagusd-dip-to-38-in-november-2026",
+    "source": "consensus_2",
+    "their_avg": 0,
+    "their_size": 857.62,
+    "title": "Will Silver (XAGUSD) hit (LOW) $38 in November?",
+    "token": "81964804550081350726314778547799206539344209501871784822243054512322090518004",
+    "wallets": 2
    }
   ],
   "created": "2026-11-08T15:15:28Z",
@@ -10066,6 +10140,52 @@
     "their_avg": 0,
     "their_size": 219758.6,
     "title": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+    "wallets": 3
+   },
+   "111879023992805727427888007395202674359981965399934800914169457259690591042100": {
+    "end": "2027-01-01",
+    "entry": 0.95,
+    "entry_fee": 0.002375,
+    "event_slug": "jensen-huang-divorce-in-2026",
+    "late": {
+     "px": 0.95,
+     "s": 115
+    },
+    "opened": "2026-12-01T00:05:58Z",
+    "outcome": "No",
+    "price_source": "book",
+    "rs": {
+     "how": "book",
+     "rate": 0.01,
+     "s": {
+      "10": [
+       10.526,
+       10.005,
+       true
+      ],
+      "100": [
+       105.263,
+       100.05,
+       true
+      ],
+      "25": [
+       26.316,
+       25.0125,
+       true
+      ],
+      "50": [
+       52.632,
+       50.025,
+       true
+      ]
+     }
+    },
+    "shares": 5,
+    "slug": "jensen-huang-divorce-in-2026",
+    "source": "consensus_2",
+    "their_avg": 0,
+    "their_size": 400.0,
+    "title": "Jensen Huang divorce by December 31, 2026?",
     "wallets": 3
    },
    "111988618077786263362718284278451225707405623288593888751575373086664059387290": {
@@ -11382,52 +11502,6 @@
     "title": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
     "wallets": 3
    },
-   "81964804550081350726314778547799206539344209501871784822243054512322090518004": {
-    "end": "2026-12-01",
-    "entry": 0.259,
-    "entry_fee": 0.04798,
-    "event_slug": "what-price-will-xagusd-hit-in-november-2026",
-    "late": {
-     "px": 0.249,
-     "s": 166
-    },
-    "opened": "2026-11-24T17:11:00Z",
-    "outcome": "Yes",
-    "price_source": "book",
-    "rs": {
-     "how": "book",
-     "rate": 0.05,
-     "s": {
-      "10": [
-       38.573,
-       10.3704,
-       true
-      ],
-      "100": [
-       129.07,
-       34.7701,
-       false
-      ],
-      "25": [
-       96.266,
-       25.9254,
-       true
-      ],
-      "50": [
-       129.07,
-       34.7701,
-       false
-      ]
-     }
-    },
-    "shares": 5,
-    "slug": "will-xagusd-dip-to-38-in-november-2026",
-    "source": "consensus_2",
-    "their_avg": 0,
-    "their_size": 857.62,
-    "title": "Will Silver (XAGUSD) hit (LOW) $38 in November?",
-    "wallets": 2
-   },
    "84166566161463506072534682144275272622459723213760542213410557001119701471587": {
     "end": "2026-12-01",
     "entry": 0.66,
@@ -11801,7 +11875,7 @@
     "wallets": 3
    }
   },
-  "realized": 5.362268,
+  "realized": 4.019288,
   "refills": 0,
   "seen": [
    "3820608151819241",
@@ -11948,14 +12022,15 @@
    "2951599825297185",
    "4523183241130402",
    "5452593585443756",
-   "0997276659075008"
+   "0997276659075008",
+   "7259690591042100"
   ],
   "skipped_no_cash": 0,
   "skipped_other_side": 4,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
-   "msg": "126 markets held by 2+ of the copied wallets right now (40 wallets read).",
+   "at": "2026-12-01T00:07:53Z",
+   "msg": "125 markets held by 2+ of the copied wallets right now (40 wallets read).",
    "skips": {}
   },
   "unlimited": true
@@ -16626,7 +16701,7 @@
   "skipped_other_side": 8,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "44 markets held by 3+ of the copied wallets right now (40 wallets read).",
    "skips": {}
   },
@@ -19129,6 +19204,79 @@
     "theme": null,
     "title": "Will Apple be the largest company in the world by market cap on November 30, 2026?",
     "token": "32815190181556645450011489313174823397726749110281976003118802421693769238064"
+   },
+   {
+    "closed_at": "2026-12-01T00:06:06Z",
+    "end": "2026-11-30",
+    "entry": 0.06,
+    "entry_fee": 0.0,
+    "event_key": "1360126",
+    "event_slug": "russia-x-ukraine-energy-ceasefire-agreement-by",
+    "exit": 0.0,
+    "exit_fee": 0.0,
+    "late": {
+     "px": 0.06,
+     "s": 262
+    },
+    "opened": "2026-11-15T05:05:13Z",
+    "outcome": "Yes",
+    "pnl": -0.3,
+    "price_source": "book",
+    "reason": "resolved",
+    "rs": {
+     "how": "book",
+     "rate": 0.0,
+     "s": {
+      "10": [
+       166.667,
+       10.0,
+       true
+      ],
+      "100": [
+       1666.667,
+       100.0,
+       true
+      ],
+      "25": [
+       416.667,
+       25.0,
+       true
+      ],
+      "50": [
+       833.333,
+       50.0,
+       true
+      ]
+     }
+    },
+    "rs_pnl": {
+     "10": [
+      10.0,
+      -10.0,
+      true
+     ],
+     "100": [
+      100.0,
+      -100.0,
+      true
+     ],
+     "25": [
+      25.0,
+      -25.0,
+      true
+     ],
+     "50": [
+      50.0,
+      -50.0,
+      true
+     ]
+    },
+    "shares": 5,
+    "slug": "russia-x-ukraine-energy-ceasefire-agreement-by-november-30-2026",
+    "source": "control_longshot",
+    "theme": "russia-ukraine",
+    "title": "Russia x Ukraine energy ceasefire agreement by November 30, 2026?",
+    "token": "28864739938951662031151455784892072507509911802582210975557174339954962499688"
    }
   ],
   "created": "2026-11-08T15:15:28Z",
@@ -19585,51 +19733,6 @@
     "source": "control_longshot",
     "theme": "middle east",
     "title": "Israel x Iran ceasefire continues through November 30?"
-   },
-   "28864739938951662031151455784892072507509911802582210975557174339954962499688": {
-    "end": "2026-11-30",
-    "entry": 0.06,
-    "entry_fee": 0.0,
-    "event_key": "1360126",
-    "event_slug": "russia-x-ukraine-energy-ceasefire-agreement-by",
-    "late": {
-     "px": 0.06,
-     "s": 262
-    },
-    "opened": "2026-11-15T05:05:13Z",
-    "outcome": "Yes",
-    "price_source": "book",
-    "rs": {
-     "how": "book",
-     "rate": 0.0,
-     "s": {
-      "10": [
-       166.667,
-       10.0,
-       true
-      ],
-      "100": [
-       1666.667,
-       100.0,
-       true
-      ],
-      "25": [
-       416.667,
-       25.0,
-       true
-      ],
-      "50": [
-       833.333,
-       50.0,
-       true
-      ]
-     }
-    },
-    "shares": 5,
-    "slug": "russia-x-ukraine-energy-ceasefire-agreement-by-november-30-2026",
-    "source": "control_longshot",
-    "theme": "russia-ukraine",
-    "title": "Russia x Ukraine energy ceasefire agreement by November 30, 2026?"
    },
    "34623322143491927531980513171449813523951715988285879663343009794390896732067": {
     "end": "2026-12-03",
@@ -20577,19 +20680,19 @@
     "title": "Will the Fed Hike\u2013Pause\u2013Hike in the next three decisions (Sep\u2013Oct\u2013Dec)?"
    }
   },
-  "realized": 7.268558,
+  "realized": 6.968558,
   "refills": 0,
   "skipped_no_cash": 0,
   "start_cash": 500,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Picks once a day at the morning run (about 06:00 Stockholm); no pick yet today.",
    "skips": {}
   },
   "unlimited": false
  },
  "control_random": {
-  "cash": 433.949751,
+  "cash": 438.949751,
   "closed": [
    {
     "closed_at": "2026-11-12T13:50:35Z",
@@ -22196,6 +22299,79 @@
     "theme": "us politics",
     "title": "Will PSOE win the most seats in the 2026 Spanish general election?",
     "token": "25832552647557838111946249126827390264485440304971811900387354937650418146262"
+   },
+   {
+    "closed_at": "2026-12-01T00:06:06Z",
+    "end": "2026-12-01",
+    "entry": 0.72,
+    "entry_fee": 0.0504,
+    "event_key": "1250301",
+    "event_slug": "what-price-will-wti-hit-in-november-2026",
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "late": {
+     "px": 0.72,
+     "s": 153
+    },
+    "opened": "2026-11-24T05:03:47Z",
+    "outcome": "No",
+    "pnl": 1.3496,
+    "price_source": "book",
+    "reason": "resolved",
+    "rs": {
+     "how": "book",
+     "rate": 0.05,
+     "s": {
+      "10": [
+       13.813,
+       10.138,
+       true
+      ],
+      "100": [
+       137.101,
+       101.353,
+       true
+      ],
+      "25": [
+       34.361,
+       25.3405,
+       true
+      ],
+      "50": [
+       68.608,
+       50.678,
+       true
+      ]
+     }
+    },
+    "rs_pnl": {
+     "10": [
+      10.138,
+      3.675,
+      true
+     ],
+     "100": [
+      101.353,
+      35.748,
+      true
+     ],
+     "25": [
+      25.3405,
+      9.0205,
+      true
+     ],
+     "50": [
+      50.678,
+      17.93,
+      true
+     ]
+    },
+    "shares": 5,
+    "slug": "will-wti-dip-to-75-in-november-2026",
+    "source": "control_random",
+    "theme": null,
+    "title": "Will WTI Crude Oil (WTI) hit (LOW) $75 in November?",
+    "token": "95445038985954329839668906957496003898372073322418843882009552927993546131757"
    }
   ],
   "created": "2026-11-08T15:15:28Z",
@@ -23102,59 +23278,14 @@
     "source": "control_random",
     "theme": null,
     "title": "Will the price of XRP be above $1.00 on December 1?"
-   },
-   "95445038985954329839668906957496003898372073322418843882009552927993546131757": {
-    "end": "2026-12-01",
-    "entry": 0.72,
-    "entry_fee": 0.0504,
-    "event_key": "1250301",
-    "event_slug": "what-price-will-wti-hit-in-november-2026",
-    "late": {
-     "px": 0.72,
-     "s": 153
-    },
-    "opened": "2026-11-24T05:03:47Z",
-    "outcome": "No",
-    "price_source": "book",
-    "rs": {
-     "how": "book",
-     "rate": 0.05,
-     "s": {
-      "10": [
-       13.813,
-       10.138,
-       true
-      ],
-      "100": [
-       137.101,
-       101.353,
-       true
-      ],
-      "25": [
-       34.361,
-       25.3405,
-       true
-      ],
-      "50": [
-       68.608,
-       50.678,
-       true
-      ]
-     }
-    },
-    "shares": 5,
-    "slug": "will-wti-dip-to-75-in-november-2026",
-    "source": "control_random",
-    "theme": null,
-    "title": "Will WTI Crude Oil (WTI) hit (LOW) $75 in November?"
    }
   },
-  "realized": -19.941567,
+  "realized": -18.591967,
   "refills": 0,
   "skipped_no_cash": 0,
   "start_cash": 500,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Picks once a day at the morning run (about 06:00 Stockholm); no pick yet today.",
    "skips": {}
   },
@@ -26174,7 +26305,7 @@
   "skipped_no_cash": 0,
   "start_cash": 500,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "0 markets matched its rules, bought 0",
    "skips": {}
   },
@@ -31202,7 +31333,7 @@
   "skipped_no_cash": 0,
   "start_cash": 100,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "0 markets matched its rules, bought 0",
    "skips": {}
   },
@@ -58970,7 +59101,7 @@
   "unlimited": false
  },
  "endgame_sell98": {
-  "cash": 261.678398,
+  "cash": 266.617805,
   "closed": [
    {
     "closed_at": "2026-11-08T21:15:50Z",
@@ -175208,6 +175339,104 @@
     "tier": "ending_soon",
     "title": "Iran-Oman Hormuz Agreement by November 30?",
     "token": "76619059298848831152526299488753865038803291820999245099830978158149074335632"
+   },
+   {
+    "closed_at": "2026-12-01T00:06:07Z",
+    "end": "2026-12-01",
+    "entry": 0.977,
+    "entry_fee": 0.001124,
+    "event_key": "1453816",
+    "event_slug": "ethereum-above-on-december-1-2026",
+    "exit": 0.988,
+    "exit_fee": 0.000593,
+    "late": {
+     "px": 0.969,
+     "s": 31
+    },
+    "opened": "2026-11-30T20:23:22Z",
+    "outcome": "Yes",
+    "pnl": 0.053283,
+    "price_source": "book",
+    "reason": "take profit (now 99c), book",
+    "rs": {
+     "how": "book",
+     "rate": 0.01,
+     "s": {
+      "10": [
+       10.235,
+       10.0023,
+       true
+      ],
+      "100": [
+       102.196,
+       100.0215,
+       true
+      ],
+      "25": [
+       25.583,
+       25.0057,
+       true
+      ],
+      "50": [
+       51.124,
+       50.011,
+       true
+      ]
+     }
+    },
+    "rs_pnl": {
+     "10": [
+      10.0023,
+      0.1087,
+      true
+     ],
+     "100": [
+      100.0215,
+      0.936,
+      true
+     ],
+     "25": [
+      25.0057,
+      0.2673,
+      true
+     ],
+     "50": [
+      50.011,
+      0.4935,
+      true
+     ]
+    },
+    "shadow": {
+     "bid_0.98": {
+      "at": "2026-11-30T22:26:29Z",
+      "fee": 0.00093,
+      "px": 0.981
+     }
+    },
+    "shadow_results": {
+     "after_24h": {
+      "days_sooner": 0.0,
+      "pnl": 0.053283,
+      "sold": false
+     },
+     "bid_0.98": {
+      "days_sooner": 0.07,
+      "pnl": 0.01795,
+      "sold": true
+     },
+     "bid_0.99": {
+      "days_sooner": 0.0,
+      "pnl": 0.053283,
+      "sold": false
+     }
+    },
+    "shares": 5,
+    "slug": "ethereum-above-1500-on-december-1-2026",
+    "source": "endgame_sell98",
+    "theme": null,
+    "tier": "ending_soon",
+    "title": "Will the price of Ethereum be above $1,500 on December 1?",
+    "token": "12280954451860655944387879813649796050714619055698611065264912228748685862651"
    }
   ],
   "created": "2026-11-08T15:15:28Z",
@@ -175415,59 +175644,6 @@
     "tier": "ending_soon",
     "title": "Will the price of Bitcoin be above $56,000 on December 1?"
    },
-   "12280954451860655944387879813649796050714619055698611065264912228748685862651": {
-    "end": "2026-12-01",
-    "entry": 0.977,
-    "entry_fee": 0.001124,
-    "event_key": "1453816",
-    "event_slug": "ethereum-above-on-december-1-2026",
-    "late": {
-     "px": 0.969,
-     "s": 31
-    },
-    "opened": "2026-11-30T20:23:22Z",
-    "outcome": "Yes",
-    "price_source": "book",
-    "rs": {
-     "how": "book",
-     "rate": 0.01,
-     "s": {
-      "10": [
-       10.235,
-       10.0023,
-       true
-      ],
-      "100": [
-       102.196,
-       100.0215,
-       true
-      ],
-      "25": [
-       25.583,
-       25.0057,
-       true
-      ],
-      "50": [
-       51.124,
-       50.011,
-       true
-      ]
-     }
-    },
-    "shadow": {
-     "bid_0.98": {
-      "at": "2026-11-30T22:26:29Z",
-      "fee": 0.00093,
-      "px": 0.981
-     }
-    },
-    "shares": 5,
-    "slug": "ethereum-above-1500-on-december-1-2026",
-    "source": "endgame_sell98",
-    "theme": null,
-    "tier": "ending_soon",
-    "title": "Will the price of Ethereum be above $1,500 on December 1?"
-   },
    "14314691820120462740605312340531081543524971081572375387648066118624473812173": {
     "end": "2026-12-01",
     "entry": 0.972,
@@ -175507,6 +175683,7 @@
       ]
      }
     },
+    "shadow": {},
     "shares": 5,
     "slug": "will-jensen-huang-say-china-or-chinese-during-his-gtc-washington-dc-keynote",
     "source": "endgame_sell98",
@@ -176897,16 +177074,16 @@
     "title": "Will Douglas Ruas win the 2026 Rio de Janeiro gubernatorial second round by 15%-20%?"
    }
   },
-  "realized": -68.842957,
+  "realized": -68.789674,
   "refills": 0,
   "skipped_no_cash": 0,
   "start_cash": 500,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
-   "msg": "18 markets matched its rules, bought 1",
+   "at": "2026-12-01T00:07:53Z",
+   "msg": "20 markets matched its rules, bought 0",
    "skips": {
-    "already holds this market": 12,
-    "real price outside its range": 4
+    "already holds this market": 15,
+    "real price outside its range": 5
    }
   },
   "tp_thin_skips": 236,
@@ -179075,6 +179252,7 @@
       ]
      }
     },
+    "shadow": {},
     "shares": 5,
     "slug": "uptspt-anti-cartel-operation-outside-of-the-uptspt-by-november-30-20261103",
     "source": "endgame_strict",
@@ -179142,7 +179320,7 @@
   "skipped_no_cash": 0,
   "start_cash": 500,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "1 market matched its rules, bought 0",
    "skips": {}
   },
@@ -182549,7 +182727,7 @@
   "skipped_no_cash": 0,
   "start_cash": 500,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Picks once a day at the morning run (about 06:00 Stockholm); no pick yet today.",
    "skips": {}
   },
@@ -191309,7 +191487,7 @@
   "skipped_no_cash": 0,
   "start_cash": 500,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Picks once a day at the morning run (about 06:00 Stockholm); no pick yet today.",
    "skips": {}
   },
@@ -193786,14 +193964,14 @@
   "skipped_no_cash": 0,
   "start_cash": 500,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Picks once a day at the morning run (about 06:00 Stockholm); no pick yet today.",
    "skips": {}
   },
   "unlimited": false
  },
  "fav_fee_free": {
-  "cash": 406.96,
+  "cash": 411.96,
   "closed": [
    {
     "closed_at": "2026-11-16T07:20:54Z",
@@ -193940,6 +194118,79 @@
     "theme": "middle east",
     "title": "Israel x Iran ceasefire continues through November 22?",
     "token": "82395534073554697085531091019678623970047726661471473421916657798311582685598"
+   },
+   {
+    "closed_at": "2026-12-01T00:06:09Z",
+    "end": "2026-11-30",
+    "entry": 0.94,
+    "entry_fee": 0.0,
+    "event_key": "1360126",
+    "event_slug": "russia-x-ukraine-energy-ceasefire-agreement-by",
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "late": {
+     "px": 0.94,
+     "s": 137
+    },
+    "opened": "2026-11-14T05:03:37Z",
+    "outcome": "No",
+    "pnl": 0.3,
+    "price_source": "book",
+    "reason": "resolved",
+    "rs": {
+     "how": "book",
+     "rate": 0.0,
+     "s": {
+      "10": [
+       10.638,
+       10.0,
+       true
+      ],
+      "100": [
+       106.383,
+       100.0,
+       true
+      ],
+      "25": [
+       26.596,
+       25.0,
+       true
+      ],
+      "50": [
+       53.191,
+       50.0,
+       true
+      ]
+     }
+    },
+    "rs_pnl": {
+     "10": [
+      10.0,
+      0.638,
+      true
+     ],
+     "100": [
+      100.0,
+      6.383,
+      true
+     ],
+     "25": [
+      25.0,
+      1.596,
+      true
+     ],
+     "50": [
+      50.0,
+      3.191,
+      true
+     ]
+    },
+    "shares": 5,
+    "slug": "russia-x-ukraine-energy-ceasefire-agreement-by-november-30-2026",
+    "source": "fav_fee_free",
+    "theme": "russia-ukraine",
+    "title": "Russia x Ukraine energy ceasefire agreement by November 30, 2026?",
+    "token": "56801098165684647416769935430064210991333361699521858532925772306275715361442"
    }
   ],
   "created": "2026-11-08T15:15:28Z",
@@ -194487,51 +194738,6 @@
     "theme": "middle east",
     "title": "Iran full airspace closure by November 30, 2026?"
    },
-   "56801098165684647416769935430064210991333361699521858532925772306275715361442": {
-    "end": "2026-11-30",
-    "entry": 0.94,
-    "entry_fee": 0.0,
-    "event_key": "1360126",
-    "event_slug": "russia-x-ukraine-energy-ceasefire-agreement-by",
-    "late": {
-     "px": 0.94,
-     "s": 137
-    },
-    "opened": "2026-11-14T05:03:37Z",
-    "outcome": "No",
-    "price_source": "book",
-    "rs": {
-     "how": "book",
-     "rate": 0.0,
-     "s": {
-      "10": [
-       10.638,
-       10.0,
-       true
-      ],
-      "100": [
-       106.383,
-       100.0,
-       true
-      ],
-      "25": [
-       26.596,
-       25.0,
-       true
-      ],
-      "50": [
-       53.191,
-       50.0,
-       true
-      ]
-     }
-    },
-    "shares": 5,
-    "slug": "russia-x-ukraine-energy-ceasefire-agreement-by-november-30-2026",
-    "source": "fav_fee_free",
-    "theme": "russia-ukraine",
-    "title": "Russia x Ukraine energy ceasefire agreement by November 30, 2026?"
-   },
    "59273134941764012408045569907046357545104808797292790712334779584918185110546": {
     "end": "2026-12-01",
     "entry": 0.93,
@@ -194848,19 +195054,19 @@
     "title": "NATO x Russia military clash by November 30, 2026?"
    }
   },
-  "realized": 0.6,
+  "realized": 0.9,
   "refills": 0,
   "skipped_no_cash": 0,
   "start_cash": 500,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Picks once a day at the morning run (about 06:00 Stockholm); no pick yet today.",
    "skips": {}
   },
   "unlimited": false
  },
  "fav_mid_80_90": {
-  "cash": 372.883218,
+  "cash": 382.883218,
   "closed": [
    {
     "closed_at": "2026-11-15T02:10:46Z",
@@ -195372,6 +195578,152 @@
     "theme": null,
     "title": "Will Anthropic have the best AI model at the end of November 2026?",
     "token": "80323704655942361965241486948357244414437876273254409338672918535961629617578"
+   },
+   {
+    "closed_at": "2026-12-01T00:06:09Z",
+    "end": "2026-11-30",
+    "entry": 0.85,
+    "entry_fee": 0.0,
+    "event_key": "1360126",
+    "event_slug": "russia-x-ukraine-energy-ceasefire-agreement-by",
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "late": {
+     "px": 0.85,
+     "s": 785
+    },
+    "opened": "2026-11-12T05:06:00Z",
+    "outcome": "No",
+    "pnl": 0.75,
+    "price_source": "book",
+    "reason": "resolved",
+    "rs": {
+     "how": "book",
+     "rate": 0.0,
+     "s": {
+      "10": [
+       11.765,
+       10.0,
+       true
+      ],
+      "100": [
+       117.647,
+       100.0,
+       true
+      ],
+      "25": [
+       29.412,
+       25.0,
+       true
+      ],
+      "50": [
+       58.824,
+       50.0,
+       true
+      ]
+     }
+    },
+    "rs_pnl": {
+     "10": [
+      10.0,
+      1.765,
+      true
+     ],
+     "100": [
+      100.0,
+      17.647,
+      true
+     ],
+     "25": [
+      25.0,
+      4.412,
+      true
+     ],
+     "50": [
+      50.0,
+      8.824,
+      true
+     ]
+    },
+    "shares": 5,
+    "slug": "russia-x-ukraine-energy-ceasefire-agreement-by-november-30-2026",
+    "source": "fav_mid_80_90",
+    "theme": "russia-ukraine",
+    "title": "Russia x Ukraine energy ceasefire agreement by November 30, 2026?",
+    "token": "56801098165684647416769935430064210991333361699521858532925772306275715361442"
+   },
+   {
+    "closed_at": "2026-12-01T00:06:09Z",
+    "end": "2026-12-01",
+    "entry": 0.87,
+    "entry_fee": 0.02262,
+    "event_key": "1250301",
+    "event_slug": "what-price-will-wti-hit-in-november-2026",
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "late": {
+     "px": 0.87,
+     "s": 138
+    },
+    "opened": "2026-11-14T05:03:36Z",
+    "outcome": "No",
+    "pnl": 0.62738,
+    "price_source": "book",
+    "reason": "resolved",
+    "rs": {
+     "how": "book",
+     "rate": 0.04,
+     "s": {
+      "10": [
+       11.494,
+       10.052,
+       true
+      ],
+      "100": [
+       114.943,
+       100.52,
+       true
+      ],
+      "25": [
+       28.736,
+       25.13,
+       true
+      ],
+      "50": [
+       57.471,
+       50.26,
+       true
+      ]
+     }
+    },
+    "rs_pnl": {
+     "10": [
+      10.052,
+      1.442,
+      true
+     ],
+     "100": [
+      100.52,
+      14.423,
+      true
+     ],
+     "25": [
+      25.13,
+      3.606,
+      true
+     ],
+     "50": [
+      50.26,
+      7.211,
+      true
+     ]
+    },
+    "shares": 5,
+    "slug": "will-wti-dip-to-75-in-november-2026",
+    "source": "fav_mid_80_90",
+    "theme": null,
+    "title": "Will WTI Crude Oil (WTI) hit (LOW) $75 in November?",
+    "token": "95445038985954329839668906957496003898372073322418843882009552927993546131757"
    }
   ],
   "created": "2026-11-08T15:15:28Z",
@@ -196054,51 +196406,6 @@
     "theme": null,
     "title": "Will Anthropic's valuation hit (HIGH) $2.0T by December 31?"
    },
-   "56801098165684647416769935430064210991333361699521858532925772306275715361442": {
-    "end": "2026-11-30",
-    "entry": 0.85,
-    "entry_fee": 0.0,
-    "event_key": "1360126",
-    "event_slug": "russia-x-ukraine-energy-ceasefire-agreement-by",
-    "late": {
-     "px": 0.85,
-     "s": 785
-    },
-    "opened": "2026-11-12T05:06:00Z",
-    "outcome": "No",
-    "price_source": "book",
-    "rs": {
-     "how": "book",
-     "rate": 0.0,
-     "s": {
-      "10": [
-       11.765,
-       10.0,
-       true
-      ],
-      "100": [
-       117.647,
-       100.0,
-       true
-      ],
-      "25": [
-       29.412,
-       25.0,
-       true
-      ],
-      "50": [
-       58.824,
-       50.0,
-       true
-      ]
-     }
-    },
-    "shares": 5,
-    "slug": "russia-x-ukraine-energy-ceasefire-agreement-by-november-30-2026",
-    "source": "fav_mid_80_90",
-    "theme": "russia-ukraine",
-    "title": "Russia x Ukraine energy ceasefire agreement by November 30, 2026?"
-   },
    "67294130029716828894346400239524561296672581592893969181742518197570077601997": {
     "end": "2026-12-31",
     "entry": 0.83,
@@ -196549,51 +196856,6 @@
     "theme": null,
     "title": "Kimberly Powell announced resignation or removal by December 31, 2026?"
    },
-   "95445038985954329839668906957496003898372073322418843882009552927993546131757": {
-    "end": "2026-12-01",
-    "entry": 0.87,
-    "entry_fee": 0.02262,
-    "event_key": "1250301",
-    "event_slug": "what-price-will-wti-hit-in-november-2026",
-    "late": {
-     "px": 0.87,
-     "s": 138
-    },
-    "opened": "2026-11-14T05:03:36Z",
-    "outcome": "No",
-    "price_source": "book",
-    "rs": {
-     "how": "book",
-     "rate": 0.04,
-     "s": {
-      "10": [
-       11.494,
-       10.052,
-       true
-      ],
-      "100": [
-       114.943,
-       100.52,
-       true
-      ],
-      "25": [
-       28.736,
-       25.13,
-       true
-      ],
-      "50": [
-       57.471,
-       50.26,
-       true
-      ]
-     }
-    },
-    "shares": 5,
-    "slug": "will-wti-dip-to-75-in-november-2026",
-    "source": "fav_mid_80_90",
-    "theme": null,
-    "title": "Will WTI Crude Oil (WTI) hit (LOW) $75 in November?"
-   },
    "95857328899006698426560952919509163544152315663112942013127648104914930931076": {
     "end": "2027-01-08",
     "entry": 0.897,
@@ -196640,19 +196902,19 @@
     "title": "Will Avengers: Doomsday be the top grossing movie of 2026?"
    }
   },
-  "realized": -5.880826,
+  "realized": -4.503446,
   "refills": 0,
   "skipped_no_cash": 0,
   "start_cash": 500,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Picks once a day at the morning run (about 06:00 Stockholm); no pick yet today.",
    "skips": {}
   },
   "unlimited": false
  },
  "fav_short_90_95": {
-  "cash": 362.545284,
+  "cash": 367.545284,
   "closed": [
    {
     "closed_at": "2026-11-12T17:20:46Z",
@@ -198989,6 +199251,79 @@
     "theme": null,
     "title": "JD Vance 2028 presidential odds leader on November 30?",
     "token": "101163144810337914632453468681868970490023911720314282792713074882023687395806"
+   },
+   {
+    "closed_at": "2026-12-01T00:06:09Z",
+    "end": "2026-12-01",
+    "entry": 0.91696,
+    "entry_fee": 0.015229,
+    "event_key": "1250301",
+    "event_slug": "what-price-will-wti-hit-in-november-2026",
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "late": {
+     "px": 0.91696,
+     "s": 162
+    },
+    "opened": "2026-11-20T05:11:36Z",
+    "outcome": "No",
+    "pnl": 0.399971,
+    "price_source": "book",
+    "reason": "resolved",
+    "rs": {
+     "how": "book",
+     "rate": 0.04,
+     "s": {
+      "10": [
+       10.886,
+       10.0326,
+       true
+      ],
+      "100": [
+       108.712,
+       100.3206,
+       true
+      ],
+      "25": [
+       27.19,
+       25.0806,
+       true
+      ],
+      "50": [
+       54.364,
+       50.1606,
+       true
+      ]
+     }
+    },
+    "rs_pnl": {
+     "10": [
+      10.0326,
+      0.8534,
+      true
+     ],
+     "100": [
+      100.3206,
+      8.3914,
+      true
+     ],
+     "25": [
+      25.0806,
+      2.1094,
+      true
+     ],
+     "50": [
+      50.1606,
+      4.2034,
+      true
+     ]
+    },
+    "shares": 5,
+    "slug": "will-wti-reach-95-in-november-2026",
+    "source": "fav_short_90_95",
+    "theme": null,
+    "title": "Will WTI Crude Oil (WTI) hit (HIGH) $95 in November?",
+    "token": "26128600554399969555437926174784369734767681682803204663371415178781857632223"
    }
   ],
   "created": "2026-11-08T15:15:28Z",
@@ -199400,51 +199735,6 @@
     "source": "fav_short_90_95",
     "theme": "middle east",
     "title": "Houthis enter Aden by November 30, 2026?"
-   },
-   "26128600554399969555437926174784369734767681682803204663371415178781857632223": {
-    "end": "2026-12-01",
-    "entry": 0.91696,
-    "entry_fee": 0.015229,
-    "event_key": "1250301",
-    "event_slug": "what-price-will-wti-hit-in-november-2026",
-    "late": {
-     "px": 0.91696,
-     "s": 162
-    },
-    "opened": "2026-11-20T05:11:36Z",
-    "outcome": "No",
-    "price_source": "book",
-    "rs": {
-     "how": "book",
-     "rate": 0.04,
-     "s": {
-      "10": [
-       10.886,
-       10.0326,
-       true
-      ],
-      "100": [
-       108.712,
-       100.3206,
-       true
-      ],
-      "25": [
-       27.19,
-       25.0806,
-       true
-      ],
-      "50": [
-       54.364,
-       50.1606,
-       true
-      ]
-     }
-    },
-    "shares": 5,
-    "slug": "will-wti-reach-95-in-november-2026",
-    "source": "fav_short_90_95",
-    "theme": null,
-    "title": "Will WTI Crude Oil (WTI) hit (HIGH) $95 in November?"
    },
    "35291645172588917457521605652032084946130296187859859151580316412122619317107": {
     "end": "2026-11-30",
@@ -200347,19 +200637,19 @@
     "title": "Will Solana dip to $50 in November?"
    }
   },
-  "realized": 3.644,
+  "realized": 4.043971,
   "refills": 0,
   "skipped_no_cash": 0,
   "start_cash": 500,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Picks once a day at the morning run (about 06:00 Stockholm); no pick yet today.",
    "skips": {}
   },
   "unlimited": false
  },
  "fav_short_95_98": {
-  "cash": 407.035893,
+  "cash": 412.035893,
   "closed": [
    {
     "closed_at": "2026-11-13T17:40:52Z",
@@ -203718,6 +204008,79 @@
     "theme": null,
     "title": "Will Bitcoin dip to $52,000 November 23-29?",
     "token": "98150062294138603653033858889334726914869170521633880691713113676929423498008"
+   },
+   {
+    "closed_at": "2026-12-01T00:06:09Z",
+    "end": "2026-12-01",
+    "entry": 0.975,
+    "entry_fee": 0.006094,
+    "event_key": "1250301",
+    "event_slug": "what-price-will-wti-hit-in-november-2026",
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "late": {
+     "px": 0.975,
+     "s": 281
+    },
+    "opened": "2026-11-26T05:04:54Z",
+    "outcome": "No",
+    "pnl": 0.118906,
+    "price_source": "book",
+    "reason": "resolved",
+    "rs": {
+     "how": "book",
+     "rate": 0.05,
+     "s": {
+      "10": [
+       10.256,
+       10.0125,
+       true
+      ],
+      "100": [
+       102.395,
+       100.117,
+       true
+      ],
+      "25": [
+       25.629,
+       25.0307,
+       true
+      ],
+      "50": [
+       51.218,
+       50.0595,
+       true
+      ]
+     }
+    },
+    "rs_pnl": {
+     "10": [
+      10.0125,
+      0.2435,
+      true
+     ],
+     "100": [
+      100.117,
+      2.278,
+      true
+     ],
+     "25": [
+      25.0307,
+      0.5983,
+      true
+     ],
+     "50": [
+      50.0595,
+      1.1585,
+      true
+     ]
+    },
+    "shares": 5,
+    "slug": "will-wti-dip-to-75-in-november-2026",
+    "source": "fav_short_95_98",
+    "theme": null,
+    "title": "Will WTI Crude Oil (WTI) hit (LOW) $75 in November?",
+    "token": "95445038985954329839668906957496003898372073322418843882009552927993546131757"
    }
   ],
   "created": "2026-11-08T15:15:28Z",
@@ -204490,51 +204853,6 @@
     "theme": "middle east",
     "title": "US-Iran Hormuz Agreement by November 30, 2026?"
    },
-   "95445038985954329839668906957496003898372073322418843882009552927993546131757": {
-    "end": "2026-12-01",
-    "entry": 0.975,
-    "entry_fee": 0.006094,
-    "event_key": "1250301",
-    "event_slug": "what-price-will-wti-hit-in-november-2026",
-    "late": {
-     "px": 0.975,
-     "s": 281
-    },
-    "opened": "2026-11-26T05:04:54Z",
-    "outcome": "No",
-    "price_source": "book",
-    "rs": {
-     "how": "book",
-     "rate": 0.05,
-     "s": {
-      "10": [
-       10.256,
-       10.0125,
-       true
-      ],
-      "100": [
-       102.395,
-       100.117,
-       true
-      ],
-      "25": [
-       25.629,
-       25.0307,
-       true
-      ],
-      "50": [
-       51.218,
-       50.0595,
-       true
-      ]
-     }
-    },
-    "shares": 5,
-    "slug": "will-wti-dip-to-75-in-november-2026",
-    "source": "fav_short_95_98",
-    "theme": null,
-    "title": "Will WTI Crude Oil (WTI) hit (LOW) $75 in November?"
-   },
    "99431112600693299028546925241482551138504536904613672775709597438389755820088": {
     "end": "2026-12-01",
     "entry": 0.97,
@@ -204581,12 +204899,12 @@
     "title": "Will Solana dip to $50 in November?"
    }
   },
-  "realized": -0.13538,
+  "realized": -0.016474,
   "refills": 0,
   "skipped_no_cash": 0,
   "start_cash": 500,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Picks once a day at the morning run (about 06:00 Stockholm); no pick yet today.",
    "skips": {}
   },
@@ -204823,8 +205141,8 @@
   "skipped_no_cash": 5,
   "start_cash": 20,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
-   "msg": "Watching his 76 open positions. Last new one seen: 2026-11-30.",
+   "at": "2026-12-01T00:07:53Z",
+   "msg": "Watching his 75 open positions. Last new one seen: 2026-11-30.",
    "skips": {}
   },
   "unlimited": false
@@ -896148,66 +896466,64 @@
   ],
   "last_check": {
    "KXBNB15M": {
-    "ask": 0.99,
-    "bid": 0.985,
-    "left": 3.1,
+    "ask": 0.91,
+    "bid": 0.904,
+    "left": 7.2,
     "placed": false,
     "side": "no",
-    "ts": "2026-11-30T23:56:56Z",
-    "z": 0.51
+    "ts": "2026-12-01T00:07:49Z",
+    "z": 0.31
    },
    "KXBTC15M": {
-    "ask": 0.992,
-    "bid": 0.991,
-    "left": 3.1,
+    "ask": 0.88,
+    "bid": 0.87,
+    "left": 7.2,
     "placed": false,
     "side": "no",
-    "ts": "2026-11-30T23:56:57Z",
-    "z": 0.63
+    "ts": "2026-12-01T00:07:49Z"
    },
    "KXDOGE15M": {
-    "ask": 0.998,
-    "bid": 0.997,
-    "left": 3.1,
+    "ask": 0.86,
+    "bid": 0.85,
+    "left": 7.2,
     "placed": false,
     "side": "no",
-    "ts": "2026-11-30T23:56:58Z",
-    "z": 2.04
+    "ts": "2026-12-01T00:07:49Z"
    },
    "KXETH15M": {
-    "ask": 0.979,
-    "bid": 0.977,
-    "left": 3.1,
+    "ask": 0.948,
+    "bid": 0.947,
+    "left": 7.2,
     "placed": false,
     "side": "no",
-    "ts": "2026-11-30T23:56:59Z",
-    "z": 0.1
+    "ts": "2026-12-01T00:07:50Z",
+    "z": 0.57
    },
    "KXHYPE15M": {
-    "ask": 0.67,
-    "bid": 0.66,
-    "left": 3.1,
+    "ask": 0.84,
+    "bid": 0.83,
+    "left": 7.2,
     "placed": false,
-    "side": "yes",
-    "ts": "2026-11-30T23:57:00Z"
+    "side": "no",
+    "ts": "2026-12-01T00:07:51Z"
    },
    "KXSOL15M": {
-    "ask": 0.997,
-    "bid": 0.993,
-    "left": 3.1,
+    "ask": 0.916,
+    "bid": 0.915,
+    "left": 7.2,
     "placed": false,
     "side": "no",
-    "ts": "2026-11-30T23:57:02Z",
-    "z": 1.2
+    "ts": "2026-12-01T00:07:52Z",
+    "z": 0.47
    },
    "KXXRP15M": {
-    "ask": 0.996,
-    "bid": 0.995,
-    "left": 3.1,
+    "ask": 0.932,
+    "bid": 0.931,
+    "left": 7.2,
     "placed": false,
     "side": "no",
-    "ts": "2026-11-30T23:57:03Z",
-    "z": 1.35
+    "ts": "2026-12-01T00:07:53Z",
+    "z": 0.65
    }
   },
   "min_cash": 0.0,
@@ -911591,8 +911907,8 @@
   "skipped_no_cash": 8,
   "start_cash": 20,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
-   "msg": "Watching his 76 open positions. Last new one seen: 2026-11-30.",
+   "at": "2026-12-01T00:07:53Z",
+   "msg": "Watching his 75 open positions. Last new one seen: 2026-11-30.",
    "skips": {}
   },
   "unlimited": false
@@ -912264,14 +912580,14 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
-   "msg": "Watching his 76 open positions. Last new one seen: 2026-11-30.",
+   "at": "2026-12-01T00:07:53Z",
+   "msg": "Watching his 75 open positions. Last new one seen: 2026-11-30.",
    "skips": {}
   },
   "unlimited": true
  },
  "momentum_week": {
-  "cash": 466.437899,
+  "cash": 470.983804,
   "closed": [
    {
     "closed_at": "2026-11-10T13:45:54Z",
@@ -914972,6 +915288,81 @@
     "theme": null,
     "title": "Will Clavicular wear a Yarmulke in 2026?",
     "token": "85005343094006861001035783710438216637764983930712823132066680380911935358779"
+   },
+   {
+    "closed_at": "2026-12-01T00:06:09Z",
+    "end": "2026-12-09",
+    "entry": 0.83,
+    "entry_fee": 0.007055,
+    "event_key": "991303",
+    "event_slug": "bank-of-canada-decision-in-december-20260908230600011",
+    "exit": 0.91,
+    "exit_fee": 0.004095,
+    "late": {
+     "px": 0.83,
+     "s": 173
+    },
+    "opened": "2026-11-28T05:04:01Z",
+    "outcome": "Yes",
+    "pnl": 0.38885,
+    "price_source": "book",
+    "reason": "take profit (now 91c), book",
+    "rs": {
+     "how": "book",
+     "rate": 0.01,
+     "s": {
+      "10": [
+       12.048,
+       10.017,
+       true
+      ],
+      "100": [
+       120.482,
+       100.17,
+       true
+      ],
+      "25": [
+       30.12,
+       25.0425,
+       true
+      ],
+      "50": [
+       60.241,
+       50.085,
+       true
+      ]
+     }
+    },
+    "rs_pnl": {
+     "10": [
+      10.017,
+      0.9368,
+      true
+     ],
+     "100": [
+      100.17,
+      9.3699,
+      true
+     ],
+     "25": [
+      25.0425,
+      2.342,
+      true
+     ],
+     "50": [
+      50.085,
+      4.685,
+      true
+     ]
+    },
+    "shares": 5,
+    "slug": "will-the-bank-of-canada-increase-the-target-for-the-overnight-rate-by-25-bps-at-the-december-interest-rate-announcement-20260908230600013",
+    "source": "momentum_week",
+    "stop": 0.71,
+    "target": 0.91,
+    "theme": "us economy",
+    "title": "Will the Bank of Canada increase the target for the overnight rate by 25 bps at the December interest rate announcement?",
+    "token": "54681368317975901430466975278763152542319916351739413693465866333837051452063"
    }
   ],
   "created": "2026-11-08T15:15:28Z",
@@ -915214,53 +915605,6 @@
     "theme": "middle east",
     "title": "US announces end of Iranian blockade by December 31, 2026?"
    },
-   "54681368317975901430466975278763152542319916351739413693465866333837051452063": {
-    "end": "2026-12-09",
-    "entry": 0.83,
-    "entry_fee": 0.007055,
-    "event_key": "991303",
-    "event_slug": "bank-of-canada-decision-in-december-20260908230600011",
-    "late": {
-     "px": 0.83,
-     "s": 173
-    },
-    "opened": "2026-11-28T05:04:01Z",
-    "outcome": "Yes",
-    "price_source": "book",
-    "rs": {
-     "how": "book",
-     "rate": 0.01,
-     "s": {
-      "10": [
-       12.048,
-       10.017,
-       true
-      ],
-      "100": [
-       120.482,
-       100.17,
-       true
-      ],
-      "25": [
-       30.12,
-       25.0425,
-       true
-      ],
-      "50": [
-       60.241,
-       50.085,
-       true
-      ]
-     }
-    },
-    "shares": 5,
-    "slug": "will-the-bank-of-canada-increase-the-target-for-the-overnight-rate-by-25-bps-at-the-december-interest-rate-announcement-20260908230600013",
-    "source": "momentum_week",
-    "stop": 0.71,
-    "target": 0.91,
-    "theme": "us economy",
-    "title": "Will the Bank of Canada increase the target for the overnight rate by 25 bps at the December interest rate announcement?"
-   },
    "73975461468891505938714815416359588846391381013889035516622660029155763409996": {
     "end": "2027-01-01",
     "entry": 0.83,
@@ -915356,12 +915700,12 @@
     "title": "Will Benjamin Netanyahu be the next leader out before 2027?"
    }
   },
-  "realized": -2.629711,
+  "realized": -2.240861,
   "refills": 0,
   "skipped_no_cash": 0,
   "start_cash": 500,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Picks once a day at the morning run (about 06:00 Stockholm); no pick yet today.",
    "skips": {}
   },
@@ -915369,7 +915713,7 @@
   "unlimited": false
  },
  "no_only_90_97": {
-  "cash": 322.582009,
+  "cash": 332.582009,
   "closed": [
    {
     "closed_at": "2026-11-16T07:20:54Z",
@@ -916319,6 +916663,152 @@
     "theme": null,
     "title": "Will NVIDIA be the largest company in the world by market cap on November 30, 2026?",
     "token": "75398186021635837729760976154379610577335735183348237214911178817152271429073"
+   },
+   {
+    "closed_at": "2026-12-01T00:06:09Z",
+    "end": "2026-12-01",
+    "entry": 0.957,
+    "entry_fee": 0.00823,
+    "event_key": "1250301",
+    "event_slug": "what-price-will-wti-hit-in-november-2026",
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "late": {
+     "px": 0.959,
+     "s": 268
+    },
+    "opened": "2026-11-18T05:04:00Z",
+    "outcome": "No",
+    "pnl": 0.20677,
+    "price_source": "book",
+    "reason": "resolved",
+    "rs": {
+     "how": "book",
+     "rate": 0.04,
+     "s": {
+      "10": [
+       10.449,
+       10.0172,
+       true
+      ],
+      "100": [
+       104.405,
+       100.1688,
+       true
+      ],
+      "25": [
+       26.117,
+       25.0428,
+       true
+      ],
+      "50": [
+       52.213,
+       50.0848,
+       true
+      ]
+     }
+    },
+    "rs_pnl": {
+     "10": [
+      10.0172,
+      0.4318,
+      true
+     ],
+     "100": [
+      100.1688,
+      4.2362,
+      true
+     ],
+     "25": [
+      25.0428,
+      1.0742,
+      true
+     ],
+     "50": [
+      50.0848,
+      2.1282,
+      true
+     ]
+    },
+    "shares": 5,
+    "slug": "will-wti-reach-105-in-november-2026",
+    "source": "no_only_90_97",
+    "theme": null,
+    "title": "Will WTI Crude Oil (WTI) hit (HIGH) $105 in November?",
+    "token": "114772081312621257526898490707670504414108674148402989361547151772070603678838"
+   },
+   {
+    "closed_at": "2026-12-01T00:06:09Z",
+    "end": "2026-11-30",
+    "entry": 0.94,
+    "entry_fee": 0.0,
+    "event_key": "1360126",
+    "event_slug": "russia-x-ukraine-energy-ceasefire-agreement-by",
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "late": {
+     "px": 0.94,
+     "s": 138
+    },
+    "opened": "2026-11-14T05:03:37Z",
+    "outcome": "No",
+    "pnl": 0.3,
+    "price_source": "book",
+    "reason": "resolved",
+    "rs": {
+     "how": "book",
+     "rate": 0.0,
+     "s": {
+      "10": [
+       10.638,
+       10.0,
+       true
+      ],
+      "100": [
+       106.383,
+       100.0,
+       true
+      ],
+      "25": [
+       26.596,
+       25.0,
+       true
+      ],
+      "50": [
+       53.191,
+       50.0,
+       true
+      ]
+     }
+    },
+    "rs_pnl": {
+     "10": [
+      10.0,
+      0.638,
+      true
+     ],
+     "100": [
+      100.0,
+      6.383,
+      true
+     ],
+     "25": [
+      25.0,
+      1.596,
+      true
+     ],
+     "50": [
+      50.0,
+      3.191,
+      true
+     ]
+    },
+    "shares": 5,
+    "slug": "russia-x-ukraine-energy-ceasefire-agreement-by-november-30-2026",
+    "source": "no_only_90_97",
+    "theme": "russia-ukraine",
+    "title": "Russia x Ukraine energy ceasefire agreement by November 30, 2026?",
+    "token": "56801098165684647416769935430064210991333361699521858532925772306275715361442"
    }
   ],
   "created": "2026-11-08T15:15:28Z",
@@ -916505,51 +916995,6 @@
     "source": "no_only_90_97",
     "theme": null,
     "title": "France accuses foreign country of provoking unrest by November 30?"
-   },
-   "114772081312621257526898490707670504414108674148402989361547151772070603678838": {
-    "end": "2026-12-01",
-    "entry": 0.957,
-    "entry_fee": 0.00823,
-    "event_key": "1250301",
-    "event_slug": "what-price-will-wti-hit-in-november-2026",
-    "late": {
-     "px": 0.959,
-     "s": 268
-    },
-    "opened": "2026-11-18T05:04:00Z",
-    "outcome": "No",
-    "price_source": "book",
-    "rs": {
-     "how": "book",
-     "rate": 0.04,
-     "s": {
-      "10": [
-       10.449,
-       10.0172,
-       true
-      ],
-      "100": [
-       104.405,
-       100.1688,
-       true
-      ],
-      "25": [
-       26.117,
-       25.0428,
-       true
-      ],
-      "50": [
-       52.213,
-       50.0848,
-       true
-      ]
-     }
-    },
-    "shares": 5,
-    "slug": "will-wti-reach-105-in-november-2026",
-    "source": "no_only_90_97",
-    "theme": null,
-    "title": "Will WTI Crude Oil (WTI) hit (HIGH) $105 in November?"
    },
    "13274969701074786593458491024179777953579994335319473707625563805797711139412": {
     "end": "2026-12-01",
@@ -917180,51 +917625,6 @@
     "source": "no_only_90_97",
     "theme": null,
     "title": "Will FUT Win the PGL Major Singapore 2026?"
-   },
-   "56801098165684647416769935430064210991333361699521858532925772306275715361442": {
-    "end": "2026-11-30",
-    "entry": 0.94,
-    "entry_fee": 0.0,
-    "event_key": "1360126",
-    "event_slug": "russia-x-ukraine-energy-ceasefire-agreement-by",
-    "late": {
-     "px": 0.94,
-     "s": 138
-    },
-    "opened": "2026-11-14T05:03:37Z",
-    "outcome": "No",
-    "price_source": "book",
-    "rs": {
-     "how": "book",
-     "rate": 0.0,
-     "s": {
-      "10": [
-       10.638,
-       10.0,
-       true
-      ],
-      "100": [
-       106.383,
-       100.0,
-       true
-      ],
-      "25": [
-       26.596,
-       25.0,
-       true
-      ],
-      "50": [
-       53.191,
-       50.0,
-       true
-      ]
-     }
-    },
-    "shares": 5,
-    "slug": "russia-x-ukraine-energy-ceasefire-agreement-by-november-30-2026",
-    "source": "no_only_90_97",
-    "theme": "russia-ukraine",
-    "title": "Russia x Ukraine energy ceasefire agreement by November 30, 2026?"
    },
    "57528425952134941962174805421296504262285223251191085300354277680495462930520": {
     "end": "2026-12-01",
@@ -917947,12 +918347,12 @@
     "title": "Will Solana dip to $50 in November?"
    }
   },
-  "realized": -6.851649,
+  "realized": -6.344879,
   "refills": 0,
   "skipped_no_cash": 0,
   "start_cash": 500,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Picks once a day at the morning run (about 06:00 Stockholm); no pick yet today.",
    "skips": {}
   },
@@ -935919,8 +936319,8 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
-   "msg": "Watching his 76 open positions. Last new one seen: 2026-11-30.",
+   "at": "2026-12-01T00:07:53Z",
+   "msg": "Watching his 75 open positions. Last new one seen: 2026-11-30.",
    "skips": {}
   },
   "unlimited": true
@@ -936524,8 +936924,8 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
-   "msg": "Watching his 76 open positions. Last new one seen: 2026-11-30.",
+   "at": "2026-12-01T00:07:53Z",
+   "msg": "Watching his 75 open positions. Last new one seen: 2026-11-30.",
    "skips": {}
   },
   "unlimited": true
@@ -936656,7 +937056,7 @@
   "skipped_no_cash": 27,
   "start_cash": 20,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Picks once a day at the morning run (about 06:00 Stockholm); no pick yet today.",
    "skips": {}
   },
@@ -941121,7 +941521,7 @@
   "skipped_no_cash": 0,
   "start_cash": 100,
   "status": {
-   "at": "2026-11-30T23:52:33Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "0 markets matched its rules, bought 0",
    "skips": {}
   },
@@ -993383,9 +993783,9 @@
    "markets_in_window": 0,
    "open_matches": 41,
    "signals": 0,
-   "ts": "2026-12-01T00:03:44Z"
+   "ts": "2026-12-01T00:07:53Z"
   },
-  "last_scan": "2026-12-01T00:03:44Z",
+  "last_scan": "2026-12-01T00:07:53Z",
   "min_cash": 0.0,
   "missed_price": 25,
   "orders": {},
@@ -993835,9 +994235,9 @@
    "markets_in_window": 0,
    "open_matches": 41,
    "signals": 0,
-   "ts": "2026-12-01T00:03:44Z"
+   "ts": "2026-12-01T00:07:53Z"
   },
-  "last_scan": "2026-12-01T00:03:44Z",
+  "last_scan": "2026-12-01T00:07:53Z",
   "min_cash": 0.0,
   "orders": {},
   "peak_open_cost": 0.0,
@@ -997484,7 +997884,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 15 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -997717,7 +998117,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 9 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -999729,14 +1000129,14 @@
   "skipped_split": 9,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
-   "msg": "Watching 1397 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
+   "at": "2026-12-01T00:07:53Z",
+   "msg": "Watching 1393 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
   "unlimited": true
  },
  "w_anoin123": {
-  "cash": -257.84406,
+  "cash": -252.84406,
   "closed": [
    {
     "closed_at": "2026-11-08T22:50:31Z",
@@ -1001888,6 +1002288,79 @@
     "their_size": 592.34,
     "title": "Spain General Election: PP + Vox Majority?",
     "token": "27020790948598370031967838193250666003517461829422870523303673887094631723691"
+   },
+   {
+    "closed_at": "2026-12-01T00:05:57Z",
+    "end": "2026-11-30",
+    "entry": 0.84,
+    "entry_fee": 0.0,
+    "event_slug": "russia-x-ukraine-energy-ceasefire-agreement-by",
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "late": {
+     "px": 0.84,
+     "s": 281
+    },
+    "opened": "2026-11-11T20:57:42Z",
+    "outcome": "No",
+    "pnl": 0.8,
+    "price_source": "book",
+    "reason": "resolved",
+    "rs": {
+     "how": "book",
+     "rate": 0.0,
+     "s": {
+      "10": [
+       11.905,
+       10.0,
+       true
+      ],
+      "100": [
+       119.048,
+       100.0,
+       true
+      ],
+      "25": [
+       29.762,
+       25.0,
+       true
+      ],
+      "50": [
+       59.524,
+       50.0,
+       true
+      ]
+     }
+    },
+    "rs_pnl": {
+     "10": [
+      10.0,
+      1.905,
+      true
+     ],
+     "100": [
+      100.0,
+      19.048,
+      true
+     ],
+     "25": [
+      25.0,
+      4.762,
+      true
+     ],
+     "50": [
+      50.0,
+      9.524,
+      true
+     ]
+    },
+    "shares": 5,
+    "slug": "russia-x-ukraine-energy-ceasefire-agreement-by-november-30-2026",
+    "source": "w_anoin123",
+    "their_avg": 0.83,
+    "their_size": 4264.67,
+    "title": "Russia x Ukraine energy ceasefire agreement by November 30, 2026?",
+    "token": "56801098165684647416769935430064210991333361699521858532925772306275715361442"
    }
   ],
   "created": "2026-11-08T15:15:28Z",
@@ -1003830,51 +1004303,6 @@
     "their_size": 1214.82,
     "title": "Will Marine Le Pen win the 2027 French presidential election?"
    },
-   "56801098165684647416769935430064210991333361699521858532925772306275715361442": {
-    "end": "2026-11-30",
-    "entry": 0.84,
-    "entry_fee": 0.0,
-    "event_slug": "russia-x-ukraine-energy-ceasefire-agreement-by",
-    "late": {
-     "px": 0.84,
-     "s": 281
-    },
-    "opened": "2026-11-11T20:57:42Z",
-    "outcome": "No",
-    "price_source": "book",
-    "rs": {
-     "how": "book",
-     "rate": 0.0,
-     "s": {
-      "10": [
-       11.905,
-       10.0,
-       true
-      ],
-      "100": [
-       119.048,
-       100.0,
-       true
-      ],
-      "25": [
-       29.762,
-       25.0,
-       true
-      ],
-      "50": [
-       59.524,
-       50.0,
-       true
-      ]
-     }
-    },
-    "shares": 5,
-    "slug": "russia-x-ukraine-energy-ceasefire-agreement-by-november-30-2026",
-    "source": "w_anoin123",
-    "their_avg": 0.83,
-    "their_size": 4264.67,
-    "title": "Russia x Ukraine energy ceasefire agreement by November 30, 2026?"
-   },
    "57528425952134941962174805421296504262285223251191085300354277680495462930520": {
     "end": "2026-12-01",
     "entry": 0.82,
@@ -1005496,15 +1005924,15 @@
     "title": "Will Scott Bessent leave the Trump administration before 2027?"
    }
   },
-  "realized": -16.552449,
+  "realized": -15.752449,
   "refills": 0,
   "skipped_cap": 28,
   "skipped_chase": 5,
   "skipped_no_cash": 0,
-  "skipped_split": 180,
+  "skipped_split": 181,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 980 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1006232,7 +1006660,7 @@
   "skipped_split": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 107 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1006787,7 +1007215,7 @@
   "skipped_split": 11,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 49 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1007768,7 +1008196,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 73 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1019109,7 +1019537,7 @@
   "skipped_split": 108,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 3787 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1020264,7 +1020692,7 @@
   "skipped_split": 8,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 38 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1034513,10 +1034941,10 @@
   "skipped_split": 1450,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
-   "msg": "Watching 4000 open positions of this wallet; 1 new since the last check. Watching since 2026-11-08.",
+   "at": "2026-12-01T00:07:53Z",
+   "msg": "Watching 3999 open positions of this wallet; 2 new since the last check. Watching since 2026-11-08.",
    "skips": {
-    "too small (under $20)": 1
+    "too small (under $20)": 2
    }
   },
   "unlimited": true
@@ -1036898,7 +1037326,7 @@
   "skipped_split": 51,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 427 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1038110,7 +1038538,7 @@
   "skipped_split": 7,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 25 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1039081,7 +1039509,7 @@
   "skipped_split": 6,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 175 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1040001,7 +1040429,7 @@
   "skipped_split": 5,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 72 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1041939,7 +1042367,7 @@
   "skipped_split": 6,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 77 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1043021,7 +1043449,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 219 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1043091,7 +1043519,7 @@
   "skipped_split": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 414 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1045721,7 +1046149,7 @@
   "skipped_split": 2,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 199 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1046147,7 +1046575,7 @@
   "skipped_split": 13,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 26 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1046717,7 +1047145,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 5 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1051556,7 +1051984,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 910 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1053768,7 +1054196,7 @@
   "skipped_split": 30,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 69 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1053866,7 +1054294,7 @@
   "skipped_split": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 41 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1055848,7 +1056276,7 @@
   "skipped_split": 18,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 231 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1060466,8 +1060894,8 @@
   "skipped_split": 58,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
-   "msg": "Watching 2027 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
+   "at": "2026-12-01T00:07:53Z",
+   "msg": "Watching 2026 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
   "unlimited": true
@@ -1060856,7 +1061284,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 95 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1060971,7 +1061399,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 122 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1061851,7 +1062279,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 126 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1064759,7 +1065187,7 @@
   "skipped_split": 19,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 1374 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1064782,7 +1065210,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 19 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1065848,7 +1066276,7 @@
   "skipped_split": 56,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 924 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1074721,7 +1075149,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 21 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1076185,7 +1076613,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 66 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1076448,14 +1076876,14 @@
   "skipped_split": 1,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 59 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
   "unlimited": true
  },
  "w_tokor": {
-  "cash": -97.178549,
+  "cash": -92.178549,
   "closed": [
    {
     "closed_at": "2026-11-08T22:10:30Z",
@@ -1089305,6 +1089733,298 @@
     "their_size": 2368.1,
     "title": "Will Apple be the largest company in the world by market cap on November 30, 2026?",
     "token": "38671912437445335025118103926741860100755913358495929426282676816570620989373"
+   },
+   {
+    "closed_at": "2026-12-01T00:05:57Z",
+    "end": "2026-12-01",
+    "entry": 0.038,
+    "entry_fee": 0.007311,
+    "event_slug": "what-price-will-xagusd-hit-in-november-2026",
+    "exit": 0.0,
+    "exit_fee": 0.0,
+    "late": {
+     "px": 0.038,
+     "s": 47
+    },
+    "opened": "2026-11-10T09:25:22Z",
+    "outcome": "Yes",
+    "pnl": -0.197311,
+    "price_source": "book",
+    "reason": "resolved",
+    "rs": {
+     "how": "book",
+     "rate": 0.04,
+     "s": {
+      "10": [
+       263.158,
+       10.3848,
+       true
+      ],
+      "100": [
+       1000.23,
+       42.1671,
+       false
+      ],
+      "25": [
+       657.895,
+       25.962,
+       true
+      ],
+      "50": [
+       1000.23,
+       42.1671,
+       false
+      ]
+     }
+    },
+    "rs_pnl": {
+     "10": [
+      10.3848,
+      -10.3848,
+      true
+     ],
+     "100": [
+      42.1671,
+      -42.1671,
+      false
+     ],
+     "25": [
+      25.962,
+      -25.962,
+      true
+     ],
+     "50": [
+      42.1671,
+      -42.1671,
+      false
+     ]
+    },
+    "shares": 5,
+    "slug": "will-xagusd-reach-64-in-november-2026",
+    "source": "w_tokor",
+    "their_avg": 0.0374,
+    "their_size": 1020.01,
+    "title": "Will Silver (XAGUSD) hit (HIGH) $64 in November?",
+    "token": "18374453431027270916246060202070258878110981723841044570279861415827594958576"
+   },
+   {
+    "closed_at": "2026-12-01T00:05:57Z",
+    "end": "2026-12-01",
+    "entry": 0.03,
+    "entry_fee": 0.00582,
+    "event_slug": "what-price-will-wti-hit-in-november-2026",
+    "exit": 0.0,
+    "exit_fee": 0.0,
+    "late": {
+     "px": 0.03,
+     "s": 71
+    },
+    "opened": "2026-11-09T11:45:35Z",
+    "outcome": "Yes",
+    "pnl": -0.15582,
+    "price_source": "book",
+    "reason": "resolved",
+    "rs": {
+     "how": "book",
+     "rate": 0.04,
+     "s": {
+      "10": [
+       333.333,
+       10.388,
+       true
+      ],
+      "100": [
+       3333.333,
+       103.88,
+       true
+      ],
+      "25": [
+       833.333,
+       25.97,
+       true
+      ],
+      "50": [
+       1666.667,
+       51.94,
+       true
+      ]
+     }
+    },
+    "rs_pnl": {
+     "10": [
+      10.388,
+      -10.388,
+      true
+     ],
+     "100": [
+      103.88,
+      -103.88,
+      true
+     ],
+     "25": [
+      25.97,
+      -25.97,
+      true
+     ],
+     "50": [
+      51.94,
+      -51.94,
+      true
+     ]
+    },
+    "shares": 5,
+    "slug": "will-wti-dip-to-65-in-november-2026",
+    "source": "w_tokor",
+    "their_avg": 0.0264,
+    "their_size": 10155.52,
+    "title": "Will WTI Crude Oil (WTI) hit (LOW) $65 in November?",
+    "token": "46236399058375625623008787835855580395633003573535021912301487126524071905568"
+   },
+   {
+    "closed_at": "2026-12-01T00:05:57Z",
+    "end": "2026-12-01",
+    "entry": 0.09,
+    "entry_fee": 0.01638,
+    "event_slug": "what-price-will-wti-hit-in-november-2026",
+    "exit": 0.0,
+    "exit_fee": 0.0,
+    "late": {
+     "px": 0.09,
+     "s": 71
+    },
+    "opened": "2026-11-09T11:45:36Z",
+    "outcome": "Yes",
+    "pnl": -0.46638,
+    "price_source": "book",
+    "reason": "resolved",
+    "rs": {
+     "how": "book",
+     "rate": 0.04,
+     "s": {
+      "10": [
+       108.387,
+       10.3631,
+       true
+      ],
+      "100": [
+       1024.484,
+       103.6096,
+       true
+      ],
+      "25": [
+       266.908,
+       25.9063,
+       true
+      ],
+      "50": [
+       519.433,
+       51.8075,
+       true
+      ]
+     }
+    },
+    "rs_pnl": {
+     "10": [
+      10.3631,
+      -10.3631,
+      true
+     ],
+     "100": [
+      103.6096,
+      -103.6096,
+      true
+     ],
+     "25": [
+      25.9063,
+      -25.9063,
+      true
+     ],
+     "50": [
+      51.8075,
+      -51.8075,
+      true
+     ]
+    },
+    "shares": 5,
+    "slug": "will-wti-dip-to-70-in-november-2026",
+    "source": "w_tokor",
+    "their_avg": 0.0878,
+    "their_size": 1098.63,
+    "title": "Will WTI Crude Oil (WTI) hit (LOW) $70 in November?",
+    "token": "66806056919618174755934298775061002795310334328946570411141219707159605108319"
+   },
+   {
+    "closed_at": "2026-12-01T00:05:57Z",
+    "end": "2026-12-01",
+    "entry": 0.75,
+    "entry_fee": 0.046875,
+    "event_slug": "what-price-will-wti-hit-in-november-2026",
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "late": {
+     "px": 0.75,
+     "s": 83
+    },
+    "opened": "2026-11-24T12:01:10Z",
+    "outcome": "No",
+    "pnl": 1.203125,
+    "price_source": "book",
+    "reason": "resolved",
+    "rs": {
+     "how": "book",
+     "rate": 0.05,
+     "s": {
+      "10": [
+       13.333,
+       10.125,
+       true
+      ],
+      "100": [
+       133.333,
+       101.25,
+       true
+      ],
+      "25": [
+       33.333,
+       25.3125,
+       true
+      ],
+      "50": [
+       66.667,
+       50.625,
+       true
+      ]
+     }
+    },
+    "rs_pnl": {
+     "10": [
+      10.125,
+      3.208,
+      true
+     ],
+     "100": [
+      101.25,
+      32.083,
+      true
+     ],
+     "25": [
+      25.3125,
+      8.0205,
+      true
+     ],
+     "50": [
+      50.625,
+      16.042,
+      true
+     ]
+    },
+    "shares": 5,
+    "slug": "will-wti-dip-to-75-in-november-2026",
+    "source": "w_tokor",
+    "their_avg": 0.7399,
+    "their_size": 546.21,
+    "title": "Will WTI Crude Oil (WTI) hit (LOW) $75 in November?",
+    "token": "95445038985954329839668906957496003898372073322418843882009552927993546131757"
    }
   ],
   "created": "2026-11-08T15:15:28Z",
@@ -1089405,51 +1090125,6 @@
     "their_avg": 0.86,
     "their_size": 62.0,
     "title": "Will Ethereum reach $1,900 November 30-December 6?"
-   },
-   "18374453431027270916246060202070258878110981723841044570279861415827594958576": {
-    "end": "2026-12-01",
-    "entry": 0.038,
-    "entry_fee": 0.007311,
-    "event_slug": "what-price-will-xagusd-hit-in-november-2026",
-    "late": {
-     "px": 0.038,
-     "s": 47
-    },
-    "opened": "2026-11-10T09:25:22Z",
-    "outcome": "Yes",
-    "price_source": "book",
-    "rs": {
-     "how": "book",
-     "rate": 0.04,
-     "s": {
-      "10": [
-       263.158,
-       10.3848,
-       true
-      ],
-      "100": [
-       1000.23,
-       42.1671,
-       false
-      ],
-      "25": [
-       657.895,
-       25.962,
-       true
-      ],
-      "50": [
-       1000.23,
-       42.1671,
-       false
-      ]
-     }
-    },
-    "shares": 5,
-    "slug": "will-xagusd-reach-64-in-november-2026",
-    "source": "w_tokor",
-    "their_avg": 0.0374,
-    "their_size": 1020.01,
-    "title": "Will Silver (XAGUSD) hit (HIGH) $64 in November?"
    },
    "29358300171194103535923327122412127237379904665056480863849176979302963442435": {
     "end": "2026-12-03",
@@ -1089675,51 +1090350,6 @@
     "their_avg": 0.87,
     "their_size": 2805.8,
     "title": "Will Crude Oil reach a new all-time high by March 31, 2027?"
-   },
-   "46236399058375625623008787835855580395633003573535021912301487126524071905568": {
-    "end": "2026-12-01",
-    "entry": 0.03,
-    "entry_fee": 0.00582,
-    "event_slug": "what-price-will-wti-hit-in-november-2026",
-    "late": {
-     "px": 0.03,
-     "s": 71
-    },
-    "opened": "2026-11-09T11:45:35Z",
-    "outcome": "Yes",
-    "price_source": "book",
-    "rs": {
-     "how": "book",
-     "rate": 0.04,
-     "s": {
-      "10": [
-       333.333,
-       10.388,
-       true
-      ],
-      "100": [
-       3333.333,
-       103.88,
-       true
-      ],
-      "25": [
-       833.333,
-       25.97,
-       true
-      ],
-      "50": [
-       1666.667,
-       51.94,
-       true
-      ]
-     }
-    },
-    "shares": 5,
-    "slug": "will-wti-dip-to-65-in-november-2026",
-    "source": "w_tokor",
-    "their_avg": 0.0264,
-    "their_size": 10155.52,
-    "title": "Will WTI Crude Oil (WTI) hit (LOW) $65 in November?"
    },
    "50429396303590794332063559228109175796836354232877877906409622429476578945054": {
     "end": "2026-12-07",
@@ -1089990,51 +1090620,6 @@
     "their_avg": 0.2627,
     "their_size": 10045.77,
     "title": "Will Bitcoin reach $62,500 in November?"
-   },
-   "66806056919618174755934298775061002795310334328946570411141219707159605108319": {
-    "end": "2026-12-01",
-    "entry": 0.09,
-    "entry_fee": 0.01638,
-    "event_slug": "what-price-will-wti-hit-in-november-2026",
-    "late": {
-     "px": 0.09,
-     "s": 71
-    },
-    "opened": "2026-11-09T11:45:36Z",
-    "outcome": "Yes",
-    "price_source": "book",
-    "rs": {
-     "how": "book",
-     "rate": 0.04,
-     "s": {
-      "10": [
-       108.387,
-       10.3631,
-       true
-      ],
-      "100": [
-       1024.484,
-       103.6096,
-       true
-      ],
-      "25": [
-       266.908,
-       25.9063,
-       true
-      ],
-      "50": [
-       519.433,
-       51.8075,
-       true
-      ]
-     }
-    },
-    "shares": 5,
-    "slug": "will-wti-dip-to-70-in-november-2026",
-    "source": "w_tokor",
-    "their_avg": 0.0878,
-    "their_size": 1098.63,
-    "title": "Will WTI Crude Oil (WTI) hit (LOW) $70 in November?"
    },
    "69024779234100418825265716746602929644796752945259475286197657688432971405592": {
     "end": "2027-01-01",
@@ -1090396,51 +1090981,6 @@
     "their_size": 230.0,
     "title": "Will Gold (XAUUSD) hit (LOW) $3,400 Week of November 30 2026?"
    },
-   "95445038985954329839668906957496003898372073322418843882009552927993546131757": {
-    "end": "2026-12-01",
-    "entry": 0.75,
-    "entry_fee": 0.046875,
-    "event_slug": "what-price-will-wti-hit-in-november-2026",
-    "late": {
-     "px": 0.75,
-     "s": 83
-    },
-    "opened": "2026-11-24T12:01:10Z",
-    "outcome": "No",
-    "price_source": "book",
-    "rs": {
-     "how": "book",
-     "rate": 0.05,
-     "s": {
-      "10": [
-       13.333,
-       10.125,
-       true
-      ],
-      "100": [
-       133.333,
-       101.25,
-       true
-      ],
-      "25": [
-       33.333,
-       25.3125,
-       true
-      ],
-      "50": [
-       66.667,
-       50.625,
-       true
-      ]
-     }
-    },
-    "shares": 5,
-    "slug": "will-wti-dip-to-75-in-november-2026",
-    "source": "w_tokor",
-    "their_avg": 0.7399,
-    "their_size": 546.21,
-    "title": "Will WTI Crude Oil (WTI) hit (LOW) $75 in November?"
-   },
    "99283068681105012624163998162421672564792534834993749474266818416217941374070": {
     "end": "2027-01-05",
     "entry": 0.09,
@@ -1090487,7 +1091027,7 @@
     "title": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31?"
    }
   },
-  "realized": -21.225734,
+  "realized": -20.84212,
   "refills": 0,
   "skipped_cap": 331,
   "skipped_chase": 53,
@@ -1090495,10 +1091035,10 @@
   "skipped_split": 426,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
-   "msg": "Watching 193 open positions of this wallet; 1 new since the last check. Watching since 2026-11-08.",
+   "at": "2026-12-01T00:07:53Z",
+   "msg": "Watching 167 open positions of this wallet; 2 new since the last check. Watching since 2026-11-08.",
    "skips": {
-    "too small (under $20)": 1
+    "too small (under $20)": 2
    }
   },
   "unlimited": true
@@ -1092221,7 +1092761,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 53 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1097418,7 +1097958,7 @@
   "skipped_split": 13,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 46 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1097653,7 +1098193,7 @@
   "skipped_split": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 5 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1098265,7 +1098805,7 @@
   "skipped_split": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 382 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1098290,7 +1098830,7 @@
   "skipped_split": 3,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 120 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1101956,7 +1102496,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 15 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1102407,7 +1102947,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 9 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1105082,8 +1105622,8 @@
   "skipped_split": 9,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
-   "msg": "Watching 1397 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
+   "at": "2026-12-01T00:07:53Z",
+   "msg": "Watching 1393 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
   "unlimited": true
@@ -1105122,7 +1105662,7 @@
    "6773575671450318",
    "7140617295217674"
   ],
-  "cash": -269.287237,
+  "cash": -264.287237,
   "closed": [
    {
     "closed_at": "2026-11-08T22:50:31Z",
@@ -1107579,6 +1108119,79 @@
     "their_size": 10972.38,
     "title": "JD Vance 2028 presidential odds leader on November 30?",
     "token": "101163144810337914632453468681868970490023911720314282792713074882023687395806"
+   },
+   {
+    "closed_at": "2026-12-01T00:05:58Z",
+    "end": "2026-11-30",
+    "entry": 0.84,
+    "entry_fee": 0.0,
+    "event_slug": "russia-x-ukraine-energy-ceasefire-agreement-by",
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "late": {
+     "px": 0.84,
+     "s": 280
+    },
+    "opened": "2026-11-11T20:57:43Z",
+    "outcome": "No",
+    "pnl": 0.8,
+    "price_source": "book",
+    "reason": "resolved",
+    "rs": {
+     "how": "book",
+     "rate": 0.0,
+     "s": {
+      "10": [
+       11.905,
+       10.0,
+       true
+      ],
+      "100": [
+       119.048,
+       100.0,
+       true
+      ],
+      "25": [
+       29.762,
+       25.0,
+       true
+      ],
+      "50": [
+       59.524,
+       50.0,
+       true
+      ]
+     }
+    },
+    "rs_pnl": {
+     "10": [
+      10.0,
+      1.905,
+      true
+     ],
+     "100": [
+      100.0,
+      19.048,
+      true
+     ],
+     "25": [
+      25.0,
+      4.762,
+      true
+     ],
+     "50": [
+      50.0,
+      9.524,
+      true
+     ]
+    },
+    "shares": 5,
+    "slug": "russia-x-ukraine-energy-ceasefire-agreement-by-november-30-2026",
+    "source": "wb_anoin123",
+    "their_avg": 0.83,
+    "their_size": 4264.67,
+    "title": "Russia x Ukraine energy ceasefire agreement by November 30, 2026?",
+    "token": "56801098165684647416769935430064210991333361699521858532925772306275715361442"
    }
   ],
   "created": "2026-11-08T18:40:25Z",
@@ -1109494,51 +1110107,6 @@
     "their_size": 31993.29,
     "title": "Tyler Robinson convicted of homicide?"
    },
-   "56801098165684647416769935430064210991333361699521858532925772306275715361442": {
-    "end": "2026-11-30",
-    "entry": 0.84,
-    "entry_fee": 0.0,
-    "event_slug": "russia-x-ukraine-energy-ceasefire-agreement-by",
-    "late": {
-     "px": 0.84,
-     "s": 280
-    },
-    "opened": "2026-11-11T20:57:43Z",
-    "outcome": "No",
-    "price_source": "book",
-    "rs": {
-     "how": "book",
-     "rate": 0.0,
-     "s": {
-      "10": [
-       11.905,
-       10.0,
-       true
-      ],
-      "100": [
-       119.048,
-       100.0,
-       true
-      ],
-      "25": [
-       29.762,
-       25.0,
-       true
-      ],
-      "50": [
-       59.524,
-       50.0,
-       true
-      ]
-     }
-    },
-    "shares": 5,
-    "slug": "russia-x-ukraine-energy-ceasefire-agreement-by-november-30-2026",
-    "source": "wb_anoin123",
-    "their_avg": 0.83,
-    "their_size": 4264.67,
-    "title": "Russia x Ukraine energy ceasefire agreement by November 30, 2026?"
-   },
    "57528425952134941962174805421296504262285223251191085300354277680495462930520": {
     "end": "2026-12-01",
     "entry": 0.82,
@@ -1111142,15 +1111710,15 @@
     "title": "Iran-Oman Hormuz Agreement by December 31?"
    }
   },
-  "realized": -14.851847,
+  "realized": -14.051847,
   "refills": 0,
   "skipped_cap": 48,
   "skipped_chase": 4,
   "skipped_no_cash": 0,
-  "skipped_split": 180,
+  "skipped_split": 181,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 980 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1112259,7 +1112827,7 @@
   "skipped_split": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 107 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1113620,7 +1114188,7 @@
   "skipped_split": 11,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 49 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1115350,7 +1115918,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 73 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1127355,7 +1127923,7 @@
   "skipped_split": 108,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 3787 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1129536,7 +1130104,7 @@
   "skipped_split": 8,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 38 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1145009,10 +1145577,10 @@
   "skipped_split": 1450,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
-   "msg": "Watching 4000 open positions of this wallet; 1 new since the last check. Watching since 2026-11-08.",
+   "at": "2026-12-01T00:07:53Z",
+   "msg": "Watching 3999 open positions of this wallet; 2 new since the last check. Watching since 2026-11-08.",
    "skips": {
-    "too small (under $20)": 1
+    "too small (under $20)": 2
    }
   },
   "unlimited": true
@@ -1148127,7 +1148695,7 @@
   "skipped_split": 51,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 427 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1149717,7 +1150285,7 @@
   "skipped_split": 7,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 25 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1151266,7 +1151834,7 @@
   "skipped_split": 6,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 175 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1152468,7 +1153036,7 @@
   "skipped_split": 5,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 72 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1155713,7 +1156281,7 @@
   "skipped_split": 6,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 77 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1157373,7 +1157941,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 219 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1158079,7 +1158647,7 @@
   "skipped_split": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 414 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1162142,7 +1162710,7 @@
   "skipped_split": 2,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 199 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1163355,7 +1163923,7 @@
   "skipped_split": 13,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 26 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1164397,7 +1164965,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 5 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1170823,7 +1171391,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 910 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1173768,7 +1174336,7 @@
   "skipped_split": 30,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 69 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1174086,7 +1174654,7 @@
   "skipped_split": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 41 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1176384,7 +1176952,7 @@
   "skipped_split": 18,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 231 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1181338,8 +1181906,8 @@
   "skipped_split": 58,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
-   "msg": "Watching 2027 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
+   "at": "2026-12-01T00:07:53Z",
+   "msg": "Watching 2026 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
   "unlimited": true
@@ -1182952,7 +1183520,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 95 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1183472,7 +1184040,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 122 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1184749,7 +1185317,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 126 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1187738,7 +1188306,7 @@
   "skipped_split": 19,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 1374 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1187777,7 +1188345,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 19 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1190220,7 +1190788,7 @@
   "skipped_split": 56,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 924 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1199598,7 +1200166,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 21 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1201933,7 +1202501,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 66 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1203083,7 +1203651,7 @@
   "skipped_split": 1,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 59 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1203123,7 +1203691,7 @@
    "1076831078702528",
    "4635622153059016"
   ],
-  "cash": -141.043145,
+  "cash": -126.043145,
   "closed": [
    {
     "backfill": true,
@@ -1216799,6 +1217367,438 @@
     "their_size": 2368.1,
     "title": "Will Apple be the largest company in the world by market cap on November 30, 2026?",
     "token": "38671912437445335025118103926741860100755913358495929426282676816570620989373"
+   },
+   {
+    "closed_at": "2026-12-01T00:05:57Z",
+    "end": "2026-12-01",
+    "entry": 0.038,
+    "entry_fee": 0.007311,
+    "event_slug": "what-price-will-xagusd-hit-in-november-2026",
+    "exit": 0.0,
+    "exit_fee": 0.0,
+    "late": {
+     "px": 0.038,
+     "s": 47
+    },
+    "opened": "2026-11-10T09:25:23Z",
+    "outcome": "Yes",
+    "pnl": -0.197311,
+    "price_source": "book",
+    "reason": "resolved",
+    "rs": {
+     "how": "book",
+     "rate": 0.04,
+     "s": {
+      "10": [
+       263.158,
+       10.3848,
+       true
+      ],
+      "100": [
+       1000.23,
+       42.1671,
+       false
+      ],
+      "25": [
+       657.895,
+       25.962,
+       true
+      ],
+      "50": [
+       1000.23,
+       42.1671,
+       false
+      ]
+     }
+    },
+    "rs_pnl": {
+     "10": [
+      10.3848,
+      -10.3848,
+      true
+     ],
+     "100": [
+      42.1671,
+      -42.1671,
+      false
+     ],
+     "25": [
+      25.962,
+      -25.962,
+      true
+     ],
+     "50": [
+      42.1671,
+      -42.1671,
+      false
+     ]
+    },
+    "shares": 5,
+    "slug": "will-xagusd-reach-64-in-november-2026",
+    "source": "wb_tokor",
+    "their_avg": 0.0374,
+    "their_size": 1020.01,
+    "title": "Will Silver (XAGUSD) hit (HIGH) $64 in November?",
+    "token": "18374453431027270916246060202070258878110981723841044570279861415827594958576"
+   },
+   {
+    "backfill": true,
+    "closed_at": "2026-12-01T00:05:58Z",
+    "end": "2026-12-01",
+    "entry": 0.94,
+    "entry_fee": 0.01128,
+    "event_slug": "what-price-will-wti-hit-in-november-2026",
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "opened": "2026-11-08T18:50:37Z",
+    "outcome": "No",
+    "pnl": 0.28872,
+    "price_source": "book",
+    "reason": "resolved",
+    "rs": {
+     "how": "book",
+     "rate": 0.04,
+     "s": {
+      "10": [
+       10.638,
+       10.024,
+       true
+      ],
+      "100": [
+       106.383,
+       100.24,
+       true
+      ],
+      "25": [
+       26.596,
+       25.06,
+       true
+      ],
+      "50": [
+       53.191,
+       50.12,
+       true
+      ]
+     }
+    },
+    "rs_pnl": {
+     "10": [
+      10.024,
+      0.614,
+      true
+     ],
+     "100": [
+      100.24,
+      6.143,
+      true
+     ],
+     "25": [
+      25.06,
+      1.536,
+      true
+     ],
+     "50": [
+      50.12,
+      3.071,
+      true
+     ]
+    },
+    "shares": 5,
+    "slug": "will-wti-reach-120-in-november-2026",
+    "source": "wb_tokor",
+    "their_avg": 0.9033,
+    "their_size": 2469.17,
+    "title": "Will WTI Crude Oil (WTI) hit (HIGH) $120 in November?",
+    "token": "37027967798419947946985819637542071515897955716475760530033214635622153059016"
+   },
+   {
+    "closed_at": "2026-12-01T00:05:58Z",
+    "end": "2026-12-01",
+    "entry": 0.03,
+    "entry_fee": 0.00582,
+    "event_slug": "what-price-will-wti-hit-in-november-2026",
+    "exit": 0.0,
+    "exit_fee": 0.0,
+    "late": {
+     "px": 0.03,
+     "s": 70
+    },
+    "opened": "2026-11-09T11:45:36Z",
+    "outcome": "Yes",
+    "pnl": -0.15582,
+    "price_source": "book",
+    "reason": "resolved",
+    "rs": {
+     "how": "book",
+     "rate": 0.04,
+     "s": {
+      "10": [
+       333.333,
+       10.388,
+       true
+      ],
+      "100": [
+       3333.333,
+       103.88,
+       true
+      ],
+      "25": [
+       833.333,
+       25.97,
+       true
+      ],
+      "50": [
+       1666.667,
+       51.94,
+       true
+      ]
+     }
+    },
+    "rs_pnl": {
+     "10": [
+      10.388,
+      -10.388,
+      true
+     ],
+     "100": [
+      103.88,
+      -103.88,
+      true
+     ],
+     "25": [
+      25.97,
+      -25.97,
+      true
+     ],
+     "50": [
+      51.94,
+      -51.94,
+      true
+     ]
+    },
+    "shares": 5,
+    "slug": "will-wti-dip-to-65-in-november-2026",
+    "source": "wb_tokor",
+    "their_avg": 0.0264,
+    "their_size": 10155.52,
+    "title": "Will WTI Crude Oil (WTI) hit (LOW) $65 in November?",
+    "token": "46236399058375625623008787835855580395633003573535021912301487126524071905568"
+   },
+   {
+    "backfill": true,
+    "closed_at": "2026-12-01T00:05:58Z",
+    "end": "2026-12-01",
+    "entry": 0.84,
+    "entry_fee": 0.02688,
+    "event_slug": "what-price-will-wti-hit-in-november-2026",
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "opened": "2026-11-08T18:45:36Z",
+    "outcome": "No",
+    "pnl": 0.77312,
+    "price_source": "book",
+    "reason": "resolved",
+    "rs": {
+     "how": "book",
+     "rate": 0.04,
+     "s": {
+      "10": [
+       11.882,
+       10.0634,
+       true
+      ],
+      "100": [
+       117.765,
+       100.6034,
+       true
+      ],
+      "25": [
+       29.529,
+       25.1534,
+       true
+      ],
+      "50": [
+       58.941,
+       50.3034,
+       true
+      ]
+     }
+    },
+    "rs_pnl": {
+     "10": [
+      10.0634,
+      1.8186,
+      true
+     ],
+     "100": [
+      100.6034,
+      17.1616,
+      true
+     ],
+     "25": [
+      25.1534,
+      4.3756,
+      true
+     ],
+     "50": [
+      50.3034,
+      8.6376,
+      true
+     ]
+    },
+    "shares": 5,
+    "slug": "will-wti-reach-110-in-november-2026",
+    "source": "wb_tokor",
+    "their_avg": 0.7999,
+    "their_size": 6804.83,
+    "title": "Will WTI Crude Oil (WTI) hit (HIGH) $110 in November?",
+    "token": "55153619211889869847555852627778927559116028337061262373871954782338137925821"
+   },
+   {
+    "closed_at": "2026-12-01T00:05:58Z",
+    "end": "2026-12-01",
+    "entry": 0.09,
+    "entry_fee": 0.01638,
+    "event_slug": "what-price-will-wti-hit-in-november-2026",
+    "exit": 0.0,
+    "exit_fee": 0.0,
+    "late": {
+     "px": 0.09,
+     "s": 71
+    },
+    "opened": "2026-11-09T11:45:36Z",
+    "outcome": "Yes",
+    "pnl": -0.46638,
+    "price_source": "book",
+    "reason": "resolved",
+    "rs": {
+     "how": "book",
+     "rate": 0.04,
+     "s": {
+      "10": [
+       108.387,
+       10.3631,
+       true
+      ],
+      "100": [
+       1024.484,
+       103.6096,
+       true
+      ],
+      "25": [
+       266.908,
+       25.9063,
+       true
+      ],
+      "50": [
+       519.433,
+       51.8075,
+       true
+      ]
+     }
+    },
+    "rs_pnl": {
+     "10": [
+      10.3631,
+      -10.3631,
+      true
+     ],
+     "100": [
+      103.6096,
+      -103.6096,
+      true
+     ],
+     "25": [
+      25.9063,
+      -25.9063,
+      true
+     ],
+     "50": [
+      51.8075,
+      -51.8075,
+      true
+     ]
+    },
+    "shares": 5,
+    "slug": "will-wti-dip-to-70-in-november-2026",
+    "source": "wb_tokor",
+    "their_avg": 0.0878,
+    "their_size": 1098.63,
+    "title": "Will WTI Crude Oil (WTI) hit (LOW) $70 in November?",
+    "token": "66806056919618174755934298775061002795310334328946570411141219707159605108319"
+   },
+   {
+    "closed_at": "2026-12-01T00:05:58Z",
+    "end": "2026-12-01",
+    "entry": 0.75,
+    "entry_fee": 0.046875,
+    "event_slug": "what-price-will-wti-hit-in-november-2026",
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "late": {
+     "px": 0.75,
+     "s": 82
+    },
+    "opened": "2026-11-24T12:01:10Z",
+    "outcome": "No",
+    "pnl": 1.203125,
+    "price_source": "book",
+    "reason": "resolved",
+    "rs": {
+     "how": "book",
+     "rate": 0.05,
+     "s": {
+      "10": [
+       13.333,
+       10.125,
+       true
+      ],
+      "100": [
+       133.333,
+       101.25,
+       true
+      ],
+      "25": [
+       33.333,
+       25.3125,
+       true
+      ],
+      "50": [
+       66.667,
+       50.625,
+       true
+      ]
+     }
+    },
+    "rs_pnl": {
+     "10": [
+      10.125,
+      3.208,
+      true
+     ],
+     "100": [
+      101.25,
+      32.083,
+      true
+     ],
+     "25": [
+      25.3125,
+      8.0205,
+      true
+     ],
+     "50": [
+      50.625,
+      16.042,
+      true
+     ]
+    },
+    "shares": 5,
+    "slug": "will-wti-dip-to-75-in-november-2026",
+    "source": "wb_tokor",
+    "their_avg": 0.7399,
+    "their_size": 546.21,
+    "title": "Will WTI Crude Oil (WTI) hit (LOW) $75 in November?",
+    "token": "95445038985954329839668906957496003898372073322418843882009552927993546131757"
    }
   ],
   "created": "2026-11-08T18:40:25Z",
@@ -1216983,51 +1217983,6 @@
     "their_avg": 0.4192,
     "their_size": 12845.48,
     "title": "Will NVIDIA be the largest company in the world by market cap on December 31?"
-   },
-   "18374453431027270916246060202070258878110981723841044570279861415827594958576": {
-    "end": "2026-12-01",
-    "entry": 0.038,
-    "entry_fee": 0.007311,
-    "event_slug": "what-price-will-xagusd-hit-in-november-2026",
-    "late": {
-     "px": 0.038,
-     "s": 47
-    },
-    "opened": "2026-11-10T09:25:23Z",
-    "outcome": "Yes",
-    "price_source": "book",
-    "rs": {
-     "how": "book",
-     "rate": 0.04,
-     "s": {
-      "10": [
-       263.158,
-       10.3848,
-       true
-      ],
-      "100": [
-       1000.23,
-       42.1671,
-       false
-      ],
-      "25": [
-       657.895,
-       25.962,
-       true
-      ],
-      "50": [
-       1000.23,
-       42.1671,
-       false
-      ]
-     }
-    },
-    "shares": 5,
-    "slug": "will-xagusd-reach-64-in-november-2026",
-    "source": "wb_tokor",
-    "their_avg": 0.0374,
-    "their_size": 1020.01,
-    "title": "Will Silver (XAGUSD) hit (HIGH) $64 in November?"
    },
    "29358300171194103535923327122412127237379904665056480863849176979302963442435": {
     "end": "2026-12-03",
@@ -1217248,48 +1218203,6 @@
     "their_size": 58887.7,
     "title": "Will Bitcoin reach $95,000 by December 31, 2026?"
    },
-   "37027967798419947946985819637542071515897955716475760530033214635622153059016": {
-    "backfill": true,
-    "end": "2026-12-01",
-    "entry": 0.94,
-    "entry_fee": 0.01128,
-    "event_slug": "what-price-will-wti-hit-in-november-2026",
-    "opened": "2026-11-08T18:50:37Z",
-    "outcome": "No",
-    "price_source": "book",
-    "rs": {
-     "how": "book",
-     "rate": 0.04,
-     "s": {
-      "10": [
-       10.638,
-       10.024,
-       true
-      ],
-      "100": [
-       106.383,
-       100.24,
-       true
-      ],
-      "25": [
-       26.596,
-       25.06,
-       true
-      ],
-      "50": [
-       53.191,
-       50.12,
-       true
-      ]
-     }
-    },
-    "shares": 5,
-    "slug": "will-wti-reach-120-in-november-2026",
-    "source": "wb_tokor",
-    "their_avg": 0.9033,
-    "their_size": 2469.17,
-    "title": "Will WTI Crude Oil (WTI) hit (HIGH) $120 in November?"
-   },
    "41832664285845832459030640969891483663884721696292020563915305291791682631668": {
     "backfill": true,
     "end": "2027-01-01",
@@ -1217464,51 +1218377,6 @@
     "their_size": 2805.8,
     "title": "Will Crude Oil reach a new all-time high by March 31, 2027?"
    },
-   "46236399058375625623008787835855580395633003573535021912301487126524071905568": {
-    "end": "2026-12-01",
-    "entry": 0.03,
-    "entry_fee": 0.00582,
-    "event_slug": "what-price-will-wti-hit-in-november-2026",
-    "late": {
-     "px": 0.03,
-     "s": 70
-    },
-    "opened": "2026-11-09T11:45:36Z",
-    "outcome": "Yes",
-    "price_source": "book",
-    "rs": {
-     "how": "book",
-     "rate": 0.04,
-     "s": {
-      "10": [
-       333.333,
-       10.388,
-       true
-      ],
-      "100": [
-       3333.333,
-       103.88,
-       true
-      ],
-      "25": [
-       833.333,
-       25.97,
-       true
-      ],
-      "50": [
-       1666.667,
-       51.94,
-       true
-      ]
-     }
-    },
-    "shares": 5,
-    "slug": "will-wti-dip-to-65-in-november-2026",
-    "source": "wb_tokor",
-    "their_avg": 0.0264,
-    "their_size": 10155.52,
-    "title": "Will WTI Crude Oil (WTI) hit (LOW) $65 in November?"
-   },
    "50429396303590794332063559228109175796836354232877877906409622429476578945054": {
     "end": "2026-12-07",
     "entry": 0.53,
@@ -1217640,48 +1218508,6 @@
     "their_avg": 0.635,
     "their_size": 68596.39,
     "title": "Will Ethereum reach $3,500 by December 31, 2026?"
-   },
-   "55153619211889869847555852627778927559116028337061262373871954782338137925821": {
-    "backfill": true,
-    "end": "2026-12-01",
-    "entry": 0.84,
-    "entry_fee": 0.02688,
-    "event_slug": "what-price-will-wti-hit-in-november-2026",
-    "opened": "2026-11-08T18:45:36Z",
-    "outcome": "No",
-    "price_source": "book",
-    "rs": {
-     "how": "book",
-     "rate": 0.04,
-     "s": {
-      "10": [
-       11.882,
-       10.0634,
-       true
-      ],
-      "100": [
-       117.765,
-       100.6034,
-       true
-      ],
-      "25": [
-       29.529,
-       25.1534,
-       true
-      ],
-      "50": [
-       58.941,
-       50.3034,
-       true
-      ]
-     }
-    },
-    "shares": 5,
-    "slug": "will-wti-reach-110-in-november-2026",
-    "source": "wb_tokor",
-    "their_avg": 0.7999,
-    "their_size": 6804.83,
-    "title": "Will WTI Crude Oil (WTI) hit (HIGH) $110 in November?"
    },
    "56078938060096976448086754249497300447360333783952000147427828224794011030104": {
     "backfill": true,
@@ -1217904,51 +1218730,6 @@
     "their_avg": 0.2627,
     "their_size": 10045.77,
     "title": "Will Bitcoin reach $62,500 in November?"
-   },
-   "66806056919618174755934298775061002795310334328946570411141219707159605108319": {
-    "end": "2026-12-01",
-    "entry": 0.09,
-    "entry_fee": 0.01638,
-    "event_slug": "what-price-will-wti-hit-in-november-2026",
-    "late": {
-     "px": 0.09,
-     "s": 71
-    },
-    "opened": "2026-11-09T11:45:36Z",
-    "outcome": "Yes",
-    "price_source": "book",
-    "rs": {
-     "how": "book",
-     "rate": 0.04,
-     "s": {
-      "10": [
-       108.387,
-       10.3631,
-       true
-      ],
-      "100": [
-       1024.484,
-       103.6096,
-       true
-      ],
-      "25": [
-       266.908,
-       25.9063,
-       true
-      ],
-      "50": [
-       519.433,
-       51.8075,
-       true
-      ]
-     }
-    },
-    "shares": 5,
-    "slug": "will-wti-dip-to-70-in-november-2026",
-    "source": "wb_tokor",
-    "their_avg": 0.0878,
-    "their_size": 1098.63,
-    "title": "Will WTI Crude Oil (WTI) hit (LOW) $70 in November?"
    },
    "69024779234100418825265716746602929644796752945259475286197657688432971405592": {
     "end": "2027-01-01",
@@ -1218310,51 +1219091,6 @@
     "their_size": 230.0,
     "title": "Will Gold (XAUUSD) hit (LOW) $3,400 Week of November 30 2026?"
    },
-   "95445038985954329839668906957496003898372073322418843882009552927993546131757": {
-    "end": "2026-12-01",
-    "entry": 0.75,
-    "entry_fee": 0.046875,
-    "event_slug": "what-price-will-wti-hit-in-november-2026",
-    "late": {
-     "px": 0.75,
-     "s": 82
-    },
-    "opened": "2026-11-24T12:01:10Z",
-    "outcome": "No",
-    "price_source": "book",
-    "rs": {
-     "how": "book",
-     "rate": 0.05,
-     "s": {
-      "10": [
-       13.333,
-       10.125,
-       true
-      ],
-      "100": [
-       133.333,
-       101.25,
-       true
-      ],
-      "25": [
-       33.333,
-       25.3125,
-       true
-      ],
-      "50": [
-       66.667,
-       50.625,
-       true
-      ]
-     }
-    },
-    "shares": 5,
-    "slug": "will-wti-dip-to-75-in-november-2026",
-    "source": "wb_tokor",
-    "their_avg": 0.7399,
-    "their_size": 546.21,
-    "title": "Will WTI Crude Oil (WTI) hit (LOW) $75 in November?"
-   },
    "9875273331604434310973374077817381730908757452538191940842519381772366848": {
     "backfill": true,
     "end": "2027-01-01",
@@ -1218443,7 +1219179,7 @@
     "title": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31?"
    }
   },
-  "realized": -29.523623,
+  "realized": -28.078169,
   "refills": 0,
   "skipped_cap": 326,
   "skipped_chase": 54,
@@ -1218451,10 +1219187,10 @@
   "skipped_split": 426,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
-   "msg": "Watching 193 open positions of this wallet; 1 new since the last check. Watching since 2026-11-08.",
+   "at": "2026-12-01T00:07:53Z",
+   "msg": "Watching 167 open positions of this wallet; 2 new since the last check. Watching since 2026-11-08.",
    "skips": {
-    "too small (under $20)": 1
+    "too small (under $20)": 2
    }
   },
   "unlimited": true
@@ -1220324,7 +1221060,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 53 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1225458,7 +1226194,7 @@
   "skipped_split": 13,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 46 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1225995,7 +1226731,7 @@
   "skipped_split": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 5 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1227313,7 +1228049,7 @@
   "skipped_split": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 382 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1228829,7 +1229565,7 @@
   "skipped_split": 3,
   "start_cash": null,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Watching 120 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1245136,7 +1245872,7 @@
   "skipped_no_cash": 0,
   "start_cash": 500,
   "status": {
-   "at": "2026-12-01T00:03:50Z",
+   "at": "2026-12-01T00:07:53Z",
    "msg": "Picks once a day at the morning run (about 06:00 Stockholm); no pick yet today.",
    "skips": {}
   },
