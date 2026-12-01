@@ -92,23 +92,11 @@
   },
   "2026-12-01": {
    "failed": 0,
-   "muted": 156,
-   "sent": 13
+   "muted": 160,
+   "sent": 15
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 1 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-22T02:10:55Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 1 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-22T04:21:05Z"
-  },
   {
    "result": "sent",
    "title": "Paper top 10",
@@ -1296,6 +1284,18 @@
    "title": "[panic_fade_4c] sold No at 92c (+$0.19)",
    "track": "panic_fade_4c",
    "ts": "2026-12-01T19:45:59Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] sold No at 86c (+$0.30)",
+   "track": "panic_fade_4c",
+   "ts": "2026-12-01T22:46:11Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] bought 2 (practice money)",
+   "track": "panic_fade_4c",
+   "ts": "2026-12-01T22:48:53Z"
   }
  ]
 }
