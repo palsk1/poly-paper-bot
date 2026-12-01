@@ -217,12 +217,18 @@ COINS_AT_ONCE = 7       # one bid per coin can be open in the same round
 
 def bid_usd(book, cash):
     """Money for one bid. Jan, 1 Dec: a tenth of the account, so the bid grows (and shrinks) with the money without
-    him changing it by hand. Account = the Crypto part's cash + what sits in our own open bids (Kalshi's balance
-    leaves that out). Never above KALSHI_MAX_BID_USD. A dry run, or share 0, uses the fixed KALSHI_USD_PER_ORDER."""
+    him changing it by hand. The account is measured only while none of our bids is open, and that number is kept
+    until the bids are all settled again. Bug fix, 1 Dec: it used to be cash + our open bids at every look, but
+    Kalshi takes the cash when a bid FILLS, not when it is placed, so waiting bids were counted twice and the bid
+    crept up inside one window ($5.32 -> $6.31 -> $7.01 with $53 in the account). With bids open and no kept
+    number (a restart), cash alone is used: never too big. Never above KALSHI_MAX_BID_USD. A dry run, or share 0,
+    uses the fixed KALSHI_USD_PER_ORDER."""
     share = C.envf("KALSHI_BID_SHARE", 0.1)
     if not C.is_live() or share <= 0 or cash is None:
         return C.envf("KALSHI_USD_PER_ORDER", 4), None
-    account = cash + book.open_cost()
+    if book.open_cost() <= 0 or not book.state.get("account"):
+        book.state["account"] = round(cash, 4)
+    account = book.state["account"]
     usd = min(C.envf("KALSHI_MAX_BID_USD", 20), min(share, 1.0 / COINS_AT_ONCE) * account)
     return int(usd * 100) / 100, round(account, 2)
 

@@ -176,12 +176,19 @@ def test_kalshi():
           "money in the wrong part of the Kalshi account: no bid is sent (and the phone hears why)")
     BREAK[0] = [{"exchange_index": 0, "balance": "0.0000"}, {"exchange_index": 2, "balance": "30.0000"}]
 
-    # Jan, 1 Dec: every bid is a tenth of the account (cash + money in our own bids), never above the top bid
+    # Jan, 1 Dec: every bid is a tenth of the account (measured while no bid of ours is open), never above the top bid
     del os.environ["KALSHI_BID_SHARE"]
     check(K.bid_usd(C.Book("kalshi-s0"), 53.10) == (5.31, 53.1), "share bid: $53.10 in the account gives a $5.31 bid")
     bs = C.Book("kalshi-s1")
-    bs.state["open"]["X"] = {"cost": 6.9}
-    check(K.bid_usd(bs, 46.2) == (5.31, 53.1), "share bid counts the money waiting in our own bids as ours")
+    K.bid_usd(bs, 53.10)
+    bs.state["open"]["X"] = {"cost": 5.3}
+    check(K.bid_usd(bs, 53.10) == (5.31, 53.1) and K.bid_usd(bs, 47.8) == (5.31, 53.1),
+          "share bid stays the same while our own bids are open, whether Kalshi has taken the cash yet or not")
+    bs.state["open"].clear()
+    check(K.bid_usd(bs, 53.2) == (5.32, 53.2), "share bid is measured again once all our bids are settled")
+    br = C.Book("kalshi-s1b")
+    br.state["open"]["X"] = {"cost": 5.3}
+    check(K.bid_usd(br, 47.8) == (4.78, 47.8), "share bid after a restart with bids open: cash alone, never too big")
     check(K.bid_usd(C.Book("kalshi-s2"), 500.0)[0] == 20.0, "share bid never goes above the $20 top bid")
     os.environ["KALSHI_BID_SHARE"] = "0.5"
     check(abs(K.bid_usd(C.Book("kalshi-s3"), 70.0)[0] - 10.0) < 1e-9,
