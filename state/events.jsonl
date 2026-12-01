@@ -54590,3 +54590,18 @@
 {"pnl": -25.07, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26DEC01WISREC-REC", "track": "tennis_set", "ts": "2026-12-01T13:03:18Z", "type": "econ_settle"}
 {"player": "Lorenzo Rottoli", "price": 0.65, "set1": "7-6", "set2_games": 0, "shares": 38, "ticker": "KXATPCHALLENGERMATCH-26DEC01ROTBOI-ROT", "track": "tennis_set", "ts": "2026-12-01T13:03:20Z", "type": "ktennis_buy"}
 {"filled": 10.0, "price": 0.97, "side": "no", "through": true, "ticker": "KXLOWTLAX-26DEC01-T53", "track": "kalshi_patient", "ts": "2026-12-01T13:03:21Z", "type": "kpatient_fill"}
+{"minutes_left": 2.19, "price": 0.969, "queue": 81.0, "shares": 10, "side": "no", "ticker": "KXBNB15M-26DEC010815-15", "track": "kc_maker", "ts": "2026-12-01T13:12:49Z", "type": "kmaker_order"}
+{"minutes_left": 2.19, "price": 0.969, "queue": 81.0, "shares": 10, "side": "no", "ticker": "KXBNB15M-26DEC010815-15", "track": "kc_maker_mid", "ts": "2026-12-01T13:12:49Z", "type": "kmaker_order"}
+{"minutes_left": 2.19, "price": 0.969, "queue": 81.0, "shares": 17, "side": "no", "ticker": "KXBNB15M-26DEC010815-15", "track": "kc_maker_pct", "ts": "2026-12-01T13:12:49Z", "type": "kmaker_order"}
+{"minutes_left": 2.19, "price": 0.967, "queue": 1135.64, "shares": 10, "side": "no", "ticker": "KXBTC15M-26DEC010815-15", "track": "kc_maker", "ts": "2026-12-01T13:12:49Z", "type": "kmaker_order"}
+{"minutes_left": 2.19, "price": 0.967, "queue": 1135.64, "shares": 10, "side": "no", "ticker": "KXBTC15M-26DEC010815-15", "track": "kc_maker_mid", "ts": "2026-12-01T13:12:50Z", "type": "kmaker_order"}
+{"minutes_left": 2.19, "price": 0.967, "queue": 1135.64, "shares": 17, "side": "no", "ticker": "KXBTC15M-26DEC010815-15", "track": "kc_maker_pct", "ts": "2026-12-01T13:12:50Z", "type": "kmaker_order"}
+{"minutes_left": 2.19, "price": 0.994, "queue": 731.0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC010815-15", "track": "kc_maker", "ts": "2026-12-01T13:12:52Z", "type": "kmaker_order"}
+{"minutes_left": 2.19, "price": 0.994, "queue": 731.0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC010815-15", "track": "kc_maker_mid", "ts": "2026-12-01T13:12:52Z", "type": "kmaker_order"}
+{"minutes_left": 2.19, "price": 0.994, "queue": 731.0, "shares": 17, "side": "no", "ticker": "KXHYPE15M-26DEC010815-15", "track": "kc_maker_pct", "ts": "2026-12-01T13:12:52Z", "type": "kmaker_order"}
+{"pnl": 0.8, "price": 0.92, "shares": 10.0, "side": "no", "ticker": "KXBNBMINMON-BNB-26NOV30-49000", "track": "kalshi_patient", "ts": "2026-12-01T13:12:55Z", "type": "kpatient_result"}
+{"pnl": 0.4, "price": 0.96, "shares": 10.0, "side": "no", "ticker": "KXBTCMINMON-BTC-26NOV30-5000000", "track": "kalshi_patient", "ts": "2026-12-01T13:12:55Z", "type": "kpatient_result"}
+{"pnl": 0.3, "price": 0.97, "shares": 10.0, "side": "no", "ticker": "KXETHMINMON-ETH-26NOV30-125000", "track": "kalshi_patient", "ts": "2026-12-01T13:12:55Z", "type": "kpatient_result"}
+{"pnl": 0.5, "price": 0.95, "shares": 10.0, "side": "no", "ticker": "KXLOWTAUS-26NOV30-B37.5", "track": "kalshi_patient", "ts": "2026-12-01T13:12:55Z", "type": "kpatient_result"}
+{"pnl": 0.4, "price": 0.96, "shares": 10.0, "side": "no", "ticker": "KXSOLMINMON-SOL-26NOV30-6000", "track": "kalshi_patient", "ts": "2026-12-01T13:12:58Z", "type": "kpatient_result"}
+{"pnl": 0.6, "price": 0.94, "shares": 10.0, "side": "no", "ticker": "KXXRPMINMON-XRP-26NOV30-070", "track": "kalshi_patient", "ts": "2026-12-01T13:12:58Z", "type": "kpatient_result"}
