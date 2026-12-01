@@ -54702,3 +54702,13 @@
 {"kind": "sports", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXNCAAMBSPREAD-26DEC01BCUGA-UGA24", "track": "kalshi_patient", "ts": "2026-12-01T13:51:41Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.97, "shares": 10, "side": "yes", "ticker": "KXFITNESSADS-26DEC06-T115.5", "track": "kalshi_patient", "ts": "2026-12-01T13:51:41Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXCVXCC-26DEC05-T105.5", "track": "kalshi_patient", "ts": "2026-12-01T13:51:41Z", "type": "kpatient_order"}
+{"outcome": "Draw", "pnl": -1.3481, "price": 0.0, "reason": "resolved", "title": "Will FC Pohang Steelers vs. Shanghai Port FC end in a draw?", "token": "60473265689620602366739739535631465731961067420389739353763605915981142533085", "track": "soccer_draw", "ts": "2026-12-01T13:55:47Z", "type": "paper_close"}
+{"minutes_left": 2.04, "price": 0.956, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXBNB15M-26DEC010900-00", "track": "kc_maker", "ts": "2026-12-01T13:57:58Z", "type": "kmaker_order"}
+{"minutes_left": 2.04, "price": 0.956, "queue": 0, "shares": 17, "side": "yes", "ticker": "KXBNB15M-26DEC010900-00", "track": "kc_maker_pct", "ts": "2026-12-01T13:57:59Z", "type": "kmaker_order"}
+{"minutes_left": 2.04, "price": 0.988, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC010900-00", "track": "kc_maker", "ts": "2026-12-01T13:58:03Z", "type": "kmaker_order"}
+{"minutes_left": 2.04, "price": 0.988, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC010900-00", "track": "kc_maker_safe", "ts": "2026-12-01T13:58:03Z", "type": "kmaker_order"}
+{"minutes_left": 2.04, "price": 0.988, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC010900-00", "track": "kc_maker_mid", "ts": "2026-12-01T13:58:03Z", "type": "kmaker_order"}
+{"minutes_left": 2.04, "price": 0.988, "queue": 0, "shares": 17, "side": "yes", "ticker": "KXHYPE15M-26DEC010900-00", "track": "kc_maker_pct", "ts": "2026-12-01T13:58:03Z", "type": "kmaker_order"}
+{"minutes_left": 2.04, "price": 0.99, "queue": 5307.41, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC010900-00", "track": "kc_maker", "ts": "2026-12-01T13:58:08Z", "type": "kmaker_order"}
+{"minutes_left": 2.04, "price": 0.99, "queue": 5307.41, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC010900-00", "track": "kc_maker_safe", "ts": "2026-12-01T13:58:08Z", "type": "kmaker_order"}
+{"minutes_left": 2.04, "price": 0.99, "queue": 5307.41, "shares": 17, "side": "yes", "ticker": "KXXRP15M-26DEC010900-00", "track": "kc_maker_pct", "ts": "2026-12-01T13:58:08Z", "type": "kmaker_order"}
