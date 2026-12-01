@@ -412,7 +412,7 @@ def kfast_rows():
             won += 1 if b["won"] else 0
             recent.append({"t": w["tk"], "o": b["side"].upper(), "e": r2(f["avg"] * 100), "x": 100.0 if b["won"] else 0.0, "pnl": r2(f["pnl"]),
                            "c": r2(cost), "n": r2(f["filled"]),
-                           "why": "window ended", "at": iso_s(w["close"])[:16]})
+                           "why": "paid out at the end of the 15 minutes", "at": iso_s(w["close"])[:16]})
         wait = "waits with a buy offer" if v["kind"] == "bid" else "buys at the asking price"
         out.append(ext_row("kfast_" + k, f"Fast Kalshi bot (its own nonstop job, practice only): Kalshi 15-minute crypto, {v['L']} seconds before "
                            f"the end. It {wait} for the side Binance says is safely ahead, 10 contracts a time (about $10). "
