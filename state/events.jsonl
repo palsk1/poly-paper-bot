@@ -55053,3 +55053,6 @@
 {"minutes_left": 2.43, "price": 0.989, "queue": 376.0, "shares": 17, "side": "no", "ticker": "KXETH15M-26DEC011115-15", "track": "kc_maker_pct", "ts": "2026-12-01T16:12:38Z", "type": "kmaker_order"}
 {"player": "Paulo Andre Saraiva Dos Santos", "price": 0.66, "set1": "7-6", "set2_games": 0, "shares": 37, "ticker": "KXATPCHALLENGERMATCH-26DEC01SARAVE-SAR", "track": "tennis_set", "ts": "2026-12-01T16:12:42Z", "type": "ktennis_buy"}
 {"pnl": 0.427, "price": 0.93, "shares": 6.1, "side": "no", "ticker": "KXWTACHALLENGERMATCH-26DEC01JACBOU-BOU", "track": "kalshi_patient", "ts": "2026-12-01T16:12:42Z", "type": "kpatient_result"}
+{"outcome": "Draw", "pnl": -1.1429, "price": 0.0, "reason": "resolved", "title": "Will Johor Darul Ta'zim vs. Daejeon Citizen FC end in a draw?", "token": "112679613221534067504432597442377265095931039372378722217061327287578281362141", "track": "soccer_draw", "ts": "2026-12-01T16:15:55Z", "type": "paper_close"}
+{"filled": 10.0, "pnl": 0.25, "price": 0.975, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC011115-15", "track": "kc_maker", "ts": "2026-12-01T16:18:13Z", "type": "kmaker_fill"}
+{"filled": 18.0, "pnl": 0.45, "price": 0.975, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC011115-15", "track": "kc_maker_pct", "ts": "2026-12-01T16:18:13Z", "type": "kmaker_fill"}
