@@ -449,13 +449,27 @@ def live_files(bot):
         if local:
             p = os.path.join(local, name)
             return open(p, "rb").read() if os.path.exists(p) else None
-        try:
-            req = urllib.request.Request(LIVE_URL + name + ".gz", headers={"User-Agent": "poly-paper-bot dashboard"})
-            with urllib.request.urlopen(req, timeout=30) as r:
-                return gzip.decompress(r.read())
-        except Exception as e:
-            print(f"dashboard: live file {name} not read ({e})")
-            return None
+        # Jan, 1 Dec: "why is it only showing today's finished bets". GitHub answered one build with a 504 for
+        # November's log, and the card was built from December alone (152 bets instead of 1,444). A file that is
+        # not there (404) is fine; any other miss is tried 3 times, and then the build stops, so the page from
+        # 5 minutes ago stays up instead of a page with a month missing.
+        import urllib.error
+        err = None
+        for wait in (0, 3, 8):
+            time.sleep(wait)
+            try:
+                req = urllib.request.Request(LIVE_URL + name + ".gz", headers={"User-Agent": "poly-paper-bot dashboard"})
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    return gzip.decompress(r.read())
+            except urllib.error.HTTPError as e:
+                if e.code == 404:
+                    print(f"dashboard: live file {name} not there (404)")
+                    return None
+                err = e
+            except Exception as e:
+                err = e
+            print(f"dashboard: live file {name} not read ({err}), trying again")
+        raise SystemExit(f"dashboard: live file {name} could not be read ({err}); keeping the old page")
     raw = read(f"{bot}-state.json")
     state = json.loads(raw) if raw else None
     rows = []
