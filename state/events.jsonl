@@ -55699,3 +55699,4 @@
 {"filled": 8.13, "pnl": 0.1138, "price": 0.986, "side": "no", "through": false, "ticker": "KXETH15M-26DEC011545-45", "track": "kc_maker_pct", "ts": "2026-12-01T20:48:00Z", "type": "kmaker_fill"}
 {"filled": 18.0, "pnl": 0.054, "price": 0.997, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC011545-45", "track": "kc_maker_pct", "ts": "2026-12-01T20:48:00Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC011545-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-01T20:48:00Z", "type": "kmaker_fill"}
+{"fee": 0.0099, "outcome": "No", "price": 0.729, "shares": 5, "title": "Will the US federal government take a stake in NVIDIA Corporation?", "token": "5805394580805719950809740854634534856917256775501795366942518149609511630148", "track": "panic_fade_10c", "ts": "2026-12-01T20:52:36Z", "type": "paper_buy"}
