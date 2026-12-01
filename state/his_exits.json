@@ -871,5 +871,25 @@
   "title": "Will Gold (XAUUSD) hit (HIGH) $4,600 in November?",
   "token": "113508808307372668499310853391266888238769826522569313291924984563751940005973",
   "ts": "2026-12-01T00:05:44Z"
+ },
+ {
+  "days_left": -0.3,
+  "early": false,
+  "end": "2026-12-01",
+  "event_slug": "us-iran-final-nuclear-deal-by-20260621201254412",
+  "exit_price": 1.0,
+  "first_seen": null,
+  "his_avg": 0.91,
+  "kind": "redeemed",
+  "left_on_table_per_share": 0.0,
+  "outcome": "No",
+  "price_source": "settled price",
+  "profit_per_share": 0.09,
+  "profit_usd": 32.64,
+  "shares": 362.71,
+  "slug": "us-iran-final-nuclear-deal-by-november-30-2026",
+  "title": "US-Iran Final Nuclear Deal by November 30, 2026?",
+  "token": "64567203262874493228125345172786119741751988350727082094309463494623975963306",
+  "ts": "2026-12-01T07:12:49Z"
  }
 ]
