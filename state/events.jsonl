@@ -55176,3 +55176,11 @@
 {"kind": "other", "price": 0.94, "shares": 10, "side": "yes", "ticker": "KXUST10AD-26DEC01-T5.02", "track": "kalshi_patient", "ts": "2026-12-01T16:52:21Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.91, "shares": 10, "side": "yes", "ticker": "KXWTI-26DEC0114-T85.49", "track": "kalshi_patient", "ts": "2026-12-01T16:52:21Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXNCAAMBSPREAD-26DEC01CLMBSJU-SJU46", "track": "kalshi_patient", "ts": "2026-12-01T16:52:21Z", "type": "kpatient_order"}
+{"minutes_left": 2.89, "price": 0.962, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXBNB15M-26DEC011200-00", "track": "kc_maker", "ts": "2026-12-01T16:57:07Z", "type": "kmaker_order"}
+{"minutes_left": 2.89, "price": 0.962, "queue": 0, "shares": 18, "side": "yes", "ticker": "KXBNB15M-26DEC011200-00", "track": "kc_maker_pct", "ts": "2026-12-01T16:57:07Z", "type": "kmaker_order"}
+{"minutes_left": 2.89, "price": 0.963, "queue": 10.0, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC011200-00", "track": "kc_maker", "ts": "2026-12-01T16:57:09Z", "type": "kmaker_order"}
+{"minutes_left": 2.89, "price": 0.963, "queue": 10.0, "shares": 18, "side": "yes", "ticker": "KXETH15M-26DEC011200-00", "track": "kc_maker_pct", "ts": "2026-12-01T16:57:09Z", "type": "kmaker_order"}
+{"minutes_left": 2.89, "price": 0.98, "queue": 0.04, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC011200-00", "track": "kc_maker", "ts": "2026-12-01T16:57:10Z", "type": "kmaker_order"}
+{"minutes_left": 2.89, "price": 0.98, "queue": 0.04, "shares": 18, "side": "yes", "ticker": "KXHYPE15M-26DEC011200-00", "track": "kc_maker_pct", "ts": "2026-12-01T16:57:11Z", "type": "kmaker_order"}
+{"fee": 0.0283, "outcome": "No", "price": 0.87, "shares": 5, "title": "Will Anthropic's valuation hit (HIGH) $2.0T by December 31?", "token": "56367280624524032679619498096188013267225682725320093881246189593329645703083", "track": "panic_fade_4c", "ts": "2026-12-01T16:57:54Z", "type": "paper_buy"}
+{"fee": 0.0569, "outcome": "No", "price": 0.65, "shares": 5, "title": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?", "token": "68824290388674385176467771482523926661374466006709550624998958447771606894467", "track": "panic_fade_10c", "ts": "2026-12-01T16:57:55Z", "type": "paper_buy"}
