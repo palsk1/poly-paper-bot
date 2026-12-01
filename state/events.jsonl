@@ -55024,3 +55024,16 @@
 {"kind": "other", "price": 0.97, "shares": 10, "side": "yes", "ticker": "KXDKNGAPP-26DEC08-T229.5", "track": "kalshi_patient", "ts": "2026-12-01T15:53:49Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.93, "shares": 10, "side": "yes", "ticker": "KXDLTRFT-26DEC08-T92.5", "track": "kalshi_patient", "ts": "2026-12-01T15:53:49Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.94, "shares": 10, "side": "yes", "ticker": "KXUST10A-26DEC04-T4.90", "track": "kalshi_patient", "ts": "2026-12-01T15:53:49Z", "type": "kpatient_order"}
+{"outcome": "No", "pnl": 0.3955, "price": 0.911, "reason": "take profit (now 92c), book", "title": "Will Anthropic's valuation hit (LOW) $800B by December 31?", "token": "10170583957510164189104393479092850186941584672702907124194143865230980261206", "track": "panic_fade", "ts": "2026-12-01T15:55:38Z", "type": "paper_close"}
+{"fee": 0.0015, "outcome": "No", "price": 0.97, "shares": 5, "title": "Will Solana dip to $70 on December 1?", "token": "512097809195055790819428417711279930916208712330172308162956003589132124161", "track": "endgame_sell98", "ts": "2026-12-01T15:56:44Z", "type": "paper_buy"}
+{"cost": 4.4549, "title": "Will the price of Ethereum be above $1,800 on December 4?", "token": "90564225807070620938414561828473714180394928162688121684335221614723377929308", "track": "crypto_no", "ts": "2026-12-01T16:01:44Z", "type": "skip_no_cash"}
+{"filled": 10.0, "price": 0.93, "side": "no", "through": true, "ticker": "KXATPCHALLENGERMATCH-26DEC01BROSOT-BRO", "track": "kalshi_patient", "ts": "2026-12-01T16:02:01Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.93, "side": "yes", "through": true, "ticker": "KXHIGHLAX-26DEC01-B67.5", "track": "kalshi_patient", "ts": "2026-12-01T16:02:04Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.96, "side": "yes", "through": true, "ticker": "KXINXU-26DEC01H1600-T7294.9999", "track": "kalshi_patient", "ts": "2026-12-01T16:02:04Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.92, "side": "no", "through": true, "ticker": "KXNBA3PTPROT-26DEC01MEMPHI-PHILJAMES23-4", "track": "kalshi_patient", "ts": "2026-12-01T16:02:04Z", "type": "kpatient_fill"}
+{"pnl": 0.4, "price": 0.96, "shares": 10.0, "side": "no", "ticker": "KXRAINABQM-26NOV-1", "track": "kalshi_patient", "ts": "2026-12-01T16:02:05Z", "type": "kpatient_result"}
+{"pnl": 0.8, "price": 0.92, "shares": 10.0, "side": "no", "ticker": "KXRAINAUSM-26NOV-4", "track": "kalshi_patient", "ts": "2026-12-01T16:02:05Z", "type": "kpatient_result"}
+{"pnl": 0.4, "price": 0.96, "shares": 10.0, "side": "no", "ticker": "KXRAININDM-26NOV-3", "track": "kalshi_patient", "ts": "2026-12-01T16:02:05Z", "type": "kpatient_result"}
+{"pnl": 0.4, "price": 0.96, "shares": 10.0, "side": "no", "ticker": "KXRAINLAXM-26NOV-3", "track": "kalshi_patient", "ts": "2026-12-01T16:02:05Z", "type": "kpatient_result"}
+{"pnl": 0.0744, "price": 0.97, "shares": 2.48, "side": "yes", "ticker": "KXRAINPVDM-26NOV-8", "track": "kalshi_patient", "ts": "2026-12-01T16:02:05Z", "type": "kpatient_result"}
+{"pnl": 0.8, "price": 0.92, "shares": 10.0, "side": "no", "ticker": "KXRAINSFOM-26NOV-10", "track": "kalshi_patient", "ts": "2026-12-01T16:02:05Z", "type": "kpatient_result"}
