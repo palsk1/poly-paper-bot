@@ -54246,3 +54246,8 @@
 {"minutes_left": 2.23, "price": 0.982, "queue": 50.0, "shares": 10, "side": "no", "ticker": "KXSOL15M-26DEC010530-30", "track": "kc_maker_mid", "ts": "2026-12-01T10:27:50Z", "type": "kmaker_order"}
 {"minutes_left": 2.23, "price": 0.982, "queue": 50.0, "shares": 16, "side": "no", "ticker": "KXSOL15M-26DEC010530-30", "track": "kc_maker_pct", "ts": "2026-12-01T10:27:50Z", "type": "kmaker_order"}
 {"minutes_left": 2.23, "price": 0.98, "queue": 151.5, "shares": 10, "side": "yes", "ticker": "KXUSDJPY15M-26DEC010530-30", "track": "kc_maker_fxmetal", "ts": "2026-12-01T10:27:51Z", "type": "kmaker_order"}
+{"outcome": "No", "pnl": 0.0978, "price": 0.987, "reason": "take profit (now 99c), book", "title": "Will the highest temperature in Atlanta be between 58-59\u00b0F on December 1?", "token": "7038513174879731173015748019808064234709908803051147702940874252072003909951", "track": "endgame_sell98", "ts": "2026-12-01T10:30:42Z", "type": "paper_close"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXUSDJPY15M-26DEC010530-30", "track": "kc_maker_fxmetal", "ts": "2026-12-01T10:31:48Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.18, "price": 0.982, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC010530-30", "track": "kc_maker", "ts": "2026-12-01T10:31:48Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.18, "price": 0.982, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC010530-30", "track": "kc_maker_mid", "ts": "2026-12-01T10:31:48Z", "type": "kmaker_fill"}
+{"filled": 16.0, "pnl": 0.288, "price": 0.982, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC010530-30", "track": "kc_maker_pct", "ts": "2026-12-01T10:31:48Z", "type": "kmaker_fill"}
