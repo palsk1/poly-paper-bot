@@ -52817,3 +52817,20 @@
 {"kind": "other", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXMOUNTAINDEWPOS-26DEC03-T97", "track": "kalshi_patient", "ts": "2026-12-01T02:14:32Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXDFBPOKALSPREAD-26DEC02BOCFCA-FCA3", "track": "kalshi_patient", "ts": "2026-12-01T02:14:32Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXITFWMATCH-26DEC01ALLJAN-JAN", "track": "kalshi_patient", "ts": "2026-12-01T02:14:32Z", "type": "kpatient_order"}
+{"outcome": "Yes", "pnl": 0.1669, "price": 0.985, "reason": "take profit (now 99c), book", "title": "Will the price of Bitcoin be above $56,000 on December 1?", "token": "114810370244389748428068656424422418961095864269931506925568605760208174542392", "track": "endgame_sell98", "ts": "2026-12-01T02:16:00Z", "type": "paper_close"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": false, "ticker": "KXBTC15M-26NOV302115-15", "track": "kc_maker", "ts": "2026-12-01T02:17:47Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": true, "ticker": "KXXRP15M-26NOV302115-15", "track": "kc_maker", "ts": "2026-12-01T02:17:49Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": false, "ticker": "KXBTC15M-26NOV302115-15", "track": "kc_maker_safe", "ts": "2026-12-01T02:17:49Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": true, "ticker": "KXXRP15M-26NOV302115-15", "track": "kc_maker_safe", "ts": "2026-12-01T02:17:49Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": false, "ticker": "KXBTC15M-26NOV302115-15", "track": "kc_maker_safe_usd", "ts": "2026-12-01T02:17:49Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": true, "ticker": "KXXRP15M-26NOV302115-15", "track": "kc_maker_safe_usd", "ts": "2026-12-01T02:17:49Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": false, "ticker": "KXBTC15M-26NOV302115-15", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-01T02:17:49Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.11, "price": 0.989, "side": "yes", "through": true, "ticker": "KXDOGE15M-26NOV302115-15", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-01T02:17:49Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.1, "price": 0.99, "side": "yes", "through": true, "ticker": "KXSOL15M-26NOV302115-15", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-01T02:17:49Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.15, "price": 0.985, "side": "yes", "through": true, "ticker": "KXXRP15M-26NOV302115-15", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-01T02:17:49Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": false, "ticker": "KXBTC15M-26NOV302115-15", "track": "kc_maker_mid", "ts": "2026-12-01T02:17:49Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": true, "ticker": "KXXRP15M-26NOV302115-15", "track": "kc_maker_mid", "ts": "2026-12-01T02:17:49Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": true, "ticker": "KXXRP15M-26NOV302115-15", "track": "kc_maker_safe_usd_nobtc", "ts": "2026-12-01T02:17:49Z", "type": "kmaker_fill"}
+{"filled": 17.0, "pnl": 0.068, "price": 0.996, "side": "yes", "through": false, "ticker": "KXBTC15M-26NOV302115-15", "track": "kc_maker_pct", "ts": "2026-12-01T02:17:49Z", "type": "kmaker_fill"}
+{"filled": 17.0, "pnl": 0.034, "price": 0.998, "side": "yes", "through": true, "ticker": "KXXRP15M-26NOV302115-15", "track": "kc_maker_pct", "ts": "2026-12-01T02:17:49Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": true, "ticker": "KXXRP15M-26NOV302115-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-01T02:17:49Z", "type": "kmaker_fill"}
