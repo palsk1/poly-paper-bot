@@ -52914,3 +52914,5 @@
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": false, "ticker": "KXBTC15M-26NOV302130-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-01T02:34:37Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "yes", "through": true, "ticker": "KXDOGE15M-26NOV302130-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-01T02:34:37Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": false, "ticker": "KXETH15M-26NOV302130-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-01T02:34:37Z", "type": "kmaker_fill"}
+{"fee": 0.0, "outcome": "No", "price": 0.967, "shares": 5, "title": "Iran-Oman Hormuz Agreement by November 30?", "token": "76619059298848831152526299488753865038803291820999245099830978158149074335632", "track": "endgame_sell98", "ts": "2026-12-01T02:41:50Z", "type": "paper_buy"}
+{"cost": 3.5603, "title": "Will the price of Bitcoin be above $62,000 on December 4?", "token": "105892337929394448054796733742475400060067781164674910006275738431081984651999", "track": "crypto_no", "ts": "2026-12-01T02:45:29Z", "type": "skip_no_cash"}
