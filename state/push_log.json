@@ -92,23 +92,11 @@
   },
   "2026-12-01": {
    "failed": 0,
-   "muted": 17,
-   "sent": 1
+   "muted": 20,
+   "sent": 3
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[kc_maker] FLIP: a late favorite lost ($-9.91)",
-   "track": "kc_maker",
-   "ts": "2026-11-21T18:17:58Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker_safe] FLIP: a late favorite lost ($-9.91)",
-   "track": "kc_maker_safe",
-   "ts": "2026-11-21T18:17:58Z"
-  },
   {
    "result": "sent",
    "title": "[soccer_draw] bought 2 (practice money)",
@@ -1296,6 +1284,18 @@
    "title": "[panic_fade_4c] bought 2 (practice money)",
    "track": "panic_fade_4c",
    "ts": "2026-12-01T00:43:00Z"
+  },
+  {
+   "result": "sent",
+   "title": "[endgame_sell98] FLIP: a 'sure thing' lost ($-4.89)",
+   "track": null,
+   "ts": "2026-12-01T03:16:04Z"
+  },
+  {
+   "result": "sent",
+   "title": "[endgame_sell98] FLIP: a 'sure thing' lost ($-4.85)",
+   "track": null,
+   "ts": "2026-12-01T03:16:04Z"
   }
  ]
 }
