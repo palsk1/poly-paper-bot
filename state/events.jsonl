@@ -56156,3 +56156,10 @@
 {"minutes_left": 1.81, "price": 0.981, "queue": 0, "shares": 20, "side": "yes", "ticker": "KXDOGE15M-26DEC011815-15", "track": "kc_maker_pct", "ts": "2026-12-01T23:13:14Z", "type": "kmaker_order"}
 {"minutes_left": 1.81, "price": 0.97, "queue": 0, "shares": 10, "side": "no", "ticker": "KXUSDJPY15M-26DEC011815-30", "track": "kc_maker_fxmetal", "ts": "2026-12-01T23:13:18Z", "type": "kmaker_order"}
 {"pnl": 0.9, "price": 0.91, "shares": 10.0, "side": "no", "ticker": "KXTSAW-26NOV29-A2.60", "track": "kalshi_patient", "ts": "2026-12-01T23:13:23Z", "type": "kpatient_result"}
+{"outcome": "No", "pnl": 0.0985, "price": 0.985, "reason": "take profit (now 99c), book", "title": "Will Elon Musk post 115-139 tweets from November 30 to December 2, 2026?", "token": "50415712126791648177023130199741484340247456330002221182282072899873973144138", "track": "endgame_sell98", "ts": "2026-12-01T23:15:57Z", "type": "paper_close"}
+{"filled": 10.0, "pnl": 0.3, "price": 0.97, "side": "no", "through": true, "ticker": "KXUSDJPY15M-26DEC011815-30", "track": "kc_maker_fxmetal", "ts": "2026-12-01T23:17:37Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC011815-15", "track": "kc_maker", "ts": "2026-12-01T23:17:38Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.19, "price": 0.981, "side": "yes", "through": true, "ticker": "KXDOGE15M-26DEC011815-15", "track": "kc_maker", "ts": "2026-12-01T23:17:38Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC011815-15", "track": "kc_maker_mid", "ts": "2026-12-01T23:17:38Z", "type": "kmaker_fill"}
+{"filled": 19.0, "pnl": 0.095, "price": 0.995, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC011815-15", "track": "kc_maker_pct", "ts": "2026-12-01T23:17:38Z", "type": "kmaker_fill"}
+{"filled": 20.0, "pnl": 0.38, "price": 0.981, "side": "yes", "through": true, "ticker": "KXDOGE15M-26DEC011815-15", "track": "kc_maker_pct", "ts": "2026-12-01T23:17:38Z", "type": "kmaker_fill"}
