@@ -54230,3 +54230,12 @@
 {"kind": "sports", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXLIGAPORTUGALGAME-26DEC05CDNBEN-TIE", "track": "kalshi_patient", "ts": "2026-12-01T10:03:20Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXNBA3DPROT-26DEC01MEMPHI-PHILJAMES23", "track": "kalshi_patient", "ts": "2026-12-01T10:03:20Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.94, "shares": 10, "side": "yes", "ticker": "KXANTHSHARE-26DEC07-5.4", "track": "kalshi_patient", "ts": "2026-12-01T10:03:20Z", "type": "kpatient_order"}
+{"fee": 0.0053, "outcome": "No", "price": 0.88, "shares": 5, "title": "Will Bitcoin reach $75,000 in December?", "token": "878749758714640239350283722352503623309321399064123785402115762396896165889", "track": "w_tokor", "ts": "2026-12-01T10:10:47Z", "type": "paper_buy"}
+{"fee": 0.0053, "outcome": "No", "price": 0.88, "shares": 5, "title": "Will Bitcoin reach $75,000 in December?", "token": "878749758714640239350283722352503623309321399064123785402115762396896165889", "track": "wb_tokor", "ts": "2026-12-01T10:10:47Z", "type": "paper_buy"}
+{"minutes_left": 3.07, "price": 0.98, "queue": 0, "shares": 10, "side": "no", "ticker": "KXAUDUSD15M-26DEC010515-30", "track": "kc_maker_fxmetal", "ts": "2026-12-01T10:11:56Z", "type": "kmaker_order"}
+{"minutes_left": 3.07, "price": 0.996, "queue": 142.49, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC010515-15", "track": "kc_maker", "ts": "2026-12-01T10:11:57Z", "type": "kmaker_order"}
+{"minutes_left": 3.07, "price": 0.996, "queue": 142.49, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC010515-15", "track": "kc_maker_safe", "ts": "2026-12-01T10:11:58Z", "type": "kmaker_order"}
+{"minutes_left": 3.07, "price": 0.996, "queue": 142.49, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC010515-15", "track": "kc_maker_mid", "ts": "2026-12-01T10:11:58Z", "type": "kmaker_order"}
+{"minutes_left": 3.07, "price": 0.996, "queue": 142.49, "shares": 16, "side": "yes", "ticker": "KXHYPE15M-26DEC010515-15", "track": "kc_maker_pct", "ts": "2026-12-01T10:11:58Z", "type": "kmaker_order"}
+{"filled": 10.0, "price": 0.94, "side": "no", "through": true, "ticker": "KXBTC-26DEC0117-B60125", "track": "kalshi_patient", "ts": "2026-12-01T10:12:03Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.91, "side": "no", "through": true, "ticker": "KXHIGHTDAL-26DEC01-B68.5", "track": "kalshi_patient", "ts": "2026-12-01T10:12:03Z", "type": "kpatient_fill"}
