@@ -52717,3 +52717,4 @@
 {"minutes_left": 2.76, "price": 0.986, "queue": 80.16, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26NOV302045-45", "track": "kc_maker_mid", "ts": "2026-12-01T01:42:22Z", "type": "kmaker_order"}
 {"minutes_left": 2.76, "price": 0.986, "queue": 80.16, "shares": 17, "side": "yes", "ticker": "KXXRP15M-26NOV302045-45", "track": "kc_maker_pct", "ts": "2026-12-01T01:42:22Z", "type": "kmaker_order"}
 {"pnl": 0.9, "price": 0.91, "shares": 10.0, "side": "no", "ticker": "KXHUANGNW-26NOV30-T140", "track": "kalshi_patient", "ts": "2026-12-01T01:42:24Z", "type": "kpatient_result"}
+{"outcome": "No", "pnl": 0.0719, "price": 0.975, "reason": "take profit (now 99c), book", "title": "Will Bitcoin dip to $57,500 in November?", "token": "23159557012291462045541653594313475998237953011544638996400950855141050629171", "track": "endgame_sell98", "ts": "2026-12-01T01:43:03Z", "type": "paper_close"}
