@@ -54323,3 +54323,19 @@
 {"kind": "other", "price": 0.97, "shares": 10, "side": "yes", "ticker": "KXSILVERD-26DEC0117-T42.25", "track": "kalshi_patient", "ts": "2026-12-01T10:58:35Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXNBA1Q-26DEC01INDCLE-TIE", "track": "kalshi_patient", "ts": "2026-12-01T10:58:35Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXNBASPREAD-26DEC01NYKCHI-CHI15", "track": "kalshi_patient", "ts": "2026-12-01T10:58:35Z", "type": "kpatient_order"}
+{"outcome": "No", "pnl": 0.7853, "price": 0.89, "reason": "wallet exit (book)", "title": "Will Ethereum dip to $1,500 November 30-December 6?", "token": "3548605938047473548061467771481260652504107076455608151517922187770673117954", "track": "w_tokor", "ts": "2026-12-01T11:01:21Z", "type": "paper_close"}
+{"outcome": "No", "pnl": 0.7853, "price": 0.89, "reason": "wallet exit (book)", "title": "Will Ethereum dip to $1,500 November 30-December 6?", "token": "3548605938047473548061467771481260652504107076455608151517922187770673117954", "track": "wb_tokor", "ts": "2026-12-01T11:01:21Z", "type": "paper_close"}
+{"filled": 10.0, "pnl": 0.12, "price": 0.988, "side": "yes", "through": true, "ticker": "KXDOGE15M-26DEC010600-00", "track": "kc_maker", "ts": "2026-12-01T11:02:44Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.33, "price": 0.967, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC010600-00", "track": "kc_maker", "ts": "2026-12-01T11:02:44Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC010600-00", "track": "kc_maker", "ts": "2026-12-01T11:02:44Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.12, "price": 0.988, "side": "yes", "through": true, "ticker": "KXDOGE15M-26DEC010600-00", "track": "kc_maker_safe", "ts": "2026-12-01T11:02:44Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC010600-00", "track": "kc_maker_safe", "ts": "2026-12-01T11:02:44Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC010600-00", "track": "kc_maker_safe_usd", "ts": "2026-12-01T11:02:44Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC010600-00", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-01T11:02:44Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC010600-00", "track": "kc_maker_mid", "ts": "2026-12-01T11:02:44Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC010600-00", "track": "kc_maker_safe_usd_nobtc", "ts": "2026-12-01T11:02:44Z", "type": "kmaker_fill"}
+{"filled": 16.0, "pnl": 0.192, "price": 0.988, "side": "yes", "through": true, "ticker": "KXDOGE15M-26DEC010600-00", "track": "kc_maker_pct", "ts": "2026-12-01T11:02:44Z", "type": "kmaker_fill"}
+{"filled": 16.0, "pnl": 0.528, "price": 0.967, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC010600-00", "track": "kc_maker_pct", "ts": "2026-12-01T11:02:44Z", "type": "kmaker_fill"}
+{"filled": 16.0, "pnl": 0.064, "price": 0.996, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC010600-00", "track": "kc_maker_pct", "ts": "2026-12-01T11:02:44Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC010600-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-01T11:02:44Z", "type": "kmaker_fill"}
+{"player": "Dominik Recek", "price": 0.61, "set1": "7-6", "set2_games": 0, "shares": 40, "ticker": "KXATPCHALLENGERMATCH-26DEC01WISREC-REC", "track": "tennis_set", "ts": "2026-12-01T11:02:49Z", "type": "ktennis_buy"}
