@@ -1,8 +1,8 @@
 {
  "delta": {
   "G": [
-   131,
-   311
+   143,
+   335
   ],
   "S:andy burnham": [
    8,
@@ -69,8 +69,8 @@
    8
   ],
   "S:trump": [
-   28,
-   65
+   40,
+   89
   ],
   "S:trump or melania": [
    7,
@@ -940,6 +940,10 @@
    0,
    1
   ],
+  "ST:trump|autism": [
+   0,
+   1
+  ],
   "ST:trump|ballroom": [
    0,
    1
@@ -976,6 +980,14 @@
    0,
    1
   ],
+  "ST:trump|clown": [
+   0,
+   1
+  ],
+  "ST:trump|cognitive": [
+   1,
+   1
+  ],
   "ST:trump|death penalty/death row": [
    1,
    1
@@ -992,6 +1004,10 @@
    1,
    2
   ],
+  "ST:trump|epstein": [
+   0,
+   1
+  ],
   "ST:trump|fake news": [
    0,
    1
@@ -1004,11 +1020,35 @@
    1,
    1
   ],
+  "ST:trump|front row joe": [
+   1,
+   1
+  ],
+  "ST:trump|gay": [
+   0,
+   1
+  ],
+  "ST:trump|golden age": [
+   1,
+   1
+  ],
+  "ST:trump|golden dome": [
+   1,
+   1
+  ],
+  "ST:trump|greenland": [
+   1,
+   1
+  ],
   "ST:trump|hakeem/jeffries": [
    0,
    1
   ],
   "ST:trump|hegseth": [
+   1,
+   1
+  ],
+  "ST:trump|heritage": [
    1,
    1
   ],
@@ -1048,11 +1088,27 @@
    0,
    1
   ],
+  "ST:trump|keep america great": [
+   1,
+   1
+  ],
   "ST:trump|korea": [
    1,
    1
   ],
+  "ST:trump|make iran great again": [
+   0,
+   1
+  ],
+  "ST:trump|moon": [
+   1,
+   1
+  ],
   "ST:trump|nato": [
+   0,
+   1
+  ],
+  "ST:trump|nazi": [
    0,
    1
   ],
@@ -1080,6 +1136,14 @@
    0,
    1
   ],
+  "ST:trump|peace in the middle east": [
+   1,
+   1
+  ],
+  "ST:trump|prediction": [
+   0,
+   1
+  ],
   "ST:trump|putin": [
    0,
    1
@@ -1092,20 +1156,48 @@
    0,
    1
   ],
+  "ST:trump|refund": [
+   0,
+   1
+  ],
   "ST:trump|rigged": [
    1,
    2
   ],
+  "ST:trump|rocket man": [
+   0,
+   1
+  ],
   "ST:trump|russia/ukraine": [
    1,
+   1
+  ],
+  "ST:trump|shark": [
+   0,
+   1
+  ],
+  "ST:trump|shit": [
+   1,
+   1
+  ],
+  "ST:trump|shut up": [
+   0,
    1
   ],
   "ST:trump|si/superintelligence": [
    0,
    1
   ],
+  "ST:trump|six seven": [
+   1,
+   1
+  ],
   "ST:trump|soybean": [
    0,
+   1
+  ],
+  "ST:trump|space force": [
+   1,
    1
   ],
   "ST:trump|spy": [
@@ -1129,6 +1221,10 @@
    1
   ],
   "ST:trump|thanksgiving": [
+   0,
+   1
+  ],
+  "ST:trump|third term": [
    0,
    1
   ],
@@ -1270,6 +1366,10 @@
   ],
   "T:auction": [
    1,
+   1
+  ],
+  "T:autism": [
+   0,
    1
   ],
   "T:avenger": [
@@ -1424,8 +1524,16 @@
    0,
    1
   ],
+  "T:clown": [
+   0,
+   1
+  ],
   "T:cocktail": [
    0,
+   1
+  ],
+  "T:cognitive": [
+   1,
    1
   ],
   "T:community": [
@@ -1548,6 +1656,10 @@
    1,
    1
   ],
+  "T:epstein": [
+   0,
+   1
+  ],
   "T:exactshot": [
    0,
    1
@@ -1604,6 +1716,10 @@
    1,
    1
   ],
+  "T:front row joe": [
+   1,
+   1
+  ],
   "T:frontier": [
    1,
    1
@@ -1620,12 +1736,28 @@
    0,
    1
   ],
+  "T:gay": [
+   0,
+   1
+  ],
   "T:gemini/google": [
    0,
    1
   ],
+  "T:golden age": [
+   1,
+   1
+  ],
+  "T:golden dome": [
+   1,
+   1
+  ],
   "T:grand theft auto/gta": [
    0,
+   1
+  ],
+  "T:greenland": [
+   1,
    1
   ],
   "T:grocery": [
@@ -1657,6 +1789,10 @@
    2
   ],
   "T:hegseth": [
+   1,
+   1
+  ],
+  "T:heritage": [
    1,
    1
   ],
@@ -1780,6 +1916,10 @@
    0,
    2
   ],
+  "T:keep america great": [
+   1,
+   1
+  ],
   "T:kimmel": [
    0,
    1
@@ -1804,6 +1944,10 @@
    0,
    1
   ],
+  "T:make iran great again": [
+   0,
+   1
+  ],
   "T:market": [
    0,
    1
@@ -1813,6 +1957,10 @@
    1
   ],
   "T:minecraft": [
+   1,
+   1
+  ],
+  "T:moon": [
    1,
    1
   ],
@@ -1829,6 +1977,10 @@
    1
   ],
   "T:nato": [
+   0,
+   1
+  ],
+  "T:nazi": [
    0,
    1
   ],
@@ -1888,6 +2040,10 @@
    0,
    1
   ],
+  "T:peace in the middle east": [
+   1,
+   1
+  ],
   "T:pharmacy": [
    1,
    1
@@ -1918,6 +2074,10 @@
   ],
   "T:power#5+": [
    1,
+   1
+  ],
+  "T:prediction": [
+   0,
    1
   ],
   "T:president/trump": [
@@ -1976,6 +2136,10 @@
    2,
    2
   ],
+  "T:refund": [
+   0,
+   1
+  ],
   "T:revenue#20+": [
    1,
    1
@@ -1990,6 +2154,10 @@
   ],
   "T:right#50+": [
    1,
+   1
+  ],
+  "T:rocket man": [
+   0,
    1
   ],
   "T:rollback": [
@@ -2024,7 +2192,19 @@
    1,
    1
   ],
+  "T:shark": [
+   0,
+   1
+  ],
+  "T:shit": [
+   1,
+   1
+  ],
   "T:shortage": [
+   0,
+   1
+  ],
+  "T:shut up": [
    0,
    1
   ],
@@ -2034,6 +2214,10 @@
   ],
   "T:si/superintelligence": [
    0,
+   1
+  ],
+  "T:six seven": [
+   1,
    1
   ],
   "T:snap": [
@@ -2051,6 +2235,10 @@
   "T:space": [
    1,
    2
+  ],
+  "T:space force": [
+   1,
+   1
   ],
   "T:splunk": [
    1,
@@ -2121,6 +2309,10 @@
    1
   ],
   "T:thanksgiving/turkey": [
+   0,
+   1
+  ],
+  "T:third term": [
    0,
    1
   ],
@@ -2227,6 +2419,10 @@
   "W:starmer-pmqs": [
    8,
    18
+  ],
+  "W:trump-monthly-mentions": [
+   12,
+   24
   ],
   "W:trump-weekly-mentions": [
    5,
@@ -3068,6 +3264,102 @@
    1,
    2
   ],
+  "WT:trump-monthly-mentions|autism": [
+   0,
+   1
+  ],
+  "WT:trump-monthly-mentions|clown": [
+   0,
+   1
+  ],
+  "WT:trump-monthly-mentions|cognitive": [
+   1,
+   1
+  ],
+  "WT:trump-monthly-mentions|epstein": [
+   0,
+   1
+  ],
+  "WT:trump-monthly-mentions|front row joe": [
+   1,
+   1
+  ],
+  "WT:trump-monthly-mentions|gay": [
+   0,
+   1
+  ],
+  "WT:trump-monthly-mentions|golden age": [
+   1,
+   1
+  ],
+  "WT:trump-monthly-mentions|golden dome": [
+   1,
+   1
+  ],
+  "WT:trump-monthly-mentions|greenland": [
+   1,
+   1
+  ],
+  "WT:trump-monthly-mentions|heritage": [
+   1,
+   1
+  ],
+  "WT:trump-monthly-mentions|keep america great": [
+   1,
+   1
+  ],
+  "WT:trump-monthly-mentions|make iran great again": [
+   0,
+   1
+  ],
+  "WT:trump-monthly-mentions|moon": [
+   1,
+   1
+  ],
+  "WT:trump-monthly-mentions|nazi": [
+   0,
+   1
+  ],
+  "WT:trump-monthly-mentions|peace in the middle east": [
+   1,
+   1
+  ],
+  "WT:trump-monthly-mentions|prediction": [
+   0,
+   1
+  ],
+  "WT:trump-monthly-mentions|refund": [
+   0,
+   1
+  ],
+  "WT:trump-monthly-mentions|rocket man": [
+   0,
+   1
+  ],
+  "WT:trump-monthly-mentions|shark": [
+   0,
+   1
+  ],
+  "WT:trump-monthly-mentions|shit": [
+   1,
+   1
+  ],
+  "WT:trump-monthly-mentions|shut up": [
+   0,
+   1
+  ],
+  "WT:trump-monthly-mentions|six seven": [
+   1,
+   1
+  ],
+  "WT:trump-monthly-mentions|space force": [
+   1,
+   1
+  ],
+  "WT:trump-monthly-mentions|third term": [
+   0,
+   1
+  ],
   "WT:trump-weekly-mentions|ballroom": [
    0,
    1
@@ -3444,6 +3736,30 @@
   "6364858": 1794459540,
   "6364859": 1794459540,
   "6364860": 1794459540,
+  "6367261": 1796101140,
+  "6367262": 1796101140,
+  "6367263": 1796101140,
+  "6367264": 1796101140,
+  "6367265": 1796101140,
+  "6367266": 1796101140,
+  "6367267": 1796101140,
+  "6367268": 1796101140,
+  "6367269": 1796101140,
+  "6367270": 1796101140,
+  "6367271": 1796101140,
+  "6367272": 1796101140,
+  "6367273": 1796101140,
+  "6367274": 1796101140,
+  "6367275": 1796101140,
+  "6367276": 1796101140,
+  "6367277": 1796101140,
+  "6367278": 1796101140,
+  "6367279": 1796101140,
+  "6367280": 1796101140,
+  "6367281": 1796101140,
+  "6367282": 1796101140,
+  "6367283": 1796101140,
+  "6367284": 1796101140,
   "6763333": 1794286740,
   "6763334": 1794286740,
   "6763335": 1794286740,
@@ -3690,5 +4006,5 @@
   "7371786": 1796014740,
   "7371787": 1796014740
  },
- "synced": 1796110982
+ "synced": 1796113089
 }
