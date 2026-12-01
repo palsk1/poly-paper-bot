@@ -54618,3 +54618,5 @@
 {"filled": 17.0, "pnl": 0.561, "price": 0.967, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC010815-15", "track": "kc_maker_pct", "ts": "2026-12-01T13:18:15Z", "type": "kmaker_fill"}
 {"filled": 17.0, "pnl": 0.102, "price": 0.994, "side": "no", "through": false, "ticker": "KXHYPE15M-26DEC010815-15", "track": "kc_maker_pct", "ts": "2026-12-01T13:18:15Z", "type": "kmaker_fill"}
 {"player": "Daniel de Jonge", "price": 0.7, "set1": "6-4", "set2_games": 0, "shares": 35, "ticker": "KXATPCHALLENGERMATCH-26DEC01DEVIS-DE", "track": "tennis_set", "ts": "2026-12-01T13:18:20Z", "type": "ktennis_buy"}
+{"minutes_left": 7.02, "price": 0.986, "queue": 0, "shares": 10, "side": "no", "ticker": "KXDOGE15M-26DEC010830-30", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-01T13:23:01Z", "type": "kmaker_order"}
+{"minutes_left": 7.02, "price": 0.991, "queue": 29.0, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC010830-30", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-01T13:23:06Z", "type": "kmaker_order"}
