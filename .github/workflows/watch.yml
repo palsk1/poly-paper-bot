@@ -24,6 +24,7 @@ jobs:
       - name: Run watcher
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 bot.py watch
       - name: Combo quoter scoreboard (reads the logs Jan's server posts, at most every 25 min)
         continue-on-error: true
