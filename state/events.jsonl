@@ -57341,3 +57341,5 @@
 {"outcome": "Yes", "pnl": -0.7723, "price": 0.57, "reason": "stop loss (now 58c), book", "title": "Will 4 Jensen Huang affairs be reported by December 31?", "token": "17145772970155534292361119294361327854815463253910054833411588868182255113499", "track": "momentum_week", "ts": "2026-12-02T06:21:00Z", "type": "paper_close"}
 {"cost": 3.7594, "title": "Will the price of Bitcoin be above $62,000 on December 8?", "token": "571962950150253095149147336560381539152772875504195864814575446140385230849", "track": "crypto_no", "ts": "2026-12-02T06:31:07Z", "type": "skip_no_cash"}
 {"pnl": 0.9, "price": 0.91, "shares": 10.0, "side": "no", "ticker": "KXNBAPTS-26DEC01ATLMIA-ATLKFLEMINGS4-20", "track": "kalshi_patient", "ts": "2026-12-02T06:31:24Z", "type": "kpatient_result"}
+{"pnl": 0.3, "price": 0.97, "shares": 10.0, "side": "no", "ticker": "KXNHLFIRSTGOAL-26DEC01VGKLA-VGKBHOWDEN21", "track": "kalshi_patient", "ts": "2026-12-02T06:34:29Z", "type": "kpatient_result"}
+{"pnl": 0.6, "price": 0.94, "shares": 10.0, "side": "no", "ticker": "KXNHLGOAL-26DEC01VGKLA-VGKJEICHEL9-2", "track": "kalshi_patient", "ts": "2026-12-02T06:34:29Z", "type": "kpatient_result"}
