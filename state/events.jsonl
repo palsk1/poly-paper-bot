@@ -58454,3 +58454,11 @@
 {"kind": "other", "price": 0.95, "shares": 10, "side": "yes", "ticker": "KXBRENTW-26DEC0417-T89.99", "track": "kalshi_patient", "ts": "2026-12-02T14:29:19Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXHYPED-26DEC0217-T68.9999", "track": "kalshi_patient", "ts": "2026-12-02T14:29:19Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.96, "shares": 10, "side": "yes", "ticker": "KXNFL1HTOTAL-26DEC06LACTB-4", "track": "kalshi_patient", "ts": "2026-12-02T14:29:19Z", "type": "kpatient_order"}
+{"filled": 10.0, "pnl": 0.23, "price": 0.977, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC020930-30", "track": "kc_maker", "ts": "2026-12-02T14:32:17Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.24, "price": 0.976, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC020930-30", "track": "kc_maker", "ts": "2026-12-02T14:32:17Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.32, "price": 0.968, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC020930-30", "track": "kc_maker", "ts": "2026-12-02T14:32:18Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.23, "price": 0.977, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC020930-30", "track": "kc_maker_safe", "ts": "2026-12-02T14:32:18Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.24, "price": 0.976, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC020930-30", "track": "kc_maker_safe", "ts": "2026-12-02T14:32:18Z", "type": "kmaker_fill"}
+{"filled": 16.0, "pnl": 0.368, "price": 0.977, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC020930-30", "track": "kc_maker_pct", "ts": "2026-12-02T14:32:18Z", "type": "kmaker_fill"}
+{"filled": 16.0, "pnl": 0.384, "price": 0.976, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC020930-30", "track": "kc_maker_pct", "ts": "2026-12-02T14:32:18Z", "type": "kmaker_fill"}
+{"filled": 16.0, "pnl": 0.512, "price": 0.968, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC020930-30", "track": "kc_maker_pct", "ts": "2026-12-02T14:32:18Z", "type": "kmaker_fill"}
