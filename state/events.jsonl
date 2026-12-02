@@ -57356,3 +57356,8 @@
 {"kind": "sports", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXNBAOT-26DEC02MEMDET-1", "track": "kalshi_patient", "ts": "2026-12-02T06:43:28Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXEIACRUDEW-26DEC02-T421", "track": "kalshi_patient", "ts": "2026-12-02T06:43:28Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.96, "shares": 10, "side": "yes", "ticker": "KXANTHVSPEND-02DEC26-T51P1", "track": "kalshi_patient", "ts": "2026-12-02T06:43:28Z", "type": "kpatient_order"}
+{"fee": 0.0019, "outcome": "No", "price": 0.96, "shares": 5, "title": "Will Elon Musk post 90-114 tweets from November 30 to December 2, 2026?", "token": "60010705282093701426276918611046678202581676937328866708762629373779704354605", "track": "endgame_sell98", "ts": "2026-12-02T06:47:44Z", "type": "paper_buy"}
+{"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "yes", "through": true, "ticker": "KXGOLD15M-26DEC020145-45", "track": "kc_maker_fxmetal", "ts": "2026-12-02T06:47:49Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.15, "price": 0.985, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC020145-45", "track": "kc_maker", "ts": "2026-12-02T06:47:49Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.15, "price": 0.985, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC020145-45", "track": "kc_maker_mid", "ts": "2026-12-02T06:47:49Z", "type": "kmaker_fill"}
+{"filled": 15.0, "pnl": 0.225, "price": 0.985, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC020145-45", "track": "kc_maker_pct", "ts": "2026-12-02T06:47:49Z", "type": "kmaker_fill"}
