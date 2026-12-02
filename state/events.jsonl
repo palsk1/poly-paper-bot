@@ -58785,3 +58785,4 @@
 {"filled": 10.0, "price": 0.93, "side": "no", "through": true, "ticker": "KXC4POS-26DEC03-T135.5", "track": "kalshi_patient", "ts": "2026-12-02T16:39:57Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.95, "side": "no", "through": false, "ticker": "KXXRPD-26DEC0217-T0.9599", "track": "kalshi_patient", "ts": "2026-12-02T16:40:05Z", "type": "kpatient_fill"}
 {"minutes_left": 0.91, "price": 0.995, "queue": 100.0, "shares": 10, "side": "no", "ticker": "KXSILVER15M-26DEC021145-45", "track": "kc_maker_fxmetal", "ts": "2026-12-02T16:44:07Z", "type": "kmaker_order"}
+{"fee": 0.0073, "outcome": "No", "price": 0.97, "shares": 5, "title": "Will Apple (AAPL) close above $355 on December 2?", "token": "522206892211934175589108450476842195102183162708100827435884441644520439809", "track": "endgame_sell98", "ts": "2026-12-02T16:47:16Z", "type": "paper_buy"}
