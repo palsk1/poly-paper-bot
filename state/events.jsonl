@@ -58464,3 +58464,7 @@
 {"filled": 16.0, "pnl": 0.512, "price": 0.968, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC020930-30", "track": "kc_maker_pct", "ts": "2026-12-02T14:32:18Z", "type": "kmaker_fill"}
 {"fee": 0.0073, "outcome": "No", "price": 0.97, "shares": 5, "title": "Will Tesla (TSLA) close above $430 on December 2?", "token": "493460358296060014092345688167126550409325256318349277233808385430421241857", "track": "endgame_sell98", "ts": "2026-12-02T14:37:12Z", "type": "paper_buy"}
 {"pnl": 0.8, "price": 0.92, "shares": 10.0, "side": "no", "ticker": "KXLOWTDEN-26DEC01-B26.5", "track": "kalshi_patient", "ts": "2026-12-02T14:37:23Z", "type": "kpatient_result"}
+{"filled": 10.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXEREDIVISIESPREAD-26DEC04TELGRO-TEL3", "track": "kalshi_patient", "ts": "2026-12-02T14:42:56Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.92, "side": "no", "through": true, "ticker": "KXNBAASTPROT-26DEC02TORSAS-SASDVASSELL24-6", "track": "kalshi_patient", "ts": "2026-12-02T14:42:57Z", "type": "kpatient_fill"}
+{"filled": 8.87, "price": 0.92, "side": "yes", "through": true, "ticker": "KXOPENVREQ-02DEC26-T20P1", "track": "kalshi_patient", "ts": "2026-12-02T14:43:00Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.91, "side": "yes", "through": true, "ticker": "KXTRUMPAPPROVE-26DEC02-A38.1", "track": "kalshi_patient", "ts": "2026-12-02T14:43:01Z", "type": "kpatient_fill"}
