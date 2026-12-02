@@ -6314,6 +6314,56 @@ def run_copy_tracks(tracks):
         print(f"both-sides cleanup failed: {e}")
 
 
+# ================================================================ server boxes
+
+BOX_RELEASES = {"quoter-data": ("Combo listener", "combo-check-24plan", "quoter"),
+                "speed-data": ("Speed check", "speedcheck", "speedcheck")}
+BOX_QUIET_H = 2.0
+
+
+def box_watch():
+    """Phone alarm when a box on Jan's AWS account stops uploading (Jan, 2 Dec 2026: the combo listener sat quiet
+    1.5 days before anyone noticed). Looks every ~30 min at the newest file of each release; after 2 h without one
+    it pushes once (which box, what to paste), and once more when uploads come back. State: state/box_watch.json."""
+    st = load("box_watch.json", {})
+    now = time.time()
+    if now - st.get("last_look", 0) < 1500:
+        return
+    st["last_look"] = now
+    hdr = {"User-Agent": UA, "Accept": "application/vnd.github+json"}
+    tok = os.environ.get("GITHUB_TOKEN", "").strip()
+    if tok:
+        hdr["Authorization"] = f"Bearer {tok}"
+    for tag, (name, box, svc) in BOX_RELEASES.items():
+        try:
+            req = urllib.request.Request(f"https://api.github.com/repos/palsk1/poly-paper-bot/releases/tags/{tag}", headers=hdr)
+            with urllib.request.urlopen(req, timeout=25) as r:
+                rel = json.loads(r.read().decode("utf-8"))
+            ups = [a["updated_at"] for a in rel.get("assets", []) if a.get("updated_at")]
+            if not ups:
+                continue
+            last = max(dt.datetime.fromisoformat(u.replace("Z", "+00:00")).timestamp() for u in ups)
+        except Exception as e:
+            print(f"box_watch {tag}: {e}")
+            continue
+        b = st.setdefault(tag, {})
+        b["last_upload"] = last
+        quiet_h = (now - last) / 3600
+        if quiet_h >= BOX_QUIET_H and not b.get("alarm"):
+            b["alarm"] = now
+            b["quiet_since"] = last
+            push(f"{name} box has gone quiet",
+                 f"No upload for {quiet_h:.0f} hours. In Lightsail open {box}, tap the >_ button and paste:\n"
+                 f"sudo systemctl status {svc} --no-pager | head -15\n"
+                 f"Then send Claude a screenshot. (Paper only, no money at risk.)", tags="warning")
+        elif quiet_h < BOX_QUIET_H and b.get("alarm"):
+            gap = (last - b.get("quiet_since", last)) / 3600
+            b.pop("alarm", None)
+            b.pop("quiet_since", None)
+            push(f"{name} box is back", f"Uploading again after about {gap:.0f} hours quiet.", tags="white_check_mark")
+    save("box_watch.json", st)
+
+
 def watch():
     tracks = load_tracks()
     try:
@@ -6332,6 +6382,10 @@ def watch():
             step(tracks)
         except Exception as e:
             print(f"{step.__name__} failed: {e}")
+    try:
+        box_watch()
+    except Exception as e:
+        print(f"box_watch failed: {e}")
     if panic_scan_due():
         markets = scan_markets()
         if markets:
