@@ -13,6 +13,9 @@ likely than usual", beyond the cushion check the bot already has.
     python3 kwarn.py spot [days] [SYM ..]     # Binance spot by the second (price, volume, buyer-started volume, trades)
     python3 kwarn.py perp [days] [SYM ..]     # Binance futures (perp) trades squeezed to one row a second
     python3 kwarn.py extra [days]             # Deribit DVOL by the minute, Binance futures open interest (5 min)
+    python3 kwarn.py tape [days] [SERIES ..]  # Kalshi's real trades of the last 5.75 minutes of each window, squeezed
+    python3 kwarn.py grid                     # the table: every 15-second look with ~70 readings (bt_cache/kwarn_grid.npz)
+    python3 kwarn.py report                   # all tests -> backtest/kwarn.md (needs lightgbm, bt_cache/kc, kidx, nf/kwarn)
 Data: bt_cache/nf/kwarn/ in the price store (`python3 store.py pull bt_cache/nf/kwarn`), one .npz a coin a month.
 """
 import csv
@@ -1045,6 +1048,116 @@ def fill_delays(B, sel, need=1.0):
     return out
 
 
+def real_losses(c, ctx):
+    """The real bot's own lost bids (release live-data, files in bt_cache/live/) against the table's readings."""
+    import glob
+    import gzip
+    rows = []
+    for f in sorted(glob.glob(os.path.join(ROOT, "bt_cache", "live", "kalshi-*.jsonl.gz"))):
+        rows += [json.loads(x) for x in gzip.open(f, "rt") if x.strip()]
+    S = [r for r in rows if r.get("k") == "settled" and r.get("live") and (r.get("filled") or 0) > 0]
+    if not S:
+        return []
+    lost = [r for r in S if r["pnl"] < 0]
+    L = ["## 7. The real bot's own lost bids", "",
+         f"Real money so far: {len(S):,} filled bids, {len(lost)} lost, {money(sum(r['pnl'] for r in S))} "
+         f"({money(sum(r['pnl'] for r in S) / sum(r['fill_cost'] for r in S) * 100)} per $100). "
+         "For each lost bid: where the three best 'danger' readings stood among all the looks with a cushion of 2.3+ (100 = the most dangerous).", "",
+         "| Lost bid | Minutes left | Price | Biggest jump, last 10 min | Jumpier than the last hour (5 min) | Bitcoin's biggest jump, 5 min |", "|---|---|---|---|---|---|"]
+    ref = np.isfinite(c["z"]) & (c["z"] >= 2.3)
+    for r in lost:
+        cl = int(dt.datetime.strptime(r["close"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=UTC).timestamp())
+        pl = int(dt.datetime.strptime(r["placed"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=UTC).timestamp())
+        k = np.flatnonzero((c["close"] == cl) & (c["coin"] == SERIES.index(r["series"])))
+        if not len(k):
+            L.append(f"| {r['series'][2:-3]} {r['placed'][5:16].replace('T', ' ')} UTC | {r['minutes_left']} | {r['price'] * 100:.1f}c | not in the history yet | | |")
+            continue
+        j = k[np.argmin(np.abs(c["left"][k] - (cl - pl)))]
+        pct = lambda f: f"{100 * np.mean(c[f][ref] <= c[f][j]):.0f}" if np.isfinite(c[f][j]) else "-"
+        L.append(f"| {r['series'][2:-3]} {r['placed'][5:16].replace('T', ' ')} UTC | {r['minutes_left']} | {r['price'] * 100:.1f}c | {pct('jump_600')} | {pct('vr_300')} | {pct('btc_jump_300')} |")
+    L.append("")
+    return L
+
+
+def report():
+    import exam
+    c = load_grid()
+    body, ctx = run()
+    B, y, pnl, t, rule = ctx["B"], ctx["y"], ctx["pnl"], ctx["t"], ctx["rule"]
+    L = ["# Can a warning from several exchanges save the Kalshi bid from its rare losses?", "",
+         f"Generated {dt.datetime.now(UTC):%Y-%m-%dT%H:%MZ}. Paper only. Code: `kwarn.py`. Jan (2 Dec): \"research a prediction algorithm to see "
+         "if we could build one that actually helps. Test however much you want.\"", "",
+         "**Short answer: no.** We could build the warning, and it does see danger: when a coin has just jumped, a late flip is about twice as likely "
+         "as the cushion alone says. But Kalshi's traders see the same thing, so the price of the safe side is already lower at those moments and a win "
+         "pays more. Skipping the 'dangerous' bids throws away as much in wins as it saves in losses. In the sealed November test the best model "
+         "skipped 1 bid in 10 and caught none of the 5 losses. Pulling a waiting bid does not work either, because the bid is filled within about a "
+         "second, long before the price turns. Selling a filled bet when it drops is never better than holding. Two independent checkers (one tried "
+         "about 16,000 skip rules, one hunted for bugs) came to the same answer. **What it changes: nothing in the real bot.**", "",
+         "## What was tested", "",
+         "- **History:** 16 Jul to 24 Nov 2026, all 7 coins, 87,000 windows. By the second: Kalshi's own settle number, Binance spot (price, volume, "
+         "who started each trade), Binance futures (the same, from every trade), plus the options fear index (Deribit DVOL, by the minute) and futures open interest (5 minutes).",
+         "- **The table:** every 15 seconds from 5.5 minutes to 45 seconds left, 1.74 million looks, about 70 readings each, all as they stood one second before the look.",
+         "- **Readings, in groups:** the cushion measured five ways; how jumpy the last 10 s to 15 min were against the last hour; the biggest single-second jumps; "
+         "the coin's own move and Bitcoin's move in the last 5-180 s; buyers against sellers on spot and futures; trading bursts; futures moving before spot; "
+         "the other coins in the same round; the New York clock, weekday and minute of the hour; the fear index against real moves; open interest.",
+         "- **Not tested:** Coinbase, Kraken and Bitstamp order books by the second (no free history exists; they are what Kalshi's number is made of, and we have that number itself), "
+         "Bybit and OKX (their trade files download fine, but Binance futures already lead every other exchange and showed nothing), and the new currency and metal windows (no outside second-by-second prices).", ""]
+    L += body
+    # ---- fill timing from the squeezed trade lists
+    have = [f for f in os.listdir(DIR) if f.startswith("tape_")]
+    if have:
+        L += ["## 6. Pulling a waiting bid: there is nothing to pull, the bid is filled within about a second", ""]
+        wide = np.array([b["zu"] >= 1.5 and b["zb"] >= 1.5 for b in B])
+        rows = []
+        for lab, sel in (("The bot's rule (cushion 2.3)", rule), ("Cushion 1.5", wide), ("Every bid of the plain rule", np.ones(len(B), bool))):
+            for need in (1.0, 50.0):
+                fd = fill_delays(B, sel, need)
+                for name, grp in (("won", [d for b, d in fd if b["won"]]), ("lost", [d for b, d in fd if not b["won"]])):
+                    hit = np.array([d for d in grp if d is not None])
+                    if len(grp):
+                        rows.append(f"| {lab} | {int(need)} | {name} | {len(grp):,} | {100 * len(hit) / len(grp):.0f} in 100 | "
+                                    + (f"{np.median(hit):.0f} s | {np.quantile(hit, 0.9):.0f} s |" if len(hit) else "- | - |"))
+        fd = fill_delays(B, np.ones(len(B), bool), 1.0)
+        ts_ = [b["t"] for b, _ in fd]
+        L += [f"Kalshi's real trade lists by the second, {dt.datetime.fromtimestamp(min(ts_), UTC):%d %b} to {dt.datetime.fromtimestamp(max(ts_), UTC):%d %b}. "
+              "For each paper bid: seconds until someone sold that many contracts at our price or lower.", "",
+              "| Bids | Contracts sold to us | Ended | Bids | Got hit | Half were hit within | 9 in 10 within |", "|---|---|---|---|---|---|---|"] + rows + [""]
+        L += ["An independent check on 17-24 Nov (2,109 bids, 44 lost) found the same: half the bids were hit within 1 second, winners and losers alike, "
+              "and for the losers the first 10c drop in price came a typical 39 seconds after the bid. The fill came before the drop in 44 of 44.", ""]
+    L += real_losses(c, ctx)
+    L += ["## 8. Two independent checkers", "",
+          "- **'Try to beat it'** (July to October only): about 16,600 versions. Single readings with a cut-off (2,880), hand-made flags and pairs of flags "
+          "(data-release times, top of the hour, weekday, coin, falling bid, round danger, Bitcoin jump, jump and volume bursts, strike crossings; 12,988), "
+          "and models. One skip rule survived both halves ('skip weekday windows closing 09:30-10:00 New York', +$7), and it is noise: three of its four early losses are one morning. "
+          "The only thing that made more dollars was bidding more often with the same cushion (checking again every minute), which the real bot already does by looking every 15 seconds.",
+          "- **Bug hunt:** rebuilt 368 random rows from the raw files, all matched. Clocks line up to the second, Kalshi's number reproduces every result on the 6 coins checked, no reading peeks ahead. "
+          "One real bug: the open-interest readings were scrambled (fixed, re-run, still nothing). The test can see real signal: the jump reading doubles the flip odds in both builds.", "",
+          "## 9. What the pros use, and why it does not help us here", "",
+          "- Kalshi settles on a CF Benchmarks index built from the order books of Coinbase, Kraken, Bitstamp, Gemini, LMAX and a few more. No Binance, no futures.",
+          "- Binance futures lead the other exchanges by about 0.3 to 2 seconds. Nothing leads by more today. Our bid is filled in about a second, so a 1-second head start can't save it.",
+          "- 'Who is buying' signals (order flow, book imbalance) work for a tenth of a second and are gone by 30 seconds. Our tables agree: every fifth looks the same.",
+          "- What does predict minutes ahead is jumpiness: jumps come in bunches, and some clock times are wild (US data at 08:30 New York, the Fed at 14:00). True in our data too, but it is exactly what Kalshi's price already carries.",
+          "- Funding rates, open interest and liquidation counts warn hours ahead at best, not minutes.",
+          "- Sources: CF Benchmarks methodology (docs.cfbenchmarks.com), Alexander et al. 2026 on price discovery, arXiv 2607.09426 and 2109.12142 on clock effects, arXiv 2607.27070 on cascades.", "",
+          "## 10. What it would change", "",
+          "- **Real bot: nothing.** No skip, no pull, no bail-out.",
+          "- **Ceiling of the idea:** $0 a day. A perfect warning would be worth about 40 cents of every dollar the bot makes (losses eat that much), but no reading gets any of it after the price is counted.",
+          "- **One old finding showed up again:** a softer cushion bar (1.5 instead of 2.3) made about twice the dollars on this history with a similar worst day. "
+          "That is `kc_maker_mid`'s test (26 Nov), already running on paper. Not a new result and not part of this yes/no.",
+          "- **The speed box is not needed for this.** Its last upload was 2 Dec 05:44 UTC, so it may have stopped on its own.", ""]
+    # ---- the exam, for the list of everything tried
+    P = ctx["P"][TIERS[-1][0]]
+    te = np.isfinite(P) & rule
+    k = te & (P < np.quantile(P[te], 0.9))
+    bets = [{"cost": 10.0, "pay": 10.0 + float(pnl[i]), "t": float(t[i]), "ev": B[i]["tk"]} for i in np.flatnonzero(k)]
+    card = exam.score(bets, "kc_maker_safe_usd minus the warning model's riskiest 1 in 10 (kwarn)", tries=16700, src="kwarn.py report", status="dropped: the skip costs money (see note), the plain rule stays",
+                      note=f"2 Dec, late-swing warning from several exchanges. Sep-24 Nov: {money(pnl[k].sum())} with the skip against "
+                           f"{money(pnl[te].sum())} without ({int(y[k].sum())} vs {int(y[te].sum())} lost). The skip costs money: dropped, the plain rule stays.")
+    L += ["## Exam line", "", f"- The bot's rule with the model's riskiest 1 in 10 skipped: {json.dumps(card, default=str)[:500]}", ""]
+    open(os.path.join(ROOT, "backtest", "kwarn.md"), "w").write("\n".join(L))
+    print("wrote backtest/kwarn.md")
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "src"
     args = sys.argv[2:]
@@ -1064,6 +1177,8 @@ if __name__ == "__main__":
         import subprocess
         subprocess.run([sys.executable, os.path.join(ROOT, "store.py"), "pull", "bt_cache/kc"])
         tape(n, names)
+    elif cmd == "report":
+        report()
     elif cmd == "grid":
         save_grid(grid())
     else:
