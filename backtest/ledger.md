@@ -2,9 +2,9 @@
 
 Kept by `exam.py`. One line per idea. A new line is added every time an idea sits the exam (`exam.score`). Rebuild this page with `python3 exam.py ledger`.
 
-**346 ideas examined, in about 164,072 versions.** 271 dropped, 75 still being tested or waiting. **Looks real: 15.**
+**347 ideas examined, in about 180,772 versions.** 272 dropped, 75 still being tested or waiting. **Looks real: 16.**
 
-Why count: if you test 346 ideas that are all worthless, the luckiest one still looks good. With 346 tries, a result has to beat about 3.4 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
+Why count: if you test 347 ideas that are all worthless, the luckiest one still looks good. With 347 tries, a result has to beat about 3.4 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
 
 | Date | Idea | Versions tried | Separate bets | Per $100 | Verdict | Now | Where |
 |---|---|---|---|---|---|---|---|
@@ -351,6 +351,7 @@ Why count: if you test 346 ideas that are all worthless, the luckiest one still 
 | 2026-11-30 | kc_maker_safe (Binance), 126-day re-test, live-like mix | 3 | 13556 | +$0.36 | Looks real | open | kdocs.py plain |
 | 2026-11-30 | kc_maker_safe_usd (Binance + gap), 126-day re-test, live-like mix | 3 | 9649 | +$0.52 | Looks real | open | kdocs.py plain |
 | 2026-11-30 | plain kc_maker (no check), 126-day re-test, live-like mix | 3 | 25284 | +$0.12 | Ahead, but could be luck | dropped | kdocs.py plain |
+| 2026-12-02 | kc_maker_safe_usd minus the warning model's riskiest 1 in 10 (kwarn) | 16,700 | 4651 | +$0.64 | Looks real | dropped: the skip costs money (see note), the plain rule stays | kwarn.py report |
 | 2026-12-02 | Speed check Bitcoin 5-min, real-bot rule ($2-5 bets, 2 bought per window), same price +1c at 300 ms, new fees, skip first 12 s, 21 Nov-1 Dec | 24 | 3016 | +$5.65 | Looks real | open: paper only, real bot lost (see 2 Dec) | quoter/speedcheck.py score + scratchpad sc3score, backtest/speedcheck.md (2 Dec) |
 | 2026-12-02 | Speed check Ethereum 5-min, real-bot rule ($2-5 bets, 2 bought per window), same price +1c at 300 ms, new fees, skip first 12 s, 21 Nov-1 Dec | 24 | 1744 | +$1.89 | Ahead, but could be luck | open: paper only, real bot lost (see 2 Dec) | quoter/speedcheck.py score + scratchpad sc3score, backtest/speedcheck.md (2 Dec) |
 | 2026-12-02 | Speed check Solana 5-min, real-bot rule ($2-5 bets, 2 bought per window), same price +1c at 300 ms, new fees, skip first 12 s, 21 Nov-1 Dec | 24 | 1767 | -$1.91 | Behind, but could be bad luck | open: paper only, real bot lost (see 2 Dec) | quoter/speedcheck.py score + scratchpad sc3score, backtest/speedcheck.md (2 Dec) |

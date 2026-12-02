@@ -1090,13 +1090,13 @@ def report():
          "**Short answer: no.** We could build the warning, and it does see danger: when a coin has just jumped, a late flip is about twice as likely "
          "as the cushion alone says. But Kalshi's traders see the same thing, so the price of the safe side is already lower at those moments and a win "
          "pays more. Skipping the 'dangerous' bids throws away as much in wins as it saves in losses. In the sealed November test the best model "
-         "skipped 1 bid in 10 and caught none of the 5 losses. Pulling a waiting bid does not work either, because the bid is filled within about a "
-         "second, long before the price turns. Selling a filled bet when it drops is never better than holding. Two independent checkers (one tried "
+         "skipped 1 bid in 10 and caught none of the 5 losses. Pulling a waiting bid does not work either, because the bid is filled within a few "
+         "seconds, long before the price turns. Selling a filled bet when it drops is never better than holding. Two independent checkers (one tried "
          "about 16,000 skip rules, one hunted for bugs) came to the same answer. **What it changes: nothing in the real bot.**", "",
          "## What was tested", "",
-         "- **History:** 16 Jul to 24 Nov 2026, all 7 coins, 87,000 windows. By the second: Kalshi's own settle number, Binance spot (price, volume, "
+         "- **History:** 13 Jul to 2 Dec 2026, all 7 coins, 94,000 windows. By the second: Kalshi's own settle number, Binance spot (price, volume, "
          "who started each trade), Binance futures (the same, from every trade), plus the options fear index (Deribit DVOL, by the minute) and futures open interest (5 minutes).",
-         "- **The table:** every 15 seconds from 5.5 minutes to 45 seconds left, 1.74 million looks, about 70 readings each, all as they stood one second before the look.",
+         "- **The table:** every 15 seconds from 5.5 minutes to 45 seconds left, 1.88 million looks, about 70 readings each, all as they stood one second before the look.",
          "- **Readings, in groups:** the cushion measured five ways; how jumpy the last 10 s to 15 min were against the last hour; the biggest single-second jumps; "
          "the coin's own move and Bitcoin's move in the last 5-180 s; buyers against sellers on spot and futures; trading bursts; futures moving before spot; "
          "the other coins in the same round; the New York clock, weekday and minute of the hour; the fear index against real moves; open interest.",
@@ -1106,7 +1106,7 @@ def report():
     # ---- fill timing from the squeezed trade lists
     have = [f for f in os.listdir(DIR) if f.startswith("tape_")]
     if have:
-        L += ["## 6. Pulling a waiting bid: there is nothing to pull, the bid is filled within about a second", ""]
+        L += ["## 6. Pulling a waiting bid: there is nothing to pull, the bid is filled within a few seconds", ""]
         wide = np.array([b["zu"] >= 1.5 and b["zb"] >= 1.5 for b in B])
         rows = []
         for lab, sel in (("The bot's rule (cushion 2.3)", rule), ("Cushion 1.5", wide), ("Every bid of the plain rule", np.ones(len(B), bool))):
@@ -1120,7 +1120,7 @@ def report():
         fd = fill_delays(B, np.ones(len(B), bool), 1.0)
         ts_ = [b["t"] for b, _ in fd]
         L += [f"Kalshi's real trade lists by the second, {dt.datetime.fromtimestamp(min(ts_), UTC):%d %b} to {dt.datetime.fromtimestamp(max(ts_), UTC):%d %b}. "
-              "For each paper bid: seconds until someone sold that many contracts at our price or lower.", "",
+              "For each paper bid: seconds until someone sold that many contracts at our price or lower (whole seconds, so read 3 s as '1 to 3').", "",
               "| Bids | Contracts sold to us | Ended | Bids | Got hit | Half were hit within | 9 in 10 within |", "|---|---|---|---|---|---|---|"] + rows + [""]
         L += ["An independent check on 17-24 Nov (2,109 bids, 44 lost) found the same: half the bids were hit within 1 second, winners and losers alike, "
               "and for the losers the first 10c drop in price came a typical 39 seconds after the bid. The fill came before the drop in 44 of 44.", ""]
@@ -1134,7 +1134,7 @@ def report():
           "One real bug: the open-interest readings were scrambled (fixed, re-run, still nothing). The test can see real signal: the jump reading doubles the flip odds in both builds.", "",
           "## 9. What the pros use, and why it does not help us here", "",
           "- Kalshi settles on a CF Benchmarks index built from the order books of Coinbase, Kraken, Bitstamp, Gemini, LMAX and a few more. No Binance, no futures.",
-          "- Binance futures lead the other exchanges by about 0.3 to 2 seconds. Nothing leads by more today. Our bid is filled in about a second, so a 1-second head start can't save it.",
+          "- Binance futures lead the other exchanges by about 0.3 to 2 seconds. Nothing leads by more today. Our bid is filled within a few seconds and we look every 15, so a 1-second head start can't save it.",
           "- 'Who is buying' signals (order flow, book imbalance) work for a tenth of a second and are gone by 30 seconds. Our tables agree: every fifth looks the same.",
           "- What does predict minutes ahead is jumpiness: jumps come in bunches, and some clock times are wild (US data at 08:30 New York, the Fed at 14:00). True in our data too, but it is exactly what Kalshi's price already carries.",
           "- Funding rates, open interest and liquidation counts warn hours ahead at best, not minutes.",

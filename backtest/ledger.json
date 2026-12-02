@@ -4445,12 +4445,12 @@
    "date": "2026-12-02",
    "what": "kc_maker_safe_usd minus the warning model's riskiest 1 in 10 (kwarn)",
    "tries": 16700,
-   "bets": 4431,
-   "groups": 4431,
-   "per100": 0.65,
-   "floor100": 0.18,
+   "bets": 4651,
+   "groups": 4651,
+   "per100": 0.64,
+   "floor100": 0.19,
    "verdict": "Looks real",
-   "status": "open",
+   "status": "dropped: the skip costs money (see note), the plain rule stays",
    "src": "kwarn.py report"
   }
  ]
