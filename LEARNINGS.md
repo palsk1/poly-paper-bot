@@ -7,17 +7,73 @@ move its line, and change the candidate table if it changed. The "Live numbers" 
 Deeper detail: every idea tried is in `backtest/ledger.md` (kept by `exam.py`), the test rules in
 `backtest/PROTOCOL.md`, every live track in `state/summary.md`.
 
-**What's running right now, and where:** see the top of `CLAUDE.md` ("Running right now"). In short: the paper bot
-runs on GitHub; the combo "house" listener runs nonstop on **Jan's own AWS server in Stockholm** (paper, listen only,
-since 11 Nov); a **$25 real-money bot** on that server is agreed (Jan, 12 Nov) but not built, and its strategy isn't
-picked yet. 12 tracks were stopped on 12 Nov.
+**What's running right now, and where:** see the top of `CLAUDE.md` ("Running right now"). In short (30 Nov): the paper
+bot runs on GitHub; three real-money bots sit on Jan's AWS server (Kalshi bid running, soccer draws and the speed bot
+stopped by their loss caps); the combo "house" listener runs on paper on its own AWS box; a speed-check box runs too.
 
 ## The goal
 
-- Paper money only, until **1 Jan 2027**.
-- On 1 Jan, Jan either puts **$300-500 into ONE strategy**, or we say **"keep your money"**.
+- Until **1 Jan 2027** this is a test: paper money, plus tiny real-money bots to see if real fills match paper.
+- On 1 Jan, Jan either puts **$300-500 into one or two strategies** (checklist below), or we say **"keep your money"**.
 - A strategy only gets the money if we're about 90% sure it really makes money (Jan's line).
 - "Keep your money" is a fine answer. Losing $300 on a lucky-looking fake is not.
+
+## Fresh-eyes review of the whole project (30 Nov)
+
+A full read of the repo, the real bots' logs and the shared folder, one month before the decision. Ranked by how much it matters.
+
+1. **Only one thing has made real money: the Kalshi 15-minute bid.** Real bot, 22-30 Nov, $4 bids: 1,290 filled bids,
+   4 lost, **+$23.10** (+$0.45 per $100). Its paper twin says +$0.48 and the 4-month history +$0.52, so real, paper and
+   history agree. The bot's own books match the Kalshi balance to the cent ($39.97 on 27 Nov + $13.13 booked = $53.10).
+   The other two real tests lost: soccer draws -$18.70 (63 bets, stopped by its cap, the paper twin lost the same on
+   those games) and the speed bot -$15.04 (19 bets, 146 orders killed: paper said "Looks real", real said no).
+   All three together: about **-$10.60**.
+2. **Why paper dollars look bigger than history tests.** For the Kalshi bid the per-$100 numbers agree (above). The
+   dollars differ because of how many bets each one makes: the history test bids about 73 times a day, the real bot
+   (a look every 15 seconds) about 208. And a handful of lost bids decides everything: the paper twin lost 1 bid in
+   1,379, the real bot 4 in 1,290. One lost bid eats about 130 wins. Read per-$100 and lost bids, not paper dollars.
+3. **The combo house is getting weaker, not stronger.** 13,681 finished paper parlays: +$0.97 per $100 at risk, now
+   under its own +$1.00 bar, and the luck range reaches below $0 (-$0.16). It was +$1.70 on 28 Nov. 26-29 Nov were
+   four losing days in a row. The "sold before kick-off" side is -$1.73 per $100 on 3,853. The $100-pot version has
+   lost $75 of its $100. Its 17 Nov pass was on a night-only first 1,000. And paper can't see the pros' "last look".
+   Not ready for the skins money (plan of 28 Nov); wait for the stale-quote check and more days.
+4. **The 1 Jan checklist has a hole.** Check 1 says "passed its locked test", but the rule Jan would really fund
+   (`kc_maker_safe_usd`, the real bot) has no locked test: only its cousin `kc_maker_safe` has one (2,480 of 2,500
+   bets, +$0.47 per $100, bar +$0.22, due about 1 Dec). And nothing is written down for the real bot itself.
+   Proposed, needs Jan's OK before the result: by 1 Jan the real bot has 4,000+ filled bids, is ahead, has lost no
+   more than 1 bid in 160, and has run at least a week at a bid of $10 or more with real profit per $100 at least
+   half its paper twin's.
+5. **Check 3 ("bigger bets fit") can only be answered with real bids.** The bot has $53, enough for about $7 bids
+   (money needed is about 7 times the bid). To know by 1 Jan whether $20-30 bids fill like $4 bids, the bid has to
+   step up in December ($4, $7, $10, $20, a week each), which needs about $150 in the account. When the bid goes up
+   the loss caps in `~/.live.env` must go up with it (unless Jan changed them: -$10 a day, -$20 in total; one lost $20 bid would stop
+   the day). The total stop counts from the start, so after +$23 of profit it now sits $43 below today.
+   **1 Dec, Jan: "set it to 10%", "go with two":** the real bot now bids a tenth of its account by itself (top bid $20,
+   never more than a seventh) and pauses for the day after 2 lost bids. So the bid steps up as the money grows, with
+   no new money needed: $53 gives a $5.31 bid. A lost bid costs a tenth of the account. Bug fixed the same night (Jan spotted a $7 bid): waiting bids were counted twice, so bids crept up to $7.01 on $53; the account is now measured only while no bid is open. The total stop is unchanged.
+6. **Everything that works is one bet on one site.** 7 of the dashboard's top 10 are the same Kalshi bid in different
+   coats. If Kalshi adds its maker fee to these windows (1c an order would eat a third of a $4 bid's profit), shuts
+   Swedish accounts (the ESMA note of 3 Jul 2026, still open, check 5), or more bots queue in front, the plan is gone.
+   So: keep little money on the site, take profit out now and then, and **try one small withdrawal now** to see that
+   cash really comes back to a Swedish bank.
+7. **Server costs can end the free ride mid-January.** Three or four AWS boxes run ($12 real bots, $12 speed check,
+   $24 combo listener, maybe the old $12 "combo-check"): about $48-60 a month from a $100 credit, about $84 left
+   (rough guess, not read from the bill). If the account is on AWS's free plan, it may close when the credit is gone,
+   with the real bots on it. Jan: look at AWS Billing > Credits. The speed box can go after its 2 Dec score; delete
+   the old combo box if it still exists.
+8. **"14 look real" is really two or three ideas.** Of the 14 ledger lines rated "Looks real", 7 are the Kalshi bid,
+   5 are the speed idea (which failed with real money), 1 is Kalshi mention words (faded to about $0 since July) and
+   2 are history only (women's tennis, CS2 small leagues). After 343 ideas, new digs almost never survive. December
+   is better spent on real tests of what we have (bid step-up, `kc_maker_fxmetal` paper then tiny real, combo
+   stale-quote check) than on more new digs.
+9. **Paper tracks to watch.** `kc_maker_pct` (a tenth of the pot per bid, no check) lost $82 of $250 in 3 days.
+   `tennis_set` is -$105 on 99 bets (history said a small plus). `kalshi_patient` is behind (-$0.27 per $100 on 1,016)
+   and will most likely fail its 1 Jan test. All "could be bad luck" so far, none is a candidate today.
+10. **Housekeeping.** Six research PRs are still open and not merged (#232, #233, #236, #240, #243, #249), so their
+    lessons are not on this page. The real Kalshi bot had no guard against an old Binance price (if Binance's feed
+    stalls, the bot would trust the last number). **Fixed 1 Dec (Jan: "go"):** when Binance's newest 1-minute price
+    is more than 150 seconds old, every kc_maker check answers "no price" and no bid is made, paper and real
+    (`bot.KMAKER_SPOT_MAX_AGE_S`). It can only skip bids, never add one.
 
 ## Where we stand (12 Nov, hand-written)
 
@@ -88,38 +144,38 @@ Jan, 23 Nov: "I wish I heard these numbers sooner". Every lead, candidate and re
 | `trump_week_k` (Kalshi, paper) | about $2 (about $63 a month) | about $100-300 | about $25 a bet (a third of signals find no seller) | about -$25 a week | `backtest/speeches_kalshi.md` |
 | Album ladders, Yes at 10-90c on Saturday night (Kalshi, lead only, no track) | about $2 (about $13 a week, Saturdays only) | about $125 | about $25-50 a bet (median $35 sold at our price in 2 hours) | about -$50 | 49 history bets, `backtest/music.md` |
 | Combo house (Polymarket, running on paper since 25 Nov, no real money yet) | about $20 at $1 a parlay, about $100 at $5 | about $300 at $1 (takes 3 sales in 4), $1,000 for every sale; $5,000 at $5 | unknown, should scale to about $5-10 a parlay (we can fill part of a ticket) | about -$40 at $1, -$200 at $5; worst drop -$100 at $1 | +$1.61 per $100 on 8,527 paper parlays, 1,377 sales a day (`backtest/combo_money.md`) |
-| Real Kalshi rule on the new **currency and metals 15-minute windows** (paper track `kc_maker_fxmetal` since 28 Nov; `backtest/k15x.md`) | about $20 at $50 bids, $30 at $100 bids ($5 at $10) | about $300-500 at $50 bids | about $50-100 a bid (3 of 4 bids fill whole at $100) | about -$64 at $50 bids | 5,402 history bets in 57 days, +$0.60 per $100, "Looks real" (27 Nov) |
+| Real Kalshi rule on the new **currency and metals 15-minute windows** (paper track `kc_maker_fxmetal` since 28 Nov, looking every 15 s like the real bot since 2 Dec (`kfxfast.py`); `backtest/k15x.md`) | about $20 at $50 bids, $30 at $100 bids ($5 at $10) | about $300-500 at $50 bids | about $50-100 a bid (3 of 4 bids fill whole at $100) | about -$64 at $50 bids | 5,402 history bets in 57 days, +$0.60 per $100, "Looks real" (27 Nov) |
 
 More bots or accounts don't raise a ceiling: they stand in the same line for the same sellers (and Kalshi allows one account per person). Only new kinds of markets do (research thread "Grow the Kalshi crypto bot to hourly and daily rounds", 23 Nov).
 
 <!-- AUTO:START (learnings.py writes this part every morning, don't edit by hand) -->
 
-## Live numbers (updated 2026-11-29)
+## Live numbers (updated 2026-12-02)
 
-**33 days left** until the money decision on 1 Jan 2027.
-Ideas tried so far: **340**. Dropped: 270. Still in play: 70. Looking real: **12**.
+**30 days left** until the money decision on 1 Jan 2027.
+Ideas tried so far: **343**. Dropped: 271. Still in play: 72. Looking real: **14**.
 
 | Candidate | Finished bets | Won / lost | P&L per $100 | What it means | Check |
 |---|---|---|---|---|---|
-| Kalshi 15-min crypto bids, spot check (`kc_maker_safe`) | 2329 | 2317 / 12 | +$0.53 | Ahead, but could be luck | 1 Dec (2 days): after 2,500 bets: pass if above +$0.22 per $100 |
-| NO on 'will X say Y' (`mention_no`) | 15 | 9 / 6 | +$4.68 | Ahead, but could be luck | 21 Dec (22 days): holdout, scored once |
-| Boring side after a 10c scare (`panic_fade_10c`) | 33 | 24 / 9 | +$0.92 | Ahead, but could be luck | 21 Dec (22 days): holdout, scored once |
-| NO at 90-97c, 30+ days out (`boring_no`) | 7 | 7 / 0 | +$5.74 | Too early to tell (7 finished) | 21 Dec (22 days): holdout, scored once |
-| NO on crypto price, 70-90c, 3-7 days out (`crypto_no`) | 27 | 19 / 8 | -$14.79 | Behind, but could be bad luck | 21 Dec (22 days): holdout, scored once |
+| Kalshi 15-min crypto bids, spot check (`kc_maker_safe`) | 2630 | 2615 / 15 | +$0.48 | Ahead, but could be luck | 1 Dec (due now): after 2,500 bets: pass if above +$0.22 per $100 |
+| NO on 'will X say Y' (`mention_no`) | 15 | 9 / 6 | +$4.68 | Ahead, but could be luck | 21 Dec (19 days): holdout, scored once |
+| Boring side after a 10c scare (`panic_fade_10c`) | 37 | 27 / 10 | +$0.73 | Ahead, but could be luck | 21 Dec (19 days): holdout, scored once |
+| NO at 90-97c, 30+ days out (`boring_no`) | 8 | 8 / 0 | +$6.09 | Too early to tell (8 finished) | 21 Dec (19 days): holdout, scored once |
+| NO on crypto price, 70-90c, 3-7 days out (`crypto_no`) | 34 | 26 / 8 | -$6.58 | Behind, but could be bad luck | 21 Dec (19 days): holdout, scored once |
 | Economy favorites the forecast backs (`econ_fav`) | 0 | 0 / 0 | - | Too early to tell (0 finished) | no date: not registered yet |
-| Kalshi patient buyer, nearly-sure side (untested) (`kalshi_patient`) | 946 | 895 / 51 | +$0.47 | Ahead, but could be luck | 1 Jan (33 days): 1,000+ bets, ahead, low end of the luck range above $0 |
-| NO on post counts the counter says are overpriced (untested) (`postcount_no`) | 63 | 45 / 18 | +$0.06 | Ahead, but could be luck | 1 Jan (33 days): 150+ bets, ahead, low end of the luck range above -$5 per $100 (proposed, not locked) |
-| NO on mention words priced far above the word's own record (untested) (`word_no`) | 4 | 2 / 2 | +$136.54 | Too early to tell (4 finished) | 1 Jan (33 days): 150+ bets, ahead, low end of the luck range above -$5 per $100 (proposed, not locked) |
-| NO on stock long shots in the afternoon (untested) (`stock_no`) | 68 | 58 / 10 | -$4.69 | Behind, but could be bad luck | 1 Jan (33 days): 150+ bets, ahead, low end of the luck range above -$5 per $100 (proposed, not locked) |
-| Tennis, winner of set 1, women's main tour on Kalshi (untested) (`tennis_set_w`) | 0 | 0 / 0 | - | Too early to tell (0 finished) | 1 Jan (33 days): first look only; verdict at 300 bets: ahead, low end of the luck range above -$5 per $100 (proposed, not locked) |
-| Tennis, winner of set 1, all four tours on Kalshi (untested) (`tennis_set`) | 80 | 57 / 23 | +$0.74 | Ahead, but could be luck | 1 Jan (33 days): first look only; verdict at 1,000 bets: ahead, low end of the luck range above -$2 per $100 (proposed, not locked) |
-| YES on words Trump says most weeks, Kalshi (untested) (`trump_week_k`) | 0 | 0 / 0 | - | Too early to tell (0 finished) | 1 Jan (33 days): first look only; verdict at 100 bets with trump_week: ahead, low end of the luck range above -$5 per $100 (proposed, not locked) |
-| YES on words Trump says most weeks, Polymarket (untested) (`trump_week`) | 0 | 0 / 0 | - | Too early to tell (0 finished) | 1 Jan (33 days): first look only; counted together with trump_week_k (proposed, not locked) |
-| Same question on Kalshi and Polymarket (`arb`) | 0 | - | +$3.96 locked in | 36 sets cost $173.15 and pay $180.00 if both sites agree. Nothing to judge before then. | 1 Jan (33 days): pays out on 1 Jan |
+| Kalshi patient buyer, nearly-sure side (untested) (`kalshi_patient`) | 1096 | 1034 / 62 | +$0.18 | Ahead, but could be luck | 1 Jan (30 days): 1,000+ bets, ahead, low end of the luck range above $0 |
+| NO on post counts the counter says are overpriced (untested) (`postcount_no`) | 75 | 54 / 21 | -$0.42 | Behind, but could be bad luck | 1 Jan (30 days): 150+ bets, ahead, low end of the luck range above -$5 per $100 (proposed, not locked) |
+| NO on mention words priced far above the word's own record (untested) (`word_no`) | 5 | 3 / 2 | +$122.58 | Too early to tell (5 finished) | 1 Jan (30 days): 150+ bets, ahead, low end of the luck range above -$5 per $100 (proposed, not locked) |
+| NO on stock long shots in the afternoon (untested) (`stock_no`) | 80 | 69 / 11 | -$3.19 | Behind, but could be bad luck | 1 Jan (30 days): 150+ bets, ahead, low end of the luck range above -$5 per $100 (proposed, not locked) |
+| Tennis, winner of set 1, women's main tour on Kalshi (untested) (`tennis_set_w`) | 0 | 0 / 0 | - | Too early to tell (0 finished) | 1 Jan (30 days): first look only; verdict at 300 bets: ahead, low end of the luck range above -$5 per $100 (proposed, not locked) |
+| Tennis, winner of set 1, all four tours on Kalshi (untested) (`tennis_set`) | 117 | 80 / 37 | -$1.31 | Behind, but could be bad luck | 1 Jan (30 days): first look only; verdict at 1,000 bets: ahead, low end of the luck range above -$2 per $100 (proposed, not locked) |
+| YES on words Trump says most weeks, Kalshi (untested) (`trump_week_k`) | 0 | 0 / 0 | - | Too early to tell (0 finished) | 1 Jan (30 days): first look only; verdict at 100 bets with trump_week: ahead, low end of the luck range above -$5 per $100 (proposed, not locked) |
+| YES on words Trump says most weeks, Polymarket (untested) (`trump_week`) | 0 | 0 / 0 | - | Too early to tell (0 finished) | 1 Jan (30 days): first look only; counted together with trump_week_k (proposed, not locked) |
+| Same question on Kalshi and Polymarket (`arb`) | 0 | - | +$3.96 locked in | 36 sets cost $173.15 and pay $180.00 if both sites agree. Nothing to judge before then. | 1 Jan (30 days): pays out on 1 Jan |
 
-**kc_maker_safe toward its locked test:** 2,329 of 2,500 bets, 12 lost, +$118.24 so far (+$0.52 per $100; the bar is +$0.22). About 117 bets a day, so the look is due about 30 Nov. This is only a peek: the number counts once, at 2,500.
-**Fast Kalshi bot, last 45 seconds** (main test "Wait at 99.8c, 45 s left (z 2+) (main)", 10 contracts): 1859 bought, 24 lost, -$47.83 (-$0.26 per $100). Full table: `state/kfast_live/report.md`.
-**Combo house on Jan's AWS server (Stockholm)**, paper, rule `main`: 11,390 parlays finished, the house won 9,198, +$1.67 per $100 at risk (Looks real), 1416 still waiting. Only a peek: it counts once, at 1 Jan or 1,000 finished parlays. `state/quoter.json`.
+**kc_maker_safe toward its locked test:** 2,630 of 2,500 bets, 15 lost, +$121.07 so far (+$0.47 per $100; the bar is +$0.22). About 118 bets a day. This is only a peek: the number counts once, at 2,500.
+**Fast Kalshi bot, last 45 seconds** (main test "Wait at 99.8c, 45 s left (z 2+) (main)", 10 contracts): 2050 bought, 24 lost, -$28.55 (-$0.14 per $100). Full table: `state/kfast_live/report.md`.
+**Combo house on Jan's AWS server (Stockholm)**, paper, rule `main`: 13,980 parlays finished, the house won 11,304, +$1.07 per $100 at risk (Ahead, but could be luck), 830 still waiting. Its locked test was read once, on 17 Nov at the first 1,000 parlays (passed, +$1.56 per $100). This is the running score since the start. `state/quoter.json`. **Warning: no new data from the server for 21 hours. Ask Jan to check it runs.**
 
 ### Week by week (numbers as of the last day of each week, all bets so far)
 
@@ -128,6 +184,7 @@ Ideas tried so far: **340**. Dropped: 270. Still in play: 70. Looking real: **12
 | 2026-W46 | 760 bets, +$0.44 | 5 bets, -$17.04 | 9 bets, -$14.34 | 1 bets, +$7.15 | 6 bets, -$37.80 | 0 bets | 135 bets, +$1.34 | 6 bets, +$2.98 | 0 bets | 16 bets, -$4.34 | - | - | - | - |
 | 2026-W47 | 1582 bets, +$0.45 | 12 bets, -$36.70 | 19 bets, -$1.73 | 5 bets, +$5.78 | 20 bets, -$19.90 | 0 bets | 565 bets, +$0.49 | 29 bets, -$5.84 | 3 bets, -$52.95 | 48 bets, +$0.99 | - | - | 0 bets | 0 bets |
 | 2026-W48 | 2329 bets, +$0.53 | 15 bets, +$4.68 | 33 bets, +$0.92 | 7 bets, +$5.74 | 27 bets, -$14.79 | 0 bets | 946 bets, +$0.47 | 63 bets, +$0.06 | 4 bets, +$136.54 | 68 bets, -$4.69 | 0 bets | 80 bets, +$0.74 | 0 bets | 0 bets |
+| 2026-W49 | 2630 bets, +$0.48 | 15 bets, +$4.68 | 37 bets, +$0.73 | 8 bets, +$6.09 | 34 bets, -$6.58 | 0 bets | 1096 bets, +$0.18 | 75 bets, -$0.42 | 5 bets, +$122.58 | 80 bets, -$3.19 | 0 bets | 117 bets, -$1.31 | 0 bets | 0 bets |
 
 Too few bets means luck. A row only matters once a track has 30+ finished bets.
 
@@ -185,6 +242,7 @@ A strategy gets real money only if **every** answer is yes:
 - **Speed check, week score (25 Nov, `backtest/speedcheck.md`):** on 6 days it never saw (19-24 Nov, 1,723 windows), the same rule made +$2.73 per $100 (luck range +$1.60 to +$3.86, every day ahead). It is the first exam verdict of "Looks real" in the ledger. That is about half the first day, and the money is gone by half a second. Still paper fills, small offers ($5-25 a jump), and faster firms aren't counted. A real test would need Jan's key on his server. The second test (faster feeds, Kalshi books and trades for a kc_maker cancel check, ETH/SOL windows) went on the same box on 25 Nov; score it about 2 Dec.
 - **Speed firms (25 Nov, `backtest/speedcheck.md`):** Polymarket added taker fees in January and dropped the 0.5 s taker wait in February, so the pros now quote and cancel fast and live on rebates. In our log, 2 in 3 old offers were taken by a racer (median 0.43 s after we heard the jump) and 1 in 3 were pulled. The big $100+ offers made the least (+$1.22 per $100), small ones the most. A London box would add about $0.08 per $100, not worth it. Polymarket's fee page now lists 0.05 for these windows; we keep 0.07.
 - **Polymarket's crypto fee cut, second look at old ideas (27 Nov, `backtest/refee_speed.md`, `refee_swing.md`, `refee_misc.md`):** since 21 Nov the fee is 0.05 on Bitcoin 5/15-minute windows (checked on the real speed bot's own cash: 5 shares at 64c cost $3.26, rate 0.0498) and 0.01 on all other crypto. The speed check gets a bit better: **+$2.89 per $100** on 1,882 windows after the cut at 100 ms (was +$2.24 at the old fee on the same days), exam "Looks real", still paper fills and gone at 1 s or 2c more a share. Sellers did not raise prices after the cut. ETH / SOL speed at 0.01: +$1.72 / +$0.68 on 2.6 days, could be luck, the fee is the whole lead. Nothing else comes back to life: buying and selling inside a window still loses (11 of 13 survivors failed an unseen day), copying GoodFallen is about $0, two-site pairs still cost $1.05, options-price reach/dip +$5.09 but 5 long shots carry all of it. One new small lead: a Bitcoin seller who only keeps offers 4c on the safe side of fair went from -$6.79 per $100 before the cut to +$2.45 after (+$5.21 on unseen 27 Nov), found by looking, re-check 28 Nov-4 Dec. `live/pspeed_live.py` still books fees at 0.07, so its real P&L is about 2c a bet better than it shows (-$14.66, not -$15.04, on 19 bets).
+- **Speed check, 2 Dec score + real bot vs paper (`backtest/speedcheck.md` "2 Dec score"):** 11 days of the speed box, the real bot's own rule (skip first 12 s, same price +1c at 300 ms, 2 bought bets a window, new fees). Bitcoin **+$5.65 per $100** on 3,016 windows, exam "Looks real", every day ahead; Ethereum +$1.89 (could be luck), Solana -$1.91. With the fixed feed the first 12 s are not better for Bitcoin (+$2.67 vs +$4.94), so the skip stays. **But the real bot lost -$14.66 on 19 bets and hit its -$15 stop on 27 Nov.** Matching its 165 orders to the box log: real fills ran about 1 in 6 of the paper fills, and the orders that did fill would have made -$13.20 per $100 while the killed ones would have made +$3.00 (17 vs 135 bets, small). The offers we win are the ones fast traders let go. Paper can't see that, so the speed idea stays parked unless Jan buys more evidence. **Who took them (2 Dec, `whotook.py`, speedcheck.md "Who took them"):** of the 146 killed orders, another buyer took the offer in 56, the seller pulled it in 60 (Polymarket holds every buy 150 ms, cancels are not held), 11 both, 19 unknown; in 25 of the 56 the winning buyer's order was sent before we had even heard the jump. A London builder 6 ms from the book and a team inside Polymarket's own co-location report the same (links in the report). No cheap fix: advice is to drop it; don't redo unless the taker hold or the fee goes.
 - **Speed bot built, practice first (25 Nov, `live/pspeed_live.py`, Jan: "Build it, practice mode first"):** the week-score rule with real buys on the real-bot server: $2 bets, never above the offer seen (all or nothing), skip $100+ offers, 50 bets / $100 a day, stops at -$5 a day and -$15 in total. It runs in practice mode (writes down what it would buy, at the offer it saw) until Jan says "live". What the real test answers that paper can't: how often the offer is already gone when our order lands, and how long the order takes. Ceiling (rough guess): about $1-3 a day at $100 a day bought; money needed $15-20; stops growing around $25 an offer; bad day -$5 (the stop).
 - **Deep data check, 17 Nov (`backtest/audit_1117.md`):** every Polymarket paper buy since 9 Nov (3,028) vs the real trade list. 2,212 had a real trade at our price or cheaper within the hour, 562 were in quiet markets (the next real trade came at our price in 466 of 534), and only 25 buys saw nothing but dearer trades nearby. 1,337 of 1,337 payouts match. Weakest proof: `boring_no` and `soccer_draw`, which mostly buy in quiet markets.
 - **Check the data for holes.** Our first data dropped losing choices in weather events, which made one idea look

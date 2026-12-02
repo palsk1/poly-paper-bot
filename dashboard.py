@@ -412,7 +412,7 @@ def kfast_rows():
             won += 1 if b["won"] else 0
             recent.append({"t": w["tk"], "o": b["side"].upper(), "e": r2(f["avg"] * 100), "x": 100.0 if b["won"] else 0.0, "pnl": r2(f["pnl"]),
                            "c": r2(cost), "n": r2(f["filled"]),
-                           "why": "window ended", "at": iso_s(w["close"])[:16]})
+                           "why": "paid out at the end of the 15 minutes", "at": iso_s(w["close"])[:16]})
         wait = "waits with a buy offer" if v["kind"] == "bid" else "buys at the asking price"
         out.append(ext_row("kfast_" + k, f"Fast Kalshi bot (its own nonstop job, practice only): Kalshi 15-minute crypto, {v['L']} seconds before "
                            f"the end. It {wait} for the side Binance says is safely ahead, 10 contracts a time (about $10). "
@@ -449,13 +449,27 @@ def live_files(bot):
         if local:
             p = os.path.join(local, name)
             return open(p, "rb").read() if os.path.exists(p) else None
-        try:
-            req = urllib.request.Request(LIVE_URL + name + ".gz", headers={"User-Agent": "poly-paper-bot dashboard"})
-            with urllib.request.urlopen(req, timeout=30) as r:
-                return gzip.decompress(r.read())
-        except Exception as e:
-            print(f"dashboard: live file {name} not read ({e})")
-            return None
+        # Jan, 1 Dec: "why is it only showing today's finished bets". GitHub answered one build with a 504 for
+        # November's log, and the card was built from December alone (152 bets instead of 1,444). A file that is
+        # not there (404) is fine; any other miss is tried 3 times, and then the build stops, so the page from
+        # 5 minutes ago stays up instead of a page with a month missing.
+        import urllib.error
+        err = None
+        for wait in (0, 3, 8):
+            time.sleep(wait)
+            try:
+                req = urllib.request.Request(LIVE_URL + name + ".gz", headers={"User-Agent": "poly-paper-bot dashboard"})
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    return gzip.decompress(r.read())
+            except urllib.error.HTTPError as e:
+                if e.code == 404:
+                    print(f"dashboard: live file {name} not there (404)")
+                    return None
+                err = e
+            except Exception as e:
+                err = e
+            print(f"dashboard: live file {name} not read ({err}), trying again")
+        raise SystemExit(f"dashboard: live file {name} could not be read ({err}); keeping the old page")
     raw = read(f"{bot}-state.json")
     state = json.loads(raw) if raw else None
     rows = []
@@ -545,6 +559,9 @@ def live_rows(tracks):
         opn = state.get("open") or {}
         logins = [r for r in rows if r.get("k") == "login"]
         bet = last_start.get("usd_per_order") or last_start.get("max_bet")
+        if float(last_start.get("bid_share") or 0) > 0:     # Jan, 1 Dec: the Kalshi bid is a tenth of the account,
+            sized = [r for r in rows if r.get("bid_usd")]   # so show the size of the newest bid, not the fixed $4
+            bet = sized[-1]["bid_usd"] if sized else bet
         since = (first_live if live else (starts[0]["t"] if starts else state.get("started"))) or state.get("started")
         # the paper twin over the same stretch (bets opened since the real bot started in this mode)
         tw = [c for c in (tracks.get(b["twin"]) or {}).get("closed", []) if str(c.get("opened") or "") >= str(since or "")]

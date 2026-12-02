@@ -4465,6 +4465,45 @@
    "verdict": "Ahead, but could be luck",
    "status": "dropped",
    "src": "kteams.py report"
+  },
+  {
+   "id": "speed_check_bitcoin_5_min_real_bot_rule_2_5_bets_2_bought_pe",
+   "date": "2026-12-02",
+   "what": "Speed check Bitcoin 5-min, real-bot rule ($2-5 bets, 2 bought per window), same price +1c at 300 ms, new fees, skip first 12 s, 21 Nov-1 Dec",
+   "tries": 24,
+   "bets": 5767,
+   "groups": 3016,
+   "per100": 5.65,
+   "floor100": 2.01,
+   "verdict": "Looks real",
+   "status": "open: paper only, real bot lost (see 2 Dec)",
+   "src": "quoter/speedcheck.py score + scratchpad sc3score, backtest/speedcheck.md (2 Dec)"
+  },
+  {
+   "id": "speed_check_ethereum_5_min_real_bot_rule_2_5_bets_2_bought_p",
+   "date": "2026-12-02",
+   "what": "Speed check Ethereum 5-min, real-bot rule ($2-5 bets, 2 bought per window), same price +1c at 300 ms, new fees, skip first 12 s, 21 Nov-1 Dec",
+   "tries": 24,
+   "bets": 3366,
+   "groups": 1744,
+   "per100": 1.89,
+   "floor100": -2.81,
+   "verdict": "Ahead, but could be luck",
+   "status": "open: paper only, real bot lost (see 2 Dec)",
+   "src": "quoter/speedcheck.py score + scratchpad sc3score, backtest/speedcheck.md (2 Dec)"
+  },
+  {
+   "id": "speed_check_solana_5_min_real_bot_rule_2_5_bets_2_bought_per",
+   "date": "2026-12-02",
+   "what": "Speed check Solana 5-min, real-bot rule ($2-5 bets, 2 bought per window), same price +1c at 300 ms, new fees, skip first 12 s, 21 Nov-1 Dec",
+   "tries": 24,
+   "bets": 3507,
+   "groups": 1767,
+   "per100": -1.91,
+   "floor100": -6.8,
+   "verdict": "Behind, but could be bad luck",
+   "status": "open: paper only, real bot lost (see 2 Dec)",
+   "src": "quoter/speedcheck.py score + scratchpad sc3score, backtest/speedcheck.md (2 Dec)"
   }
  ]
 }

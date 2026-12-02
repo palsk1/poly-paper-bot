@@ -2981,6 +2981,8 @@ KMAKER_SPOT = {"KXBTC15M": "BTCUSDT", "KXETH15M": "ETHUSDT", "KXSOL15M": "SOLUSD
                "KXDOGE15M": "DOGEUSDT", "KXHYPE15M": "HYPEUSDT", "KXBNB15M": "BNBUSDT",
                "KXNEAR15M": "NEARUSDT", "KXZEC15M": "ZECUSDT"}   # NEAR / Zcash: paper only (27 Nov, backtest/kgrow15.md)
 _kmaker_spot = {}
+KMAKER_SPOT_MAX_AGE_S = 150   # the newest 1-minute candle starts at most ~60 s ago when the feed is alive; older than
+                              # this and the price is stale, so every kc_maker z check answers None (no bid)
 
 
 def kmaker_z(series, strike, minutes_left, side, open_ts=None):
@@ -2998,7 +3000,12 @@ def kmaker_z(series, strike, minutes_left, side, open_ts=None):
             closes = [fnum(k[4]) for k in ks]
             rets = [math.log(b / a) for a, b in zip(closes[:-1], closes[1:]) if a > 0 and b > 0][-60:]
             by_t = {int(fnum(k[0])) // 1000: fnum(k[4]) for k in ks}
-            _kmaker_spot[sym] = (closes[-1], math.sqrt(sum(r * r for r in rets) / len(rets)), by_t) if len(rets) >= 30 else None
+            age = now().timestamp() - max(by_t) if by_t else 1e9
+            if age > KMAKER_SPOT_MAX_AGE_S:   # 1 Dec, Jan: "go". Binance's feed is frozen: no price, no bid
+                print(f"binance 1m klines for {sym} are {age:.0f} s old: no z, no bid")
+                _kmaker_spot[sym] = None
+            else:
+                _kmaker_spot[sym] = (closes[-1], math.sqrt(sum(r * r for r in rets) / len(rets)), by_t) if len(rets) >= 30 else None
         except Exception as e:
             print(f"binance 1m klines failed for {sym}: {e}")
             _kmaker_spot[sym] = None
@@ -3283,14 +3290,64 @@ def kmaker_settle(tracks, names):
                      f"left. This is the risk the test is measuring.", tags="rotating_light", track=n)
 
 
+KMAKER_FAST = {"kc_maker_fxmetal": os.path.join(STATE, "kfx_fast", "pending.json")}
+KMAKER_FAST_ALIVE_MIN = 20
+
+
+def kmaker_fast_alive(name):
+    """True while the fast loop for this card (kfxfast.py, its own nonstop GitHub job) has looked in the last 20 min."""
+    p = KMAKER_FAST.get(name)
+    if not p:
+        return False
+    try:
+        with open(p) as fh:
+            last = parse_iso(json.load(fh).get("last_look"))
+    except (OSError, ValueError, AttributeError):
+        return False
+    return bool(last) and now() - last < dt.timedelta(minutes=KMAKER_FAST_ALIVE_MIN)
+
+
+def kmaker_fast_merge(tracks):
+    """Jan, 2 Dec: "let's continue from that card". The fast loop (kfxfast.py) looks every 15 s with the same rule
+    and writes its bids to a file; book each new one into the card, with its own bid time, price and queue, so the
+    card's history and money carry on. Fills still come from the real trade list after the bid's own time."""
+    for n, p in KMAKER_FAST.items():
+        if n not in tracks or CFG["tracks"].get(n, {}).get("stopped"):
+            continue
+        try:
+            with open(p) as fh:
+                pend = (json.load(fh) or {}).get("orders") or {}
+        except (OSError, ValueError):
+            continue
+        tr = tracks[n]
+        tr.setdefault("orders", {})
+        for tk, o in sorted(pend.items(), key=lambda kv: str(kv[1].get("placed"))):
+            if tk in tr["orders"] or tk in tr.get("done", []) or not o.get("cost") or not o.get("placed"):
+                continue
+            cost = float(o["cost"])
+            maybe_refill(tr, n, cost)
+            if cost > tr["cash"] + EPS:
+                tr["skipped_no_cash"] += 1
+                tr["done"] = (tr.get("done", []) + [tk])[-300:]
+                continue
+            tr["cash"] = round(tr["cash"] - cost, 6)
+            tr["orders"][tk] = dict(o)
+            tr["peak_open_cost"] = round(max(tr["peak_open_cost"], sum(x["cost"] for x in tr["orders"].values())), 6)
+            tr["fast_bids"] = tr.get("fast_bids", 0) + 1
+            print(f"{n}: booked fast bid {o.get('side', '').upper()} {float(o.get('price', 0)) * 100:.1f}c "
+                  f"x{o.get('shares')} on {tk} (placed {o['placed']})")
+
+
 def kmaker_cycle(tracks):
     names = kmaker_names()
     if not names:
         return
     for n in names:
         tracks[n].setdefault("orders", {})
+    kmaker_fast_merge(tracks)
     kmaker_settle(tracks, names)
     live = [n for n in names if not CFG["tracks"][n].get("stopped")]   # stopped tracks only settle what's open
+    live = [n for n in live if not kmaker_fast_alive(n)]   # the fast loop bids for these while it is alive
     if live:
         kmaker_place(tracks, live)
 
