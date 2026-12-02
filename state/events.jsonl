@@ -59231,3 +59231,5 @@
 {"pnl": -25.29, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26DEC02VILJAN-JAN", "track": "tennis_set", "ts": "2026-12-02T19:33:23Z", "type": "econ_settle"}
 {"filled": 10.0, "price": 0.92, "side": "no", "through": true, "ticker": "KXDOGE-26DEC0217-B0.062", "track": "kalshi_patient", "ts": "2026-12-02T19:33:24Z", "type": "kpatient_fill"}
 {"fee": 0.0, "outcome": "No", "price": 0.78, "shares": 5, "title": "Will no listed leader be out before 2027?", "token": "55332901958392032145693361235671116866150200247956455611083130864602277398175", "track": "panic_fade_4c", "ts": "2026-12-02T19:34:04Z", "type": "paper_buy"}
+{"fee": 0.0019, "outcome": "No", "price": 0.96, "shares": 5, "title": "Will the highest temperature in Munich be 1\u00b0C on December 3?", "token": "1017124240857571634466745812095427233916408551762687328143989365039207286017", "track": "endgame_sell98", "ts": "2026-12-02T19:38:22Z", "type": "paper_buy"}
+{"minutes_left": 6.55, "price": 0.992, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC021445-45", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-02T19:38:28Z", "type": "kmaker_order"}
