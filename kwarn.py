@@ -772,7 +772,7 @@ def tape(days=141, series=None):
                                          "done": np.array(sorted(done), dtype=np.int64)})
             for a in range(0, len(todo), 400):
                 chunk = todo[a:a + 400]
-                with ThreadPoolExecutor(int(os.environ.get("KC_WORKERS", "8"))) as ex:
+                with ThreadPoolExecutor(int(os.environ.get("KC_WORKERS", "16"))) as ex:
                     got = list(ex.map(tape_one, chunk))
                 for m, g in zip(chunk, got):
                     if g is None:
@@ -786,6 +786,253 @@ def tape(days=141, series=None):
                 print(f"  tape {s} {month}: {a + len(chunk)}/{len(todo)}, {bad} failed ({time.time() - t_s:.0f}s)", flush=True)
             if todo:
                 save()
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# The report
+# ---------------------------------------------------------------------------------------------------------------
+def _ts(y, m, d):
+    return int(dt.datetime(y, m, d, tzinfo=UTC).timestamp())
+
+
+NOV1 = _ts(2026, 11, 1)
+TIERS = [
+    ("What the bot knows today (Kalshi's price, the cushion, minutes left, coin)", lambda G: ["bid", "spread", "zu", "zb", "M", "coin", "left"]),
+    ("+ Kalshi's own number and how the price got here", lambda G: ["zk", "bid_rise", "kvr", "led", "idx_dist_bp", "z", "dist_bp", "sig_bp", "gap_bp", "gap_drift_bp"]),
+    ("+ jumpiness of the last seconds and minutes", lambda G: [f for f in G if f.startswith(("z_m", "z_s", "vr_", "jump_", "mom_"))]),
+    ("+ the clock and the options fear index", lambda G: ["ny_min", "dow", "min_in_hour", "dvol", "dvol_ch", "imp_over_real", "z_imp"]),
+    ("+ the other coins and Bitcoin as a lead", lambda G: [f for f in G if f.startswith(("btc_", "oth_", "n_"))]),
+    ("+ who is buying and selling, futures against spot, open interest (everything)", lambda G: [f for f in G if f.startswith(("flow", "pflow", "vburst", "pvburst", "nburst", "pbig", "basis", "pmom", "oi_"))]),
+]
+PLAIN = {"jump_600": "biggest 1-second jump of the last 10 minutes", "imp_over_real": "options fear index against the coin's real moves",
+         "btc_jump_300": "Bitcoin's biggest 1-second jump of the last 5 minutes", "vr_300": "last 5 minutes jumpier than the last hour",
+         "vr_60": "last minute jumpier than the last hour", "vburst_300": "trading busier than usual (5 minutes, spot)",
+         "pvburst_60": "futures trading busier than usual (1 minute)", "sig_bp": "the coin's usual move (last hour)",
+         "min_in_hour": "minute of the hour", "ny_min": "New York time of day", "n_same": "how many other coins lean the same way",
+         "flow_60": "buyers against sellers, spot, last minute", "pflow_60": "buyers against sellers, futures, last minute",
+         "basis_ch_30": "futures moving before spot, last 30 s", "mom_15": "the coin's own move, last 15 s",
+         "btc_mom_15": "Bitcoin's move, last 15 s", "oi_ch_15": "open interest change, 15 minutes"}
+
+
+def money(x):
+    return f"{'+' if x >= 0 else '-'}${abs(x):,.2f}"
+
+
+def _bets(c, pkl=None):
+    import pickle
+    p = pkl or os.path.join(ROOT, "bt_cache", "kwarn_bets.pkl")
+    if os.path.exists(p):
+        bets, rows = pickle.load(open(p, "rb"))
+    else:
+        bets, rows = bets_table(c)
+        pickle.dump((bets, rows), open(p, "wb"))
+    keep = [k for k, (b, r) in enumerate(zip(bets, rows)) if r >= 0 and b["filled"] and b["zu"] is not None and b["zb"] is not None]
+    return [bets[k] for k in keep], rows[keep]
+
+
+def run():
+    import lightgbm as lgb
+    c = load_grid()
+    G = feats(c)
+    B, R = _bets(c)
+    col = lambda k: np.array([np.nan if b.get(k) is None else float(b[k]) for b in B])
+    K = ["bid", "spread", "zu", "zb", "zk", "bid_rise", "kvr", "led", "M"]
+    X = np.column_stack([np.column_stack([col(k) for k in K]), np.column_stack([c[f][R] for f in G]).astype(np.float64)])
+    names = K + G
+    y = np.array([0 if b["won"] else 1 for b in B])
+    price, t = col("price"), col("t")
+    pnl = np.where(y == 1, -10.0, 10 * (1 - price) / price)
+    zu, zb = col("zu"), col("zb")
+    rule = (zu >= 2.3) & (zb >= 2.0)
+    wide = (zu >= 1.5) & (zb >= 1.5)
+    day = (t // DAY).astype(int)
+    d0, d1 = dt.datetime.fromtimestamp(t.min(), UTC).date(), dt.datetime.fromtimestamp(t.max(), UTC).date()
+    L = []
+    say = L.append
+    # ---- A. the odds of a flip, cushion known
+    m = np.isfinite(c["z"]) & (c["z"] >= 2.3) & (c["z"] < 4) & (c["left"] % 60 == 0) & (c["left"] >= 60)
+    yy, z = c["flip"][m], c["z"][m]
+    key = np.digitize(z, [2.3, 2.5, 2.75, 3, 3.5]) * 10 + c["left"][m] // 60
+    exp = np.zeros(len(yy))
+    for k in np.unique(key):
+        exp[key == k] = yy[key == k].mean()
+    say("## 1. Do the readings change the odds of a late flip? Yes, the 'how jumpy is it right now' ones do")
+    say("")
+    say(f"Every look with a cushion of 2.3 to 4 and 1-5 minutes left: {m.sum():,} looks, {int(yy.sum())} flips (1 in {round(1 / yy.mean())}). "
+        "Each reading is cut into fifths, low to high. 1.00 = as many flips as the cushion alone predicts; 2.00 = twice as many.")
+    say("")
+    say("| Reading | Lowest fifth | 2nd | 3rd | 4th | Highest fifth |")
+    say("|---|---|---|---|---|---|")
+    for f in PLAIN:
+        if f not in c:
+            continue
+        x = c[f][m].astype(float)
+        ok = np.isfinite(x)
+        b = np.digitize(x, np.quantile(x[ok], [.2, .4, .6, .8]))
+        r = [yy[ok & (b == k)].sum() / max(exp[ok & (b == k)].sum(), 1e-9) if (ok & (b == k)).sum() > 200 else float("nan") for k in range(5)]
+        say(f"| {PLAIN[f]} | " + " | ".join("-" if not np.isfinite(v) else f"{v:.2f}" for v in r) + " |")
+    say("")
+    # ---- B. the same on the bot's own bids, in money
+    say("## 2. But Kalshi's price already knows: on the bot's own bids every fifth earns about the same")
+    say("")
+    say(f"The bot's rule (cushion 2.3) on the minute history, {d0} to {d1}: {int(rule.sum()):,} filled bids, {int(y[rule].sum())} lost, "
+        f"{money(pnl[rule].sum())} at $10 a bid ({money(pnl[rule].sum() / (10 * rule.sum()) * 100)} per $100). "
+        "Each cell: lost bids / profit per bid in cents / average price paid. When a reading says 'danger', the price is lower, so a win pays more.")
+    say("")
+    for lab, sel in (("The bot's rule (cushion 2.3)", rule), ("A softer bar (cushion 1.5), more bids and more losses to look at", wide)):
+        say(f"**{lab}**")
+        say("")
+        say("| Reading | Lowest fifth | 2nd | 3rd | 4th | Highest fifth |")
+        say("|---|---|---|---|---|---|")
+        for f in ("jump_600", "btc_jump_300", "imp_over_real", "vr_300", "vburst_300", "pvburst_60", "flow_60", "basis_ch_30", "ny_min"):
+            x = c[f][R].astype(float)
+            ok = sel & np.isfinite(x)
+            b = np.digitize(x, np.quantile(x[ok], [.2, .4, .6, .8]))
+            say(f"| {PLAIN[f]} | " + " | ".join(f"{int(y[ok & (b == k)].sum())} / {pnl[ok & (b == k)].mean() * 100:+.1f}c / {price[ok & (b == k)].mean() * 100:.1f}c" for k in range(5)) + " |")
+        say("")
+    # ---- C. models, walk-forward
+    folds = [("September", _ts(2026, 9, 1), _ts(2026, 10, 1)), ("October", _ts(2026, 10, 1), NOV1), ("November on (sealed until the end)", NOV1, _ts(2027, 1, 1))]
+    say("## 3. A model that weighs everything together: skipping its 'riskiest' bids loses money")
+    say("")
+    say("A tree model (LightGBM) learns 'will this bid lose?' from every filled bid before a month, then scores that month's bids. "
+        "Each row gives it more to look at. Then the bot's own bids are ranked by the model and the riskiest 5, 10 or 20 in 100 are skipped. "
+        "November was not looked at until every choice was made. $10 bids.")
+    say("")
+    say("| What the model may look at | Month | Bids | Lost | No skipping | Skip 5 in 100 | Skip 10 in 100 | Skip 20 in 100 |")
+    say("|---|---|---|---|---|---|---|---|")
+    feats_so_far, P_all = [], {}
+    for tn, fn in TIERS:
+        feats_so_far = feats_so_far + [f for f in fn(G) if f in names and f not in feats_so_far]
+        ix = [names.index(f) for f in feats_so_far]
+        P = np.full(len(y), np.nan)
+        for _, a, b in folds:
+            tr, te = (t < a - 900), (t >= a) & (t < b)
+            if not te.any():
+                continue
+            ps = []
+            for seed in range(3):
+                mdl = lgb.LGBMClassifier(n_estimators=300, learning_rate=0.03, num_leaves=7, min_child_samples=150, subsample=0.7,
+                                         subsample_freq=1, colsample_bytree=0.6, reg_lambda=10.0, random_state=seed, verbose=-1, n_jobs=4)
+                mdl.fit(X[tr][:, ix], y[tr])
+                ps.append(mdl.predict_proba(X[te][:, ix])[:, 1])
+            P[te] = np.mean(ps, 0)
+        P_all[tn] = P
+        for fname, a, b in folds:
+            te = (t >= a) & (t < b) & rule
+            if not te.any():
+                continue
+            cells = []
+            for q in (0.05, 0.10, 0.20):
+                k = te & (P < np.quantile(P[te], 1 - q))
+                cells.append(f"{money(pnl[k].sum())} ({int(y[k].sum())} lost)")
+            say(f"| {tn} | {fname} | {int(te.sum()):,} | {int(y[te].sum())} | {money(pnl[te].sum())} | " + " | ".join(cells) + " |")
+        print("tier done:", tn, flush=True)
+    say("")
+    # ---- D. the model picks the bids
+    say("## 4. Letting the model pick the bids instead: no better than a plain cushion bar")
+    say("")
+    say("Same models, but now they choose from every bid the plain rule could make (bid when the model's own odds say the bid is worth it). September to the end, $10 bids.")
+    say("")
+    say("| Rule | Bids | Lost | Total | Per $100 | Worst day |")
+    say("|---|---|---|---|---|---|")
+    P0, P5 = P_all[TIERS[0][0]], P_all[TIERS[-1][0]]
+    te = np.isfinite(P0)
+
+    def row(lab, k):
+        k = k & te
+        dd = np.bincount(day[k] - day[te].min(), weights=pnl[k])
+        say(f"| {lab} | {int(k.sum()):,} | {int(y[k].sum())} | {money(pnl[k].sum())} | {money(pnl[k].sum() / (10 * max(k.sum(), 1)) * 100)} | {money(dd.min())} |")
+    row("No check at all (kc_maker)", te)
+    row("Cushion 1.5 (kc_maker_mid's kind)", wide)
+    row("Cushion 2.0", (zu >= 2) & (zb >= 2))
+    row("The real bot's rule (2.3)", rule)
+    for lab, P in (("what the bot knows", P0), ("everything", P5)):
+        ev = (1 - P) * (1 - price) - P * price
+        for mm in (0.0, 0.004, 0.008):
+            row(f"Model on {lab}: bid when it expects more than {mm * 100:.1f}c a share", ev > mm)
+    say("")
+    # ---- E. bail-out
+    import kcrypto as kc
+    W = {w["t"]: w for w in kc.load_windows()}
+    say("## 5. Selling a filled bet when its price drops: never better than holding")
+    say("")
+    say("The bot's rule, every filled bid. If at a later minute our side's price is under the line, sell at the best buy price shown (with Kalshi's fee). Kind to the idea: it sells at the price seen, with no slip.")
+    say("")
+    say("| Sell when our side drops under | Total at $10 bids | Sold | Of those, would have won | Would have lost |")
+    say("|---|---|---|---|---|")
+    RB = [b for b, r in zip(B, rule) if r]
+    hold = lambda b: 10 * (1 - b["price"]) / b["price"] if b["won"] else -10.0
+    say(f"| never (hold to the end) | {money(sum(hold(b) for b in RB))} | 0 | - | - |")
+    for thr in (0.90, 0.80, 0.70, 0.60, 0.50, 0.30):
+        tot = sold = saved = wrong = 0
+        for b in RB:
+            w = W[b["tk"]]
+            tt = int(b["close"] - 60 * b["fill_m"])
+            out = None
+            while tt < b["close"]:
+                r = w["c"].get(tt)
+                if r:
+                    bid = kc.side_view(r, b["side"])[0]
+                    if bid is not None and 0 < bid < thr:
+                        out = bid
+                        break
+                tt += 60
+            if out is None:
+                tot += hold(b)
+                continue
+            sh = 10 / b["price"]
+            tot += sh * out - 10 - np.ceil(0.07 * sh * out * (1 - out) * 100) / 100
+            sold += 1
+            wrong += b["won"]
+            saved += not b["won"]
+        say(f"| {int(thr * 100)}c | {money(tot)} | {sold} | {wrong} | {saved} |")
+    say("")
+    return L, dict(B=B, R=R, y=y, pnl=pnl, t=t, rule=rule, P=P_all, price=price)
+
+
+def tape_load(series):
+    """{close: rows [seconds left, yes price x 1000, taker bought yes, contracts x 100]} from the squeezed trade lists."""
+    out = {}
+    for f in sorted(os.listdir(DIR)):
+        if f.startswith(f"tape_{series}_") and f.endswith(".npz"):
+            with np.load(os.path.join(DIR, f)) as z:
+                rows = z["rows"]
+            if len(rows):
+                cl = rows[:, 0].astype(np.int64) + 1_700_000_000
+                order = np.argsort(cl, kind="stable")
+                rows, cl = rows[order], cl[order]
+                cut = np.r_[0, np.flatnonzero(np.diff(cl)) + 1, len(cl)]
+                for a, b in zip(cut[:-1], cut[1:]):
+                    out[int(cl[a])] = rows[a:b, 1:]
+    return out
+
+
+def fill_delays(B, sel, need=1.0):
+    """Seconds from the bid to the moment `need` contracts were sold to it or below it (None = never)."""
+    tapes = {}
+    out = []
+    for b, s_ in zip(B, sel):
+        if not s_:
+            continue
+        ser = "KX" + b["s"] + "15M"
+        if ser not in tapes:
+            tapes[ser] = tape_load(ser)
+        tp = tapes[ser].get(b["close"])
+        if tp is None:
+            continue
+        left0 = b["close"] - b["t"]
+        yes = b["side"] == "yes"
+        px = tp[:, 1] / 1000.0 if yes else 1 - tp[:, 1] / 1000.0
+        ok = (tp[:, 0] < left0) & ((tp[:, 2] == 1) != yes) & (px <= b["price"] + 1e-9)
+        if not ok.any():
+            out.append((b, None))
+            continue
+        rows = tp[ok]
+        o = np.argsort(-rows[:, 0], kind="stable")
+        cum = np.cumsum(rows[o, 3]) / 100.0
+        k = np.searchsorted(cum, need - 1e-9)
+        out.append((b, None if k >= len(o) else float(left0 - rows[o[k], 0])))
+    return out
 
 
 if __name__ == "__main__":
