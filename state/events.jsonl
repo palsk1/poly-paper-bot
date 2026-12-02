@@ -58120,3 +58120,9 @@
 {"minutes_left": 1.7, "price": 0.975, "queue": 529.03, "shares": 17, "side": "yes", "ticker": "KXETH15M-26DEC020715-15", "track": "kc_maker_pct", "ts": "2026-12-02T12:13:20Z", "type": "kmaker_order"}
 {"pnl": 0.3, "price": 0.97, "shares": 10.0, "side": "yes", "ticker": "KXAAAGASD-26DEC02-3.4900", "track": "kalshi_patient", "ts": "2026-12-02T12:13:26Z", "type": "kpatient_result"}
 {"fee": 0.0014, "outcome": "No", "price": 0.971, "shares": 5, "title": "Will the highest temperature in Paris be 8\u00b0C on December 3?", "token": "952132855743893603615017365165368963002001604170381921474167533731168912641", "track": "endgame_sell98", "ts": "2026-12-02T12:15:36Z", "type": "paper_buy"}
+{"filled": 6.37, "pnl": 0.2548, "price": 0.96, "side": "no", "through": true, "ticker": "KXCOPPER15M-26DEC020715-15", "track": "kc_maker_fxmetal", "ts": "2026-12-02T12:18:46Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.12, "price": 0.988, "side": "yes", "through": true, "ticker": "KXGOLD15M-26DEC020715-15", "track": "kc_maker_fxmetal", "ts": "2026-12-02T12:18:47Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.3, "price": 0.97, "side": "yes", "through": true, "ticker": "KXPLATINUM15M-26DEC020715-15", "track": "kc_maker_fxmetal", "ts": "2026-12-02T12:18:47Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.25, "price": 0.975, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC020715-15", "track": "kc_maker", "ts": "2026-12-02T12:18:48Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.25, "price": 0.975, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC020715-15", "track": "kc_maker_safe", "ts": "2026-12-02T12:18:48Z", "type": "kmaker_fill"}
+{"filled": 17.0, "pnl": 0.425, "price": 0.975, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC020715-15", "track": "kc_maker_pct", "ts": "2026-12-02T12:18:48Z", "type": "kmaker_fill"}
