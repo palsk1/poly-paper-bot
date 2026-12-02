@@ -188,3 +188,48 @@ forecast.
 **Verdict:** paper "Looks real" for Bitcoin, ETH maybe, SOL no. Real money says the fills we can get are the bad
 ones. No restart with the same rule unless Jan wants to buy more evidence (delete `~/live-data/STOP-pspeed`, which
 gives another $15 of room).
+
+## Who took them: the offers the real bot missed (2 Dec, `whotook.py`)
+
+Jan asked the fair question: if the slow part is Polymarket's own handling, what "better gear" beats us? So each of
+the 146 killed real orders (26-27 Nov) was lined up with the speed box's recording of the same moment: the offer the
+bot saw, when it vanished, and whether trades took it (Polymarket's own match time is in the trade feed). Both boxes'
+clocks agree to 1-2 ms (checked on 160 of 165 Binance ticks).
+
+| What happened to the offer | Killed orders |
+|---|---|
+| Another buyer took it | 56 |
+| The seller pulled it (gone with no trades) | 60 |
+| A bit of both | 11 |
+| Recording can't say (blind first seconds before 27 Nov, or still shown 3 s later) | 19 |
+
+So both suspects are guilty, about half each.
+
+- **The sellers.** Polymarket holds every buy on these windows 150 ms on purpose (docs changelog, 4 Sep 2026; it was
+  250, then 50, then 150). A seller's cancel is not held. 18 of the 60 pulled offers were gone within 185 ms of us
+  hearing the jump, before any order of ours could have been matched at all.
+- **The other buyers.** In 25 of the 56 cases the first buyer was matched within 150 ms of the moment we heard the
+  jump. With the 150 ms hold that means their order was sent before we had heard anything. They do not react
+  faster, they know earlier (a better signal than "Binance moved 3c", or a private line from Tokyo).
+- **Our own order.** Binance ticks reach Stockholm about 128 ms after they happen. Our order was answered in
+  0.24-0.44 s when it bought and about 0.8 s when it was killed; half the offers were gone by 0.4 s.
+
+### What people with better setups report (read 2 Dec)
+
+- A builder with a server in London, 6 ms from Polymarket's book, same strategy (Reddit r/PredictionsMarkets,
+  18 Nov 2026, "Polymarket bot makes money every day on paper and nothing live"): green on paper every day, flat or
+  bleeding live, about 96 of 100 cheap offers gone when the order lands. "Their cancels skip the wait; our order
+  doesn't." Being the waiting buyer instead gave zero. A Kalshi maker in the replies: "You're not going to win a
+  speed game with the taker delay."
+- A team that Polymarket let into its own co-location (15 ms from the engine), Binance + Deribit signal, prediction
+  model (GitHub `tr4m0ryp/polymarket-latency-arb`, Nov 2026, abandoned): 2.44c per $1 before fees, which loses after
+  the fee unless a fifth of the fee comes back, and that takes about $5.8 million traded a month. And "the fastest
+  incumbents are matched 110 to 170 ms before us... money does not buy the second." Same gap as ours.
+- PolyLedger's post-mortem (July 2026, $39 lost): "a backtest on recorded order books estimates the edge of the
+  fastest participant, not yours."
+- One reply claims BNB windows are easier than BTC / ETH / SOL. Nobody backed it up; our box does not record BNB
+  windows on Polymarket. Paper could not settle it anyway.
+
+**Verdict:** no cheap fix. A London box would win back about 45 ms; the buyers ahead of us are 100+ ms ahead even of
+a co-located team, and the sellers' cancels beat everyone. Advice to Jan: drop the speed bot, keep the box for the
+Kalshi recordings. Don't redo unless Polymarket removes the taker hold or the fee.
