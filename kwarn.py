@@ -26,7 +26,12 @@ import urllib.request
 import zipfile
 from concurrent.futures import ThreadPoolExecutor
 
-import numpy as np
+try:
+    import numpy as np
+except ImportError:      # a bare GitHub runner: install what the fetch needs
+    import subprocess
+    subprocess.run([sys.executable, "-m", "pip", "install", "-q", "numpy", "pandas"], check=False)
+    import numpy as np
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DIR = os.path.join(ROOT, "bt_cache", "nf", "kwarn")
