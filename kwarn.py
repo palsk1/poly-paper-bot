@@ -439,6 +439,7 @@ class Coin:
         sp[1, miss] = (pp[1] + pp[2])[miss]
         sp[2, miss] = pp[1, miss]
         sp[3, miss] = pp[3, miss]
+        self.no_spot = miss
         self.sp, self.pp = sp, pp
         self.ls = np.log(sp[0].astype(np.float64))
         self.lp = np.log(pp[0].astype(np.float64))
@@ -603,9 +604,18 @@ def grid(first=None, last=None):
         if os.path.exists(p):
             with np.load(p) as z:
                 ot, oi = z["t"], z["oi"]
+            o_ = np.argsort(ot, kind="stable")          # audit fix: the daily files are not in time order, and hold a few zeros
+            ot, oi = ot[o_], oi[o_]
+            ot, oi = ot[oi > 0], oi[oi > 0]
             k = np.maximum(np.searchsorted(ot, t - 300, side="right") - 1, 0)
             for name, back in (("oi_ch_15", 3), ("oi_ch_60", 12)):
                 out[name] = (oi[k] / oi[np.maximum(k - back, 0)] - 1) * 1e4
+        fake = C.no_spot[i] | C.no_spot[np.maximum(i - 600, 0)]      # audit fix: futures standing in for spot = no real futures-vs-spot reading
+        for k_ in [k_ for k_ in out if k_.startswith(("basis", "pmom", "pflow", "pvburst", "vr_perp", "jump_"))]:
+            out[k_] = np.where(fake, np.nan, out[k_])
+        bad = ~np.isfinite(C.idx[i + 1]) | ~np.isfinite(d)           # audit fix: no Kalshi number at the look = no row
+        for k_ in ("z", "z_m15", "z_m5", "z_s300", "z_s60", "dist_bp"):
+            out[k_] = np.where(bad | ~np.isfinite(out[k_]), np.nan, out[k_])
         out["_sig"] = sig["m60"]
         out["_i"] = i
         parts.append((s, C if s == "KXBTC15M" else None, out))
@@ -632,7 +642,7 @@ def grid(first=None, last=None):
     grp[start] = 1
     grp = np.cumsum(grp) - 1
     ng = grp[-1] + 1
-    z = np.nan_to_num(cols["z"][order], nan=9.0)
+    z = np.nan_to_num(cols["z"][order], nan=3.0)
     sd = cols["side"][order]
     up = np.bincount(grp, weights=(sd > 0), minlength=ng)
     cnt = np.bincount(grp, minlength=ng)
