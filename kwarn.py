@@ -28,10 +28,16 @@ from concurrent.futures import ThreadPoolExecutor
 
 try:
     import numpy as np
-except ImportError:      # a bare GitHub runner: install what the fetch needs
+except ImportError:      # a bare GitHub runner: install what the fetch needs, then start again
     import subprocess
-    subprocess.run([sys.executable, "-m", "pip", "install", "-q", "numpy", "pandas"], check=False)
-    import numpy as np
+    if os.environ.get("KWARN_PIP"):
+        raise
+    for extra_arg in ([], ["--break-system-packages"], ["--user", "--break-system-packages"]):
+        r = subprocess.run([sys.executable, "-m", "pip", "install", "-q", *extra_arg, "numpy", "pandas"])
+        if r.returncode == 0:
+            break
+    os.environ["KWARN_PIP"] = "1"
+    os.execv(sys.executable, [sys.executable] + sys.argv)
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DIR = os.path.join(ROOT, "bt_cache", "nf", "kwarn")
