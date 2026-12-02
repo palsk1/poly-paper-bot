@@ -57298,3 +57298,6 @@
 {"minutes_left": 7.91, "price": 0.983, "queue": 0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC020100-00", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-02T05:52:09Z", "type": "kmaker_order"}
 {"fee": 0.0096, "outcome": "No", "price": 0.739, "shares": 5, "title": "Will Elon Musk post 340-359 tweets from November 27 to December 4, 2026?", "token": "66081706895258574337126170401365079344624677325094056072656052498959917757597", "track": "postcount_no", "ts": "2026-12-02T05:59:19Z", "type": "paper_buy"}
 {"filled": 10.0, "price": 0.91, "side": "no", "through": true, "ticker": "KXNFLEQBTTS-26DEC03KCLAR-Y", "track": "kalshi_patient", "ts": "2026-12-02T05:59:31Z", "type": "kpatient_fill"}
+{"filled": 10.0, "pnl": 0.17, "price": 0.983, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC020100-00", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-02T06:03:19Z", "type": "kmaker_fill"}
+{"pnl": 0.04, "price": 0.96, "shares": 1.0, "side": "no", "ticker": "KXNBAREB-26DEC01MEMPHI-MEMKMURRAY24-8", "track": "kalshi_patient", "ts": "2026-12-02T06:03:22Z", "type": "kpatient_result"}
+{"pnl": 0.3, "price": 0.97, "shares": 10.0, "side": "no", "ticker": "KXNHLFIRSTGOAL-26DEC01MINANA-MINBBRINK10", "track": "kalshi_patient", "ts": "2026-12-02T06:03:22Z", "type": "kpatient_result"}
