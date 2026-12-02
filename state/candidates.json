@@ -1,1159 +1,149 @@
 {
  "claude": [
   {
-   "days": 31.0,
+   "days": 30.1,
    "fee_rate": 0.01,
-   "liquidity": 49627,
+   "liquidity": 16785,
    "outcome": "No",
-   "price": 0.9315,
-   "slug": "will-jensen-huang-be-time-person-of-the-year-2026",
-   "theme": null,
-   "title": "Will Jensen Huang be TIME Person of the Year 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.0,
-   "liquidity": 24535,
-   "outcome": "No",
-   "price": 0.9695,
-   "slug": "saudi-airspace-closed-by-december-31-2026",
-   "theme": "middle east",
-   "title": "Will Saudi airspace be closed by December 31?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.0,
-   "liquidity": 28707,
-   "outcome": "No",
-   "price": 0.9575,
-   "slug": "will-iran-withdraw-from-the-npt-before-2027",
-   "theme": "middle east",
-   "title": "Will Iran withdraw from the NPT before 2027?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.0,
-   "liquidity": 43005,
-   "outcome": "No",
-   "price": 0.965,
-   "slug": "natoeu-troops-fighting-in-ukraine-by-december-31-2026",
-   "theme": "russia-ukraine",
-   "title": "NATO/EU troops fighting in Ukraine by December 31, 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.05,
-   "liquidity": 54611,
-   "outcome": "No",
-   "price": 0.945,
-   "slug": "will-fc-cincinnati-win-the-2026-mls-cup",
-   "theme": null,
-   "title": "Will FC Cincinnati win the 2026 MLS Cup?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.0,
-   "liquidity": 38909,
-   "outcome": "No",
-   "price": 0.955,
-   "slug": "will-a-1-year-enrichment-moratorium-be-in-a-us-iran-deal-in-2026-20260623023201635",
-   "theme": "middle east",
-   "title": "Will a 1+ Year Enrichment Moratorium be in a US-Iran deal in 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.0,
-   "liquidity": 70784,
-   "outcome": "No",
-   "price": 0.915,
-   "slug": "russia-x-ukraine-ceasefire-agreement-by-december-31-2026",
-   "theme": "russia-ukraine",
-   "title": "Russia x Ukraine ceasefire agreement by December 31, 2026?"
-  },
-  {
-   "days": 35.0,
-   "fee_rate": 0.05,
-   "liquidity": 11807,
-   "outcome": "No",
-   "price": 0.91,
-   "slug": "will-openais-valuation-hit-low-800b-by-december-31-852-948",
-   "theme": null,
-   "title": "Will OpenAI's valuation hit (LOW) $800B by December 31?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.01,
-   "liquidity": 53666,
-   "outcome": "No",
-   "price": 0.945,
-   "slug": "marco-rubio-out-as-secretary-of-state-by-december-31-2026",
-   "theme": null,
-   "title": "Marco Rubio out as Secretary of State by December 31, 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.0,
-   "liquidity": 11363,
-   "outcome": "No",
-   "price": 0.9575,
-   "slug": "will-russia-enter-kramatorsk-by-december-31-2026",
-   "theme": "russia-ukraine",
-   "title": "Will Russia enter Kramatorsk by December 31, 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.01,
-   "liquidity": 23716,
-   "outcome": "No",
-   "price": 0.9665,
-   "slug": "will-robert-f-kennedy-jr-leave-the-trump-administration-before-2027",
-   "theme": "us politics",
-   "title": "Will Robert F. Kennedy Jr. leave the Trump administration before 2027?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.0,
-   "liquidity": 98629,
-   "outcome": "No",
-   "price": 0.955,
-   "slug": "iran-leadership-change-by-december-31-974-976-658-482-568-685-996-469-827",
-   "theme": "middle east",
-   "title": "Iran leadership change by December 31, 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.0,
-   "liquidity": 178607,
-   "outcome": "No",
-   "price": 0.9595,
-   "slug": "bab-el-mandeb-strait-effectively-closed-by-december-31-983-117-222-252",
-   "theme": "middle east",
-   "title": "Bab el-Mandeb Strait effectively closed by December 31?"
-  },
-  {
-   "days": 30.7,
-   "fee_rate": 0.0,
-   "liquidity": 97850,
-   "outcome": "No",
-   "price": 0.9545,
-   "slug": "russia-x-ukraine-ceasefire-by-december-31-2026",
-   "theme": "russia-ukraine",
-   "title": "Russia x Ukraine ceasefire by December 31, 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.05,
-   "liquidity": 208039,
-   "outcome": "No",
-   "price": 0.949,
-   "slug": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
-   "theme": null,
-   "title": "Jensen Huang announced resignation or removal again by December 31, 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.0,
-   "liquidity": 15326,
-   "outcome": "No",
-   "price": 0.9675,
-   "slug": "european-country-agrees-to-give-ukraine-security-guarantee-by-december-31",
-   "theme": "russia-ukraine",
-   "title": "European country agrees to give Ukraine security guarantee by December 31, 2026?"
-  },
-  {
-   "days": 35.0,
-   "fee_rate": 0.05,
-   "liquidity": 14637,
-   "outcome": "No",
-   "price": 0.9185,
-   "slug": "will-openais-valuation-hit-low-750b-by-december-31-995-138",
-   "theme": null,
-   "title": "Will OpenAI's valuation hit (LOW) $750B by December 31?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.05,
-   "liquidity": 149659,
-   "outcome": "No",
-   "price": 0.9405,
-   "slug": "will-nvidia-be-the-largest-company-in-the-world-by-market-cap-on-december-31-244",
-   "theme": null,
-   "title": "Will NVIDIA be the largest company in the world by market cap on December 31?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.0,
-   "liquidity": 37035,
-   "outcome": "No",
-   "price": 0.9585,
-   "slug": "will-zelenskyy-talk-to-putin-by-december-31-992-711",
-   "theme": "russia-ukraine",
-   "title": "Will Zelenskyy talk to Putin by December 31?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.0,
-   "liquidity": 27107,
-   "outcome": "No",
-   "price": 0.9515,
-   "slug": "foreign-intervention-in-gaza-by-december-31-775",
-   "theme": "middle east",
-   "title": "Foreign intervention in Gaza by December 31?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.01,
-   "liquidity": 13792,
-   "outcome": "No",
-   "price": 0.962,
+   "price": 0.967,
    "slug": "insurrection-act-invoked-by-december-31-184-556",
    "theme": null,
    "title": "Insurrection Act invoked by December 31?"
   },
   {
-   "days": 31.0,
+   "days": 34.1,
    "fee_rate": 0.05,
-   "liquidity": 19451,
+   "liquidity": 14621,
    "outcome": "No",
-   "price": 0.9645,
-   "slug": "will-a-chinese-company-have-the-best-ai-model-by-december-31",
+   "price": 0.94,
+   "slug": "will-openais-valuation-hit-low-800b-by-december-31-852-948",
    "theme": null,
-   "title": "Will a Chinese company have the best AI model by December 31?"
+   "title": "Will OpenAI's valuation hit (LOW) $800B by December 31?"
   },
   {
-   "days": 31.0,
+   "days": 30.1,
    "fee_rate": 0.0,
-   "liquidity": 23238,
+   "liquidity": 106088,
    "outcome": "No",
-   "price": 0.945,
+   "price": 0.957,
+   "slug": "russia-x-ukraine-ceasefire-by-december-31-2026",
+   "theme": "russia-ukraine",
+   "title": "Russia x Ukraine ceasefire by December 31, 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.05,
+   "liquidity": 70104,
+   "outcome": "No",
+   "price": 0.933,
+   "slug": "will-ai-solve-2-more-millennium-prize-problems-in-2026",
+   "theme": null,
+   "title": "AI labs announce 2 Millennium solutions in 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.05,
+   "liquidity": 103296,
+   "outcome": "No",
+   "price": 0.9365,
+   "slug": "will-ai-solve-p-versus-np-in-2026",
+   "theme": null,
+   "title": "AI lab announces P vs NP solution in 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 29203,
+   "outcome": "No",
+   "price": 0.925,
+   "slug": "pedro-snchez-out-as-pm-of-spain-by-december-31-2026",
+   "theme": null,
+   "title": "Pedro S\u00e1nchez out as PM of Spain by December 31, 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 13382,
+   "outcome": "No",
+   "price": 0.9635,
+   "slug": "will-russia-enter-kramatorsk-by-december-31-2026",
+   "theme": "russia-ukraine",
+   "title": "Will Russia enter Kramatorsk by December 31, 2026?"
+  },
+  {
+   "days": 34.1,
+   "fee_rate": 0.05,
+   "liquidity": 32958,
+   "outcome": "No",
+   "price": 0.9555,
+   "slug": "will-anthropics-valuation-hit-low-700b-by-december-31-928",
+   "theme": null,
+   "title": "Will Anthropic's valuation hit (LOW) $700B by December 31?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.01,
+   "liquidity": 25861,
+   "outcome": "No",
+   "price": 0.951,
+   "slug": "will-the-upper-bound-of-the-target-federal-funds-rate-be-4pt5-at-the-end-of-2026-139",
+   "theme": null,
+   "title": "Will the upper bound of the target federal funds rate be \u2265 4.5% at the end of 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 28798,
+   "outcome": "No",
+   "price": 0.9535,
    "slug": "us-imports-russian-diesel-by-december-31",
    "theme": "russia-ukraine",
    "title": "US imports Russian diesel by December 31?"
   },
   {
-   "days": 31.0,
+   "days": 30.1,
    "fee_rate": 0.0,
-   "liquidity": 10279,
-   "outcome": "No",
-   "price": 0.968,
-   "slug": "will-azerbaijan-join-the-abraham-accords-before-2027",
-   "theme": null,
-   "title": "Will Azerbaijan join the Abraham Accords before 2027?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.05,
-   "liquidity": 51417,
-   "outcome": "No",
-   "price": 0.9075,
-   "slug": "will-fc-dallas-win-the-2026-mls-cup",
-   "theme": null,
-   "title": "Will FC Dallas win the 2026 MLS Cup?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.0,
-   "liquidity": 35007,
-   "outcome": "No",
-   "price": 0.925,
-   "slug": "china-x-philippines-military-clash-before-2027-20260723214807932",
-   "theme": "china",
-   "title": "China x Philippines military clash before 2027?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.01,
-   "liquidity": 11104,
+   "liquidity": 36579,
    "outcome": "No",
    "price": 0.945,
-   "slug": "will-kash-patel-leave-the-trump-administration-before-2027",
-   "theme": "us politics",
-   "title": "Will Kash Patel leave the Trump administration before 2027?"
+   "slug": "will-iran-sabotage-undersea-internet-cables-by-december-31",
+   "theme": "middle east",
+   "title": "Will Iran sabotage undersea internet cables by December 31?"
   },
   {
-   "days": 31.0,
+   "days": 30.1,
    "fee_rate": 0.0,
-   "liquidity": 58702,
+   "liquidity": 26565,
    "outcome": "No",
-   "price": 0.966,
-   "slug": "will-ukraine-agree-to-cede-territory-to-russia-before-2027",
+   "price": 0.9655,
+   "slug": "trump-putin-and-zelensky-seen-together-before-2027",
    "theme": "russia-ukraine",
-   "title": "Will Ukraine agree to cede territory to Russia before 2027?"
+   "title": "Trump, Putin, and Zelensky seen together before 2027?"
   },
   {
-   "days": 31.0,
+   "days": 30.1,
    "fee_rate": 0.0,
-   "liquidity": 201452,
+   "liquidity": 44963,
    "outcome": "No",
-   "price": 0.9615,
-   "slug": "will-the-us-invade-iran-before-2027",
+   "price": 0.967,
+   "slug": "will-the-us-invade-a-latin-american-country-in-2026",
+   "theme": null,
+   "title": "Will the U.S. invade a Latin American country in 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 37847,
+   "outcome": "No",
+   "price": 0.9475,
+   "slug": "will-israel-strike-5-countries-in-november-2025",
    "theme": "middle east",
-   "title": "Will the U.S. invade Iran before 2027?"
+   "title": "Will Israel strike 5 countries in 2026?"
   },
   {
-   "days": 31.0,
-   "fee_rate": 0.0,
-   "liquidity": 68864,
-   "outcome": "No",
-   "price": 0.9585,
-   "slug": "ukraine-signs-peace-deal-with-russia-before-2027",
-   "theme": "russia-ukraine",
-   "title": "Ukraine signs peace deal with Russia by December 31, 2026?"
-  }
- ],
- "control_longshot": [
-  {
-   "days": 8.8,
-   "fee_rate": 0.01,
-   "liquidity": 1201341,
-   "outcome": "No",
-   "price": 0.0475,
-   "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
-   "theme": "us economy",
-   "title": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
-  },
-  {
-   "days": 7.8,
-   "fee_rate": 0.01,
-   "liquidity": 20598,
-   "outcome": "No",
-   "price": 0.09,
-   "slug": "will-the-bank-of-canada-increase-the-target-for-the-overnight-rate-by-25-bps-at-the-december-interest-rate-announcement-20260908230600013",
-   "theme": "us economy",
-   "title": "Will the Bank of Canada increase the target for the overnight rate by 25 bps at the December interest rate announcement?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 18977,
-   "outcome": "No",
-   "price": 0.07,
-   "slug": "ethereum-above-1500-on-december-7-2026",
-   "theme": null,
-   "title": "Will the price of Ethereum be above $1,500 on December 7?"
-  },
-  {
-   "days": 16.8,
-   "fee_rate": 0.01,
-   "liquidity": 16967,
-   "outcome": "No",
-   "price": 0.055,
-   "slug": "bank-of-japan-increases-interest-rates-by-25-bps-after-the-december-2026-meeting-20260918",
-   "theme": "us economy",
-   "title": "Bank of Japan increases interest rates by 25 bps after the December 2026 meeting?"
-  },
-  {
-   "days": 29.8,
-   "fee_rate": 0.01,
-   "liquidity": 14514,
-   "outcome": "No",
-   "price": 0.06,
-   "slug": "will-drake-be-the-top-artist-in-the-us-for-2026-20260714171850369",
-   "theme": null,
-   "title": "Will Drake be the top artist in the US for 2026?"
-  },
-  {
-   "days": 8.3,
-   "fee_rate": 0.01,
-   "liquidity": 8347,
-   "outcome": "No",
-   "price": 0.055,
-   "slug": "will-the-bank-of-brazil-make-no-change-to-the-target-for-the-selic-rate-at-the-december-meeting-20260918",
-   "theme": "latin america",
-   "title": "Will the Bank of Brazil make no change to the target for the Selic rate at the December meeting?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 7761,
-   "outcome": "No",
-   "price": 0.05,
-   "slug": "will-the-debut-be-nominated-for-best-motion-picture-musical-or-comedy-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will The Debut be nominated for Best Motion Picture \u2013 Musical or Comedy at the 84th Golden Globes?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 7300,
-   "outcome": "No",
-   "price": 0.09,
-   "slug": "will-elle-fanning-margo-s-got-money-troubles-be-nominated-for-best-actress-television-musical-or-comedy-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Elle Fanning be nominated for Best Actress \u2013 Television Musical or Comedy at the 84th Golden Globes?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 7189,
-   "outcome": "No",
-   "price": 0.065,
-   "slug": "will-andrew-scott-elsinore-be-nominated-for-best-actor-drama-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Andrew Scott be nominated for Best Actor \u2013 Drama at the 84th Golden Globes?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 6762,
-   "outcome": "No",
-   "price": 0.065,
-   "slug": "will-olivia-wilde-the-invite-be-nominated-for-best-actress-musical-or-comedy-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Olivia Wilde be nominated for Best Actress \u2013 Musical or Comedy at the 84th Golden Globes?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 6485,
-   "outcome": "No",
-   "price": 0.0315,
-   "slug": "will-jean-smart-hacks-be-nominated-for-best-actress-television-musical-or-comedy-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Jean Smart be nominated for Best Actress \u2013 Television Musical or Comedy at the 84th Golden Globes?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 6192,
-   "outcome": "No",
-   "price": 0.09,
-   "slug": "will-beef-be-nominated-for-best-television-limited-series-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Beef be nominated for Best Television Limited Series at the 84th Golden Globes?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 6034,
-   "outcome": "No",
-   "price": 0.055,
-   "slug": "xrp-above-0pt8-on-december-7-2026",
-   "theme": null,
-   "title": "Will the price of XRP be above $0.80 on December 7?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 5999,
-   "outcome": "No",
-   "price": 0.08,
-   "slug": "will-dtf-st-louis-be-nominated-for-best-television-limited-series-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will DTF St. Louis be nominated for Best Television Limited Series at the 84th Golden Globes?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 5964,
-   "outcome": "No",
-   "price": 0.042,
-   "slug": "xrp-above-0pt8-on-december-6-2026",
-   "theme": null,
-   "title": "Will the price of XRP be above $0.80 on December 6?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 5935,
-   "outcome": "No",
-   "price": 0.1,
-   "slug": "will-paul-giamatti-the-debut-be-nominated-for-best-supporting-actor-motion-picture-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Paul Giamatti be nominated for Best Supporting Actor \u2013 Motion Picture at the 84th Golden Globes?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 5623,
-   "outcome": "No",
-   "price": 0.09,
-   "slug": "solana-above-65-on-december-6-2026",
-   "theme": null,
-   "title": "Will the price of Solana be above $65 on December 6?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 5603,
-   "outcome": "No",
-   "price": 0.06,
-   "slug": "will-noah-wyle-the-pitt-be-nominated-for-best-actor-television-drama-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Noah Wyle be nominated for Best Actor \u2013 Television Drama at the 84th Golden Globes?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 5355,
-   "outcome": "No",
-   "price": 0.07,
-   "slug": "will-keri-russell-the-diplomat-be-nominated-for-best-actress-television-drama-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Keri Russell be nominated for Best Actress \u2013 Television Drama at the 84th Golden Globes?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 5075,
-   "outcome": "No",
-   "price": 0.05,
-   "slug": "will-widow-s-bay-be-nominated-for-best-television-series-comedy-or-musical-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Widow\u2019s Bay be nominated for Best Television Series \u2013 Comedy or Musical at the 84th Golden Globes?"
-  },
-  {
-   "days": 14.0,
+   "days": 53.8,
    "fee_rate": 0.05,
-   "liquidity": 85761,
-   "outcome": "Yes",
-   "price": 0.075,
-   "slug": "will-falcons-win-the-pgl-major-singapore-2026-1793811600000",
-   "theme": null,
-   "title": "Will Falcons Win the PGL Major Singapore 2026?"
-  },
-  {
-   "days": 29.8,
-   "fee_rate": 0.01,
-   "liquidity": 70025,
-   "outcome": "Yes",
-   "price": 0.0605,
-   "slug": "will-donald-trump-be-time-person-of-the-year-2026",
-   "theme": "us politics",
-   "title": "Will Donald Trump be TIME Person of the Year 2026?"
-  },
-  {
-   "days": 14.0,
-   "fee_rate": 0.05,
-   "liquidity": 67973,
-   "outcome": "Yes",
-   "price": 0.038,
-   "slug": "will-natus-vincere-win-the-pgl-major-singapore-2026-1793811600000",
-   "theme": null,
-   "title": "Will Natus Vincere Win the PGL Major Singapore 2026?"
-  },
-  {
-   "days": 9.8,
-   "fee_rate": 0.01,
-   "liquidity": 64247,
-   "outcome": "Yes",
-   "price": 0.0345,
-   "slug": "will-the-legend-of-zelda-ocarina-of-time-win-game-of-the-year-at-the-2026-game-awards-20260804145651099",
-   "theme": null,
-   "title": "Will The Legend of Zelda: Ocarina of Time win Game of the Year at the 2026 Game Awards?"
-  },
-  {
-   "days": 14.0,
-   "fee_rate": 0.05,
-   "liquidity": 58134,
-   "outcome": "Yes",
-   "price": 0.051,
-   "slug": "will-fut-win-the-pgl-major-singapore-2026-1793811600000",
-   "theme": null,
-   "title": "Will FUT Win the PGL Major Singapore 2026?"
-  },
-  {
-   "days": 7.8,
-   "fee_rate": 0.01,
-   "liquidity": 58121,
-   "outcome": "Yes",
-   "price": 0.09,
-   "slug": "will-the-bank-of-canada-make-no-change-to-the-target-for-the-overnight-rate-at-the-december-interest-rate-announcement-20260908230600014",
-   "theme": "us economy",
-   "title": "Will the Bank of Canada make no change to the target for the overnight rate at the December interest rate announcement?"
-  },
-  {
-   "days": 15.0,
-   "fee_rate": 0.0,
-   "liquidity": 52766,
-   "outcome": "Yes",
-   "price": 0.055,
-   "slug": "us-announces-end-of-iranian-blockade-by-december-15-2026",
-   "theme": "middle east",
-   "title": "US announces end of Iranian blockade by December 15, 2026?"
-  },
-  {
-   "days": 29.8,
-   "fee_rate": 0.01,
-   "liquidity": 39119,
-   "outcome": "Yes",
-   "price": 0.049,
-   "slug": "will-dario-amodei-be-time-person-of-the-year-2026",
-   "theme": null,
-   "title": "Will Dario Amodei be TIME Person of the Year 2026?"
-  },
-  {
-   "days": 29.8,
-   "fee_rate": 0.01,
-   "liquidity": 31599,
-   "outcome": "Yes",
-   "price": 0.065,
-   "slug": "will-pope-leo-xiv-be-time-person-of-the-year-2026",
-   "theme": null,
-   "title": "Will Pope Leo XIV be TIME Person of the Year 2026?"
-  },
-  {
-   "days": 29.8,
-   "fee_rate": 0.05,
-   "liquidity": 26903,
-   "outcome": "Yes",
-   "price": 0.036,
-   "slug": "will-gold-gc-hit-low-3000-by-end-of-december",
-   "theme": null,
-   "title": "Will Gold (GC) dip to (LOW) $3,000 by end of December?"
-  }
- ],
- "control_random": [
-  {
-   "days": 29.8,
-   "fee_rate": 0.01,
-   "liquidity": 26528,
-   "outcome": "Yes",
-   "price": 0.375,
-   "slug": "will-lindsay-clancy-be-the-1-searched-person-on-google-this-year-20260717214426299",
-   "theme": null,
-   "title": "Will Lindsay Clancy be the #1 searched person on Google this year?"
-  },
-  {
-   "days": 12.0,
-   "fee_rate": 0.01,
-   "liquidity": 63486,
-   "outcome": "Yes",
-   "price": 0.245,
-   "slug": "government-shutdown-by-december-12",
-   "theme": null,
-   "title": "Government shutdown by December 12?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 5823,
-   "outcome": "Yes",
-   "price": 0.785,
-   "slug": "will-olivia-colman-wicker-be-nominated-for-best-actress-musical-or-comedy-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Olivia Colman be nominated for Best Actress \u2013 Musical or Comedy at the 84th Golden Globes?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 19627,
-   "outcome": "Yes",
-   "price": 0.2,
-   "slug": "will-the-price-of-bitcoin-be-between-58000-60000-on-december-6-2026",
-   "theme": null,
-   "title": "Will the price of Bitcoin be between $58,000 and $60,000 on December 6?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 13466,
-   "outcome": "No",
-   "price": 0.715,
-   "slug": "will-the-price-of-ethereum-be-between-1600-1700-on-december-7-2026",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,600 and $1,700 on December 7?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 14849,
-   "outcome": "Yes",
-   "price": 0.3,
-   "slug": "will-the-price-of-ethereum-be-between-1600-1700-on-december-6-2026",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,600 and $1,700 on December 6?"
-  },
-  {
-   "days": 29.8,
-   "fee_rate": 0.01,
-   "liquidity": 54253,
-   "outcome": "No",
-   "price": 0.719,
-   "slug": "will-james-talarico-be-time-person-of-the-year-2026",
-   "theme": null,
-   "title": "Will James Talarico be TIME Person of the Year 2026?"
-  },
-  {
-   "days": 4.5,
-   "fee_rate": 0.01,
-   "liquidity": 14017,
-   "outcome": "No",
-   "price": 0.685,
-   "slug": "will-the-price-of-ethereum-be-between-1700-1800-on-december-5-2026",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,700 and $1,800 on December 5?"
-  },
-  {
-   "days": 14.0,
-   "fee_rate": 0.05,
-   "liquidity": 67989,
-   "outcome": "Yes",
-   "price": 0.305,
-   "slug": "will-vitality-win-the-pgl-major-singapore-2026-1793811600000",
-   "theme": null,
-   "title": "Will Vitality Win the PGL Major Singapore 2026?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 8649,
-   "outcome": "No",
-   "price": 0.2,
-   "slug": "will-samantha-morton-the-odyssey-be-nominated-for-best-supporting-actress-motion-picture-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Samantha Morton be nominated for Best Supporting Actress \u2013 Motion Picture at the 84th Golden Globes?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 14388,
-   "outcome": "Yes",
-   "price": 0.27,
-   "slug": "will-the-price-of-ethereum-be-between-1700-1800-on-december-7-2026",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,700 and $1,800 on December 7?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 19118,
-   "outcome": "Yes",
-   "price": 0.22,
-   "slug": "will-the-price-of-bitcoin-be-between-60000-62000-on-december-6-2026",
-   "theme": null,
-   "title": "Will the price of Bitcoin be between $60,000 and $62,000 on December 6?"
-  },
-  {
-   "days": 19.3,
-   "fee_rate": 0.01,
-   "liquidity": 5343,
-   "outcome": "Yes",
-   "price": 0.78,
-   "slug": "will-avengers-doomsday-opening-weekend-box-office-be-at-least-400m",
-   "theme": null,
-   "title": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?"
-  },
-  {
-   "days": 8.8,
-   "fee_rate": 0.01,
-   "liquidity": 5944,
-   "outcome": "Yes",
-   "price": 0.2945,
-   "slug": "will-the-swiss-national-bank-increase-the-snb-policy-rate-by-25-bps-at-the-december-meeting",
-   "theme": null,
-   "title": "Will the Swiss National Bank increase the SNB policy rate by 25 bps at the December meeting?"
-  },
-  {
-   "days": 15.0,
-   "fee_rate": 0.0,
-   "liquidity": 26309,
-   "outcome": "No",
-   "price": 0.39,
-   "slug": "next-israeli-government-formed-by-december-15-2026",
-   "theme": "middle east",
-   "title": "Next Israeli government formed by December 15, 2026?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 14926,
-   "outcome": "Yes",
-   "price": 0.28,
-   "slug": "will-the-price-of-ethereum-be-between-1700-1800-on-december-6-2026",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,700 and $1,800 on December 6?"
-  },
-  {
-   "days": 29.8,
-   "fee_rate": 0.05,
-   "liquidity": 25629,
-   "outcome": "Yes",
-   "price": 0.55,
-   "slug": "will-gold-gc-hit-low-3500-by-end-of-december",
-   "theme": null,
-   "title": "Will Gold (GC) dip to (LOW) $3,500 by end of December?"
-  },
-  {
-   "days": 16.8,
-   "fee_rate": 0.01,
-   "liquidity": 17319,
-   "outcome": "Yes",
-   "price": 0.795,
-   "slug": "bank-of-england-increases-interest-rates-by-25-bps-after-december-2026-meeting",
-   "theme": "us economy",
-   "title": "Bank of England increases interest rates by 25 bps after December 2026 meeting?"
-  }
- ],
- "fade_rally": [
-  {
-   "days": 30.5,
-   "fee_rate": 0.01,
-   "liquidity": 21945,
-   "outcome": "Yes",
-   "price": 0.655,
-   "slug": "jon-ossoff-democratic-nomination-odds-leader-on-december-31",
-   "theme": "us politics",
-   "title": "Jon Ossoff Democratic nomination odds leader on December 31?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.05,
-   "liquidity": 17895,
-   "outcome": "Yes",
-   "price": 0.485,
-   "slug": "will-ai-solve-1-more-millennium-prize-problem-in-2026",
-   "theme": null,
-   "title": "AI labs announce 1 Millennium solution in 2026?"
-  },
-  {
-   "days": 35.0,
-   "fee_rate": 0.05,
-   "liquidity": 32739,
-   "outcome": "No",
-   "price": 0.665,
-   "slug": "will-anthropics-valuation-hit-high-1pt75t-by-december-31-328",
-   "theme": null,
-   "title": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.05,
-   "liquidity": 39748,
-   "outcome": "Yes",
-   "price": 0.515,
-   "slug": "will-ai-solve-the-riemann-hypothesis-in-2026",
-   "theme": null,
-   "title": "AI lab announces Riemann Hypothesis solution in 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.05,
-   "liquidity": 24084,
-   "outcome": "No",
-   "price": 0.632,
-   "slug": "will-ai-solve-0-more-millennium-prize-problems-in-2026",
-   "theme": null,
-   "title": "AI labs announce 0 Millennium solutions in 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.05,
-   "liquidity": 22988,
-   "outcome": "Yes",
-   "price": 0.629,
-   "slug": "will-an-ai-lab-announce-another-millennium-prize-solution-by-december-31-2026",
-   "theme": null,
-   "title": "Will an AI lab announce another Millennium Prize solution by December 31, 2026?"
-  }
- ],
- "fav_bigvol_85_95": [
-  {
-   "days": 31.0,
-   "fee_rate": 0.05,
-   "liquidity": 208039,
-   "outcome": "No",
-   "price": 0.949,
-   "slug": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
-   "theme": null,
-   "title": "Jensen Huang announced resignation or removal again by December 31, 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.0,
-   "liquidity": 161805,
-   "outcome": "No",
-   "price": 0.867,
-   "slug": "us-announces-end-of-iranian-blockade-by-december-31-2026-20260727171803489-375-949-645-919-269-157-255-857",
-   "theme": "middle east",
-   "title": "US announces end of Iranian blockade by December 31, 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.05,
-   "liquidity": 149659,
-   "outcome": "No",
-   "price": 0.9405,
-   "slug": "will-nvidia-be-the-largest-company-in-the-world-by-market-cap-on-december-31-244",
-   "theme": null,
-   "title": "Will NVIDIA be the largest company in the world by market cap on December 31?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.01,
-   "liquidity": 129171,
-   "outcome": "No",
-   "price": 0.9015,
-   "slug": "will-bitcoin-dip-to-45000-by-december-31-2026-674-923-755-971-998-525-926-245-316-517-544-589-965-923-986-841-815-224-586-231-289-533-573",
-   "theme": null,
-   "title": "Will Bitcoin dip to $45,000 by December 31, 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.01,
-   "liquidity": 128809,
-   "outcome": "No",
-   "price": 0.915,
-   "slug": "will-delcy-rodrguez-be-the-leader-of-venezuela-end-of-2026",
-   "theme": "latin america",
-   "title": "Will Delcy Rodr\u00edguez be the leader of Venezuela end of 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.01,
-   "liquidity": 128509,
-   "outcome": "No",
-   "price": 0.9415,
-   "slug": "will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
-   "theme": null,
-   "title": "Will Bitcoin dip to $40,000 by December 31, 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.01,
-   "liquidity": 84000,
-   "outcome": "No",
-   "price": 0.945,
-   "slug": "will-ethereum-dip-to-1000-by-december-31-2026-273-175",
-   "theme": null,
-   "title": "Will Ethereum dip to $1,000 by December 31, 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.0,
-   "liquidity": 70784,
-   "outcome": "No",
-   "price": 0.915,
-   "slug": "russia-x-ukraine-ceasefire-agreement-by-december-31-2026",
-   "theme": "russia-ukraine",
-   "title": "Russia x Ukraine ceasefire agreement by December 31, 2026?"
-  },
-  {
-   "days": 54.8,
-   "fee_rate": 0.05,
-   "liquidity": 68848,
-   "outcome": "No",
-   "price": 0.9165,
-   "slug": "will-minnesota-vikings-win-the-2027-nfl-nfc-championship-884",
-   "theme": null,
-   "title": "Will Minnesota Vikings win the 2027 NFL NFC Championship?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.01,
-   "liquidity": 61312,
-   "outcome": "No",
-   "price": 0.92,
-   "slug": "pete-hegseth-out-as-secretary-of-defense-by-december-31",
-   "theme": null,
-   "title": "Pete Hegseth out as Secretary of Defense by December 31?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.05,
-   "liquidity": 61126,
-   "outcome": "No",
-   "price": 0.8815,
-   "slug": "will-charlotte-fc-win-the-2026-mls-cup",
-   "theme": null,
-   "title": "Will Charlotte FC win the 2026 MLS Cup?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.05,
-   "liquidity": 54611,
-   "outcome": "No",
-   "price": 0.945,
-   "slug": "will-fc-cincinnati-win-the-2026-mls-cup",
-   "theme": null,
-   "title": "Will FC Cincinnati win the 2026 MLS Cup?"
-  },
-  {
-   "days": 35.0,
-   "fee_rate": 0.05,
-   "liquidity": 50974,
-   "outcome": "No",
-   "price": 0.895,
-   "slug": "will-anthropics-valuation-hit-high-2pt0t-by-december-31-922",
-   "theme": null,
-   "title": "Will Anthropic's valuation hit (HIGH) $2.0T by December 31?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.01,
-   "liquidity": 67514,
-   "outcome": "Yes",
-   "price": 0.905,
-   "slug": "will-nicols-maduro-be-the-leader-of-venezuela-end-of-2026",
-   "theme": "latin america",
-   "title": "Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.05,
-   "liquidity": 66308,
-   "outcome": "Yes",
-   "price": 0.9305,
-   "slug": "will-apple-be-the-largest-company-in-the-world-by-market-cap-on-december-31-291",
-   "theme": null,
-   "title": "Will Apple be the largest company in the world by market cap on December 31?"
-  }
- ],
- "fav_cut_losses": [
-  {
-   "days": 55.8,
-   "fee_rate": 0.05,
-   "liquidity": 239659,
-   "outcome": "No",
-   "price": 0.8685,
-   "slug": "will-texas-longhorns-win-the-2027-cfp-national-championship",
-   "theme": null,
-   "title": "Will Texas Longhorns win the 2027 CFP National Championship?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.05,
-   "liquidity": 195183,
-   "outcome": "No",
-   "price": 0.885,
-   "slug": "kimberly-powell-announced-resignation-or-removal-by-december-31-2026",
-   "theme": null,
-   "title": "Kimberly Powell announced resignation or removal by December 31, 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.0,
-   "liquidity": 161805,
-   "outcome": "No",
-   "price": 0.867,
-   "slug": "us-announces-end-of-iranian-blockade-by-december-31-2026-20260727171803489-375-949-645-919-269-157-255-857",
-   "theme": "middle east",
-   "title": "US announces end of Iranian blockade by December 31, 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.01,
-   "liquidity": 129171,
-   "outcome": "No",
-   "price": 0.9015,
-   "slug": "will-bitcoin-dip-to-45000-by-december-31-2026-674-923-755-971-998-525-926-245-316-517-544-589-965-923-986-841-815-224-586-231-289-533-573",
-   "theme": null,
-   "title": "Will Bitcoin dip to $45,000 by December 31, 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.01,
-   "liquidity": 128809,
-   "outcome": "No",
-   "price": 0.915,
-   "slug": "will-delcy-rodrguez-be-the-leader-of-venezuela-end-of-2026",
-   "theme": "latin america",
-   "title": "Will Delcy Rodr\u00edguez be the leader of Venezuela end of 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.01,
-   "liquidity": 96656,
-   "outcome": "No",
-   "price": 0.9235,
-   "slug": "will-7-or-more-jensen-huang-affairs-be-reported-by-december-31",
-   "theme": null,
-   "title": "Will 7 or more Jensen Huang affairs be reported by December 31?"
-  },
-  {
-   "days": 14.0,
-   "fee_rate": 0.05,
-   "liquidity": 85761,
-   "outcome": "No",
-   "price": 0.925,
-   "slug": "will-falcons-win-the-pgl-major-singapore-2026-1793811600000",
-   "theme": null,
-   "title": "Will Falcons Win the PGL Major Singapore 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.01,
-   "liquidity": 72382,
-   "outcome": "No",
-   "price": 0.905,
-   "slug": "will-pete-hegseth-leave-the-trump-administration-before-2027",
-   "theme": "us politics",
-   "title": "Will Pete Hegseth leave the Trump administration before 2027?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.01,
-   "liquidity": 71384,
-   "outcome": "No",
-   "price": 0.915,
-   "slug": "howard-lutnick-out-as-secretary-of-commerce-by-december-31",
-   "theme": null,
-   "title": "Howard Lutnick out as Secretary of Commerce by December 31?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.0,
-   "liquidity": 70784,
-   "outcome": "No",
-   "price": 0.915,
-   "slug": "russia-x-ukraine-ceasefire-agreement-by-december-31-2026",
-   "theme": "russia-ukraine",
-   "title": "Russia x Ukraine ceasefire agreement by December 31, 2026?"
-  },
-  {
-   "days": 54.8,
-   "fee_rate": 0.05,
-   "liquidity": 68848,
-   "outcome": "No",
-   "price": 0.9165,
-   "slug": "will-minnesota-vikings-win-the-2027-nfl-nfc-championship-884",
-   "theme": null,
-   "title": "Will Minnesota Vikings win the 2027 NFL NFC Championship?"
-  },
-  {
-   "days": 14.0,
-   "fee_rate": 0.05,
-   "liquidity": 67745,
-   "outcome": "No",
-   "price": 0.855,
-   "slug": "will-spirit-win-the-pgl-major-singapore-2026-1793811600000",
-   "theme": null,
-   "title": "Will Spirit Win the PGL Major Singapore 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.01,
-   "liquidity": 61312,
-   "outcome": "No",
-   "price": 0.92,
-   "slug": "pete-hegseth-out-as-secretary-of-defense-by-december-31",
-   "theme": null,
-   "title": "Pete Hegseth out as Secretary of Defense by December 31?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.05,
-   "liquidity": 61126,
-   "outcome": "No",
-   "price": 0.8815,
-   "slug": "will-charlotte-fc-win-the-2026-mls-cup",
-   "theme": null,
-   "title": "Will Charlotte FC win the 2026 MLS Cup?"
-  },
-  {
-   "days": 7.8,
-   "fee_rate": 0.01,
-   "liquidity": 58121,
-   "outcome": "No",
-   "price": 0.91,
-   "slug": "will-the-bank-of-canada-make-no-change-to-the-target-for-the-overnight-rate-at-the-december-interest-rate-announcement-20260908230600014",
-   "theme": "us economy",
-   "title": "Will the Bank of Canada make no change to the target for the overnight rate at the December interest rate announcement?"
-  },
-  {
-   "days": 54.8,
-   "fee_rate": 0.05,
-   "liquidity": 57642,
+   "liquidity": 60622,
    "outcome": "No",
    "price": 0.914,
    "slug": "will-detroit-lions-win-the-2027-nfl-nfc-championship-721",
@@ -1161,1650 +151,777 @@
    "title": "Will Detroit Lions win the 2027 NFL NFC Championship?"
   },
   {
-   "days": 55.8,
-   "fee_rate": 0.05,
-   "liquidity": 56271,
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 15921,
    "outcome": "No",
-   "price": 0.9185,
-   "slug": "will-miami-hurricanes-win-the-2027-cfp-national-championship",
-   "theme": null,
-   "title": "Will Miami Hurricanes win the 2027 CFP National Championship?"
+   "price": 0.9335,
+   "slug": "israel-x-hamas-ceasefire-phase-ii-by-december-31-632",
+   "theme": "middle east",
+   "title": "Israel x Hamas Ceasefire Phase II by December 31?"
   },
   {
-   "days": 31.0,
-   "fee_rate": 0.0,
-   "liquidity": 54657,
+   "days": 30.1,
+   "fee_rate": 0.01,
+   "liquidity": 45140,
    "outcome": "No",
-   "price": 0.8535,
-   "slug": "russia-military-action-against-eu-country-by-december-31-2026",
+   "price": 0.96,
+   "slug": "will-inflation-reach-more-than-4pt5-in-2026",
+   "theme": "us economy",
+   "title": "Will inflation reach more than 4.5% in 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 12628,
+   "outcome": "No",
+   "price": 0.9595,
+   "slug": "us-recognizes-russian-sovereignty-over-ukraine-before-2027",
    "theme": "russia-ukraine",
-   "title": "Russia military action against an EU country by December 31, 2026?"
+   "title": "US recognizes Russian sovereignty over Ukraine by December 31, 2026?"
   },
   {
-   "days": 31.0,
+   "days": 30.1,
    "fee_rate": 0.01,
-   "liquidity": 54134,
+   "liquidity": 79856,
    "outcome": "No",
-   "price": 0.928,
-   "slug": "will-solana-dip-to-40-by-december-31-2026-343-482",
+   "price": 0.951,
+   "slug": "will-jensen-huang-be-time-person-of-the-year-2026",
    "theme": null,
-   "title": "Will Solana dip to $40 by December 31, 2026?"
+   "title": "Will Jensen Huang be TIME Person of the Year 2026?"
   },
   {
-   "days": 31.0,
-   "fee_rate": 0.01,
-   "liquidity": 52551,
-   "outcome": "No",
-   "price": 0.87,
-   "slug": "will-solana-dip-to-50-by-december-31-2026-from-june-8",
-   "theme": null,
-   "title": "Will Solana dip to $50 by December 31, 2026?"
-  },
-  {
-   "days": 31.0,
+   "days": 30.1,
    "fee_rate": 0.05,
-   "liquidity": 51417,
+   "liquidity": 26656,
    "outcome": "No",
-   "price": 0.9075,
-   "slug": "will-fc-dallas-win-the-2026-mls-cup",
-   "theme": null,
-   "title": "Will FC Dallas win the 2026 MLS Cup?"
-  },
-  {
-   "days": 35.0,
-   "fee_rate": 0.05,
-   "liquidity": 50974,
-   "outcome": "No",
-   "price": 0.895,
-   "slug": "will-anthropics-valuation-hit-high-2pt0t-by-december-31-922",
-   "theme": null,
-   "title": "Will Anthropic's valuation hit (HIGH) $2.0T by December 31?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.01,
-   "liquidity": 50934,
-   "outcome": "No",
-   "price": 0.925,
-   "slug": "will-hyperliquid-reach-100-by-december-31-2026",
-   "theme": null,
-   "title": "Will Hyperliquid reach $100 by December 31, 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.0,
-   "liquidity": 50497,
-   "outcome": "No",
-   "price": 0.925,
-   "slug": "us-iran-hormuz-agreement-by-december-31",
-   "theme": "middle east",
-   "title": "US-Iran Hormuz Agreement by December 31, 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.05,
-   "liquidity": 49698,
-   "outcome": "No",
-   "price": 0.888,
-   "slug": "will-columbus-crew-win-the-2026-mls-cup",
-   "theme": null,
-   "title": "Will Columbus Crew win the 2026 MLS Cup?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.05,
-   "liquidity": 48476,
-   "outcome": "No",
-   "price": 0.922,
-   "slug": "will-philadelphia-union-win-the-2026-mls-cup",
-   "theme": null,
-   "title": "Will Philadelphia Union win the 2026 MLS Cup?"
-  },
-  {
-   "days": 30.5,
-   "fee_rate": 0.05,
-   "liquidity": 46910,
-   "outcome": "No",
-   "price": 0.875,
-   "slug": "will-anthropic-have-the-best-ai-model-at-the-end-of-december-2026",
-   "theme": null,
-   "title": "Will Anthropic have the best AI model at the end of December 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.0,
-   "liquidity": 45327,
-   "outcome": "No",
-   "price": 0.885,
-   "slug": "iran-full-airspace-closure-by-december-31-20260727170429885",
-   "theme": "middle east",
-   "title": "Iran full airspace closure by December 31?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.0,
-   "liquidity": 39706,
-   "outcome": "No",
-   "price": 0.9255,
-   "slug": "us-strike-on-cuba-by-december-31",
-   "theme": null,
-   "title": "US strike on Cuba by December 31?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.0,
-   "liquidity": 39358,
-   "outcome": "No",
-   "price": 0.885,
-   "slug": "nato-x-russia-military-clash-by-december-31-2026-244-538-582",
-   "theme": "russia-ukraine",
-   "title": "NATO x Russia military clash by December 31, 2026?"
-  }
- ],
- "fav_fee_free": [
-  {
-   "days": 15.0,
-   "fee_rate": 0.0,
-   "liquidity": 52766,
-   "outcome": "No",
-   "price": 0.945,
-   "slug": "us-announces-end-of-iranian-blockade-by-december-15-2026",
-   "theme": "middle east",
-   "title": "US announces end of Iranian blockade by December 15, 2026?"
-  }
- ],
- "fav_mid_80_90": [
-  {
-   "days": 31.0,
-   "fee_rate": 0.05,
-   "liquidity": 195183,
-   "outcome": "No",
-   "price": 0.885,
-   "slug": "kimberly-powell-announced-resignation-or-removal-by-december-31-2026",
-   "theme": null,
-   "title": "Kimberly Powell announced resignation or removal by December 31, 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.0,
-   "liquidity": 161805,
-   "outcome": "No",
-   "price": 0.867,
-   "slug": "us-announces-end-of-iranian-blockade-by-december-31-2026-20260727171803489-375-949-645-919-269-157-255-857",
-   "theme": "middle east",
-   "title": "US announces end of Iranian blockade by December 31, 2026?"
-  },
-  {
-   "days": 38.0,
-   "fee_rate": 0.01,
-   "liquidity": 99109,
-   "outcome": "No",
-   "price": 0.8285,
-   "slug": "will-avengers-doomsday-be-the-top-grossing-movie-of-2026",
-   "theme": null,
-   "title": "Will Avengers: Doomsday be the top grossing movie of 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.01,
-   "liquidity": 92823,
-   "outcome": "No",
-   "price": 0.815,
-   "slug": "will-ethereum-dip-to-1250-by-december-31-2026-from-june-8",
-   "theme": null,
-   "title": "Will Ethereum dip to $1,250 by December 31, 2026?"
-  },
-  {
-   "days": 14.0,
-   "fee_rate": 0.05,
-   "liquidity": 84878,
-   "outcome": "No",
-   "price": 0.825,
-   "slug": "will-mouz-win-the-pgl-major-singapore-2026-1793811600000",
-   "theme": null,
-   "title": "Will MOUZ Win the PGL Major Singapore 2026?"
-  },
-  {
-   "days": 14.0,
-   "fee_rate": 0.05,
-   "liquidity": 82240,
-   "outcome": "No",
-   "price": 0.845,
-   "slug": "will-furia-win-the-pgl-major-singapore-2026-1793811600000",
-   "theme": null,
-   "title": "Will FURIA Win the PGL Major Singapore 2026?"
-  },
-  {
-   "days": 14.0,
-   "fee_rate": 0.05,
-   "liquidity": 67745,
-   "outcome": "No",
-   "price": 0.855,
-   "slug": "will-spirit-win-the-pgl-major-singapore-2026-1793811600000",
-   "theme": null,
-   "title": "Will Spirit Win the PGL Major Singapore 2026?"
-  },
-  {
-   "days": 29.8,
-   "fee_rate": 0.01,
-   "liquidity": 66603,
-   "outcome": "No",
-   "price": 0.805,
-   "slug": "will-zohran-mamdani-be-time-person-of-the-year-2026",
-   "theme": null,
-   "title": "Will Zohran Mamdani be TIME Person of the Year 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.05,
-   "liquidity": 61126,
-   "outcome": "No",
-   "price": 0.8815,
+   "price": 0.901,
    "slug": "will-charlotte-fc-win-the-2026-mls-cup",
    "theme": null,
    "title": "Will Charlotte FC win the 2026 MLS Cup?"
   },
   {
-   "days": 31.0,
+   "days": 30.1,
    "fee_rate": 0.0,
-   "liquidity": 54657,
+   "liquidity": 43758,
    "outcome": "No",
-   "price": 0.8535,
-   "slug": "russia-military-action-against-eu-country-by-december-31-2026",
-   "theme": "russia-ukraine",
-   "title": "Russia military action against an EU country by December 31, 2026?"
+   "price": 0.954,
+   "slug": "us-strike-on-cuba-by-december-31",
+   "theme": null,
+   "title": "US strike on Cuba by December 31?"
   },
   {
-   "days": 31.0,
+   "days": 30.1,
    "fee_rate": 0.01,
-   "liquidity": 52551,
+   "liquidity": 92081,
    "outcome": "No",
-   "price": 0.87,
-   "slug": "will-solana-dip-to-50-by-december-31-2026-from-june-8",
+   "price": 0.9545,
+   "slug": "jensen-huang-divorce-in-2026",
    "theme": null,
-   "title": "Will Solana dip to $50 by December 31, 2026?"
+   "title": "Jensen Huang divorce by December 31, 2026?"
   },
   {
-   "days": 35.0,
-   "fee_rate": 0.05,
-   "liquidity": 50974,
-   "outcome": "No",
-   "price": 0.895,
-   "slug": "will-anthropics-valuation-hit-high-2pt0t-by-december-31-922",
-   "theme": null,
-   "title": "Will Anthropic's valuation hit (HIGH) $2.0T by December 31?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.05,
-   "liquidity": 49698,
-   "outcome": "No",
-   "price": 0.888,
-   "slug": "will-columbus-crew-win-the-2026-mls-cup",
-   "theme": null,
-   "title": "Will Columbus Crew win the 2026 MLS Cup?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.01,
-   "liquidity": 48189,
-   "outcome": "No",
-   "price": 0.81,
-   "slug": "will-abdul-el-sayed-be-time-person-of-the-year-2026",
-   "theme": null,
-   "title": "Will Abdul El-Sayed be TIME Person of the Year 2026?"
-  },
-  {
-   "days": 30.5,
-   "fee_rate": 0.05,
-   "liquidity": 46910,
-   "outcome": "No",
-   "price": 0.875,
-   "slug": "will-anthropic-have-the-best-ai-model-at-the-end-of-december-2026",
-   "theme": null,
-   "title": "Will Anthropic have the best AI model at the end of December 2026?"
-  },
-  {
-   "days": 31.0,
+   "days": 30.1,
    "fee_rate": 0.0,
-   "liquidity": 45327,
+   "liquidity": 31790,
    "outcome": "No",
-   "price": 0.885,
-   "slug": "iran-full-airspace-closure-by-december-31-20260727170429885",
-   "theme": "middle east",
-   "title": "Iran full airspace closure by December 31?"
+   "price": 0.912,
+   "slug": "edi-rama-out-as-albania-pm-in-2026",
+   "theme": null,
+   "title": "Edi Rama out as Albania PM in 2026?"
   },
   {
-   "days": 31.0,
+   "days": 30.1,
    "fee_rate": 0.0,
-   "liquidity": 39358,
-   "outcome": "No",
-   "price": 0.885,
-   "slug": "nato-x-russia-military-clash-by-december-31-2026-244-538-582",
-   "theme": "russia-ukraine",
-   "title": "NATO x Russia military clash by December 31, 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.05,
-   "liquidity": 39319,
-   "outcome": "No",
-   "price": 0.84,
-   "slug": "ai-industry-downturn-by-december-31-2026-857",
-   "theme": null,
-   "title": "AI bubble burst in 2026?"
-  },
-  {
-   "days": 30.8,
-   "fee_rate": 0.0,
-   "liquidity": 34002,
-   "outcome": "No",
-   "price": 0.895,
-   "slug": "us-x-iran-diplomatic-meeting-by-december-31-2026-20260922",
-   "theme": "middle east",
-   "title": "Next US-Iran senior diplomatic meeting by December 31, 2026?"
-  },
-  {
-   "days": 30.7,
-   "fee_rate": 0.0,
-   "liquidity": 32527,
-   "outcome": "No",
-   "price": 0.875,
-   "slug": "russia-x-ukraine-energy-ceasefire-agreement-by-december-31-2026",
-   "theme": "russia-ukraine",
-   "title": "Russia x Ukraine energy ceasefire agreement by December 31, 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.01,
-   "liquidity": 32142,
-   "outcome": "No",
-   "price": 0.885,
-   "slug": "will-5-jensen-huang-affairs-be-reported-by-december-31",
-   "theme": null,
-   "title": "Will 5 Jensen Huang affairs be reported by December 31?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.0,
-   "liquidity": 28470,
-   "outcome": "No",
-   "price": 0.855,
-   "slug": "israeli-airspace-closed-by-december-31-2026",
-   "theme": "middle east",
-   "title": "Israeli airspace closed by December 31, 2026?"
-  },
-  {
-   "days": 35.0,
-   "fee_rate": 0.05,
-   "liquidity": 28322,
-   "outcome": "No",
-   "price": 0.8845,
-   "slug": "will-anthropics-valuation-hit-low-800b-by-december-31-957-743",
-   "theme": null,
-   "title": "Will Anthropic's valuation hit (LOW) $800B by December 31?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.05,
-   "liquidity": 25302,
-   "outcome": "No",
-   "price": 0.8925,
-   "slug": "will-ai-solve-2-more-millennium-prize-problems-in-2026",
-   "theme": null,
-   "title": "AI labs announce 2 Millennium solutions in 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.0,
-   "liquidity": 24421,
-   "outcome": "No",
-   "price": 0.815,
-   "slug": "houthis-capture-taiz-city-by-december-31",
-   "theme": "middle east",
-   "title": "Houthis capture Taiz city by December 31?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.0,
-   "liquidity": 23646,
-   "outcome": "No",
-   "price": 0.83,
-   "slug": "houthis-enter-aden-by-december-31-2026",
-   "theme": "middle east",
-   "title": "Houthis enter Aden by December 31, 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.01,
-   "liquidity": 23614,
-   "outcome": "No",
-   "price": 0.8385,
-   "slug": "will-the-us-federal-government-take-a-stake-in-nvidia-corporation",
-   "theme": null,
-   "title": "Will the US federal government take a stake in NVIDIA Corporation?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.01,
-   "liquidity": 21949,
-   "outcome": "No",
-   "price": 0.84,
-   "slug": "ilhan-omar-federally-charged-by-december-31-2026",
-   "theme": null,
-   "title": "Ilhan Omar federally charged by December 31?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.0,
-   "liquidity": 21062,
-   "outcome": "No",
-   "price": 0.865,
-   "slug": "will-russia-enter-druzkhivka-by-december-31-2026",
-   "theme": "russia-ukraine",
-   "title": "Will Russia enter Druzkhivka by December 31, 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.0,
-   "liquidity": 19960,
-   "outcome": "No",
-   "price": 0.875,
-   "slug": "saudi-houthi-ceasefire-agreement-announced-by-december-31",
-   "theme": "middle east",
-   "title": "Saudi-Houthi ceasefire agreement announced by December 31?"
-  }
- ],
- "fav_short_90_95": [
-  {
-   "days": 14.0,
-   "fee_rate": 0.05,
-   "liquidity": 85761,
-   "outcome": "No",
-   "price": 0.925,
-   "slug": "will-falcons-win-the-pgl-major-singapore-2026-1793811600000",
-   "theme": null,
-   "title": "Will Falcons Win the PGL Major Singapore 2026?"
-  },
-  {
-   "days": 14.0,
-   "fee_rate": 0.05,
-   "liquidity": 58134,
-   "outcome": "No",
-   "price": 0.949,
-   "slug": "will-fut-win-the-pgl-major-singapore-2026-1793811600000",
-   "theme": null,
-   "title": "Will FUT Win the PGL Major Singapore 2026?"
-  },
-  {
-   "days": 7.8,
-   "fee_rate": 0.01,
-   "liquidity": 58121,
-   "outcome": "No",
-   "price": 0.91,
-   "slug": "will-the-bank-of-canada-make-no-change-to-the-target-for-the-overnight-rate-at-the-december-interest-rate-announcement-20260908230600014",
-   "theme": "us economy",
-   "title": "Will the Bank of Canada make no change to the target for the overnight rate at the December interest rate announcement?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 19336,
-   "outcome": "No",
-   "price": 0.905,
-   "slug": "will-the-price-of-bitcoin-be-between-64000-66000-on-december-6-2026",
-   "theme": null,
-   "title": "Will the price of Bitcoin be between $64,000 and $66,000 on December 6?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 18923,
-   "outcome": "No",
-   "price": 0.9445,
-   "slug": "will-the-price-of-bitcoin-be-between-66000-68000-on-december-7-2026",
-   "theme": null,
-   "title": "Will the price of Bitcoin be between $66,000 and $68,000 on December 7?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 18882,
-   "outcome": "No",
-   "price": 0.9025,
-   "slug": "bitcoin-above-66k-on-december-7-2026",
-   "theme": null,
-   "title": "Will the price of Bitcoin be above $66,000 on December 7?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 18578,
-   "outcome": "No",
-   "price": 0.918,
-   "slug": "ethereum-above-1900-on-december-7-2026",
-   "theme": null,
-   "title": "Will the price of Ethereum be above $1,900 on December 7?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 13989,
-   "outcome": "No",
-   "price": 0.95,
-   "slug": "will-the-price-of-ethereum-be-between-1400-1500-on-december-6-2026",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,400 and $1,500 on December 6?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 13756,
-   "outcome": "No",
-   "price": 0.95,
-   "slug": "will-the-price-of-bitcoin-be-between-54000-56000-on-december-7-2026",
-   "theme": null,
-   "title": "Will the price of Bitcoin be between $54,000 and $56,000 on December 7?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 13634,
-   "outcome": "No",
-   "price": 0.9415,
-   "slug": "will-the-price-of-ethereum-be-between-1900-2000-on-december-7-2026",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,900 and $2,000 on December 7?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 13625,
-   "outcome": "No",
-   "price": 0.95,
-   "slug": "will-the-price-of-ethereum-be-between-1400-1500-on-december-7-2026",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,400 and $1,500 on December 7?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 13624,
-   "outcome": "No",
-   "price": 0.949,
-   "slug": "will-the-price-of-ethereum-be-between-1900-2000-on-december-6-2026",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,900 and $2,000 on December 6?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 10963,
-   "outcome": "No",
-   "price": 0.915,
-   "slug": "will-anne-hathaway-the-devil-wears-prada-2-be-nominated-for-best-actress-musical-or-comedy-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Anne Hathaway be nominated for Best Actress \u2013 Musical or Comedy at the 84th Golden Globes?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 9516,
-   "outcome": "No",
-   "price": 0.944,
-   "slug": "will-primetime-be-nominated-for-best-motion-picture-musical-or-comedy-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Primetime be nominated for Best Motion Picture \u2013 Musical or Comedy at the 84th Golden Globes?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 8455,
-   "outcome": "No",
-   "price": 0.94,
-   "slug": "will-billy-crudup-the-morning-show-be-nominated-for-best-actor-television-drama-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Billy Crudup be nominated for Best Actor \u2013 Television Drama at the 84th Golden Globes?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 7633,
-   "outcome": "No",
-   "price": 0.95,
-   "slug": "will-rosalind-eleazar-misty-green-be-nominated-for-best-actress-musical-or-comedy-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Rosalind Eleazar be nominated for Best Actress \u2013 Musical or Comedy at the 84th Golden Globes?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 7221,
-   "outcome": "No",
-   "price": 0.95,
-   "slug": "will-natalie-portman-the-gallerist-be-nominated-for-best-actress-musical-or-comedy-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Natalie Portman be nominated for Best Actress \u2013 Musical or Comedy at the 84th Golden Globes?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 5988,
-   "outcome": "No",
-   "price": 0.925,
-   "slug": "xrp-above-1pt1-on-december-7-2026",
-   "theme": null,
-   "title": "Will the price of XRP be above $1.10 on December 7?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 5103,
-   "outcome": "No",
-   "price": 0.94,
-   "slug": "will-john-goodman-digger-be-nominated-for-best-supporting-actor-motion-picture-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will John Goodman be nominated for Best Supporting Actor \u2013 Motion Picture at the 84th Golden Globes?"
-  },
-  {
-   "days": 7.8,
-   "fee_rate": 0.01,
-   "liquidity": 20598,
-   "outcome": "Yes",
-   "price": 0.91,
-   "slug": "will-the-bank-of-canada-increase-the-target-for-the-overnight-rate-by-25-bps-at-the-december-interest-rate-announcement-20260908230600013",
-   "theme": "us economy",
-   "title": "Will the Bank of Canada increase the target for the overnight rate by 25 bps at the December interest rate announcement?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 18977,
-   "outcome": "Yes",
-   "price": 0.93,
-   "slug": "ethereum-above-1500-on-december-7-2026",
-   "theme": null,
-   "title": "Will the price of Ethereum be above $1,500 on December 7?"
-  },
-  {
-   "days": 8.3,
-   "fee_rate": 0.01,
-   "liquidity": 8347,
-   "outcome": "Yes",
-   "price": 0.945,
-   "slug": "will-the-bank-of-brazil-make-no-change-to-the-target-for-the-selic-rate-at-the-december-meeting-20260918",
-   "theme": "latin america",
-   "title": "Will the Bank of Brazil make no change to the target for the Selic rate at the December meeting?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 7761,
-   "outcome": "Yes",
-   "price": 0.95,
-   "slug": "will-the-debut-be-nominated-for-best-motion-picture-musical-or-comedy-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will The Debut be nominated for Best Motion Picture \u2013 Musical or Comedy at the 84th Golden Globes?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 7300,
-   "outcome": "Yes",
-   "price": 0.91,
-   "slug": "will-elle-fanning-margo-s-got-money-troubles-be-nominated-for-best-actress-television-musical-or-comedy-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Elle Fanning be nominated for Best Actress \u2013 Television Musical or Comedy at the 84th Golden Globes?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 7189,
-   "outcome": "Yes",
-   "price": 0.935,
-   "slug": "will-andrew-scott-elsinore-be-nominated-for-best-actor-drama-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Andrew Scott be nominated for Best Actor \u2013 Drama at the 84th Golden Globes?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 6762,
-   "outcome": "Yes",
-   "price": 0.935,
-   "slug": "will-olivia-wilde-the-invite-be-nominated-for-best-actress-musical-or-comedy-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Olivia Wilde be nominated for Best Actress \u2013 Musical or Comedy at the 84th Golden Globes?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 6192,
-   "outcome": "Yes",
-   "price": 0.91,
-   "slug": "will-beef-be-nominated-for-best-television-limited-series-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Beef be nominated for Best Television Limited Series at the 84th Golden Globes?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 6034,
-   "outcome": "Yes",
-   "price": 0.945,
-   "slug": "xrp-above-0pt8-on-december-7-2026",
-   "theme": null,
-   "title": "Will the price of XRP be above $0.80 on December 7?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 5999,
-   "outcome": "Yes",
-   "price": 0.92,
-   "slug": "will-dtf-st-louis-be-nominated-for-best-television-limited-series-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will DTF St. Louis be nominated for Best Television Limited Series at the 84th Golden Globes?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 5935,
-   "outcome": "Yes",
-   "price": 0.9,
-   "slug": "will-paul-giamatti-the-debut-be-nominated-for-best-supporting-actor-motion-picture-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Paul Giamatti be nominated for Best Supporting Actor \u2013 Motion Picture at the 84th Golden Globes?"
-  }
- ],
- "fav_short_95_98": [
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 19901,
-   "outcome": "No",
-   "price": 0.969,
-   "slug": "will-the-price-of-bitcoin-be-between-68000-70000-on-december-6-2026",
-   "theme": null,
-   "title": "Will the price of Bitcoin be between $68,000 and $70,000 on December 6?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 19583,
-   "outcome": "No",
-   "price": 0.951,
-   "slug": "will-the-price-of-bitcoin-be-between-66000-68000-on-december-6-2026",
-   "theme": null,
-   "title": "Will the price of Bitcoin be between $66,000 and $68,000 on December 6?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 19143,
-   "outcome": "No",
-   "price": 0.9565,
-   "slug": "will-the-price-of-bitcoin-be-greater-than-68000-on-december-7-2026",
-   "theme": null,
-   "title": "Will the price of Bitcoin be greater than $68,000 on December 7?"
-  },
-  {
-   "days": 4.5,
-   "fee_rate": 0.01,
-   "liquidity": 18975,
-   "outcome": "No",
-   "price": 0.957,
-   "slug": "will-the-price-of-bitcoin-be-between-66000-68000-on-december-5-2026",
-   "theme": null,
-   "title": "Will the price of Bitcoin be between $66,000 and $68,000 on December 5?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 18853,
-   "outcome": "No",
-   "price": 0.958,
-   "slug": "will-the-price-of-bitcoin-be-between-52000-54000-on-december-7-2026",
-   "theme": null,
-   "title": "Will the price of Bitcoin be between $52,000 and $54,000 on December 7?"
-  },
-  {
-   "days": 4.5,
-   "fee_rate": 0.01,
-   "liquidity": 14574,
-   "outcome": "No",
-   "price": 0.953,
-   "slug": "will-the-price-of-bitcoin-be-greater-than-68000-on-december-5-2026",
-   "theme": null,
-   "title": "Will the price of Bitcoin be greater than $68,000 on December 5?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 14351,
-   "outcome": "No",
-   "price": 0.96,
-   "slug": "will-kristen-wiig-palm-royale-be-nominated-for-best-actress-television-musical-or-comedy-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Kristen Wiig be nominated for Best Actress \u2013 Television Musical or Comedy at the 84th Golden Globes?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 14121,
-   "outcome": "No",
-   "price": 0.9745,
-   "slug": "will-the-price-of-ethereum-be-between-2000-2100-on-december-6-2026",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $2,000 and $2,100 on December 6?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 13989,
-   "outcome": "No",
-   "price": 0.95,
-   "slug": "will-the-price-of-ethereum-be-between-1400-1500-on-december-6-2026",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,400 and $1,500 on December 6?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 13756,
-   "outcome": "No",
-   "price": 0.95,
-   "slug": "will-the-price-of-bitcoin-be-between-54000-56000-on-december-7-2026",
-   "theme": null,
-   "title": "Will the price of Bitcoin be between $54,000 and $56,000 on December 7?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 13679,
-   "outcome": "No",
-   "price": 0.9795,
-   "slug": "will-the-price-of-bitcoin-be-less-than-50000-on-december-7-2026",
-   "theme": null,
-   "title": "Will the price of Bitcoin be less than $50,000 on December 7?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 13625,
-   "outcome": "No",
-   "price": 0.95,
-   "slug": "will-the-price-of-ethereum-be-between-1400-1500-on-december-7-2026",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,400 and $1,500 on December 7?"
-  },
-  {
-   "days": 3.5,
-   "fee_rate": 0.01,
-   "liquidity": 13326,
-   "outcome": "No",
-   "price": 0.9695,
-   "slug": "will-the-price-of-ethereum-be-between-1900-2000-on-december-4-2026",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,900 and $2,000 on December 4?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 12851,
-   "outcome": "No",
-   "price": 0.973,
-   "slug": "will-the-price-of-ethereum-be-between-2000-2100-on-december-7-2026",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $2,000 and $2,100 on December 7?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 12571,
-   "outcome": "No",
-   "price": 0.9665,
-   "slug": "will-the-studio-be-nominated-for-best-television-series-comedy-or-musical-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will The Studio be nominated for Best Television Series \u2013 Comedy or Musical at the 84th Golden Globes?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 12245,
-   "outcome": "No",
-   "price": 0.98,
-   "slug": "will-the-price-of-ethereum-be-greater-than-2100-on-december-6-2026",
-   "theme": null,
-   "title": "Will the price of Ethereum be greater than $2,100 on December 6?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 12189,
-   "outcome": "No",
-   "price": 0.9695,
-   "slug": "will-linda-cardellini-dtf-st-louis-be-nominated-for-best-actress-limited-series-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Linda Cardellini be nominated for Best Actress \u2013 Limited Series at the 84th Golden Globes?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 11621,
-   "outcome": "No",
-   "price": 0.979,
-   "slug": "will-the-price-of-ethereum-be-greater-than-2100-on-december-7-2026",
-   "theme": null,
-   "title": "Will the price of Ethereum be greater than $2,100 on December 7?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 11594,
-   "outcome": "No",
-   "price": 0.973,
-   "slug": "will-the-price-of-bitcoin-be-between-50000-52000-on-december-7-2026",
-   "theme": null,
-   "title": "Will the price of Bitcoin be between $50,000 and $52,000 on December 7?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 11431,
-   "outcome": "No",
-   "price": 0.977,
-   "slug": "will-the-price-of-ethereum-be-between-1300-1400-on-december-7-2026",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,300 and $1,400 on December 7?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 10728,
-   "outcome": "No",
-   "price": 0.9715,
-   "slug": "will-jaafar-jackson-michael-be-nominated-for-best-actor-musical-or-comedy-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Jaafar Jackson be nominated for Best Actor \u2013 Musical or Comedy at the 84th Golden Globes?"
-  },
-  {
-   "days": 4.5,
-   "fee_rate": 0.01,
-   "liquidity": 10258,
-   "outcome": "No",
-   "price": 0.9565,
-   "slug": "will-the-price-of-ethereum-be-between-1900-2000-on-december-5-2026",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,900 and $2,000 on December 5?"
-  },
-  {
-   "days": 6.0,
-   "fee_rate": 0.01,
-   "liquidity": 9886,
-   "outcome": "No",
-   "price": 0.979,
-   "slug": "will-xrp-reach-1pt3-november-30-december-6-2026",
-   "theme": null,
-   "title": "Will XRP reach $1.30 November 30-December 6?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 9685,
+   "liquidity": 18341,
    "outcome": "No",
    "price": 0.967,
-   "slug": "will-jodie-comer-stuffed-be-nominated-for-best-actress-musical-or-comedy-at-the-84th-golden-globes",
+   "slug": "zhang-youxia-sentenced-to-prison-before-2027",
    "theme": null,
-   "title": "Will Jodie Comer be nominated for Best Actress \u2013 Musical or Comedy at the 84th Golden Globes?"
+   "title": "Zhang Youxia sentenced to prison before 2027?"
   },
   {
-   "days": 7.0,
+   "days": 30.1,
    "fee_rate": 0.01,
-   "liquidity": 9242,
+   "liquidity": 11862,
    "outcome": "No",
-   "price": 0.971,
-   "slug": "will-odessa-a-zion-carrie-be-nominated-for-best-actress-limited-series-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Odessa A\u2019zion be nominated for Best Actress \u2013 Limited Series at the 84th Golden Globes?"
-  },
-  {
-   "days": 6.0,
-   "fee_rate": 0.01,
-   "liquidity": 8990,
-   "outcome": "No",
-   "price": 0.9695,
-   "slug": "will-xrp-reach-1pt2-november-30-december-6-2026",
-   "theme": null,
-   "title": "Will XRP reach $1.20 November 30-December 6?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 8529,
-   "outcome": "No",
-   "price": 0.971,
-   "slug": "will-michael-be-nominated-for-best-motion-picture-musical-or-comedy-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Michael be nominated for Best Motion Picture \u2013 Musical or Comedy at the 84th Golden Globes?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 7633,
-   "outcome": "No",
-   "price": 0.95,
-   "slug": "will-rosalind-eleazar-misty-green-be-nominated-for-best-actress-musical-or-comedy-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Rosalind Eleazar be nominated for Best Actress \u2013 Musical or Comedy at the 84th Golden Globes?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 7221,
-   "outcome": "No",
-   "price": 0.95,
-   "slug": "will-natalie-portman-the-gallerist-be-nominated-for-best-actress-musical-or-comedy-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Natalie Portman be nominated for Best Actress \u2013 Musical or Comedy at the 84th Golden Globes?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 6941,
-   "outcome": "No",
-   "price": 0.9585,
-   "slug": "will-martin-freeman-agatha-christie-s-seven-dials-be-nominated-for-best-actor-limited-series-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Martin Freeman be nominated for Best Actor \u2013 Limited Series at the 84th Golden Globes?"
-  }
- ],
- "generated": "2026-12-01T05:03:11Z",
- "momentum_week": [
-  {
-   "days": 31.0,
-   "fee_rate": 0.0,
-   "liquidity": 30988,
-   "outcome": "Yes",
-   "price": 0.725,
-   "slug": "will-benjamin-netanyahu-be-the-next-leader-out-before-2027-20260630194627368",
-   "theme": "middle east",
-   "title": "Will Benjamin Netanyahu be the next leader out before 2027?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.0,
-   "liquidity": 49174,
-   "outcome": "Yes",
-   "price": 0.805,
-   "slug": "netanyahu-out-before-2027-684-719-226-657",
-   "theme": "middle east",
-   "title": "Netanyahu out by end of 2026?"
-  },
-  {
-   "days": 30.8,
-   "fee_rate": 0.05,
-   "liquidity": 31757,
-   "outcome": "Yes",
-   "price": 0.6825,
-   "slug": "will-nvidias-market-capitalization-be-less-than-3pt50t-at-the-end-of-2026-1785882876109",
-   "theme": null,
-   "title": "Will Nvidia\u2019s market capitalization be less than $4.00T at the end of 2026?"
-  },
-  {
-   "days": 15.0,
-   "fee_rate": 0.0,
-   "liquidity": 26309,
-   "outcome": "Yes",
-   "price": 0.61,
-   "slug": "next-israeli-government-formed-by-december-15-2026",
-   "theme": "middle east",
-   "title": "Next Israeli government formed by December 15, 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.0,
-   "liquidity": 59607,
-   "outcome": "No",
-   "price": 0.765,
-   "slug": "will-no-listed-leader-be-out-before-2027-20260630194627385",
-   "theme": null,
-   "title": "Will no listed leader be out before 2027?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.01,
-   "liquidity": 35229,
-   "outcome": "No",
-   "price": 0.645,
-   "slug": "next-white-house-press-secretary-announced-by-december-31-2026",
+   "price": 0.9685,
+   "slug": "will-kash-patel-leave-the-trump-administration-before-2027",
    "theme": "us politics",
-   "title": "Next White House Press Secretary announced by December 31, 2026?"
+   "title": "Will Kash Patel leave the Trump administration before 2027?"
   },
   {
-   "days": 31.0,
-   "fee_rate": 0.01,
-   "liquidity": 58773,
-   "outcome": "Yes",
-   "price": 0.715,
-   "slug": "will-4-jensen-huang-affairs-be-reported-by-december-31",
-   "theme": null,
-   "title": "Will 4 Jensen Huang affairs be reported by December 31?"
-  },
-  {
-   "days": 35.0,
+   "days": 30.1,
    "fee_rate": 0.05,
-   "liquidity": 10543,
-   "outcome": "Anthropic",
-   "price": 0.785,
-   "slug": "anthropic-vs-openai-higher-valuation-on-december-31",
-   "theme": null,
-   "title": "Anthropic vs OpenAI - higher valuation on December 31?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.05,
-   "liquidity": 17718,
+   "liquidity": 127913,
    "outcome": "No",
-   "price": 0.725,
-   "slug": "another-nvidia-board-member-announced-resignation-or-removal-by-december-31-2026",
-   "theme": null,
-   "title": "Another NVIDIA board member announced resignation or removal by December 31, 2026?"
-  }
- ],
- "no_only_90_97": [
-  {
-   "days": 14.0,
-   "fee_rate": 0.05,
-   "liquidity": 85761,
-   "outcome": "No",
-   "price": 0.925,
-   "slug": "will-falcons-win-the-pgl-major-singapore-2026-1793811600000",
-   "theme": null,
-   "title": "Will Falcons Win the PGL Major Singapore 2026?"
-  },
-  {
-   "days": 29.8,
-   "fee_rate": 0.01,
-   "liquidity": 70025,
-   "outcome": "No",
-   "price": 0.9395,
-   "slug": "will-donald-trump-be-time-person-of-the-year-2026",
-   "theme": "us politics",
-   "title": "Will Donald Trump be TIME Person of the Year 2026?"
-  },
-  {
-   "days": 14.0,
-   "fee_rate": 0.05,
-   "liquidity": 67973,
-   "outcome": "No",
-   "price": 0.962,
-   "slug": "will-natus-vincere-win-the-pgl-major-singapore-2026-1793811600000",
-   "theme": null,
-   "title": "Will Natus Vincere Win the PGL Major Singapore 2026?"
-  },
-  {
-   "days": 9.8,
-   "fee_rate": 0.01,
-   "liquidity": 64247,
-   "outcome": "No",
-   "price": 0.9655,
-   "slug": "will-the-legend-of-zelda-ocarina-of-time-win-game-of-the-year-at-the-2026-game-awards-20260804145651099",
-   "theme": null,
-   "title": "Will The Legend of Zelda: Ocarina of Time win Game of the Year at the 2026 Game Awards?"
-  },
-  {
-   "days": 14.0,
-   "fee_rate": 0.05,
-   "liquidity": 58134,
-   "outcome": "No",
-   "price": 0.949,
-   "slug": "will-fut-win-the-pgl-major-singapore-2026-1793811600000",
-   "theme": null,
-   "title": "Will FUT Win the PGL Major Singapore 2026?"
-  },
-  {
-   "days": 7.8,
-   "fee_rate": 0.01,
-   "liquidity": 58121,
-   "outcome": "No",
-   "price": 0.91,
-   "slug": "will-the-bank-of-canada-make-no-change-to-the-target-for-the-overnight-rate-at-the-december-interest-rate-announcement-20260908230600014",
-   "theme": "us economy",
-   "title": "Will the Bank of Canada make no change to the target for the overnight rate at the December interest rate announcement?"
-  },
-  {
-   "days": 15.0,
-   "fee_rate": 0.0,
-   "liquidity": 52766,
-   "outcome": "No",
-   "price": 0.945,
-   "slug": "us-announces-end-of-iranian-blockade-by-december-15-2026",
-   "theme": "middle east",
-   "title": "US announces end of Iranian blockade by December 15, 2026?"
-  },
-  {
-   "days": 29.8,
-   "fee_rate": 0.01,
-   "liquidity": 39119,
-   "outcome": "No",
-   "price": 0.951,
-   "slug": "will-dario-amodei-be-time-person-of-the-year-2026",
-   "theme": null,
-   "title": "Will Dario Amodei be TIME Person of the Year 2026?"
-  },
-  {
-   "days": 29.8,
-   "fee_rate": 0.01,
-   "liquidity": 31599,
-   "outcome": "No",
-   "price": 0.935,
-   "slug": "will-pope-leo-xiv-be-time-person-of-the-year-2026",
-   "theme": null,
-   "title": "Will Pope Leo XIV be TIME Person of the Year 2026?"
-  },
-  {
-   "days": 29.8,
-   "fee_rate": 0.05,
-   "liquidity": 26903,
-   "outcome": "No",
-   "price": 0.964,
-   "slug": "will-gold-gc-hit-low-3000-by-end-of-december",
-   "theme": null,
-   "title": "Will Gold (GC) dip to (LOW) $3,000 by end of December?"
-  },
-  {
-   "days": 29.8,
-   "fee_rate": 0.01,
-   "liquidity": 25916,
-   "outcome": "No",
-   "price": 0.925,
-   "slug": "will-mark-carney-be-time-person-of-the-year-2026",
-   "theme": null,
-   "title": "Will Mark Carney be TIME Person of the Year 2026?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 19901,
-   "outcome": "No",
-   "price": 0.969,
-   "slug": "will-the-price-of-bitcoin-be-between-68000-70000-on-december-6-2026",
-   "theme": null,
-   "title": "Will the price of Bitcoin be between $68,000 and $70,000 on December 6?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 19583,
-   "outcome": "No",
-   "price": 0.951,
-   "slug": "will-the-price-of-bitcoin-be-between-66000-68000-on-december-6-2026",
-   "theme": null,
-   "title": "Will the price of Bitcoin be between $66,000 and $68,000 on December 6?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 19336,
-   "outcome": "No",
-   "price": 0.905,
-   "slug": "will-the-price-of-bitcoin-be-between-64000-66000-on-december-6-2026",
-   "theme": null,
-   "title": "Will the price of Bitcoin be between $64,000 and $66,000 on December 6?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 19143,
-   "outcome": "No",
-   "price": 0.9565,
-   "slug": "will-the-price-of-bitcoin-be-greater-than-68000-on-december-7-2026",
-   "theme": null,
-   "title": "Will the price of Bitcoin be greater than $68,000 on December 7?"
-  },
-  {
-   "days": 4.5,
-   "fee_rate": 0.01,
-   "liquidity": 18975,
-   "outcome": "No",
-   "price": 0.957,
-   "slug": "will-the-price-of-bitcoin-be-between-66000-68000-on-december-5-2026",
-   "theme": null,
-   "title": "Will the price of Bitcoin be between $66,000 and $68,000 on December 5?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 18923,
-   "outcome": "No",
-   "price": 0.9445,
-   "slug": "will-the-price-of-bitcoin-be-between-66000-68000-on-december-7-2026",
-   "theme": null,
-   "title": "Will the price of Bitcoin be between $66,000 and $68,000 on December 7?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 18882,
-   "outcome": "No",
-   "price": 0.9025,
-   "slug": "bitcoin-above-66k-on-december-7-2026",
-   "theme": null,
-   "title": "Will the price of Bitcoin be above $66,000 on December 7?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 18853,
-   "outcome": "No",
-   "price": 0.958,
-   "slug": "will-the-price-of-bitcoin-be-between-52000-54000-on-december-7-2026",
-   "theme": null,
-   "title": "Will the price of Bitcoin be between $52,000 and $54,000 on December 7?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 18578,
-   "outcome": "No",
-   "price": 0.918,
-   "slug": "ethereum-above-1900-on-december-7-2026",
-   "theme": null,
-   "title": "Will the price of Ethereum be above $1,900 on December 7?"
-  },
-  {
-   "days": 4.5,
-   "fee_rate": 0.01,
-   "liquidity": 14574,
-   "outcome": "No",
-   "price": 0.953,
-   "slug": "will-the-price-of-bitcoin-be-greater-than-68000-on-december-5-2026",
-   "theme": null,
-   "title": "Will the price of Bitcoin be greater than $68,000 on December 5?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 14351,
-   "outcome": "No",
-   "price": 0.96,
-   "slug": "will-kristen-wiig-palm-royale-be-nominated-for-best-actress-television-musical-or-comedy-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Kristen Wiig be nominated for Best Actress \u2013 Television Musical or Comedy at the 84th Golden Globes?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 13989,
-   "outcome": "No",
-   "price": 0.95,
-   "slug": "will-the-price-of-ethereum-be-between-1400-1500-on-december-6-2026",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,400 and $1,500 on December 6?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 13756,
-   "outcome": "No",
-   "price": 0.95,
-   "slug": "will-the-price-of-bitcoin-be-between-54000-56000-on-december-7-2026",
-   "theme": null,
-   "title": "Will the price of Bitcoin be between $54,000 and $56,000 on December 7?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 13634,
-   "outcome": "No",
-   "price": 0.9415,
-   "slug": "will-the-price-of-ethereum-be-between-1900-2000-on-december-7-2026",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,900 and $2,000 on December 7?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 13625,
-   "outcome": "No",
-   "price": 0.95,
-   "slug": "will-the-price-of-ethereum-be-between-1400-1500-on-december-7-2026",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,400 and $1,500 on December 7?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 13624,
-   "outcome": "No",
-   "price": 0.949,
-   "slug": "will-the-price-of-ethereum-be-between-1900-2000-on-december-6-2026",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,900 and $2,000 on December 6?"
-  },
-  {
-   "days": 3.5,
-   "fee_rate": 0.01,
-   "liquidity": 13326,
-   "outcome": "No",
-   "price": 0.9695,
-   "slug": "will-the-price-of-ethereum-be-between-1900-2000-on-december-4-2026",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,900 and $2,000 on December 4?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 12571,
-   "outcome": "No",
-   "price": 0.9665,
-   "slug": "will-the-studio-be-nominated-for-best-television-series-comedy-or-musical-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will The Studio be nominated for Best Television Series \u2013 Comedy or Musical at the 84th Golden Globes?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 12189,
-   "outcome": "No",
-   "price": 0.9695,
-   "slug": "will-linda-cardellini-dtf-st-louis-be-nominated-for-best-actress-limited-series-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Linda Cardellini be nominated for Best Actress \u2013 Limited Series at the 84th Golden Globes?"
-  }
- ],
- "panic_fade": [
-  {
-   "days": 35.0,
-   "drop": 0.17,
-   "fee_rate": 0.05,
-   "liquidity": 32739,
-   "outcome": "No",
-   "price": 0.665,
-   "slug": "will-anthropics-valuation-hit-high-1pt75t-by-december-31-328",
-   "target": 0.835,
-   "theme": null,
-   "title": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?"
-  },
-  {
-   "days": 31.0,
-   "drop": 0.11,
-   "fee_rate": 0.05,
-   "liquidity": 17718,
-   "outcome": "No",
-   "price": 0.725,
-   "slug": "another-nvidia-board-member-announced-resignation-or-removal-by-december-31-2026",
-   "target": 0.835,
-   "theme": null,
-   "title": "Another NVIDIA board member announced resignation or removal by December 31, 2026?"
-  }
- ],
- "panic_fade_10c": [
-  {
-   "days": 35.0,
-   "drop": 0.17,
-   "fee_rate": 0.05,
-   "liquidity": 32739,
-   "outcome": "No",
-   "price": 0.665,
-   "slug": "will-anthropics-valuation-hit-high-1pt75t-by-december-31-328",
-   "target": 0.835,
-   "theme": null,
-   "title": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?"
-  },
-  {
-   "days": 31.0,
-   "drop": 0.11,
-   "fee_rate": 0.05,
-   "liquidity": 17718,
-   "outcome": "No",
-   "price": 0.725,
-   "slug": "another-nvidia-board-member-announced-resignation-or-removal-by-december-31-2026",
-   "target": 0.835,
-   "theme": null,
-   "title": "Another NVIDIA board member announced resignation or removal by December 31, 2026?"
-  },
-  {
-   "days": 30.5,
-   "drop": 0.16,
-   "fee_rate": 0.01,
-   "liquidity": 21945,
-   "outcome": "Yes",
-   "price": 0.655,
-   "slug": "jon-ossoff-democratic-nomination-odds-leader-on-december-31",
-   "target": 0.815,
-   "theme": "us politics",
-   "title": "Jon Ossoff Democratic nomination odds leader on December 31?"
-  }
- ],
- "panic_fade_4c": [
-  {
-   "days": 35.0,
-   "drop": 0.17,
-   "fee_rate": 0.05,
-   "liquidity": 32739,
-   "outcome": "No",
-   "price": 0.665,
-   "slug": "will-anthropics-valuation-hit-high-1pt75t-by-december-31-328",
-   "target": 0.835,
-   "theme": null,
-   "title": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?"
-  },
-  {
-   "days": 31.0,
-   "drop": 0.11,
-   "fee_rate": 0.05,
-   "liquidity": 17718,
-   "outcome": "No",
-   "price": 0.725,
-   "slug": "another-nvidia-board-member-announced-resignation-or-removal-by-december-31-2026",
-   "target": 0.835,
-   "theme": null,
-   "title": "Another NVIDIA board member announced resignation or removal by December 31, 2026?"
-  },
-  {
-   "days": 38.0,
-   "drop": 0.051,
-   "fee_rate": 0.01,
-   "liquidity": 99109,
-   "outcome": "No",
-   "price": 0.8285,
-   "slug": "will-avengers-doomsday-be-the-top-grossing-movie-of-2026",
-   "target": 0.8795,
-   "theme": null,
-   "title": "Will Avengers: Doomsday be the top grossing movie of 2026?"
-  },
-  {
-   "days": 38.0,
-   "drop": 0.05,
-   "fee_rate": 0.01,
-   "liquidity": 51692,
-   "outcome": "Yes",
-   "price": 0.825,
-   "slug": "will-spider-man-brand-new-day-be-the-top-grossing-movie-of-2026",
-   "target": 0.875,
-   "theme": null,
-   "title": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?"
-  },
-  {
-   "days": 15.0,
-   "drop": 0.04,
-   "fee_rate": 0.0,
-   "liquidity": 48063,
-   "outcome": "Yes",
-   "price": 0.855,
-   "slug": "israel-x-iran-ceasefire-continues-through-december-15",
-   "target": 0.895,
-   "theme": "middle east",
-   "title": "Israel x Iran ceasefire continues through December 15?"
-  }
- ],
- "screener": [
-  {
-   "days": 55.8,
-   "fee_rate": 0.05,
-   "liquidity": 239659,
-   "outcome": "No",
-   "price": 0.8685,
-   "slug": "will-texas-longhorns-win-the-2027-cfp-national-championship",
-   "theme": null,
-   "title": "Will Texas Longhorns win the 2027 CFP National Championship?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.05,
-   "liquidity": 208039,
-   "outcome": "No",
-   "price": 0.949,
-   "slug": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
-   "theme": null,
-   "title": "Jensen Huang announced resignation or removal again by December 31, 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.05,
-   "liquidity": 195183,
-   "outcome": "No",
-   "price": 0.885,
-   "slug": "kimberly-powell-announced-resignation-or-removal-by-december-31-2026",
-   "theme": null,
-   "title": "Kimberly Powell announced resignation or removal by December 31, 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.0,
-   "liquidity": 161805,
-   "outcome": "No",
-   "price": 0.867,
-   "slug": "us-announces-end-of-iranian-blockade-by-december-31-2026-20260727171803489-375-949-645-919-269-157-255-857",
-   "theme": "middle east",
-   "title": "US announces end of Iranian blockade by December 31, 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.05,
-   "liquidity": 149659,
-   "outcome": "No",
-   "price": 0.9405,
+   "price": 0.9455,
    "slug": "will-nvidia-be-the-largest-company-in-the-world-by-market-cap-on-december-31-244",
    "theme": null,
    "title": "Will NVIDIA be the largest company in the world by market cap on December 31?"
   },
   {
-   "days": 31.0,
-   "fee_rate": 0.01,
-   "liquidity": 129171,
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 121109,
    "outcome": "No",
-   "price": 0.9015,
-   "slug": "will-bitcoin-dip-to-45000-by-december-31-2026-674-923-755-971-998-525-926-245-316-517-544-589-965-923-986-841-815-224-586-231-289-533-573",
-   "theme": null,
-   "title": "Will Bitcoin dip to $45,000 by December 31, 2026?"
+   "price": 0.9245,
+   "slug": "us-announces-end-of-iranian-blockade-by-december-31-2026-20260727171803489-375-949-645-919-269-157-255-857",
+   "theme": "middle east",
+   "title": "US announces end of Iranian blockade by December 31, 2026?"
   },
   {
-   "days": 31.0,
+   "days": 34.1,
+   "fee_rate": 0.05,
+   "liquidity": 56985,
+   "outcome": "No",
+   "price": 0.9695,
+   "slug": "will-anthropics-valuation-hit-high-2pt5t-by-december-31-169",
+   "theme": null,
+   "title": "Will Anthropic's valuation hit (HIGH) $2.5T by December 31?"
+  },
+  {
+   "days": 30.1,
    "fee_rate": 0.01,
-   "liquidity": 128809,
+   "liquidity": 16741,
+   "outcome": "No",
+   "price": 0.9095,
+   "slug": "will-kristi-noem-leave-the-trump-administration-before-2027",
+   "theme": "us politics",
+   "title": "Will Kristi Noem leave the Trump administration before 2027?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 28483,
+   "outcome": "No",
+   "price": 0.9685,
+   "slug": "will-israel-launch-a-major-ground-offensive-in-gaza-by-december-31-828",
+   "theme": "middle east",
+   "title": "Will Israel launch a major ground offensive in Gaza by December 31?"
+  }
+ ],
+ "control_longshot": [
+  {
+   "days": 7.8,
+   "fee_rate": 0.01,
+   "liquidity": 669073,
+   "outcome": "No",
+   "price": 0.0665,
+   "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
+   "theme": "us economy",
+   "title": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.05,
+   "liquidity": 135856,
+   "outcome": "No",
+   "price": 0.045,
+   "slug": "will-javokhir-sindarov-win-the-2026-world-chess-championship",
+   "theme": null,
+   "title": "Will Javokhir Sindarov win the 2026 World Chess Championship?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.01,
+   "liquidity": 47000,
+   "outcome": "No",
+   "price": 0.0695,
+   "slug": "will-2-fed-rate-hikes-happen-in-2026-20260623190852891",
+   "theme": "us economy",
+   "title": "Will 2 Fed rate hikes happen in 2026?"
+  },
+  {
+   "days": 6.8,
+   "fee_rate": 0.01,
+   "liquidity": 42348,
+   "outcome": "No",
+   "price": 0.095,
+   "slug": "will-the-bank-of-canada-increase-the-target-for-the-overnight-rate-by-25-bps-at-the-december-interest-rate-announcement-20260908230600013",
+   "theme": "us economy",
+   "title": "Will the Bank of Canada increase the target for the overnight rate by 25 bps at the December interest rate announcement?"
+  },
+  {
+   "days": 10.1,
+   "fee_rate": 0.0,
+   "liquidity": 32566,
+   "outcome": "No",
+   "price": 0.085,
+   "slug": "israel-x-iran-ceasefire-continues-through-december-11",
+   "theme": "middle east",
+   "title": "Israel x Iran ceasefire continues through December 11?"
+  },
+  {
+   "days": 15.8,
+   "fee_rate": 0.01,
+   "liquidity": 18407,
+   "outcome": "No",
+   "price": 0.0325,
+   "slug": "bank-of-japan-increases-interest-rates-by-25-bps-after-the-december-2026-meeting-20260918",
+   "theme": "us economy",
+   "title": "Bank of Japan increases interest rates by 25 bps after the December 2026 meeting?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 11996,
+   "outcome": "No",
+   "price": 0.045,
+   "slug": "will-widow-s-bay-be-nominated-for-best-television-series-comedy-or-musical-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Widow\u2019s Bay be nominated for Best Television Series \u2013 Comedy or Musical at the 84th Golden Globes?"
+  },
+  {
+   "days": 5.6,
+   "fee_rate": 0.01,
+   "liquidity": 10660,
+   "outcome": "No",
+   "price": 0.08,
+   "slug": "solana-above-65-on-december-7-2026",
+   "theme": null,
+   "title": "Will the price of Solana be above $65 on December 7?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 9214,
+   "outcome": "No",
+   "price": 0.045,
+   "slug": "will-the-debut-be-nominated-for-best-motion-picture-musical-or-comedy-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will The Debut be nominated for Best Motion Picture \u2013 Musical or Comedy at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 8578,
+   "outcome": "No",
+   "price": 0.1,
+   "slug": "will-paul-giamatti-the-debut-be-nominated-for-best-supporting-actor-motion-picture-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Paul Giamatti be nominated for Best Supporting Actor \u2013 Motion Picture at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 7531,
+   "outcome": "No",
+   "price": 0.065,
+   "slug": "will-hacks-be-nominated-for-best-television-series-comedy-or-musical-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Hacks be nominated for Best Television Series \u2013 Comedy or Musical at the 84th Golden Globes?"
+  },
+  {
+   "days": 7.3,
+   "fee_rate": 0.01,
+   "liquidity": 7126,
+   "outcome": "No",
+   "price": 0.045,
+   "slug": "will-the-bank-of-brazil-make-no-change-to-the-target-for-the-selic-rate-at-the-december-meeting-20260918",
+   "theme": "latin america",
+   "title": "Will the Bank of Brazil make no change to the target for the Selic rate at the December meeting?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 6976,
+   "outcome": "No",
+   "price": 0.033,
+   "slug": "will-jean-smart-hacks-be-nominated-for-best-actress-television-musical-or-comedy-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Jean Smart be nominated for Best Actress \u2013 Television Musical or Comedy at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 6154,
+   "outcome": "No",
+   "price": 0.07,
+   "slug": "will-dtf-st-louis-be-nominated-for-best-television-limited-series-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will DTF St. Louis be nominated for Best Television Limited Series at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 6097,
+   "outcome": "No",
+   "price": 0.085,
+   "slug": "will-beef-be-nominated-for-best-television-limited-series-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Beef be nominated for Best Television Limited Series at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 5384,
+   "outcome": "No",
+   "price": 0.0345,
+   "slug": "will-east-of-eden-be-nominated-for-best-television-limited-series-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will East of Eden be nominated for Best Television Limited Series at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 5185,
+   "outcome": "No",
+   "price": 0.085,
+   "slug": "will-elle-fanning-margo-s-got-money-troubles-be-nominated-for-best-actress-television-musical-or-comedy-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Elle Fanning be nominated for Best Actress \u2013 Television Musical or Comedy at the 84th Golden Globes?"
+  },
+  {
+   "days": 7.8,
+   "fee_rate": 0.01,
+   "liquidity": 295668,
+   "outcome": "Yes",
+   "price": 0.0475,
+   "slug": "will-the-fed-increase-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808637",
+   "theme": "us economy",
+   "title": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?"
+  },
+  {
+   "days": 28.8,
+   "fee_rate": 0.01,
+   "liquidity": 99776,
+   "outcome": "Yes",
+   "price": 0.0615,
+   "slug": "will-donald-trump-be-time-person-of-the-year-2026",
+   "theme": "us politics",
+   "title": "Will Donald Trump be TIME Person of the Year 2026?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.0,
+   "liquidity": 78301,
+   "outcome": "Yes",
+   "price": 0.095,
+   "slug": "russia-x-ukraine-energy-ceasefire-agreement-by-december-31-2026",
+   "theme": "russia-ukraine",
+   "title": "Russia x Ukraine energy ceasefire agreement by December 31, 2026?"
+  },
+  {
+   "days": 6.8,
+   "fee_rate": 0.01,
+   "liquidity": 70763,
+   "outcome": "Yes",
+   "price": 0.095,
+   "slug": "will-the-bank-of-canada-make-no-change-to-the-target-for-the-overnight-rate-at-the-december-interest-rate-announcement-20260908230600014",
+   "theme": "us economy",
+   "title": "Will the Bank of Canada make no change to the target for the overnight rate at the December interest rate announcement?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.01,
+   "liquidity": 66439,
+   "outcome": "Yes",
+   "price": 0.042,
+   "slug": "will-3-fed-rate-hikes-happen-in-2026-20260623190852892",
+   "theme": "us economy",
+   "title": "Will 3 Fed rate hikes happen in 2026?"
+  },
+  {
+   "days": 28.8,
+   "fee_rate": 0.01,
+   "liquidity": 60712,
+   "outcome": "Yes",
+   "price": 0.0535,
+   "slug": "will-dario-amodei-be-time-person-of-the-year-2026",
+   "theme": null,
+   "title": "Will Dario Amodei be TIME Person of the Year 2026?"
+  },
+  {
+   "days": 13.1,
+   "fee_rate": 0.05,
+   "liquidity": 56379,
+   "outcome": "Yes",
+   "price": 0.055,
+   "slug": "will-natus-vincere-win-the-pgl-major-singapore-2026-1793811600000",
+   "theme": null,
+   "title": "Will Natus Vincere Win the PGL Major Singapore 2026?"
+  },
+  {
+   "days": 13.1,
+   "fee_rate": 0.05,
+   "liquidity": 55035,
+   "outcome": "Yes",
+   "price": 0.0425,
+   "slug": "will-fut-win-the-pgl-major-singapore-2026-1793811600000",
+   "theme": null,
+   "title": "Will FUT Win the PGL Major Singapore 2026?"
+  },
+  {
+   "days": 28.8,
+   "fee_rate": 0.01,
+   "liquidity": 54109,
+   "outcome": "Yes",
+   "price": 0.032,
+   "slug": "will-marco-rubio-be-time-person-of-the-year-2026",
+   "theme": null,
+   "title": "Will Marco Rubio be TIME Person of the Year 2026?"
+  },
+  {
+   "days": 13.1,
+   "fee_rate": 0.05,
+   "liquidity": 53838,
+   "outcome": "Yes",
+   "price": 0.08,
+   "slug": "will-falcons-win-the-pgl-major-singapore-2026-1793811600000",
+   "theme": null,
+   "title": "Will Falcons Win the PGL Major Singapore 2026?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.0,
+   "liquidity": 40133,
+   "outcome": "Yes",
+   "price": 0.095,
+   "slug": "us-x-iran-diplomatic-meeting-by-december-31-2026-20260922",
+   "theme": "middle east",
+   "title": "Next US-Iran senior diplomatic meeting by December 31, 2026?"
+  },
+  {
+   "days": 28.8,
+   "fee_rate": 0.01,
+   "liquidity": 36745,
+   "outcome": "Yes",
+   "price": 0.055,
+   "slug": "will-mark-carney-be-time-person-of-the-year-2026",
+   "theme": null,
+   "title": "Will Mark Carney be TIME Person of the Year 2026?"
+  },
+  {
+   "days": 14.1,
+   "fee_rate": 0.0,
+   "liquidity": 29123,
+   "outcome": "Yes",
+   "price": 0.075,
+   "slug": "iran-full-airspace-closure-by-december-15-2026",
+   "theme": "middle east",
+   "title": "Iran full airspace closure by December 15, 2026?"
+  }
+ ],
+ "control_random": [
+  {
+   "days": 29.8,
+   "fee_rate": 0.01,
+   "liquidity": 6500,
+   "outcome": "Yes",
+   "price": 0.42,
+   "slug": "will-usd-be-between-3pt0m-and-3pt5m-iranian-rials-on-december-31",
+   "theme": "middle east",
+   "title": "Will USD be between 3.0M and 3.5M Iranian rials on December 31?"
+  },
+  {
+   "days": 14.1,
+   "fee_rate": 0.0,
+   "liquidity": 17366,
+   "outcome": "Yes",
+   "price": 0.765,
+   "slug": "next-israeli-government-formed-by-december-15-2026",
+   "theme": "middle east",
+   "title": "Next Israeli government formed by December 15, 2026?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.05,
+   "liquidity": 16073,
+   "outcome": "Yes",
+   "price": 0.6395,
+   "slug": "will-nvidias-market-capitalization-be-less-than-3pt50t-at-the-end-of-2026-1785882876109",
+   "theme": null,
+   "title": "Will Nvidia\u2019s market capitalization be less than $4.00T at the end of 2026?"
+  },
+  {
+   "days": 29.6,
+   "fee_rate": 0.01,
+   "liquidity": 30372,
+   "outcome": "No",
+   "price": 0.205,
+   "slug": "jon-ossoff-democratic-nomination-odds-leader-on-december-31",
+   "theme": "us politics",
+   "title": "Jon Ossoff Democratic nomination odds leader on December 31?"
+  },
+  {
+   "days": 18.3,
+   "fee_rate": 0.01,
+   "liquidity": 7286,
+   "outcome": "No",
+   "price": 0.27,
+   "slug": "will-avengers-doomsday-opening-weekend-box-office-be-at-least-400m",
+   "theme": null,
+   "title": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?"
+  },
+  {
+   "days": 28.8,
+   "fee_rate": 0.01,
+   "liquidity": 102876,
+   "outcome": "Yes",
+   "price": 0.2575,
+   "slug": "will-james-talarico-be-time-person-of-the-year-2026",
+   "theme": null,
+   "title": "Will James Talarico be TIME Person of the Year 2026?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 5072,
+   "outcome": "Yes",
+   "price": 0.39,
+   "slug": "will-ryusuke-hamaguchi-all-of-a-sudden-be-nominated-for-best-director-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Ryusuke Hamaguchi be nominated for Best Director at the 84th Golden Globes?"
+  },
+  {
+   "days": 5.1,
+   "fee_rate": 0.01,
+   "liquidity": 58344,
+   "outcome": "No",
+   "price": 0.725,
+   "slug": "will-bitcoin-dip-to-56k-november-30-december-6-2026",
+   "theme": null,
+   "title": "Will Bitcoin dip to $56,000 November 30-December 6?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 6568,
+   "outcome": "No",
+   "price": 0.21,
+   "slug": "will-olivia-colman-wicker-be-nominated-for-best-actress-musical-or-comedy-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Olivia Colman be nominated for Best Actress \u2013 Musical or Comedy at the 84th Golden Globes?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.05,
+   "liquidity": 11008,
+   "outcome": "Yes",
+   "price": 0.268,
+   "slug": "will-nvidias-market-capitalization-be-between-3pt50t-and-4pt00t-at-the-end-of-2026-1785882876110",
+   "theme": null,
+   "title": "Will Nvidia\u2019s market capitalization be between $4.00T and $4.50T at the end of 2026?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 5977,
+   "outcome": "No",
+   "price": 0.59,
+   "slug": "will-a-knight-of-the-seven-kingdoms-be-nominated-for-best-television-series-drama-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will A Knight of the Seven Kingdoms be nominated for Best Television Series \u2013 Drama at the 84th Golden Globes?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.01,
+   "liquidity": 9570,
+   "outcome": "Yes",
+   "price": 0.405,
+   "slug": "will-bad-bunny-rank-in-googles-top-5-most-searched-people-of-2026",
+   "theme": null,
+   "title": "Will Bad Bunny rank in Google\u2019s Top 5 Most Searched People of 2026?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 5061,
+   "outcome": "No",
+   "price": 0.65,
+   "slug": "will-cape-fear-be-nominated-for-best-television-limited-series-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Cape Fear be nominated for Best Television Limited Series at the 84th Golden Globes?"
+  },
+  {
+   "days": 13.1,
+   "fee_rate": 0.05,
+   "liquidity": 53225,
+   "outcome": "Yes",
+   "price": 0.295,
+   "slug": "will-vitality-win-the-pgl-major-singapore-2026-1793811600000",
+   "theme": null,
+   "title": "Will Vitality Win the PGL Major Singapore 2026?"
+  },
+  {
+   "days": 15.8,
+   "fee_rate": 0.01,
+   "liquidity": 27420,
+   "outcome": "No",
+   "price": 0.215,
+   "slug": "bank-of-england-increases-interest-rates-by-25-bps-after-december-2026-meeting",
+   "theme": "us economy",
+   "title": "Bank of England increases interest rates by 25 bps after December 2026 meeting?"
+  },
+  {
+   "days": 29.7,
+   "fee_rate": 0.0,
+   "liquidity": 140737,
+   "outcome": "No",
+   "price": 0.245,
+   "slug": "israel-x-iran-ceasefire-continues-through-december-31-415",
+   "theme": "middle east",
+   "title": "Israel x Iran ceasefire continues through December 31?"
+  },
+  {
+   "days": 28.8,
+   "fee_rate": 0.01,
+   "liquidity": 9308,
+   "outcome": "No",
+   "price": 0.625,
+   "slug": "will-lindsay-clancy-be-the-1-searched-person-on-google-this-year-20260717214426299",
+   "theme": null,
+   "title": "Will Lindsay Clancy be the #1 searched person on Google this year?"
+  },
+  {
+   "days": 5.6,
+   "fee_rate": 0.01,
+   "liquidity": 10924,
+   "outcome": "No",
+   "price": 0.725,
+   "slug": "solana-above-75-on-december-7-2026",
+   "theme": null,
+   "title": "Will the price of Solana be above $75 on December 7?"
+  },
+  {
+   "days": 15.8,
+   "fee_rate": 0.01,
+   "liquidity": 19895,
+   "outcome": "No",
+   "price": 0.79,
+   "slug": "no-change-in-bank-of-england-interest-rates-after-december-2026-meeting",
+   "theme": "us economy",
+   "title": "No change in Bank of England\u2019s interest rates after December 2026 meeting?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 5176,
+   "outcome": "No",
+   "price": 0.245,
+   "slug": "will-abbott-elementary-be-nominated-for-best-television-series-comedy-or-musical-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Abbott Elementary be nominated for Best Television Series \u2013 Comedy or Musical at the 84th Golden Globes?"
+  },
+  {
+   "days": 5.1,
+   "fee_rate": 0.01,
+   "liquidity": 23073,
+   "outcome": "Yes",
+   "price": 0.225,
+   "slug": "next-israeli-government-formed-by-december-6-2026",
+   "theme": "middle east",
+   "title": "Next Israeli government formed by December 6, 2026?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 6791,
+   "outcome": "Yes",
+   "price": 0.54,
+   "slug": "will-half-man-be-nominated-for-best-television-limited-series-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Half Man be nominated for Best Television Limited Series at the 84th Golden Globes?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.01,
+   "liquidity": 10498,
+   "outcome": "Yes",
+   "price": 0.605,
+   "slug": "will-erling-haaland-rank-in-googles-top-5-most-searched-people-of-2026",
+   "theme": null,
+   "title": "Will Erling Haaland rank in Google\u2019s Top 5 Most Searched People of 2026?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.01,
+   "liquidity": 11027,
+   "outcome": "No",
+   "price": 0.75,
+   "slug": "will-usd-be-between-2pt5m-and-3pt0m-iranian-rials-on-december-31",
+   "theme": "middle east",
+   "title": "Will USD be between 2.5M and 3.0M Iranian rials on December 31?"
+  },
+  {
+   "days": 28.8,
+   "fee_rate": 0.05,
+   "liquidity": 24404,
+   "outcome": "Yes",
+   "price": 0.54,
+   "slug": "will-gold-gc-hit-low-3500-by-end-of-december",
+   "theme": null,
+   "title": "Will Gold (GC) dip to (LOW) $3,500 by end of December?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 5063,
+   "outcome": "No",
+   "price": 0.355,
+   "slug": "will-katherine-lanasa-the-pitt-be-nominated-for-best-supporting-actress-television-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Katherine LaNasa be nominated for Best Supporting Actress \u2013 Television at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 5861,
+   "outcome": "Yes",
+   "price": 0.35,
+   "slug": "will-all-of-a-sudden-be-nominated-for-best-screenplay-motion-picture-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will All of a Sudden be nominated for Best Screenplay \u2013 Motion Picture at the 84th Golden Globes?"
+  }
+ ],
+ "fade_rally": [
+  {
+   "days": 30.1,
+   "fee_rate": 0.05,
+   "liquidity": 29262,
+   "outcome": "Yes",
+   "price": 0.445,
+   "slug": "will-ai-solve-the-riemann-hypothesis-in-2026",
+   "theme": null,
+   "title": "AI lab announces Riemann Hypothesis solution in 2026?"
+  },
+  {
+   "days": 34.1,
+   "fee_rate": 0.05,
+   "liquidity": 27760,
+   "outcome": "No",
+   "price": 0.605,
+   "slug": "will-anthropics-valuation-hit-high-1pt75t-by-december-31-328",
+   "theme": null,
+   "title": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.05,
+   "liquidity": 19232,
+   "outcome": "No",
+   "price": 0.5235,
+   "slug": "will-ai-solve-0-more-millennium-prize-problems-in-2026",
+   "theme": null,
+   "title": "AI labs announce 0 Millennium solutions in 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.05,
+   "liquidity": 19979,
+   "outcome": "Yes",
+   "price": 0.5305,
+   "slug": "will-an-ai-lab-announce-another-millennium-prize-solution-by-december-31-2026",
+   "theme": null,
+   "title": "Will an AI lab announce another Millennium Prize solution by December 31, 2026?"
+  }
+ ],
+ "fav_bigvol_85_95": [
+  {
+   "days": 30.1,
+   "fee_rate": 0.01,
+   "liquidity": 141888,
    "outcome": "No",
    "price": 0.915,
    "slug": "will-delcy-rodrguez-be-the-leader-of-venezuela-end-of-2026",
@@ -2812,159 +929,109 @@
    "title": "Will Delcy Rodr\u00edguez be the leader of Venezuela end of 2026?"
   },
   {
-   "days": 31.0,
+   "days": 30.1,
    "fee_rate": 0.01,
-   "liquidity": 128509,
+   "liquidity": 132179,
    "outcome": "No",
-   "price": 0.9415,
+   "price": 0.9065,
+   "slug": "will-bitcoin-dip-to-45000-by-december-31-2026-674-923-755-971-998-525-926-245-316-517-544-589-965-923-986-841-815-224-586-231-289-533-573",
+   "theme": null,
+   "title": "Will Bitcoin dip to $45,000 by December 31, 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.01,
+   "liquidity": 130774,
+   "outcome": "No",
+   "price": 0.9445,
    "slug": "will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
    "theme": null,
    "title": "Will Bitcoin dip to $40,000 by December 31, 2026?"
   },
   {
-   "days": 62.0,
+   "days": 30.1,
+   "fee_rate": 0.05,
+   "liquidity": 127913,
+   "outcome": "No",
+   "price": 0.9455,
+   "slug": "will-nvidia-be-the-largest-company-in-the-world-by-market-cap-on-december-31-244",
+   "theme": null,
+   "title": "Will NVIDIA be the largest company in the world by market cap on December 31?"
+  },
+  {
+   "days": 30.1,
    "fee_rate": 0.0,
-   "liquidity": 127894,
+   "liquidity": 121109,
    "outcome": "No",
-   "price": 0.835,
-   "slug": "russia-x-ukraine-ceasefire-agreement-by-january-31-2027",
-   "theme": "russia-ukraine",
-   "title": "Russia x Ukraine ceasefire agreement by January 31, 2027?"
+   "price": 0.9245,
+   "slug": "us-announces-end-of-iranian-blockade-by-december-31-2026-20260727171803489-375-949-645-919-269-157-255-857",
+   "theme": "middle east",
+   "title": "US announces end of Iranian blockade by December 31, 2026?"
   },
   {
-   "days": 55.8,
-   "fee_rate": 0.05,
-   "liquidity": 119391,
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 111929,
    "outcome": "No",
-   "price": 0.815,
-   "slug": "will-notre-dame-fighting-irish-win-the-2027-cfp-national-championship",
-   "theme": null,
-   "title": "Will Notre Dame Fighting Irish win the 2027 CFP National Championship?"
+   "price": 0.946,
+   "slug": "will-hamas-agree-to-disarm-by-december-31",
+   "theme": "middle east",
+   "title": "Will Hamas agree to disarm by December 31?"
   },
   {
-   "days": 38.0,
-   "fee_rate": 0.01,
-   "liquidity": 99109,
-   "outcome": "No",
-   "price": 0.8285,
-   "slug": "will-avengers-doomsday-be-the-top-grossing-movie-of-2026",
-   "theme": null,
-   "title": "Will Avengers: Doomsday be the top grossing movie of 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.05,
-   "liquidity": 97801,
-   "outcome": "No",
-   "price": 0.9395,
-   "slug": "will-ai-solve-p-versus-np-in-2026",
-   "theme": null,
-   "title": "AI lab announces P vs NP solution in 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.01,
-   "liquidity": 96656,
-   "outcome": "No",
-   "price": 0.9235,
-   "slug": "will-7-or-more-jensen-huang-affairs-be-reported-by-december-31",
-   "theme": null,
-   "title": "Will 7 or more Jensen Huang affairs be reported by December 31?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.01,
-   "liquidity": 92823,
-   "outcome": "No",
-   "price": 0.815,
-   "slug": "will-ethereum-dip-to-1250-by-december-31-2026-from-june-8",
-   "theme": null,
-   "title": "Will Ethereum dip to $1,250 by December 31, 2026?"
-  },
-  {
-   "days": 14.0,
-   "fee_rate": 0.05,
-   "liquidity": 85761,
-   "outcome": "No",
-   "price": 0.925,
-   "slug": "will-falcons-win-the-pgl-major-singapore-2026-1793811600000",
-   "theme": null,
-   "title": "Will Falcons Win the PGL Major Singapore 2026?"
-  },
-  {
-   "days": 14.0,
-   "fee_rate": 0.05,
-   "liquidity": 84878,
-   "outcome": "No",
-   "price": 0.825,
-   "slug": "will-mouz-win-the-pgl-major-singapore-2026-1793811600000",
-   "theme": null,
-   "title": "Will MOUZ Win the PGL Major Singapore 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.01,
-   "liquidity": 84000,
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 93457,
    "outcome": "No",
    "price": 0.945,
+   "slug": "iran-leadership-change-by-december-31-974-976-658-482-568-685-996-469-827",
+   "theme": "middle east",
+   "title": "Iran leadership change by December 31, 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.01,
+   "liquidity": 85990,
+   "outcome": "No",
+   "price": 0.9445,
    "slug": "will-ethereum-dip-to-1000-by-december-31-2026-273-175",
    "theme": null,
    "title": "Will Ethereum dip to $1,000 by December 31, 2026?"
   },
   {
-   "days": 14.0,
-   "fee_rate": 0.05,
-   "liquidity": 82240,
-   "outcome": "No",
-   "price": 0.845,
-   "slug": "will-furia-win-the-pgl-major-singapore-2026-1793811600000",
-   "theme": null,
-   "title": "Will FURIA Win the PGL Major Singapore 2026?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.01,
-   "liquidity": 72382,
-   "outcome": "No",
-   "price": 0.905,
-   "slug": "will-pete-hegseth-leave-the-trump-administration-before-2027",
-   "theme": "us politics",
-   "title": "Will Pete Hegseth leave the Trump administration before 2027?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.01,
-   "liquidity": 71384,
-   "outcome": "No",
-   "price": 0.915,
-   "slug": "howard-lutnick-out-as-secretary-of-commerce-by-december-31",
-   "theme": null,
-   "title": "Howard Lutnick out as Secretary of Commerce by December 31?"
-  },
-  {
-   "days": 31.0,
+   "days": 30.1,
    "fee_rate": 0.0,
-   "liquidity": 70784,
+   "liquidity": 73453,
    "outcome": "No",
-   "price": 0.915,
+   "price": 0.925,
    "slug": "russia-x-ukraine-ceasefire-agreement-by-december-31-2026",
    "theme": "russia-ukraine",
    "title": "Russia x Ukraine ceasefire agreement by December 31, 2026?"
   },
   {
-   "days": 29.8,
-   "fee_rate": 0.01,
-   "liquidity": 70025,
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 71914,
    "outcome": "No",
-   "price": 0.9395,
-   "slug": "will-donald-trump-be-time-person-of-the-year-2026",
-   "theme": "us politics",
-   "title": "Will Donald Trump be TIME Person of the Year 2026?"
+   "price": 0.905,
+   "slug": "nato-x-russia-military-clash-by-december-31-2026-244-538-582",
+   "theme": "russia-ukraine",
+   "title": "NATO x Russia military clash by December 31, 2026?"
   },
   {
-   "days": 54.8,
+   "days": 30.1,
+   "fee_rate": 0.01,
+   "liquidity": 71567,
+   "outcome": "No",
+   "price": 0.935,
+   "slug": "pete-hegseth-out-as-secretary-of-defense-by-december-31",
+   "theme": null,
+   "title": "Pete Hegseth out as Secretary of Defense by December 31?"
+  },
+  {
+   "days": 53.8,
    "fee_rate": 0.05,
-   "liquidity": 68848,
+   "liquidity": 69536,
    "outcome": "No",
    "price": 0.9165,
    "slug": "will-minnesota-vikings-win-the-2027-nfl-nfc-championship-884",
@@ -2972,81 +1039,19 @@
    "title": "Will Minnesota Vikings win the 2027 NFL NFC Championship?"
   },
   {
-   "days": 14.0,
-   "fee_rate": 0.05,
-   "liquidity": 67745,
-   "outcome": "No",
-   "price": 0.855,
-   "slug": "will-spirit-win-the-pgl-major-singapore-2026-1793811600000",
-   "theme": null,
-   "title": "Will Spirit Win the PGL Major Singapore 2026?"
-  },
-  {
-   "days": 29.8,
+   "days": 7.8,
    "fee_rate": 0.01,
-   "liquidity": 66603,
-   "outcome": "No",
-   "price": 0.805,
-   "slug": "will-zohran-mamdani-be-time-person-of-the-year-2026",
-   "theme": null,
-   "title": "Will Zohran Mamdani be TIME Person of the Year 2026?"
+   "liquidity": 669073,
+   "outcome": "Yes",
+   "price": 0.9335,
+   "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
+   "theme": "us economy",
+   "title": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
   },
   {
-   "days": 54.8,
-   "fee_rate": 0.05,
-   "liquidity": 65523,
-   "outcome": "No",
-   "price": 0.82,
-   "slug": "will-chicago-bears-win-the-2027-nfl-nfc-championship-449",
-   "theme": null,
-   "title": "Will Chicago Bears win the 2027 NFL NFC Championship?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.01,
-   "liquidity": 61312,
-   "outcome": "No",
-   "price": 0.92,
-   "slug": "pete-hegseth-out-as-secretary-of-defense-by-december-31",
-   "theme": null,
-   "title": "Pete Hegseth out as Secretary of Defense by December 31?"
-  },
-  {
-   "days": 31.0,
-   "fee_rate": 0.05,
-   "liquidity": 61126,
-   "outcome": "No",
-   "price": 0.8815,
-   "slug": "will-charlotte-fc-win-the-2026-mls-cup",
-   "theme": null,
-   "title": "Will Charlotte FC win the 2026 MLS Cup?"
-  },
-  {
-   "days": 62.0,
+   "days": 14.1,
    "fee_rate": 0.0,
-   "liquidity": 60100,
-   "outcome": "No",
-   "price": 0.905,
-   "slug": "us-imports-russian-diesel-by-january-31",
-   "theme": "russia-ukraine",
-   "title": "US imports Russian diesel by January 31?"
-  },
-  {
-   "days": 14.0,
-   "fee_rate": 0.05,
-   "liquidity": 58134,
-   "outcome": "No",
-   "price": 0.949,
-   "slug": "will-fut-win-the-pgl-major-singapore-2026-1793811600000",
-   "theme": null,
-   "title": "Will FUT Win the PGL Major Singapore 2026?"
-  }
- ],
- "yes_fav_85_95": [
-  {
-   "days": 15.0,
-   "fee_rate": 0.0,
-   "liquidity": 48063,
+   "liquidity": 82217,
    "outcome": "Yes",
    "price": 0.855,
    "slug": "israel-x-iran-ceasefire-continues-through-december-15",
@@ -3054,149 +1059,1007 @@
    "title": "Israel x Iran ceasefire continues through December 15?"
   },
   {
+   "days": 30.1,
+   "fee_rate": 0.01,
+   "liquidity": 76576,
+   "outcome": "Yes",
+   "price": 0.906,
+   "slug": "will-nicols-maduro-be-the-leader-of-venezuela-end-of-2026",
+   "theme": "latin america",
+   "title": "Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.05,
+   "liquidity": 66977,
+   "outcome": "Yes",
+   "price": 0.9285,
+   "slug": "will-apple-be-the-largest-company-in-the-world-by-market-cap-on-december-31-291",
+   "theme": null,
+   "title": "Will Apple be the largest company in the world by market cap on December 31?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 51186,
+   "outcome": "Yes",
+   "price": 0.933,
+   "slug": "will-israel-strike-4-countries-in-november-2025",
+   "theme": "middle east",
+   "title": "Will Israel strike 4 countries in 2026?"
+  }
+ ],
+ "fav_cut_losses": [
+  {
+   "days": 54.8,
+   "fee_rate": 0.05,
+   "liquidity": 230205,
+   "outcome": "No",
+   "price": 0.8685,
+   "slug": "will-texas-longhorns-win-the-2027-cfp-national-championship",
+   "theme": null,
+   "title": "Will Texas Longhorns win the 2027 CFP National Championship?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.01,
+   "liquidity": 141888,
+   "outcome": "No",
+   "price": 0.915,
+   "slug": "will-delcy-rodrguez-be-the-leader-of-venezuela-end-of-2026",
+   "theme": "latin america",
+   "title": "Will Delcy Rodr\u00edguez be the leader of Venezuela end of 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.01,
+   "liquidity": 132179,
+   "outcome": "No",
+   "price": 0.9065,
+   "slug": "will-bitcoin-dip-to-45000-by-december-31-2026-674-923-755-971-998-525-926-245-316-517-544-589-965-923-986-841-815-224-586-231-289-533-573",
+   "theme": null,
+   "title": "Will Bitcoin dip to $45,000 by December 31, 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 121109,
+   "outcome": "No",
+   "price": 0.9245,
+   "slug": "us-announces-end-of-iranian-blockade-by-december-31-2026-20260727171803489-375-949-645-919-269-157-255-857",
+   "theme": "middle east",
+   "title": "US announces end of Iranian blockade by December 31, 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.01,
+   "liquidity": 113180,
+   "outcome": "No",
+   "price": 0.875,
+   "slug": "howard-lutnick-out-as-secretary-of-commerce-by-december-31",
+   "theme": null,
+   "title": "Howard Lutnick out as Secretary of Commerce by December 31?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.01,
+   "liquidity": 85499,
+   "outcome": "No",
+   "price": 0.925,
+   "slug": "will-pete-hegseth-leave-the-trump-administration-before-2027",
+   "theme": "us politics",
+   "title": "Will Pete Hegseth leave the Trump administration before 2027?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.0,
+   "liquidity": 78301,
+   "outcome": "No",
+   "price": 0.905,
+   "slug": "russia-x-ukraine-energy-ceasefire-agreement-by-december-31-2026",
+   "theme": "russia-ukraine",
+   "title": "Russia x Ukraine energy ceasefire agreement by December 31, 2026?"
+  },
+  {
+   "days": 13.1,
+   "fee_rate": 0.05,
+   "liquidity": 75889,
+   "outcome": "No",
+   "price": 0.865,
+   "slug": "will-furia-win-the-pgl-major-singapore-2026-1793811600000",
+   "theme": null,
+   "title": "Will FURIA Win the PGL Major Singapore 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 73453,
+   "outcome": "No",
+   "price": 0.925,
+   "slug": "russia-x-ukraine-ceasefire-agreement-by-december-31-2026",
+   "theme": "russia-ukraine",
+   "title": "Russia x Ukraine ceasefire agreement by December 31, 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 71914,
+   "outcome": "No",
+   "price": 0.905,
+   "slug": "nato-x-russia-military-clash-by-december-31-2026-244-538-582",
+   "theme": "russia-ukraine",
+   "title": "NATO x Russia military clash by December 31, 2026?"
+  },
+  {
+   "days": 53.8,
+   "fee_rate": 0.05,
+   "liquidity": 69536,
+   "outcome": "No",
+   "price": 0.9165,
+   "slug": "will-minnesota-vikings-win-the-2027-nfl-nfc-championship-884",
+   "theme": null,
+   "title": "Will Minnesota Vikings win the 2027 NFL NFC Championship?"
+  },
+  {
+   "days": 53.8,
+   "fee_rate": 0.05,
+   "liquidity": 60622,
+   "outcome": "No",
+   "price": 0.914,
+   "slug": "will-detroit-lions-win-the-2027-nfl-nfc-championship-721",
+   "theme": null,
+   "title": "Will Detroit Lions win the 2027 NFL NFC Championship?"
+  },
+  {
+   "days": 13.1,
+   "fee_rate": 0.05,
+   "liquidity": 53838,
+   "outcome": "No",
+   "price": 0.92,
+   "slug": "will-falcons-win-the-pgl-major-singapore-2026-1793811600000",
+   "theme": null,
+   "title": "Will Falcons Win the PGL Major Singapore 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.01,
+   "liquidity": 50847,
+   "outcome": "No",
+   "price": 0.8745,
+   "slug": "will-solana-dip-to-50-by-december-31-2026-from-june-8",
+   "theme": null,
+   "title": "Will Solana dip to $50 by December 31, 2026?"
+  },
+  {
+   "days": 54.8,
+   "fee_rate": 0.05,
+   "liquidity": 49866,
+   "outcome": "No",
+   "price": 0.9185,
+   "slug": "will-miami-hurricanes-win-the-2027-cfp-national-championship",
+   "theme": null,
+   "title": "Will Miami Hurricanes win the 2027 CFP National Championship?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.01,
+   "liquidity": 48568,
+   "outcome": "No",
+   "price": 0.915,
+   "slug": "will-hyperliquid-reach-100-by-december-31-2026",
+   "theme": null,
+   "title": "Will Hyperliquid reach $100 by December 31, 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 47195,
+   "outcome": "No",
+   "price": 0.8615,
+   "slug": "russia-military-action-against-eu-country-by-december-31-2026",
+   "theme": "russia-ukraine",
+   "title": "Russia military action against an EU country by December 31, 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.05,
+   "liquidity": 44804,
+   "outcome": "No",
+   "price": 0.905,
+   "slug": "will-anthropic-have-the-best-ai-model-at-the-end-of-december-2026",
+   "theme": null,
+   "title": "Will Anthropic have the best AI model at the end of December 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 41328,
+   "outcome": "No",
+   "price": 0.885,
+   "slug": "iran-full-airspace-closure-by-december-31-20260727170429885",
+   "theme": "middle east",
+   "title": "Iran full airspace closure by December 31?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.0,
+   "liquidity": 40133,
+   "outcome": "No",
+   "price": 0.905,
+   "slug": "us-x-iran-diplomatic-meeting-by-december-31-2026-20260922",
+   "theme": "middle east",
+   "title": "Next US-Iran senior diplomatic meeting by December 31, 2026?"
+  },
+  {
+   "days": 34.1,
+   "fee_rate": 0.05,
+   "liquidity": 38107,
+   "outcome": "No",
+   "price": 0.917,
+   "slug": "will-anthropics-valuation-hit-low-800b-by-december-31-957-743",
+   "theme": null,
+   "title": "Will Anthropic's valuation hit (LOW) $800B by December 31?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 38084,
+   "outcome": "No",
+   "price": 0.87,
+   "slug": "houthis-capture-taiz-city-by-december-31",
+   "theme": "middle east",
+   "title": "Houthis capture Taiz city by December 31?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.05,
+   "liquidity": 37079,
+   "outcome": "No",
+   "price": 0.893,
+   "slug": "ai-industry-downturn-by-december-31-2026-857",
+   "theme": null,
+   "title": "AI bubble burst in 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 35648,
+   "outcome": "No",
+   "price": 0.855,
+   "slug": "israeli-airspace-closed-by-december-31-2026",
+   "theme": "middle east",
+   "title": "Israeli airspace closed by December 31, 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.05,
+   "liquidity": 34622,
+   "outcome": "No",
+   "price": 0.904,
+   "slug": "will-columbus-crew-win-the-2026-mls-cup",
+   "theme": null,
+   "title": "Will Columbus Crew win the 2026 MLS Cup?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.01,
+   "liquidity": 34421,
+   "outcome": "No",
+   "price": 0.92,
+   "slug": "will-howard-lutnick-leave-the-trump-administration-before-2027",
+   "theme": "us politics",
+   "title": "Will Howard Lutnick leave the Trump administration before 2027?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.05,
+   "liquidity": 32324,
+   "outcome": "No",
+   "price": 0.896,
+   "slug": "will-fc-dallas-win-the-2026-mls-cup",
+   "theme": null,
+   "title": "Will FC Dallas win the 2026 MLS Cup?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 31790,
+   "outcome": "No",
+   "price": 0.912,
+   "slug": "edi-rama-out-as-albania-pm-in-2026",
+   "theme": null,
+   "title": "Edi Rama out as Albania PM in 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 29203,
+   "outcome": "No",
+   "price": 0.925,
+   "slug": "pedro-snchez-out-as-pm-of-spain-by-december-31-2026",
+   "theme": null,
+   "title": "Pedro S\u00e1nchez out as PM of Spain by December 31, 2026?"
+  },
+  {
+   "days": 14.1,
+   "fee_rate": 0.0,
+   "liquidity": 29123,
+   "outcome": "No",
+   "price": 0.925,
+   "slug": "iran-full-airspace-closure-by-december-15-2026",
+   "theme": "middle east",
+   "title": "Iran full airspace closure by December 15, 2026?"
+  }
+ ],
+ "fav_fee_free": [
+  {
+   "days": 29.8,
+   "fee_rate": 0.0,
+   "liquidity": 78301,
+   "outcome": "No",
+   "price": 0.905,
+   "slug": "russia-x-ukraine-energy-ceasefire-agreement-by-december-31-2026",
+   "theme": "russia-ukraine",
+   "title": "Russia x Ukraine energy ceasefire agreement by December 31, 2026?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.0,
+   "liquidity": 40133,
+   "outcome": "No",
+   "price": 0.905,
+   "slug": "us-x-iran-diplomatic-meeting-by-december-31-2026-20260922",
+   "theme": "middle east",
+   "title": "Next US-Iran senior diplomatic meeting by December 31, 2026?"
+  },
+  {
+   "days": 14.1,
+   "fee_rate": 0.0,
+   "liquidity": 29123,
+   "outcome": "No",
+   "price": 0.925,
+   "slug": "iran-full-airspace-closure-by-december-15-2026",
+   "theme": "middle east",
+   "title": "Iran full airspace closure by December 15, 2026?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.0,
+   "liquidity": 11624,
+   "outcome": "No",
+   "price": 0.94,
+   "slug": "iran-blockade-lifted-before-iran-oman-hormuz-agreement",
+   "theme": "middle east",
+   "title": "Iran blockade lifted before Iran-Oman Hormuz agreement?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.0,
+   "liquidity": 10670,
+   "outcome": "No",
+   "price": 0.905,
+   "slug": "will-kazem-gharibabadi-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-20260812154221273",
+   "theme": "middle east",
+   "title": "Will Kazem Gharibabadi attend a US x Iran diplomatic meeting by December 31, 2026?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.0,
+   "liquidity": 9249,
+   "outcome": "No",
+   "price": 0.915,
+   "slug": "will-steve-witkoff-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
+   "theme": "middle east",
+   "title": "Will Steve Witkoff attend a US x Iran diplomatic meeting by December 31, 2026?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.0,
+   "liquidity": 7859,
+   "outcome": "No",
+   "price": 0.895,
+   "slug": "total-internet-blackout-in-iran-by-december-31-2026",
+   "theme": "middle east",
+   "title": "Total Internet Blackout in Iran by December 31, 2026?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.0,
+   "liquidity": 7798,
+   "outcome": "No",
+   "price": 0.915,
+   "slug": "will-jared-kushner-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
+   "theme": "middle east",
+   "title": "Will Jared Kushner attend a US x Iran diplomatic meeting by December 31, 2026?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.0,
+   "liquidity": 7505,
+   "outcome": "No",
+   "price": 0.885,
+   "slug": "will-mohammed-bin-abdulrahman-al-thani-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
+   "theme": "middle east",
+   "title": "Will Mohammed bin Abdulrahman Al Thani attend a US x Iran diplomatic meeting by December 31, 2026?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.0,
+   "liquidity": 7448,
+   "outcome": "No",
+   "price": 0.9595,
+   "slug": "will-masoud-pezeshkian-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-20260812154221271",
+   "theme": "middle east",
+   "title": "Will Masoud Pezeshkian attend a US x Iran diplomatic meeting by December 31, 2026?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.0,
+   "liquidity": 7296,
+   "outcome": "No",
+   "price": 0.94,
+   "slug": "will-marco-rubio-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-20260812154221263",
+   "theme": "middle east",
+   "title": "Will Marco Rubio attend a US x Iran diplomatic meeting by December 31, 2026?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.0,
+   "liquidity": 7000,
+   "outcome": "No",
+   "price": 0.915,
+   "slug": "will-mohammad-bagher-ghalibaf-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-20260812154221269",
+   "theme": "middle east",
+   "title": "Will Mohammad Bagher Ghalibaf attend a US x Iran diplomatic meeting by December 31, 2026?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.0,
+   "liquidity": 6812,
+   "outcome": "No",
+   "price": 0.95,
+   "slug": "will-rafael-grossi-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-20260812154221279",
+   "theme": "middle east",
+   "title": "Will Rafael Grossi attend a US x Iran diplomatic meeting by December 31, 2026?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.0,
+   "liquidity": 6263,
+   "outcome": "No",
+   "price": 0.95,
+   "slug": "will-ishaq-dar-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-20260812154221278",
+   "theme": "middle east",
+   "title": "Will Ishaq Dar attend a US x Iran diplomatic meeting by December 31, 2026?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.0,
+   "liquidity": 6261,
+   "outcome": "No",
+   "price": 0.94,
+   "slug": "will-nick-stewart-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-20260812154221280",
+   "theme": "middle east",
+   "title": "Will Nick Stewart attend a US x Iran diplomatic meeting by December 31, 2026?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.0,
+   "liquidity": 6217,
+   "outcome": "No",
+   "price": 0.925,
+   "slug": "will-majid-takht-ravanchi-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-20260812154221272",
+   "theme": "middle east",
+   "title": "Will Majid Takht-Ravanchi attend a US x Iran diplomatic meeting by December 31, 2026?"
+  },
+  {
+   "days": 10.1,
+   "fee_rate": 0.0,
+   "liquidity": 32566,
+   "outcome": "Yes",
+   "price": 0.915,
+   "slug": "israel-x-iran-ceasefire-continues-through-december-11",
+   "theme": "middle east",
+   "title": "Israel x Iran ceasefire continues through December 11?"
+  }
+ ],
+ "fav_mid_80_90": [
+  {
+   "days": 30.1,
+   "fee_rate": 0.01,
+   "liquidity": 113180,
+   "outcome": "No",
+   "price": 0.875,
+   "slug": "howard-lutnick-out-as-secretary-of-commerce-by-december-31",
+   "theme": null,
+   "title": "Howard Lutnick out as Secretary of Commerce by December 31?"
+  },
+  {
+   "days": 37.1,
+   "fee_rate": 0.01,
+   "liquidity": 92460,
+   "outcome": "No",
+   "price": 0.8165,
+   "slug": "will-avengers-doomsday-be-the-top-grossing-movie-of-2026",
+   "theme": null,
+   "title": "Will Avengers: Doomsday be the top grossing movie of 2026?"
+  },
+  {
+   "days": 28.8,
+   "fee_rate": 0.01,
+   "liquidity": 87427,
+   "outcome": "No",
+   "price": 0.845,
+   "slug": "will-zohran-mamdani-be-time-person-of-the-year-2026",
+   "theme": null,
+   "title": "Will Zohran Mamdani be TIME Person of the Year 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.01,
+   "liquidity": 76362,
+   "outcome": "No",
+   "price": 0.805,
+   "slug": "will-abdul-el-sayed-be-time-person-of-the-year-2026",
+   "theme": null,
+   "title": "Will Abdul El-Sayed be TIME Person of the Year 2026?"
+  },
+  {
+   "days": 13.1,
+   "fee_rate": 0.05,
+   "liquidity": 75889,
+   "outcome": "No",
+   "price": 0.865,
+   "slug": "will-furia-win-the-pgl-major-singapore-2026-1793811600000",
+   "theme": null,
+   "title": "Will FURIA Win the PGL Major Singapore 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.01,
+   "liquidity": 73337,
+   "outcome": "No",
+   "price": 0.835,
+   "slug": "will-ethereum-dip-to-1250-by-december-31-2026-from-june-8",
+   "theme": null,
+   "title": "Will Ethereum dip to $1,250 by December 31, 2026?"
+  },
+  {
+   "days": 13.1,
+   "fee_rate": 0.05,
+   "liquidity": 67783,
+   "outcome": "No",
+   "price": 0.805,
+   "slug": "will-mouz-win-the-pgl-major-singapore-2026-1793811600000",
+   "theme": null,
+   "title": "Will MOUZ Win the PGL Major Singapore 2026?"
+  },
+  {
+   "days": 11.1,
+   "fee_rate": 0.01,
+   "liquidity": 60549,
+   "outcome": "No",
+   "price": 0.815,
+   "slug": "government-shutdown-by-december-12",
+   "theme": null,
+   "title": "Government shutdown by December 12?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 57626,
+   "outcome": "No",
+   "price": 0.835,
+   "slug": "will-no-listed-leader-be-out-before-2027-20260630194627385",
+   "theme": null,
+   "title": "Will no listed leader be out before 2027?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.01,
+   "liquidity": 50847,
+   "outcome": "No",
+   "price": 0.8745,
+   "slug": "will-solana-dip-to-50-by-december-31-2026-from-june-8",
+   "theme": null,
+   "title": "Will Solana dip to $50 by December 31, 2026?"
+  },
+  {
+   "days": 34.1,
+   "fee_rate": 0.05,
+   "liquidity": 47814,
+   "outcome": "No",
+   "price": 0.815,
+   "slug": "will-anthropics-valuation-hit-high-2pt0t-by-december-31-922",
+   "theme": null,
+   "title": "Will Anthropic's valuation hit (HIGH) $2.0T by December 31?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 47195,
+   "outcome": "No",
+   "price": 0.8615,
+   "slug": "russia-military-action-against-eu-country-by-december-31-2026",
+   "theme": "russia-ukraine",
+   "title": "Russia military action against an EU country by December 31, 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 41328,
+   "outcome": "No",
+   "price": 0.885,
+   "slug": "iran-full-airspace-closure-by-december-31-20260727170429885",
+   "theme": "middle east",
+   "title": "Iran full airspace closure by December 31?"
+  },
+  {
+   "days": 13.1,
+   "fee_rate": 0.05,
+   "liquidity": 38118,
+   "outcome": "No",
+   "price": 0.845,
+   "slug": "will-spirit-win-the-pgl-major-singapore-2026-1793811600000",
+   "theme": null,
+   "title": "Will Spirit Win the PGL Major Singapore 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 38084,
+   "outcome": "No",
+   "price": 0.87,
+   "slug": "houthis-capture-taiz-city-by-december-31",
+   "theme": "middle east",
+   "title": "Houthis capture Taiz city by December 31?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.05,
+   "liquidity": 37079,
+   "outcome": "No",
+   "price": 0.893,
+   "slug": "ai-industry-downturn-by-december-31-2026-857",
+   "theme": null,
+   "title": "AI bubble burst in 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 35648,
+   "outcome": "No",
+   "price": 0.855,
+   "slug": "israeli-airspace-closed-by-december-31-2026",
+   "theme": "middle east",
+   "title": "Israeli airspace closed by December 31, 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.05,
+   "liquidity": 32324,
+   "outcome": "No",
+   "price": 0.896,
+   "slug": "will-fc-dallas-win-the-2026-mls-cup",
+   "theme": null,
+   "title": "Will FC Dallas win the 2026 MLS Cup?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.01,
+   "liquidity": 26741,
+   "outcome": "No",
+   "price": 0.8875,
+   "slug": "ink-fdv-above-100m-one-day-after-launch",
+   "theme": null,
+   "title": "Ink FDV above $100M one day after launch?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 24761,
+   "outcome": "No",
+   "price": 0.86,
+   "slug": "houthis-enter-aden-by-december-31-2026",
+   "theme": "middle east",
+   "title": "Houthis enter Aden by December 31, 2026?"
+  },
+  {
+   "days": 14.1,
+   "fee_rate": 0.05,
+   "liquidity": 22422,
+   "outcome": "No",
+   "price": 0.865,
+   "slug": "another-nvidia-board-member-announced-resignation-or-removal-by-december-15-2026",
+   "theme": null,
+   "title": "Another NVIDIA board member announced resignation or removal by December 15, 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 21171,
+   "outcome": "No",
+   "price": 0.865,
+   "slug": "will-russia-enter-druzkhivka-by-december-31-2026",
+   "theme": "russia-ukraine",
+   "title": "Will Russia enter Druzkhivka by December 31, 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 20257,
+   "outcome": "No",
+   "price": 0.855,
+   "slug": "b300-average-rental-price-in-december-2026-above-12pt50",
+   "theme": null,
+   "title": "Will the average Ornn B300 rental price in December 2026 be above $12.50?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 19310,
+   "outcome": "No",
+   "price": 0.865,
+   "slug": "b200-average-rental-price-in-december-2026-above-10pt00",
+   "theme": null,
+   "title": "Will the average Ornn B200 rental price in December 2026 be above $10.00?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.01,
+   "liquidity": 18748,
+   "outcome": "No",
+   "price": 0.8895,
+   "slug": "ink-fdv-above-250m-one-day-after-launch-949-437",
+   "theme": null,
+   "title": "Ink FDV above $250M one day after launch?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.05,
+   "liquidity": 18060,
+   "outcome": "No",
+   "price": 0.805,
+   "slug": "kimberly-powell-announced-resignation-or-removal-by-december-31-2026",
+   "theme": null,
+   "title": "Kimberly Powell announced resignation or removal by December 31, 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 16274,
+   "outcome": "No",
+   "price": 0.885,
+   "slug": "syrian-troops-enter-yemen-by-december-31-2026",
+   "theme": "middle east",
+   "title": "Syrian troops enter Yemen by December 31, 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.01,
+   "liquidity": 15311,
+   "outcome": "No",
+   "price": 0.815,
+   "slug": "will-hyperliquid-dip-to-50-by-december-31-2026-from-june-8-456",
+   "theme": null,
+   "title": "Will Hyperliquid dip to $50 by December 31, 2026?"
+  },
+  {
+   "days": 29.7,
+   "fee_rate": 0.05,
+   "liquidity": 13959,
+   "outcome": "No",
+   "price": 0.885,
+   "slug": "spx-hit-6200-low-dec-2026",
+   "theme": null,
+   "title": "Will S&P 500 (SPX) hit $6,200 (LOW) in December?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 12161,
+   "outcome": "No",
+   "price": 0.9,
+   "slug": "saudi-houthi-ceasefire-agreement-announced-by-december-31",
+   "theme": "middle east",
+   "title": "Saudi-Houthi ceasefire agreement announced by December 31?"
+  }
+ ],
+ "fav_short_90_95": [
+  {
+   "days": 6.8,
+   "fee_rate": 0.01,
+   "liquidity": 70763,
+   "outcome": "No",
+   "price": 0.905,
+   "slug": "will-the-bank-of-canada-make-no-change-to-the-target-for-the-overnight-rate-at-the-december-interest-rate-announcement-20260908230600014",
+   "theme": "us economy",
+   "title": "Will the Bank of Canada make no change to the target for the overnight rate at the December interest rate announcement?"
+  },
+  {
+   "days": 13.1,
+   "fee_rate": 0.05,
+   "liquidity": 56379,
+   "outcome": "No",
+   "price": 0.945,
+   "slug": "will-natus-vincere-win-the-pgl-major-singapore-2026-1793811600000",
+   "theme": null,
+   "title": "Will Natus Vincere Win the PGL Major Singapore 2026?"
+  },
+  {
+   "days": 13.1,
+   "fee_rate": 0.05,
+   "liquidity": 53838,
+   "outcome": "No",
+   "price": 0.92,
+   "slug": "will-falcons-win-the-pgl-major-singapore-2026-1793811600000",
+   "theme": null,
+   "title": "Will Falcons Win the PGL Major Singapore 2026?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 15172,
+   "outcome": "No",
+   "price": 0.94,
+   "slug": "will-billy-crudup-the-morning-show-be-nominated-for-best-actor-television-drama-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Billy Crudup be nominated for Best Actor \u2013 Television Drama at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 13595,
+   "outcome": "No",
+   "price": 0.925,
+   "slug": "will-anne-hathaway-the-devil-wears-prada-2-be-nominated-for-best-actress-musical-or-comedy-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Anne Hathaway be nominated for Best Actress \u2013 Musical or Comedy at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 9670,
+   "outcome": "No",
+   "price": 0.9475,
+   "slug": "will-primetime-be-nominated-for-best-motion-picture-musical-or-comedy-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Primetime be nominated for Best Motion Picture \u2013 Musical or Comedy at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 8514,
+   "outcome": "No",
+   "price": 0.95,
+   "slug": "will-rosalind-eleazar-misty-green-be-nominated-for-best-actress-musical-or-comedy-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Rosalind Eleazar be nominated for Best Actress \u2013 Musical or Comedy at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 6647,
+   "outcome": "No",
+   "price": 0.95,
+   "slug": "will-natalie-portman-the-gallerist-be-nominated-for-best-actress-musical-or-comedy-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Natalie Portman be nominated for Best Actress \u2013 Musical or Comedy at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 6320,
+   "outcome": "No",
+   "price": 0.935,
+   "slug": "will-the-devil-wears-prada-2-be-nominated-for-best-motion-picture-musical-or-comedy-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will The Devil Wears Prada 2 be nominated for Best Motion Picture \u2013 Musical or Comedy at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 6231,
+   "outcome": "No",
+   "price": 0.925,
+   "slug": "will-merritt-wever-primetime-be-nominated-for-best-supporting-actress-motion-picture-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Merritt Wever be nominated for Best Supporting Actress \u2013 Motion Picture at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 5837,
+   "outcome": "No",
+   "price": 0.935,
+   "slug": "will-emmanuel-macchia-coward-be-nominated-for-best-actor-drama-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Emmanuel Macchia be nominated for Best Actor \u2013 Drama at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 5830,
+   "outcome": "No",
+   "price": 0.93,
+   "slug": "will-fatherland-be-nominated-for-best-motion-picture-drama-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Fatherland be nominated for Best Motion Picture \u2013 Drama at the 84th Golden Globes?"
+  },
+  {
+   "days": 4.6,
+   "fee_rate": 0.01,
+   "liquidity": 5748,
+   "outcome": "No",
+   "price": 0.95,
+   "slug": "will-the-price-of-bitcoin-be-between-64000-66000-on-december-6-2026",
+   "theme": null,
+   "title": "Will the price of Bitcoin be between $64,000 and $66,000 on December 6?"
+  },
+  {
+   "days": 5.6,
+   "fee_rate": 0.01,
+   "liquidity": 5681,
+   "outcome": "No",
+   "price": 0.94,
+   "slug": "will-the-price-of-bitcoin-be-between-64000-66000-on-december-7-2026",
+   "theme": null,
+   "title": "Will the price of Bitcoin be between $64,000 and $66,000 on December 7?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 5473,
+   "outcome": "No",
+   "price": 0.95,
+   "slug": "will-keke-palmer-the-burbs-be-nominated-for-best-actress-television-musical-or-comedy-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Keke Palmer be nominated for Best Actress \u2013 Television Musical or Comedy at the 84th Golden Globes?"
+  },
+  {
    "days": 7.8,
    "fee_rate": 0.01,
-   "liquidity": 20598,
+   "liquidity": 669073,
    "outcome": "Yes",
-   "price": 0.91,
+   "price": 0.9335,
+   "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
+   "theme": "us economy",
+   "title": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  {
+   "days": 6.8,
+   "fee_rate": 0.01,
+   "liquidity": 42348,
+   "outcome": "Yes",
+   "price": 0.905,
    "slug": "will-the-bank-of-canada-increase-the-target-for-the-overnight-rate-by-25-bps-at-the-december-interest-rate-announcement-20260908230600013",
    "theme": "us economy",
    "title": "Will the Bank of Canada increase the target for the overnight rate by 25 bps at the December interest rate announcement?"
   },
   {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 18977,
+   "days": 10.1,
+   "fee_rate": 0.0,
+   "liquidity": 32566,
    "outcome": "Yes",
-   "price": 0.93,
-   "slug": "ethereum-above-1500-on-december-7-2026",
-   "theme": null,
-   "title": "Will the price of Ethereum be above $1,500 on December 7?"
+   "price": 0.915,
+   "slug": "israel-x-iran-ceasefire-continues-through-december-11",
+   "theme": "middle east",
+   "title": "Israel x Iran ceasefire continues through December 11?"
   },
   {
-   "days": 16.8,
+   "days": 5.6,
    "fee_rate": 0.01,
-   "liquidity": 16967,
+   "liquidity": 10660,
    "outcome": "Yes",
-   "price": 0.945,
-   "slug": "bank-of-japan-increases-interest-rates-by-25-bps-after-the-december-2026-meeting-20260918",
-   "theme": "us economy",
-   "title": "Bank of Japan increases interest rates by 25 bps after the December 2026 meeting?"
-  },
-  {
-   "days": 29.8,
-   "fee_rate": 0.01,
-   "liquidity": 14514,
-   "outcome": "Yes",
-   "price": 0.94,
-   "slug": "will-drake-be-the-top-artist-in-the-us-for-2026-20260714171850369",
-   "theme": null,
-   "title": "Will Drake be the top artist in the US for 2026?"
-  },
-  {
-   "days": 8.3,
-   "fee_rate": 0.01,
-   "liquidity": 8347,
-   "outcome": "Yes",
-   "price": 0.945,
-   "slug": "will-the-bank-of-brazil-make-no-change-to-the-target-for-the-selic-rate-at-the-december-meeting-20260918",
-   "theme": "latin america",
-   "title": "Will the Bank of Brazil make no change to the target for the Selic rate at the December meeting?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 7761,
-   "outcome": "Yes",
-   "price": 0.95,
-   "slug": "will-the-debut-be-nominated-for-best-motion-picture-musical-or-comedy-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will The Debut be nominated for Best Motion Picture \u2013 Musical or Comedy at the 84th Golden Globes?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 7300,
-   "outcome": "Yes",
-   "price": 0.91,
-   "slug": "will-elle-fanning-margo-s-got-money-troubles-be-nominated-for-best-actress-television-musical-or-comedy-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Elle Fanning be nominated for Best Actress \u2013 Television Musical or Comedy at the 84th Golden Globes?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 7189,
-   "outcome": "Yes",
-   "price": 0.935,
-   "slug": "will-andrew-scott-elsinore-be-nominated-for-best-actor-drama-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Andrew Scott be nominated for Best Actor \u2013 Drama at the 84th Golden Globes?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 6762,
-   "outcome": "Yes",
-   "price": 0.935,
-   "slug": "will-olivia-wilde-the-invite-be-nominated-for-best-actress-musical-or-comedy-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Olivia Wilde be nominated for Best Actress \u2013 Musical or Comedy at the 84th Golden Globes?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 6568,
-   "outcome": "Yes",
-   "price": 0.885,
-   "slug": "will-sam-rockwell-wild-horse-nine-be-nominated-for-best-supporting-actor-motion-picture-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Sam Rockwell be nominated for Best Supporting Actor \u2013 Motion Picture at the 84th Golden Globes?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 6192,
-   "outcome": "Yes",
-   "price": 0.91,
-   "slug": "will-beef-be-nominated-for-best-television-limited-series-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Beef be nominated for Best Television Limited Series at the 84th Golden Globes?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 6034,
-   "outcome": "Yes",
-   "price": 0.945,
-   "slug": "xrp-above-0pt8-on-december-7-2026",
-   "theme": null,
-   "title": "Will the price of XRP be above $0.80 on December 7?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 6015,
-   "outcome": "Yes",
-   "price": 0.895,
+   "price": 0.92,
    "slug": "solana-above-65-on-december-7-2026",
    "theme": null,
    "title": "Will the price of Solana be above $65 on December 7?"
   },
   {
-   "days": 7.0,
+   "days": 6.1,
    "fee_rate": 0.01,
-   "liquidity": 5999,
-   "outcome": "Yes",
-   "price": 0.92,
-   "slug": "will-dtf-st-louis-be-nominated-for-best-television-limited-series-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will DTF St. Louis be nominated for Best Television Limited Series at the 84th Golden Globes?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 5935,
+   "liquidity": 8578,
    "outcome": "Yes",
    "price": 0.9,
    "slug": "will-paul-giamatti-the-debut-be-nominated-for-best-supporting-actor-motion-picture-at-the-84th-golden-globes",
@@ -3204,74 +2067,1231 @@
    "title": "Will Paul Giamatti be nominated for Best Supporting Actor \u2013 Motion Picture at the 84th Golden Globes?"
   },
   {
-   "days": 7.0,
+   "days": 6.1,
    "fee_rate": 0.01,
-   "liquidity": 5698,
+   "liquidity": 7531,
    "outcome": "Yes",
-   "price": 0.88,
-   "slug": "will-dune-part-three-be-nominated-for-best-motion-picture-drama-at-the-84th-golden-globes",
+   "price": 0.935,
+   "slug": "will-hacks-be-nominated-for-best-television-series-comedy-or-musical-at-the-84th-golden-globes",
    "theme": null,
-   "title": "Will Dune: Part Three be nominated for Best Motion Picture \u2013 Drama at the 84th Golden Globes?"
+   "title": "Will Hacks be nominated for Best Television Series \u2013 Comedy or Musical at the 84th Golden Globes?"
   },
   {
-   "days": 5.5,
+   "days": 6.1,
    "fee_rate": 0.01,
-   "liquidity": 5623,
-   "outcome": "Yes",
-   "price": 0.91,
-   "slug": "solana-above-65-on-december-6-2026",
-   "theme": null,
-   "title": "Will the price of Solana be above $65 on December 6?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 5603,
-   "outcome": "Yes",
-   "price": 0.94,
-   "slug": "will-noah-wyle-the-pitt-be-nominated-for-best-actor-television-drama-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Noah Wyle be nominated for Best Actor \u2013 Television Drama at the 84th Golden Globes?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 5395,
-   "outcome": "Yes",
-   "price": 0.895,
-   "slug": "will-javier-ambrossi-and-javier-calvo-la-bola-negra-be-nominated-for-best-director-at-the-84th-golden-globes",
-   "theme": null,
-   "title": "Will Javier Ambrossi and Javier Calvo be nominated for Best Director at the 84th Golden Globes?"
-  },
-  {
-   "days": 7.0,
-   "fee_rate": 0.01,
-   "liquidity": 5355,
+   "liquidity": 6154,
    "outcome": "Yes",
    "price": 0.93,
-   "slug": "will-keri-russell-the-diplomat-be-nominated-for-best-actress-television-drama-at-the-84th-golden-globes",
+   "slug": "will-dtf-st-louis-be-nominated-for-best-television-limited-series-at-the-84th-golden-globes",
    "theme": null,
-   "title": "Will Keri Russell be nominated for Best Actress \u2013 Television Drama at the 84th Golden Globes?"
+   "title": "Will DTF St. Louis be nominated for Best Television Limited Series at the 84th Golden Globes?"
   },
   {
-   "days": 7.0,
+   "days": 6.1,
    "fee_rate": 0.01,
-   "liquidity": 5335,
+   "liquidity": 6097,
    "outcome": "Yes",
-   "price": 0.85,
-   "slug": "will-love-story-john-f-kennedy-jr-and-carolyn-bessette-be-nominated-for-best-television-limited-series-at-the-84th-golden-globes",
+   "price": 0.915,
+   "slug": "will-beef-be-nominated-for-best-television-limited-series-at-the-84th-golden-globes",
    "theme": null,
-   "title": "Will Love Story: John F. Kennedy Jr. & Carolyn Bessette be nominated for Best Television Limited Series at the 84th Golden Globes?"
+   "title": "Will Beef be nominated for Best Television Limited Series at the 84th Golden Globes?"
   },
   {
-   "days": 7.0,
+   "days": 6.1,
    "fee_rate": 0.01,
-   "liquidity": 5075,
+   "liquidity": 5185,
    "outcome": "Yes",
+   "price": 0.915,
+   "slug": "will-elle-fanning-margo-s-got-money-troubles-be-nominated-for-best-actress-television-musical-or-comedy-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Elle Fanning be nominated for Best Actress \u2013 Television Musical or Comedy at the 84th Golden Globes?"
+  }
+ ],
+ "fav_short_95_98": [
+  {
+   "days": 2.6,
+   "fee_rate": 0.01,
+   "liquidity": 30242,
+   "outcome": "No",
+   "price": 0.9745,
+   "slug": "elon-musk-of-tweets-november-27-december-4-2026-280-299",
+   "theme": null,
+   "title": "Will Elon Musk post 280-299 tweets from November 27 to December 4, 2026?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 23475,
+   "outcome": "No",
+   "price": 0.97,
+   "slug": "will-kristen-wiig-palm-royale-be-nominated-for-best-actress-television-musical-or-comedy-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Kristen Wiig be nominated for Best Actress \u2013 Television Musical or Comedy at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 12723,
+   "outcome": "No",
+   "price": 0.9705,
+   "slug": "will-michael-be-nominated-for-best-motion-picture-musical-or-comedy-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Michael be nominated for Best Motion Picture \u2013 Musical or Comedy at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 10874,
+   "outcome": "No",
+   "price": 0.965,
+   "slug": "will-woman-unknown-be-nominated-for-best-motion-picture-drama-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Woman Unknown be nominated for Best Motion Picture \u2013 Drama at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 10205,
+   "outcome": "No",
+   "price": 0.9665,
+   "slug": "will-jodie-comer-stuffed-be-nominated-for-best-actress-musical-or-comedy-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Jodie Comer be nominated for Best Actress \u2013 Musical or Comedy at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 9369,
+   "outcome": "No",
+   "price": 0.9655,
+   "slug": "will-the-studio-be-nominated-for-best-television-series-comedy-or-musical-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will The Studio be nominated for Best Television Series \u2013 Comedy or Musical at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 9067,
+   "outcome": "No",
+   "price": 0.9575,
+   "slug": "will-yahya-abdul-mateen-ii-man-on-fire-be-nominated-for-best-actor-limited-series-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Yahya Abdul-Mateen II be nominated for Best Actor \u2013 Limited Series at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 9017,
+   "outcome": "No",
+   "price": 0.9645,
+   "slug": "will-martin-freeman-agatha-christie-s-seven-dials-be-nominated-for-best-actor-limited-series-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Martin Freeman be nominated for Best Actor \u2013 Limited Series at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 8611,
+   "outcome": "No",
+   "price": 0.9695,
+   "slug": "will-agatha-christie-s-seven-dials-be-nominated-for-best-television-limited-series-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Agatha Christie\u2019s Seven Dials be nominated for Best Television Limited Series at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 8514,
+   "outcome": "No",
    "price": 0.95,
+   "slug": "will-rosalind-eleazar-misty-green-be-nominated-for-best-actress-musical-or-comedy-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Rosalind Eleazar be nominated for Best Actress \u2013 Musical or Comedy at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 8399,
+   "outcome": "No",
+   "price": 0.955,
+   "slug": "will-mathilde-arcel-woman-unknown-be-nominated-for-best-actress-drama-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Mathilde Arcel be nominated for Best Actress \u2013 Drama at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 7926,
+   "outcome": "No",
+   "price": 0.9695,
+   "slug": "will-josh-o-connor-disclosure-day-be-nominated-for-best-actor-drama-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Josh O\u2019Connor be nominated for Best Actor \u2013 Drama at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 7789,
+   "outcome": "No",
+   "price": 0.97,
+   "slug": "will-jason-bateman-dtf-st-louis-be-nominated-for-best-supporting-actor-television-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Jason Bateman be nominated for Best Supporting Actor \u2013 Television at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 7082,
+   "outcome": "No",
+   "price": 0.971,
+   "slug": "will-jenna-ortega-wednesday-be-nominated-for-best-actress-television-musical-or-comedy-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Jenna Ortega be nominated for Best Actress \u2013 Television Musical or Comedy at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 6686,
+   "outcome": "No",
+   "price": 0.9705,
+   "slug": "will-carrie-be-nominated-for-best-television-limited-series-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Carrie be nominated for Best Television Limited Series at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 6647,
+   "outcome": "No",
+   "price": 0.95,
+   "slug": "will-natalie-portman-the-gallerist-be-nominated-for-best-actress-musical-or-comedy-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Natalie Portman be nominated for Best Actress \u2013 Musical or Comedy at the 84th Golden Globes?"
+  },
+  {
+   "days": 4.6,
+   "fee_rate": 0.01,
+   "liquidity": 5748,
+   "outcome": "No",
+   "price": 0.95,
+   "slug": "will-the-price-of-bitcoin-be-between-64000-66000-on-december-6-2026",
+   "theme": null,
+   "title": "Will the price of Bitcoin be between $64,000 and $66,000 on December 6?"
+  },
+  {
+   "days": 5.6,
+   "fee_rate": 0.01,
+   "liquidity": 5716,
+   "outcome": "No",
+   "price": 0.9665,
+   "slug": "will-the-price-of-bitcoin-be-between-66000-68000-on-december-7-2026",
+   "theme": null,
+   "title": "Will the price of Bitcoin be between $66,000 and $68,000 on December 7?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 5628,
+   "outcome": "No",
+   "price": 0.97,
+   "slug": "will-cynthia-erivo-prima-facie-be-nominated-for-best-actress-television-drama-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Cynthia Erivo be nominated for Best Actress \u2013 Television Drama at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 5618,
+   "outcome": "No",
+   "price": 0.97,
+   "slug": "will-hannah-einbinder-hacks-be-nominated-for-best-actress-television-musical-or-comedy-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Hannah Einbinder be nominated for Best Actress \u2013 Television Musical or Comedy at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 5544,
+   "outcome": "No",
+   "price": 0.972,
+   "slug": "will-odessa-a-zion-carrie-be-nominated-for-best-actress-limited-series-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Odessa A\u2019zion be nominated for Best Actress \u2013 Limited Series at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 5473,
+   "outcome": "No",
+   "price": 0.95,
+   "slug": "will-keke-palmer-the-burbs-be-nominated-for-best-actress-television-musical-or-comedy-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Keke Palmer be nominated for Best Actress \u2013 Television Musical or Comedy at the 84th Golden Globes?"
+  },
+  {
+   "days": 3.6,
+   "fee_rate": 0.01,
+   "liquidity": 5378,
+   "outcome": "No",
+   "price": 0.9755,
+   "slug": "will-the-price-of-bitcoin-be-between-66000-68000-on-december-5-2026",
+   "theme": null,
+   "title": "Will the price of Bitcoin be between $66,000 and $68,000 on December 5?"
+  },
+  {
+   "days": 3.6,
+   "fee_rate": 0.01,
+   "liquidity": 5255,
+   "outcome": "No",
+   "price": 0.958,
+   "slug": "will-the-price-of-bitcoin-be-between-64000-66000-on-december-5-2026",
+   "theme": null,
+   "title": "Will the price of Bitcoin be between $64,000 and $66,000 on December 5?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 11996,
+   "outcome": "Yes",
+   "price": 0.955,
    "slug": "will-widow-s-bay-be-nominated-for-best-television-series-comedy-or-musical-at-the-84th-golden-globes",
    "theme": null,
    "title": "Will Widow\u2019s Bay be nominated for Best Television Series \u2013 Comedy or Musical at the 84th Golden Globes?"
+  },
+  {
+   "days": 5.6,
+   "fee_rate": 0.01,
+   "liquidity": 10441,
+   "outcome": "Yes",
+   "price": 0.9705,
+   "slug": "xrp-above-0pt8-on-december-7-2026",
+   "theme": null,
+   "title": "Will the price of XRP be above $0.80 on December 7?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 9214,
+   "outcome": "Yes",
+   "price": 0.955,
+   "slug": "will-the-debut-be-nominated-for-best-motion-picture-musical-or-comedy-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will The Debut be nominated for Best Motion Picture \u2013 Musical or Comedy at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 6976,
+   "outcome": "Yes",
+   "price": 0.967,
+   "slug": "will-jean-smart-hacks-be-nominated-for-best-actress-television-musical-or-comedy-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Jean Smart be nominated for Best Actress \u2013 Television Musical or Comedy at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 5384,
+   "outcome": "Yes",
+   "price": 0.9655,
+   "slug": "will-east-of-eden-be-nominated-for-best-television-limited-series-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will East of Eden be nominated for Best Television Limited Series at the 84th Golden Globes?"
+  }
+ ],
+ "generated": "2026-12-02T03:38:33Z",
+ "momentum_week": [
+  {
+   "days": 34.1,
+   "fee_rate": 0.05,
+   "liquidity": 17203,
+   "outcome": "Yes",
+   "price": 0.625,
+   "slug": "will-anthropics-valuation-hit-high-1pt6t-by-december-31",
+   "theme": null,
+   "title": "Will Anthropic's valuation hit (HIGH) $1.6T by December 31?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 26802,
+   "outcome": "Yes",
+   "price": 0.79,
+   "slug": "will-benjamin-netanyahu-be-the-next-leader-out-before-2027-20260630194627368",
+   "theme": "middle east",
+   "title": "Will Benjamin Netanyahu be the next leader out before 2027?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.01,
+   "liquidity": 38370,
+   "outcome": "No",
+   "price": 0.725,
+   "slug": "next-white-house-press-secretary-announced-by-december-31-2026",
+   "theme": "us politics",
+   "title": "Next White House Press Secretary announced by December 31, 2026?"
+  },
+  {
+   "days": 14.1,
+   "fee_rate": 0.0,
+   "liquidity": 17366,
+   "outcome": "Yes",
+   "price": 0.765,
+   "slug": "next-israeli-government-formed-by-december-15-2026",
+   "theme": "middle east",
+   "title": "Next Israeli government formed by December 15, 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 57626,
+   "outcome": "No",
+   "price": 0.835,
+   "slug": "will-no-listed-leader-be-out-before-2027-20260630194627385",
+   "theme": null,
+   "title": "Will no listed leader be out before 2027?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.05,
+   "liquidity": 29262,
+   "outcome": "No",
+   "price": 0.555,
+   "slug": "will-ai-solve-the-riemann-hypothesis-in-2026",
+   "theme": null,
+   "title": "AI lab announces Riemann Hypothesis solution in 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.01,
+   "liquidity": 14525,
+   "outcome": "Yes",
+   "price": 0.7895,
+   "slug": "will-variational-launch-a-token-by-december-31-2026-577-621",
+   "theme": null,
+   "title": "Will Variational launch a token by December 31, 2026?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.01,
+   "liquidity": 10498,
+   "outcome": "Yes",
+   "price": 0.605,
+   "slug": "will-erling-haaland-rank-in-googles-top-5-most-searched-people-of-2026",
+   "theme": null,
+   "title": "Will Erling Haaland rank in Google\u2019s Top 5 Most Searched People of 2026?"
+  }
+ ],
+ "no_only_90_97": [
+  {
+   "days": 7.8,
+   "fee_rate": 0.01,
+   "liquidity": 295668,
+   "outcome": "No",
+   "price": 0.9525,
+   "slug": "will-the-fed-increase-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808637",
+   "theme": "us economy",
+   "title": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?"
+  },
+  {
+   "days": 28.8,
+   "fee_rate": 0.01,
+   "liquidity": 99776,
+   "outcome": "No",
+   "price": 0.9385,
+   "slug": "will-donald-trump-be-time-person-of-the-year-2026",
+   "theme": "us politics",
+   "title": "Will Donald Trump be TIME Person of the Year 2026?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.0,
+   "liquidity": 78301,
+   "outcome": "No",
+   "price": 0.905,
+   "slug": "russia-x-ukraine-energy-ceasefire-agreement-by-december-31-2026",
+   "theme": "russia-ukraine",
+   "title": "Russia x Ukraine energy ceasefire agreement by December 31, 2026?"
+  },
+  {
+   "days": 6.8,
+   "fee_rate": 0.01,
+   "liquidity": 70763,
+   "outcome": "No",
+   "price": 0.905,
+   "slug": "will-the-bank-of-canada-make-no-change-to-the-target-for-the-overnight-rate-at-the-december-interest-rate-announcement-20260908230600014",
+   "theme": "us economy",
+   "title": "Will the Bank of Canada make no change to the target for the overnight rate at the December interest rate announcement?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.01,
+   "liquidity": 66439,
+   "outcome": "No",
+   "price": 0.958,
+   "slug": "will-3-fed-rate-hikes-happen-in-2026-20260623190852892",
+   "theme": "us economy",
+   "title": "Will 3 Fed rate hikes happen in 2026?"
+  },
+  {
+   "days": 28.8,
+   "fee_rate": 0.01,
+   "liquidity": 60712,
+   "outcome": "No",
+   "price": 0.9465,
+   "slug": "will-dario-amodei-be-time-person-of-the-year-2026",
+   "theme": null,
+   "title": "Will Dario Amodei be TIME Person of the Year 2026?"
+  },
+  {
+   "days": 13.1,
+   "fee_rate": 0.05,
+   "liquidity": 56379,
+   "outcome": "No",
+   "price": 0.945,
+   "slug": "will-natus-vincere-win-the-pgl-major-singapore-2026-1793811600000",
+   "theme": null,
+   "title": "Will Natus Vincere Win the PGL Major Singapore 2026?"
+  },
+  {
+   "days": 13.1,
+   "fee_rate": 0.05,
+   "liquidity": 55035,
+   "outcome": "No",
+   "price": 0.9575,
+   "slug": "will-fut-win-the-pgl-major-singapore-2026-1793811600000",
+   "theme": null,
+   "title": "Will FUT Win the PGL Major Singapore 2026?"
+  },
+  {
+   "days": 28.8,
+   "fee_rate": 0.01,
+   "liquidity": 54109,
+   "outcome": "No",
+   "price": 0.968,
+   "slug": "will-marco-rubio-be-time-person-of-the-year-2026",
+   "theme": null,
+   "title": "Will Marco Rubio be TIME Person of the Year 2026?"
+  },
+  {
+   "days": 13.1,
+   "fee_rate": 0.05,
+   "liquidity": 53838,
+   "outcome": "No",
+   "price": 0.92,
+   "slug": "will-falcons-win-the-pgl-major-singapore-2026-1793811600000",
+   "theme": null,
+   "title": "Will Falcons Win the PGL Major Singapore 2026?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.0,
+   "liquidity": 40133,
+   "outcome": "No",
+   "price": 0.905,
+   "slug": "us-x-iran-diplomatic-meeting-by-december-31-2026-20260922",
+   "theme": "middle east",
+   "title": "Next US-Iran senior diplomatic meeting by December 31, 2026?"
+  },
+  {
+   "days": 28.8,
+   "fee_rate": 0.01,
+   "liquidity": 36745,
+   "outcome": "No",
+   "price": 0.945,
+   "slug": "will-mark-carney-be-time-person-of-the-year-2026",
+   "theme": null,
+   "title": "Will Mark Carney be TIME Person of the Year 2026?"
+  },
+  {
+   "days": 14.1,
+   "fee_rate": 0.0,
+   "liquidity": 29123,
+   "outcome": "No",
+   "price": 0.925,
+   "slug": "iran-full-airspace-closure-by-december-15-2026",
+   "theme": "middle east",
+   "title": "Iran full airspace closure by December 15, 2026?"
+  },
+  {
+   "days": 28.8,
+   "fee_rate": 0.05,
+   "liquidity": 27320,
+   "outcome": "No",
+   "price": 0.9585,
+   "slug": "will-gold-gc-hit-low-3000-by-end-of-december",
+   "theme": null,
+   "title": "Will Gold (GC) dip to (LOW) $3,000 by end of December?"
+  },
+  {
+   "days": 28.8,
+   "fee_rate": 0.01,
+   "liquidity": 25806,
+   "outcome": "No",
+   "price": 0.955,
+   "slug": "will-pope-leo-xiv-be-time-person-of-the-year-2026",
+   "theme": null,
+   "title": "Will Pope Leo XIV be TIME Person of the Year 2026?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 23475,
+   "outcome": "No",
+   "price": 0.97,
+   "slug": "will-kristen-wiig-palm-royale-be-nominated-for-best-actress-television-musical-or-comedy-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Kristen Wiig be nominated for Best Actress \u2013 Television Musical or Comedy at the 84th Golden Globes?"
+  },
+  {
+   "days": 29.7,
+   "fee_rate": 0.05,
+   "liquidity": 18184,
+   "outcome": "No",
+   "price": 0.963,
+   "slug": "spx-hit-5800-low-dec-2026",
+   "theme": null,
+   "title": "Will S&P 500 (SPX) hit $5,800 (LOW) in December?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.05,
+   "liquidity": 17588,
+   "outcome": "No",
+   "price": 0.9275,
+   "slug": "will-nvidias-market-capitalization-be-between-4pt00t-and-4pt50t-at-the-end-of-2026-1785882876111",
+   "theme": null,
+   "title": "Will Nvidia\u2019s market capitalization be between $4.50T and $5.00T at the end of 2026?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.05,
+   "liquidity": 17015,
+   "outcome": "No",
+   "price": 0.9675,
+   "slug": "will-nvidias-market-capitalization-be-between-4pt50t-and-5pt00t-at-the-end-of-2026-1785882876112",
+   "theme": null,
+   "title": "Will Nvidia\u2019s market capitalization be between $5.00T and $5.50T at the end of 2026?"
+  },
+  {
+   "days": 28.8,
+   "fee_rate": 0.01,
+   "liquidity": 15275,
+   "outcome": "No",
+   "price": 0.945,
+   "slug": "will-the-feds-upper-bound-reach-4pt5-or-higher-before-2027-835-459",
+   "theme": null,
+   "title": "Will the Fed\u2019s upper bound reach 4.5% or higher before 2027?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 15172,
+   "outcome": "No",
+   "price": 0.94,
+   "slug": "will-billy-crudup-the-morning-show-be-nominated-for-best-actor-television-drama-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Billy Crudup be nominated for Best Actor \u2013 Television Drama at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 13595,
+   "outcome": "No",
+   "price": 0.925,
+   "slug": "will-anne-hathaway-the-devil-wears-prada-2-be-nominated-for-best-actress-musical-or-comedy-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Anne Hathaway be nominated for Best Actress \u2013 Musical or Comedy at the 84th Golden Globes?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.0,
+   "liquidity": 11624,
+   "outcome": "No",
+   "price": 0.94,
+   "slug": "iran-blockade-lifted-before-iran-oman-hormuz-agreement",
+   "theme": "middle east",
+   "title": "Iran blockade lifted before Iran-Oman Hormuz agreement?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 10874,
+   "outcome": "No",
+   "price": 0.965,
+   "slug": "will-woman-unknown-be-nominated-for-best-motion-picture-drama-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Woman Unknown be nominated for Best Motion Picture \u2013 Drama at the 84th Golden Globes?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.0,
+   "liquidity": 10670,
+   "outcome": "No",
+   "price": 0.905,
+   "slug": "will-kazem-gharibabadi-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-20260812154221273",
+   "theme": "middle east",
+   "title": "Will Kazem Gharibabadi attend a US x Iran diplomatic meeting by December 31, 2026?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 10205,
+   "outcome": "No",
+   "price": 0.9665,
+   "slug": "will-jodie-comer-stuffed-be-nominated-for-best-actress-musical-or-comedy-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Jodie Comer be nominated for Best Actress \u2013 Musical or Comedy at the 84th Golden Globes?"
+  },
+  {
+   "days": 28.8,
+   "fee_rate": 0.01,
+   "liquidity": 10152,
+   "outcome": "No",
+   "price": 0.925,
+   "slug": "will-the-5-year-treasury-yield-hit-5pt25-before-2027",
+   "theme": null,
+   "title": "Will the 5-year Treasury yield hit 5.25% before 2027?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 9670,
+   "outcome": "No",
+   "price": 0.9475,
+   "slug": "will-primetime-be-nominated-for-best-motion-picture-musical-or-comedy-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Primetime be nominated for Best Motion Picture \u2013 Musical or Comedy at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 9369,
+   "outcome": "No",
+   "price": 0.9655,
+   "slug": "will-the-studio-be-nominated-for-best-television-series-comedy-or-musical-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will The Studio be nominated for Best Television Series \u2013 Comedy or Musical at the 84th Golden Globes?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.0,
+   "liquidity": 9249,
+   "outcome": "No",
+   "price": 0.915,
+   "slug": "will-steve-witkoff-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
+   "theme": "middle east",
+   "title": "Will Steve Witkoff attend a US x Iran diplomatic meeting by December 31, 2026?"
+  }
+ ],
+ "panic_fade": [
+  {
+   "days": 34.1,
+   "drop": 0.08,
+   "fee_rate": 0.05,
+   "liquidity": 47814,
+   "outcome": "No",
+   "price": 0.815,
+   "slug": "will-anthropics-valuation-hit-high-2pt0t-by-december-31-922",
+   "target": 0.895,
+   "theme": null,
+   "title": "Will Anthropic's valuation hit (HIGH) $2.0T by December 31?"
+  },
+  {
+   "days": 30.1,
+   "drop": 0.08,
+   "fee_rate": 0.05,
+   "liquidity": 18060,
+   "outcome": "No",
+   "price": 0.805,
+   "slug": "kimberly-powell-announced-resignation-or-removal-by-december-31-2026",
+   "target": 0.885,
+   "theme": null,
+   "title": "Kimberly Powell announced resignation or removal by December 31, 2026?"
+  }
+ ],
+ "panic_fade_10c": [
+  {
+   "days": 34.1,
+   "drop": 0.15,
+   "fee_rate": 0.05,
+   "liquidity": 27760,
+   "outcome": "No",
+   "price": 0.605,
+   "slug": "will-anthropics-valuation-hit-high-1pt75t-by-december-31-328",
+   "target": 0.755,
+   "theme": null,
+   "title": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?"
+  }
+ ],
+ "panic_fade_4c": [
+  {
+   "days": 34.1,
+   "drop": 0.08,
+   "fee_rate": 0.05,
+   "liquidity": 47814,
+   "outcome": "No",
+   "price": 0.815,
+   "slug": "will-anthropics-valuation-hit-high-2pt0t-by-december-31-922",
+   "target": 0.895,
+   "theme": null,
+   "title": "Will Anthropic's valuation hit (HIGH) $2.0T by December 31?"
+  },
+  {
+   "days": 30.1,
+   "drop": 0.08,
+   "fee_rate": 0.05,
+   "liquidity": 18060,
+   "outcome": "No",
+   "price": 0.805,
+   "slug": "kimberly-powell-announced-resignation-or-removal-by-december-31-2026",
+   "target": 0.885,
+   "theme": null,
+   "title": "Kimberly Powell announced resignation or removal by December 31, 2026?"
+  }
+ ],
+ "screener": [
+  {
+   "days": 54.8,
+   "fee_rate": 0.05,
+   "liquidity": 230205,
+   "outcome": "No",
+   "price": 0.8685,
+   "slug": "will-texas-longhorns-win-the-2027-cfp-national-championship",
+   "theme": null,
+   "title": "Will Texas Longhorns win the 2027 CFP National Championship?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.01,
+   "liquidity": 141888,
+   "outcome": "No",
+   "price": 0.915,
+   "slug": "will-delcy-rodrguez-be-the-leader-of-venezuela-end-of-2026",
+   "theme": "latin america",
+   "title": "Will Delcy Rodr\u00edguez be the leader of Venezuela end of 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.01,
+   "liquidity": 132179,
+   "outcome": "No",
+   "price": 0.9065,
+   "slug": "will-bitcoin-dip-to-45000-by-december-31-2026-674-923-755-971-998-525-926-245-316-517-544-589-965-923-986-841-815-224-586-231-289-533-573",
+   "theme": null,
+   "title": "Will Bitcoin dip to $45,000 by December 31, 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.01,
+   "liquidity": 130774,
+   "outcome": "No",
+   "price": 0.9445,
+   "slug": "will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
+   "theme": null,
+   "title": "Will Bitcoin dip to $40,000 by December 31, 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.05,
+   "liquidity": 127913,
+   "outcome": "No",
+   "price": 0.9455,
+   "slug": "will-nvidia-be-the-largest-company-in-the-world-by-market-cap-on-december-31-244",
+   "theme": null,
+   "title": "Will NVIDIA be the largest company in the world by market cap on December 31?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 121109,
+   "outcome": "No",
+   "price": 0.9245,
+   "slug": "us-announces-end-of-iranian-blockade-by-december-31-2026-20260727171803489-375-949-645-919-269-157-255-857",
+   "theme": "middle east",
+   "title": "US announces end of Iranian blockade by December 31, 2026?"
+  },
+  {
+   "days": 61.1,
+   "fee_rate": 0.0,
+   "liquidity": 120464,
+   "outcome": "No",
+   "price": 0.845,
+   "slug": "russia-x-ukraine-ceasefire-agreement-by-january-31-2027",
+   "theme": "russia-ukraine",
+   "title": "Russia x Ukraine ceasefire agreement by January 31, 2027?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.01,
+   "liquidity": 113180,
+   "outcome": "No",
+   "price": 0.875,
+   "slug": "howard-lutnick-out-as-secretary-of-commerce-by-december-31",
+   "theme": null,
+   "title": "Howard Lutnick out as Secretary of Commerce by December 31?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 111929,
+   "outcome": "No",
+   "price": 0.946,
+   "slug": "will-hamas-agree-to-disarm-by-december-31",
+   "theme": "middle east",
+   "title": "Will Hamas agree to disarm by December 31?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.05,
+   "liquidity": 103296,
+   "outcome": "No",
+   "price": 0.9365,
+   "slug": "will-ai-solve-p-versus-np-in-2026",
+   "theme": null,
+   "title": "AI lab announces P vs NP solution in 2026?"
+  },
+  {
+   "days": 28.8,
+   "fee_rate": 0.01,
+   "liquidity": 99776,
+   "outcome": "No",
+   "price": 0.9385,
+   "slug": "will-donald-trump-be-time-person-of-the-year-2026",
+   "theme": "us politics",
+   "title": "Will Donald Trump be TIME Person of the Year 2026?"
+  },
+  {
+   "days": 54.8,
+   "fee_rate": 0.05,
+   "liquidity": 98136,
+   "outcome": "No",
+   "price": 0.805,
+   "slug": "will-notre-dame-fighting-irish-win-the-2027-cfp-national-championship",
+   "theme": null,
+   "title": "Will Notre Dame Fighting Irish win the 2027 CFP National Championship?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 93457,
+   "outcome": "No",
+   "price": 0.945,
+   "slug": "iran-leadership-change-by-december-31-974-976-658-482-568-685-996-469-827",
+   "theme": "middle east",
+   "title": "Iran leadership change by December 31, 2026?"
+  },
+  {
+   "days": 37.1,
+   "fee_rate": 0.01,
+   "liquidity": 92460,
+   "outcome": "No",
+   "price": 0.8165,
+   "slug": "will-avengers-doomsday-be-the-top-grossing-movie-of-2026",
+   "theme": null,
+   "title": "Will Avengers: Doomsday be the top grossing movie of 2026?"
+  },
+  {
+   "days": 28.8,
+   "fee_rate": 0.01,
+   "liquidity": 87427,
+   "outcome": "No",
+   "price": 0.845,
+   "slug": "will-zohran-mamdani-be-time-person-of-the-year-2026",
+   "theme": null,
+   "title": "Will Zohran Mamdani be TIME Person of the Year 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.01,
+   "liquidity": 85990,
+   "outcome": "No",
+   "price": 0.9445,
+   "slug": "will-ethereum-dip-to-1000-by-december-31-2026-273-175",
+   "theme": null,
+   "title": "Will Ethereum dip to $1,000 by December 31, 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.01,
+   "liquidity": 85499,
+   "outcome": "No",
+   "price": 0.925,
+   "slug": "will-pete-hegseth-leave-the-trump-administration-before-2027",
+   "theme": "us politics",
+   "title": "Will Pete Hegseth leave the Trump administration before 2027?"
+  },
+  {
+   "days": 34.1,
+   "fee_rate": 0.05,
+   "liquidity": 81864,
+   "outcome": "No",
+   "price": 0.946,
+   "slug": "will-anthropics-valuation-hit-high-2pt25t-by-december-31",
+   "theme": null,
+   "title": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31?"
+  },
+  {
+   "days": 89.1,
+   "fee_rate": 0.0,
+   "liquidity": 81093,
+   "outcome": "No",
+   "price": 0.815,
+   "slug": "russia-x-ukraine-ceasefire-agreement-by-february-28-2027",
+   "theme": "russia-ukraine",
+   "title": "Russia x Ukraine ceasefire agreement by February 28, 2027?"
+  },
+  {
+   "days": 61.1,
+   "fee_rate": 0.0,
+   "liquidity": 81016,
+   "outcome": "No",
+   "price": 0.82,
+   "slug": "us-announces-end-of-iranian-blockade-by-january-31-2027",
+   "theme": "middle east",
+   "title": "US announces end of Iranian blockade by January 31, 2027?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.0,
+   "liquidity": 78301,
+   "outcome": "No",
+   "price": 0.905,
+   "slug": "russia-x-ukraine-energy-ceasefire-agreement-by-december-31-2026",
+   "theme": "russia-ukraine",
+   "title": "Russia x Ukraine energy ceasefire agreement by December 31, 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.01,
+   "liquidity": 76362,
+   "outcome": "No",
+   "price": 0.805,
+   "slug": "will-abdul-el-sayed-be-time-person-of-the-year-2026",
+   "theme": null,
+   "title": "Will Abdul El-Sayed be TIME Person of the Year 2026?"
+  },
+  {
+   "days": 13.1,
+   "fee_rate": 0.05,
+   "liquidity": 75889,
+   "outcome": "No",
+   "price": 0.865,
+   "slug": "will-furia-win-the-pgl-major-singapore-2026-1793811600000",
+   "theme": null,
+   "title": "Will FURIA Win the PGL Major Singapore 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 73453,
+   "outcome": "No",
+   "price": 0.925,
+   "slug": "russia-x-ukraine-ceasefire-agreement-by-december-31-2026",
+   "theme": "russia-ukraine",
+   "title": "Russia x Ukraine ceasefire agreement by December 31, 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.01,
+   "liquidity": 73337,
+   "outcome": "No",
+   "price": 0.835,
+   "slug": "will-ethereum-dip-to-1250-by-december-31-2026-from-june-8",
+   "theme": null,
+   "title": "Will Ethereum dip to $1,250 by December 31, 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.0,
+   "liquidity": 71914,
+   "outcome": "No",
+   "price": 0.905,
+   "slug": "nato-x-russia-military-clash-by-december-31-2026-244-538-582",
+   "theme": "russia-ukraine",
+   "title": "NATO x Russia military clash by December 31, 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.01,
+   "liquidity": 71567,
+   "outcome": "No",
+   "price": 0.935,
+   "slug": "pete-hegseth-out-as-secretary-of-defense-by-december-31",
+   "theme": null,
+   "title": "Pete Hegseth out as Secretary of Defense by December 31?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.01,
+   "liquidity": 71040,
+   "outcome": "No",
+   "price": 0.9415,
+   "slug": "marco-rubio-out-as-secretary-of-state-by-december-31-2026",
+   "theme": null,
+   "title": "Marco Rubio out as Secretary of State by December 31, 2026?"
+  },
+  {
+   "days": 30.1,
+   "fee_rate": 0.05,
+   "liquidity": 70104,
+   "outcome": "No",
+   "price": 0.933,
+   "slug": "will-ai-solve-2-more-millennium-prize-problems-in-2026",
+   "theme": null,
+   "title": "AI labs announce 2 Millennium solutions in 2026?"
+  },
+  {
+   "days": 53.8,
+   "fee_rate": 0.05,
+   "liquidity": 69536,
+   "outcome": "No",
+   "price": 0.9165,
+   "slug": "will-minnesota-vikings-win-the-2027-nfl-nfc-championship-884",
+   "theme": null,
+   "title": "Will Minnesota Vikings win the 2027 NFL NFC Championship?"
+  }
+ ],
+ "yes_fav_85_95": [
+  {
+   "days": 7.8,
+   "fee_rate": 0.01,
+   "liquidity": 669073,
+   "outcome": "Yes",
+   "price": 0.9335,
+   "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
+   "theme": "us economy",
+   "title": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?"
+  },
+  {
+   "days": 14.1,
+   "fee_rate": 0.0,
+   "liquidity": 82217,
+   "outcome": "Yes",
+   "price": 0.855,
+   "slug": "israel-x-iran-ceasefire-continues-through-december-15",
+   "theme": "middle east",
+   "title": "Israel x Iran ceasefire continues through December 15?"
+  },
+  {
+   "days": 29.8,
+   "fee_rate": 0.01,
+   "liquidity": 47000,
+   "outcome": "Yes",
+   "price": 0.9305,
+   "slug": "will-2-fed-rate-hikes-happen-in-2026-20260623190852891",
+   "theme": "us economy",
+   "title": "Will 2 Fed rate hikes happen in 2026?"
+  },
+  {
+   "days": 6.8,
+   "fee_rate": 0.01,
+   "liquidity": 42348,
+   "outcome": "Yes",
+   "price": 0.905,
+   "slug": "will-the-bank-of-canada-increase-the-target-for-the-overnight-rate-by-25-bps-at-the-december-interest-rate-announcement-20260908230600013",
+   "theme": "us economy",
+   "title": "Will the Bank of Canada increase the target for the overnight rate by 25 bps at the December interest rate announcement?"
+  },
+  {
+   "days": 10.1,
+   "fee_rate": 0.0,
+   "liquidity": 32566,
+   "outcome": "Yes",
+   "price": 0.915,
+   "slug": "israel-x-iran-ceasefire-continues-through-december-11",
+   "theme": "middle east",
+   "title": "Israel x Iran ceasefire continues through December 11?"
+  },
+  {
+   "days": 5.6,
+   "fee_rate": 0.01,
+   "liquidity": 10660,
+   "outcome": "Yes",
+   "price": 0.92,
+   "slug": "solana-above-65-on-december-7-2026",
+   "theme": null,
+   "title": "Will the price of Solana be above $65 on December 7?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 8732,
+   "outcome": "Yes",
+   "price": 0.885,
+   "slug": "will-inde-navarrette-obsession-be-nominated-for-best-actress-musical-or-comedy-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Inde Navarrette be nominated for Best Actress \u2013 Musical or Comedy at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 8578,
+   "outcome": "Yes",
+   "price": 0.9,
+   "slug": "will-paul-giamatti-the-debut-be-nominated-for-best-supporting-actor-motion-picture-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Paul Giamatti be nominated for Best Supporting Actor \u2013 Motion Picture at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 7531,
+   "outcome": "Yes",
+   "price": 0.935,
+   "slug": "will-hacks-be-nominated-for-best-television-series-comedy-or-musical-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Hacks be nominated for Best Television Series \u2013 Comedy or Musical at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 6574,
+   "outcome": "Yes",
+   "price": 0.885,
+   "slug": "will-sam-rockwell-wild-horse-nine-be-nominated-for-best-supporting-actor-motion-picture-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Sam Rockwell be nominated for Best Supporting Actor \u2013 Motion Picture at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 6154,
+   "outcome": "Yes",
+   "price": 0.93,
+   "slug": "will-dtf-st-louis-be-nominated-for-best-television-limited-series-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will DTF St. Louis be nominated for Best Television Limited Series at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 6097,
+   "outcome": "Yes",
+   "price": 0.915,
+   "slug": "will-beef-be-nominated-for-best-television-limited-series-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Beef be nominated for Best Television Limited Series at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 5692,
+   "outcome": "Yes",
+   "price": 0.895,
+   "slug": "will-penelope-cruz-la-bola-negra-the-invite-be-nominated-for-best-supporting-actress-motion-picture-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Pen\u00e9lope Cruz be nominated for Best Supporting Actress \u2013 Motion Picture at the 84th Golden Globes?"
+  },
+  {
+   "days": 6.1,
+   "fee_rate": 0.01,
+   "liquidity": 5185,
+   "outcome": "Yes",
+   "price": 0.915,
+   "slug": "will-elle-fanning-margo-s-got-money-troubles-be-nominated-for-best-actress-television-musical-or-comedy-at-the-84th-golden-globes",
+   "theme": null,
+   "title": "Will Elle Fanning be nominated for Best Actress \u2013 Television Musical or Comedy at the 84th Golden Globes?"
   }
  ]
 }

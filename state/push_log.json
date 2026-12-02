@@ -97,23 +97,11 @@
   },
   "2026-12-02": {
    "failed": 0,
-   "muted": 10,
-   "sent": 4
+   "muted": 22,
+   "sent": 6
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 2 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-22T11:00:54Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 1 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-22T14:21:09Z"
-  },
   {
    "result": "sent",
    "title": "[kalshi_patient] FLIP: a nearly-sure bet lost ($-9.20)",
@@ -1301,6 +1289,18 @@
    "title": "[panic_fade_4c] sold No at 87c (+$0.34)",
    "track": "panic_fade_4c",
    "ts": "2026-12-02T01:50:55Z"
+  },
+  {
+   "result": "sent",
+   "title": "[yes_fav_85_95] bought 2 (practice money)",
+   "track": "yes_fav_85_95",
+   "ts": "2026-12-02T03:38:29Z"
+  },
+  {
+   "result": "sent",
+   "title": "Paper top 10",
+   "track": null,
+   "ts": "2026-12-02T03:43:59Z"
   }
  ]
 }
