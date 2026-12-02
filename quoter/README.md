@@ -41,6 +41,13 @@ get one), so it is bound even if the legs moved while the buyer took his 10 seco
 splits our would-be sales into "stale" (legs multiplied after the sale above our quote: a pro with last look would
 have said no) and the rest, with the house result for each.
 
+**Price paths (new 3 Dec, Jan: "I want best possible data"):** a quoter may cancel a quote before the buyer accepts.
+To see how many stale sales such a pull would catch, the listener now keeps reading the legs of freshly priced
+requests about once a second for 15 s (one extra `/books` call a second, `WATCH_CALLS=0` in `~/.quoter.env` turns it
+off) and writes each sold parlay's leg prices from our quote to the sale into its `after` line (`path`). These reads
+never touch the prices we would have quoted. Score: `python3 combolosses.py pull` (probe `cl_fetch`, then `cl_pull`).
+Needs one restart after the merge: `sudo systemctl restart quoter`.
+
 ## Rules written down before the first request (PROTOCOL.md 5c)
 
 | Rule | What we'd quote | Which requests |

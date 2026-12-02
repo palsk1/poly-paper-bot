@@ -262,6 +262,13 @@
       "loses": "Pre-game buyers turn out to be just as sharp, or it was luck that the first ones looked good.",
       "status": "Counting from 16 Nov. No pass test fixed yet."
     },
+    "combo_legs36": {
+      "say": "The same pretend parlay 'house' as above, but it says no to parlays with only 2 games. Those were half of all its losses.",
+      "example": "Someone asks for 'Arsenal AND the Lakers win' (2 games): skipped. Someone asks for 'Arsenal, the Lakers AND Bayern win' (3 games): we offer a price as usual.",
+      "wins": "On parlays with 3 or more games the pros leave more room, so our small extra adds up.",
+      "loses": "The 2-game losses were just bad luck, or games move against us before the buyer says yes.",
+      "status": "Counting from 3 Dec. No pass test fixed yet."
+    },
     "kfast_take45_z4": {
       "say": "Kalshi's 15-minute 'Will Bitcoin be up or down?' bets. 45 seconds before the end, if Bitcoin is far enough from the start price, it buys the winning side right away for about 99c.",
       "group": "kfast"

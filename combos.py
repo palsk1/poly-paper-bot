@@ -532,10 +532,30 @@ def same_game_names(toks, names):
     return False
 
 
-def q_match(lines, rule, result=leg_result, stake=25.0):
+RIPE_HOURS = 12.0            # fair counting (Jan, 3 Dec): a sale counts once its last game started this long ago
+
+
+def ripe(toks, names, now, results=None):
+    """Fair counting (3 Dec, backtest/combolosses.md). A parlay is a house win the moment one leg loses, but a house
+    loss only when its last game has ended, so a score of 'whatever has a result so far' is too rosy: the parlays
+    still waiting are mostly future losses. A sale is ripe (may be counted, won or lost) only when its last game
+    started RIPE_HOURS or more ago. A leg without a start time (not a game) is ripe once it has a result."""
+    for t in toks:
+        s = _start_ts((names.get(t) or {}).get("start"))
+        if s is None:
+            if results is None or results(t) is None:
+                return False
+        elif s > now - RIPE_HOURS * 3600:
+            return False
+    return True
+
+
+def q_match(lines, rule, result=leg_result, stake=25.0, ripe_at=None, legs=None, no_same=False, since=0):
     """Pair each request we priced with the trade that really happened. We 'win' a request when our would-be quote
     is below the price the winning pro got (the buyer takes the cheapest quote). The house's bet: $stake of our
-    money backs the parlay failing; we keep it plus the buyer's money if any leg loses, we lose it if all legs win."""
+    money backs the parlay failing; we keep it plus the buyer's money if any leg loses, we lose it if all legs win.
+    ripe_at (seconds): count a sale only once it is ripe (see ripe()); younger sales are 'pending', won or lost.
+    legs=(lo, hi), no_same and since (seconds) are for side scorecards (the 3-6 legs card)."""
     trades = {}
     for x in lines:
         if x.get("k") == "trade" and x.get("rfq"):
@@ -555,9 +575,16 @@ def q_match(lines, rule, result=leg_result, stake=25.0):
         if price is None or not q < price:
             continue
         toks = r.get("tokens") or [lg["token"] for lg in r.get("leg_info") or []]
+        if (r.get("seen") or 0) / 1000 < since or (legs and not legs[0] <= len(toks) <= legs[1]):
+            continue
         if rule != "all5" and (r.get("seen") or 0) / 1000 >= SAME_FIX_FROM and same_game_names(toks, names):
             continue
+        if no_same and (r.get("same_game") or same_game_names(toks, names)):
+            continue
         won.append(r)
+        if ripe_at is not None and not ripe(toks, names, ripe_at, result):
+            pending += 1
+            continue
         res = [result(t) for t in toks]
         if 0 in res:
             pay = stake + q * stake / (1 - q)     # parlay failed: we keep our stake and the buyer's money
@@ -567,7 +594,7 @@ def q_match(lines, rule, result=leg_result, stake=25.0):
             pending += 1
             continue
         bets.append({"ev": r.get("cid") or r["rfq"], "t": (r.get("seen") or 0) / 1000, "cost": stake, "pay": pay,
-                     "price": price, "q": q, "toks": toks})
+                     "price": price, "q": q, "toks": toks, "rfq": r.get("rfq")})
     return reqs, trades, won, pending, bets
 
 
@@ -641,6 +668,7 @@ def qtest():
 # +$9.57 per $100 on 132, sold with a game already on -$2.68 on 710). That split was found by looking, so only
 # parlays sold from PRE_FROM on count. Same rule `main`, same logs, nothing changes on the server.
 PRE_FROM = 1794821400        # 2026-11-16 09:30 UTC
+L36_FROM = 1796256000        # 2026-12-03 00:00 UTC: the "3 to 6 legs" side scorecard counts parlays sold from here on
 
 
 def _start_ts(s):
@@ -666,7 +694,7 @@ def pre_kickoff(toks, seen, names):
 GAME_HOURS = 3.0             # a game's result is taken as known this long after its start (our guess, see pot_sim)
 
 
-def pot_sim(won, trades, results, names, pot=100.0, stake=5.0, now=None):
+def pot_sim(won, trades, results, names, pot=100.0, stake=5.0, now=None, fair=False):
     """Jan, 17 Nov: "I wouldn't have started with more than 100 dollars". Replays the main rule's would-be sales in
     the order they came, with a real pot: each parlay ties up `stake` from its sale until it settles, and a sale is
     skipped when free cash is under `stake`. The logs don't say when a parlay settled, so it is taken as GAME_HOURS
@@ -680,7 +708,9 @@ def pot_sim(won, trades, results, names, pot=100.0, stake=5.0, now=None):
         rs = [results.get(t) for t in toks]
         st = [_start_ts((names.get(t) or {}).get("start")) for t in toks]
         sale = (r.get("seen") or 0) / 1000
-        if 0 in rs:
+        if fair and not ripe(toks, names, now, results.get):
+            free, pnl = None, None                 # too young to count fairly, won or lost (see ripe())
+        elif 0 in rs:
             lost = [s for s, v in zip(st, rs) if v == 0 and s]
             free = (min(lost) if lost else sale) + GAME_HOURS * 3600
             pnl = stake * q / (1 - q)
@@ -738,21 +768,24 @@ def qstate(path="state/quoter.json", min_age=1500, max_lookups=300):
             cache[tok] = r
         return r
 
-    reqs, trades, won, pending, bets = q_match(lines, "main", result=res)
+    now = time.time()
+    reqs, trades, won, pending, bets = q_match(lines, "main", result=res, ripe_at=now)
     names = {}
     for x in lines:
         if x.get("k") == "legs":
             for tok, info in (x.get("legs") or {}).items():
                 names[tok] = info
-    def listing(rs_):
+    def listing(rs_, rule="main"):
         """The newest 30 finished and 30 waiting parlays from these sales, with their legs, for the dashboard lists."""
         out_ = []
         for r in sorted(rs_, key=lambda r: r.get("seen") or 0, reverse=True):
             toks = r.get("tokens") or [lg["token"] for lg in r.get("leg_info") or []]
             rs = [cache.get(t) for t in toks]
-            q = r["quotes"]["main"]
+            q = r["quotes"][rule]
             price = float(trades[r["rfq"]]["price"]) / 1e6
-            if 0 in rs:
+            if not ripe(toks, names, now, cache.get):
+                end, gain = "waiting", None
+            elif 0 in rs:
                 end, gain = "kept", round(25 * q / (1 - q), 2)
             elif rs and all(v == 1 for v in rs):
                 end, gain = "paid", -25.0
@@ -779,6 +812,7 @@ def qstate(path="state/quoter.json", min_age=1500, max_lookups=300):
            "pnl": round(back - paid, 2), "at_risk": round(paid, 2), "all": every, "per100": c.get("per100"), "lo100": c.get("lo100"), "hi100": c.get("hi100"),
            "verdict": c.get("verdict") if bets else "Too early to tell",
            "rule": "2-4 legs, no two legs from the same game, our price = the legs multiplied, +5%, $25 at risk a bet",
+           "fair_count": f"a parlay counts once its last game started {RIPE_HOURS:.0f} hours ago (since 3 Dec)",
            "pass_rule": "Pass (fixed 11 Nov): above +$1.00 per $100 and both halves ahead, at 1 Jan or 1,000 finished bets",
            "bets": recent, "leg_results": cache}
     pb = [b_ for b_ in bets if b_["t"] >= PRE_FROM and pre_kickoff(b_["toks"], b_["t"], names)]
@@ -790,7 +824,31 @@ def qstate(path="state/quoter.json", min_age=1500, max_lookups=300):
                   "pnl": round(sum(b_["pay"] - b_["cost"] for b_ in pb), 2), "per100": pc.get("per100"),
                   "all": [[round(b_["t"]), round(b_["cost"], 2), round(b_["pay"], 2)] for b_ in sorted(pb, key=lambda b_: b_["t"])],
                   "bets": listing(pw)}
-    taken, skipped, open_n = pot_sim(won, trades, cache, names)
+    # Side scorecard "3 to 6 legs" (Jan picked it on 3 Dec after the loss review, backtest/combolosses.md: 2-leg
+    # parlays were half of all losses). Same logs and price (legs x 1.05), 3-6 legs, no two legs from one game, only
+    # parlays sold from L36_FROM on. "nostale" = the same without sales where a leg had moved 5%+ against us by the
+    # time the buyer said yes (the listener's 'after' lines): what a house that pulls stale quotes might keep.
+    _, _, lw, lpend, lb = q_match(lines, "all5", result=res, ripe_at=now, legs=(3, 6), no_same=True, since=L36_FROM)
+    lc = exam.score(lb, "Paper combo quoter, 3 to 6 legs", tries=1, log=False, quiet=True) if lb else {}
+    after = {x["rfq"]: x for x in lines if x.get("k") == "after"}
+
+    def fresh(b_):
+        a = after.get(b_.get("rfq"))
+        if not a or any(m is None for m in a.get("mids") or [None]):
+            return None
+        fa = 1.0
+        for m in a["mids"]:
+            fa *= m
+        return fa < b_["q"] * 1.05
+    ns = [b_ for b_ in lb if fresh(b_)]
+    out["legs36"] = {"from": L36_FROM, "would_win": len(lw), "settled": len(lb), "waiting": lpend,
+                     "won_by_house": sum(1 for b_ in lb if b_["pay"] > 0),
+                     "pnl": round(sum(b_["pay"] - b_["cost"] for b_ in lb), 2), "per100": lc.get("per100"),
+                     "all": [[round(b_["t"]), round(b_["cost"], 2), round(b_["pay"], 2)] for b_ in sorted(lb, key=lambda b_: b_["t"])],
+                     "nostale": {"settled": len(ns), "stale": sum(1 for b_ in lb if fresh(b_) is False),
+                                 "pnl": round(sum(b_["pay"] - b_["cost"] for b_ in ns), 2)},
+                     "bets": listing(lw, "all5")}
+    taken, skipped, open_n = pot_sim(won, trades, cache, names, now=now, fair=True)
     by_sale = {(r.get("seen") or 0) / 1000: r for r in won}
     pot_list = listing([by_sale[t_] for t_, _, _ in taken if t_ in by_sale])
     out["pot100"] = {"pot": 100.0, "stake": 5.0, "game_hours": GAME_HOURS, "taken": len(taken), "skipped": skipped,
@@ -798,7 +856,8 @@ def qstate(path="state/quoter.json", min_age=1500, max_lookups=300):
                      "all": [[round(t), c, round(p, 2)] for t, c, p in taken], "bets": pot_list}
     os.makedirs(os.path.dirname(path), exist_ok=True)
     json.dump(out, open(path, "w"), separators=(",", ":"))
-    print({k: v for k, v in out.items() if k not in ("leg_results", "bets", "all", "pre")},
+    print({k: v for k, v in out.items() if k not in ("leg_results", "bets", "all", "pre", "legs36", "pot100")},
+          {k: v for k, v in out["legs36"].items() if k not in ("all", "bets")},
           {k: v for k, v in out["pre"].items() if k != "all"},
           {k: v for k, v in out["pot100"].items() if k != "all"}, "lookups", lookups[0], "listed", len(recent))
 

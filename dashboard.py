@@ -317,6 +317,8 @@ def combo_row(q):
              "So it can go below $0 in free cash: a real pot this size would have run out and skipped parlays, and the "
              "result would differ (the \"$100 pot\" card shows that). Per $100 at risk, the profit is the same at any bet size.",
              q.get("pass_rule", "") + ".",
+             "Fair counting since 3 Dec: a parlay is counted 12 hours after its last game started. Before, a win was counted "
+             "the moment one game lost but a loss only when the last game ended, so the card read too high (about 65c per $100).",
              "Why the line jumps once a night: until 15 Nov the server's daily notebook filled up by about 03:00 Stockholm time, "
              "so it only wrote down parlays sold between 01:00 and 03:00. The rest of each day was missed, and the line sat flat. "
              "Fixed on 15 Nov (it now only writes down requests that really sold), live since you restarted the server on 16 Nov.",
@@ -384,6 +386,34 @@ def combo_pre_row(q):
     row["open_list"] = wait[:30]
     park_future(row, "The same combo house as the main card: running on paper, no real money in it yet. "
                      "It stopped on 22 Nov and listens again on paper since 25 Nov, on its own server.")
+    return row
+
+
+def combo_legs_row(q):
+    """Jan, 3 Dec ("Both: fair count + new paper card"): the same combo house without 2-leg parlays, which were half
+    of all its losses (backtest/combolosses.md). 3 to 6 legs, same price, only parlays sold from 3 Dec on."""
+    p = (q or {}).get("legs36")
+    if not p:
+        return None
+    k = COMBO_STAKE / 25.0
+    bets = [(t, c * k, (pay - c) * k) for t, c, pay in p.get("all") or []]
+    tied = COMBO_STAKE * (p.get("waiting") or 0)
+    recent, wait = combo_list(p.get("bets"), k)
+    ns = p.get("nostale") or {}
+    extra = [[f"{p.get('would_win', 0):,}", "we'd have been cheapest"]]
+    notes = ["Why: in the first 14,378 parlays, the 2-game ones lost about $3.80 per $100 and were half of all losses. "
+             "3 and 4 games made about $2.90 per $100. We found that by looking back, so only parlays from 3 Dec on count here.",
+             "A parlay is counted 12 hours after its last game started, so wins and losses are counted at the same speed.",
+             "Same $300 pot and $5 a parlay as the main combo house card."]
+    if ns.get("settled"):
+        notes.insert(1, f"Without the {ns.get('stale', 0)} sales where a game had moved against us before the buyer said yes, "
+                        f"the result would be {bot.usd(ns.get('pnl', 0) * k)}. "
+                        "A real house could try to pull such prices in time. Not tested yet.")
+    row = ext_row("combo_legs36", "Combo house, 3 to 6 games only (practice, same server, same prices): the same pretend parlay house, "
+                  "but it skips parlays with only 2 games. Counting from 3 Dec.",
+                  bets, COMBO_POT, tied=tied, waiting=p.get("waiting") or 0, extra=extra, notes=notes, recent=recent[:12])
+    row["open_list"] = wait[:30]
+    park_future(row, "The same combo house as the main card: running on paper, no real money in it yet.")
     return row
 
 
@@ -717,7 +747,7 @@ def build(offline=False):
             quoter = {k: v for k, v in json.load(fh).items() if k != "leg_results"}
     except (OSError, ValueError):
         quoter = None
-    ext = [r for r in [combo_row(quoter), combo_pot_row(quoter), combo_pre_row(quoter)] + kfast_rows() if r]
+    ext = [r for r in [combo_row(quoter), combo_legs_row(quoter), combo_pot_row(quoter), combo_pre_row(quoter)] + kfast_rows() if r]
     order = bot.ranked(stats)
     rows += ext
     plain_words(rows)
