@@ -284,6 +284,44 @@ def replay(w, period=20.0, phase=0.0, zb=2.0, zu=2.3, lvl=0.95, max_left=330, mi
     return out
 
 
+def load():
+    """Every window that has books (speed box) and a whole trade list (fetch)."""
+    with open(BOX, "rb") as fh:
+        kw, kb, px = pickle.load(fh)
+    tp = tapes()
+    spot = {c: Spot(v) for c, v in px.items()}
+    return sorted((Win(t, kw[t], kb[t], tp[t], spot[SERIES[kw[t][0]]]) for t in tp
+                   if t in kw and t in kb and kw[t][0] in SERIES and tp[t].get("res") in ("yes", "no")),
+                  key=lambda w: w.close)
+
+
+def _phase(tk, seed, period):
+    return random.Random(f"{tk}|{seed}").random() * period
+
+
+def run(W, seeds=6, **kw):
+    """The replay on every window, `seeds` times with another starting moment of the loop. -> list of bid lists."""
+    period = kw.get("period", 20.0)
+    return [[dict(b, tk=w.tk, close=w.close) for w in W for b in replay(w, phase=_phase(w.tk, s, period), **kw)]
+            for s in range(seeds)]
+
+
+def stat(runs, days):
+    """Averages over the seeds."""
+    k = len(runs)
+    f = lambda fn: sum(fn(r) for r in runs) / k   # noqa: E731
+    bought = f(lambda r: sum(b["filled"] * b["price"] for b in r))
+    pnl = f(lambda r: sum(b["pnl"] for b in r))
+    placed = [b for r in runs for b in r if b["shares"] > 0]
+    return {"bids": f(len) / days,
+            "wins": f(lambda r: len({b["tk"] for b in r})) / days,
+            "filled": f(lambda r: len({b["tk"] for b in r if b["filled"] > 0})) / days,
+            "lost": f(lambda r: len({b["tk"] for b in r if b["filled"] > 0 and not b["won"]})),
+            "pnl": pnl, "day": pnl / days, "bought": bought / days, "per100": 100 * pnl / max(bought, 1e-9),
+            "price": sum(b["price"] for b in placed) / max(len(placed), 1),
+            "left": sum(b["left"] for b in placed) / max(len(placed), 1)}
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "report"
     args = sys.argv[2:]
