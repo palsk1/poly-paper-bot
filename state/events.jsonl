@@ -57950,3 +57950,6 @@
 {"filled": 10.0, "pnl": 0.08, "price": 0.992, "side": "no", "through": true, "ticker": "KXETH15M-26DEC020545-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-02T10:47:31Z", "type": "kmaker_fill"}
 {"filled": 10.0, "price": 0.92, "side": "no", "through": true, "ticker": "KXNFLTD-26DEC06JACCHI-JACCRODRIGUEZ24-2", "track": "kalshi_patient", "ts": "2026-12-02T10:47:41Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.97, "side": "no", "through": true, "ticker": "KXOPENSOURCESHARE-26DEC03-T63.4", "track": "kalshi_patient", "ts": "2026-12-02T10:47:41Z", "type": "kpatient_fill"}
+{"outcome": "No", "pnl": 0.0676, "price": 0.982, "reason": "take profit (now 98c), book", "title": "Will the highest temperature in Paris be 8\u00b0C on December 2?", "token": "110821340569852418479135137662569013650469441362325576270344324651143630087406", "track": "endgame_sell98", "ts": "2026-12-02T10:55:40Z", "type": "paper_close"}
+{"cost": 3.8589, "title": "Will the price of Bitcoin be above $62,000 on December 8?", "token": "571962950150253095149147336560381539152772875504195864814575446140385230849", "track": "crypto_no", "ts": "2026-12-02T11:00:23Z", "type": "skip_no_cash"}
+{"pnl": -25.29, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26DEC02PLAPUR-PUR", "track": "tennis_set", "ts": "2026-12-02T11:00:36Z", "type": "econ_settle"}
