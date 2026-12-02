@@ -59745,3 +59745,7 @@
 {"kind": "sports", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXLALIGASPREAD-26DEC05SANDEP-DEP3", "track": "kalshi_patient", "ts": "2026-12-02T23:19:30Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXNFLFIRSTTD-26DEC06SFNYG-SFKALLEN10", "track": "kalshi_patient", "ts": "2026-12-02T23:19:30Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXNBASPREAD-26DEC02INDATL-ATL33", "track": "kalshi_patient", "ts": "2026-12-02T23:19:30Z", "type": "kpatient_order"}
+{"outcome": "No", "pnl": 0.0577, "price": 0.982, "reason": "take profit (now 99c), book", "title": "Will Ethereum reach $1,750 on December 2?", "token": "793261987328030876804309023969986667850008432365100138742091836404403273729", "track": "endgame_sell98", "ts": "2026-12-02T23:22:02Z", "type": "paper_close"}
+{"fee": 0.0019, "outcome": "No", "price": 0.96, "shares": 5, "title": "Will Ethereum reach $1,700 on December 2?", "token": "864114633282448915773267940510291854916269535485562054305000097701414567937", "track": "endgame_sell98", "ts": "2026-12-02T23:23:56Z", "type": "paper_buy"}
+{"filled": 10.0, "price": 0.97, "side": "yes", "through": true, "ticker": "KXLLM1-26DEC07-GOOG", "track": "kalshi_patient", "ts": "2026-12-02T23:24:24Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXNCAAWBGAME-26DEC02TXSTUND-UND", "track": "kalshi_patient", "ts": "2026-12-02T23:24:25Z", "type": "kpatient_fill"}
