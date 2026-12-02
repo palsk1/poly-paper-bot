@@ -111,6 +111,179 @@ def tapes():
     return out
 
 
+# ================================================================ extract (speed box logs -> one small file)
+
+def extract(paths):
+    """kw / kb lines (Kalshi windows and best bids) and bn / ax lines (Binance spot, last price heard each second)."""
+    kw, kb, px = {}, {}, {}
+    keep = ('{"k":"kb"', '{"k":"kw"', '{"k":"bn"', '{"k":"ax"')
+    for f in paths:
+        with gzip.open(f, "rt") as fh:
+            for line in fh:
+                if not line.startswith(keep):
+                    continue
+                try:
+                    o = json.loads(line)
+                except ValueError:
+                    continue
+                k = o["k"]
+                if k == "kb":
+                    kb.setdefault(o["t"], []).append((o["r"] / 1000, o["yb"], o["ys"], o["nb"], o["ns"]))
+                elif k == "kw":
+                    kw[o["t"]] = (o["sr"], o["open"], o["close"], o["strike"])
+                else:
+                    px.setdefault("BTC" if k == "bn" else o["s"], {})[int(o["r"] // 1000)] = o["p"]
+        print(f"{os.path.basename(f)}: {len(kw)} windows so far", flush=True)
+    with open(BOX, "wb") as fh:
+        pickle.dump((kw, kb, px), fh)
+
+
+# ================================================================ replay
+
+class Spot:
+    """Binance spot by the second, and the bot's cushion (bot.kmaker_z) rebuilt from it."""
+
+    def __init__(self, by_sec):
+        self.t = sorted(by_sec)
+        self.p = [by_sec[t] for t in self.t]
+        self._sq = {}
+
+    def at(self, t, max_age=150):
+        i = bisect.bisect_right(self.t, t) - 1
+        if i < 0 or t - self.t[i] > max_age:
+            return None
+        return self.p[i]
+
+    def _minutes(self, m0):
+        """Sum of squares and count of the 59 finished 1-minute moves before the minute starting at m0."""
+        got = self._sq.get(m0)
+        if got is None:
+            cl = [self.at(m0 - 60 * i, 90) for i in range(60, -1, -1)]      # closes of the 61 candles before m0
+            r = [math.log(b / a) for a, b in zip(cl[1:-1], cl[2:]) if a and b]
+            got = self._sq[m0] = (sum(x * x for x in r), len(r), cl[-1])
+        return got
+
+    def z(self, t, strike, close, open_ts=None):
+        """z of YES at second t: 60 last 1-minute moves (the running minute counts, like Binance's klines)."""
+        px = self.at(t)
+        m0 = int(t) - int(t) % 60
+        sq, n, last = self._minutes(m0)
+        if not px or not last or n < 30 or not strike:
+            return None
+        sd1 = math.sqrt((sq + math.log(px / last) ** 2) / (n + 1))
+        if open_ts is not None:      # kc_maker_safe_usd: Binance's own price around the start stands in for the strike
+            a, b = self.at(open_ts, 90), self.at(open_ts - 60, 90)
+            if not a:
+                return None
+            strike = (a + b) / 2 if b else a
+        if sd1 <= 0:
+            return None
+        return (px - strike) / (sd1 * px * math.sqrt(max((close - t) / 60, 0.5)))
+
+
+def tick(p):
+    return 0.001 if p >= 0.9 - 1e-9 or p < 0.1 else 0.01
+
+
+class Win:
+    """One window: its book changes, its trade list and the cushion at any second."""
+
+    def __init__(self, tk, kw, kb, tape, spot):
+        self.tk, (self.sr, self.open, self.close, self.strike) = tk, kw
+        self.bt = [x[0] for x in kb]
+        self.kb = kb
+        self.res = tape["res"]
+        self.rows = tape["rows"]            # [ts, yes price, taker bought yes, contracts]
+        self.rt = [r[0] for r in self.rows]
+        self.spot = spot
+        self._z = {}
+
+    def book(self, t):
+        """(side, best bid, ask, contracts at the best bid) of the leading side at t, or None."""
+        i = bisect.bisect_right(self.bt, t) - 1
+        if i < 0 or t - self.bt[i] > 420:
+            return None
+        _, yb, ys, nb, ns = self.kb[i]
+        if not yb or not nb:
+            return None
+        ya = round(1 - nb, 4)
+        if not 0 < yb < ya < 1:
+            return None
+        if (yb + ya) / 2 >= 0.5:
+            return "yes", yb, ya, ys
+        return "no", nb, round(1 - yb, 4), ns
+
+    def cushion(self, t, side):
+        s = int(t)
+        got = self._z.get(s)
+        if got is None:
+            got = self._z[s] = (self.spot.z(s, self.strike, self.close), self.spot.z(s, self.strike, self.close, self.open))
+        if got[0] is None or got[1] is None:
+            return None
+        return got if side == "yes" else (-got[0], -got[1])
+
+    def sold(self, side, price, t0, t1=1e18):
+        """Contracts sold to bids on `side` in (t0, t1]: (at our price, under our price)."""
+        at = below = 0.0
+        for i in range(bisect.bisect_right(self.rt, t0), len(self.rows)):
+            ts, yp, tyes, n = self.rows[i]
+            if ts > t1:
+                break
+            if (tyes == 1) == (side == "yes"):
+                continue          # a taker buying our side does not sell to a bid on our side
+            p = yp if side == "yes" else round(1 - yp, 6)
+            if abs(p - price) < 1e-6:
+                at += n
+            elif p < price:
+                below += n
+        return at, below
+
+
+def replay(w, period=20.0, phase=0.0, zb=2.0, zu=2.3, lvl=0.95, max_left=330, min_left=45, usd=5.0, lat=0.5,
+           chase=False, first=False):
+    """The real bot's loop on one window. -> list of bids {side, price, shares, filled, front, queue, left, t}.
+    chase: at every later look, a bid that is no longer the best one is pulled and put back by the same rule
+    (what is already bought stays bought). first: our bid is always alone in front (the best case for speed)."""
+    out, cur, tries = [], None, 0
+    t = w.close - max_left + phase
+    want = None
+    while t <= w.close - min_left:
+        b = w.book(t)
+        if cur is not None and chase and b and b[0] == cur["side"] and b[1] > cur["price"] + 1e-9:
+            at, below = w.sold(cur["side"], cur["price"], cur["t"], t + lat)
+            cur["filled"] = min(cur["shares"], max(0.0, at - cur["queue"]) + below)
+            want = cur["shares"] - cur["filled"]
+            if want >= 1:
+                cur["shares"] = cur["filled"]      # the rest is pulled
+                cur["end"] = t + lat
+                cur = None
+        if cur is None and b and tries < 3:
+            side, bid, ask, size = b
+            if bid >= lvl - 1e-9:
+                p = round(bid + tick(bid), 4)
+                price, front, queue = (p, True, 0.0) if p < ask - 1e-9 else (bid, False, size)
+                z = w.cushion(t, side)
+                if z and z[0] >= zb and z[1] >= zu:
+                    b2 = w.book(t + lat)
+                    if b2 and b2[0] == side and b2[2] <= price + 1e-9:
+                        tries += 1                 # "post only cross": the seller came down to our price first
+                    else:
+                        shares = want if want else max(1, int(usd / price + 1e-9))
+                        cur = {"side": side, "price": price, "shares": shares, "front": front,
+                               "queue": 0.0 if first else queue, "left": w.close - t, "t": t + lat, "end": 1e18}
+                        out.append(cur)
+                        if not chase:
+                            break
+        t += period
+    for o in out:
+        if "filled" not in o or o["end"] == 1e18:
+            at, below = w.sold(o["side"], o["price"], o["t"], o["end"])
+            o["filled"] = min(o["shares"], max(0.0, at - o["queue"]) + below)
+        o["won"] = (w.res == o["side"])
+        o["pnl"] = o["filled"] * ((1.0 if o["won"] else 0.0) - o["price"])
+    return out
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "report"
     args = sys.argv[2:]
@@ -119,5 +292,7 @@ if __name__ == "__main__":
             fetch(*(args[:1] or [FROM]))
         except Exception as e:  # noqa: BLE001
             print(f"fetch stopped: {type(e).__name__}: {e}", flush=True)
+    elif cmd == "extract":
+        extract(args)
     else:
         print(__doc__)
