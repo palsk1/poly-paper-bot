@@ -4517,6 +4517,19 @@
    "verdict": "Looks real",
    "status": "dropped: the skip costs money (see note), the plain rule stays",
    "src": "kwarn.py report"
+  },
+  {
+   "id": "combo_house_filter_held_back_days_p1_no_2_leg_parlays",
+   "date": "2026-12-02",
+   "what": "Combo house filter, held-back days (P1 no 2-leg parlays)",
+   "tries": 5,
+   "bets": 3623,
+   "groups": 3623,
+   "per100": 0.58,
+   "floor100": -1.25,
+   "verdict": "Ahead, but could be luck",
+   "status": "dropped",
+   "src": "combolosses.py report, backtest/combolosses.md"
   }
  ]
 }
