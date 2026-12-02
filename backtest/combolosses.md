@@ -100,6 +100,16 @@ For "3 to 6 legs" at $1 a parlay, about 1,200 sales on a full day:
    pre-kick-off card. Fresh days are the only real test, and the listener already logs everything needed.
 3. Do not put real money into the combo house as it runs. As it runs it lost money last week.
 
+## Done after Jan's answer (3 Dec, "Both: fair count + new paper card", "I want best possible data")
+
+- **Fair counting on the scoreboard** (`combos.ripe`, `state/quoter.json` "fair_count"): every combo card counts a
+  parlay 12 hours after its last game started, won or lost. The main card drops to about +$0.40 per $100.
+- **New paper card "Combo house, 3 to 6 games only"** (`combo_legs36`, `quoter.json` "legs36"): same price, no 2-leg
+  parlays, only parlays sold from 3 Dec 00:00 UTC. It also keeps a "without stale sales" number.
+- **Price paths in the listener** (`quoter.py` `watch`): each sold parlay is written with its legs' prices from our
+  quote to the sale, so `python3 combolosses.py pull` can say how many stale sales a quote-pull would have caught
+  in time. Needs one restart of the box (`sudo systemctl restart quoter`). Pricing is unchanged.
+
 ## Traps for the next dig
 
 - "Settled so far" is biased towards house wins (see 1). Use `combolosses.load()`, which leaves young sales out.

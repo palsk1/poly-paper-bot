@@ -121,7 +121,8 @@ def combo_line(q, now_ts):
         return None
     txt = (f"**Combo house on Jan's AWS server (Stockholm)**, paper, rule `main`: {q.get('settled', 0):,} parlays "
            f"finished, the house won {q.get('won_by_house', 0):,}, {usd(q.get('per100') or 0)} per $100 at risk "
-           f"({q.get('verdict') or 'too early'}), {q.get('waiting', 0)} still waiting. Its locked test was read once, on "
+           f"({q.get('verdict') or 'too early'}), {q.get('waiting', 0)} still waiting (since 3 Dec a parlay is counted 12 hours "
+           f"after its last game started, so wins and losses are counted at the same speed). Its locked test was read once, on "
            f"17 Nov at the first 1,000 parlays (passed, +$1.56 per $100). This is the running score since the start"
            f"{'; it is now under the +$1.00 bar of that test' if (q.get('per100') or 0) <= 1 else ''}. "
            f"`state/quoter.json`.")

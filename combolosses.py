@@ -8,6 +8,8 @@ Research only. Nothing here changes the listener (quoter/quoter.py) or its locke
                                      # `quoter-data`) to the requests that really sold, and look up every leg's result
                                      # and market slug on Gamma. Saved in the price store, bt_cache/cmbq/. Resumable.
     python3 combolosses.py report    # cuts, rule search on the early days, check on the held-back days
+    python3 combolosses.py pull      # would pulling the quote in time have caught the stale sales? (needs sales logged
+                                     # after 3 Dec, when the listener began writing each leg's price path)
     python3 combolosses.py selftest
 
 Data (bt_cache/cmbq/, `python3 store.py pull bt_cache/cmbq`):
@@ -228,7 +230,8 @@ def load(d=DIR):
                     "titles": [i.get("title") for i in info], "outs": [i.get("out") for i in info],
                     "slugs": [(lr.get(k) or {}).get("slug") for k in toks], "maxmid": max(r["mids"]),
                     "inplay": sum(1 for s in known if s <= t), "allpre": len(known) == len(toks) and all(s > t for s in known),
-                    "hour": int(t % 86400 // 3600), "fair_after": fa, "ripe": ripe, "raw_win": raw_win})
+                    "hour": int(t % 86400 // 3600), "fair_after": fa, "ripe": ripe, "raw_win": raw_win,
+                    "path": (a or {}).get("path"), "seen_ms": r["seen"], "at_ms": r["trade"].get("at")})
     out.sort(key=lambda x: x["t"])
     return out
 
@@ -403,7 +406,52 @@ def report(exams=True):
                        src="combolosses.py report, backtest/combolosses.md", log=(nm[:2] == "P1"), quiet=False)
 
 
+def pull_time(d, thr=0.0, m=1.05):
+    """From the listener's price path (quoter.py watch, 3 Dec): the first millisecond after our quote at which the
+    legs multiplied were at or above our price x (1 + thr), i.e. when a house watching its legs would pull the
+    quote. None = never before the last read."""
+    q, cur, ev = d["fair"] * m, [], []
+    for i, leg in enumerate(d["path"]):
+        first = [x for x in leg if x[0] <= d["seen_ms"]][-1:] or leg[:1]
+        if not first:
+            return None
+        cur.append(first[0][1])
+        ev += [(x[0], i, x[1]) for x in leg if x[0] > d["seen_ms"]]
+    for t, i, mid in sorted(ev):
+        cur[i] = mid
+        f = 1.0
+        for v in cur:
+            f *= v
+        if f >= q * (1 + thr):
+            return t
+    return None
+
+
+def pull():
+    """Would pulling the quote have caught the stale sales? Needs sales logged after the listener's 3 Dec restart
+    (their 'after' lines carry a price path). For each rule main sale: when would a watching house have pulled, and
+    was that early enough before the sale (the sale time heard is the execution; the buyer's yes came a bit before,
+    so several safety gaps are shown)."""
+    A = [d for d in load() if is_main(d) and d["win"] is not None and d.get("path") and d.get("at_ms")]
+    print(f"rule main sales with a price path: {len(A)}")
+    if not A:
+        print("none yet: the listener writes price paths only after its restart on the new code")
+        return
+    line("all of them", A)
+    for thr in (-0.02, 0.0, 0.05):
+        for gap in (500, 1500, 3000):
+            hit = [d for d in A if (pull_time(d, thr) or 9e15) + gap <= d["at_ms"]]
+            ids = {d["rfq"] for d in hit}
+            print(f"\npull when the legs reach our price {thr:+.0%}, needing {gap / 1000:.1f} s before the sale:")
+            line("  pulled in time (these sales vanish)", hit)
+            line("  kept", [d for d in A if d["rfq"] not in ids])
+    late = [d for d in A if d["fair_after"] is not None and d["fair_after"] >= d["fair"] * 1.05 * 1.05 and pull_time(d, 0.0) is None]
+    line("\nstale 5%+ at the sale but never seen moving before it", late)
+
+
 def selftest():
+    dd = {"fair": 0.2, "seen_ms": 1000, "path": [[[900, 0.5], [3000, 0.6]], [[950, 0.4], [2000, 0.4]]]}
+    assert pull_time(dd) == 3000 and pull_time(dd, 0.2) is None and pull_time(dict(dd, path=[[], []])) is None
     d = {"fair": 0.2, "price": 0.22, "win": 1, "n": 2, "sg": False}
     assert wins(d) and not wins(d, 1.10) and abs(pnl(d) - 0.21 / 0.79) < 1e-9 and pnl(dict(d, win=0)) == -1.0
     assert is_main(d) and not is_main(dict(d, n=5)) and not is_main(dict(d, sg=True))
@@ -420,5 +468,5 @@ def selftest():
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "report"
     t0 = time.time()
-    {"fetch": fetch, "report": report, "selftest": selftest}[cmd]()
+    {"fetch": fetch, "report": report, "pull": pull, "selftest": selftest}[cmd]()
     print(f"done in {time.time() - t0:.0f}s")

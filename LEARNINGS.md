@@ -479,9 +479,10 @@ Still running on purpose, though the idea looks dead: the endgame lab variants `
 
 ## Open questions for Jan
 
-- **Combo house after the loss review (3 Dec, `backtest/combolosses.md`):** (1) fix the scoreboard so it only counts
-  parlays whose last game is over (it reads about $0.65 per $100 too high)? (2) add paper side-scorecards "3-6 legs"
-  and "3-6 legs without stale sales" from now on? (3) no real money for the rule as it runs: it lost last week.
+- **Combo house after the loss review (3 Dec, `backtest/combolosses.md`):** Jan picked "Both": the cards count
+  fairly now, and the paper card `combo_legs36` (3-6 legs) counts from 3 Dec. The listener also writes price paths, so
+  `combolosses.py pull` can soon say how many stale sales a quote-pull would catch. Open: look at both after about a
+  week of full days (around 10 Dec). No real money for the rule as it runs: it lost last week.
 - **(27 Nov) Kalshi from Sweden:** ESMA (3 Jul 2026) treats crypto-price and number questions as binary options, banned for EU retail; does that change anything for the real Kalshi bot? See the 27 Nov "Outside" line.
 
 - **Paper twin of the real Kalshi rule on currency and metals 15-minute windows? (27 Nov, `backtest/k15x.md`)** History says +$0.60 per $100, "Looks real", about $5 a day at $10 bids and $20 at $50. **Jan: "go and merge" (28 Nov): paper track `kc_maker_fxmetal` ($100, $10 bids) runs it live; compare 1-2 weeks (about 12 Dec) before any real-money talk.**
