@@ -663,6 +663,46 @@ def load_grid(name="grid"):
         return {k: z[k] for k in z.files}
 
 
+# ---------------------------------------------------------------------------------------------------------------
+# The bets: every bid the plain rule would have made (kcflip.build, minute looks), joined to the table
+# ---------------------------------------------------------------------------------------------------------------
+BASE = ["z", "z_m15", "z_m5", "z_s300", "z_s60", "left", "dist_bp", "sig_bp", "coin", "idx_dist_bp"]     # the cushion, every way we know to measure it
+META = {"close", "flip", "side", "_sig", "_i"}
+
+
+def feats(cols):
+    return [k for k in cols if k not in META]
+
+
+def bets_table(cols):
+    """kc_maker's bids from the minute history with the table's row for the same coin, window and look.
+    Returns (list of bet dicts, row index into cols for each, -1 if none)."""
+    import kcflip
+    bets = kcflip.build()
+    key = {}
+    for n in range(len(cols["close"])):
+        if cols["left"][n] % 60 == 0:
+            key[(int(cols["coin"][n]), int(cols["close"][n]), int(cols["left"][n]))] = n
+    rows = []
+    for b in bets:
+        rows.append(key.get((SERIES.index("KX" + b["s"] + "15M"), b["close"], 60 * b["M"]), -1))
+    return bets, np.array(rows)
+
+
+def fit(X, y, seed=0, rounds=400):
+    import lightgbm as lgb
+    m = lgb.LGBMClassifier(n_estimators=rounds, learning_rate=0.03, num_leaves=15, min_child_samples=400,
+                           subsample=0.7, subsample_freq=1, colsample_bytree=0.6, reg_lambda=5.0, random_state=seed,
+                           verbose=-1, n_jobs=4)
+    m.fit(X, y)
+    return m
+
+
+def logloss(p, y):
+    p = np.clip(p, 1e-6, 1 - 1e-6)
+    return float(-np.mean(y * np.log(p) + (1 - y) * np.log(1 - p)))
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "src"
     args = sys.argv[2:]
