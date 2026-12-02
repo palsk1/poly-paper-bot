@@ -58166,3 +58166,5 @@
 {"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXUSDJPY-26DEC0210-B160.875", "track": "kalshi_patient", "ts": "2026-12-02T12:34:24Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXNFLRSHYDSPROT-26DEC03KCLAR-LARBCORUM24-140", "track": "kalshi_patient", "ts": "2026-12-02T12:34:24Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.93, "shares": 10, "side": "yes", "ticker": "KXLIGAMXTOTAL-26DEC03MONCDG-1", "track": "kalshi_patient", "ts": "2026-12-02T12:34:24Z", "type": "kpatient_order"}
+{"fee": 0.0041, "outcome": "Yes", "price": 0.09, "shares": 5, "title": "Will the 5-year Treasury yield hit 5.25% before 2027?", "token": "71291696583188124539149418342641352927435971728351214049579945772880412153148", "track": "w_hauchn", "ts": "2026-12-02T12:35:44Z", "type": "paper_buy"}
+{"fee": 0.0041, "outcome": "Yes", "price": 0.09, "shares": 5, "title": "Will the 5-year Treasury yield hit 5.25% before 2027?", "token": "71291696583188124539149418342641352927435971728351214049579945772880412153148", "track": "wb_hauchn", "ts": "2026-12-02T12:35:44Z", "type": "paper_buy"}
