@@ -434,6 +434,11 @@ class Coin:
         self.idx = stitch("idx", series, t0, t1, 1)[0].astype(np.float64)
         sp = stitch("spot", sym, t0, t1, 4)
         pp = stitch("perp", sym, t0, t1, 5)
+        miss = ~np.isfinite(sp[0])          # no Binance spot (HYPE before late Sep): the futures rows stand in
+        sp[0, miss] = pp[0, miss]
+        sp[1, miss] = (pp[1] + pp[2])[miss]
+        sp[2, miss] = pp[1, miss]
+        sp[3, miss] = pp[3, miss]
         self.sp, self.pp = sp, pp
         self.ls = np.log(sp[0].astype(np.float64))
         self.lp = np.log(pp[0].astype(np.float64))
@@ -703,6 +708,86 @@ def logloss(p, y):
     return float(-np.mean(y * np.log(p) + (1 - y) * np.log(1 - p)))
 
 
+# ---------------------------------------------------------------------------------------------------------------
+# Kalshi's real trades of the last minutes of every window, squeezed
+# ---------------------------------------------------------------------------------------------------------------
+TAPE_SEC = 345
+
+
+def tape_one(m):
+    """Trades of the last TAPE_SEC seconds of one window -> rows [seconds left, yes price in tenths of a cent,
+    taker bought yes (1/0), contracts x 100], summed per second, price and side. None if Kalshi would not answer."""
+    import kcrypto as kc
+    import kfast
+    t0, t1 = m["close"] - TAPE_SEC, m["close"]
+    for path in ("/markets/trades", "/historical/trades"):
+        rows, cur, ok = [], None, False
+        for _ in range(80):
+            p = {"ticker": m["t"], "min_ts": int(t0), "max_ts": int(t1) + 1, "limit": 1000}
+            if cur:
+                p["cursor"] = cur
+            try:
+                res = kc.get(path, p)
+            except Exception as e:  # noqa
+                if "429" in str(e):
+                    time.sleep(2)
+                    continue
+                break
+            got = res.get("trades") or []
+            rows += got
+            cur = res.get("cursor")
+            if not cur or not got:
+                ok = True
+                break
+        if ok and (rows or path == "/historical/trades"):
+            agg = {}
+            for r in (kfast.tape_row(x) for x in rows):
+                if r and t0 - 1 <= r[0] <= t1 + 1:
+                    k = (int(t1 - int(r[0])), int(round(r[1] * 1000)), int(r[2]))
+                    agg[k] = agg.get(k, 0) + int(round(r[3] * 100))
+            return [[a, b, c_, n] for (a, b, c_), n in sorted(agg.items(), reverse=True)]
+    return [] if ok else None
+
+
+def tape(days=141, series=None):
+    """tape_<SERIES>_<YYYYMM>.npz: 'rows' int32 [n, 5] = close, seconds left, yes price x 1000, taker bought yes,
+    contracts x 100; 'done' = closes already asked. Resumable; saves every 400 windows."""
+    import kcrypto as kc
+    t_end = time.time() - 120
+    for s in (series or SERIES):
+        ms = [m for m in kc.rjson(os.path.join(kc.CACHE, f"markets_{s}.json.gz"), []) if t_end - int(days) * DAY <= m["close"] <= t_end]
+        bym = {}
+        for m in ms:
+            bym.setdefault(dt.datetime.fromtimestamp(m["close"], UTC).strftime("%Y%m"), []).append(m)
+        for month in sorted(bym, reverse=True):
+            st = mload("tape", s, month)
+            rows = [st["rows"]] if "rows" in st else []
+            done = set(st["done"].tolist()) if "done" in st else set()
+            todo = [m for m in bym[month] if m["close"] not in done]
+            t_s = time.time()
+            bad = 0
+
+            def save():
+                msave("tape", s, month, {"rows": np.concatenate(rows) if rows else np.zeros((0, 5), dtype=np.int32),
+                                         "done": np.array(sorted(done), dtype=np.int64)})
+            for a in range(0, len(todo), 400):
+                chunk = todo[a:a + 400]
+                with ThreadPoolExecutor(int(os.environ.get("KC_WORKERS", "8"))) as ex:
+                    got = list(ex.map(tape_one, chunk))
+                for m, g in zip(chunk, got):
+                    if g is None:
+                        bad += 1
+                        continue
+                    done.add(m["close"])
+                    if g:
+                        x = np.array(g, dtype=np.int64)
+                        rows.append(np.column_stack([np.full(len(x), m["close"] - 1_700_000_000), x]).astype(np.int32))
+                save()
+                print(f"  tape {s} {month}: {a + len(chunk)}/{len(todo)}, {bad} failed ({time.time() - t_s:.0f}s)", flush=True)
+            if todo:
+                save()
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "src"
     args = sys.argv[2:]
@@ -718,6 +803,10 @@ if __name__ == "__main__":
         perp(n, names)
     elif cmd == "extra":
         extra(n)
+    elif cmd == "tape":
+        import subprocess
+        subprocess.run([sys.executable, os.path.join(ROOT, "store.py"), "pull", "bt_cache/kc"])
+        tape(n, names)
     elif cmd == "grid":
         save_grid(grid())
     else:
