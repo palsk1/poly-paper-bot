@@ -58561,3 +58561,5 @@
 {"pnl": 0.7, "price": 0.93, "shares": 10.0, "side": "yes", "ticker": "KXHIGHLAX-26DEC01-B67.5", "track": "kalshi_patient", "ts": "2026-12-02T15:08:20Z", "type": "kpatient_result"}
 {"pnl": 0.3, "price": 0.97, "shares": 10.0, "side": "no", "ticker": "KXLOWTLAX-26DEC01-T53", "track": "kalshi_patient", "ts": "2026-12-02T15:08:20Z", "type": "kpatient_result"}
 {"pnl": 0.7, "price": 0.93, "shares": 10.0, "side": "yes", "ticker": "KXLOWTLV-26DEC01-B51.5", "track": "kalshi_patient", "ts": "2026-12-02T15:08:20Z", "type": "kpatient_result"}
+{"outcome": "Yes", "pnl": 0.1, "price": 0.87, "reason": "wallet exit (book)", "title": "Israel x Iran ceasefire continues through December 15?", "token": "93084542653903465705097722251702388177039110219347202699614283932478739842221", "track": "w_groth", "ts": "2026-12-02T15:10:49Z", "type": "paper_close"}
+{"outcome": "Yes", "pnl": 0.1, "price": 0.87, "reason": "wallet exit (book)", "title": "Israel x Iran ceasefire continues through December 15?", "token": "93084542653903465705097722251702388177039110219347202699614283932478739842221", "track": "wb_groth", "ts": "2026-12-02T15:10:49Z", "type": "paper_close"}
