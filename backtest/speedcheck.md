@@ -135,3 +135,56 @@ socket open and adds the next windows (up to two ahead) and drops old ones with 
 (`market_socket`), so recordings from the restart on have full book updates in seconds 0-11 too. Logs note
 "market feed connected / added". The real bot (`live/pspeed_live.py`) still reconnects and keeps its 12 s skip until
 a few days of these recordings show whether the early seconds are worth betting on.
+
+## 2 Dec score: 11 days, three coins, the real bot's own rule
+
+Scored from the speed box recordings 21 Nov-1 Dec (release `speed-data`; ETH and SOL recorded since 25 Nov) with
+`speedcheck.score` per day and coin, then priced the way the real bot buys:
+
+- jumps in a window's first 12 s skipped;
+- offer seen at the jump 40-95c, under $100, with room for 5 shares; bet = 5 shares or $2, whichever is more;
+- filled only if that offer is still there 300 ms later at most 1c dearer (all or nothing);
+- at most 2 bought bets per window (the real bot's cap since 27 Nov: killed orders no longer count, one order at a time, 3 s apart);
+- fees: 0.05 on Bitcoin, 0.01 on ETH / SOL (from 21 Nov; `speedcheck.score` and `edge` still default to 0.07, `edge --fee` overrides).
+
+| Coin | Bets (windows) | Per $100 at 300 ms | Luck range | 100 ms | 500 ms | Exam |
+|---|---|---|---|---|---|---|
+| Bitcoin, 11 days | 5,767 (3,016) | **+$5.65** | +$3.94 to +$7.35 | +$6.06 | +$5.36 | **Looks real** (worst case +$2.01) |
+| Ethereum, 7 days | 3,366 (1,744) | +$1.89 | -$0.31 to +$4.08 | +$3.93 | +$1.08 | Ahead, but could be luck |
+| Solana, 7 days | 3,507 (1,767) | -$1.91 | -$4.19 to +$0.37 | -$1.46 | -$1.71 | Behind, but could be bad luck |
+
+Bitcoin on paper: every day ahead (23 Nov +$0.05 the weakest, 22 Nov +$11.01 the best), the 10 best windows make $58
+of the $1,021, so no handful of bets carries it. Cheap sides pay most (40-50c +$12.6 per $100, 80c+ about +$1). With no
+window cap the same days give +$4.76 per $100 on three times the bets. 24 versions looked at.
+
+**First 12 s with the fixed feed (27 Nov 08:37 UTC on, 5 days, 300 ms):** Bitcoin +$2.67 per $100 on 773 bets (luck
+range -$2.6 to +$7.9) against +$4.94 after 12 s; Ethereum +$6.60 (1,002 bets), Solana -$2.25. The feed fix works (on
+29 Nov the first seconds got as many book updates as the rest, 6 reconnects all day), but the early seconds are not
+better for Bitcoin: keep the real bot's 12 s skip.
+
+### The real bot says the paper fill is the wrong kind
+
+The real bot (`pspeed-live`, live 26 Nov 16:32 to 27 Nov 09:40 UTC, then the -$15 total stop) sent 165 Bitcoin orders
+and bought 19: 10 won, 9 lost, -$14.66 in real cash. Each order was matched to the same jump in the speed box log
+(152 matched):
+
+- For 117 of them the box saw the offer still there 300 ms later. Paper calls those fills; Polymarket bought 19. So
+  real fills ran about **1 in 6 of the paper fills**.
+- The 17 matched bought orders would have made **-$13.20 per $100** at the offer seen. The 135 killed ones would have
+  made **+$3.00**.
+
+17 bets is far too few to be sure (one bet swings about $70 per $100), but it points one way: the offers we beat
+others to are the ones the fast traders let go. Paper can't see that, so the paper +$5.65 is the best case, not a
+forecast.
+
+### How much it can make at most (rough guess)
+- **Average day at its best size:** paper says about $1-8 a day at 50 bets of $2-5, if 1 in 6 to all of the paper
+  fills are real; the real result so far is -$15 in under a day of betting, so the honest answer is "unknown, maybe
+  below $0".
+- **Money needed:** $15-30 (at most $15 out at once).
+- **Stops growing:** around $25 a bet, where the small offers run out; Polymarket's 5-share minimum sets the floor.
+- **Bad day:** -$5 (the day stop), -$15 in total before it locks itself.
+
+**Verdict:** paper "Looks real" for Bitcoin, ETH maybe, SOL no. Real money says the fills we can get are the bad
+ones. No restart with the same rule unless Jan wants to buy more evidence (delete `~/live-data/STOP-pspeed`, which
+gives another $15 of room).
