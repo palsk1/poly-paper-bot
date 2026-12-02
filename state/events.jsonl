@@ -58089,3 +58089,6 @@
 {"filled": 17.0, "pnl": 0.272, "price": 0.984, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC020645-45", "track": "kc_maker_pct", "ts": "2026-12-02T11:47:01Z", "type": "kmaker_fill"}
 {"filled": 17.0, "pnl": 0.306, "price": 0.982, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC020645-45", "track": "kc_maker_pct", "ts": "2026-12-02T11:47:01Z", "type": "kmaker_fill"}
 {"pnl": 0.5, "price": 0.95, "shares": 10.0, "side": "no", "ticker": "KXOWGAME-26DEC020245ZETAAG-AG", "track": "kalshi_patient", "ts": "2026-12-02T11:47:04Z", "type": "kpatient_result"}
+{"minutes_left": 7.44, "price": 0.995, "queue": 458.0, "shares": 10, "side": "yes", "ticker": "KXDOGE15M-26DEC020700-00", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-02T11:52:36Z", "type": "kmaker_order"}
+{"minutes_left": 7.44, "price": 0.995, "queue": 101.92, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC020700-00", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-02T11:52:38Z", "type": "kmaker_order"}
+{"player": "Max Wiskandt", "price": 0.7, "set1": "6-2", "set2_games": 0, "shares": 35, "ticker": "KXATPCHALLENGERMATCH-26DEC02WISCHA-WIS", "track": "tennis_set", "ts": "2026-12-02T11:52:40Z", "type": "ktennis_buy"}
