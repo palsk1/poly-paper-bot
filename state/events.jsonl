@@ -59426,3 +59426,5 @@
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC021600-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-02T21:03:41Z", "type": "kmaker_fill"}
 {"pnl": 0.6, "price": 0.94, "shares": 10.0, "side": "no", "ticker": "KXDFBPOKALSPREAD-26DEC02FCKSCF-FCK2", "track": "kalshi_patient", "ts": "2026-12-02T21:03:43Z", "type": "kpatient_result"}
 {"pnl": -9.6, "price": 0.96, "shares": 10.0, "side": "no", "ticker": "KXLALIGASCORE-26DEC02RSORMA-RSO0RMA4", "track": "kalshi_patient", "ts": "2026-12-02T21:03:44Z", "type": "kpatient_result"}
+{"outcome": "No", "pnl": -3.1118, "price": 0.0, "reason": "resolved", "title": "Will it rain in San Francisco, CA on December 1?", "token": "111003038802877107723171426311251397443201631054229101128733010647070853619188", "track": "quiet_no", "ts": "2026-12-02T21:05:39Z", "type": "paper_close"}
+{"minutes_left": 8.1, "price": 0.98, "queue": 9805.27, "shares": 10, "side": "no", "ticker": "KXBTC15M-26DEC021615-15", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-02T21:06:55Z", "type": "kmaker_order"}
