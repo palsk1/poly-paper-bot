@@ -59793,3 +59793,4 @@
 {"filled": 13.35, "pnl": 0.0935, "price": 0.993, "side": "no", "through": false, "ticker": "KXHYPE15M-26DEC021830-30", "track": "kc_maker_pct", "ts": "2026-12-02T23:39:11Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.22, "price": 0.978, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC021830-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-02T23:39:11Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.07, "price": 0.993, "side": "no", "through": false, "ticker": "KXHYPE15M-26DEC021830-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-02T23:39:11Z", "type": "kmaker_fill"}
+{"outcome": "Draw", "pnl": 3.6519, "price": 1.0, "reason": "resolved", "title": "Will Falkirk FC vs. Motherwell FC end in a draw?", "token": "661628729190504895387321126716116645548465835789372757694911567315957757416", "track": "soccer_draw", "ts": "2026-12-02T23:40:47Z", "type": "paper_close"}
