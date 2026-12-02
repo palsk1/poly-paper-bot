@@ -57673,3 +57673,6 @@
 {"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXSAUDIPLSPREAD-26DEC03SHAITT-ITT2", "track": "kalshi_patient", "ts": "2026-12-02T08:38:33Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXBRASILEIROSPREAD-26DEC02CRUINT-INT3", "track": "kalshi_patient", "ts": "2026-12-02T08:38:33Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXROGUEPOS-26DEC03-T71", "track": "kalshi_patient", "ts": "2026-12-02T08:38:33Z", "type": "kpatient_order"}
+{"cost": 4.2564, "title": "Will the price of Ethereum be between $1,500 and $1,600 on December 7?", "token": "33327814887959461556198995281601548821747539373171562432433160849691324042664", "track": "crypto_no", "ts": "2026-12-02T08:48:27Z", "type": "skip_no_cash"}
+{"fee": 0.0481, "outcome": "Draw", "price": 0.26, "shares": 5, "title": "Will Al Wahda FC (UAE) vs. Al Wasl FC end in a draw?", "token": "22833842599985098240902641512753960540088508944300338414332935136378073691828", "track": "soccer_draw", "ts": "2026-12-02T08:48:40Z", "type": "paper_buy"}
+{"filled": 10.0, "price": 0.92, "side": "no", "through": true, "ticker": "KXHIGHTMIN-26DEC02-B58.5", "track": "kalshi_patient", "ts": "2026-12-02T08:48:54Z", "type": "kpatient_fill"}
