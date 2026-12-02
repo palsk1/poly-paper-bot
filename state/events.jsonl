@@ -58168,3 +58168,16 @@
 {"kind": "sports", "price": 0.93, "shares": 10, "side": "yes", "ticker": "KXLIGAMXTOTAL-26DEC03MONCDG-1", "track": "kalshi_patient", "ts": "2026-12-02T12:34:24Z", "type": "kpatient_order"}
 {"fee": 0.0041, "outcome": "Yes", "price": 0.09, "shares": 5, "title": "Will the 5-year Treasury yield hit 5.25% before 2027?", "token": "71291696583188124539149418342641352927435971728351214049579945772880412153148", "track": "w_hauchn", "ts": "2026-12-02T12:35:44Z", "type": "paper_buy"}
 {"fee": 0.0041, "outcome": "Yes", "price": 0.09, "shares": 5, "title": "Will the 5-year Treasury yield hit 5.25% before 2027?", "token": "71291696583188124539149418342641352927435971728351214049579945772880412153148", "track": "wb_hauchn", "ts": "2026-12-02T12:35:44Z", "type": "paper_buy"}
+{"minutes_left": 1.73, "price": 0.984, "queue": 354.61, "shares": 10, "side": "no", "ticker": "KXDOGE15M-26DEC020745-45", "track": "kc_maker", "ts": "2026-12-02T12:43:17Z", "type": "kmaker_order"}
+{"minutes_left": 1.73, "price": 0.984, "queue": 354.61, "shares": 10, "side": "no", "ticker": "KXDOGE15M-26DEC020745-45", "track": "kc_maker_mid", "ts": "2026-12-02T12:43:17Z", "type": "kmaker_order"}
+{"minutes_left": 1.73, "price": 0.984, "queue": 354.61, "shares": 15, "side": "no", "ticker": "KXDOGE15M-26DEC020745-45", "track": "kc_maker_pct", "ts": "2026-12-02T12:43:17Z", "type": "kmaker_order"}
+{"minutes_left": 1.73, "price": 0.995, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC020745-45", "track": "kc_maker", "ts": "2026-12-02T12:43:18Z", "type": "kmaker_order"}
+{"minutes_left": 1.73, "price": 0.995, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC020745-45", "track": "kc_maker_safe", "ts": "2026-12-02T12:43:19Z", "type": "kmaker_order"}
+{"minutes_left": 1.73, "price": 0.995, "queue": 0, "shares": 15, "side": "yes", "ticker": "KXETH15M-26DEC020745-45", "track": "kc_maker_pct", "ts": "2026-12-02T12:43:19Z", "type": "kmaker_order"}
+{"minutes_left": 1.73, "price": 0.998, "queue": 6342.49, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC020745-45", "track": "kc_maker", "ts": "2026-12-02T12:43:21Z", "type": "kmaker_order"}
+{"minutes_left": 1.73, "price": 0.998, "queue": 6342.49, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC020745-45", "track": "kc_maker_mid", "ts": "2026-12-02T12:43:21Z", "type": "kmaker_order"}
+{"minutes_left": 1.73, "price": 0.998, "queue": 6342.49, "shares": 15, "side": "no", "ticker": "KXXRP15M-26DEC020745-45", "track": "kc_maker_pct", "ts": "2026-12-02T12:43:21Z", "type": "kmaker_order"}
+{"pnl": 7.27, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26DEC02SORKAR-KAR", "track": "tennis_set", "ts": "2026-12-02T12:43:22Z", "type": "econ_settle"}
+{"filled": 10.0, "price": 0.94, "side": "no", "through": true, "ticker": "KXNBASPREAD-26DEC02LALNOP-LAL30", "track": "kalshi_patient", "ts": "2026-12-02T12:43:26Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.96, "side": "yes", "through": true, "ticker": "KXRAIN-26DEC03-DAL", "track": "kalshi_patient", "ts": "2026-12-02T12:43:28Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXSOLD-26DEC0217-T74.9999", "track": "kalshi_patient", "ts": "2026-12-02T12:43:28Z", "type": "kpatient_fill"}
