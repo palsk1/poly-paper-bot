@@ -2,9 +2,9 @@
 
 Kept by `exam.py`. One line per idea. A new line is added every time an idea sits the exam (`exam.score`). Rebuild this page with `python3 exam.py ledger`.
 
-**346 ideas examined, in about 164,072 versions.** 271 dropped, 75 still being tested or waiting. **Looks real: 15.**
+**351 ideas examined, in about 164,959 versions.** 276 dropped, 75 still being tested or waiting. **Looks real: 15.**
 
-Why count: if you test 346 ideas that are all worthless, the luckiest one still looks good. With 346 tries, a result has to beat about 3.4 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
+Why count: if you test 351 ideas that are all worthless, the luckiest one still looks good. With 351 tries, a result has to beat about 3.4 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
 
 | Date | Idea | Versions tried | Separate bets | Per $100 | Verdict | Now | Where |
 |---|---|---|---|---|---|---|---|
@@ -348,6 +348,11 @@ Why count: if you test 346 ideas that are all worthless, the luckiest one still 
 | 2026-11-27 | Weather lows: buy Yes on the 60-75c favourite 8 h into the local day (found by looking), real prices | 64 | 83 | -$5.47 | Behind, but could be bad luck | dropped | blindspots.py real, backtest/blindspots.md |
 | 2026-11-27 | Weather lows: buy Yes on the 75-95c favourite 8 h into the local day (found by looking), real prices | 64 | 131 | -$1.45 | Behind, but could be bad luck | dropped | blindspots.py real, backtest/blindspots.md |
 | 2026-11-27 | Yardstick: buy No on every other worded market, Yes 30-70c a day in, real prices | 15 | 81 | +$16.31 | Ahead, but could be luck | dropped (yardstick: old 'things don't happen' lean, 1 in 10 signals buyable) | blindspots.py real, backtest/blindspots.md |
+| 2026-11-30 | Kalshi soccer draw at 15-50c, 24h before (soccer_draw copied) | 121 | 18332 | -$9.57 | Losing | dropped | kdraw.py report |
+| 2026-11-30 | Kalshi soccer draw, smaller leagues only, 15-50c 24h before | 121 | 15633 | -$9.44 | Losing | dropped | kdraw.py report |
+| 2026-11-30 | Kalshi soccer no on dog (away) 0-10c 6h before | 215 | 1315 | +$1.26 | Promising, needs more bets | dropped | kteams.py report |
+| 2026-11-30 | Kalshi soccer no on dog (home) 0-10c 1h before | 215 | 465 | +$0.90 | Ahead, but could be luck | dropped | kteams.py report |
+| 2026-11-30 | Kalshi soccer no on dog (home) 0-10c 6h before | 215 | 431 | +$1.11 | Ahead, but could be luck | dropped | kteams.py report |
 | 2026-11-30 | kc_maker_safe (Binance), 126-day re-test, live-like mix | 3 | 13556 | +$0.36 | Looks real | open | kdocs.py plain |
 | 2026-11-30 | kc_maker_safe_usd (Binance + gap), 126-day re-test, live-like mix | 3 | 9649 | +$0.52 | Looks real | open | kdocs.py plain |
 | 2026-11-30 | plain kc_maker (no check), 126-day re-test, live-like mix | 3 | 25284 | +$0.12 | Ahead, but could be luck | dropped | kdocs.py plain |
