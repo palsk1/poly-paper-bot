@@ -908,5 +908,26 @@
   "title": "Next Israeli government formed by November 30, 2026?",
   "token": "72797526470060158456877534329779635254462071072848920252088700953130246801302",
   "ts": "2026-12-01T08:35:30Z"
+ },
+ {
+  "days_held": 1.5,
+  "days_left": -1.3,
+  "early": false,
+  "end": "2026-12-01",
+  "event_slug": "gpu-rental-prices-a100-end-of-november",
+  "exit_price": 1.0,
+  "first_seen": "2026-11-30T20:01:07Z",
+  "his_avg": 0.9279,
+  "kind": "redeemed",
+  "left_on_table_per_share": 0.0,
+  "outcome": "Yes",
+  "price_source": "settled price",
+  "profit_per_share": 0.0721,
+  "profit_usd": 8.81,
+  "shares": 122.21,
+  "slug": "will-the-ornn-a100-index-be-between-1pt00-and-1pt25-on-november-30-2026",
+  "title": "Will the Ornn A100 Index be between $1.00 and $1.25 on November 30, 2026?",
+  "token": "6449081325534720116256153993772802459907755762785371745475928718543507247584",
+  "ts": "2026-12-02T07:20:40Z"
  }
 ]
