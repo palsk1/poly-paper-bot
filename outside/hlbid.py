@@ -205,9 +205,6 @@ def fetch(days=None):
     spec = load("spec.json", {}) or {}
     for o in allo:
         spec[str(o["outcome"])] = {"name": o.get("name"), "desc": o.get("description")}
-    if not any(v.get("src") == "if" for v in spec.values()):
-        for k, v in ironflow_list().items():
-            spec.setdefault(k, v)
     oids = sorted({int(t["c"][1:]) // 10 for t in tape.values()})
     say(f"outcomes in tape {len(oids)}, specs known {sum(1 for o in oids if str(o) in spec)}")
     res = load("results.json", {}) or {}
@@ -229,7 +226,7 @@ def fetch(days=None):
     save("results.json", res)
     save("spec.json", spec)
     say(f"results {len(res)}")
-    # 4. coin prices, 1-minute: HL perp candles (last ~3.5 days) + Coinbase for older BTC/ETH/SOL
+    # 4. coin prices, 1-minute: HL perp candles (last ~3.5 days) + Binance spot (USDT) for the older days
     px = load("px.json", {}) or {}
     for u in UNDER:
         d = px.setdefault(u, {})
@@ -238,17 +235,15 @@ def fetch(days=None):
         for x in c if isinstance(c, list) else []:
             d[str(x["t"] // 1000)] = f(x["c"])
         say(f"  HL {u} 1m candles {len(c) if isinstance(c, list) else c}")
-        if u == "HYPE":
-            continue
-        t = since // 1000
-        while t < now:
-            e = min(t + 300 * 60, int(now))
-            r = get(f"https://api.exchange.coinbase.com/products/{u}-USD/candles",
-                    {"granularity": 60, "start": time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime(t)), "end": time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime(e))})
-            for x in r if isinstance(r, list) else []:
-                d.setdefault("cb" + str(int(x[0])), x[4])
-            t = e
-            time.sleep(0.25)
+        t = since
+        while t < t1:
+            r = get("https://data-api.binance.vision/api/v3/klines", {"symbol": f"{u}USDT", "interval": "1m", "startTime": t, "limit": 1000})
+            if not isinstance(r, list) or not r:
+                break
+            for x in r:
+                d.setdefault("cb" + str(int(x[0]) // 1000), f(x[4]))
+            t = int(r[-1][0]) + 60000
+            time.sleep(0.1)
         say(f"  {u} points {len(d)}")
     save("px.json", px)
     say("=== DONE ===")
@@ -355,6 +350,332 @@ def rec(minutes=None):
             time.sleep(0.25)
     save(os.path.basename(path).replace(".jsonl.gz", "_results.json.gz"), res)
     say(f"results {len(res)}")
+    say("=== DONE ===")
+
+
+
+# ================================================================ replay
+BET = 10.0            # dollars a bid, like kc_maker
+FEE_SETTLE = 0.0013   # per $1 paid out at settlement (taker-like rate seen on fills; makers 0.077c); buying is free
+
+
+def short_kind(name, d):
+    """Binary up/down-style windows we can replay; None for touch / bucket bets."""
+    if name == "Recurring":
+        return "daily" if d.get("class") == "priceBinary" else None
+    if name != "template:binaryPrice":
+        return None
+    pd = (d.get("priceDescription") or "").lower()
+    for k, lab in (("5-minute", "5min"), ("15-minute", "15min"), ("1-hour", "1h"), ("1-minute", "1m-candle"),
+                   ("perp mark", "mark"), ("weekly", "weekly")):
+        if k in pd:
+            return lab
+    return "trade"
+
+
+def strike_of(d):
+    return f(d.get("threshold") or d.get("targetPrice"), None)
+
+
+def end_of(d):
+    return ts(d.get("time") or d.get("expiry") or "", "%Y%m%d-%H%M")
+
+
+def taker_dir0(tr):
+    """(price of Yes, taker bought Yes?) for one tape trade, or None when it can't be told."""
+    side = int(tr["c"][1:]) % 10
+    tk = None
+    for w, (sd, crossed, fee) in tr["u"].items():
+        if crossed:
+            tk = sd == "B"
+            break
+    if tk is None:
+        mk = [sd for sd, crossed, fee in tr["u"].values() if not crossed]
+        if not mk:
+            return None
+        tk = mk[0] != "B"
+    if side == 0:
+        return tr["px"], tk
+    return 1 - tr["px"], not tk
+
+
+class Spot:
+    def __init__(self, px):
+        self.s = {}
+        for u, d in (px or {}).items():
+            hl_ = {int(k): v for k, v in d.items() if not k.startswith("cb")}
+            cb = {int(k[2:]): v for k, v in d.items() if k.startswith("cb")}
+            m = dict(cb)
+            m.update(hl_)          # Hyperliquid's own perp where we have it
+            self.s[u] = m
+
+    def at(self, u, t):
+        """last 1-minute close at or before t, and the RMS 1-minute log move of the hour before."""
+        m = self.s.get(u)
+        if not m:
+            return None, None
+        t0 = int(t // 60 * 60) - 60
+        p = m.get(t0)
+        if p is None:
+            return None, None
+        rs = []
+        for k in range(60):
+            a, b = m.get(t0 - 60 * (k + 1)), m.get(t0 - 60 * k)
+            if a and b:
+                rs.append(math.log(b / a))
+        if len(rs) < 30:
+            return p, None
+        return p, math.sqrt(sum(r * r for r in rs) / len(rs))
+
+
+def zval(p, sd, K, mins):
+    if not p or not sd or not K or mins <= 0:
+        return None
+    return (p - K) / (sd * p * math.sqrt(mins))
+
+
+def bet_row(ev, t, lead, price, sh, won, kind, extra=None):
+    cost = price * sh
+    pay = (1.0 - FEE_SETTLE) * sh if won else 0.0
+    r = {"ev": ev, "t": t, "cost": cost, "pay": pay, "sh": sh, "q": price, "won": won, "kind": kind, "lead": lead}
+    if extra:
+        r.update(extra)
+    return r
+
+
+def replay_tape(z_min=2.0, lo=0.95, start_min=5.5, stop_min=0.75, fixed=None, kinds=None):
+    """kc_maker on the rebuilt history. Signal: first minute from `start_min` to `stop_min` before the end where the
+    coin's distance from the strike is z_min+ and the leading side last traded at `lo`+. Bid one tick over the price
+    the next seller hits (fixed=None) or at a fixed price. Filled by later seller-taker trades of the leading side
+    (in Yes terms: taker sells Yes at <= bid, or taker buys Yes at >= 1-bid for a No bid), up to $BET."""
+    spec, res, tape = load("spec.json", {}), load("results.json", {}), load("tape.json", {})
+    spot = Spot(load("px.json", {}))
+    by = collections.defaultdict(list)
+    for tr in tape.values():
+        d = taker_dir0(tr)
+        if d:
+            by[int(tr["c"][1:]) // 10].append((tr["t"] / 1000, d[0], d[1], tr["sz"]))
+    bets, why = [], collections.Counter()
+    for oid, trs in by.items():
+        sp = spec.get(str(oid))
+        if not sp:
+            why["no spec"] += 1
+            continue
+        d = kv(sp.get("desc"))
+        kind = short_kind(sp.get("name"), d)
+        if not kind or (kinds and kind not in kinds):
+            why["other kind"] += 1
+            continue
+        r = res.get(str(oid))
+        if not r or r.get("sf") not in (0.0, 1.0):
+            why["no result"] += 1
+            continue
+        T, K, u = end_of(d), strike_of(d), d.get("perp") or d.get("underlying")
+        if not T or not K:
+            why["no time/strike"] += 1
+            continue
+        trs.sort()
+        sig = None
+        m = start_min
+        while m >= stop_min:
+            t = T - m * 60
+            p, sd = spot.at(u, t)
+            z = zval(p, sd, K, m)
+            if z is not None and abs(z) >= z_min:
+                lead = 0 if z > 0 else 1
+                last = [x for x in trs if x[0] <= t]
+                if last:
+                    q = last[-1][1] if lead == 0 else 1 - last[-1][1]
+                    if lo <= q < 1:
+                        sig = (t, lead, z)
+                        break
+            m -= 0.25
+        if not sig:
+            why["no signal"] += 1
+            continue
+        t, lead, z = sig
+        want, got, paid = None, 0.0, 0.0
+        for (tt, py, tkbuy, sz) in trs:
+            if tt <= t or tt >= T:
+                continue
+            ql = py if lead == 0 else 1 - py
+            seller_of_lead = (not tkbuy) if lead == 0 else tkbuy
+            if not seller_of_lead or ql < lo:
+                continue
+            bid = fixed if fixed else min(0.99999, ql + 0.00001)
+            if fixed and ql > fixed:
+                continue
+            if want is None:
+                want = BET / bid
+            take = min(sz, want - got)
+            got += take
+            paid += take * bid
+            if got >= want - 1e-9:
+                break
+        if got <= 0:
+            why["signal, never filled"] += 1
+            continue
+        won = (r["sf"] == 1.0) == (lead == 0)
+        bets.append(bet_row(oid, t, lead, paid / got, got, won, kind, {"z": round(z, 2), "u": u}))
+        why["bet"] += 1
+    return bets, why
+
+
+def per100(bets):
+    c = sum(b["cost"] for b in bets)
+    return 100 * (sum(b["pay"] for b in bets) - c) / c if c else 0.0
+
+
+def line(bets, label):
+    lost = sum(1 for b in bets if not b["won"])
+    pnl = sum(b["pay"] - b["cost"] for b in bets)
+    return (f"| {label} | {len(bets)} | {lost} | {sum(b['cost'] for b in bets):,.0f} | {pnl:+,.2f} | {per100(bets):+.2f} | "
+            f"{sum(b['q'] for b in bets) / len(bets) * 100 if bets else 0:.2f}c |")
+
+
+def replay_rec(z_min=2.0, lo=0.95, start_min=5.5, stop_min=0.75):
+    """The exact rule on the live recording(s): real best bid every ~2 s, bid one tick over it, filled only by later
+    seller-taker trades at or under our bid (we are first in line), held to the result."""
+    import glob
+    out, why = [], collections.Counter()
+    for path in sorted(glob.glob(os.path.join(CACHE, "rec_*.jsonl.gz"))):
+        res = load(os.path.basename(path).replace(".jsonl.gz", "_results.json.gz"), {}) or {}
+        res.update(load("results.json", {}) or {})
+        meta, books, trades, mids = {}, collections.defaultdict(list), collections.defaultdict(list), []
+        with gzip.open(path, "rt") as fh:
+            for ln in fh:
+                try:
+                    r = json.loads(ln)
+                except Exception:
+                    continue
+                if r[0] == "m":
+                    meta[r[2]] = (r[3], kv(r[4]), r[5])
+                elif r[0] == "b":
+                    books[r[3]].append((r[1], r[4], r[5]))
+                elif r[0] == "t":
+                    trades[int(r[3][1:]) // 10].append((r[2] / 1000 if r[2] else r[1], int(r[3][1:]) % 10, r[4], r[5], r[6]))
+                elif r[0] == "p":
+                    mids.append(r[1:])
+        # 1-minute closes from the 2-second mids, plus the stored 1-minute candles before the recording
+        spot = Spot(load("px.json", {}))
+        for row in mids:
+            for i, u in enumerate(UNDER):
+                if row[1 + i]:
+                    spot.s.setdefault(u, {})[int(row[0] // 60 * 60)] = row[1 + i]
+        why["windows recorded"] += len(books)
+        for oid, bk in books.items():
+            if oid not in meta:
+                continue
+            name, d, T = meta[oid]
+            kind = short_kind(name, d)
+            r = res.get(str(oid))
+            if not kind or not T:
+                why["other kind"] += 1
+                continue
+            if not r or r.get("sf") not in (0.0, 1.0):
+                why["no result"] += 1
+                continue
+            K, u = strike_of(d), d.get("perp") or d.get("underlying")
+            sig = None
+            for (t, bids, asks) in sorted(bk):
+                mins = (T - t) / 60
+                if not (stop_min <= mins <= start_min) or not bids or not asks:
+                    continue
+                yb, ya = bids[0][0], asks[0][0]
+                lead = 0 if yb + ya > 1 else 1
+                lb = yb if lead == 0 else 1 - ya
+                if not (lo <= lb < 0.99):
+                    continue
+                p, sd = spot.at(u, t + 60)          # newest minute close (the mid of this very minute)
+                z = zval(p, sd, K, mins)
+                if z is None or abs(z) < z_min or (z > 0) != (lead == 0):
+                    continue
+                sig = (t, lead, min(0.99999, round(lb + 0.00001, 5)), z)
+                break
+            if not sig:
+                why["no signal"] += 1
+                continue
+            t, lead, bid, z = sig
+            want, got = BET / bid, 0.0
+            for (tt, side, tside, px, sz) in sorted(trades.get(oid, [])):
+                if tt <= t or tt >= T:
+                    continue
+                # Yes terms; HL trade side = the taker's side on that coin (B = bought)
+                py = px if side == 0 else 1 - px
+                tk_buy_yes = (tside == "B") if side == 0 else (tside != "B")
+                if lead == 0 and not tk_buy_yes and py <= bid:
+                    got += min(sz, want - got)
+                if lead == 1 and tk_buy_yes and py >= 1 - bid:
+                    got += min(sz, want - got)
+                if got >= want - 1e-9:
+                    break
+            if got <= 0:
+                why["signal, never filled"] += 1
+                continue
+            won = (r["sf"] == 1.0) == (lead == 0)
+            out.append(bet_row(oid, t, lead, bid, got, won, kind, {"z": round(z, 2), "u": u}))
+            why["bet"] += 1
+    return out, why
+
+
+def report(arg=None):
+    sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    import exam
+    say("## History (rebuilt from wallet fills)")
+    spec, res, tape = load("spec.json", {}), load("results.json", {}), load("tape.json", {})
+    say(f"tape trades {len(tape)}, outcomes with results {len(res)}, specs {len(spec)}")
+    kinds = collections.Counter()
+    for tr in tape.values():
+        sp = spec.get(str(int(tr["c"][1:]) // 10))
+        kinds[short_kind(sp.get("name"), kv(sp.get("desc"))) if sp else "?"] += 1
+    say(f"trades by kind {kinds.most_common()}")
+    if tape:
+        tt = [v["t"] for v in tape.values()]
+        say(f"from {time.strftime('%m-%d %H:%M', time.gmtime(min(tt) / 1000))} to {time.strftime('%m-%d %H:%M', time.gmtime(max(tt) / 1000))}")
+    tries = 0
+    rows = []
+    allbets = {}
+    for (zm, lo, st, fx, lab) in ((2.0, 0.95, 5.5, None, "rule z2 95c+ last 5.5 min, tick over the hit price"),
+                                  (2.3, 0.95, 5.5, None, "real bot z2.3"),
+                                  (2.0, 0.90, 10, None, "z2 90c+ from 10 min"),
+                                  (2.0, 0.95, 5.5, 0.97, "fixed 97c bid"),
+                                  (2.0, 0.95, 5.5, 0.98, "fixed 98c bid"),
+                                  (2.0, 0.95, 5.5, 0.99, "fixed 99c bid"),
+                                  (0.0, 0.95, 5.5, None, "no cushion check, 95c+")):
+        b, why = replay_tape(zm, lo, st, fx)
+        tries += 1
+        allbets[lab] = b
+        rows.append(line(b, lab))
+        say(f"  {lab}: {dict(why)}")
+    say("| Version | Bets | Lost | Bought $ | P&L $ | Per $100 | Avg price |")
+    say("|---|---|---|---|---|---|---|")
+    for r in rows:
+        say(r)
+    main = allbets["rule z2 95c+ last 5.5 min, tick over the hit price"]
+    say("by window kind (main rule):")
+    for k in sorted({b["kind"] for b in main}):
+        say(line([b for b in main if b["kind"] == k], k))
+    for k in sorted({b["u"] for b in main}):
+        say(line([b for b in main if b["u"] == k], k))
+    say("losses one by one (main rule):")
+    for b in main:
+        if not b["won"]:
+            say(f"  {b['ev']} {b['kind']} {b['u']} {time.strftime('%m-%d %H:%M', time.gmtime(b['t']))} paid {b['q'] * 100:.2f}c z {b['z']} ${b['cost']:.2f}")
+    days = collections.defaultdict(float)
+    for b in main:
+        days[time.strftime('%m-%d', time.gmtime(b['t']))] += b["pay"] - b["cost"]
+    say(f"by day $: {dict(sorted(days.items()))}")
+    say("## Live recording (real books)")
+    rb, why = replay_rec()
+    say(f"  {dict(why)}")
+    say(line(rb, "recording, rule z2"))
+    rb23, _ = replay_rec(2.3)
+    say(line(rb23, "recording, z2.3"))
+    for b in rb:
+        say(f"  {b['ev']} {b['kind']} {b['u']} {'won' if b['won'] else 'LOST'} at {b['q'] * 100:.3f}c {b['sh']:.0f} sh z {b['z']}")
+    say("## Exam")
+    exam.score(main, "Hyperliquid short crypto windows, kc_maker bid", tries=tries + 1, src="outside/hlbid.py report",
+               note="history rebuilt from wallet fills (partial tape)")
     say("=== DONE ===")
 
 
