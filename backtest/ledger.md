@@ -2,9 +2,9 @@
 
 Kept by `exam.py`. One line per idea. A new line is added every time an idea sits the exam (`exam.score`). Rebuild this page with `python3 exam.py ledger`.
 
-**361 ideas examined, in about 181,737 versions.** 285 dropped, 76 still being tested or waiting. **Looks real: 16.**
+**363 ideas examined, in about 188,868 versions.** 287 dropped, 76 still being tested or waiting. **Looks real: 16.**
 
-Why count: if you test 361 ideas that are all worthless, the luckiest one still looks good. With 361 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
+Why count: if you test 363 ideas that are all worthless, the luckiest one still looks good. With 363 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
 
 | Date | Idea | Versions tried | Separate bets | Per $100 | Verdict | Now | Where |
 |---|---|---|---|---|---|---|---|
@@ -301,6 +301,8 @@ Why count: if you test 361 ideas that are all worthless, the luckiest one still 
 | 2026-11-27 | gas ladder vs live GasBuddy, 16h, 10c edge | 81 | 7 | -$47.34 | Too early to tell | dropped | sources.py gasrec |
 | 2026-11-27 | GPU rental bets: non-holder bracket 21 days left, No at Yes 3c+ | 86 | 4 | +$9.03 | Too early to tell | dropped | gpurent.py |
 | 2026-11-27 | GPU rental bets: Ornn index model 10c+ off the price | 86 | 4 | -$11.64 | Too early to tell | dropped | gpurent.py |
+| 2026-11-27 | Kalshi in-game backward look, best cut: nba after stage 3, trailer at 20-35c, small lead | 7,128 | 173 | +$24.26 | Promising, needs more bets | dropped | stages.py sweep |
+| 2026-11-27 | Kalshi in-game: leader after the first stage at 50-80c who was also the pre-game favourite, 13 sports pooled (the tennis rule carried over) | 3 | 3899 | -$3.45 | Losing | dropped | stages.py carry |
 | 2026-11-27 | kc_maker on Kalshi's new non-crypto 15-minute windows (FX, yields, oil, metals, S&P; $4 bids, tape fills) | 160 | 3622 | -$0.06 | Behind, but could be bad luck | dropped | k15x.py run, backtest/k15x.md |
 | 2026-11-27 | kc_maker_safe_usd (cushion 2.3 on Kalshi's number) on Kalshi's new non-crypto 15-minute windows (FX, yields, oil, metals, S&P; $4 bids, tape fills) | 160 | 2619 | +$0.60 | Looks real | open | k15x.py run, backtest/k15x.md |
 | 2026-11-27 | kesport eSoccer: waiting bid on the Tie, 30 min before (all games) | 72 | 800 | +$12.73 | Ahead, but could be luck | dropped | kesport.py |
