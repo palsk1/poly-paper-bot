@@ -359,7 +359,7 @@ def report(addr):
             top = sorted(b, key=lambda x: -x["pnl"])
             print(f"  biggest 5 wins {money(sum(x['pnl'] for x in top[:5]))}, biggest 5 losses {money(sum(x['pnl'] for x in top[-5:]))}")
             try:
-                exam.score(b, f"anoin123 {name}", tries=7, log=False)
+                exam.score(b, f"{addr[:10]} {name}", tries=7, log=False)
             except Exception as e:
                 print("  exam failed:", e)
     ow = [r for r in rows if r["cid"] in openc and first.get(r["cid"], 0) >= cut]
