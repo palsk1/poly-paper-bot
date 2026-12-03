@@ -101,18 +101,12 @@
    "sent": 14
   },
   "2026-12-03": {
-   "failed": 0,
+   "failed": 1,
    "muted": 125,
    "sent": 21
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "Paper top 10",
-   "track": null,
-   "ts": "2026-11-23T05:06:07Z"
-  },
   {
    "result": "sent",
    "title": "[soccer_draw] bought 2 (practice money)",
@@ -1306,6 +1300,12 @@
    "title": "[crypto_late] bought 1 (practice money)",
    "track": "crypto_late",
    "ts": "2026-12-03T21:26:46Z"
+  },
+  {
+   "result": "failed: HTTP Error 429: Too Many Requests",
+   "title": "[crypto_late] bought 1 (practice money)",
+   "track": "crypto_late",
+   "ts": "2026-12-03T21:32:56Z"
   }
  ]
 }
