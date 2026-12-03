@@ -4543,6 +4543,19 @@
    "verdict": "Ahead, but could be luck",
    "status": "not built: +0.54 a day at $5 bids against the 20 s loop, could be luck (the verdict is the Kalshi bid itself)",
    "src": "kfirst.py report"
+  },
+  {
+   "id": "kalshi_btc_perp_funding_short_150_perp_150_coin_elsewhere_pe",
+   "date": "2026-12-03",
+   "what": "Kalshi BTC perp funding: short $150 perp + $150 coin elsewhere, per day, Jun-Dec 2026",
+   "tries": 12,
+   "bets": 184,
+   "groups": 184,
+   "per100": 0.01,
+   "floor100": -2.4,
+   "verdict": "Ahead, but could be luck",
+   "status": "dropped",
+   "src": "outside/kperps.py report, backtest/kperps.md"
   }
  ]
 }

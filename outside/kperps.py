@@ -154,6 +154,139 @@ def fetch(days1m="5"):
         print(t, json.dumps(hc.get(t, [])[-2:])[:900]); print(json.dumps(fund.get(t, [])[:3])); print(json.dumps(tr.get(t, [])[:3]))
 
 
+def report():
+    """Tables behind backtest/kperps.md: sizes and gaps, funding, knock-out odds, perp-vs-index gap, pairs, carry."""
+    import bisect, collections, datetime as dt, math, statistics as st
+    L = load
+    mk=L("markets")["markets"]; fund=L("funding")
+    by=collections.defaultdict(list)
+    for m in mk: by[m["asset_class"]].append(m)
+    print("class n  lev(min-max)  vol24h$M  OI$M  spread c/$100 (median)  topsize$ median")
+    for c,ms in by.items():
+        sp=[];top=[]
+        for m in ms:
+            b,a=float(m["bid"]),float(m["ask"])
+            if float(m.get("bid_size_fp",0) or 0)>0 and float(m.get("ask_size_fp",0) or 0)>0 and a<1e6 and b>0:
+                sp.append((a-b)/((a+b)/2)*1e4); top.append(min(float(m["bid_size_fp"])*b,float(m["ask_size_fp"])*a))
+        lv=[m["leverage_estimate"] for m in ms]
+        print(c,len(ms),"%.1f-%.1f"%(min(lv),max(lv)),"%.0f"%(sum(float(m.get("volume_24h_notional_value_dollars",0)) for m in ms)/1e6),"%.1f"%(sum(float(m.get("open_interest_notional_value_dollars",0)) for m in ms)/1e6),"%.1f"%st.median(sp) if sp else "-", "%.0f"%st.median(top) if top else "-", "status",collections.Counter(m["status"] for m in ms), "dead",set(m["funding_deadband"] for m in ms),"cap",set(m["funding_cap"] for m in ms))
+    print()
+    rows=[]
+    for m in mk:
+        t=m["ticker"]; f=fund.get(t,[])
+        if not isinstance(f,list): f=[]
+        b,a=float(m["bid"]),float(m["ask"]); sp=(a-b)/((a+b)/2)*1e4 if b>0 and a<1e6 else None
+        if f:
+            ts=sorted(dt.datetime.fromisoformat(x["funding_time"].replace("Z","+00:00")) for x in f)
+            days=(ts[-1]-ts[0]).total_seconds()/86400+ (1 if len(ts)>1 else 1)
+            gaps=collections.Counter(round((ts[i+1]-ts[i]).total_seconds()/3600) for i in range(len(ts)-1)).most_common(1)
+            tot=sum(x["funding_rate"] for x in f); 
+            z=sum(1 for x in f if x["funding_rate"]==0); neg=sum(1 for x in f if x["funding_rate"]<0)
+            rows.append((m["asset_class"],t,m["leverage_estimate"],float(m.get("volume_24h_notional_value_dollars",0))/1e6,float(m.get("open_interest_notional_value_dollars",0))/1e6,sp,len(f),ts[0].date(),gaps[0][0] if gaps else None,tot*1e4,tot*1e4/days,z/len(f),neg/len(f),max(x["funding_rate"] for x in f)*1e4,min(x["funding_rate"] for x in f)*1e4))
+        else: rows.append((m["asset_class"],t,m["leverage_estimate"],float(m.get("volume_24h_notional_value_dollars",0))/1e6,float(m.get("open_interest_notional_value_dollars",0))/1e6,sp,0,None,None,0,0,0,0,0,0))
+    rows.sort(key=lambda r:(r[0],-r[3]))
+    print("class ticker lev vol24M OIM spread_c n first gap_h total_c/100 perday_c zero neg max min")
+    for r in rows:
+        if r[3]>3 or r[0] in("FX","Currencies","Metals","Energy","Commodities","Indices"):
+            print(r[0][:6],r[1][2:-4],"%.1f"%r[2],"%.0f"%r[3],"%.1f"%r[4],"%.1f"%r[5] if r[5] else "-",r[6],r[7],r[8],"%.1f"%r[9],"%.2f"%r[10],"%.2f"%r[11],"%.2f"%r[12],"%.1f"%r[13],"%.1f"%r[14])
+
+    mk={m["ticker"]:m for m in mk}; hc=L("hourly"); prem=L("prem"); tr=L("trades")
+    print("== funding by month, cents per $100 per day (shorts get +)")
+    for t in ["KXBTCPERP","KXETHPERP","KXXRPPERP","KXGOLDPERP","KXSILVERPERP","KXUS500PERP","KXUSTECH100PERP"]:
+        bym=collections.defaultdict(float); days=collections.defaultdict(set)
+        for x in fund[t]:
+            k=x["funding_time"][:7]; bym[k]+=x["funding_rate"]*1e4; days[k].add(x["funding_time"][:10])
+        print(t[2:-4]," ".join("%s %.2f"%(k[5:],bym[k]/len(days[k])) for k in sorted(bym)))
+    print("== liquidation: at top leverage, share of random hourly entries knocked out within 24h / 7d (long | short)")
+    for t in ["KXBTCPERP","KXETHPERP","KXSOLPERP","KXGOLDPERP","KXSILVERPERP","KXEURUSDPERP","KXUSDJPYPERP","KXNVDAPERP","KXTSLAPERP","KXUS500PERP","KXUSTECH100PERP","KXWTIFUTURE"]:
+        c=hc.get(t) or []
+        c=[x for x in c if x["price"].get("close")]
+        if len(c)<50: print(t,"few",len(c)); continue
+        m=mk[t]; Ll=m["long_leverage_estimates"]["1000"]; Ls=m["short_leverage_estimates"]["1000"]
+        out=[]
+        for lev,side in ((Ll,1),(Ls,-1)):
+            im=1/lev; mm=im/1.3; move=im-mm   # equity falls to maintenance
+            for H in (24,168):
+                k=n=0
+                for i in range(len(c)-1):
+                    p=float(c[i]["price"]["close"]); t0=c[i]["end_period_ts"]; hit=False; ok=False
+                    for j in range(i+1,len(c)):
+                        if c[j]["end_period_ts"]-t0>H*3600: ok=True;break
+                        lo=float(c[j]["price"]["low"] or c[j]["price"]["close"]); hi=float(c[j]["price"]["high"] or c[j]["price"]["close"])
+                        if (side==1 and lo<=p*(1-move)) or (side==-1 and hi>=p*(1+move)): hit=True;break
+                    if hit or ok: n+=1; k+=hit
+                out.append("%d/100 (n%d)"%(round(100*k/max(n,1)),n))
+        print(t[2:-4],"lev %.1f/%.1f"%(Ll,Ls),"move to liq long %.2f%% short %.2f%%"%(100*(1/Ll)*(1-1/1.3),100*(1/Ls)*(1-1/1.3)),"| long 24h %s 7d %s | short 24h %s 7d %s"%tuple(out), "since",dt.datetime.utcfromtimestamp(c[0]["end_period_ts"]).date())
+    print("== premium (perp vs index), last 12h by the second, in cents per $100")
+    for t,p in prem.items():
+        v=sorted(float(x["premium_index"])*1e4 for x in p if float(x["premium_index"])!=0)
+        if not v: print(t,"none",len(p)); continue
+        q=lambda f:v[int(f*(len(v)-1))]
+        print(t[2:-4],len(v),"p1 %.1f p10 %.1f med %.1f p90 %.1f p99 %.1f"%(q(.01),q(.1),q(.5),q(.9),q(.99)),"share |x|>12c: %.3f >24c: %.3f"%(sum(abs(x)>12 for x in v)/len(v),sum(abs(x)>24 for x in v)/len(v)))
+    print("== trades: size of a typical trade in $, trades per minute")
+    for t,rows in tr.items():
+        if not rows: continue
+        cs=1
+        sz=sorted(float(r["count"])*float(r["price"]) for r in rows)
+        t0=dt.datetime.fromisoformat(rows[-1]["created_time"].replace("Z","+00:00")[:19]+"+00:00"); t1=dt.datetime.fromisoformat(rows[0]["created_time"][:19]+"+00:00")
+        mins=max((t1-t0).total_seconds()/60,0.01)
+        print(t[2:-4],len(rows),"median $%.0f p90 $%.0f, %.1f trades/min over %.0f min"%(sz[len(sz)//2],sz[int(.9*len(sz))],len(rows)/mins,mins))
+
+    def series(t):
+        c=[(x["end_period_ts"],float(x["price"]["close"])) for x in hc.get(t,[]) if x["price"].get("close")]
+        return [a for a,b in c],[b for a,b in c]
+    def px(ts,ps,t):
+        i=bisect.bisect_right(ts,t)-1
+        return ps[i] if i>=0 and t-ts[i]<4*3600 else None
+    ep=lambda s:int(dt.datetime.fromisoformat(s.replace("Z","+00:00")).timestamp())
+    # 1. after a funding print, perp return to the next print, by sign (direction idea), cents per $100, before 24c fees
+    print("== next-interval perp move after funding sign (c per $100, long), by class")
+    res=collections.defaultdict(list)
+    for t,f in fund.items():
+        if not isinstance(f,list) or len(f)<10: continue
+        ts,ps=series(t); f=sorted(f,key=lambda x:x["funding_time"])
+        for a,b in zip(f,f[1:]):
+            p0,p1=px(ts,ps,ep(a["funding_time"])),px(ts,ps,ep(b["funding_time"]))
+            if not p0 or not p1: continue
+            r=(p1/p0-1)*1e4; s="pos" if a["funding_rate"]>0 else "neg" if a["funding_rate"]<0 else "zero"
+            res[(mk[t]["asset_class"],s)].append(r - b["funding_rate"]*1e4)  # long pays next funding
+    for k in sorted(res):
+        v=res[k]; print(k,len(v),"mean %.1f  se %.1f"%(st.mean(v),st.pstdev(v)/math.sqrt(len(v))))
+    # 2. pairs inside Kalshi: short A long B, daily funding difference and price drift
+    print("== pairs: short A / long B per $100 each side")
+    for A,B in [("KXUSTECH100PERP","KXQQQPERP"),("KXUS500PERP","KXSPYPERP"),("KXBRENTFUTURE","KXWTIFUTURE"),("KXGOLDPERP","KXSILVERPERP")]:
+        if A not in fund or B not in fund: print(A,B,"missing"); continue
+        fa={x["funding_time"][:10]:x["funding_rate"] for x in fund[A]}; fb={x["funding_time"][:10]:x["funding_rate"] for x in fund[B]}
+        days=sorted(set(fa)&set(fb))
+        d=[(fa[k]-fb[k])*1e4 for k in days]
+        ta,pa=series(A); tb,pb=series(B)
+        rr=[]
+        for k0,k1 in zip(days,days[1:]):
+            e0=ep(k0+"T21:00:00Z"); e1=ep(k1+"T21:00:00Z")
+            a0,a1,b0,b1=px(ta,pa,e0),px(ta,pa,e1),px(tb,pb,e0),px(tb,pb,e1)
+            if all((a0,a1,b0,b1)): rr.append((-(a1/a0-1)+(b1/b0-1))*1e4)
+        print(A[2:-4],B[2:-4],"days",len(days),"funding collected total %.1fc, per day %.2fc, days negative %d | daily price wobble sd %.0fc, total price drift %.0fc"%(sum(d),st.mean(d) if d else 0,sum(x<0 for x in d),st.pstdev(rr) if rr else 0,sum(rr)))
+    # 3. plain carry: short $150 perp, hedged elsewhere (assume perfect hedge): funding - fees
+    print("== short $150 perp, perfectly hedged elsewhere: dollars")
+    for t in ["KXBTCPERP","KXXRPPERP","KXGOLDPERP","KXSILVERPERP","KXUS500PERP"]:
+        f=fund[t]; days=len(set(x["funding_time"][:10] for x in f)); tot=sum(x["funding_rate"] for x in f)*150
+        daily=collections.defaultdict(float)
+        for x in f: daily[x["funding_time"][:10]]+=x["funding_rate"]*150
+        ts,ps=series(t); rets=[abs(ps[i+24]/ps[i]-1)*150 for i in range(0,len(ps)-24,24)]
+        print(t[2:-4],"days",days,"funding $%.2f (%.1fc a day), Kalshi fees in+out $%.2f, typical daily swing of an unhedged $150: $%.2f, worst day $%.2f"%(tot,100*tot/days,150*0.0012*2,st.median(rets),max(rets)))
+
+    # the shared exam: one line each in backtest/ledger.md
+    sys.path.insert(0, ".")
+    import exam
+    f = fund["KXBTCPERP"]; daily = collections.defaultdict(float)
+    for x in f:
+        daily[x["funding_time"][:10]] += x["funding_rate"] * 150
+    ds = sorted(daily); fee = (150 * 0.0012 * 2 + 150 * 0.004 * 2) / len(ds)   # Kalshi in+out, Kraken coin in+out
+    bets = [{"cost": 300, "pay": 300 + daily[d] - fee, "t": ep(d + "T12:00:00Z"), "ev": d} for d in ds]
+    exam.score(bets, "Kalshi BTC perp funding: short $150 perp + $150 coin elsewhere, per day, Jun-Dec 2026", tries=12,
+               src="outside/kperps.py report, backtest/kperps.md", note="hedge assumed perfect; before Swedish tax")
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "scan"
-    {"docs": docs, "scan": scan, "fetch": fetch}[cmd](*sys.argv[2:])
+    {"docs": docs, "scan": scan, "fetch": fetch, "report": report}[cmd](*sys.argv[2:])
