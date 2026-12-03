@@ -644,11 +644,25 @@ def test_pspeed():
         os.environ.pop(k, None)
 
 
+def test_log_target():
+    # Jan, 3 Dec: the notebooks go to the private log repo once its key is in ~/.live.env, else to the old public place
+    saved = {k: os.environ.pop(k, None) for k in ("LIVE_LOG_TOKEN", "LIVE_LOG_REPO", "GITHUB_TOKEN")}
+    os.environ["GITHUB_TOKEN"] = "old"
+    check(C.log_target() == (C.REPO, "old"), "without LIVE_LOG_TOKEN the notebooks still go to the public repo")
+    os.environ["LIVE_LOG_TOKEN"] = "new"
+    check(C.log_target() == ("palsk1/poly-live-logs", "new"), "with LIVE_LOG_TOKEN they go to the private repo poly-live-logs")
+    for k, v in saved.items():
+        os.environ.pop(k, None)
+        if v is not None:
+            os.environ[k] = v
+
+
 if __name__ == "__main__":
     test_sign()
     test_balance()
     test_phone()
     test_privacy()
+    test_log_target()
     test_mode_switch()
     test_kalshi()
     test_poly()

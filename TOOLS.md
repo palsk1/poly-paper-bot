@@ -166,7 +166,9 @@ and you read the result in the run log. All of it is paper only.
 | Tool | What it does | How to run it |
 |---|---|---|
 | `live/kalshi_live.py`, `live/poly_live.py` | The two small REAL-MONEY bots (kc_maker_safe_usd, soccer_draw half the signals), same rule code as `bot.py`, spend caps + off switches in `live/common.py`. Jan's server only, keys only there | `check` / `run` / `status`; setup and caps in `live/README.md` |
-| `live/compare.py` | Real bots vs their paper twins, window by window and market by market, per $100 | `python3 live/compare.py` (reads the public release `live-data` + `state/tracks.json`) |
+| `live/compare.py` | Real bots vs their paper twins, window by window and market by market, per $100 | `python3 live/compare.py` (reads the release `live-data` via `livelogs.py` + `state/tracks.json`) |
+| `livelogs.py` | Reads one real-bot notebook file from the private log repo `palsk1/poly-live-logs` (key `LIVE_LOG_TOKEN`), else from the old public release (3 Dec) | `python3 livelogs.py` (where it reads from + state files); `livelogs.fetch("kalshi-202612.jsonl")` |
+| `livepage.py` | Jan's private real-money page: the dashboard's real-money numbers as README of `palsk1/poly-live-logs` (3 Dec) | `python3 livepage.py print`; pushed by `pages.yml` |
 | `live/selftest.py` | Offline test of both bots with fake answers (signing, order bodies, caps, switches) | `python3 live/selftest.py` (needs `cryptography`) |
 | `live/autoupdate.py` | The server updates the real bots by itself (23 Nov): every 10 min (systemd `live-update.timer`) or on the phone word `update`, tests new `live/` / `bot.py` / `config.json` code in a side folder, switches, restarts, goes back if a bot won't run; tells the phone | Jan once: `curl -fsSL .../live/autoupdate_setup.sh \| bash`; offline test `python3 live/autoupdate.py selftest` |
 
