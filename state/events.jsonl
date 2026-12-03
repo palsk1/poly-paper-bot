@@ -63325,3 +63325,9 @@
 {"kind": "other", "price": 0.96, "shares": 10, "side": "yes", "ticker": "KXDLTRFT-26DEC08-T90.5", "track": "kalshi_patient", "ts": "2026-12-03T23:47:37Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXNHLAST-26DEC03UTAVGK-VGKIBARBASHEV49-2", "track": "kalshi_patient", "ts": "2026-12-03T23:47:37Z", "type": "kpatient_order"}
 {"outcome": "Draw", "pnl": -1.5525, "price": 0.0, "reason": "resolved", "title": "Will Real Zaragoza vs. Burgos CF end in a draw?", "token": "100809700976442024933897810399353982409677910293199565100843003018230069806049", "track": "soccer_draw", "ts": "2026-12-03T23:51:02Z", "type": "paper_close"}
+{"outcome": "Draw", "pnl": -1.0915, "price": 0.0, "reason": "resolved", "title": "Will SD Amorebieta vs. CA Osasuna end in a draw?", "token": "49519660600482348180329705582301030683338514125730525791659039926685492656883", "track": "soccer_draw", "ts": "2026-12-03T23:55:36Z", "type": "paper_close"}
+{"minutes_left": 3.01, "price": 0.979, "queue": 0, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC031900-00", "track": "kc_maker", "ts": "2026-12-03T23:57:00Z", "type": "kmaker_order"}
+{"minutes_left": 3.01, "price": 0.979, "queue": 0, "shares": 20, "side": "no", "ticker": "KXXRP15M-26DEC031900-00", "track": "kc_maker_pct", "ts": "2026-12-03T23:57:01Z", "type": "kmaker_order"}
+{"filled": 10.0, "price": 0.92, "side": "no", "through": true, "ticker": "KXNBAAST-26DEC03WASMIA-WASKGEORGE18-8", "track": "kalshi_patient", "ts": "2026-12-03T23:57:05Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXNCAAMBGAME-26DEC05TXSTHOU-TXST", "track": "kalshi_patient", "ts": "2026-12-03T23:57:06Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.97, "side": "no", "through": true, "ticker": "KXNFLTD-26DEC06LACTB-TBSTUCKER44-2", "track": "kalshi_patient", "ts": "2026-12-03T23:57:08Z", "type": "kpatient_fill"}
