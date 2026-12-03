@@ -58,5 +58,5 @@ cost / $ the skipped wins made / net (+ = the rule helps).
 - Ceiling (rough guess): about +$1.60 a day at $10 bids, +$8 at $50; no extra money needed (it only skips); stops
   growing where the card does (about $50-100 a bid); a bad day is unchanged or a bit better.
 
-Nothing changed live. Proposal for Jan: stop the paper card's bids at 1.5 minutes (or a twin card that does) and
-compare at the 12 Dec check.
+Nothing changed live. Jan picked "Twin card that stops at 1.5 min" (3 Dec): paper card `kc_maker_fxmetal_nolast` runs
+beside kc_maker_fxmetal with the same rule but no bids with 1.5 minutes or less left; compare at the 12 Dec check.

@@ -3291,7 +3291,8 @@ def kmaker_settle(tracks, names):
 
 
 KMAKER_FAST = {"kc_maker_fxmetal": os.path.join(STATE, "kfx_fast", "pending.json"),
-               "kc_maker_mid_fast": os.path.join(STATE, "kfx_fast", "pending_mid.json")}   # 3 Dec, Jan: "Go"
+               "kc_maker_mid_fast": os.path.join(STATE, "kfx_fast", "pending_mid.json"),   # 3 Dec, Jan: "Go"
+               "kc_maker_fxmetal_nolast": os.path.join(STATE, "kfx_fast", "pending_nolast.json")}   # 3 Dec, Jan: twin card, backtest/fxloss.md
 KMAKER_FAST_ALIVE_MIN = 20
 
 
