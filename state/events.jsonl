@@ -62625,3 +62625,10 @@
 {"filled": 10.0, "pnl": 0.11, "price": 0.989, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC031400-00", "track": "kc_maker_mid_fast", "ts": "2026-12-03T19:05:43Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.19, "price": 0.981, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC031400-00", "track": "kc_maker_mid_fast", "ts": "2026-12-03T19:05:44Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "no", "through": true, "ticker": "KXETH15M-26DEC031400-00", "track": "kc_maker_mid_fast", "ts": "2026-12-03T19:05:44Z", "type": "kmaker_fill"}
+{"fee": 0.0015, "outcome": "No", "price": 0.97, "shares": 5, "title": "Will it rain in Miami, FL on December 3?", "token": "575403903905258787582990314733328363933185533170512685768932851090437701633", "track": "endgame_sell98", "ts": "2026-12-03T19:11:54Z", "type": "paper_buy"}
+{"minutes_left": 3.0, "price": 0.95, "queue": 5014.06, "shares": 10, "side": "no", "ticker": "KXBTC15M-26DEC031415-15", "track": "kc_maker", "ts": "2026-12-03T19:12:00Z", "type": "kmaker_order"}
+{"minutes_left": 3.0, "price": 0.95, "queue": 5014.06, "shares": 19, "side": "no", "ticker": "KXBTC15M-26DEC031415-15", "track": "kc_maker_pct", "ts": "2026-12-03T19:12:01Z", "type": "kmaker_order"}
+{"minutes_left": 3.0, "price": 0.964, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC031415-15", "track": "kc_maker", "ts": "2026-12-03T19:12:03Z", "type": "kmaker_order"}
+{"minutes_left": 3.0, "price": 0.964, "queue": 0, "shares": 19, "side": "yes", "ticker": "KXSOL15M-26DEC031415-15", "track": "kc_maker_pct", "ts": "2026-12-03T19:12:03Z", "type": "kmaker_order"}
+{"minutes_left": 3.0, "price": 0.951, "queue": 0, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC031415-15", "track": "kc_maker", "ts": "2026-12-03T19:12:04Z", "type": "kmaker_order"}
+{"minutes_left": 3.0, "price": 0.951, "queue": 0, "shares": 19, "side": "no", "ticker": "KXXRP15M-26DEC031415-15", "track": "kc_maker_pct", "ts": "2026-12-03T19:12:04Z", "type": "kmaker_order"}
