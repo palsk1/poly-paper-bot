@@ -51,7 +51,7 @@ The little lightning number next to each name on Jan's screenshot is that market
 4. **Order kinds.** Wait at a price, take now, wait-only, close-only, take-profit, stop-loss, trailing stop.
 5. **Hours.** Coins, gold and silver never close. The rest: Sunday 6 PM to Friday 5 PM New York. Stocks and oil
    also pause 5-6 PM. A stop-loss does nothing while a market is closed.
-6. **Smallest bet.** One contract: about $5 on Bitcoin, about $7 on a stock, $1 on a currency pair.
+6. **Smallest bet.** About $5 on Bitcoin (one contract). Stocks and currency pairs allow parts of a contract, so cents.
 7. **Money.** The perps account is separate from the prediction balance. You move money between them yourself.
 8. **API.** Prices, order lists, trades, funding history: public, no key (`/trade-api/v2/margin/...`). Orders need
    a key, like the prediction side. A bot is possible. That is not the problem.
@@ -100,7 +100,7 @@ It moves a lot by month (Bitcoin: 0.8c in July, 5.0c in October, 1.9c in Novembe
 
 **2. Perp against the real price.** By the second, last 12 hours, 13 markets: the perp sat within 5c per $100 of the
 real price nine times in ten (Bitcoin, Ether, gold, NVIDIA; currency pairs within 2c). A round trip costs 24c.
-The gap was bigger than 24c in 0 of 28,000 seconds on Bitcoin, 6 in 1,000 on Solana. **Nothing to grab.**
+The gap was bigger than 24c in almost none of 28,000 seconds on Bitcoin, 6 in 1,000 on Solana. **Nothing to grab.**
 
 **3. Wait with patient orders (what works for us on the 15-minute windows).** There, waiting is free and the price
 gap is 1c on a $1 bet. Here, waiting costs 5c per $100 each way (10c for a round trip) and the gap you would earn
@@ -108,8 +108,8 @@ is 0.3c (gold), 0.6c (Bitcoin), 1c (indexes), 2-4c (stocks, currency pairs). **Y
 market.** Only firms trading $30 million+ a month get the fee down to about 1c. Dropped by arithmetic.
 
 **4. Two near-twins inside Kalshi (short one, buy the other, collect the funding difference).**
-- US Tech 100 against QQQ: +0.6c a day per $100, 28 days, 8 days negative. Four fees to get in and out cost 34-48c,
-  so about two months to earn the fees back. The two prices wobble 18c apart on a normal day.
+- US Tech 100 against QQQ: +0.6c a day per $100, 28 days, 8 days negative. Four fees to get in and out cost 20-48c,
+  so one to two months just to earn the fees back. The two prices wobble 18c apart on a normal day.
 - US 500 against SPY: -0.2c a day. Gold against silver: not twins at all (drifted $16 apart per $100).
 - Too small, too few days. Dropped.
 

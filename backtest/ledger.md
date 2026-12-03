@@ -2,9 +2,9 @@
 
 Kept by `exam.py`. One line per idea. A new line is added every time an idea sits the exam (`exam.score`). Rebuild this page with `python3 exam.py ledger`.
 
-**354 ideas examined, in about 181,677 versions.** 278 dropped, 76 still being tested or waiting. **Looks real: 16.**
+**355 ideas examined, in about 181,689 versions.** 279 dropped, 76 still being tested or waiting. **Looks real: 16.**
 
-Why count: if you test 354 ideas that are all worthless, the luckiest one still looks good. With 354 tries, a result has to beat about 3.4 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
+Why count: if you test 355 ideas that are all worthless, the luckiest one still looks good. With 355 tries, a result has to beat about 3.4 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
 
 | Date | Idea | Versions tried | Separate bets | Per $100 | Verdict | Now | Where |
 |---|---|---|---|---|---|---|---|
@@ -361,6 +361,7 @@ Why count: if you test 354 ideas that are all worthless, the luckiest one still 
 | 2026-12-02 | Speed check Bitcoin 5-min, real-bot rule ($2-5 bets, 2 bought per window), same price +1c at 300 ms, new fees, skip first 12 s, 21 Nov-1 Dec | 24 | 3016 | +$5.65 | Looks real | open: paper only, real bot lost (see 2 Dec) | quoter/speedcheck.py score + scratchpad sc3score, backtest/speedcheck.md (2 Dec) |
 | 2026-12-02 | Speed check Ethereum 5-min, real-bot rule ($2-5 bets, 2 bought per window), same price +1c at 300 ms, new fees, skip first 12 s, 21 Nov-1 Dec | 24 | 1744 | +$1.89 | Ahead, but could be luck | open: paper only, real bot lost (see 2 Dec) | quoter/speedcheck.py score + scratchpad sc3score, backtest/speedcheck.md (2 Dec) |
 | 2026-12-02 | Speed check Solana 5-min, real-bot rule ($2-5 bets, 2 bought per window), same price +1c at 300 ms, new fees, skip first 12 s, 21 Nov-1 Dec | 24 | 1767 | -$1.91 | Behind, but could be bad luck | open: paper only, real bot lost (see 2 Dec) | quoter/speedcheck.py score + scratchpad sc3score, backtest/speedcheck.md (2 Dec) |
+| 2026-12-03 | Kalshi BTC perp funding: short $150 perp + $150 coin elsewhere, per day, Jun-Dec 2026 | 12 | 184 | +$0.01 | Ahead, but could be luck | dropped | outside/kperps.py report, backtest/kperps.md |
 | 2026-12-03 | real Kalshi bid, looking every second instead of every 20 s (kfirst) | 13 | 953 | +$0.48 | Ahead, but could be luck | not built: +0.54 a day at $5 bids against the 20 s loop, could be luck (the verdict is the Kalshi bid itself) | kfirst.py report |
 
 "Per $100" is the strictest number the dig reported (real or pessimistic prices). Lines from before 2026-11-10 were filled in by hand from the reports: their verdicts are the dig's own words put into the exam's five verdicts, and their version counts are estimates.
