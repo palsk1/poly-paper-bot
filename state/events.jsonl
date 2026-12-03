@@ -62750,3 +62750,12 @@
 {"filled": 3.12, "price": 0.95, "side": "no", "through": true, "ticker": "KXNFLPASSYDS-26DEC03KCLAR-LARMSTAFFORD9-325", "track": "kalshi_patient", "ts": "2026-12-03T20:14:34Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.97, "side": "no", "through": true, "ticker": "KXNHLFIRSTGOAL-26DEC03COLDET-COLTHUGHES13", "track": "kalshi_patient", "ts": "2026-12-03T20:14:34Z", "type": "kpatient_fill"}
 {"filled": 2.0, "price": 0.95, "side": "yes", "through": true, "ticker": "KXTOPALBUM-26DEC12-GRA", "track": "kalshi_patient", "ts": "2026-12-03T20:14:35Z", "type": "kpatient_fill"}
+{"outcome": "No", "pnl": 0.2896, "price": 0.971, "reason": "take profit (now 97c), book", "title": "Will 7 or more Jensen Huang affairs be reported by December 31?", "token": "85988901260131833047637907571859144098720107106759853610339311251697373966078", "track": "fav_cut_losses", "ts": "2026-12-03T20:15:39Z", "type": "paper_close"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXUSDJPY15M-26DEC031515-30", "track": "kc_maker_fxmetal", "ts": "2026-12-03T20:17:43Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXUSDJPY15M-26DEC031515-30", "track": "kc_maker_fxmetal_nolast", "ts": "2026-12-03T20:17:43Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.28, "price": 0.972, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC031515-15", "track": "kc_maker_mid_fast", "ts": "2026-12-03T20:17:44Z", "type": "kmaker_fill"}
+{"filled": 3.37, "pnl": 0.0337, "price": 0.99, "side": "yes", "through": false, "ticker": "KXBNB15M-26DEC031515-15", "track": "kc_maker_mid_fast", "ts": "2026-12-03T20:17:45Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.15, "price": 0.985, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC031515-15", "track": "kc_maker_mid_fast", "ts": "2026-12-03T20:17:57Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.06, "price": 0.994, "side": "yes", "through": true, "ticker": "KXDOGE15M-26DEC031515-15", "track": "kc_maker_mid_fast", "ts": "2026-12-03T20:17:57Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.46, "price": 0.954, "side": "yes", "through": true, "ticker": "KXXRP15M-26DEC031515-15", "track": "kc_maker_mid_fast", "ts": "2026-12-03T20:17:59Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.12, "price": 0.988, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC031515-15", "track": "kc_maker_mid_fast", "ts": "2026-12-03T20:17:59Z", "type": "kmaker_fill"}
