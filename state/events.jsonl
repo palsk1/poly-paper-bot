@@ -61638,3 +61638,7 @@
 {"filled": 10.0, "pnl": 0.15, "price": 0.985, "side": "no", "through": false, "ticker": "KXSOL15M-26DEC030830-30", "track": "kc_maker_mid_fast", "ts": "2026-12-03T13:33:06Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.31, "price": 0.969, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC030830-30", "track": "kc_maker_mid_fast", "ts": "2026-12-03T13:33:07Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "no", "through": true, "ticker": "KXNEAR15M-26DEC030830-30", "track": "kc_maker_safe_usd_new", "ts": "2026-12-03T13:33:07Z", "type": "kmaker_fill"}
+{"fee": 0.0019, "outcome": "Up", "price": 0.96, "shares": 5, "title": "Ethereum Up or Down - December 3, 8:00AM-9:00AM ET", "token": "826090557483457512610098069585462212114743215583920684484800565514436870144", "track": "crypto_late", "ts": "2026-12-03T13:37:02Z", "type": "paper_buy"}
+{"pnl": 14.93, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26DEC03HUSBOR-BOR", "track": "tennis_set", "ts": "2026-12-03T13:37:04Z", "type": "econ_settle"}
+{"pnl": 0.8, "price": 0.92, "shares": 10.0, "side": "no", "ticker": "KXHIGHTMIN-26DEC02-B58.5", "track": "kalshi_patient", "ts": "2026-12-03T13:37:05Z", "type": "kpatient_result"}
+{"pnl": 0.3, "price": 0.97, "shares": 10.0, "side": "no", "ticker": "KXLOWTCHI-26DEC02-B30.5", "track": "kalshi_patient", "ts": "2026-12-03T13:37:06Z", "type": "kpatient_result"}
