@@ -206,6 +206,13 @@
       "loses": "The coin swings back across the start price in the last minutes. One loss eats about 30 wins.",
       "group": "kcmaker"
     },
+    "kc_maker_mid_fast": {
+      "say": "The same bet as kc_maker_mid, with its lower safety bar, but it looks every 15 seconds like the real Kalshi bot instead of every 5 minutes. It shows what a lower bar plus fast looks would do, without touching the real bot.",
+      "example": "Bitcoin started the 15 minutes at $63,400. With 3 minutes left it is $150 clear, enough for this one but not for the real bot. We offer 96c for Yes. Bitcoin stays above: the $0.96 pays $1.00.",
+      "wins": "The coin stays on the winning side to the end, which it nearly always does once it has some room.",
+      "loses": "The coin swings back across the start price in the last minutes. One loss eats about 30 wins, and with the lower bar there are several losses a day.",
+      "group": "kcmaker"
+    },
     "kc_maker_fxmetal": {
       "say": "The real Kalshi bot's exact bet, but on Kalshi's new 15-minute currency and metal rounds (euro, pound, yen, Canadian and Australian dollar, gold, silver, copper, platinum, palladium) instead of crypto. A paper test before any real money.",
       "example": "Gold started the 15 minutes at $2,650.00. With 3 minutes left it is at $2,652.40, far clear for gold. We offer 98c for Yes. Gold stays above: the $0.98 pays $1.00.",

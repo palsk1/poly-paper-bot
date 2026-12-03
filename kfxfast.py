@@ -1,4 +1,6 @@
-"""Fast looks for the paper track kc_maker_fxmetal (Jan, 2 Dec: "let's do it but let's continue from that card").
+"""Fast looks for the paper tracks kc_maker_fxmetal (Jan, 2 Dec: "let's do it but let's continue from that card")
+and kc_maker_mid_fast (Jan, 3 Dec: "Go": the lower bar of kc_maker_mid with the real bot's looking speed, on crypto).
+Both ride in the same job, each with its own file and its own thread, so nothing new runs on GitHub.
 
 The main paper bot only looks every 5 minutes, so on Kalshi's 15-minute currency and metals windows it sees each
 window's last 5.5 minutes once and misses most chances. The real Kalshi bot looks every 15 seconds. This loop runs
@@ -26,26 +28,28 @@ import bot
 TRACK = "kc_maker_fxmetal"
 DIR = os.path.join(bot.STATE, "kfx_fast")
 PENDING = os.path.join(DIR, "pending.json")
+TRACKS = dict(bot.KMAKER_FAST)      # card -> its file of bids; one thread per card in every look
 EVERY_S = 15
 KEEP_H = 3           # bids older than this drop out of the file: watch books them within ~20 min, and 3 h stays
                      # under the 300 tickers the card keeps in "done" (at most 10 series x 12 windows = 120)
 
 
-def load():
+def load(path=None):
     try:
-        with open(PENDING) as fh:
+        with open(path or PENDING) as fh:
             d = json.load(fh)
         return d if isinstance(d, dict) else {}
     except (OSError, ValueError):
         return {}
 
 
-def save(d):
-    os.makedirs(DIR, exist_ok=True)
-    tmp = PENDING + ".tmp"
+def save(d, path=None):
+    path = path or PENDING
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    tmp = path + ".tmp"
     with open(tmp, "w") as fh:
         json.dump(d, fh, indent=1, sort_keys=True)
-    os.replace(tmp, PENDING)
+    os.replace(tmp, path)
 
 
 def quiet_log(ev):
@@ -54,22 +58,41 @@ def quiet_log(ev):
     print("EVENT", json.dumps(ev, sort_keys=True))
 
 
-def look(d):
+def look(d, track=TRACK, clear=True):
     """One look with the card's own rule. Returns the new bids (also added to d["orders"])."""
     bot.log_event = quiet_log         # never touch state/events.jsonl from this job
-    bot._kmaker_spot.clear()          # these caches are meant for one 5-minute run; here every look needs fresh prices
-    bot._kmaker_kidx.clear()
+    if clear:
+        bot._kmaker_spot.clear()      # these caches are meant for one 5-minute run; here every look needs fresh prices
+        bot._kmaker_kidx.clear()
     orders = d.setdefault("orders", {})
-    fake = {TRACK: {"orders": {}, "done": list(orders), "cash": 1e9, "unlimited": True, "positions": {},
+    fake = {track: {"orders": {}, "done": list(orders), "cash": 1e9, "unlimited": True, "positions": {},
                     "peak_open_cost": 0.0, "skipped_no_cash": 0, "closed": [], "deposited": 0.0, "refills": 0}}
-    bot.kmaker_place(fake, [TRACK])
-    new = fake[TRACK]["orders"]
+    bot.kmaker_place(fake, [track])
+    new = fake[track]["orders"]
     for tk, o in new.items():
         o["fast"] = True
         orders[tk] = o
     d["last_look"] = bot.iso()
     d["looks"] = d.get("looks", 0) + 1
     return new
+
+
+def look_all(ds):
+    """One look for every card at the same time (one thread each; they read different markets and price feeds).
+    A card whose look fails is skipped this time. Returns the number of new bids."""
+    from concurrent.futures import ThreadPoolExecutor
+    bot.log_event = quiet_log
+    bot._kmaker_spot.clear()
+    bot._kmaker_kidx.clear()
+
+    def one(n):
+        try:
+            return len(look(ds[n], n, clear=False))
+        except Exception as e:     # one bad look must not end the job
+            print(f"look failed for {n}: {e!r}")
+            return 0
+    with ThreadPoolExecutor(len(ds)) as ex:
+        return sum(ex.map(one, list(ds)))
 
 
 def trim(d):
@@ -91,10 +114,12 @@ def git_save():
 
 def loop(minutes=340):
     bot.log_event = quiet_log
-    r = bot.rules_for(TRACK)
-    lo, hi = r.get("min_minutes_left", 0.75), r.get("max_minutes_left", 5.5)
+    names = [n for n in TRACKS if n in bot.CFG["tracks"] and not bot.CFG["tracks"][n].get("stopped")]
+    rs = [bot.rules_for(n) for n in names]
+    lo = min(r.get("min_minutes_left", 0.75) for r in rs)
+    hi = max(r.get("max_minutes_left", 5.5) for r in rs)
     end = time.time() + float(minutes) * 60
-    d = load()
+    ds = {n: load(TRACKS[n]) for n in names}
     while time.time() < end - 60:
         close = (int(time.time()) // 900 + 1) * 900          # every series closes on the quarter hour
         start, stop = close - hi * 60, close - lo * 60
@@ -105,28 +130,31 @@ def loop(minutes=340):
             break
         while time.time() < start:
             time.sleep(min(start - time.time(), 5))
-        n = 0
+        n, looks, slow = 0, 0, 0.0
         while time.time() < stop:
             t0 = time.time()
-            try:
-                n += len(look(d))
-            except Exception as e:     # one bad look must not end the job
-                print(f"look failed: {e!r}")
+            n += look_all(ds)
+            looks += 1
+            slow = max(slow, time.time() - t0)
             time.sleep(max(0.0, EVERY_S - (time.time() - t0)))
-        d["last_window"] = bot.iso(bot.dt.datetime.fromtimestamp(close, bot.dt.timezone.utc))
-        trim(d)
-        save(d)
-        print(f"{d['last_window']}: {n} new bid(s), {len(d.get('orders', {}))} in the file")
+        last = bot.iso(bot.dt.datetime.fromtimestamp(close, bot.dt.timezone.utc))
+        for name, d in ds.items():
+            d["last_window"] = last
+            trim(d)
+            save(d, TRACKS[name])
+        print(f"{last}: {n} new bid(s), {looks} looks, slowest {slow:.1f} s, in the files: "
+              + ", ".join(f"{name} {len(d.get('orders', {}))}" for name, d in ds.items()))
         git_save()                     # once a window, so watch books them within ~20 minutes
-    save(d)
+    for name, d in ds.items():
+        save(d, TRACKS[name])
     git_save()
 
 
 def once():
     bot.log_event = quiet_log
-    d = load()
-    new = look(d)
-    print(f"{len(new)} bid(s) now: " + ", ".join(f"{tk} {o['side']} {o['price'] * 100:.1f}c" for tk, o in new.items()))
+    for name, path in TRACKS.items():
+        new = look(load(path), name)
+        print(f"{name}: {len(new)} bid(s) now: " + ", ".join(f"{tk} {o['side']} {o['price'] * 100:.1f}c" for tk, o in new.items()))
 
 
 if __name__ == "__main__":
