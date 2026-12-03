@@ -17,8 +17,15 @@ import sys
 import tempfile
 
 import bot
+import livelogs
 
 OUT = os.path.join(bot.ROOT, "site")
+# Jan, 3 Dec (picked "Hide it, private page for me"): the public page leaves out the real-money block and only links
+# to Jan's private page (livepage.py, README of palsk1/poly-live-logs, opens only for him in the GitHub app). It hides
+# itself only once the key LIVE_LOG_TOKEN is in the build, i.e. once that private page is being written, so Jan never
+# loses sight of the bots during the move.
+LIVE_ON_PUBLIC_PAGE = not os.environ.get("LIVE_LOG_TOKEN")
+LIVE_PRIVATE_URL = "https://github.com/palsk1/poly-live-logs"
 MAX_OPEN, MAX_CLOSED, MAX_POINTS = 40, 12, 80
 
 
@@ -276,9 +283,11 @@ def ext_row(name, label, bets, pot, tied=0.0, waiting=0, extra=None, notes=None,
 
 def park_future(row, why):
     """Jan, 22 Nov: the combo house works on paper but needs far more money than he has ("too much money for now").
-    Its cards stay on the page, but marked as a future idea, not something to fund now."""
+    Its cards stay on the page, but marked as a future idea, not something to fund now.
+    Since 25 Nov the listener runs again on paper on its own box, so the cards say "PAPER ONLY" (Jan, 29 Nov: "combo
+    house is up and running again on aws"), never "parked"."""
     row["future"] = why
-    row["pv"] = ("future", "Testing again on paper (since 25 Nov), still too much money for real")
+    row["pv"] = ("future", "Running on paper since 25 Nov, no real money in it yet")
     row["notes"] = [why] + row["notes"]
     return row
 
@@ -315,6 +324,8 @@ def combo_row(q):
              "So it can go below $0 in free cash: a real pot this size would have run out and skipped parlays, and the "
              "result would differ (the \"$100 pot\" card shows that). Per $100 at risk, the profit is the same at any bet size.",
              q.get("pass_rule", "") + ".",
+             "Fair counting since 3 Dec: a parlay is counted 12 hours after its last game started. Before, a win was counted "
+             "the moment one game lost but a loss only when the last game ended, so the card read too high (about 65c per $100).",
              "Why the line jumps once a night: until 15 Nov the server's daily notebook filled up by about 03:00 Stockholm time, "
              "so it only wrote down parlays sold between 01:00 and 03:00. The rest of each day was missed, and the line sat flat. "
              "Fixed on 15 Nov (it now only writes down requests that really sold), live since you restarted the server on 16 Nov.",
@@ -327,7 +338,7 @@ def combo_row(q):
                   "When the parlay really sells and our price was lower than the pro's, we count it as our sale. No real money moves.",
                   bets, COMBO_POT, tied=tied, waiting=q.get("waiting") or 0, extra=extra, notes=notes, recent=recent[:12])
     row["open_list"] = wait[:30]
-    park_future(row, "Still too much money for real. To take every parlay it could have sold (about 1,400 a day, 17-22 Nov), "
+    park_future(row, "Running on paper, no real money in it yet. To take every parlay it could have sold (about 1,400 a day, 17-22 Nov), "
                      "up to about 950 sat waiting for their games at once: about $4,800 tied up at $5 a parlay, or about $950 at $1. "
                      "Real money stays on hold (your call, 22 Nov). Since 25 Nov it listens again on paper, on its own server, "
                      "for more days and to check how often the games moved before a buyer said yes. "
@@ -356,7 +367,7 @@ def combo_pot_row(q):
                           "after the first 20, so it skipped most of them. From 17 Nov sales come all day, so expect fewer skips."],
                   recent=recent[:12])
     row["open_list"] = wait[:30]
-    park_future(row, "Still too much money for real: the same combo house, so it's parked with the main card. "
+    park_future(row, "The same combo house as the main card: running on paper, no real money in it yet. "
                      "It stopped on 22 Nov and listens again on paper since 25 Nov, on its own server.")
     return row
 
@@ -380,8 +391,36 @@ def combo_pre_row(q):
                           "Same $300 pot and $5 a parlay as the main combo house card."],
                   recent=recent[:12])
     row["open_list"] = wait[:30]
-    park_future(row, "Still too much money for real: the same combo house, so it's parked with the main card. "
+    park_future(row, "The same combo house as the main card: running on paper, no real money in it yet. "
                      "It stopped on 22 Nov and listens again on paper since 25 Nov, on its own server.")
+    return row
+
+
+def combo_legs_row(q):
+    """Jan, 3 Dec ("Both: fair count + new paper card"): the same combo house without 2-leg parlays, which were half
+    of all its losses (backtest/combolosses.md). 3 to 6 legs, same price, only parlays sold from 3 Dec on."""
+    p = (q or {}).get("legs36")
+    if not p:
+        return None
+    k = COMBO_STAKE / 25.0
+    bets = [(t, c * k, (pay - c) * k) for t, c, pay in p.get("all") or []]
+    tied = COMBO_STAKE * (p.get("waiting") or 0)
+    recent, wait = combo_list(p.get("bets"), k)
+    ns = p.get("nostale") or {}
+    extra = [[f"{p.get('would_win', 0):,}", "we'd have been cheapest"]]
+    notes = ["Why: in the first 14,378 parlays, the 2-game ones lost about $3.80 per $100 and were half of all losses. "
+             "3 and 4 games made about $2.90 per $100. We found that by looking back, so only parlays from 3 Dec on count here.",
+             "A parlay is counted 12 hours after its last game started, so wins and losses are counted at the same speed.",
+             "Same $300 pot and $5 a parlay as the main combo house card."]
+    if ns.get("settled"):
+        notes.insert(1, f"Without the {ns.get('stale', 0)} sales where a game had moved against us before the buyer said yes, "
+                        f"the result would be {bot.usd(ns.get('pnl', 0) * k)}. "
+                        "A real house could try to pull such prices in time. Not tested yet.")
+    row = ext_row("combo_legs36", "Combo house, 3 to 6 games only (practice, same server, same prices): the same pretend parlay house, "
+                  "but it skips parlays with only 2 games. Counting from 3 Dec.",
+                  bets, COMBO_POT, tied=tied, waiting=p.get("waiting") or 0, extra=extra, notes=notes, recent=recent[:12])
+    row["open_list"] = wait[:30]
+    park_future(row, "The same combo house as the main card: running on paper, no real money in it yet.")
     return row
 
 
@@ -410,7 +449,7 @@ def kfast_rows():
             won += 1 if b["won"] else 0
             recent.append({"t": w["tk"], "o": b["side"].upper(), "e": r2(f["avg"] * 100), "x": 100.0 if b["won"] else 0.0, "pnl": r2(f["pnl"]),
                            "c": r2(cost), "n": r2(f["filled"]),
-                           "why": "window ended", "at": iso_s(w["close"])[:16]})
+                           "why": "paid out at the end of the 15 minutes", "at": iso_s(w["close"])[:16]})
         wait = "waits with a buy offer" if v["kind"] == "bid" else "buys at the asking price"
         out.append(ext_row("kfast_" + k, f"Fast Kalshi bot (its own nonstop job, practice only): Kalshi 15-minute crypto, {v['L']} seconds before "
                            f"the end. It {wait} for the side Binance says is safely ahead, 10 contracts a time (about $10). "
@@ -433,35 +472,49 @@ LIVE_BOTS = [
      "say": "When Bitcoin jumps on Binance, buys the side it jumped toward in Polymarket's 5-minute Bitcoin bets "
             "before the old prices are gone. Small bets ($2-5). Started in practice mode (buys nothing) on 25 Nov."},
 ]
-LIVE_URL = "https://github.com/palsk1/poly-paper-bot/releases/download/live-data/"
 
 
 def live_files(bot):
-    """(state dict, log rows) for one real bot, from the public release live-data (the bots upload hourly), or from
+    """(state dict, log rows) for one real bot, from the release live-data (private log repo since 3 Dec, else the old
+    public one; the bots upload every 15 min), or from
     the folder in LIVE_LOCAL (tests). Returns (None, []) when nothing is there yet."""
-    import gzip
-    import urllib.request
     local = os.environ.get("LIVE_LOCAL")
 
     def read(name):
         if local:
             p = os.path.join(local, name)
             return open(p, "rb").read() if os.path.exists(p) else None
-        try:
-            req = urllib.request.Request(LIVE_URL + name + ".gz", headers={"User-Agent": "poly-paper-bot dashboard"})
-            with urllib.request.urlopen(req, timeout=30) as r:
-                return gzip.decompress(r.read())
-        except Exception as e:
-            print(f"dashboard: live file {name} not read ({e})")
-            return None
+        # Jan, 1 Dec: "why is it only showing today's finished bets". GitHub answered one build with a 504 for
+        # November's log, and the card was built from December alone (152 bets instead of 1,444). A file that is
+        # not there (404) is fine; any other miss is tried 3 times, and then the build stops, so the page from
+        # 5 minutes ago stays up instead of a page with a month missing.
+        err = None
+        for wait in (0, 3, 8):
+            time.sleep(wait)
+            try:
+                # private log repo first (Jan, 3 Dec), then the old public release (livelogs.py)
+                raw = livelogs.fetch(name)
+                if raw is None:
+                    print(f"dashboard: live file {name} not there (404)")
+                return raw
+            except Exception as e:
+                err = e
+            print(f"dashboard: live file {name} not read ({err}), trying again")
+        raise SystemExit(f"dashboard: live file {name} could not be read ({err}); keeping the old page")
     raw = read(f"{bot}-state.json")
     state = json.loads(raw) if raw else None
     rows = []
-    for back in range(3):   # this month's log and the two before (a new month starts a new file)
-        t = time.gmtime(time.time() - back * 28 * 86400)
-        raw = read(f"{bot}-{t.tm_year}{t.tm_mon:02d}.jsonl")
+    # this month's log and the two before (a new month starts a new file). Count months, not days: stepping back
+    # 28 days landed in the same month on the 29th-31st, so that month's log was read twice and every real bet counted
+    # double (Jan, 29 Nov: "finished bets was around 1000 before 12 am", then 1962).
+    t = time.gmtime()
+    for back in range(2, -1, -1):
+        y, m = t.tm_year, t.tm_mon - back
+        if m < 1:
+            y, m = y - 1, m + 12
+        raw = read(f"{bot}-{y}{m:02d}.jsonl")
         if raw:
-            rows = [json.loads(x) for x in raw.decode().splitlines() if x.strip()] + rows
+            rows += [json.loads(x) for x in raw.decode().splitlines() if x.strip()]
     rows.sort(key=lambda r: r.get("t") or "")
     return state, rows
 
@@ -537,6 +590,9 @@ def live_rows(tracks):
         opn = state.get("open") or {}
         logins = [r for r in rows if r.get("k") == "login"]
         bet = last_start.get("usd_per_order") or last_start.get("max_bet")
+        if float(last_start.get("bid_share") or 0) > 0:     # Jan, 1 Dec: the Kalshi bid is a tenth of the account,
+            sized = [r for r in rows if r.get("bid_usd")]   # so show the size of the newest bid, not the fixed $4
+            bet = sized[-1]["bid_usd"] if sized else bet
         since = (first_live if live else (starts[0]["t"] if starts else state.get("started"))) or state.get("started")
         # the paper twin over the same stretch (bets opened since the real bot started in this mode)
         tw = [c for c in (tracks.get(b["twin"]) or {}).get("closed", []) if str(c.get("opened") or "") >= str(since or "")]
@@ -560,8 +616,13 @@ def live_rows(tracks):
         bal_since = [x for x in bal if str(x[0]) >= str(since or "")]
         recent = []
         for r in real[::-1][:10]:
+            # Jan, 29 Nov: "I cant see what the live bot paid in last bets just how much. In paper I can see that".
+            # Same "(N shares at Xc)" as the paper cards: the bid price (Kalshi) or the ask bought at (Polymarket).
+            n = float(r.get("filled") or r.get("shares") or 0)
+            p = r.get("price") if r.get("price") is not None else r.get("ask")
             recent.append({"t": r.get("title") or r.get("ticker") or r.get("slug"), "at": str(r.get("t", ""))[:16],
-                           "cost": r2(cost(r)), "pnl": r2(float(r.get("pnl") or 0))})
+                           "cost": r2(cost(r)), "pnl": r2(float(r.get("pnl") or 0)),
+                           "n": r2(n) if n else None, "p": r2(float(p) * 100) if p is not None else None})
         # Jan, 22 Nov: "a graph over time for the live bots like I have with the paper strategies". Same step line as
         # the paper cards: P&L after each finished real bet, with the paper twin over the same time as a second line.
         # (Balance is not graphed: it jumps when money is added or a bet is placed.)
@@ -687,18 +748,19 @@ def build(offline=False):
             quoter = {k: v for k, v in json.load(fh).items() if k != "leg_results"}
     except (OSError, ValueError):
         quoter = None
-    ext = [r for r in [combo_row(quoter), combo_pot_row(quoter), combo_pre_row(quoter)] + kfast_rows() if r]
+    ext = [r for r in [combo_row(quoter), combo_legs_row(quoter), combo_pot_row(quoter), combo_pre_row(quoter)] + kfast_rows() if r]
     order = bot.ranked(stats)
     rows += ext
     plain_words(rows)
     if ext:            # same ranking rule as bot.ranked: worst case first, then P&L
         order = [r["name"] for r in sorted(rows, key=lambda r: (-r["trust"]["worst_per_100"], -r["pnl"]))]
     try:
-        live_bots = live_rows(tracks)
+        live_bots = live_rows(tracks) if LIVE_ON_PUBLIC_PAGE else []
     except Exception as e:      # the real bots' block must never break the page
         print(f"dashboard: real-money block failed ({e})")
         live_bots = []
-    data = {"generated": bot.iso(), "live_bots": live_bots, "quoter_pending": bool(quoter) and "all" not in quoter, "ext": [r["name"] for r in ext], "offline": offline, "n_stopped": n_stop, "n_hidden": n_hid, "rank_size": bot.rs_rank_size(), "top": top,
+    data = {"generated": bot.iso(), "live_bots": live_bots,
+            "live_private": None if LIVE_ON_PUBLIC_PAGE else LIVE_PRIVATE_URL, "quoter_pending": bool(quoter) and "all" not in quoter, "ext": [r["name"] for r in ext], "offline": offline, "n_stopped": n_stop, "n_hidden": n_hid, "rank_size": bot.rs_rank_size(), "top": top,
             "order": order, "tracks": rows, "trial_end": "2027-01-01",
             "min_proven": bot.CFG.get("ranking", {}).get("min_trades_proven", 30),
             "repo": "https://github.com/palsk1/poly-paper-bot"}

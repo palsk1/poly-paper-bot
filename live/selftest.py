@@ -65,10 +65,15 @@ def test_sign():
 BREAK = [[{"exchange_index": 0, "balance": "0.0000"}, {"exchange_index": 2, "balance": "30.0000"}]]
 
 
+STALE = [0]      # seconds the fake Binance feed is behind (0 = alive)
+
+
 def kalshi_fakes(t_close):
     def http_json(url, params=None, retries=3):
         if "/klines" in url:      # Binance: price far above the strike, small moves -> big z
-            t0 = int((t_close - dt.timedelta(minutes=70)).timestamp()) // 60 * 60
+            t0 = (int(bot.now().timestamp()) // 60 - 61) * 60      # newest candle = the running minute (a live feed)
+            if STALE[0]:
+                t0 -= STALE[0]
             op = int((t_close - dt.timedelta(minutes=15)).timestamp())
             return [[(t0 + 60 * i) * 1000, 0, 0, 0, str((101000 if t0 + 60 * i >= op else 100500) + (i % 2))]
                     for i in range(62)]
@@ -107,6 +112,13 @@ def test_kalshi():
     del os.environ["KALSHI_MIN_Z_USD"]
     K.place(book)
     check(len(book.state["open"]) == 1, "Kalshi places one bid per window, not one per loop")
+    stale_book = C.Book("kalshi_stale")
+    STALE[0] = 600
+    K.place(stale_book)
+    STALE[0] = 0
+    check(not stale_book.state["open"], "Kalshi makes no bid when Binance's newest price is 10 minutes old")
+    K.place(stale_book)
+    check(len(stale_book.state["open"]) == 1, "and bids again once Binance's price is fresh")
     at(16, 30)
     K.settle(book)
     check(not book.state["open"] and abs(book.state["realized"] - 4 * (1 - 0.971)) < 1e-6,
@@ -114,6 +126,7 @@ def test_kalshi():
 
     # live: the order body, caps and the real fill read
     os.environ["LIVE"] = "yes"
+    os.environ["KALSHI_BID_SHARE"] = "0"          # the fixed $4 bid first; the share bid has its own checks below
     sent = []
 
     def kreq(method, path, body=None, params=None):
@@ -163,6 +176,52 @@ def test_kalshi():
           "money in the wrong part of the Kalshi account: no bid is sent (and the phone hears why)")
     BREAK[0] = [{"exchange_index": 0, "balance": "0.0000"}, {"exchange_index": 2, "balance": "30.0000"}]
 
+    # Jan, 1 Dec: every bid is a tenth of the account (measured while no bid of ours is open), never above the top bid
+    del os.environ["KALSHI_BID_SHARE"]
+    check(K.bid_usd(C.Book("kalshi-s0"), 53.10) == (5.31, 53.1), "share bid: $53.10 in the account gives a $5.31 bid")
+    bs = C.Book("kalshi-s1")
+    K.bid_usd(bs, 53.10)
+    bs.state["open"]["X"] = {"cost": 5.3}
+    check(K.bid_usd(bs, 53.10) == (5.31, 53.1) and K.bid_usd(bs, 47.8) == (5.31, 53.1),
+          "share bid stays the same while our own bids are open, whether Kalshi has taken the cash yet or not")
+    bs.state["open"].clear()
+    check(K.bid_usd(bs, 53.2) == (5.32, 53.2), "share bid is measured again once all our bids are settled")
+    br = C.Book("kalshi-s1b")
+    br.state["open"]["X"] = {"cost": 5.3}
+    check(K.bid_usd(br, 47.8) == (4.78, 47.8), "share bid after a restart with bids open: cash alone, never too big")
+    check(K.bid_usd(C.Book("kalshi-s2"), 500.0)[0] == 20.0, "share bid never goes above the $20 top bid")
+    os.environ["KALSHI_BID_SHARE"] = "0.5"
+    check(abs(K.bid_usd(C.Book("kalshi-s3"), 70.0)[0] - 10.0) < 1e-9,
+          "share bid never takes more than a seventh of the account (7 coins can be open at once)")
+    del os.environ["KALSHI_BID_SHARE"]
+    BREAK[0] = [{"exchange_index": 0, "balance": "0.0000"}, {"exchange_index": 2, "balance": "60.0000"}]
+    bsh = C.Book("kalshi-share")
+    at(26, 0)
+    kalshi_fakes(at(26, 0).replace(minute=30))
+    n_post = len([1 for m, p, b in sent if m == "POST"])
+    K.place(bsh)
+    post = [b for m, p, b in sent if m == "POST"]
+    o = bsh.state["open"].get("KXBTC15M-T1") or {}
+    check(len(post) == n_post + 1 and post[-1]["count"] == "6.00" and o.get("bid_usd") == 6.0 and o.get("account") == 60.0,
+          "Kalshi live bid with $60 in the Crypto part: 6 contracts (a tenth), written in the notebook")
+    BREAK[0] = [{"exchange_index": 0, "balance": "0.0000"}, {"exchange_index": 2, "balance": "30.0000"}]
+    os.environ["KALSHI_BID_SHARE"] = "0"
+
+    # Jan, 1 Dec: the Kalshi bot pauses for the day after 2 lost bids (not after a dollar amount)
+    bl = C.Book("kalshi-lost")
+    bl.state["open"] = {k: {"cost": 5.0} for k in ("a", "b", "c", "d")}
+    bl.settle("a", -4.95, filled=5)
+    bl.day()["pnl"] = -50.0
+    check(C.stop_reason("kalshi", bl) is None, "one lost Kalshi bid does not stop the day, whatever its size")
+    bl.settle("b", 0.0, filled=0)
+    bl.settle("c", -4.95, filled=5)
+    check("2 lost bets today" in (C.stop_reason("kalshi", bl) or ""), "two lost Kalshi bids pause it until tomorrow")
+    check(C.fresh_day_cap("kalshi", bl) and C.stop_reason("kalshi", bl) is None and not C.fresh_day_cap("kalshi", bl),
+          "'start' from the phone allows two more lost bids that day")
+    os.environ["KALSHI_DAY_LOST_BETS"] = "0"
+    check("today" in (C.stop_reason("kalshi", bl) or ""), "KALSHI_DAY_LOST_BETS=0 brings the dollar day stop back")
+    del os.environ["KALSHI_DAY_LOST_BETS"]
+
     # caps: open-money cap and the total-loss stop
     os.environ["KALSHI_MAX_OPEN_USD"] = "3"
     book3 = C.Book("kalshi3")
@@ -180,6 +239,7 @@ def test_kalshi():
     check("switch" in (C.stop_reason("kalshi", C.Book("kalshi4")) or ""), "the repo switch can turn Kalshi off")
     C._switch["val"] = {"kalshi": "on", "poly": "on"}
     os.environ.pop("LIVE")
+    os.environ.pop("KALSHI_BID_SHARE", None)
 
 
 # ---------------------------------------------------------------- Polymarket place + settle
@@ -584,11 +644,25 @@ def test_pspeed():
         os.environ.pop(k, None)
 
 
+def test_log_target():
+    # Jan, 3 Dec: the notebooks go to the private log repo once its key is in ~/.live.env, else to the old public place
+    saved = {k: os.environ.pop(k, None) for k in ("LIVE_LOG_TOKEN", "LIVE_LOG_REPO", "GITHUB_TOKEN")}
+    os.environ["GITHUB_TOKEN"] = "old"
+    check(C.log_target() == (C.REPO, "old"), "without LIVE_LOG_TOKEN the notebooks still go to the public repo")
+    os.environ["LIVE_LOG_TOKEN"] = "new"
+    check(C.log_target() == ("palsk1/poly-live-logs", "new"), "with LIVE_LOG_TOKEN they go to the private repo poly-live-logs")
+    for k, v in saved.items():
+        os.environ.pop(k, None)
+        if v is not None:
+            os.environ[k] = v
+
+
 if __name__ == "__main__":
     test_sign()
     test_balance()
     test_phone()
     test_privacy()
+    test_log_target()
     test_mode_switch()
     test_kalshi()
     test_poly()

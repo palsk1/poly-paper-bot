@@ -1,33 +1,39 @@
 """Real bots vs their paper twins, side by side (Jan was burned by a bot that won on paper and lost live).
 
-    python3 live/compare.py            # reads the release `live-data` (public) and state/tracks.json
+    python3 live/compare.py            # reads the release `live-data` (private log repo if LIVE_LOG_TOKEN is set,
+                                       # else the public one) and state/tracks.json
 
 Kalshi: every 15-minute window the real bot bid on, next to the paper kc_maker_safe_usd bid on the same window.
 Polymarket: every draw the real bot bought, next to the paper soccer_draw bet on the same market.
 Money is compared per $100 put in, because the real bids are smaller ($4, ~$1.30) than paper ($10, ~$1.40).
 """
-import gzip
-import io
 import json
 import os
 import sys
-import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-REPO, TAG = "palsk1/poly-paper-bot", "live-data"
 
 
 def assets():
-    url = f"https://api.github.com/repos/{REPO}/releases/tags/{TAG}"
-    try:
-        rel = json.load(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "compare"}), timeout=30))
-    except Exception as e:
-        sys.exit(f"no live-data release yet ({e}): the bots haven't uploaded anything")
+    """Every notebook file, unzipped: the private log repo first (needs LIVE_LOG_TOKEN), else the public release."""
+    sys.path.insert(0, ROOT)
+    import livelogs
+    import time
     out = {}
-    for a in rel.get("assets", []):
-        raw = urllib.request.urlopen(urllib.request.Request(a["browser_download_url"], headers={"User-Agent": "compare"}),
-                                     timeout=60).read()
-        out[a["name"]] = gzip.GzipFile(fileobj=io.BytesIO(raw)).read().decode()
+    t = time.gmtime()
+    for bot in ("kalshi", "poly", "pspeed"):
+        names = [f"{bot}-state.json"]
+        y, m = 2026, 11                                   # the first real bets were in November 2026
+        while (y, m) <= (t.tm_year, t.tm_mon):
+            names.append(f"{bot}-{y}{m:02d}.jsonl")
+            y, m = (y + 1, 1) if m == 12 else (y, m + 1)
+        for n in names:
+            raw = livelogs.fetch(n)
+            if raw is not None:
+                out[n + ".gz"] = raw.decode()
+    if not out:
+        sys.exit("no real-bot notebooks found: the bots haven't uploaded anything")
+    print("notebooks from:", livelogs.where())
     return out
 
 

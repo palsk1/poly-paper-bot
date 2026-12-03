@@ -1,8 +1,8 @@
 {
  "delta": {
   "G": [
-   126,
-   293
+   153,
+   353
   ],
   "S:andy burnham": [
    8,
@@ -45,8 +45,8 @@
    15
   ],
   "S:mamdani": [
-   9,
-   26
+   13,
+   36
   ],
   "S:mrbeast": [
    7,
@@ -58,10 +58,14 @@
   ],
   "S:nyt front page headlines": [
    3,
-   17
+   25
   ],
   "S:palo alto networks": [
    3,
+   8
+  ],
+  "S:salesforce": [
+   6,
    8
   ],
   "S:target": [
@@ -69,8 +73,8 @@
    8
   ],
   "S:trump": [
-   23,
-   55
+   40,
+   89
   ],
   "S:trump or melania": [
    7,
@@ -537,12 +541,12 @@
    1
   ],
   "ST:mamdani|afford/affordability/affordable": [
-   1,
-   2
+   2,
+   3
   ],
   "ST:mamdani|ai/artificial intelligence": [
    0,
-   2
+   3
   ],
   "ST:mamdani|billionaire": [
    0,
@@ -551,6 +555,14 @@
   "ST:mamdani|budget": [
    0,
    2
+  ],
+  "ST:mamdani|christmas": [
+   0,
+   1
+  ],
+  "ST:mamdani|citi bike": [
+   0,
+   1
   ],
   "ST:mamdani|community": [
    2,
@@ -564,6 +576,14 @@
    1,
    2
   ],
+  "ST:mamdani|five borough": [
+   1,
+   1
+  ],
+  "ST:mamdani|governor/hochul": [
+   0,
+   1
+  ],
   "ST:mamdani|grocery": [
    0,
    1
@@ -576,13 +596,17 @@
    0,
    2
   ],
+  "ST:mamdani|jewish": [
+   0,
+   1
+  ],
   "ST:mamdani|nypd": [
    0,
-   2
+   3
   ],
   "ST:mamdani|president/trump": [
-   1,
-   2
+   2,
+   3
   ],
   "ST:mamdani|safe/safer/safety": [
    1,
@@ -591,6 +615,10 @@
   "ST:mamdani|school": [
    1,
    2
+  ],
+  "ST:mamdani|surgery": [
+   1,
+   1
   ],
   "ST:mrbeast|africa": [
    0,
@@ -726,13 +754,17 @@
   ],
   "ST:nyt front page headlines|anthropic/claude": [
    1,
-   1
+   2
   ],
   "ST:nyt front page headlines|bitcoin/crypto": [
    0,
    1
   ],
   "ST:nyt front page headlines|blockade": [
+   0,
+   1
+  ],
+  "ST:nyt front page headlines|china/chinese": [
    0,
    1
   ],
@@ -748,12 +780,24 @@
    0,
    1
   ],
+  "ST:nyt front page headlines|gemini/google": [
+   0,
+   1
+  ],
+  "ST:nyt front page headlines|huang/jensen/nvidia": [
+   0,
+   1
+  ],
   "ST:nyt front page headlines|iran/iranian": [
    1,
    1
   ],
   "ST:nyt front page headlines|israel/israeli": [
    1,
+   2
+  ],
+  "ST:nyt front page headlines|market": [
+   0,
    1
   ],
   "ST:nyt front page headlines|ocean": [
@@ -772,7 +816,15 @@
    0,
    1
   ],
+  "ST:nyt front page headlines|russia/ukraine": [
+   0,
+   1
+  ],
   "ST:nyt front page headlines|talarico": [
+   0,
+   1
+  ],
+  "ST:nyt front page headlines|thanksgiving/turkey": [
    0,
    1
   ],
@@ -818,6 +870,38 @@
   ],
   "ST:palo alto networks|ransomware": [
    0,
+   1
+  ],
+  "ST:salesforce|agent/agentic#40+": [
+   1,
+   1
+  ],
+  "ST:salesforce|ai#50+": [
+   0,
+   1
+  ],
+  "ST:salesforce|braze": [
+   1,
+   1
+  ],
+  "ST:salesforce|data center": [
+   0,
+   1
+  ],
+  "ST:salesforce|europe": [
+   1,
+   1
+  ],
+  "ST:salesforce|fabric": [
+   1,
+   1
+  ],
+  "ST:salesforce|headless": [
+   1,
+   1
+  ],
+  "ST:salesforce|slack#30+": [
+   1,
    1
   ],
   "ST:target|affordability/affordable": [
@@ -912,6 +996,14 @@
    0,
    1
   ],
+  "ST:trump|artificial": [
+   0,
+   1
+  ],
+  "ST:trump|autism": [
+   0,
+   1
+  ],
   "ST:trump|ballroom": [
    0,
    1
@@ -948,6 +1040,14 @@
    0,
    1
   ],
+  "ST:trump|clown": [
+   0,
+   1
+  ],
+  "ST:trump|cognitive": [
+   1,
+   1
+  ],
   "ST:trump|death penalty/death row": [
    1,
    1
@@ -961,6 +1061,10 @@
    1
   ],
   "ST:trump|election": [
+   1,
+   2
+  ],
+  "ST:trump|epstein": [
    0,
    1
   ],
@@ -976,6 +1080,26 @@
    1,
    1
   ],
+  "ST:trump|front row joe": [
+   1,
+   1
+  ],
+  "ST:trump|gay": [
+   0,
+   1
+  ],
+  "ST:trump|golden age": [
+   1,
+   1
+  ],
+  "ST:trump|golden dome": [
+   1,
+   1
+  ],
+  "ST:trump|greenland": [
+   1,
+   1
+  ],
   "ST:trump|hakeem/jeffries": [
    0,
    1
@@ -984,13 +1108,17 @@
    1,
    1
   ],
+  "ST:trump|heritage": [
+   1,
+   1
+  ],
   "ST:trump|hormuz/strait": [
    0,
    1
   ],
   "ST:trump|huang/jensen": [
-   0,
-   1
+   1,
+   2
   ],
   "ST:trump|illegal alien": [
    1,
@@ -1020,11 +1148,27 @@
    0,
    1
   ],
+  "ST:trump|keep america great": [
+   1,
+   1
+  ],
   "ST:trump|korea": [
    1,
    1
   ],
+  "ST:trump|make iran great again": [
+   0,
+   1
+  ],
+  "ST:trump|moon": [
+   1,
+   1
+  ],
   "ST:trump|nato": [
+   0,
+   1
+  ],
+  "ST:trump|nazi": [
    0,
    1
   ],
@@ -1036,11 +1180,27 @@
    1,
    1
   ],
+  "ST:trump|nuclear": [
+   1,
+   1
+  ],
   "ST:trump|nuclear/nuke": [
    2,
    2
   ],
   "ST:trump|nvidia": [
+   0,
+   1
+  ],
+  "ST:trump|palestine": [
+   0,
+   1
+  ],
+  "ST:trump|peace in the middle east": [
+   1,
+   1
+  ],
+  "ST:trump|prediction": [
    0,
    1
   ],
@@ -1052,16 +1212,56 @@
    1,
    1
   ],
+  "ST:trump|rare earth": [
+   0,
+   1
+  ],
+  "ST:trump|refund": [
+   0,
+   1
+  ],
   "ST:trump|rigged": [
    1,
    2
+  ],
+  "ST:trump|rocket man": [
+   0,
+   1
   ],
   "ST:trump|russia/ukraine": [
    1,
    1
   ],
+  "ST:trump|shark": [
+   0,
+   1
+  ],
+  "ST:trump|shit": [
+   1,
+   1
+  ],
+  "ST:trump|shut up": [
+   0,
+   1
+  ],
   "ST:trump|si/superintelligence": [
    0,
+   1
+  ],
+  "ST:trump|six seven": [
+   1,
+   1
+  ],
+  "ST:trump|soybean": [
+   0,
+   1
+  ],
+  "ST:trump|space force": [
+   1,
+   1
+  ],
+  "ST:trump|spy": [
+   1,
    1
   ],
   "ST:trump|stock market": [
@@ -1070,7 +1270,7 @@
   ],
   "ST:trump|taiwan": [
    0,
-   1
+   2
   ],
   "ST:trump|tariff": [
    0,
@@ -1084,9 +1284,13 @@
    0,
    1
   ],
+  "ST:trump|third term": [
+   0,
+   1
+  ],
   "ST:trump|ukraine": [
-   2,
-   2
+   3,
+   3
   ],
   "ST:trump|veto": [
    1,
@@ -1145,8 +1349,8 @@
    1
   ],
   "T:afford/affordability/affordable": [
-   1,
-   2
+   2,
+   3
   ],
   "T:affordability/affordable": [
    1,
@@ -1160,13 +1364,17 @@
    1,
    1
   ],
+  "T:agent/agentic#40+": [
+   1,
+   1
+  ],
   "T:ai#25+": [
    1,
    1
   ],
   "T:ai#50+": [
    1,
-   1
+   2
   ],
   "T:ai#7+": [
    1,
@@ -1174,7 +1382,7 @@
   ],
   "T:ai/artificial intelligence": [
    0,
-   4
+   5
   ],
   "T:ai/artificial intelligence#10+": [
    1,
@@ -1206,7 +1414,7 @@
   ],
   "T:anthropic/claude": [
    1,
-   1
+   2
   ],
   "T:apple/tim cook": [
    0,
@@ -1216,8 +1424,16 @@
    1,
    1
   ],
+  "T:artificial": [
+   0,
+   1
+  ],
   "T:auction": [
    1,
+   1
+  ],
+  "T:autism": [
+   0,
    1
   ],
   "T:avenger": [
@@ -1300,6 +1516,10 @@
    1,
    1
   ],
+  "T:braze": [
+   1,
+   1
+  ],
   "T:brother": [
    1,
    1
@@ -1358,7 +1578,7 @@
   ],
   "T:china/chinese": [
    1,
-   1
+   2
   ],
   "T:china/russia (15+ times)": [
    0,
@@ -1368,12 +1588,28 @@
    0,
    1
   ],
+  "T:christmas": [
+   0,
+   1
+  ],
   "T:churn": [
+   0,
+   1
+  ],
+  "T:citi bike": [
+   0,
+   1
+  ],
+  "T:clown": [
    0,
    1
   ],
   "T:cocktail": [
    0,
+   1
+  ],
+  "T:cognitive": [
+   1,
    1
   ],
   "T:community": [
@@ -1402,6 +1638,10 @@
   ],
   "T:customer#30+": [
    1,
+   1
+  ],
+  "T:data center": [
+   0,
    1
   ],
   "T:death penalty/death row": [
@@ -1485,8 +1725,8 @@
    2
   ],
   "T:election": [
-   0,
-   1
+   1,
+   2
   ],
   "T:elon/musk": [
    0,
@@ -1496,8 +1736,20 @@
    1,
    1
   ],
+  "T:epstein": [
+   0,
+   1
+  ],
+  "T:europe": [
+   1,
+   1
+  ],
   "T:exactshot": [
    0,
+   1
+  ],
+  "T:fabric": [
+   1,
    1
   ],
   "T:fake news": [
@@ -1540,6 +1792,10 @@
    0,
    1
   ],
+  "T:five borough": [
+   1,
+   1
+  ],
   "T:football/nfl": [
    0,
    1
@@ -1549,6 +1805,10 @@
    1
   ],
   "T:friend": [
+   1,
+   1
+  ],
+  "T:front row joe": [
    1,
    1
   ],
@@ -1568,8 +1828,32 @@
    0,
    1
   ],
+  "T:gay": [
+   0,
+   1
+  ],
+  "T:gemini/google": [
+   0,
+   1
+  ],
+  "T:golden age": [
+   1,
+   1
+  ],
+  "T:golden dome": [
+   1,
+   1
+  ],
+  "T:governor/hochul": [
+   0,
+   1
+  ],
   "T:grand theft auto/gta": [
    0,
+   1
+  ],
+  "T:greenland": [
+   1,
    1
   ],
   "T:grocery": [
@@ -1592,6 +1876,10 @@
    0,
    1
   ],
+  "T:headless": [
+   1,
+   1
+  ],
   "T:health": [
    2,
    2
@@ -1604,6 +1892,10 @@
    1,
    1
   ],
+  "T:heritage": [
+   1,
+   1
+  ],
   "T:hope": [
    0,
    1
@@ -1613,6 +1905,10 @@
    1
   ],
   "T:huang/jensen": [
+   1,
+   2
+  ],
+  "T:huang/jensen/nvidia": [
    0,
    1
   ],
@@ -1706,9 +2002,13 @@
   ],
   "T:israel/israeli": [
    1,
-   1
+   2
   ],
   "T:japan": [
+   0,
+   1
+  ],
+  "T:jewish": [
    0,
    1
   ],
@@ -1719,6 +2019,10 @@
   "T:karl": [
    0,
    2
+  ],
+  "T:keep america great": [
+   1,
+   1
   ],
   "T:kimmel": [
    0,
@@ -1744,11 +2048,23 @@
    0,
    1
   ],
+  "T:make iran great again": [
+   0,
+   1
+  ],
+  "T:market": [
+   0,
+   1
+  ],
   "T:meraki": [
    0,
    1
   ],
   "T:minecraft": [
+   1,
+   1
+  ],
+  "T:moon": [
    1,
    1
   ],
@@ -1768,6 +2084,10 @@
    0,
    1
   ],
+  "T:nazi": [
+   0,
+   1
+  ],
   "T:nfl": [
    1,
    1
@@ -1781,6 +2101,10 @@
    1
   ],
   "T:not on the ballot": [
+   1,
+   1
+  ],
+  "T:nuclear": [
    1,
    1
   ],
@@ -1798,7 +2122,7 @@
   ],
   "T:nypd": [
    0,
-   2
+   3
   ],
   "T:ocean": [
    0,
@@ -1808,12 +2132,20 @@
    1,
    2
   ],
+  "T:palestine": [
+   0,
+   1
+  ],
   "T:parker/peter": [
    0,
    1
   ],
   "T:peace": [
    0,
+   1
+  ],
+  "T:peace in the middle east": [
+   1,
    1
   ],
   "T:pharmacy": [
@@ -1848,9 +2180,13 @@
    1,
    1
   ],
+  "T:prediction": [
+   0,
+   1
+  ],
   "T:president/trump": [
-   1,
-   2
+   2,
+   3
   ],
   "T:price#5+": [
    1,
@@ -1896,9 +2232,17 @@
    0,
    1
   ],
+  "T:rare earth": [
+   0,
+   1
+  ],
   "T:reform": [
    2,
    2
+  ],
+  "T:refund": [
+   0,
+   1
   ],
   "T:revenue#20+": [
    1,
@@ -1916,6 +2260,10 @@
    1,
    1
   ],
+  "T:rocket man": [
+   0,
+   1
+  ],
   "T:rollback": [
    1,
    1
@@ -1926,7 +2274,7 @@
   ],
   "T:russia/ukraine": [
    1,
-   1
+   2
   ],
   "T:safe/safer/safety": [
    1,
@@ -1948,7 +2296,19 @@
    1,
    1
   ],
+  "T:shark": [
+   0,
+   1
+  ],
+  "T:shit": [
+   1,
+   1
+  ],
   "T:shortage": [
+   0,
+   1
+  ],
+  "T:shut up": [
    0,
    1
   ],
@@ -1960,6 +2320,14 @@
    0,
    1
   ],
+  "T:six seven": [
+   1,
+   1
+  ],
+  "T:slack#30+": [
+   1,
+   1
+  ],
   "T:snap": [
    0,
    2
@@ -1968,15 +2336,27 @@
    0,
    1
   ],
+  "T:soybean": [
+   0,
+   1
+  ],
   "T:space": [
    1,
    2
+  ],
+  "T:space force": [
+   1,
+   1
   ],
   "T:splunk": [
    1,
    1
   ],
   "T:sponsor/sponsored": [
+   1,
+   1
+  ],
+  "T:spy": [
    1,
    1
   ],
@@ -2004,9 +2384,13 @@
    0,
    1
   ],
+  "T:surgery": [
+   1,
+   1
+  ],
   "T:taiwan": [
    0,
-   2
+   3
   ],
   "T:talarico": [
    0,
@@ -2036,6 +2420,14 @@
    0,
    1
   ],
+  "T:thanksgiving/turkey": [
+   0,
+   1
+  ],
+  "T:third term": [
+   0,
+   1
+  ],
   "T:token#25+": [
    0,
    1
@@ -2061,8 +2453,8 @@
    1
   ],
   "T:ukraine": [
-   2,
-   2
+   3,
+   3
   ],
   "T:united nations": [
    0,
@@ -2109,12 +2501,12 @@
    1
   ],
   "W:earnings-call-mentions": [
-   61,
-   107
+   67,
+   115
   ],
   "W:mamdani-announcement-mentions": [
-   9,
-   26
+   13,
+   36
   ],
   "W:movie-trailer-mention": [
    1,
@@ -2130,7 +2522,7 @@
   ],
   "W:nyt-headlines": [
    3,
-   17
+   25
   ],
   "W:rogan-mentions": [
    7,
@@ -2140,6 +2532,10 @@
    8,
    18
   ],
+  "W:trump-monthly-mentions": [
+   12,
+   24
+  ],
   "W:trump-weekly-mentions": [
    5,
    10
@@ -2147,6 +2543,10 @@
   "W:what will trump or melania say thanksgiving turkey pardon": [
    7,
    12
+  ],
+  "W:what will trump say china": [
+   5,
+   10
   ],
   "W:what will trump say news conference": [
    9,
@@ -2180,13 +2580,17 @@
    1,
    1
   ],
+  "WT:earnings-call-mentions|agent/agentic#40+": [
+   1,
+   1
+  ],
   "WT:earnings-call-mentions|ai#25+": [
    1,
    1
   ],
   "WT:earnings-call-mentions|ai#50+": [
    1,
-   1
+   2
   ],
   "WT:earnings-call-mentions|ai#7+": [
    1,
@@ -2236,6 +2640,10 @@
    1,
    1
   ],
+  "WT:earnings-call-mentions|braze": [
+   1,
+   1
+  ],
   "WT:earnings-call-mentions|calpine": [
    1,
    1
@@ -2274,6 +2682,10 @@
   ],
   "WT:earnings-call-mentions|customer#30+": [
    1,
+   1
+  ],
+  "WT:earnings-call-mentions|data center": [
+   0,
    1
   ],
   "WT:earnings-call-mentions|debt": [
@@ -2320,8 +2732,16 @@
    1,
    1
   ],
+  "WT:earnings-call-mentions|europe": [
+   1,
+   1
+  ],
   "WT:earnings-call-mentions|exactshot": [
    0,
+   1
+  ],
+  "WT:earnings-call-mentions|fabric": [
+   1,
    1
   ],
   "WT:earnings-call-mentions|fertilizer": [
@@ -2345,6 +2765,10 @@
    1
   ],
   "WT:earnings-call-mentions|guest#70+": [
+   1,
+   1
+  ],
+  "WT:earnings-call-mentions|headless": [
    1,
    1
   ],
@@ -2496,6 +2920,10 @@
    1,
    1
   ],
+  "WT:earnings-call-mentions|slack#30+": [
+   1,
+   1
+  ],
   "WT:earnings-call-mentions|snap": [
    0,
    2
@@ -2561,12 +2989,12 @@
    1
   ],
   "WT:mamdani-announcement-mentions|afford/affordability/affordable": [
-   1,
-   2
+   2,
+   3
   ],
   "WT:mamdani-announcement-mentions|ai/artificial intelligence": [
    0,
-   2
+   3
   ],
   "WT:mamdani-announcement-mentions|billionaire": [
    0,
@@ -2575,6 +3003,14 @@
   "WT:mamdani-announcement-mentions|budget": [
    0,
    2
+  ],
+  "WT:mamdani-announcement-mentions|christmas": [
+   0,
+   1
+  ],
+  "WT:mamdani-announcement-mentions|citi bike": [
+   0,
+   1
   ],
   "WT:mamdani-announcement-mentions|community": [
    2,
@@ -2588,6 +3024,14 @@
    1,
    2
   ],
+  "WT:mamdani-announcement-mentions|five borough": [
+   1,
+   1
+  ],
+  "WT:mamdani-announcement-mentions|governor/hochul": [
+   0,
+   1
+  ],
   "WT:mamdani-announcement-mentions|grocery": [
    0,
    1
@@ -2600,13 +3044,17 @@
    0,
    2
   ],
+  "WT:mamdani-announcement-mentions|jewish": [
+   0,
+   1
+  ],
   "WT:mamdani-announcement-mentions|nypd": [
    0,
-   2
+   3
   ],
   "WT:mamdani-announcement-mentions|president/trump": [
-   1,
-   2
+   2,
+   3
   ],
   "WT:mamdani-announcement-mentions|safe/safer/safety": [
    1,
@@ -2615,6 +3063,10 @@
   "WT:mamdani-announcement-mentions|school": [
    1,
    2
+  ],
+  "WT:mamdani-announcement-mentions|surgery": [
+   1,
+   1
   ],
   "WT:movie-trailer-mention|avenger": [
    0,
@@ -2794,13 +3246,17 @@
   ],
   "WT:nyt-headlines|anthropic/claude": [
    1,
-   1
+   2
   ],
   "WT:nyt-headlines|bitcoin/crypto": [
    0,
    1
   ],
   "WT:nyt-headlines|blockade": [
+   0,
+   1
+  ],
+  "WT:nyt-headlines|china/chinese": [
    0,
    1
   ],
@@ -2816,12 +3272,24 @@
    0,
    1
   ],
+  "WT:nyt-headlines|gemini/google": [
+   0,
+   1
+  ],
+  "WT:nyt-headlines|huang/jensen/nvidia": [
+   0,
+   1
+  ],
   "WT:nyt-headlines|iran/iranian": [
    1,
    1
   ],
   "WT:nyt-headlines|israel/israeli": [
    1,
+   2
+  ],
+  "WT:nyt-headlines|market": [
+   0,
    1
   ],
   "WT:nyt-headlines|ocean": [
@@ -2840,7 +3308,15 @@
    0,
    1
   ],
+  "WT:nyt-headlines|russia/ukraine": [
+   0,
+   1
+  ],
   "WT:nyt-headlines|talarico": [
+   0,
+   1
+  ],
+  "WT:nyt-headlines|thanksgiving/turkey": [
    0,
    1
   ],
@@ -2952,6 +3428,102 @@
    1,
    2
   ],
+  "WT:trump-monthly-mentions|autism": [
+   0,
+   1
+  ],
+  "WT:trump-monthly-mentions|clown": [
+   0,
+   1
+  ],
+  "WT:trump-monthly-mentions|cognitive": [
+   1,
+   1
+  ],
+  "WT:trump-monthly-mentions|epstein": [
+   0,
+   1
+  ],
+  "WT:trump-monthly-mentions|front row joe": [
+   1,
+   1
+  ],
+  "WT:trump-monthly-mentions|gay": [
+   0,
+   1
+  ],
+  "WT:trump-monthly-mentions|golden age": [
+   1,
+   1
+  ],
+  "WT:trump-monthly-mentions|golden dome": [
+   1,
+   1
+  ],
+  "WT:trump-monthly-mentions|greenland": [
+   1,
+   1
+  ],
+  "WT:trump-monthly-mentions|heritage": [
+   1,
+   1
+  ],
+  "WT:trump-monthly-mentions|keep america great": [
+   1,
+   1
+  ],
+  "WT:trump-monthly-mentions|make iran great again": [
+   0,
+   1
+  ],
+  "WT:trump-monthly-mentions|moon": [
+   1,
+   1
+  ],
+  "WT:trump-monthly-mentions|nazi": [
+   0,
+   1
+  ],
+  "WT:trump-monthly-mentions|peace in the middle east": [
+   1,
+   1
+  ],
+  "WT:trump-monthly-mentions|prediction": [
+   0,
+   1
+  ],
+  "WT:trump-monthly-mentions|refund": [
+   0,
+   1
+  ],
+  "WT:trump-monthly-mentions|rocket man": [
+   0,
+   1
+  ],
+  "WT:trump-monthly-mentions|shark": [
+   0,
+   1
+  ],
+  "WT:trump-monthly-mentions|shit": [
+   1,
+   1
+  ],
+  "WT:trump-monthly-mentions|shut up": [
+   0,
+   1
+  ],
+  "WT:trump-monthly-mentions|six seven": [
+   1,
+   1
+  ],
+  "WT:trump-monthly-mentions|space force": [
+   1,
+   1
+  ],
+  "WT:trump-monthly-mentions|third term": [
+   0,
+   1
+  ],
   "WT:trump-weekly-mentions|ballroom": [
    0,
    1
@@ -3037,6 +3609,46 @@
    1
   ],
   "WT:what will trump or melania say thanksgiving turkey pardon|west virginia": [
+   1,
+   1
+  ],
+  "WT:what will trump say china|artificial": [
+   0,
+   1
+  ],
+  "WT:what will trump say china|election": [
+   1,
+   1
+  ],
+  "WT:what will trump say china|huang/jensen": [
+   1,
+   1
+  ],
+  "WT:what will trump say china|nuclear": [
+   1,
+   1
+  ],
+  "WT:what will trump say china|palestine": [
+   0,
+   1
+  ],
+  "WT:what will trump say china|rare earth": [
+   0,
+   1
+  ],
+  "WT:what will trump say china|soybean": [
+   0,
+   1
+  ],
+  "WT:what will trump say china|spy": [
+   1,
+   1
+  ],
+  "WT:what will trump say china|taiwan": [
+   0,
+   1
+  ],
+  "WT:what will trump say china|ukraine": [
    1,
    1
   ],
@@ -3288,6 +3900,30 @@
   "6364858": 1794459540,
   "6364859": 1794459540,
   "6364860": 1794459540,
+  "6367261": 1796101140,
+  "6367262": 1796101140,
+  "6367263": 1796101140,
+  "6367264": 1796101140,
+  "6367265": 1796101140,
+  "6367266": 1796101140,
+  "6367267": 1796101140,
+  "6367268": 1796101140,
+  "6367269": 1796101140,
+  "6367270": 1796101140,
+  "6367271": 1796101140,
+  "6367272": 1796101140,
+  "6367273": 1796101140,
+  "6367274": 1796101140,
+  "6367275": 1796101140,
+  "6367276": 1796101140,
+  "6367277": 1796101140,
+  "6367278": 1796101140,
+  "6367279": 1796101140,
+  "6367280": 1796101140,
+  "6367281": 1796101140,
+  "6367282": 1796101140,
+  "6367283": 1796101140,
+  "6367284": 1796101140,
   "6763333": 1794286740,
   "6763334": 1794286740,
   "6763335": 1794286740,
@@ -3468,6 +4104,16 @@
   "7106889": 1795132740,
   "7106890": 1795132740,
   "7106891": 1795132740,
+  "7121868": 1796101140,
+  "7121869": 1796101140,
+  "7121870": 1796101140,
+  "7121871": 1796101140,
+  "7121872": 1796101140,
+  "7121873": 1796101140,
+  "7121874": 1796101140,
+  "7121875": 1796101140,
+  "7121876": 1796101140,
+  "7121877": 1796101140,
   "7177979": 1795219140,
   "7177980": 1795219140,
   "7177981": 1795219140,
@@ -3507,6 +4153,14 @@
   "7231452": 1795669140,
   "7231453": 1795669140,
   "7231454": 1795669140,
+  "7231481": 1796273940,
+  "7231486": 1796273940,
+  "7231490": 1796273940,
+  "7231493": 1796273940,
+  "7231495": 1796273940,
+  "7231498": 1796273940,
+  "7231501": 1796273940,
+  "7231504": 1796273940,
   "7288809": 1795478340,
   "7288810": 1795478340,
   "7288811": 1795478340,
@@ -3514,7 +4168,25 @@
   "7288813": 1795478340,
   "7288814": 1795478340,
   "7288815": 1795478340,
-  "7288816": 1795478340
+  "7288816": 1795478340,
+  "7371780": 1796014740,
+  "7371781": 1796014740,
+  "7371782": 1796014740,
+  "7371783": 1796014740,
+  "7371784": 1796014740,
+  "7371785": 1796014740,
+  "7371786": 1796014740,
+  "7371787": 1796014740,
+  "7371877": 1798779540,
+  "7371878": 1798779540,
+  "7371879": 1798779540,
+  "7371880": 1798779540,
+  "7371881": 1798779540,
+  "7371882": 1798779540,
+  "7371883": 1798779540,
+  "7371884": 1798779540,
+  "7371885": 1798779540,
+  "7371886": 1798779540
  },
- "synced": 1795812567
+ "synced": 1796322740
 }

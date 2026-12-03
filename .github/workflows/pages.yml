@@ -40,7 +40,17 @@ jobs:
           fi
       - name: Build dashboard
         if: steps.pages.outputs.on == 'true'
+        env:
+          # read-only key to the private repo with the real bots' logs (Jan, 3 Dec); empty = old public release
+          LIVE_LOG_TOKEN: ${{ secrets.LIVE_LOG_TOKEN }}
         run: python3 dashboard.py
+      - name: Jan's private real-money page
+        # README of the private log repo (livepage.py); never stops the public page
+        if: steps.pages.outputs.on == 'true'
+        continue-on-error: true
+        env:
+          LIVE_LOG_TOKEN: ${{ secrets.LIVE_LOG_TOKEN }}
+        run: if [ -n "$LIVE_LOG_TOKEN" ]; then pip install -q matplotlib || true; python3 livepage.py; else echo "no LIVE_LOG_TOKEN secret yet"; fi
       - uses: actions/upload-pages-artifact@v3
         if: steps.pages.outputs.on == 'true'
         with:

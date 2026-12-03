@@ -55,6 +55,9 @@ BATCH_S = 0.3        # price waiting requests every 0.3 s, in one go
 BOOK_TTL = 3.0       # reuse a leg's book for 3 s (popular legs repeat across many requests)
 MAX_BOOK_CALLS = 4   # at most 4 /books calls (400 tokens) per batch
 MAX_PRICE_LEGS = 6   # requests with more legs are only counted
+WATCH_S = 15.0       # keep watching a leg's price this long after a request named it (the buyer has 10 s to say yes)
+WATCH_EVERY = 1.0    # seconds between watch reads
+WATCH_CALLS = int(os.environ.get("WATCH_CALLS", "1"))   # /books calls (100 legs each) per watch read; 0 = watcher off
 HOLD_S = 600         # a priced request waits this long in memory for its trade (trades come 6-50 s after, 15 Nov)
 SILENCE_S = 120      # no message for 2 minutes = the connection is dead, reconnect
 PAGE_PAUSE = 0.5     # seconds between catalog pages (Polymarket said 429 'too many requests' at full speed)
@@ -289,6 +292,9 @@ class Pricer:
         self.held = collections.OrderedDict()     # rfq -> (seconds, log line): priced, waiting for a trade
         self.traded = collections.OrderedDict()   # rfq -> seconds: trades that came before their request was priced
         self.recheck = collections.deque(maxlen=2000)  # (rfq, leg tokens): sold requests whose legs we read again
+        self.hist = {}                     # token -> deque of (ms, mid): every price we read for a leg, last ~60 reads
+        self.wanted = {}                   # token -> seconds: when a priced request last named this leg
+        self.watched = 0.0                 # seconds: last watch read
 
     @staticmethod
     def _trim(d):
@@ -307,7 +313,7 @@ class Pricer:
             self.traded.pop(rfq)
             self.log.put(line)
             self.counts["written, sold"] += 1
-            self.recheck.append((rfq, line.get("tokens") or []))
+            self.recheck.append((rfq, line.get("tokens") or [], line.get("seen")))
             return
         self.held[rfq] = (time.time(), line)
         self._trim(self.held)
@@ -318,7 +324,7 @@ class Pricer:
         if v:
             self.log.put(v[1])
             self.counts["written, sold"] += 1
-            self.recheck.append((rfq, v[1].get("tokens") or []))
+            self.recheck.append((rfq, v[1].get("tokens") or [], v[1].get("seen")))
         else:
             self.traded[rfq] = time.time()
             self._trim(self.traded)
@@ -350,6 +356,48 @@ class Pricer:
             self.seen_tokens |= set(new)
             self.log.put({"k": "legs", "legs": new})
 
+    def note_mids(self, got):
+        """Remember every middle price we read, so a sale can be written with the price path of its legs."""
+        t = now_ms()
+        for tok, b in got.items():
+            if b and b[0] is not None and b[1] is not None:
+                h = self.hist.get(tok)
+                if h is None:
+                    h = self.hist[tok] = collections.deque(maxlen=60)
+                h.append((t, round((b[0] + b[1]) / 2, 4)))
+
+    def path(self, toks, since_ms):
+        """Per leg: [[ms, mid], ...] read from since_ms on, plus the last read before it."""
+        out = []
+        for tok in toks:
+            h = list(self.hist.get(tok) or [])
+            before = [x for x in h if x[0] < since_ms][-1:]
+            out.append([[x[0], x[1]] for x in before + [x for x in h if x[0] >= since_ms]])
+        return out
+
+    async def watch(self, loop):
+        """Jan, 3 Dec: "I want best possible data". A real house may cancel a quote before the buyer accepts. To see
+        how many stale sales such a pull would catch, keep reading the legs of freshly priced requests about once a
+        second for WATCH_S (the stalest first, at most WATCH_CALLS x 100 legs a read). These reads only feed the
+        price paths (`hist`), never the pricing cache, so the would-be quotes are exactly what they were before."""
+        now = time.time()
+        if WATCH_CALLS <= 0 or now - self.watched < WATCH_EVERY:
+            return
+        self.watched = now
+        for tok in [k for k, v in self.wanted.items() if now - v > WATCH_S]:
+            del self.wanted[tok]
+        if len(self.hist) > 20000:
+            self.hist = {k: v for k, v in self.hist.items() if k in self.wanted}
+        last = lambda tok: (self.hist[tok][-1][0] / 1000) if self.hist.get(tok) else 0.0
+        need = sorted((k for k in self.wanted if now - last(k) >= WATCH_EVERY), key=last)[:100 * WATCH_CALLS]
+        for i in range(0, len(need), 100):
+            try:
+                self.note_mids(await loop.run_in_executor(None, books, need[i:i + 100], http_fast))
+                self.counts["watch reads"] += 1
+            except Exception:  # noqa: BLE001
+                self.counts["watch failed"] += 1
+                return
+
     async def after_sale(self, loop):
         """Jan, 25 Nov: "do we need more testing?". Polymarket gives a 'last look' (a second to cancel) only to big
         makers, so a new house is bound by every accepted quote even if the legs moved in the buyer's 10 seconds.
@@ -359,27 +407,32 @@ class Pricer:
             return
         batch, toks = [], set()
         while self.recheck and len(toks) < 100:
-            rfq, tk = self.recheck.popleft()
-            batch.append((rfq, tk))
+            rfq, tk, seen = self.recheck.popleft()
+            batch.append((rfq, tk, seen))
             toks |= set(tk)
         try:
             got = await loop.run_in_executor(None, books, sorted(toks)[:100], http_fast)
         except Exception:  # noqa: BLE001
             self.counts["after books failed"] += 1
             return
+        self.note_mids(got)
         t = now_ms()
-        for rfq, tk in batch:
+        for rfq, tk, seen in batch:
             mids = []
             for tok in tk:
                 b = got.get(tok)
                 mids.append(round((b[0] + b[1]) / 2, 4) if b and b[0] is not None and b[1] is not None else None)
-            self.log.put({"k": "after", "rfq": rfq, "mids": mids, "read": t})
+            line = {"k": "after", "rfq": rfq, "mids": mids, "read": t}
+            if seen:
+                line["path"] = self.path(tk, int(seen))     # each leg's prices from our quote to the sale
+            self.log.put(line)
             self.counts["after written"] += 1
 
     async def loop(self, loop):
         while True:
             await asyncio.sleep(BATCH_S)
             await self.after_sale(loop)
+            await self.watch(loop)
             if not self.pending:
                 continue
             batch = list(self.pending)
@@ -395,6 +448,7 @@ class Pricer:
                     now = time.time()
                     for tok, bk in got.items():
                         self.cache[tok] = (now, bk)
+                    self.note_mids(got)
                 except Exception as e:  # noqa: BLE001
                     self.counts["books failed"] += 1
                     self.counts["last error: " + str(e)[:60]] = 1
@@ -417,6 +471,8 @@ class Pricer:
                 dl = msg.get("submission_deadline")
                 self.counts["priced"] += 1
                 self.leg_notes(legs)
+                for lg in legs:
+                    self.wanted[lg["token"]] = time.time()
                 self.hold({"k": "req", "rfq": msg.get("rfq_id"), "cid": msg.get("condition_id"),
                               "size": (msg.get("requested_size") or {}).get("value_e6"), "deadline": dl,
                               "legs": len(ids), "tokens": [lg["token"] for lg in legs], "mids": p["mids"],
@@ -566,6 +622,10 @@ async def run():
 
 
 # ---------------------------------------------------------------- offline check
+async def _watch_once(pr):
+    await pr.watch(asyncio.get_running_loop())
+
+
 async def _after_once(pr):
     await pr.after_sale(asyncio.get_running_loop())
 
@@ -633,6 +693,22 @@ def selftest():
         globals()["http_fast"] = real_fast
     aft = [json.loads(x) for x in open(lg.path()) if '"after"' in x]
     assert aft and aft[-1]["rfq"] == "r4" and aft[-1]["mids"] == [0.6, 0.5], aft
+    # the watcher: legs named by a fresh request are read again, and a sale is written with each leg's price path
+    pr.hist.clear()
+    pr.wanted = {"ta": time.time(), "tc": time.time(), "old": time.time() - 99}
+    pr.hold({"k": "req", "rfq": "r5", "tokens": ["ta", "tc"], "seen": now_ms() - 5000})
+    globals()["http_fast"] = fake
+    before = dict(pr.cache)
+    try:
+        asyncio.run(_watch_once(pr))
+        assert pr.cache == before and pr.counts["watch reads"] == 1, "watch reads must not touch the pricing cache"
+        pr.sold("r5")
+        asyncio.run(_after_once(pr))
+    finally:
+        globals()["http_fast"] = real_fast
+    aft = [json.loads(x) for x in open(lg.path()) if '"after"' in x][-1]
+    assert "old" not in pr.wanted and aft["rfq"] == "r5" and len(aft["path"]) == 2, aft
+    assert [len(x) for x in aft["path"]] == [2, 2] and aft["path"][0][0][1] == 0.6, aft
     src = open(__file__).read()
     assert "RFQ_QUOTE" not in src.replace('"RFQ_QUOTE" not in', ""), "listen only: never send quotes"
     print("quoter selftest ok")

@@ -27,6 +27,10 @@ import urllib.request
 UTC = dt.timezone.utc
 REPO = "palsk1/poly-paper-bot"
 TAG = "live-data"
+# Jan, 3 Dec ("move only real bits", name poly-live-logs): the notebooks go to a
+# release `live-data` in the PRIVATE repo palsk1/poly-live-logs once LIVE_LOG_TOKEN (a key that can only write there)
+# is in ~/.live.env. Without it they keep going to the public release here, so nothing breaks before Jan pastes it.
+LOG_REPO = "palsk1/poly-live-logs"
 UA = "poly-paper-bot live (Jan's own small test)"
 DIR = os.path.expanduser(os.environ.get("LIVE_DIR", "~/live-data"))
 ENV_FILE = os.path.expanduser(os.environ.get("LIVE_ENV", "~/.live.env"))
@@ -135,6 +139,8 @@ class Book:
         d["pnl"] = round(d["pnl"] + pnl, 6)
         if kw.get("filled", 1) > 0:
             self.state["won" if pnl >= 0 else "lost"] += 1
+            if pnl < 0:
+                d["lost"] = d.get("lost", 0) + 1      # lost bets today, for the "N lost bets" day stop
         self.state["done"] = (self.state["done"] + [key])[-2000:]
         self.log("settled", **{**o, **kw, "key": key, "pnl": round(pnl, 4)})
         self.save()
@@ -163,6 +169,15 @@ def remote_switch(bot):
     return str(_switch["val"].get(bot, "off")).lower()
 
 
+DAY_LOST_BETS = {"kalshi": 2}     # Jan, 1 Dec: the Kalshi bot pauses for the day after 2 lost bids
+
+
+def day_lost_bets(bot):
+    """How many lost bets in one day (UTC) pause this bot until tomorrow. 0 = use the dollar day stop instead.
+    <BOT>_DAY_LOST_BETS in ~/.live.env changes it."""
+    return int(envf(f"{bot.upper()}_DAY_LOST_BETS", DAY_LOST_BETS.get(bot, 0)))
+
+
 def stop_reason(bot, book):
     """None when the bot may place a NEW order, else a plain reason. Open bets always settle either way."""
     if os.path.exists(os.path.join(DIR, f"STOP-ntfy-{bot}")):
@@ -182,8 +197,17 @@ def stop_reason(bot, book):
         book.log("cap_total_loss", realized=book.state["realized"])
         push(f"{bot} bot STOPPED", msg)
         return msg
-    day_stop = envf(f"{bot.upper()}_DAY_LOSS_STOP", 10)
     d = book.day()
+    n_stop = day_lost_bets(bot)
+    if n_stop:
+        # Jan, 1 Dec: the day stop counts lost bets, not dollars, so it still fits when the bet size grows.
+        # It takes the place of the dollar day stop for this bot.
+        n = d.get("lost", 0) - d.get("lost_base", 0)
+        if n >= n_stop:
+            return (f"{n} lost bets today (the stop is {n_stop}), waiting for tomorrow (UTC). "
+                    f"Type start to allow {n_stop} more today")
+        return None
+    day_stop = envf(f"{bot.upper()}_DAY_LOSS_STOP", 10)
     since = d["pnl"] - d.get("base", 0.0)     # "start" from the phone after a day stop gives a fresh cap (26 Nov, Jan)
     if since <= -day_stop:
         return (f"lost ${-since:.2f} today (cap ${day_stop:.0f}), waiting for tomorrow (UTC). "
@@ -193,8 +217,15 @@ def stop_reason(bot, book):
 
 def fresh_day_cap(bot, book):
     """Jan's "start" after the day-loss cap: count today's loss again from now (the total cap still counts all)."""
-    day_stop = envf(f"{bot.upper()}_DAY_LOSS_STOP", 10)
     d = book.day()
+    n_stop = day_lost_bets(bot)
+    if n_stop:
+        if d.get("lost", 0) - d.get("lost_base", 0) >= n_stop:
+            d["lost_base"] = d.get("lost", 0)
+            book.log("day_cap_reset", lost=d["lost_base"])
+            return True
+        return False
+    day_stop = envf(f"{bot.upper()}_DAY_LOSS_STOP", 10)
     if d["pnl"] - d.get("base", 0.0) <= -day_stop:
         d["base"] = d["pnl"]
         book.log("day_cap_reset", base=round(d["pnl"], 4))
@@ -441,13 +472,21 @@ def public_copy(src, gz):
             json.dump(scrub(json.load(a)), b, indent=1, sort_keys=True)
 
 
+def log_target():
+    """(repo, token) the notebooks go to: the private log repo when LIVE_LOG_TOKEN is set, else the public one."""
+    if os.environ.get("LIVE_LOG_TOKEN"):
+        return os.environ.get("LIVE_LOG_REPO") or LOG_REPO, os.environ["LIVE_LOG_TOKEN"]
+    return REPO, os.environ.get("GITHUB_TOKEN")
+
+
 def upload(prefix):
     """gzip this bot's log and state files and put them on the release `live-data` (replacing old copies).
-    The files hold tickers, prices and results, no keys or account numbers. Needs GITHUB_TOKEN in ~/.live.env."""
-    token = os.environ.get("GITHUB_TOKEN")
+    The files hold tickers, prices and results, no keys or account numbers. Needs LIVE_LOG_TOKEN (private repo) or
+    GITHUB_TOKEN (public repo, the old way) in ~/.live.env."""
+    repo, token = log_target()
     if not token:
         return "no GITHUB_TOKEN, kept on the server"
-    api = f"https://api.github.com/repos/{REPO}"
+    api = f"https://api.github.com/repos/{repo}"
     try:
         rel = gh("GET", f"{api}/releases/tags/{TAG}", token)
     except urllib.error.HTTPError as e:
@@ -471,11 +510,11 @@ def upload(prefix):
         name = fn + ".gz"
         if name in have:
             gh("DELETE", f"{api}/releases/assets/{have[name]}", token)
-        gh("POST", f"https://uploads.github.com/repos/{REPO}/releases/{rel['id']}/assets?name={name}", token,
+        gh("POST", f"https://uploads.github.com/repos/{repo}/releases/{rel['id']}/assets?name={name}", token,
            data=open(gz, "rb").read(), ctype="application/gzip")
         os.remove(gz)
         n += 1
-    return f"uploaded {n} files"
+    return f"uploaded {n} files to {'the private log repo' if repo != REPO else 'the public repo'}"
 
 
 def need(*keys):

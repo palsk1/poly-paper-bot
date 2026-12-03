@@ -2981,6 +2981,8 @@ KMAKER_SPOT = {"KXBTC15M": "BTCUSDT", "KXETH15M": "ETHUSDT", "KXSOL15M": "SOLUSD
                "KXDOGE15M": "DOGEUSDT", "KXHYPE15M": "HYPEUSDT", "KXBNB15M": "BNBUSDT",
                "KXNEAR15M": "NEARUSDT", "KXZEC15M": "ZECUSDT"}   # NEAR / Zcash: paper only (27 Nov, backtest/kgrow15.md)
 _kmaker_spot = {}
+KMAKER_SPOT_MAX_AGE_S = 150   # the newest 1-minute candle starts at most ~60 s ago when the feed is alive; older than
+                              # this and the price is stale, so every kc_maker z check answers None (no bid)
 
 
 def kmaker_z(series, strike, minutes_left, side, open_ts=None):
@@ -2998,7 +3000,12 @@ def kmaker_z(series, strike, minutes_left, side, open_ts=None):
             closes = [fnum(k[4]) for k in ks]
             rets = [math.log(b / a) for a, b in zip(closes[:-1], closes[1:]) if a > 0 and b > 0][-60:]
             by_t = {int(fnum(k[0])) // 1000: fnum(k[4]) for k in ks}
-            _kmaker_spot[sym] = (closes[-1], math.sqrt(sum(r * r for r in rets) / len(rets)), by_t) if len(rets) >= 30 else None
+            age = now().timestamp() - max(by_t) if by_t else 1e9
+            if age > KMAKER_SPOT_MAX_AGE_S:   # 1 Dec, Jan: "go". Binance's feed is frozen: no price, no bid
+                print(f"binance 1m klines for {sym} are {age:.0f} s old: no z, no bid")
+                _kmaker_spot[sym] = None
+            else:
+                _kmaker_spot[sym] = (closes[-1], math.sqrt(sum(r * r for r in rets) / len(rets)), by_t) if len(rets) >= 30 else None
         except Exception as e:
             print(f"binance 1m klines failed for {sym}: {e}")
             _kmaker_spot[sym] = None
@@ -3018,7 +3025,7 @@ def kmaker_z(series, strike, minutes_left, side, open_ts=None):
 _kmaker_kidx = {}
 
 
-def kmaker_kz(event_ticker, strike, minutes_left, side):
+def kmaker_kz(event_ticker, strike, minutes_left, side, fix=1.5):
     """kc_maker_safe's check on Kalshi's OWN settle number instead of Binance (kc_maker_safe_kprice, 19 Nov, Jan:
     "make a paper twin no matter the result"). GET /live_data/events/{event} (public, no key) gives the CF
     Benchmarks 60-second average Kalshi settles on, one value a second for the last hour. Same formula as
@@ -3048,7 +3055,9 @@ def kmaker_kz(event_ticker, strike, minutes_left, side):
             rets.append(math.log(b / a))
     if len(rets) < 30 or not px:
         return None
-    sd = math.sqrt(sum(r * r for r in rets) / len(rets)) * math.sqrt(1.5) * px * math.sqrt(max(minutes_left, 0.5))
+    # fix: the crypto windows settle on a 60-second average (1.5); the non-crypto ones (kc_maker_fxmetal, 28 Nov,
+    # backtest/k15x.md) settle on one price at the close, so their rule passes kalshi_z_fix 1.0
+    sd = math.sqrt(sum(r * r for r in rets) / len(rets)) * math.sqrt(fix) * px * math.sqrt(max(minutes_left, 0.5))
     if sd <= 0:
         return None
     z = (px - strike) / sd
@@ -3070,7 +3079,7 @@ def kmaker_price(r, bid, ask):
         return None
     if kind == "join":
         return bid, False
-    p = round(bid + kmaker_tick(bid), 4)
+    p = round(bid + (r.get("tick") or kmaker_tick(bid)), 4)   # tick 0.01: the non-crypto series move in 1c steps
     return (p, True) if p < ask - EPS else (bid, False)
 
 
@@ -3143,7 +3152,8 @@ def kmaker_place(tracks, names):
                         continue
                 zk = None
                 if r.get("min_kalshi_z") is not None:   # the check on Kalshi's own number (kc_maker_safe_kprice)
-                    zk = kmaker_kz(m.get("event_ticker"), fnum(m.get("floor_strike"), None), left, side)
+                    zk = kmaker_kz(m.get("event_ticker"), fnum(m.get("floor_strike"), None), left, side,
+                                   fix=r.get("kalshi_z_fix", 1.5))
                     if zk is None or zk < r["min_kalshi_z"]:
                         tr.setdefault("last_check", {})[series] = {"ts": iso(), "left": round(left, 1), "side": side,
                                                                    "bid": bid, "ask": ask, "placed": False,
@@ -3280,14 +3290,68 @@ def kmaker_settle(tracks, names):
                      f"left. This is the risk the test is measuring.", tags="rotating_light", track=n)
 
 
+KMAKER_FAST = {"kc_maker_fxmetal": os.path.join(STATE, "kfx_fast", "pending.json"),
+               "kc_maker_mid_fast": os.path.join(STATE, "kfx_fast", "pending_mid.json"),   # 3 Dec, Jan: "Go"
+               "kc_maker_fxmetal_nolast": os.path.join(STATE, "kfx_fast", "pending_nolast.json")}   # 3 Dec, Jan: twin card, backtest/fxloss.md
+KMAKER_FAST_ALIVE_MIN = 20
+
+
+def kmaker_fast_alive(name):
+    """True while the fast loop for this card (kfxfast.py, its own nonstop GitHub job) has looked in the last 20 min."""
+    p = KMAKER_FAST.get(name)
+    if not p:
+        return False
+    try:
+        with open(p) as fh:
+            last = parse_iso(json.load(fh).get("last_look"))
+    except (OSError, ValueError, AttributeError):
+        return False
+    return bool(last) and now() - last < dt.timedelta(minutes=KMAKER_FAST_ALIVE_MIN)
+
+
+def kmaker_fast_merge(tracks):
+    """Jan, 2 Dec: "let's continue from that card". The fast loop (kfxfast.py) looks every 15 s with the same rule
+    and writes its bids to a file; book each new one into the card, with its own bid time, price and queue, so the
+    card's history and money carry on. Fills still come from the real trade list after the bid's own time."""
+    for n, p in KMAKER_FAST.items():
+        if n not in tracks or CFG["tracks"].get(n, {}).get("stopped"):
+            continue
+        try:
+            with open(p) as fh:
+                pend = (json.load(fh) or {}).get("orders") or {}
+        except (OSError, ValueError):
+            continue
+        tr = tracks[n]
+        tr.setdefault("orders", {})
+        for tk, o in sorted(pend.items(), key=lambda kv: str(kv[1].get("placed"))):
+            if tk in tr["orders"] or tk in tr.get("done", []) or not o.get("cost") or not o.get("placed"):
+                continue
+            cost = float(o["cost"])
+            maybe_refill(tr, n, cost)
+            if cost > tr["cash"] + EPS:
+                tr["skipped_no_cash"] += 1
+                tr["done"] = (tr.get("done", []) + [tk])[-300:]
+                continue
+            tr["cash"] = round(tr["cash"] - cost, 6)
+            tr["orders"][tk] = dict(o)
+            tr["peak_open_cost"] = round(max(tr["peak_open_cost"], sum(x["cost"] for x in tr["orders"].values())), 6)
+            tr["fast_bids"] = tr.get("fast_bids", 0) + 1
+            print(f"{n}: booked fast bid {o.get('side', '').upper()} {float(o.get('price', 0)) * 100:.1f}c "
+                  f"x{o.get('shares')} on {tk} (placed {o['placed']})")
+
+
 def kmaker_cycle(tracks):
     names = kmaker_names()
     if not names:
         return
     for n in names:
         tracks[n].setdefault("orders", {})
+    kmaker_fast_merge(tracks)
     kmaker_settle(tracks, names)
     live = [n for n in names if not CFG["tracks"][n].get("stopped")]   # stopped tracks only settle what's open
+    live = [n for n in live if not kmaker_fast_alive(n)]   # the fast loop bids for these while it is alive
+    live = [n for n in live if not CFG["tracks"][n].get("fast_only")]   # only the fast loop may bid for these, so a
+                                                                        # dead loop can't mix 5-minute bids into the test
     if live:
         kmaker_place(tracks, live)
 
@@ -6254,6 +6318,56 @@ def run_copy_tracks(tracks):
         print(f"both-sides cleanup failed: {e}")
 
 
+# ================================================================ server boxes
+
+BOX_RELEASES = {"quoter-data": ("Combo listener", "combo-check-24plan", "quoter"),
+                "speed-data": ("Speed check", "speedcheck", "speedcheck")}
+BOX_QUIET_H = 2.0
+
+
+def box_watch():
+    """Phone alarm when a box on Jan's AWS account stops uploading (Jan, 2 Dec 2026: the combo listener sat quiet
+    1.5 days before anyone noticed). Looks every ~30 min at the newest file of each release; after 2 h without one
+    it pushes once (which box, what to paste), and once more when uploads come back. State: state/box_watch.json."""
+    st = load("box_watch.json", {})
+    now = time.time()
+    if now - st.get("last_look", 0) < 1500:
+        return
+    st["last_look"] = now
+    hdr = {"User-Agent": UA, "Accept": "application/vnd.github+json"}
+    tok = os.environ.get("GITHUB_TOKEN", "").strip()
+    if tok:
+        hdr["Authorization"] = f"Bearer {tok}"
+    for tag, (name, box, svc) in BOX_RELEASES.items():
+        try:
+            req = urllib.request.Request(f"https://api.github.com/repos/palsk1/poly-paper-bot/releases/tags/{tag}", headers=hdr)
+            with urllib.request.urlopen(req, timeout=25) as r:
+                rel = json.loads(r.read().decode("utf-8"))
+            ups = [a["updated_at"] for a in rel.get("assets", []) if a.get("updated_at")]
+            if not ups:
+                continue
+            last = max(dt.datetime.fromisoformat(u.replace("Z", "+00:00")).timestamp() for u in ups)
+        except Exception as e:
+            print(f"box_watch {tag}: {e}")
+            continue
+        b = st.setdefault(tag, {})
+        b["last_upload"] = last
+        quiet_h = (now - last) / 3600
+        if quiet_h >= BOX_QUIET_H and not b.get("alarm"):
+            b["alarm"] = now
+            b["quiet_since"] = last
+            push(f"{name} box has gone quiet",
+                 f"No upload for {quiet_h:.0f} hours. In Lightsail open {box}, tap the >_ button and paste:\n"
+                 f"sudo systemctl status {svc} --no-pager | head -15\n"
+                 f"Then send Claude a screenshot. (Paper only, no money at risk.)", tags="warning")
+        elif quiet_h < BOX_QUIET_H and b.get("alarm"):
+            gap = (last - b.get("quiet_since", last)) / 3600
+            b.pop("alarm", None)
+            b.pop("quiet_since", None)
+            push(f"{name} box is back", f"Uploading again after about {gap:.0f} hours quiet.", tags="white_check_mark")
+    save("box_watch.json", st)
+
+
 def watch():
     tracks = load_tracks()
     try:
@@ -6272,6 +6386,10 @@ def watch():
             step(tracks)
         except Exception as e:
             print(f"{step.__name__} failed: {e}")
+    try:
+        box_watch()
+    except Exception as e:
+        print(f"box_watch failed: {e}")
     if panic_scan_due():
         markets = scan_markets()
         if markets:

@@ -135,3 +135,101 @@ socket open and adds the next windows (up to two ahead) and drops old ones with 
 (`market_socket`), so recordings from the restart on have full book updates in seconds 0-11 too. Logs note
 "market feed connected / added". The real bot (`live/pspeed_live.py`) still reconnects and keeps its 12 s skip until
 a few days of these recordings show whether the early seconds are worth betting on.
+
+## 2 Dec score: 11 days, three coins, the real bot's own rule
+
+Scored from the speed box recordings 21 Nov-1 Dec (release `speed-data`; ETH and SOL recorded since 25 Nov) with
+`speedcheck.score` per day and coin, then priced the way the real bot buys:
+
+- jumps in a window's first 12 s skipped;
+- offer seen at the jump 40-95c, under $100, with room for 5 shares; bet = 5 shares or $2, whichever is more;
+- filled only if that offer is still there 300 ms later at most 1c dearer (all or nothing);
+- at most 2 bought bets per window (the real bot's cap since 27 Nov: killed orders no longer count, one order at a time, 3 s apart);
+- fees: 0.05 on Bitcoin, 0.01 on ETH / SOL (from 21 Nov; `speedcheck.score` and `edge` still default to 0.07, `edge --fee` overrides).
+
+| Coin | Bets (windows) | Per $100 at 300 ms | Luck range | 100 ms | 500 ms | Exam |
+|---|---|---|---|---|---|---|
+| Bitcoin, 11 days | 5,767 (3,016) | **+$5.65** | +$3.94 to +$7.35 | +$6.06 | +$5.36 | **Looks real** (worst case +$2.01) |
+| Ethereum, 7 days | 3,366 (1,744) | +$1.89 | -$0.31 to +$4.08 | +$3.93 | +$1.08 | Ahead, but could be luck |
+| Solana, 7 days | 3,507 (1,767) | -$1.91 | -$4.19 to +$0.37 | -$1.46 | -$1.71 | Behind, but could be bad luck |
+
+Bitcoin on paper: every day ahead (23 Nov +$0.05 the weakest, 22 Nov +$11.01 the best), the 10 best windows make $58
+of the $1,021, so no handful of bets carries it. Cheap sides pay most (40-50c +$12.6 per $100, 80c+ about +$1). With no
+window cap the same days give +$4.76 per $100 on three times the bets. 24 versions looked at.
+
+**First 12 s with the fixed feed (27 Nov 08:37 UTC on, 5 days, 300 ms):** Bitcoin +$2.67 per $100 on 773 bets (luck
+range -$2.6 to +$7.9) against +$4.94 after 12 s; Ethereum +$6.60 (1,002 bets), Solana -$2.25. The feed fix works (on
+29 Nov the first seconds got as many book updates as the rest, 6 reconnects all day), but the early seconds are not
+better for Bitcoin: keep the real bot's 12 s skip.
+
+### The real bot says the paper fill is the wrong kind
+
+The real bot (`pspeed-live`, live 26 Nov 16:32 to 27 Nov 09:40 UTC, then the -$15 total stop) sent 165 Bitcoin orders
+and bought 19: 10 won, 9 lost, -$14.66 in real cash. Each order was matched to the same jump in the speed box log
+(152 matched):
+
+- For 117 of them the box saw the offer still there 300 ms later. Paper calls those fills; Polymarket bought 19. So
+  real fills ran about **1 in 6 of the paper fills**.
+- The 17 matched bought orders would have made **-$13.20 per $100** at the offer seen. The 135 killed ones would have
+  made **+$3.00**.
+
+17 bets is far too few to be sure (one bet swings about $70 per $100), but it points one way: the offers we beat
+others to are the ones the fast traders let go. Paper can't see that, so the paper +$5.65 is the best case, not a
+forecast.
+
+### How much it can make at most (rough guess)
+- **Average day at its best size:** paper says about $1-8 a day at 50 bets of $2-5, if 1 in 6 to all of the paper
+  fills are real; the real result so far is -$15 in under a day of betting, so the honest answer is "unknown, maybe
+  below $0".
+- **Money needed:** $15-30 (at most $15 out at once).
+- **Stops growing:** around $25 a bet, where the small offers run out; Polymarket's 5-share minimum sets the floor.
+- **Bad day:** -$5 (the day stop), -$15 in total before it locks itself.
+
+**Verdict:** paper "Looks real" for Bitcoin, ETH maybe, SOL no. Real money says the fills we can get are the bad
+ones. No restart with the same rule unless Jan wants to buy more evidence (delete `~/live-data/STOP-pspeed`, which
+gives another $15 of room).
+
+## Who took them: the offers the real bot missed (2 Dec, `whotook.py`)
+
+Jan asked the fair question: if the slow part is Polymarket's own handling, what "better gear" beats us? So each of
+the 146 killed real orders (26-27 Nov) was lined up with the speed box's recording of the same moment: the offer the
+bot saw, when it vanished, and whether trades took it (Polymarket's own match time is in the trade feed). Both boxes'
+clocks agree to 1-2 ms (checked on 160 of 165 Binance ticks).
+
+| What happened to the offer | Killed orders |
+|---|---|
+| Another buyer took it | 56 |
+| The seller pulled it (gone with no trades) | 60 |
+| A bit of both | 11 |
+| Recording can't say (blind first seconds before 27 Nov, or still shown 3 s later) | 19 |
+
+So both suspects are guilty, about half each.
+
+- **The sellers.** Polymarket holds every buy on these windows 150 ms on purpose (docs changelog, 4 Sep 2026; it was
+  250, then 50, then 150). A seller's cancel is not held. 18 of the 60 pulled offers were gone within 185 ms of us
+  hearing the jump, before any order of ours could have been matched at all.
+- **The other buyers.** In 25 of the 56 cases the first buyer was matched within 150 ms of the moment we heard the
+  jump. With the 150 ms hold that means their order was sent before we had heard anything. They do not react
+  faster, they know earlier (a better signal than "Binance moved 3c", or a private line from Tokyo).
+- **Our own order.** Binance ticks reach Stockholm about 128 ms after they happen. Our order was answered in
+  0.24-0.44 s when it bought and about 0.8 s when it was killed; half the offers were gone by 0.4 s.
+
+### What people with better setups report (read 2 Dec)
+
+- A builder with a server in London, 6 ms from Polymarket's book, same strategy (Reddit r/PredictionsMarkets,
+  18 Nov 2026, "Polymarket bot makes money every day on paper and nothing live"): green on paper every day, flat or
+  bleeding live, about 96 of 100 cheap offers gone when the order lands. "Their cancels skip the wait; our order
+  doesn't." Being the waiting buyer instead gave zero. A Kalshi maker in the replies: "You're not going to win a
+  speed game with the taker delay."
+- A team that Polymarket let into its own co-location (15 ms from the engine), Binance + Deribit signal, prediction
+  model (GitHub `tr4m0ryp/polymarket-latency-arb`, Nov 2026, abandoned): 2.44c per $1 before fees, which loses after
+  the fee unless a fifth of the fee comes back, and that takes about $5.8 million traded a month. And "the fastest
+  incumbents are matched 110 to 170 ms before us... money does not buy the second." Same gap as ours.
+- PolyLedger's post-mortem (July 2026, $39 lost): "a backtest on recorded order books estimates the edge of the
+  fastest participant, not yours."
+- One reply claims BNB windows are easier than BTC / ETH / SOL. Nobody backed it up; our box does not record BNB
+  windows on Polymarket. Paper could not settle it anyway.
+
+**Verdict:** no cheap fix. A London box would win back about 45 ms; the buyers ahead of us are 100+ ms ahead even of
+a co-located team, and the sellers' cancels beat everyone. Advice to Jan: drop the speed bot, keep the box for the
+Kalshi recordings. Don't redo unless Polymarket removes the taker hold or the fee.
