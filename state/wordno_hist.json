@@ -1,8 +1,8 @@
 {
  "delta": {
   "G": [
-   153,
-   353
+   159,
+   367
   ],
   "S:andy burnham": [
    8,
@@ -39,6 +39,10 @@
   "S:disney": [
    4,
    9
+  ],
+  "S:jensen huang": [
+   6,
+   14
   ],
   "S:joe rogan experience": [
    7,
@@ -477,6 +481,62 @@
    1
   ],
   "ST:disney|trump": [
+   0,
+   1
+  ],
+  "ST:jensen huang|affair/spy": [
+   1,
+   1
+  ],
+  "ST:jensen huang|blackwell": [
+   1,
+   1
+  ],
+  "ST:jensen huang|china (5+ times)": [
+   1,
+   1
+  ],
+  "ST:jensen huang|congress (5+ times)": [
+   0,
+   1
+  ],
+  "ST:jensen huang|fifth": [
+   0,
+   1
+  ],
+  "ST:jensen huang|gigawatt": [
+   0,
+   1
+  ],
+  "ST:jensen huang|h200": [
+   0,
+   1
+  ],
+  "ST:jensen huang|howard/lutnick": [
+   0,
+   1
+  ],
+  "ST:jensen huang|i do not know/i don't know": [
+   1,
+   1
+  ],
+  "ST:jensen huang|jinping/xi": [
+   1,
+   1
+  ],
+  "ST:jensen huang|national security": [
+   1,
+   1
+  ],
+  "ST:jensen huang|secretary of commerce": [
+   0,
+   1
+  ],
+  "ST:jensen huang|taiwan": [
+   0,
+   1
+  ],
+  "ST:jensen huang|trump (5+ times)": [
    0,
    1
   ],
@@ -1345,8 +1405,8 @@
    1
   ],
   "T:affair/spy": [
-   0,
-   1
+   1,
+   2
   ],
   "T:afford/affordability/affordable": [
    2,
@@ -1501,8 +1561,8 @@
    1
   ],
   "T:blackwell": [
-   1,
-   1
+   2,
+   2
   ],
   "T:blockade": [
    0,
@@ -1576,6 +1636,10 @@
    0,
    1
   ],
+  "T:china (5+ times)": [
+   1,
+   1
+  ],
   "T:china/chinese": [
    1,
    2
@@ -1618,6 +1682,10 @@
   ],
   "T:competition/competitor": [
    1,
+   1
+  ],
+  "T:congress (5+ times)": [
+   0,
    1
   ],
   "T:contestant": [
@@ -1776,6 +1844,10 @@
    0,
    1
   ],
+  "T:fifth": [
+   0,
+   1
+  ],
   "T:fight": [
    0,
    1
@@ -1836,6 +1908,10 @@
    0,
    1
   ],
+  "T:gigawatt": [
+   0,
+   1
+  ],
   "T:golden age": [
    1,
    1
@@ -1872,6 +1948,10 @@
    1,
    1
   ],
+  "T:h200": [
+   0,
+   1
+  ],
   "T:hakeem/jeffries": [
    0,
    1
@@ -1904,6 +1984,10 @@
    0,
    1
   ],
+  "T:howard/lutnick": [
+   0,
+   1
+  ],
   "T:huang/jensen": [
    1,
    2
@@ -1930,6 +2014,10 @@
   ],
   "T:hyperscaler": [
    0,
+   1
+  ],
+  "T:i do not know/i don't know": [
+   1,
    1
   ],
   "T:iger": [
@@ -2012,6 +2100,10 @@
    0,
    1
   ],
+  "T:jinping/xi": [
+   1,
+   1
+  ],
   "T:kang": [
    0,
    1
@@ -2078,6 +2170,10 @@
   ],
   "T:mutant": [
    0,
+   1
+  ],
+  "T:national security": [
+   1,
    1
   ],
   "T:nato": [
@@ -2288,6 +2384,10 @@
    1,
    2
   ],
+  "T:secretary of commerce": [
+   0,
+   1
+  ],
   "T:security#15+": [
    1,
    1
@@ -2390,7 +2490,7 @@
   ],
   "T:taiwan": [
    0,
-   3
+   4
   ],
   "T:talarico": [
    0,
@@ -2447,6 +2547,10 @@
   "T:trump": [
    1,
    6
+  ],
+  "T:trump (5+ times)": [
+   0,
+   1
   ],
   "T:tsmc": [
    0,
@@ -2539,6 +2643,10 @@
   "W:trump-weekly-mentions": [
    5,
    10
+  ],
+  "W:what will jensen huang say senate hearing": [
+   6,
+   14
   ],
   "W:what will trump or melania say thanksgiving turkey pardon": [
    7,
@@ -3564,6 +3672,62 @@
    1,
    1
   ],
+  "WT:what will jensen huang say senate hearing|affair/spy": [
+   1,
+   1
+  ],
+  "WT:what will jensen huang say senate hearing|blackwell": [
+   1,
+   1
+  ],
+  "WT:what will jensen huang say senate hearing|china (5+ times)": [
+   1,
+   1
+  ],
+  "WT:what will jensen huang say senate hearing|congress (5+ times)": [
+   0,
+   1
+  ],
+  "WT:what will jensen huang say senate hearing|fifth": [
+   0,
+   1
+  ],
+  "WT:what will jensen huang say senate hearing|gigawatt": [
+   0,
+   1
+  ],
+  "WT:what will jensen huang say senate hearing|h200": [
+   0,
+   1
+  ],
+  "WT:what will jensen huang say senate hearing|howard/lutnick": [
+   0,
+   1
+  ],
+  "WT:what will jensen huang say senate hearing|i do not know/i don't know": [
+   1,
+   1
+  ],
+  "WT:what will jensen huang say senate hearing|jinping/xi": [
+   1,
+   1
+  ],
+  "WT:what will jensen huang say senate hearing|national security": [
+   1,
+   1
+  ],
+  "WT:what will jensen huang say senate hearing|secretary of commerce": [
+   0,
+   1
+  ],
+  "WT:what will jensen huang say senate hearing|taiwan": [
+   0,
+   1
+  ],
+  "WT:what will jensen huang say senate hearing|trump (5+ times)": [
+   0,
+   1
+  ],
   "WT:what will trump or melania say thanksgiving turkey pardon|ballroom": [
    1,
    1
@@ -4186,7 +4350,21 @@
   "7371883": 1798779540,
   "7371884": 1798779540,
   "7371885": 1798779540,
-  "7371886": 1798779540
+  "7371886": 1798779540,
+  "7433127": 1796360340,
+  "7433128": 1796360340,
+  "7433129": 1796360340,
+  "7433130": 1796360340,
+  "7433131": 1796360340,
+  "7433132": 1796360340,
+  "7433133": 1796360340,
+  "7433134": 1796360340,
+  "7433135": 1796360340,
+  "7433136": 1796360340,
+  "7433139": 1796360340,
+  "7550188": 1796360340,
+  "7550189": 1796360340,
+  "7550190": 1796360340
  },
- "synced": 1796335105
+ "synced": 1796337157
 }

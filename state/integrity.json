@@ -1,13 +1,13 @@
 {
  "alerted": {},
- "checked": "2026-12-03T22:28:32Z",
+ "checked": "2026-12-03T22:32:46Z",
  "deep_checked": "2026-12-03T05:05:55Z",
  "deep_problems": [],
  "problems": [
   {
    "key": "too_good",
    "track": "kc_maker_fxmetal_nolast",
-   "what": "30 finished trades and not one loss: check the fills before trusting it"
+   "what": "32 finished trades and not one loss: check the fills before trusting it"
   },
   {
    "key": "too_good",
