@@ -20,9 +20,11 @@ import bot
 import livelogs
 
 OUT = os.path.join(bot.ROOT, "site")
-# Jan, 3 Dec (private-repo move): False = the public page leaves out the real-money block and only links to Jan's
-# private page (livepage.py, README of palsk1/poly-live-logs, opens only for him in the GitHub app).
-LIVE_ON_PUBLIC_PAGE = True
+# Jan, 3 Dec (picked "Hide it, private page for me"): the public page leaves out the real-money block and only links
+# to Jan's private page (livepage.py, README of palsk1/poly-live-logs, opens only for him in the GitHub app). It hides
+# itself only once the key LIVE_LOG_TOKEN is in the build, i.e. once that private page is being written, so Jan never
+# loses sight of the bots during the move.
+LIVE_ON_PUBLIC_PAGE = not os.environ.get("LIVE_LOG_TOKEN")
 LIVE_PRIVATE_URL = "https://github.com/palsk1/poly-live-logs"
 MAX_OPEN, MAX_CLOSED, MAX_POINTS = 40, 12, 80
 
