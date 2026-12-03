@@ -102,17 +102,11 @@
   },
   "2026-12-03": {
    "failed": 0,
-   "muted": 120,
-   "sent": 20
+   "muted": 125,
+   "sent": 21
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[fade_rally] bought 2 (practice money)",
-   "track": "fade_rally",
-   "ts": "2026-11-23T05:02:50Z"
-  },
   {
    "result": "sent",
    "title": "Paper top 10",
@@ -1306,6 +1300,12 @@
    "title": "[crypto_late] bought 2 (practice money)",
    "track": "crypto_late",
    "ts": "2026-12-03T20:27:07Z"
+  },
+  {
+   "result": "sent",
+   "title": "[crypto_late] bought 1 (practice money)",
+   "track": "crypto_late",
+   "ts": "2026-12-03T21:26:46Z"
   }
  ]
 }
