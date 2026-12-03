@@ -102,17 +102,11 @@
   },
   "2026-12-03": {
    "failed": 0,
-   "muted": 118,
-   "sent": 18
+   "muted": 119,
+   "sent": 19
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[endgame_sell98] FLIP: a 'sure thing' lost ($-4.80)",
-   "track": null,
-   "ts": "2026-11-23T03:40:48Z"
-  },
   {
    "result": "sent",
    "title": "[soccer_draw] bought 1 (practice money)",
@@ -1306,6 +1300,12 @@
    "title": "[endgame_sell98] FLIP: a 'sure thing' lost ($-4.84)",
    "track": null,
    "ts": "2026-12-03T17:25:53Z"
+  },
+  {
+   "result": "sent",
+   "title": "[crypto_late] bought 1 (practice money)",
+   "track": "crypto_late",
+   "ts": "2026-12-03T20:22:02Z"
   }
  ]
 }
