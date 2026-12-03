@@ -1,5 +1,6 @@
 """Fast looks for the paper tracks kc_maker_fxmetal (Jan, 2 Dec: "let's do it but let's continue from that card")
-and kc_maker_mid_fast (Jan, 3 Dec: "Go": the lower bar of kc_maker_mid with the real bot's looking speed, on crypto).
+and kc_maker_mid_fast (Jan, 3 Dec: "Go": the lower bar of kc_maker_mid with the real bot's looking speed, on crypto)
+and kc_maker_fxmetal_nolast (Jan, 3 Dec: kc_maker_fxmetal without bids in the last 1.5 minutes, backtest/fxloss.md).
 Both ride in the same job, each with its own file and its own thread, so nothing new runs on GitHub.
 
 The main paper bot only looks every 5 minutes, so on Kalshi's 15-minute currency and metals windows it sees each
