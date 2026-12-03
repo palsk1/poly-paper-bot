@@ -103,16 +103,10 @@
   "2026-12-03": {
    "failed": 0,
    "muted": 65,
-   "sent": 3
+   "sent": 4
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[kc_maker_safe_usd] FLIP: a late favorite lost ($-9.97)",
-   "track": "kc_maker_safe_usd",
-   "ts": "2026-11-22T21:23:09Z"
-  },
   {
    "result": "sent",
    "title": "[kc_maker_safe_kprice] FLIP: a late favorite lost ($-9.97)",
@@ -1306,6 +1300,12 @@
    "title": "Paper top 10",
    "track": null,
    "ts": "2026-12-03T05:05:56Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] bought 1 (practice money)",
+   "track": "panic_fade_4c",
+   "ts": "2026-12-03T10:58:05Z"
   }
  ]
 }
