@@ -83,7 +83,7 @@ Side by side with paper (anywhere, reads the public logs): `python3 live/compare
 
 - `kalshi_live.py`, `poly_live.py`, `pspeed_live.py`: the bots (`check`, `run`, `status`)
 - `pspeed_setup.sh`: one-time setup of the speed bot (its caps in `~/.live.env`, service `pspeed-live`, started in practice mode). Uses the Polymarket key already on the server; shares the wallet's cash with `poly-live` (claims take turns, `claim.lock`)
-- `common.py`: caps, off switches, the notebook (`~/live-data/<bot>-state.json` + monthly `<bot>-YYYYMM.jsonl`), upload every 15 min to the release `live-data`
+- `common.py`: caps, off switches, the notebook (`~/live-data/<bot>-state.json` + monthly `<bot>-YYYYMM.jsonl`), upload every 15 min to the release `live-data` (private repo `palsk1/poly-live-logs` when `LIVE_LOG_TOKEN` is in `~/.live.env`, else the public one)
 - `add_keys.py`: puts the keys on the server
 - `autoupdate.py` + `autoupdate_setup.sh`: the server updates itself, tested first (`autoupdate.py selftest`)
 - `setup.sh`, `update.sh` (by hand, fallback), `requirements.txt` (Polymarket's new official kit `polymarket-client`: the old `py-clob-client` stopped placing orders on 28 Apr 2026)

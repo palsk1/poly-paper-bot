@@ -17,8 +17,13 @@ import sys
 import tempfile
 
 import bot
+import livelogs
 
 OUT = os.path.join(bot.ROOT, "site")
+# Jan, 3 Dec (private-repo move): False = the public page leaves out the real-money block and only links to Jan's
+# private page (livepage.py, README of palsk1/poly-live-logs, opens only for him in the GitHub app).
+LIVE_ON_PUBLIC_PAGE = True
+LIVE_PRIVATE_URL = "https://github.com/palsk1/poly-live-logs"
 MAX_OPEN, MAX_CLOSED, MAX_POINTS = 40, 12, 80
 
 
@@ -465,14 +470,12 @@ LIVE_BOTS = [
      "say": "When Bitcoin jumps on Binance, buys the side it jumped toward in Polymarket's 5-minute Bitcoin bets "
             "before the old prices are gone. Small bets ($2-5). Started in practice mode (buys nothing) on 25 Nov."},
 ]
-LIVE_URL = "https://github.com/palsk1/poly-paper-bot/releases/download/live-data/"
 
 
 def live_files(bot):
-    """(state dict, log rows) for one real bot, from the public release live-data (the bots upload hourly), or from
+    """(state dict, log rows) for one real bot, from the release live-data (private log repo since 3 Dec, else the old
+    public one; the bots upload every 15 min), or from
     the folder in LIVE_LOCAL (tests). Returns (None, []) when nothing is there yet."""
-    import gzip
-    import urllib.request
     local = os.environ.get("LIVE_LOCAL")
 
     def read(name):
@@ -483,19 +486,15 @@ def live_files(bot):
         # November's log, and the card was built from December alone (152 bets instead of 1,444). A file that is
         # not there (404) is fine; any other miss is tried 3 times, and then the build stops, so the page from
         # 5 minutes ago stays up instead of a page with a month missing.
-        import urllib.error
         err = None
         for wait in (0, 3, 8):
             time.sleep(wait)
             try:
-                req = urllib.request.Request(LIVE_URL + name + ".gz", headers={"User-Agent": "poly-paper-bot dashboard"})
-                with urllib.request.urlopen(req, timeout=30) as r:
-                    return gzip.decompress(r.read())
-            except urllib.error.HTTPError as e:
-                if e.code == 404:
+                # private log repo first (Jan, 3 Dec), then the old public release (livelogs.py)
+                raw = livelogs.fetch(name)
+                if raw is None:
                     print(f"dashboard: live file {name} not there (404)")
-                    return None
-                err = e
+                return raw
             except Exception as e:
                 err = e
             print(f"dashboard: live file {name} not read ({err}), trying again")
@@ -754,11 +753,12 @@ def build(offline=False):
     if ext:            # same ranking rule as bot.ranked: worst case first, then P&L
         order = [r["name"] for r in sorted(rows, key=lambda r: (-r["trust"]["worst_per_100"], -r["pnl"]))]
     try:
-        live_bots = live_rows(tracks)
+        live_bots = live_rows(tracks) if LIVE_ON_PUBLIC_PAGE else []
     except Exception as e:      # the real bots' block must never break the page
         print(f"dashboard: real-money block failed ({e})")
         live_bots = []
-    data = {"generated": bot.iso(), "live_bots": live_bots, "quoter_pending": bool(quoter) and "all" not in quoter, "ext": [r["name"] for r in ext], "offline": offline, "n_stopped": n_stop, "n_hidden": n_hid, "rank_size": bot.rs_rank_size(), "top": top,
+    data = {"generated": bot.iso(), "live_bots": live_bots,
+            "live_private": None if LIVE_ON_PUBLIC_PAGE else LIVE_PRIVATE_URL, "quoter_pending": bool(quoter) and "all" not in quoter, "ext": [r["name"] for r in ext], "offline": offline, "n_stopped": n_stop, "n_hidden": n_hid, "rank_size": bot.rs_rank_size(), "top": top,
             "order": order, "tracks": rows, "trial_end": "2027-01-01",
             "min_proven": bot.CFG.get("ranking", {}).get("min_trades_proven", 30),
             "repo": "https://github.com/palsk1/poly-paper-bot"}

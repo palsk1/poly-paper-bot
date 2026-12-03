@@ -369,20 +369,22 @@ def kalshi(names=("kc_maker_safe", "kc_maker", "kc_maker_early")):
 
 KSIZES = (4, 10, 25, 50, 100, 200, 400)
 KCAPS = (300, 500, 700, 1000, 2000)
-LIVE_URL = "https://github.com/palsk1/poly-paper-bot/releases/download/live-data/kalshi-%s.jsonl.gz"
 
 
 def real_bids(months=("202611", "202612")):
-    """Every settled bid of the real Kalshi bot from its public notebook (release live-data). Real money rows only."""
-    import gzip, io, urllib.request
+    """Every settled bid of the real Kalshi bot from its notebook (release live-data; private log repo since 3 Dec,
+    livelogs.py). Real money rows only."""
+    import livelogs
     out = []
     for m in months:
         try:
-            raw = urllib.request.urlopen(LIVE_URL % m, timeout=60).read()
+            raw = livelogs.fetch(f"kalshi-{m}.jsonl")
         except Exception as e:
+            raw = None
             print(f"no notebook for {m}: {e}")
+        if raw is None:
             continue
-        for line in gzip.open(io.BytesIO(raw), "rt"):
+        for line in raw.decode().splitlines():
             try:
                 r = json.loads(line)
             except Exception:
