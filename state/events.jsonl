@@ -60250,3 +60250,11 @@
 {"minutes_left": 1.05, "price": 0.975, "queue": 312.52, "shares": 19, "side": "no", "ticker": "KXDOGE15M-26DEC022230-30", "track": "kc_maker_pct", "ts": "2026-12-03T03:28:59Z", "type": "kmaker_order"}
 {"minutes_left": 1.05, "price": 0.98, "queue": 0, "shares": 10, "side": "no", "ticker": "KXSOL15M-26DEC022230-30", "track": "kc_maker", "ts": "2026-12-03T03:29:01Z", "type": "kmaker_order"}
 {"minutes_left": 1.05, "price": 0.98, "queue": 0, "shares": 19, "side": "no", "ticker": "KXSOL15M-26DEC022230-30", "track": "kc_maker_pct", "ts": "2026-12-03T03:29:01Z", "type": "kmaker_order"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXEURUSD15M-26DEC022230-30", "track": "kc_maker_fxmetal", "ts": "2026-12-03T03:32:41Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXGBPUSD15M-26DEC022230-30", "track": "kc_maker_fxmetal", "ts": "2026-12-03T03:32:41Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": false, "ticker": "KXUSDJPY15M-26DEC022230-30", "track": "kc_maker_fxmetal", "ts": "2026-12-03T03:32:42Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": false, "ticker": "KXAUDUSD15M-26DEC022230-30", "track": "kc_maker_fxmetal", "ts": "2026-12-03T03:32:42Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.1, "price": 0.99, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC022230-30", "track": "kc_maker", "ts": "2026-12-03T03:32:42Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC022230-30", "track": "kc_maker", "ts": "2026-12-03T03:32:43Z", "type": "kmaker_fill"}
+{"filled": 19.0, "pnl": 0.38, "price": 0.98, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC022230-30", "track": "kc_maker_pct", "ts": "2026-12-03T03:32:43Z", "type": "kmaker_fill"}
+{"fee": 0.0091, "outcome": "No", "price": 0.76, "shares": 5, "title": "Will Let 'Em Know - T.I. win Best Rap Performance at the 69th Annual GRAMMY Awards?", "token": "5652113103165013839410176515750605231610602381693204386140412851613427585013", "track": "panic_fade_10c", "ts": "2026-12-03T03:33:19Z", "type": "paper_buy"}
