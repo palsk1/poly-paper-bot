@@ -11,6 +11,7 @@ PAPER ONLY. Reads public Kalshi history and never trades.
     python3 k15x.py run [log]     # replay kc_maker (bid one tick in front of the leader's best bid late in the window,
                                   # fills only from contracts really sold into it), the 45-second buy, the backward look
                                   # -> backtest/k15x.md tables; `log` adds the exam lines to backtest/ledger.json
+    python3 k15x.py skips         # 3 Dec: kc_maker_fxmetal's losses vs simple skip rules -> backtest/fxloss.md tables
 
 Rules replayed (fixed before the first result, copied from the crypto tracks):
   kc_maker   with M minutes left (main M = 3), the leading side (middle 50c+), its best bid 95c+ (also 90c+ looked at):
@@ -707,7 +708,84 @@ def run(arg=None):
         json.dump(cards, fh, default=str)
 
 
+FXMETAL = ["KXEURUSD15M", "KXGBPUSD15M", "KXUSDJPY15M", "KXUSDCAD15M", "KXAUDUSD15M",
+           "KXGOLD15M", "KXSILVER15M", "KXCOPPER15M", "KXPLATINUM15M", "KXPALLADIUM15M"]
+
+
+def skips(arg=None):
+    """3 Dec: could kc_maker_fxmetal's losses have been avoided? Replays the paper card like the 15-second loop
+    (first minute from 5 to 1 left where the rule passes, $10 bids, tape fills), then tries a few simple skip rules on
+    history (both halves) and on the live card's finished bets (state/tracks.json). backtest/fxloss.md."""
+    import exam
+    from zoneinfo import ZoneInfo
+    ny = ZoneInfo("America/New_York")
+    rows = []
+    for s in FXMETAL:
+        ws = load(s)
+        for mnt in (5, 4, 3, 2, 1):
+            rows += [r for r in maker_rows(ws, mnt, 0.95) if r["z"] is not None and r["z"] >= 2.3]
+    first = {}
+    for r in sorted(rows, key=lambda r: -r["m"]):
+        first.setdefault(r["tk"], r)
+    hist = []
+    for r in first.values():
+        got = min(int(10 / r["price"] + EPS), int(r["sold"] or 0))
+        if got >= 1:
+            hist.append({"s": r["s"], "z": r["z"], "m": r["m"], "price": r["price"], "won": r["won"], "close": r["close"],
+                         "t": r["t"], "got": got, "cost": got * r["price"], "pnl": (got if r["won"] else 0) - got * r["price"]})
+    if not hist:
+        print("no data; pull bt_cache/nf/k15x first")
+        return
+    tr = json.load(open("state/tracks.json"))
+    tr = tr.get("tracks", tr)
+    live = [{"s": c["series"], "z": c["kalshi_z"], "m": c["minutes_left"], "price": c["entry"], "won": c["pnl"] > 0,
+             "pnl": c["pnl"], "cost": c["cost"],
+             "close": dt.datetime.fromisoformat(c["close"].replace("Z", "+00:00")).timestamp()}
+            for c in tr["kc_maker_fxmetal"]["closed"]]
+
+    def et(b):
+        x = dt.datetime.fromtimestamp(b["close"], ny)
+        return x.hour * 60 + x.minute, x.weekday()
+    rules = {
+        "cushion under 3": lambda b: b["z"] < 3,
+        "cushion under 2.75": lambda b: b["z"] < 2.75,
+        "1.5 minutes or less left": lambda b: b["m"] <= 1.5,
+        "1.5 min or less AND cushion under 3": lambda b: b["m"] <= 1.5 and b["z"] < 3,
+        "palladium": lambda b: b["s"] == "KXPALLADIUM15M",
+        "palladium, platinum, copper": lambda b: b["s"] in ("KXPALLADIUM15M", "KXPLATINUM15M", "KXCOPPER15M"),
+        "closes 17:00-17:59 New York": lambda b: 17 * 60 <= et(b)[0] < 18 * 60,
+        "US data times (weekday closes 8:15-8:45, 9:45-10:15 NY)":
+            lambda b: et(b)[1] < 5 and (495 <= et(b)[0] <= 525 or 585 <= et(b)[0] <= 615),
+        "price under 97c": lambda b: b["price"] < 0.97 - EPS,
+    }
+    mid = sorted(b["close"] for b in hist)[len(hist) // 2]
+    days = (max(b["close"] for b in hist) - min(b["close"] for b in hist)) / 86400
+    print(f"History replay: {len(hist)} bets, {sum(not b['won'] for b in hist)} lost, {money(sum(b['pnl'] for b in hist))} "
+          f"over {days:.0f} days at $10 bids. Live card: {len(live)} bets, {sum(not b['won'] for b in live)} lost, "
+          f"{money(sum(b['pnl'] for b in live))}.\n")
+    print("| Skip bids where... | History first half: skipped / lost / saved / wins given up / net | Second half | Live card |")
+    print("|---|---|---|---|")
+    for name, f in rules.items():
+        cells = []
+        for bs in ([b for b in hist if b["close"] < mid], [b for b in hist if b["close"] >= mid], live):
+            sk = [b for b in bs if f(b)]
+            saved = -sum(b["pnl"] for b in sk if not b["won"])
+            gave = sum(b["pnl"] for b in sk if b["won"])
+            cells.append(f"{len(sk)} / {sum(not b['won'] for b in sk)} / ${saved:.0f} / ${gave:.0f} / **{money(saved - gave, 0)}**")
+        print(f"| {name} | " + " | ".join(cells) + " |")
+
+    def conv(bs):
+        return [{"cost": b["cost"], "pay": float(b["got"]) if b["won"] else 0.0, "t": b["t"], "ev": str(b["close"]),
+                 "won": b["won"]} for b in bs]
+    print()
+    for name, bs in (("every replayed bid", hist), ("bids with more than 1.5 minutes left", [b for b in hist if b["m"] > 1.5]),
+                     ("only the last-minute bids", [b for b in hist if b["m"] <= 1.5])):
+        c = exam.score(conv(bs), f"kc_maker_fxmetal replay, {name}", tries=len(rules) + 1, log=False, quiet=True)
+        print(f"- {name}: {len(bs)} bets, {sum(not b['won'] for b in bs)} lost, {money(sum(b['pnl'] for b in bs))} "
+              f"({money(sum(b['pnl'] for b in bs) / days)} a day), exam {c['verdict']}, halves {c.get('half1')} / {c.get('half2')}")
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "scan"
     arg = sys.argv[2] if len(sys.argv) > 2 else None
-    {"scan": scan, "fetch": fetch, "run": run}[cmd](arg)
+    {"scan": scan, "fetch": fetch, "run": run, "skips": skips}[cmd](arg)
