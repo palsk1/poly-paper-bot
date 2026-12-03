@@ -6057,6 +6057,206 @@
    "id": "KXEPLTEAMPOINTS-27-MCI75|will-manchester-city-finish-in-the-top-6-of-the-2026-27-english-premier-league-season",
    "reason": "Different questions: 75+ points vs top-6 finish.",
    "date": "2026-12-02"
+  },
+  {
+   "id": "KXTRUMPMEETM-27JAN01-LULA|will-trump-meet-with-luiz-inacio-lula-da-silva-by-december-31-2026",
+   "reason": "Kalshi counts phone calls and only December; Polymarket needs an in-person meeting since market creation.",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXTRUMPMEETM-27JAN01-VZEL|will-trump-meet-with-volodymyr-zelenskyy-by-december-31-2026",
+   "reason": "Kalshi counts phone calls and only December; Polymarket needs an in-person meeting since market creation.",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXLAIOUT-LCHI-27JUL01|lai-ching-te-visits-us-by-june-30",
+   "reason": "Different questions: Kalshi is Lai leaving office, Polymarket is Lai visiting the US.",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXH100MS-26DEC-3.000|h100-average-rental-price-in-december-2026-above-3pt00",
+   "reason": "Kalshi averages hourly Ornn values; Polymarket averages finalized daily settled values (same as earlier H100 rejects).",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXCLAUDE-OPUS56-26DEC11|next-claude-opus-released-by-december-11-2026",
+   "reason": "Kalshi ends before Dec 11 (Dec 10 ET), Polymarket counts Dec 11 too; Kalshi needs Opus 5.6 exactly vs Polymarket 5.6+ and its own beta/waitlist rules.",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXTOKENLAUNCH-27JAN01-ABST|will-abstract-launch-a-token-by-december-31-2026",
+   "reason": "Kalshi needs a liquidity pool and set launch criteria; Polymarket only needs a transferable, tradable token (same as other token pairs).",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXRSIANNOUNCE-29-27JAN01|will-openai-or-anthropic-announce-recursive-self-improvement-by-december-31-2026",
+   "reason": "Wording differs: Polymarket also counts an official representative's statement and the capability 'as described'; Kalshi has its own stricter definition. Reject when in doubt.",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXNFLNEXTTEAM-27ARODGERS8-SEA|will-aaron-rodgers-sign-with-the-seattle-seahawks-by-january-11-2027",
+   "reason": "Kalshi ends before Jan 11 (Jan 10 ET) and counts retirement/no team; Polymarket counts Jan 11 too, waivers, and 'Other'.",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXLALIGALEADER-27GOAL-LYAMAL10|will-lamine-yamal-barcelona-be-the-top-goalscorer-of-the-2026-27-la-liga-season",
+   "reason": "Kalshi is regular-season leader per official stats with its own tie rule; Polymarket resolves to a single player with its own tie rule. Reject when in doubt.",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXNFLNEXTTEAM-27ARODGERS8-SF|will-aaron-rodgers-sign-with-the-san-francisco-49ers-by-january-11-2027",
+   "reason": "Kalshi ends before Jan 11 (Jan 10 ET) and counts retirement/no team; Polymarket counts Jan 11 too, waivers, and 'Other'.",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXABRAHAMSA-27-JAN01-OMAN|israel-and-lebanon-normalize-relations-before-2027",
+   "reason": "Different countries: Kalshi Israel-Oman, Polymarket Israel-Lebanon.",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXNFLNEXTTEAM-27ARODGERS8-CLE|will-aaron-rodgers-sign-with-the-cleveland-browns-by-january-11-2027",
+   "reason": "Kalshi ends before Jan 11 (Jan 10 ET) and counts retirement/no team; Polymarket counts Jan 11 too, waivers, and 'Other'.",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXTRUMPMEETM-27JAN01-NMOD|will-trump-meet-with-narendra-modi-by-december-31-2026",
+   "reason": "Kalshi counts phone calls and only December; Polymarket needs an in-person meeting since market creation.",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXNFLNEXTTEAM-27ARODGERS8-DEN|will-aaron-rodgers-sign-with-the-denver-broncos-by-january-11-2027",
+   "reason": "Kalshi ends before Jan 11 (Jan 10 ET) and counts retirement/no team; Polymarket counts Jan 11 too, waivers, and 'Other'.",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXFIRSTSUPERBOWLSONG-JAYZ27FEB15-DIR|will-dirt-off-your-shoulder-be-played-first-at-the-2027-big-game-halftime-show",
+   "reason": "Kalshi: first song Jay-Z performs; Polymarket: first song by any performer. Can differ.",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXNFLNEXTTEAM-27ARODGERS8-GB|will-aaron-rodgers-sign-with-the-green-bay-packers-by-january-11-2027",
+   "reason": "Kalshi ends before Jan 11 (Jan 10 ET) and counts retirement/no team; Polymarket counts Jan 11 too, waivers, and 'Other'.",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KX30YRDIRLM-26DEC31L-T5.10|will-the-30-year-treasury-yield-dip-below-5pt10-before-2027",
+   "reason": "Different windows: Kalshi 1-31 Dec vs Polymarket since 2 Sep (can already be Yes).",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXH200MS-27MAR-6.000|h200-average-rental-price-in-march-2027-above-6pt00",
+   "reason": "Kalshi: mean of hourly Ornn values; Polymarket: mean of finalized daily settled values (different calculation).",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXSERIEATOP-27TOP4-ROM|will-parma-finish-in-the-top-4-of-the-2026-27-serie-a-season",
+   "reason": "Different clubs: Roma vs Parma.",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KX30YRDIRLM-26DEC31L-T5.15|will-the-5-year-treasury-yield-hit-5pt15-before-2027",
+   "reason": "Different bonds and direction: Kalshi 30Y below 5.15%, Polymarket 5Y at or above 5.15%.",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXCBDECISIONJAPAN-26DEC17-H25P|will-the-central-bank-of-chile-decrease-the-monetary-policy-rate-by-25-bps-at-the-december-2026-meeting",
+   "reason": "Different banks and actions: Bank of Japan hike vs Central Bank of Chile cut.",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXGPT-ASTRA63-26DEC31|next-astra-model-6pt3-released-by-december-31-2026",
+   "reason": "Different deadlines: Kalshi before Dec 31 (closes Dec 30 ET), Polymarket by Dec 31; model-name rules also differ.",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KX30YRDIRLM-26DEC31L-T5.20|will-the-2-year-treasury-yield-hit-5pt20-before-2027",
+   "reason": "Different bonds and direction: Kalshi 30Y below 5.20%, Polymarket 2Y at or above 5.20%.",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXFEATURE-26GTA6SCORE-TAINY|will-grand-theft-auto-vi-win-game-of-the-year-at-the-2026-game-awards-20260804145651075",
+   "reason": "Different questions: Tainy on the GTA VI score vs GTA VI winning Game of the Year.",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXNCAAFSF-27-USC|will-usc-make-the-2027-college-football-playoff-national-championship-game-20260803190747160",
+   "reason": "Different questions: CFP semifinals vs national championship game.",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXH100MS-26DEC-3.500|h100-average-rental-price-in-december-2026-above-3pt50",
+   "reason": "Kalshi averages hourly Ornn values; Polymarket averages finalized daily settled values (same as earlier H100 rejects).",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXFIRSTSUPERBOWLSONG-JAYZ27FEB15-HOL|will-holy-grail-be-played-first-at-the-2027-big-game-halftime-show",
+   "reason": "Kalshi: first song Jay-Z performs; Polymarket: first song by any performer. Can differ.",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXSPACEXCOUNT-26B-140|will-spacex-have-between-140-159-launches-in-2026",
+   "reason": "Different questions: Kalshi more than 140 launches vs Polymarket the 140-159 bracket.",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXNHLATLANTIC-27-FLA|will-the-florida-panthers-record-100-points",
+   "reason": "Different questions: winning the Atlantic Division vs 100+ points.",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXANTHSHARE-26DEC07-6.0|will-anthropic-have-the-highest-openrouter-market-share-the-week-of-november-30",
+   "reason": "Different questions: Anthropic above 6.0% share vs Anthropic having the highest share.",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXSOCCERTROPHIES-27RMA-3|will-real-madrid-win-the-2026-27-laliga-championship-20260701200737386",
+   "reason": "Different questions: 3+ trophies vs winning La Liga.",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXMODELHIGH-27-1550-CLAU|will-google-be-the-first-company-to-have-an-ai-model-hit-1550-on-chatbot-arena-in-2026",
+   "reason": "Different companies: Anthropic (Claude) vs Google first to 1550.",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXCONGRESSTESTIFY-27JAN-HLUT|will-trump-pardon-howard-lutnick-before-2027",
+   "reason": "Different questions: Lutnick testifying vs Lutnick being pardoned.",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXUSAIRANAGREEMENT-27-27FEB|us-iran-nuclear-deal-by-january-31-2027",
+   "reason": "Kalshi counts agreed/accepted deals incl. multilateral; Polymarket needs a signed or formally adopted written instrument with set limits. Can differ.",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXUSACOMPANYSTAKE-27JAN01-PLTR|will-the-us-federal-government-take-a-stake-in-spacex",
+   "reason": "Different companies: Palantir vs SpaceX.",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXGPT-SOL63-26DEC31|next-gpt-sol-6pt3-released-by-december-31-2026",
+   "reason": "Different deadlines: Kalshi before Dec 31 (closes Dec 30 ET), Polymarket by Dec 31; model-name rules also differ.",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXACQANNOUNCEANNUAL-27JAN01-ANYGITL|will-gitlab-be-acquired-before-2027-944-667",
+   "reason": "Kalshi needs a definitive binding agreement; Polymarket counts credibly reported agreements and mergers (same as other acquisition pairs).",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXFIRSTSUPERBOWLSONG-JAYZ27FEB15-UMB|will-umbrella-be-played-first-at-the-2027-big-game-halftime-show",
+   "reason": "Kalshi: first song Jay-Z performs; Polymarket: first song by any performer. Can differ.",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXNCAAFSEED-27S9-IOWA|will-iowa-make-the-2027-college-football-playoff-national-championship-game-20260803190747174",
+   "reason": "Different questions: #9 seed vs playing in the national championship game.",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KXB200MS-27MAR-5.000|h200-average-rental-price-in-march-2027-above-5pt00",
+   "reason": "Different index: B200 vs H200.",
+   "date": "2026-12-03"
   }
  ],
  "rejected_events": [
