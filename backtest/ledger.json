@@ -4530,6 +4530,19 @@
    "verdict": "Ahead, but could be luck",
    "status": "dropped",
    "src": "combolosses.py report, backtest/combolosses.md"
+  },
+  {
+   "id": "real_kalshi_bid_looking_every_second_instead_of_every_20_s_k",
+   "date": "2026-12-03",
+   "what": "real Kalshi bid, looking every second instead of every 20 s (kfirst)",
+   "tries": 13,
+   "bets": 953,
+   "groups": 953,
+   "per100": 0.48,
+   "floor100": -0.45,
+   "verdict": "Ahead, but could be luck",
+   "status": "not built: +0.54 a day at $5 bids against the 20 s loop, could be luck (the verdict is the Kalshi bid itself)",
+   "src": "kfirst.py report"
   }
  ]
 }
