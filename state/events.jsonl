@@ -62365,3 +62365,4 @@
 {"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXF1FASTLAP-ABUD26-HAM", "track": "kalshi_patient", "ts": "2026-12-03T17:58:29Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.96, "shares": 10, "side": "yes", "ticker": "KXTGTCC-26DEC05-T96.5", "track": "kalshi_patient", "ts": "2026-12-03T17:58:29Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.96, "shares": 10, "side": "yes", "ticker": "KXNCAAMBSPREAD-26DEC03COPPVCU-VCU7", "track": "kalshi_patient", "ts": "2026-12-03T17:58:29Z", "type": "kpatient_order"}
+{"filled": 10.0, "price": 0.91, "side": "no", "through": true, "ticker": "KXSOLE-26DEC0313-B67.875", "track": "kalshi_patient", "ts": "2026-12-03T18:00:52Z", "type": "kpatient_fill"}
