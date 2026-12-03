@@ -61351,3 +61351,5 @@
 {"kind": "sports", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXNFLSPREAD-26DEC06MIADEN-MIA5", "track": "kalshi_patient", "ts": "2026-12-03T11:11:21Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXLOWTSDF-26DEC03-B39.5", "track": "kalshi_patient", "ts": "2026-12-03T11:11:21Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXCOPPERD-26DEC0317-T5.76", "track": "kalshi_patient", "ts": "2026-12-03T11:11:21Z", "type": "kpatient_order"}
+{"outcome": "No", "pnl": 0.25, "price": 0.83, "reason": "take profit (now 84c), book", "title": "Will no listed leader be out before 2027?", "token": "55332901958392032145693361235671116866150200247956455611083130864602277398175", "track": "panic_fade_4c", "ts": "2026-12-03T11:13:39Z", "type": "paper_close"}
+{"pnl": 0.8, "price": 0.92, "shares": 10.0, "side": "no", "ticker": "KXBTCD-26DEC0306-T55399.99", "track": "kalshi_patient", "ts": "2026-12-03T11:15:57Z", "type": "kpatient_result"}
