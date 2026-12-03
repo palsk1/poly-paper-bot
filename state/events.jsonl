@@ -62037,3 +62037,4 @@
 {"filled": 17.0, "pnl": 0.051, "price": 0.997, "side": "yes", "through": false, "ticker": "KXBTC15M-26DEC031030-30", "track": "kc_maker_pct", "ts": "2026-12-03T15:33:07Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC031030-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-03T15:33:07Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "yes", "through": false, "ticker": "KXBTC15M-26DEC031030-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-03T15:33:07Z", "type": "kmaker_fill"}
+{"cost": 4.008, "title": "Will the price of Bitcoin be above $58,000 on December 9?", "token": "480417762071737185794152023573991305453031658670401348901631441806999683073", "track": "crypto_no", "ts": "2026-12-03T15:42:05Z", "type": "skip_no_cash"}
