@@ -106,3 +106,18 @@ Watch: `journalctl -u speedcheck -f`. Stop for good: `sudo systemctl disable --n
 Logs: `~/speed-data/speed-YYYYMMDD.jsonl` (7 days kept), uploaded hourly to the release `speed-data` with the same
 GITHUB_TOKEN as the quoter. Score: `gh release download speed-data -p '*.gz'` then
 `python3 quoter/speedcheck.py score speed-*.jsonl.gz`. Offline check: `python3 quoter/speedcheck.py selftest`.
+
+## The box updates itself (3 Dec)
+
+Jan asked for a restart from the phone. The listening boxes have no phone channel, so instead they look after
+themselves: `quoter/autoupdate.py`, every 10 minutes, checks GitHub for new code under `quoter/`, tests it in a
+side folder first, switches, restarts the listeners that are switched on (`quoter`, `speedcheck`), and goes back
+to the old code if one is not running 90 seconds later. Commits that touch nothing under `quoter/` never restart
+anything. It also removes the `git pull` from the services' start (the cause of the 28 Nov and 1-2 Dec silences).
+
+Turn it on once per listening box (not on the real-money box, which has `live/autoupdate.py`):
+
+    curl -fsSL https://raw.githubusercontent.com/palsk1/poly-paper-bot/main/quoter/autoupdate_setup.sh | bash
+
+What it did last: `~/qenv/bin/python ~/poly-paper-bot/quoter/autoupdate.py status`, or
+`journalctl -u quoter-update -n 20 --no-pager`. Turn it off: `sudo systemctl disable --now quoter-update.timer`.
