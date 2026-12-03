@@ -3290,7 +3290,8 @@ def kmaker_settle(tracks, names):
                      f"left. This is the risk the test is measuring.", tags="rotating_light", track=n)
 
 
-KMAKER_FAST = {"kc_maker_fxmetal": os.path.join(STATE, "kfx_fast", "pending.json")}
+KMAKER_FAST = {"kc_maker_fxmetal": os.path.join(STATE, "kfx_fast", "pending.json"),
+               "kc_maker_mid_fast": os.path.join(STATE, "kfx_fast", "pending_mid.json")}   # 3 Dec, Jan: "Go"
 KMAKER_FAST_ALIVE_MIN = 20
 
 
@@ -3348,6 +3349,8 @@ def kmaker_cycle(tracks):
     kmaker_settle(tracks, names)
     live = [n for n in names if not CFG["tracks"][n].get("stopped")]   # stopped tracks only settle what's open
     live = [n for n in live if not kmaker_fast_alive(n)]   # the fast loop bids for these while it is alive
+    live = [n for n in live if not CFG["tracks"][n].get("fast_only")]   # only the fast loop may bid for these, so a
+                                                                        # dead loop can't mix 5-minute bids into the test
     if live:
         kmaker_place(tracks, live)
 
