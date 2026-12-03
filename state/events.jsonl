@@ -61353,3 +61353,9 @@
 {"kind": "other", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXCOPPERD-26DEC0317-T5.76", "track": "kalshi_patient", "ts": "2026-12-03T11:11:21Z", "type": "kpatient_order"}
 {"outcome": "No", "pnl": 0.25, "price": 0.83, "reason": "take profit (now 84c), book", "title": "Will no listed leader be out before 2027?", "token": "55332901958392032145693361235671116866150200247956455611083130864602277398175", "track": "panic_fade_4c", "ts": "2026-12-03T11:13:39Z", "type": "paper_close"}
 {"pnl": 0.8, "price": 0.92, "shares": 10.0, "side": "no", "ticker": "KXBTCD-26DEC0306-T55399.99", "track": "kalshi_patient", "ts": "2026-12-03T11:15:57Z", "type": "kpatient_result"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXPLATINUM15M-26DEC030615-15", "track": "kc_maker_fxmetal", "ts": "2026-12-03T11:17:24Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXUSDJPY15M-26DEC030615-30", "track": "kc_maker_fxmetal", "ts": "2026-12-03T11:17:24Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": true, "ticker": "KXGOLD15M-26DEC030615-15", "track": "kc_maker_fxmetal", "ts": "2026-12-03T11:17:24Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.19, "price": 0.981, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC030615-15", "track": "kc_maker", "ts": "2026-12-03T11:17:24Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.19, "price": 0.981, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC030615-15", "track": "kc_maker_mid", "ts": "2026-12-03T11:17:24Z", "type": "kmaker_fill"}
+{"filled": 21.0, "pnl": 0.399, "price": 0.981, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC030615-15", "track": "kc_maker_pct", "ts": "2026-12-03T11:17:24Z", "type": "kmaker_fill"}
