@@ -25,6 +25,10 @@ key. It only has an API login, which can't move money by itself.
 
 ## Back on, on its own box (25 Nov 2026)
 
+**Now (since 28 Nov): the $24 box "combo-check-24plan" in Stockholm.** The first $12 box "combo-check" ran out of CPU
+allowance on 27 Nov and was deleted. Check it is alive: `state/quoter.json` `last_seen`, or the newest file in the
+release `quoter-data`.
+
 Jan put the combo house on hold on 22 Nov and the old box now runs the real bots. On 25 Nov Jan asked what more
 testing would help (`backtest/combo_money.md`): more days, and a "last look" check. So the listener goes back on, on a
 **new $12 box of its own** (paid from AWS credit), so the real bots aren't slowed down. Same setup as below
@@ -36,6 +40,13 @@ else Stockholm. Still listen only: no key, no quotes, no money.
 get one), so it is bound even if the legs moved while the buyer took his 10 seconds. `python3 combos.py stale`
 splits our would-be sales into "stale" (legs multiplied after the sale above our quote: a pro with last look would
 have said no) and the rest, with the house result for each.
+
+**Price paths (new 3 Dec, Jan: "I want best possible data"):** a quoter may cancel a quote before the buyer accepts.
+To see how many stale sales such a pull would catch, the listener now keeps reading the legs of freshly priced
+requests about once a second for 15 s (one extra `/books` call a second, `WATCH_CALLS=0` in `~/.quoter.env` turns it
+off) and writes each sold parlay's leg prices from our quote to the sale into its `after` line (`path`). These reads
+never touch the prices we would have quoted. Score: `python3 combolosses.py pull` (probe `cl_fetch`, then `cl_pull`).
+Needs one restart after the merge: `sudo systemctl restart quoter`.
 
 ## Rules written down before the first request (PROTOCOL.md 5c)
 
@@ -64,6 +75,13 @@ comes in for an hour, Polymarket doesn't send requests to quoters that never quo
 them, several a second.)
 
 Updating: `sudo systemctl restart quoter` (it pulls the latest code on start).
+
+**Stuck on "start-pre operation timed out" (28 Nov 2026):** a box made from an old snapshot has days of the paper
+bot's 5-minute state commits to download, and the old setup gave the start-up `git pull` only systemd's 90 s, so it
+was cut off and retried forever. Fix once by hand: `sudo systemctl stop quoter`, `cd ~/poly-paper-bot && git pull`
+(wait for the prompt), `sudo systemctl start quoter`. Setups from 28 Nov on give the pull 10 min and start anyway if it
+fails. To give an older box the new limit, re-run the `setup.sh` curl line (safe to repeat; it keeps the login and settings file), then
+`sudo systemctl restart quoter`; for the speed box, `bash ~/poly-paper-bot/quoter/speed_setup.sh`.
 Stopping for good: `sudo systemctl disable --now quoter`, then delete the server in Lightsail so it stops billing.
 
 ## Files
@@ -88,3 +106,18 @@ Watch: `journalctl -u speedcheck -f`. Stop for good: `sudo systemctl disable --n
 Logs: `~/speed-data/speed-YYYYMMDD.jsonl` (7 days kept), uploaded hourly to the release `speed-data` with the same
 GITHUB_TOKEN as the quoter. Score: `gh release download speed-data -p '*.gz'` then
 `python3 quoter/speedcheck.py score speed-*.jsonl.gz`. Offline check: `python3 quoter/speedcheck.py selftest`.
+
+## The box updates itself (3 Dec)
+
+Jan asked for a restart from the phone. The listening boxes have no phone channel, so instead they look after
+themselves: `quoter/autoupdate.py`, every 10 minutes, checks GitHub for new code under `quoter/`, tests it in a
+side folder first, switches, restarts the listeners that are switched on (`quoter`, `speedcheck`), and goes back
+to the old code if one is not running 90 seconds later. Commits that touch nothing under `quoter/` never restart
+anything. It also removes the `git pull` from the services' start (the cause of the 28 Nov and 1-2 Dec silences).
+
+Turn it on once per listening box (not on the real-money box, which has `live/autoupdate.py`):
+
+    curl -fsSL https://raw.githubusercontent.com/palsk1/poly-paper-bot/main/quoter/autoupdate_setup.sh | bash
+
+What it did last: `~/qenv/bin/python ~/poly-paper-bot/quoter/autoupdate.py status`, or
+`journalctl -u quoter-update -n 20 --no-pager`. Turn it off: `sudo systemctl disable --now quoter-update.timer`.

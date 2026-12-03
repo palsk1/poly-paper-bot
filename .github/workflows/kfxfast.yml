@@ -1,0 +1,40 @@
+name: kfxfast
+# Fast looks for the paper tracks kc_maker_fxmetal (Jan, 2 Dec) and kc_maker_mid_fast (Jan, 3 Dec) and kc_maker_fxmetal_nolast (3 Dec), kfxfast.py. Never trades. Each run looks every
+# 15 s in the last 5.5 minutes of every 15-minute window for ~5h40m and pushes state/kfx_fast/ once a window; the
+# watch run books those bids into the card. The cron fires every 20 min; with the concurrency group one run always
+# waits in line, so the next one starts when one ends (same pattern as kfastlive.yml). GitHub skips most of those
+# timer starts (the first run on 2 Dec ended 05:16 UTC and none followed for 2+ hours), so each run also starts the
+# next one itself as its last step; a start by workflow_dispatch is allowed from GITHUB_TOKEN.
+on:
+  schedule:
+    - cron: "7-59/20 * * * *"
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: "how long to run (max ~345)"
+        default: "340"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: kfxfast
+  cancel-in-progress: false
+
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - name: Look every 15 seconds
+        run: |
+          git config user.name "poly-paper-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          PYTHONUNBUFFERED=1 python3 kfxfast.py loop "${{ inputs.minutes || '340' }}"
+      - name: Start the next run
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/actions/workflows/kfxfast.yml/dispatches" -f ref=main

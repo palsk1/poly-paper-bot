@@ -72,653 +72,41 @@
   },
   "2026-11-27": {
    "failed": 0,
-   "muted": 90,
-   "sent": 7
+   "muted": 132,
+   "sent": 11
+  },
+  "2026-11-28": {
+   "failed": 0,
+   "muted": 121,
+   "sent": 10
+  },
+  "2026-11-29": {
+   "failed": 0,
+   "muted": 140,
+   "sent": 29
+  },
+  "2026-11-30": {
+   "failed": 0,
+   "muted": 174,
+   "sent": 17
+  },
+  "2026-12-01": {
+   "failed": 0,
+   "muted": 163,
+   "sent": 15
+  },
+  "2026-12-02": {
+   "failed": 0,
+   "muted": 121,
+   "sent": 14
+  },
+  "2026-12-03": {
+   "failed": 0,
+   "muted": 109,
+   "sent": 18
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[panic_fade_4c] sold No at 94c (+$0.45)",
-   "track": "panic_fade_4c",
-   "ts": "2026-11-19T21:25:49Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kalshi_patient] FLIP: a nearly-sure bet lost ($-9.30)",
-   "track": "kalshi_patient",
-   "ts": "2026-11-19T22:03:19Z"
-  },
-  {
-   "result": "sent",
-   "title": "[panic_fade_4c] bought 1 (practice money)",
-   "track": "panic_fade_4c",
-   "ts": "2026-11-19T23:07:01Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker] FLIP: a late favorite lost ($-9.76)",
-   "track": "kc_maker",
-   "ts": "2026-11-19T23:46:51Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker] FLIP: a late favorite lost ($-9.52)",
-   "track": "kc_maker",
-   "ts": "2026-11-19T23:46:52Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker] FLIP: a late favorite lost ($-9.52)",
-   "track": "kc_maker",
-   "ts": "2026-11-19T23:46:53Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker_safe_kprice] FLIP: a late favorite lost ($-9.76)",
-   "track": "kc_maker_safe_kprice",
-   "ts": "2026-11-19T23:46:53Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker] FLIP: a late favorite lost ($-9.51)",
-   "track": "kc_maker",
-   "ts": "2026-11-20T00:46:57Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kalshi_patient] FLIP: a nearly-sure bet lost ($-9.40)",
-   "track": "kalshi_patient",
-   "ts": "2026-11-20T02:06:36Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 2 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-20T02:44:24Z"
-  },
-  {
-   "result": "sent",
-   "title": "[panic_fade] bought 1 (practice money)",
-   "track": "panic_fade",
-   "ts": "2026-11-20T03:03:32Z"
-  },
-  {
-   "result": "sent",
-   "title": "[panic_fade_4c] bought 1 (practice money)",
-   "track": "panic_fade_4c",
-   "ts": "2026-11-20T03:03:32Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 3 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-20T04:00:53Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kalshi_patient] FLIP: a nearly-sure bet lost ($-9.40)",
-   "track": "kalshi_patient",
-   "ts": "2026-11-20T04:17:46Z"
-  },
-  {
-   "result": "sent",
-   "title": "[fav_short_90_95] bought 3 (practice money)",
-   "track": "fav_short_90_95",
-   "ts": "2026-11-20T05:11:36Z"
-  },
-  {
-   "result": "sent",
-   "title": "[momentum_week] bought 2 (practice money)",
-   "track": "momentum_week",
-   "ts": "2026-11-20T05:11:39Z"
-  },
-  {
-   "result": "sent",
-   "title": "Paper top 10",
-   "track": null,
-   "ts": "2026-11-20T05:14:21Z"
-  },
-  {
-   "result": "sent",
-   "title": "[momentum_week] sold Yes at 93c (+$0.35)",
-   "track": "momentum_week",
-   "ts": "2026-11-20T08:21:00Z"
-  },
-  {
-   "result": "sent",
-   "title": "[panic_fade_4c] sold No at 86c (+$0.23)",
-   "track": "panic_fade_4c",
-   "ts": "2026-11-20T11:40:59Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kalshi_patient] FLIP: a nearly-sure bet lost ($-9.50)",
-   "track": "kalshi_patient",
-   "ts": "2026-11-20T12:16:21Z"
-  },
-  {
-   "result": "sent",
-   "title": "[panic_fade] bought 1 (practice money)",
-   "track": "panic_fade",
-   "ts": "2026-11-20T13:03:30Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 6 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-20T13:29:07Z"
-  },
-  {
-   "result": "sent",
-   "title": "[momentum_week] sold Yes at 48c (-$0.99)",
-   "track": "momentum_week",
-   "ts": "2026-11-20T14:15:51Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 1 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-20T14:41:54Z"
-  },
-  {
-   "result": "sent",
-   "title": "[panic_fade] bought 1 (practice money)",
-   "track": "panic_fade",
-   "ts": "2026-11-20T15:00:25Z"
-  },
-  {
-   "result": "sent",
-   "title": "[panic_fade_4c] bought 1 (practice money)",
-   "track": "panic_fade_4c",
-   "ts": "2026-11-20T15:00:26Z"
-  },
-  {
-   "result": "sent",
-   "title": "[panic_fade_4c] sold No at 20c (-$3.36)",
-   "track": "panic_fade_4c",
-   "ts": "2026-11-20T15:16:02Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 1 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-20T15:53:24Z"
-  },
-  {
-   "result": "sent",
-   "title": "[momentum_week] sold Yes at 78c (+$0.38)",
-   "track": "momentum_week",
-   "ts": "2026-11-20T15:55:48Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 3 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-20T17:02:58Z"
-  },
-  {
-   "result": "sent",
-   "title": "[stock_no] bought 2 (practice money)",
-   "track": "stock_no",
-   "ts": "2026-11-20T17:03:26Z"
-  },
-  {
-   "result": "sent",
-   "title": "[panic_fade_4c] bought 1 (practice money)",
-   "track": "panic_fade_4c",
-   "ts": "2026-11-20T17:04:22Z"
-  },
-  {
-   "result": "sent",
-   "title": "[panic_fade_4c] sold No at 98c (+$0.49)",
-   "track": "panic_fade_4c",
-   "ts": "2026-11-20T17:05:49Z"
-  },
-  {
-   "result": "sent",
-   "title": "[stock_no] bought 3 (practice money)",
-   "track": "stock_no",
-   "ts": "2026-11-20T17:34:27Z"
-  },
-  {
-   "result": "sent",
-   "title": "[endgame_sell98] FLIP: a 'sure thing' lost ($-4.85)",
-   "track": null,
-   "ts": "2026-11-20T17:35:50Z"
-  },
-  {
-   "result": "sent",
-   "title": "[endgame_sell98] FLIP: a 'sure thing' lost ($-4.81)",
-   "track": null,
-   "ts": "2026-11-20T17:35:50Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 2 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-20T18:14:06Z"
-  },
-  {
-   "result": "sent",
-   "title": "[momentum_week] sold No at 38c (-$0.90)",
-   "track": "momentum_week",
-   "ts": "2026-11-20T18:17:04Z"
-  },
-  {
-   "result": "sent",
-   "title": "[panic_fade_4c] bought 1 (practice money)",
-   "track": "panic_fade_4c",
-   "ts": "2026-11-20T19:04:26Z"
-  },
-  {
-   "result": "sent",
-   "title": "[endgame_sell98] FLIP: a 'sure thing' lost ($-4.81)",
-   "track": null,
-   "ts": "2026-11-20T19:25:59Z"
-  },
-  {
-   "result": "sent",
-   "title": "[panic_fade] sold No at 84c (+$0.19)",
-   "track": "panic_fade",
-   "ts": "2026-11-20T19:50:44Z"
-  },
-  {
-   "result": "sent",
-   "title": "[panic_fade_4c] sold No at 84c (+$0.19)",
-   "track": "panic_fade_4c",
-   "ts": "2026-11-20T19:55:38Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 4 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-20T20:33:27Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 5 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-20T21:41:10Z"
-  },
-  {
-   "result": "sent",
-   "title": "[endgame_sell98] FLIP: a 'sure thing' lost ($-4.87)",
-   "track": null,
-   "ts": "2026-11-20T21:43:57Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kalshi_patient] FLIP: a nearly-sure bet lost ($-9.20)",
-   "track": "kalshi_patient",
-   "ts": "2026-11-20T22:34:59Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 4 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-20T22:49:20Z"
-  },
-  {
-   "result": "sent",
-   "title": "[panic_fade] bought 1 (practice money)",
-   "track": "panic_fade",
-   "ts": "2026-11-21T02:58:22Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 1 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-21T03:21:32Z"
-  },
-  {
-   "result": "sent",
-   "title": "[endgame_sell98] FLIP: a 'sure thing' lost ($-4.88)",
-   "track": null,
-   "ts": "2026-11-21T03:50:59Z"
-  },
-  {
-   "result": "sent",
-   "title": "[momentum_week] bought 2 (practice money)",
-   "track": "momentum_week",
-   "ts": "2026-11-21T05:05:27Z"
-  },
-  {
-   "result": "sent",
-   "title": "Paper top 10",
-   "track": null,
-   "ts": "2026-11-21T05:08:22Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 5 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-21T07:53:43Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 2 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-21T09:00:48Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 3 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-21T10:13:03Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 1 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-21T12:29:54Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 1 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-21T13:39:00Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 1 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-21T15:53:41Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 3 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-21T17:00:21Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 6 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-21T18:09:54Z"
-  },
-  {
-   "result": "sent",
-   "title": "[endgame_sell98] FLIP: a 'sure thing' lost ($-4.85)",
-   "track": null,
-   "ts": "2026-11-21T18:11:38Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker] FLIP: a late favorite lost ($-9.91)",
-   "track": "kc_maker",
-   "ts": "2026-11-21T18:17:58Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker_safe] FLIP: a late favorite lost ($-9.91)",
-   "track": "kc_maker_safe",
-   "ts": "2026-11-21T18:17:58Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 2 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-21T19:16:57Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 3 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-21T20:27:03Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 1 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-21T21:36:54Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kalshi_patient] FLIP: a nearly-sure bet lost ($-9.50)",
-   "track": "kalshi_patient",
-   "ts": "2026-11-21T22:04:08Z"
-  },
-  {
-   "result": "sent",
-   "title": "[arb] locked in 2.2c a share",
-   "track": null,
-   "ts": "2026-11-21T22:26:02Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker] FLIP: a late favorite lost ($-9.72)",
-   "track": "kc_maker",
-   "ts": "2026-11-21T22:33:19Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 5 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-21T22:45:29Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 2 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-21T23:55:33Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kalshi_patient] FLIP: a nearly-sure bet lost ($-9.51)",
-   "track": "kalshi_patient",
-   "ts": "2026-11-22T00:37:41Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 1 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-22T01:03:02Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 1 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-22T02:10:55Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 1 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-22T04:21:05Z"
-  },
-  {
-   "result": "sent",
-   "title": "Paper top 10",
-   "track": null,
-   "ts": "2026-11-22T05:10:30Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kalshi_patient] FLIP: a nearly-sure bet lost ($-8.76)",
-   "track": "kalshi_patient",
-   "ts": "2026-11-22T06:03:55Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 2 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-22T07:43:05Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 1 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-22T09:52:09Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 2 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-22T11:00:54Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 1 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-22T14:21:09Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kalshi_patient] FLIP: a nearly-sure bet lost ($-9.20)",
-   "track": "kalshi_patient",
-   "ts": "2026-11-22T15:07:15Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 1 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-22T15:31:16Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 6 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-22T16:36:22Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 2 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-22T17:44:45Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 2 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-22T18:50:27Z"
-  },
-  {
-   "result": "sent",
-   "title": "[panic_fade] sold No at 83c (+$0.31)",
-   "track": "panic_fade",
-   "ts": "2026-11-22T19:15:48Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 3 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-22T19:55:44Z"
-  },
-  {
-   "result": "sent",
-   "title": "[panic_fade] bought 1 (practice money)",
-   "track": "panic_fade",
-   "ts": "2026-11-22T20:52:55Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kalshi_patient] FLIP: a nearly-sure bet lost ($-9.32)",
-   "track": "kalshi_patient",
-   "ts": "2026-11-22T21:04:50Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker] FLIP: a late favorite lost ($-9.97)",
-   "track": "kc_maker",
-   "ts": "2026-11-22T21:23:08Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker_safe] FLIP: a late favorite lost ($-9.97)",
-   "track": "kc_maker_safe",
-   "ts": "2026-11-22T21:23:08Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker_safe_usd] FLIP: a late favorite lost ($-9.97)",
-   "track": "kc_maker_safe_usd",
-   "ts": "2026-11-22T21:23:09Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker_safe_kprice] FLIP: a late favorite lost ($-9.97)",
-   "track": "kc_maker_safe_kprice",
-   "ts": "2026-11-22T21:23:09Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker] FLIP: a late favorite lost ($-9.82)",
-   "track": "kc_maker",
-   "ts": "2026-11-22T21:32:34Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker_safe] FLIP: a late favorite lost ($-9.82)",
-   "track": "kc_maker_safe",
-   "ts": "2026-11-22T21:32:35Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 4 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-22T22:12:04Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 2 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-22T23:17:05Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kalshi_patient] FLIP: a nearly-sure bet lost ($-9.10)",
-   "track": "kalshi_patient",
-   "ts": "2026-11-23T00:03:04Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 3 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-23T00:25:24Z"
-  },
-  {
-   "result": "sent",
-   "title": "[panic_fade_4c] sold No at 84c (+$0.16)",
-   "track": "panic_fade_4c",
-   "ts": "2026-11-23T00:29:03Z"
-  },
-  {
-   "result": "sent",
-   "title": "[panic_fade_4c] bought 1 (practice money)",
-   "track": "panic_fade_4c",
-   "ts": "2026-11-23T00:53:04Z"
-  },
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 1 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-23T01:32:11Z"
-  },
-  {
-   "result": "sent",
-   "title": "[panic_fade_4c] bought 2 (practice money)",
-   "track": "panic_fade_4c",
-   "ts": "2026-11-23T02:53:43Z"
-  },
-  {
-   "result": "sent",
-   "title": "[panic_fade] sold No at 91c (+$0.44)",
-   "track": "panic_fade",
-   "ts": "2026-11-23T03:01:25Z"
-  },
-  {
-   "result": "sent",
-   "title": "[panic_fade_4c] sold No at 92c (+$0.49)",
-   "track": "panic_fade_4c",
-   "ts": "2026-11-23T03:11:00Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kalshi_patient] FLIP: a nearly-sure bet lost ($-9.40)",
-   "track": "kalshi_patient",
-   "ts": "2026-11-23T03:27:13Z"
-  },
   {
    "result": "sent",
    "title": "[endgame_sell98] FLIP: a 'sure thing' lost ($-4.80)",
@@ -1276,6 +664,648 @@
    "title": "[endgame] bought 1 (practice money)",
    "track": "endgame",
    "ts": "2026-11-27T10:56:37Z"
+  },
+  {
+   "result": "sent",
+   "title": "[endgame_sell98] FLIP: a 'sure thing' lost ($-4.86)",
+   "track": null,
+   "ts": "2026-11-27T17:17:31Z"
+  },
+  {
+   "result": "sent",
+   "title": "[endgame_sell98] FLIP: a 'sure thing' lost ($-4.80)",
+   "track": null,
+   "ts": "2026-11-27T17:17:31Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.74)",
+   "track": "kc_maker",
+   "ts": "2026-11-27T23:17:40Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_pct] FLIP: a late favorite lost ($-28.25)",
+   "track": "kc_maker_pct",
+   "ts": "2026-11-27T23:17:41Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kalshi_patient] FLIP: a nearly-sure bet lost ($-9.40)",
+   "track": "kalshi_patient",
+   "ts": "2026-11-28T00:09:14Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] bought 1 (practice money)",
+   "track": "panic_fade_4c",
+   "ts": "2026-11-28T04:58:43Z"
+  },
+  {
+   "result": "sent",
+   "title": "Paper top 10",
+   "track": null,
+   "ts": "2026-11-28T05:06:56Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.67)",
+   "track": "kc_maker",
+   "ts": "2026-11-28T13:04:00Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_pct] FLIP: a late favorite lost ($-29.98)",
+   "track": "kc_maker_pct",
+   "ts": "2026-11-28T13:04:01Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] bought 1 (practice money)",
+   "track": "panic_fade_4c",
+   "ts": "2026-11-28T15:00:31Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] bought 1 (practice money)",
+   "track": "panic_fade_4c",
+   "ts": "2026-11-28T16:59:43Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kalshi_patient] FLIP: a nearly-sure bet lost ($-9.40)",
+   "track": "kalshi_patient",
+   "ts": "2026-11-28T20:36:20Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.64)",
+   "track": "kc_maker",
+   "ts": "2026-11-28T23:49:07Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_pct] FLIP: a late favorite lost ($-29.88)",
+   "track": "kc_maker_pct",
+   "ts": "2026-11-28T23:49:11Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] sold No at 86c (+$0.15)",
+   "track": "panic_fade_4c",
+   "ts": "2026-11-29T04:38:07Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kalshi_patient] FLIP: a nearly-sure bet lost ($-9.40)",
+   "track": "kalshi_patient",
+   "ts": "2026-11-29T04:40:00Z"
+  },
+  {
+   "result": "sent",
+   "title": "Paper top 10",
+   "track": null,
+   "ts": "2026-11-29T05:08:05Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] bought 1 (practice money)",
+   "track": "panic_fade_4c",
+   "ts": "2026-11-29T07:03:03Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] sold No at 88c (+$0.14)",
+   "track": "panic_fade_4c",
+   "ts": "2026-11-29T07:40:55Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] sold Yes at 92c (+$0.18)",
+   "track": "panic_fade_4c",
+   "ts": "2026-11-29T08:41:04Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.90)",
+   "track": "kc_maker",
+   "ts": "2026-11-29T12:31:47Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.77)",
+   "track": "kc_maker",
+   "ts": "2026-11-29T12:31:50Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.70)",
+   "track": "kc_maker",
+   "ts": "2026-11-29T12:31:51Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_mid] FLIP: a late favorite lost ($-9.90)",
+   "track": "kc_maker_mid",
+   "ts": "2026-11-29T12:31:52Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_mid] FLIP: a late favorite lost ($-9.77)",
+   "track": "kc_maker_mid",
+   "ts": "2026-11-29T12:31:52Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_mid] FLIP: a late favorite lost ($-9.70)",
+   "track": "kc_maker_mid",
+   "ts": "2026-11-29T12:31:52Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_pct] FLIP: a late favorite lost ($-31.68)",
+   "track": "kc_maker_pct",
+   "ts": "2026-11-29T12:31:53Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_pct] FLIP: a late favorite lost ($-32.24)",
+   "track": "kc_maker_pct",
+   "ts": "2026-11-29T12:31:53Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_pct] FLIP: a late favorite lost ($-32.01)",
+   "track": "kc_maker_pct",
+   "ts": "2026-11-29T12:31:54Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kalshi_patient] FLIP: a nearly-sure bet lost ($-9.30)",
+   "track": "kalshi_patient",
+   "ts": "2026-11-29T13:32:09Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kalshi_patient] FLIP: a nearly-sure bet lost ($-9.60)",
+   "track": "kalshi_patient",
+   "ts": "2026-11-29T17:32:51Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.89)",
+   "track": "kc_maker",
+   "ts": "2026-11-29T18:18:42Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.91)",
+   "track": "kc_maker",
+   "ts": "2026-11-29T18:18:45Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_mid] FLIP: a late favorite lost ($-9.89)",
+   "track": "kc_maker_mid",
+   "ts": "2026-11-29T18:18:45Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_mid] FLIP: a late favorite lost ($-9.91)",
+   "track": "kc_maker_mid",
+   "ts": "2026-11-29T18:18:45Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.93)",
+   "track": "kc_maker",
+   "ts": "2026-11-29T18:34:07Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_mid] FLIP: a late favorite lost ($-9.93)",
+   "track": "kc_maker_mid",
+   "ts": "2026-11-29T18:34:08Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_safe_kprice] FLIP: a late favorite lost ($-9.93)",
+   "track": "kc_maker_safe_kprice",
+   "ts": "2026-11-29T18:34:09Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kalshi_patient] FLIP: a nearly-sure bet lost ($-9.40)",
+   "track": "kalshi_patient",
+   "ts": "2026-11-29T20:13:12Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] sold Yes at 98c (+$0.55)",
+   "track": "panic_fade_4c",
+   "ts": "2026-11-29T20:14:05Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] sold No at 91c (+$0.30)",
+   "track": "panic_fade_4c",
+   "ts": "2026-11-29T22:45:50Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] bought 1 (practice money)",
+   "track": "panic_fade_4c",
+   "ts": "2026-11-29T22:52:48Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] sold No at 89c (+$0.39)",
+   "track": "panic_fade_4c",
+   "ts": "2026-11-29T23:45:56Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] bought 1 (practice money)",
+   "track": "panic_fade_4c",
+   "ts": "2026-11-30T00:49:04Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.74)",
+   "track": "kc_maker",
+   "ts": "2026-11-30T02:02:45Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.77)",
+   "track": "kc_maker",
+   "ts": "2026-11-30T02:02:46Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_safe] FLIP: a late favorite lost ($-9.74)",
+   "track": "kc_maker_safe",
+   "ts": "2026-11-30T02:02:48Z"
+  },
+  {
+   "result": "sent",
+   "title": "[yes_fav_85_95] bought 2 (practice money)",
+   "track": "yes_fav_85_95",
+   "ts": "2026-11-30T05:03:41Z"
+  },
+  {
+   "result": "sent",
+   "title": "Paper top 10",
+   "track": null,
+   "ts": "2026-11-30T05:06:23Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] bought 1 (practice money)",
+   "track": "panic_fade_4c",
+   "ts": "2026-11-30T08:56:58Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] sold No at 95c (+$0.29)",
+   "track": "panic_fade_4c",
+   "ts": "2026-11-30T10:10:48Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.93)",
+   "track": "kc_maker",
+   "ts": "2026-11-30T13:02:53Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_safe] FLIP: a late favorite lost ($-9.93)",
+   "track": "kc_maker_safe",
+   "ts": "2026-11-30T13:02:54Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.66)",
+   "track": "kc_maker",
+   "ts": "2026-11-30T13:17:11Z"
+  },
+  {
+   "result": "sent",
+   "title": "[crypto_late] bought 1 (practice money)",
+   "track": "crypto_late",
+   "ts": "2026-11-30T15:33:14Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.55)",
+   "track": "kc_maker",
+   "ts": "2026-11-30T16:32:42Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] bought 1 (practice money)",
+   "track": "panic_fade_4c",
+   "ts": "2026-11-30T16:51:23Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] sold No at 91c (+$0.19)",
+   "track": "panic_fade_4c",
+   "ts": "2026-11-30T17:51:03Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] sold No at 44c (-$1.55)",
+   "track": "panic_fade_4c",
+   "ts": "2026-11-30T18:20:51Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] bought 1 (practice money)",
+   "track": "panic_fade_4c",
+   "ts": "2026-11-30T20:44:40Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] bought 2 (practice money)",
+   "track": "panic_fade_4c",
+   "ts": "2026-12-01T00:43:00Z"
+  },
+  {
+   "result": "sent",
+   "title": "[endgame_sell98] FLIP: a 'sure thing' lost ($-4.89)",
+   "track": null,
+   "ts": "2026-12-01T03:16:04Z"
+  },
+  {
+   "result": "sent",
+   "title": "[endgame_sell98] FLIP: a 'sure thing' lost ($-4.85)",
+   "track": null,
+   "ts": "2026-12-01T03:16:04Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.78)",
+   "track": "kc_maker",
+   "ts": "2026-12-01T05:01:47Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_safe] FLIP: a late favorite lost ($-9.78)",
+   "track": "kc_maker_safe",
+   "ts": "2026-12-01T05:01:47Z"
+  },
+  {
+   "result": "sent",
+   "title": "[yes_fav_85_95] bought 2 (practice money)",
+   "track": "yes_fav_85_95",
+   "ts": "2026-12-01T05:03:08Z"
+  },
+  {
+   "result": "sent",
+   "title": "Paper top 10",
+   "track": null,
+   "ts": "2026-12-01T05:06:55Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] sold No at 89c (+$0.35)",
+   "track": "panic_fade_4c",
+   "ts": "2026-12-01T07:15:58Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.63)",
+   "track": "kc_maker",
+   "ts": "2026-12-01T09:32:08Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] sold No at 91c (+$0.19)",
+   "track": "panic_fade_4c",
+   "ts": "2026-12-01T16:04:17Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] sold No at 90c (+$0.10)",
+   "track": "panic_fade_4c",
+   "ts": "2026-12-01T16:35:54Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] bought 1 (practice money)",
+   "track": "panic_fade_4c",
+   "ts": "2026-12-01T16:57:55Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] sold No at 92c (+$0.19)",
+   "track": "panic_fade_4c",
+   "ts": "2026-12-01T19:45:59Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] sold No at 86c (+$0.30)",
+   "track": "panic_fade_4c",
+   "ts": "2026-12-01T22:46:11Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] bought 2 (practice money)",
+   "track": "panic_fade_4c",
+   "ts": "2026-12-01T22:48:53Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.95)",
+   "track": "kc_maker",
+   "ts": "2026-12-02T00:47:16Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_mid] FLIP: a late favorite lost ($-9.95)",
+   "track": "kc_maker_mid",
+   "ts": "2026-12-02T00:47:16Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_safe_kprice] FLIP: a late favorite lost ($-9.95)",
+   "track": "kc_maker_safe_kprice",
+   "ts": "2026-12-02T00:47:16Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] sold No at 87c (+$0.34)",
+   "track": "panic_fade_4c",
+   "ts": "2026-12-02T01:50:55Z"
+  },
+  {
+   "result": "sent",
+   "title": "[yes_fav_85_95] bought 2 (practice money)",
+   "track": "yes_fav_85_95",
+   "ts": "2026-12-02T03:38:29Z"
+  },
+  {
+   "result": "sent",
+   "title": "Paper top 10",
+   "track": null,
+   "ts": "2026-12-02T03:43:59Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.64)",
+   "track": "kc_maker",
+   "ts": "2026-12-02T05:33:27Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.62)",
+   "track": "kc_maker",
+   "ts": "2026-12-02T05:33:30Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] bought 1 (practice money)",
+   "track": "panic_fade_4c",
+   "ts": "2026-12-02T05:34:19Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] bought 1 (practice money)",
+   "track": "panic_fade_4c",
+   "ts": "2026-12-02T07:41:13Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] sold No at 85c (+$0.15)",
+   "track": "panic_fade_4c",
+   "ts": "2026-12-02T10:26:17Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.60)",
+   "track": "kc_maker",
+   "ts": "2026-12-02T12:33:30Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_safe] FLIP: a late favorite lost ($-9.60)",
+   "track": "kc_maker_safe",
+   "ts": "2026-12-02T12:33:32Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_fxmetal] FLIP: a late favorite lost ($-9.60)",
+   "track": "kc_maker_fxmetal",
+   "ts": "2026-12-02T13:18:53Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_fxmetal] FLIP: a late favorite lost ($-9.80)",
+   "track": "kc_maker_fxmetal",
+   "ts": "2026-12-03T04:46:57Z"
+  },
+  {
+   "result": "sent",
+   "title": "[yes_fav_85_95] bought 2 (practice money)",
+   "track": "yes_fav_85_95",
+   "ts": "2026-12-03T05:03:34Z"
+  },
+  {
+   "result": "sent",
+   "title": "Paper top 10",
+   "track": null,
+   "ts": "2026-12-03T05:05:56Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] bought 1 (practice money)",
+   "track": "panic_fade_4c",
+   "ts": "2026-12-03T10:58:05Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] sold No at 83c (+$0.25)",
+   "track": "panic_fade_4c",
+   "ts": "2026-12-03T11:13:39Z"
+  },
+  {
+   "result": "sent",
+   "title": "[panic_fade_4c] bought 1 (practice money)",
+   "track": "panic_fade_4c",
+   "ts": "2026-12-03T12:57:05Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_fxmetal] FLIP: a late favorite lost ($-9.70)",
+   "track": "kc_maker_fxmetal",
+   "ts": "2026-12-03T13:33:02Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.81)",
+   "track": "kc_maker",
+   "ts": "2026-12-03T13:47:17Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_mid] FLIP: a late favorite lost ($-9.81)",
+   "track": "kc_maker_mid",
+   "ts": "2026-12-03T13:47:17Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_fxmetal] FLIP: a late favorite lost ($-9.87)",
+   "track": "kc_maker_fxmetal",
+   "ts": "2026-12-03T14:47:10Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.85)",
+   "track": "kc_maker",
+   "ts": "2026-12-03T14:47:22Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_safe] FLIP: a late favorite lost ($-9.85)",
+   "track": "kc_maker_safe",
+   "ts": "2026-12-03T14:47:23Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_safe_usd] FLIP: a late favorite lost ($-9.85)",
+   "track": "kc_maker_safe_usd",
+   "ts": "2026-12-03T14:47:24Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_mid] FLIP: a late favorite lost ($-9.85)",
+   "track": "kc_maker_mid",
+   "ts": "2026-12-03T14:47:24Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_safe_kprice] FLIP: a late favorite lost ($-9.90)",
+   "track": "kc_maker_safe_kprice",
+   "ts": "2026-12-03T14:47:24Z"
+  },
+  {
+   "result": "sent",
+   "title": "[endgame_sell98] FLIP: a 'sure thing' lost ($-4.85)",
+   "track": null,
+   "ts": "2026-12-03T17:25:50Z"
+  },
+  {
+   "result": "sent",
+   "title": "[endgame_sell98] FLIP: a 'sure thing' lost ($-4.85)",
+   "track": null,
+   "ts": "2026-12-03T17:25:51Z"
+  },
+  {
+   "result": "sent",
+   "title": "[endgame_sell98] FLIP: a 'sure thing' lost ($-4.84)",
+   "track": null,
+   "ts": "2026-12-03T17:25:53Z"
   }
  ]
 }
