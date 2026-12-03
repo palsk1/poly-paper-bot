@@ -56,6 +56,27 @@ def diffline(label, x):
     return f"{'+' if (x or 0) > 0 else '-' if (x or 0) < 0 else ' '} {label}: {money(x)}"
 
 
+def chart(b, points=24):
+    """Jan, 3 Dec ("can't add a chart can u?"): P&L since the start as a line chart. GitHub draws ```mermaid blocks
+    (web and app), so no picture file is needed. One point per finished-bet step, thinned to ~24 points."""
+    cv = [c for c in (b.get("curve") or []) if c and c[1] is not None]
+    if len(cv) < 3:
+        return []
+    if len(cv) > points:
+        step = (len(cv) - 1) / (points - 1)
+        cv = [cv[round(i * step)] for i in range(points)]
+    lab, ys = [], []
+    for t, y in cv:
+        d = se(t).split(" ")
+        lab.append(f'"{d[0]} {d[1]}"' if len(d) > 1 else '" "')
+        ys.append(round(float(y), 2))
+    lo, hi = min(ys + [0]), max(ys + [0])
+    pad = max(1.0, (hi - lo) * 0.1)
+    return ["```mermaid", "xychart-beta", f'    title "P&L since the start ($)"',
+            f"    x-axis [{', '.join(lab)}]", f"    y-axis \"$\" {round(lo - pad, 2)} --> {round(hi + pad, 2)}",
+            f"    line [{', '.join(str(y) for y in ys)}]", "```", ""]
+
+
 def state(b):
     if b.get("stopped"):
         return f"STOPPED ({b['stopped']['why']})"
@@ -89,6 +110,7 @@ def page(bots):
                          + (f", {money(b['twin_per1'])} per $100" if b.get("twin_per1") is not None else "")))
         rows.append(("Last heard", se(b.get("last_seen"))))
         out += ["| | |", "|---|---|"] + [f"| {k} | {v} |" for k, v in rows] + [""]
+        out += chart(b)
         if b.get("recent"):
             out += ["Last finished bets:", ""]
             for r in b["recent"]:
