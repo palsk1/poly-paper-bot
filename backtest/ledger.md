@@ -2,9 +2,9 @@
 
 Kept by `exam.py`. One line per idea. A new line is added every time an idea sits the exam (`exam.score`). Rebuild this page with `python3 exam.py ledger`.
 
-**353 ideas examined, in about 181,672 versions.** 277 dropped, 76 still being tested or waiting. **Looks real: 16.**
+**354 ideas examined, in about 181,677 versions.** 278 dropped, 76 still being tested or waiting. **Looks real: 16.**
 
-Why count: if you test 353 ideas that are all worthless, the luckiest one still looks good. With 353 tries, a result has to beat about 3.4 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
+Why count: if you test 354 ideas that are all worthless, the luckiest one still looks good. With 354 tries, a result has to beat about 3.4 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
 
 | Date | Idea | Versions tried | Separate bets | Per $100 | Verdict | Now | Where |
 |---|---|---|---|---|---|---|---|
@@ -356,6 +356,7 @@ Why count: if you test 353 ideas that are all worthless, the luckiest one still 
 | 2026-11-30 | kc_maker_safe (Binance), 126-day re-test, live-like mix | 3 | 13556 | +$0.36 | Looks real | open | kdocs.py plain |
 | 2026-11-30 | kc_maker_safe_usd (Binance + gap), 126-day re-test, live-like mix | 3 | 9649 | +$0.52 | Looks real | open | kdocs.py plain |
 | 2026-11-30 | plain kc_maker (no check), 126-day re-test, live-like mix | 3 | 25284 | +$0.12 | Ahead, but could be luck | dropped | kdocs.py plain |
+| 2026-12-02 | Combo house filter, held-back days (P1 no 2-leg parlays) | 5 | 3623 | +$0.58 | Ahead, but could be luck | dropped | combolosses.py report, backtest/combolosses.md |
 | 2026-12-02 | kc_maker_safe_usd minus the warning model's riskiest 1 in 10 (kwarn) | 16,700 | 4651 | +$0.64 | Looks real | dropped: the skip costs money (see note), the plain rule stays | kwarn.py report |
 | 2026-12-02 | Speed check Bitcoin 5-min, real-bot rule ($2-5 bets, 2 bought per window), same price +1c at 300 ms, new fees, skip first 12 s, 21 Nov-1 Dec | 24 | 3016 | +$5.65 | Looks real | open: paper only, real bot lost (see 2 Dec) | quoter/speedcheck.py score + scratchpad sc3score, backtest/speedcheck.md (2 Dec) |
 | 2026-12-02 | Speed check Ethereum 5-min, real-bot rule ($2-5 bets, 2 bought per window), same price +1c at 300 ms, new fees, skip first 12 s, 21 Nov-1 Dec | 24 | 1744 | +$1.89 | Ahead, but could be luck | open: paper only, real bot lost (see 2 Dec) | quoter/speedcheck.py score + scratchpad sc3score, backtest/speedcheck.md (2 Dec) |

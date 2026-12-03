@@ -37,6 +37,14 @@ A full read of the repo, the real bots' logs and the shared folder, one month be
    four losing days in a row. The "sold before kick-off" side is -$1.73 per $100 on 3,853. The $100-pot version has
    lost $75 of its $100. Its 17 Nov pass was on a night-only first 1,000. And paper can't see the pros' "last look".
    Not ready for the skins money (plan of 28 Nov); wait for the stale-quote check and more days.
+   **Loss review (3 Dec, `combolosses.py`, `backtest/combolosses.md`, Jan: "review all combo house losses"):** the
+   card is too rosy (a win is booked when one leg loses, a loss only when the last game ends): counted fairly it is
+   **+$0.39 per $100 on 14,378 parlays**, and 25 Nov-1 Dec lost **-$1.24 per $100**. Half of all losses are 2-leg
+   parlays, which lose (-$3.84 per $100 on 5,404, in both periods; the same 2-leg combo sold again: -$16.48). In 6
+   of 100 sales a leg moved 5%+ against us in the buyer's 10 seconds: those 377 sales lost $105, all the others
+   made $58. Filters written down first and scored on the unseen week: no 2-leg parlays +$0.58, 3-6 legs +$1.38,
+   3 legs at +3% +$1.90 (plain rule -$1.24), all "Ahead, but could be luck". Polymarket lets any quoter cancel a
+   quote before the buyer accepts, so a real house could pull stale quotes; untested. Nothing changed live.
 4. **The 1 Jan checklist has a hole.** Check 1 says "passed its locked test", but the rule Jan would really fund
    (`kc_maker_safe_usd`, the real bot) has no locked test: only its cousin `kc_maker_safe` has one (2,480 of 2,500
    bets, +$0.47 per $100, bar +$0.22, due about 1 Dec). And nothing is written down for the real bot itself.
@@ -471,6 +479,11 @@ Still running on purpose, though the idea looks dead: the endgame lab variants `
 - **Any other pattern in Kalshi soccer games (30 Nov, `kteams.py`, `backtest/kteams.md`, Jan: "look for any viable pattern in it. Not only draws"):** 22,108 games with all three markets priced (team and draw, hourly real bids and offers), 215 versions: favourite / underdog / draw, home / away, 24 / 6 / 1 h before, Yes / No, 10c bands, following or fading price moves, three-way totals, waiting bids; looked on games before 1 Jul, checked on 1 Jul-9 Nov. Kalshi prices these well; everything loses except one thin lean: No on a team priced under 10c, 6 h before kickoff (pay ~94c), +$1.16 per $100 on 1,747 games, 11 of 17 months ahead; away long shots +$1.91 where looked, +$0.68 on 695 check bets, exam "Promising, needs more bets". Ceiling (rough): ~10 games a day, ~$1.40 a day at $10, ~$3.50 at $25, $50-125 out at once, a bad day -$22 at $10. Dropped 30 Nov (Jan: "Doesn't seem worth it"), no track. Don't redo. Traps: the middle of an empty book (a "40-50c" draw cost 85c at the real offer); three-way "free money" games are empty 1c books.
 
 ## Open questions for Jan
+
+- **Combo house after the loss review (3 Dec, `backtest/combolosses.md`):** Jan picked "Both": the cards count
+  fairly now, and the paper card `combo_legs36` (3-6 legs) counts from 3 Dec. The listener also writes price paths, so
+  `combolosses.py pull` can soon say how many stale sales a quote-pull would catch. Open: look at both after about a
+  week of full days (around 10 Dec). No real money for the rule as it runs: it lost last week.
 - **(27 Nov) Kalshi from Sweden:** ESMA (3 Jul 2026) treats crypto-price and number questions as binary options, banned for EU retail; does that change anything for the real Kalshi bot? See the 27 Nov "Outside" line.
 
 - **Paper twin of the real Kalshi rule on currency and metals 15-minute windows? (27 Nov, `backtest/k15x.md`)** History says +$0.60 per $100, "Looks real", about $5 a day at $10 bids and $20 at $50. **Jan: "go and merge" (28 Nov): paper track `kc_maker_fxmetal` ($100, $10 bids) runs it live; compare 1-2 weeks (about 12 Dec) before any real-money talk.**
