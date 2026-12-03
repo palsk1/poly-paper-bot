@@ -62614,3 +62614,5 @@
 {"kind": "sports", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXNFLRECYDS-26DEC06GBNO-GBTKRAFT85-100", "track": "kalshi_patient", "ts": "2026-12-03T18:53:33Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.91, "shares": 10, "side": "yes", "ticker": "KXNCAAWBGAME-26DEC05PRSTIDHO-IDHO", "track": "kalshi_patient", "ts": "2026-12-03T18:53:33Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.96, "shares": 10, "side": "yes", "ticker": "KXNCAAWBGAME-26DEC05UNLVBU-UNLV", "track": "kalshi_patient", "ts": "2026-12-03T18:53:33Z", "type": "kpatient_order"}
+{"fee": 0.0469, "outcome": "No", "price": 0.75, "shares": 5, "title": "Will Google (GOOGL) close above $295 on December 4?", "token": "464701037672671257697471625114259213427141426639766472971174822564818059265", "track": "quiet_no", "ts": "2026-12-03T19:02:02Z", "type": "paper_buy"}
+{"cost": 4.2564, "title": "Will the price of Bitcoin be above $58,000 on December 9?", "token": "480417762071737185794152023573991305453031658670401348901631441806999683073", "track": "crypto_no", "ts": "2026-12-03T19:03:07Z", "type": "skip_no_cash"}
