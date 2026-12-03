@@ -56,7 +56,7 @@ def diffline(label, x):
     return f"{'+' if (x or 0) > 0 else '-' if (x or 0) < 0 else ' '} {label}: {money(x)}"
 
 
-CHARTS = {}            # repo path -> svg text, filled by chart(), pushed next to the README
+CHARTS = {}            # repo path -> PNG bytes (or SVG text), filled by chart(), pushed next to the README
 
 
 def chart(b, points=200):
@@ -106,11 +106,51 @@ def chart(b, points=200):
 <circle cx="{px(len(ys) - 1):.1f}" cy="{py(ys[-1]):.1f}" r="4" fill="{col}"/>
 </svg>
 """
-    path = f"charts/{b['bot']}.svg"
-    CHARTS[path] = svg
-    import hashlib
-    v = hashlib.sha1(svg.encode()).hexdigest()[:8]        # new address when the picture changes, so no stale copy
-    return [f"![P&L chart]({path}?v={v})", ""]
+    png = chart_png(b, cv, xs, ys, col)
+    path = f"charts/{b['bot']}.png" if png else f"charts/{b['bot']}.svg"
+    CHARTS[path] = png or svg
+    # Plain relative link, no "?v=" on the end: the GitHub phone app showed a broken picture with it (Jan, 3 Dec).
+    return [f"![P&L chart]({path})", ""]
+
+
+def chart_png(b, cv, xs, ys, col):
+    """The same chart as a PNG (Jan, 3 Dec: the SVG showed as a broken picture in the GitHub phone app). Needs
+    matplotlib (pages.yml installs it for this step); None without it, then the SVG is used."""
+    try:
+        import io
+        import matplotlib
+        matplotlib.use("Agg")
+        import matplotlib.pyplot as plt
+        from matplotlib.ticker import FuncFormatter
+    except Exception:
+        return None
+    try:
+        when = [dt.datetime.fromtimestamp(x, dt.timezone.utc).astimezone(SE) for x in xs] if xs and \
+            not isinstance(xs[0], int) else list(range(len(ys)))
+        fig, ax = plt.subplots(figsize=(6.4, 2.8), dpi=150)
+        ax.plot(when, ys, color=col, linewidth=2)
+        ax.fill_between(when, ys, 0, color=col, alpha=0.12)
+        ax.axhline(0, color="#888", linestyle="--", linewidth=1)
+        ax.plot([when[-1]], [ys[-1]], "o", color=col)
+        ax.set_title(f"{b['label']}: P&L since the start (now {money(ys[-1])})", fontsize=10, loc="left")
+        ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: money(v)))
+        if not isinstance(when[0], int):
+            import matplotlib.dates as mdates
+            ax.xaxis.set_major_formatter(mdates.DateFormatter("%d %b", tz=SE))
+            ax.xaxis.set_major_locator(mdates.AutoDateLocator(maxticks=6))
+        else:
+            ax.set_xticks([])
+        for side in ("top", "right"):
+            ax.spines[side].set_visible(False)
+        ax.tick_params(labelsize=8)
+        fig.tight_layout()
+        out = io.BytesIO()
+        fig.savefig(out, format="png", facecolor="white")
+        plt.close(fig)
+        return out.getvalue()
+    except Exception as e:                      # a chart problem never stops the page
+        print(f"livepage: PNG chart failed ({e}), using the SVG")
+        return None
 
 
 def state(b):
@@ -171,17 +211,18 @@ def put(path, text, message):
     api = f"https://api.github.com/repos/{livelogs.PRIVATE}/contents/{path}"
     h = {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json", "User-Agent": livelogs.UA,
          "X-GitHub-Api-Version": "2022-11-28"}
-    sha, old = None, ""
+    sha, old = None, b""
     try:
         with urllib.request.urlopen(urllib.request.Request(api, headers=h), timeout=30) as r:
             cur = json.load(r)
-        sha, old = cur["sha"], base64.b64decode(cur["content"]).decode()
+        sha, old = cur["sha"], base64.b64decode(cur["content"])
     except urllib.error.HTTPError as e:
         if e.code != 404:
             raise
-    if old.split(STAMP)[0] == text.split(STAMP)[0]:
+    data = text if isinstance(text, bytes) else text.encode()           # PNG charts come as bytes
+    if old.split(STAMP.encode())[0] == data.split(STAMP.encode())[0]:
         return False
-    body = {"message": message, "content": base64.b64encode(text.encode()).decode()}
+    body = {"message": message, "content": base64.b64encode(data).decode()}
     if sha:
         body["sha"] = sha
     req = urllib.request.Request(api, data=json.dumps(body).encode(), headers={**h, "Content-Type": "application/json"},
