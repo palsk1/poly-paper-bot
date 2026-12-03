@@ -61831,3 +61831,9 @@
 {"minutes_left": 5.43, "price": 0.961, "queue": 10.0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC030945-45", "track": "kc_maker_mid", "ts": "2026-12-03T14:39:41Z", "type": "kmaker_order"}
 {"minutes_left": 5.43, "price": 0.961, "queue": 10.0, "shares": 20, "side": "yes", "ticker": "KXXRP15M-26DEC030945-45", "track": "kc_maker_pct", "ts": "2026-12-03T14:39:41Z", "type": "kmaker_order"}
 {"minutes_left": 5.43, "price": 0.997, "queue": 181.0, "shares": 10, "side": "yes", "ticker": "KXZEC15M-26DEC030945-45", "track": "kc_maker_safe_usd_new", "ts": "2026-12-03T14:39:42Z", "type": "kmaker_order"}
+{"fee": 0.0041, "outcome": "Up", "price": 0.91, "shares": 5, "title": "Bitcoin Up or Down - December 3, 9:00AM-10:00AM ET", "token": "621597662413539840095669872234873689713720446537940988252124102868290502656", "track": "crypto_late", "ts": "2026-12-03T14:41:38Z", "type": "paper_buy"}
+{"minutes_left": 3.35, "price": 0.996, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXBNB15M-26DEC030945-45", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-03T14:41:39Z", "type": "kmaker_order"}
+{"minutes_left": 3.35, "price": 0.996, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXBNB15M-26DEC030945-45", "track": "kc_maker_safe_usd_nobtc", "ts": "2026-12-03T14:41:39Z", "type": "kmaker_order"}
+{"minutes_left": 3.35, "price": 0.99, "queue": 712.06, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC030945-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-03T14:41:40Z", "type": "kmaker_order"}
+{"minutes_left": 3.35, "price": 0.995, "queue": 1640.0, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC030945-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-03T14:41:42Z", "type": "kmaker_order"}
+{"minutes_left": 3.35, "price": 0.981, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC030945-45", "track": "kc_maker_safe", "ts": "2026-12-03T14:41:42Z", "type": "kmaker_order"}
