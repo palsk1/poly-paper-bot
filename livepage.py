@@ -56,25 +56,61 @@ def diffline(label, x):
     return f"{'+' if (x or 0) > 0 else '-' if (x or 0) < 0 else ' '} {label}: {money(x)}"
 
 
-def chart(b, points=24):
-    """Jan, 3 Dec ("can't add a chart can u?"): P&L since the start as a line chart. GitHub draws ```mermaid blocks
-    (web and app), so no picture file is needed. One point per finished-bet step, thinned to ~24 points."""
+CHARTS = {}            # repo path -> svg text, filled by chart(), pushed next to the README
+
+
+def chart(b, points=200):
+    """Jan, 3 Dec ("can't add a chart can u?"): P&L since the start as a line chart. A ```mermaid chart showed as
+    plain text on Jan's phone, so it is a small SVG picture file in the private repo (charts/<bot>.svg), which GitHub
+    shows everywhere. Green line when the bot is up, red when down; dashed line = $0."""
     cv = [c for c in (b.get("curve") or []) if c and c[1] is not None]
     if len(cv) < 3:
         return []
     if len(cv) > points:
         step = (len(cv) - 1) / (points - 1)
         cv = [cv[round(i * step)] for i in range(points)]
-    lab, ys = [], []
-    for t, y in cv:
+    ys = [float(y) for _, y in cv]
+    def ts(t):
+        try:
+            return dt.datetime.fromisoformat(str(t)[:16]).timestamp()
+        except Exception:
+            return None
+    xs = [ts(t) for t, _ in cv]
+    if None in xs or xs[-1] <= xs[0]:
+        xs = list(range(len(ys)))                       # no usable times: spread the steps evenly
+    lo, hi = min(ys + [0.0]), max(ys + [0.0])
+    if hi - lo < 1:
+        hi, lo = hi + 0.5, lo - 0.5
+    W, H, L, R, T, B = 640, 260, 64, 16, 28, 34
+    def px(i):
+        return L + (W - L - R) * (xs[i] - xs[0]) / (xs[-1] - xs[0])
+    def py(y):
+        return T + (H - T - B) * (hi - y) / (hi - lo)
+    col = "#1a9e3f" if ys[-1] >= 0 else "#d0312d"
+    pts = " ".join(f"{px(i):.1f},{py(y):.1f}" for i, y in enumerate(ys))
+    fill = f"{px(0):.1f},{py(0):.1f} {pts} {px(len(ys) - 1):.1f},{py(0):.1f}"
+    def lab(t):
         d = se(t).split(" ")
-        lab.append(f'"{d[0]} {d[1]}"' if len(d) > 1 else '" "')
-        ys.append(round(float(y), 2))
-    lo, hi = min(ys + [0]), max(ys + [0])
-    pad = max(1.0, (hi - lo) * 0.1)
-    return ["```mermaid", "xychart-beta", f'    title "P&L since the start ($)"',
-            f"    x-axis [{', '.join(lab)}]", f"    y-axis \"$\" {round(lo - pad, 2)} --> {round(hi + pad, 2)}",
-            f"    line [{', '.join(str(y) for y in ys)}]", "```", ""]
+        return f"{d[0]} {d[1]}" if len(d) > 1 else ""
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="sans-serif">
+<rect width="{W}" height="{H}" fill="#ffffff"/>
+<text x="{L}" y="18" font-size="14" fill="#222">{b['label'].replace('&', 'and')}: P&amp;L since the start</text>
+<polygon points="{fill}" fill="{col}" fill-opacity="0.12"/>
+<line x1="{L}" x2="{W - R}" y1="{py(0):.1f}" y2="{py(0):.1f}" stroke="#888" stroke-dasharray="4 4"/>
+<polyline points="{pts}" fill="none" stroke="{col}" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="{L - 6}" y="{py(hi) + 4:.1f}" font-size="12" text-anchor="end" fill="#444">{money(hi)}</text>
+<text x="{L - 6}" y="{py(0) + 4:.1f}" font-size="12" text-anchor="end" fill="#444">$0</text>
+<text x="{L - 6}" y="{py(lo) + 4:.1f}" font-size="12" text-anchor="end" fill="#444">{money(lo)}</text>
+<text x="{L}" y="{H - 10}" font-size="12" fill="#444">{lab(cv[0][0])}</text>
+<text x="{W - R}" y="{H - 10}" font-size="12" text-anchor="end" fill="#444">{lab(cv[-1][0])}</text>
+<circle cx="{px(len(ys) - 1):.1f}" cy="{py(ys[-1]):.1f}" r="4" fill="{col}"/>
+</svg>
+"""
+    path = f"charts/{b['bot']}.svg"
+    CHARTS[path] = svg
+    import hashlib
+    v = hashlib.sha1(svg.encode()).hexdigest()[:8]        # new address when the picture changes, so no stale copy
+    return [f"![P&L chart]({path}?v={v})", ""]
 
 
 def state(b):
@@ -129,9 +165,10 @@ def page(bots):
     return "\n".join(out) + "\n"
 
 
-def push(text):
+def put(path, text, message):
+    """Write one file of the private repo when it changed (the time line aside). True when written."""
     token = os.environ["LIVE_LOG_TOKEN"]
-    api = f"https://api.github.com/repos/{livelogs.PRIVATE}/contents/{PATH}"
+    api = f"https://api.github.com/repos/{livelogs.PRIVATE}/contents/{path}"
     h = {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json", "User-Agent": livelogs.UA,
          "X-GitHub-Api-Version": "2022-11-28"}
     sha, old = None, ""
@@ -143,15 +180,20 @@ def push(text):
         if e.code != 404:
             raise
     if old.split(STAMP)[0] == text.split(STAMP)[0]:
-        return "private page unchanged"
-    body = {"message": "real-money page", "content": base64.b64encode(text.encode()).decode()}
+        return False
+    body = {"message": message, "content": base64.b64encode(text.encode()).decode()}
     if sha:
         body["sha"] = sha
     req = urllib.request.Request(api, data=json.dumps(body).encode(), headers={**h, "Content-Type": "application/json"},
                                  method="PUT")
     with urllib.request.urlopen(req, timeout=30):
         pass
-    return "private page updated"
+    return True
+
+
+def push(text):
+    n = sum(put(p, svg, "real-money chart") for p, svg in CHARTS.items())   # pictures first, so the page finds them
+    return f"private page {'updated' if put(PATH, text, 'real-money page') else 'unchanged'}, {n} chart(s) updated"
 
 
 def main():
