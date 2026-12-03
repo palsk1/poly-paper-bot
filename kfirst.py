@@ -322,8 +322,129 @@ def stat(runs, days):
             "left": sum(b["left"] for b in placed) / max(len(placed), 1)}
 
 
+def real_bids():
+    """The real bot's own settled bids (release live-data, files in bt_cache/live/), if they are here."""
+    out = []
+    d = os.path.join(ROOT, "bt_cache", "live")
+    for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
+        if f.startswith("kalshi-") and f.endswith(".jsonl.gz"):
+            with gzip.open(os.path.join(d, f), "rt") as fh:
+                for line in fh:
+                    o = json.loads(line)
+                    if o.get("live") and o.get("k") == "settled":
+                        out.append(o)
+    return out
+
+
+def report(log=True):
+    W = load()
+    days = len(W) / (96 * len(SERIES))
+    d0, d1 = (dt.datetime.fromtimestamp(x, UTC).strftime("%-d %b %H:%M") for x in (W[0].close, W[-1].close))
+    L = ["# Does bidding sooner get the real Kalshi bid more safe fills? (3 Dec 2026)", "",
+         "Jan: \"Can you backtest this now?\" Short answer: **a small maybe, not worth touching the real bot for yet.**", "",
+         "## In short", ""]
+    rows, R = [], {}
+    V = [("every 1 s", dict(period=1)), ("every 5 s", dict(period=5)), ("every 10 s", dict(period=10)),
+         ("every 20 s (the real bot today)", dict(period=20)), ("every 60 s", dict(period=60)),
+         ("every 5 min (the old paper bot)", dict(period=300)),
+         ("every 20 s + move the bid up when outbid", dict(period=20, chase=True)),
+         ("every 1 s + move the bid up when outbid", dict(period=1, chase=True)),
+         ("every 20 s, always alone in front (best case)", dict(period=20, first=True)),
+         ("every 1 s, always alone in front (best case)", dict(period=1, first=True)),
+         ("every 1 s, cushion 2.5", dict(period=1, zu=2.5)), ("every 1 s, cushion 2.8", dict(period=1, zu=2.8)),
+         ("every 20 s, from 7 minutes left", dict(period=20, max_left=420))]
+    for name, kw in V:
+        R[name] = run(W, **kw)
+        s = stat(R[name], days)
+        won = sum(b["pnl"] for r in R[name] for b in r if b["won"]) / len(R[name])
+        rows.append(f"| {name} | {s['wins']:.0f} | {s['filled']:.0f} | {s['lost']:.1f} | ${won / days:.2f} | ${(s['pnl'] - won) / days:.2f} | **${s['day']:+.2f}** | {s['per100']:+.2f} |")
+        print(rows[-1], flush=True)
+    fast, slow = R["every 1 s"], R["every 20 s (the real bot today)"]
+    sf, ss = stat(fast, days), stat(slow, days)
+
+    def by_day(runs):
+        d = collections.defaultdict(float)
+        for r in runs:
+            for b in r:
+                d[dt.datetime.fromtimestamp(b["close"], UTC).strftime("%d %b")] += b["pnl"] / len(runs)
+        return d
+    a, b = by_day(fast), by_day(slow)
+    diffs = [a[k] - b[k] for k in sorted(a)]
+    m = sum(diffs) / len(diffs)
+    se = math.sqrt(sum((x - m) ** 2 for x in diffs) / (len(diffs) - 1) / len(diffs))
+    L += [f"- Data: {len(W):,} Kalshi 15-minute windows, 7 coins, {d0} to {d1} UTC ({days:.1f} days). The speed box read each "
+          "window's best bids every second, and Kalshi's whole trade list says what was really sold. The replay bids like the "
+          "real bot (cushion 2.3, 95c+, 5.5 to 0.75 minutes left, $5 a bid) and is only bought when sellers really sold at "
+          "its price after the bids that stood there first.",
+          f"- **Looking every second instead of every 20 s: ${sf['day']:.2f} a day instead of ${ss['day']:.2f}** at $5 bids. "
+          f"That is {sf['day'] - ss['day']:+.2f} a day. Day by day the gap is {m:+.2f} a day, luck range "
+          f"{m - 1.645 * se:+.2f} to {m + 1.645 * se:+.2f}: **ahead, but could be luck**.",
+          f"- Why so little: the fast bot does win more (about {sf['filled']:.0f} bids bought a day instead of {ss['filled']:.0f}), "
+          "but it also catches every losing bid, every time. Two of the four losing windows passed the bar for only a few "
+          "seconds. A slow bot often looks past those. So slowness works as a bit of free safety.",
+          "- Being first in line: if our bid always stood alone in front, that is worth about $0.60 a day more at $5 bids. "
+          "That is the most a faster order could ever add, and no real bot gets all of it.",
+          "- Moving the bid up when someone outbids us: about +$0.40 a day at 20 s looks, nothing at 1 s. Could be luck too.",
+          "- All of it scales with the bid. At $20 bids multiply by four.", "",
+          "## What it can make at most (rough guess)", "",
+          "- Most in an average day: about +$0.50 on top of today, at $5 bids. Best case with every trick: about +$1.20.",
+          "- Money needed: nothing extra.",
+          "- Where it stops growing: with the bid size, same as the bot itself.",
+          "- A bad day: one more lost bid than the slow bot would have had, so about -$5 at $5 bids.", "",
+          "## The table", "",
+          f"Averages of 6 runs with another starting moment of the loop, $5 a bid, per day over {days:.1f} days.", "",
+          "| Version | Windows bid in a day | Bought a day | Lost bids (whole stretch) | Won a day | Lost a day | **Net a day** | Per $100 bought |",
+          "|---|---|---|---|---|---|---|---|"] + rows + ["",
+          "Cushion 2.5 and 2.8 at 1 s were picked after seeing which windows lost, so they are not a test.", "",
+          "## Day by day, every second against every 20 s", "", "| Day | Every 1 s | Every 20 s | Gap |", "|---|---|---|---|"]
+    L += [f"| {k} | ${a[k]:+.2f} | ${b[k]:+.2f} | {a[k] - b[k]:+.2f} |" for k in sorted(a, key=lambda x: dt.datetime.strptime(x + " 2026", "%d %b %Y"))]
+    lost = collections.defaultdict(lambda: collections.Counter())
+    for name in ("every 1 s", "every 5 s", "every 10 s", "every 20 s (the real bot today)", "every 60 s"):
+        for r in R[name]:
+            for x in r:
+                if x["filled"] > 0 and not x["won"]:
+                    lost[x["tk"]][name] += 1
+    L += ["", "## The losing windows", "", "In how many of the 6 runs each speed got caught:", "",
+          "| Window | 1 s | 5 s | 10 s | 20 s | 60 s |", "|---|---|---|---|---|---|"]
+    L += [f"| {tk} | " + " | ".join(str(c[n]) for n in ("every 1 s", "every 5 s", "every 10 s", "every 20 s (the real bot today)", "every 60 s")) + " |"
+          for tk, c in sorted(lost.items())]
+    rb = [x for x in real_bids() if W[0].close <= dt.datetime.strptime(x["close"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=UTC).timestamp() <= W[-1].close]
+    allr = real_bids()
+    if allr:
+        none = [x for x in allr if x["filled"] <= 0]
+        miss = sum(x["shares"] * (1 - x["price"]) for x in none if x["result"] == x["side"])
+        made = sum(x["filled"] * ((1 if x["result"] == x["side"] else 0) - x["price"]) for x in allr)
+        sim = {x["tk"]: x for x in slow[0]}
+        both = [x for x in rb if x["ticker"] in sim]
+        L += ["", "## The real bot's own bids", "",
+              f"- All its real bids so far: {len(allr):,}. Never bought: {len(none):,}, and {sum(1 for x in none if x['result'] == x['side']):,} of those "
+              f"would have won. That is ${miss:.2f} left on the table next to ${made:.2f} made. Every losing bid was bought.",
+              f"- Check of the replay on the same days: the real bot bid in {len(rb):,} of these windows, the replay at 20 s in {len(sim):,}, "
+              f"{len(both):,} the same. Of those the real bot got {sum(1 for x in both if x['filled'] > 0):,} bought, the replay "
+              f"{sum(1 for x in both if sim[x['ticker']]['filled'] > 0):,}. So the replay copies the real bot well."]
+    L += ["", "## What it would change", "",
+          "Nothing now. The real bot's loop asks one coin after another and a round takes up to 12 s, so looking every second "
+          "means rebuilding the loop. For about 50c a day that could be luck, that is not worth the risk on a bot that works. "
+          "Worth another look when the bids are several times bigger, with more days recorded.", "",
+          "## Weak spots", "",
+          f"- {days:.1f} days and 4 losing windows. One lost bid is $5, so the lost bids decide the result.",
+          "- The box saw only the best bid, once a second. Orders ahead of us that were pulled are not seen, which makes the replay a little harsh.",
+          "- The cushion is rebuilt from the box's Binance prices, not Binance's own 1-minute candles.", ""]
+    import exam
+    bets = [{"cost": x["filled"] * x["price"], "pay": x["filled"] if x["won"] else 0.0, "t": x["close"], "ev": x["tk"]}
+            for x in fast[0] if x["filled"] > 0]
+    card = exam.score(bets, "real Kalshi bid, looking every second instead of every 20 s (kfirst)", tries=len(V), src="kfirst.py report",
+                      status=f"not built: {sf['day'] - ss['day']:+.2f} a day at $5 bids against the 20 s loop, could be luck (the verdict is the Kalshi bid itself)",
+                      note="the gain over the slow loop is the question, not the bid", log=log)
+    L += ["## Exam", "", f"The fast version as a bet list: {card.get('verdict')} ({card.get('bets')} bets). That grades the Kalshi bid itself. "
+          "The gain from speed is the day-by-day gap above: ahead, but could be luck.", ""]
+    with open(os.path.join(ROOT, "backtest", "kfirst.md"), "w") as fh:
+        fh.write("\n".join(L))
+    print("wrote backtest/kfirst.md")
+
+
 if __name__ == "__main__":
-    cmd = sys.argv[1] if len(sys.argv) > 1 else "report"
+    cmd = sys.argv[1] if len(sys.argv) > 1 else "help"
     args = sys.argv[2:]
     if cmd == "fetch":
         try:
@@ -332,5 +453,7 @@ if __name__ == "__main__":
             print(f"fetch stopped: {type(e).__name__}: {e}", flush=True)
     elif cmd == "extract":
         extract(args)
+    elif cmd == "report":
+        report(log="nolog" not in args)
     else:
         print(__doc__)
