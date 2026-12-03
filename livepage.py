@@ -44,6 +44,18 @@ def money(x, sign=True):
     return (f"{'+' if x > 0 else '-' if x < 0 else ''}${abs(x):,.2f}") if sign else f"${x:,.2f}"
 
 
+def cmoney(x):
+    """Jan, 3 Dec ("can't you make profit text green"): GitHub pages can't color text, so a green or red dot."""
+    if x is None:
+        return "-"
+    return ("🟢 " if x > 0 else "🔴 " if x < 0 else "⚪ ") + money(x)
+
+
+def diffline(label, x):
+    """A line for the ```diff box at the top: GitHub paints '+' lines green and '-' lines red."""
+    return f"{'+' if (x or 0) > 0 else '-' if (x or 0) < 0 else ' '} {label}: {money(x)}"
+
+
 def state(b):
     if b.get("stopped"):
         return f"STOPPED ({b['stopped']['why']})"
@@ -57,21 +69,23 @@ def page(bots):
     out = ["# Real money bots (private)", "",
            "Only you can see this page. Same numbers as the old \"Real money\" block on the dashboard, from the bots' "
            "own notebooks.", "",
-           f"**All real bots together: {money(sum(b.get('pnl') or 0 for b in real))}**, "
-           f"today {money(sum(b.get('today') or 0 for b in real))}.", ""]
+           "```diff", diffline("All real bots, since the start", sum(b.get("pnl") or 0 for b in real)),
+           diffline("All real bots, today", sum(b.get("today") or 0 for b in real))]
+    out += [diffline(f"{b['label']}, since the start", b.get("pnl") or 0) for b in real]
+    out += ["```", ""]
     for b in bots:
         out += [f"## {b['label']}", "", f"*{state(b)}*. {b['say']}", ""]
-        rows = [("P&L since the start", money(b.get("pnl"))),
-                ("Today", f"{money(b.get('today'))} ({b.get('today_n') or 0} bets)"),
+        rows = [("P&L since the start", f"**{cmoney(b.get('pnl'))}**"),
+                ("Today", f"{cmoney(b.get('today'))} ({b.get('today_n') or 0} bets)"),
                 ("Finished bets", f"{b.get('finished', 0):,} ({b.get('won', 0):,} won, {b.get('lost', 0):,} lost)"),
                 ("Money put in", money(b.get("put_in"), False)),
-                ("Per $100 bet", money(b.get("per1"))),
+                ("Per $100 bet", cmoney(b.get("per1"))),
                 ("Account now", f"{money(b.get('bal_now'), False)} ({se(b.get('bal_at'))})" if b.get("bal_now") is not None else "-"),
                 ("Bet size", money(b.get("bet"), False) if isinstance(b.get("bet"), (int, float)) else str(b.get("bet") or "-")),
                 ("Open bets", f"{b.get('open_n', 0)} ({money(b.get('open_cost'), False)} out)")]
         if b.get("twin"):
             rows.append((f"Paper twin {b['twin']}, same time",
-                         f"{money(b.get('twin_pnl'))} on {b.get('twin_n', 0):,} bets"
+                         f"{cmoney(b.get('twin_pnl'))} on {b.get('twin_n', 0):,} bets"
                          + (f", {money(b['twin_per1'])} per $100" if b.get("twin_per1") is not None else "")))
         rows.append(("Last heard", se(b.get("last_seen"))))
         out += ["| | |", "|---|---|"] + [f"| {k} | {v} |" for k, v in rows] + [""]
@@ -79,7 +93,7 @@ def page(bots):
             out += ["Last finished bets:", ""]
             for r in b["recent"]:
                 how = f" ({r['n']:g} shares at {r['p']:g}c)" if r.get("n") and r.get("p") is not None else ""
-                out.append(f"- {se(r['at'])}: {r['t']}, bet {money(r.get('cost'), False)}{how}, {money(r.get('pnl'))}")
+                out.append(f"- {se(r['at'])}: {r['t']}, bet {money(r.get('cost'), False)}{how}, {cmoney(r.get('pnl'))}")
             out.append("")
         if b.get("open_list"):
             out += ["Open bets:", ""]
