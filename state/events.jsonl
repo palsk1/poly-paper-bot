@@ -61276,3 +61276,5 @@
 {"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC030515-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-03T10:17:43Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC030515-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-03T10:17:43Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.08, "price": 0.992, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC030515-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-03T10:17:43Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.3, "price": 0.97, "side": "yes", "through": true, "ticker": "KXPALLADIUM15M-26DEC030530-30", "track": "kc_maker_fxmetal", "ts": "2026-12-03T10:32:42Z", "type": "kmaker_fill"}
+{"pnl": 16.5, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26DEC03WEHDE-WEH", "track": "tennis_set", "ts": "2026-12-03T10:32:44Z", "type": "econ_settle"}
