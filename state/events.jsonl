@@ -60213,3 +60213,16 @@
 {"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXSAUDIPLSPREAD-26DEC04NEOAKH-AKH2", "track": "kalshi_patient", "ts": "2026-12-03T03:10:35Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.94, "shares": 10, "side": "yes", "ticker": "KXLULUCC-26DEC07-T65", "track": "kalshi_patient", "ts": "2026-12-03T03:10:35Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXNFLRECYDS-26DEC03KCLAR-LARTATWELL8-50", "track": "kalshi_patient", "ts": "2026-12-03T03:10:35Z", "type": "kpatient_order"}
+{"outcome": "Draw", "pnl": -1.7053, "price": 0.0, "reason": "resolved", "title": "Will Colon de Santa Fe vs. CSD Tristan Suarez end in a draw?", "token": "92143107568916300536346999142733536979526612674754168835179302033585306146127", "track": "soccer_draw", "ts": "2026-12-03T03:11:05Z", "type": "paper_close"}
+{"minutes_left": 2.88, "price": 0.985, "queue": 7531.88, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC022215-15", "track": "kc_maker", "ts": "2026-12-03T03:12:07Z", "type": "kmaker_order"}
+{"minutes_left": 2.88, "price": 0.985, "queue": 7531.88, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC022215-15", "track": "kc_maker_safe", "ts": "2026-12-03T03:12:07Z", "type": "kmaker_order"}
+{"minutes_left": 2.88, "price": 0.985, "queue": 7531.88, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC022215-15", "track": "kc_maker_safe_usd", "ts": "2026-12-03T03:12:07Z", "type": "kmaker_order"}
+{"minutes_left": 2.88, "price": 0.985, "queue": 7531.88, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC022215-15", "track": "kc_maker_mid", "ts": "2026-12-03T03:12:07Z", "type": "kmaker_order"}
+{"minutes_left": 2.88, "price": 0.985, "queue": 7531.88, "shares": 19, "side": "yes", "ticker": "KXBTC15M-26DEC022215-15", "track": "kc_maker_pct", "ts": "2026-12-03T03:12:07Z", "type": "kmaker_order"}
+{"minutes_left": 2.88, "price": 0.968, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXDOGE15M-26DEC022215-15", "track": "kc_maker", "ts": "2026-12-03T03:12:08Z", "type": "kmaker_order"}
+{"minutes_left": 2.88, "price": 0.968, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXDOGE15M-26DEC022215-15", "track": "kc_maker_safe", "ts": "2026-12-03T03:12:08Z", "type": "kmaker_order"}
+{"minutes_left": 2.88, "price": 0.968, "queue": 0, "shares": 19, "side": "yes", "ticker": "KXDOGE15M-26DEC022215-15", "track": "kc_maker_pct", "ts": "2026-12-03T03:12:08Z", "type": "kmaker_order"}
+{"minutes_left": 2.88, "price": 0.986, "queue": 1563.65, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC022215-15", "track": "kc_maker", "ts": "2026-12-03T03:12:09Z", "type": "kmaker_order"}
+{"minutes_left": 2.88, "price": 0.986, "queue": 1563.65, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC022215-15", "track": "kc_maker_safe", "ts": "2026-12-03T03:12:09Z", "type": "kmaker_order"}
+{"minutes_left": 2.88, "price": 0.986, "queue": 1563.65, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC022215-15", "track": "kc_maker_mid", "ts": "2026-12-03T03:12:09Z", "type": "kmaker_order"}
+{"minutes_left": 2.88, "price": 0.986, "queue": 1563.65, "shares": 19, "side": "yes", "ticker": "KXETH15M-26DEC022215-15", "track": "kc_maker_pct", "ts": "2026-12-03T03:12:09Z", "type": "kmaker_order"}
