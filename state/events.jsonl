@@ -61592,3 +61592,4 @@
 {"kind": "other", "price": 0.94, "shares": 10, "side": "yes", "ticker": "KXTOPALBUM-26DEC12-GRA", "track": "kalshi_patient", "ts": "2026-12-03T13:04:04Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXNCAAMBGAME-26DEC05TXSTHOU-TXST", "track": "kalshi_patient", "ts": "2026-12-03T13:04:04Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXNCAAFSPREAD-26DEC04SDSUBSU-SDSU7", "track": "kalshi_patient", "ts": "2026-12-03T13:04:04Z", "type": "kpatient_order"}
+{"pnl": 20.36, "side": "yes", "ticker": "KXWTACHALLENGERMATCH-26DEC03PODFAL-FAL", "track": "tennis_set", "ts": "2026-12-03T13:07:08Z", "type": "econ_settle"}
