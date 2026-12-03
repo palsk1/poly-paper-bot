@@ -103,16 +103,10 @@
   "2026-12-03": {
    "failed": 0,
    "muted": 119,
-   "sent": 19
+   "sent": 20
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 1 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-23T03:46:13Z"
-  },
   {
    "result": "sent",
    "title": "[fade_rally] bought 2 (practice money)",
@@ -1306,6 +1300,12 @@
    "title": "[crypto_late] bought 1 (practice money)",
    "track": "crypto_late",
    "ts": "2026-12-03T20:22:02Z"
+  },
+  {
+   "result": "sent",
+   "title": "[crypto_late] bought 2 (practice money)",
+   "track": "crypto_late",
+   "ts": "2026-12-03T20:27:07Z"
   }
  ]
 }
