@@ -61964,3 +61964,5 @@
 {"filled": 10.0, "pnl": 0.14, "price": 0.986, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC031015-15", "track": "kc_maker_mid_fast", "ts": "2026-12-03T15:17:34Z", "type": "kmaker_fill"}
 {"filled": 18.0, "pnl": 0.36, "price": 0.98, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC031015-15", "track": "kc_maker_pct", "ts": "2026-12-03T15:17:34Z", "type": "kmaker_fill"}
 {"filled": 3.56, "pnl": 0.057, "price": 0.984, "side": "yes", "through": false, "ticker": "KXHYPE15M-26DEC031015-15", "track": "kc_maker_pct", "ts": "2026-12-03T15:17:34Z", "type": "kmaker_fill"}
+{"fee": 0.0049, "outcome": "Up", "price": 0.89, "shares": 5, "title": "Bitcoin Up or Down - December 3, 10:00AM-11:00AM ET", "token": "727582179011492867840653645965624749820412954848911468154989045925271306240", "track": "crypto_late", "ts": "2026-12-03T15:22:13Z", "type": "paper_buy"}
+{"fee": 0.0028, "outcome": "Up", "price": 0.94, "shares": 5, "title": "Ethereum Up or Down - December 3, 10:00AM-11:00AM ET", "token": "591551108687230007123522988050348897293229688547890286909421231101431513088", "track": "crypto_late", "ts": "2026-12-03T15:22:13Z", "type": "paper_buy"}
