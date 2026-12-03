@@ -61899,3 +61899,4 @@
 {"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": false, "ticker": "KXHYPE15M-26DEC030945-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-03T14:47:24Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC030945-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-03T14:47:24Z", "type": "kmaker_fill"}
 {"pnl": 11.99, "side": "yes", "ticker": "KXWTACHALLENGERMATCH-26DEC03DODHOD-HOD", "track": "tennis_set", "ts": "2026-12-03T14:47:25Z", "type": "econ_settle"}
+{"fee": 0.0028, "outcome": "Up", "price": 0.941, "shares": 5, "title": "BNB Up or Down - December 3, 9:00AM-10:00AM ET", "token": "799970640064359837376326615802412848375399199215496960958472411786059448320", "track": "crypto_late", "ts": "2026-12-03T14:52:28Z", "type": "paper_buy"}
