@@ -1626,6 +1626,25 @@ def buy_candidates(tracks, name, cands, limit):
             why(name, "too many bets on this theme")
             continue
         px, shares, how = quote(c["token"], "buy", n, c["market"])
+        if r.get("bet_share") and px is not None and how == "book":
+            # bet a share of the pot instead of 5 shares, so the bet grows and shrinks with it (crypto_late, 4 Dec,
+            # Jan: "make this one bet % based off pot"). Pot = free cash + what the open bets cost. Re-walks the same
+            # book for the bigger size, so the price is what that many shares really cost.
+            pot = tr["cash"] + open_cost(tr)
+            usd = min(r.get("max_usd_per_bet", 50), pot * r["bet_share"], tr["cash"])
+            want = int(usd / px)
+            if want < n:
+                why(name, "out of cash")
+                break
+            bk = (LAST_BOOK.get(c["token"]) or (0, None))[1]
+            px2 = walk(bk["asks"], want) if bk and bk.get("asks") else None
+            while want > n and (px2 is None or want * px2 > usd + EPS):
+                want -= 1   # a thin book or a deeper price: buy fewer shares, never more than the share of the pot
+                px2 = walk(bk["asks"], want) if bk and bk.get("asks") else None
+            if px2 is None:
+                px2 = px     # the 5 shares already priced
+                want = n
+            px, shares = px2, want
         if how != "book" and tc["source"] == "endgame":
             continue  # bug fix 2026-11-09: a decided market with no asks on the book can't be bought; the listed price is stale
         lo = r.get("min_price", 0.0)
