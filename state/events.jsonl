@@ -63485,3 +63485,8 @@
 {"kind": "sports", "price": 0.92, "shares": 10, "side": "yes", "ticker": "KXNFL1HTOTAL-26DEC06DETATL-15", "track": "kalshi_patient", "ts": "2026-12-04T00:49:24Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.94, "shares": 10, "side": "yes", "ticker": "KXNCAAWBGAME-26DEC06LCHIISU-ISU", "track": "kalshi_patient", "ts": "2026-12-04T00:49:24Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXECONSTATCPICORE-26NOV-T0.0", "track": "kalshi_patient", "ts": "2026-12-04T00:49:24Z", "type": "kpatient_order"}
+{"minutes_left": 5.26, "price": 0.956, "queue": 455.0, "shares": 10, "side": "no", "ticker": "KXETH15M-26DEC032000-00", "track": "kc_maker", "ts": "2026-12-04T00:54:45Z", "type": "kmaker_order"}
+{"minutes_left": 5.26, "price": 0.956, "queue": 455.0, "shares": 20, "side": "no", "ticker": "KXETH15M-26DEC032000-00", "track": "kc_maker_pct", "ts": "2026-12-04T00:54:46Z", "type": "kmaker_order"}
+{"filled": 10.0, "price": 0.91, "side": "no", "through": true, "ticker": "KXNFLFG-26DEC03KCLAR-KC4", "track": "kalshi_patient", "ts": "2026-12-04T00:54:48Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.93, "side": "no", "through": true, "ticker": "KXNHLGOAL-26DEC03MINLA-MINMBOLDY12-2", "track": "kalshi_patient", "ts": "2026-12-04T00:54:48Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.92, "side": "no", "through": true, "ticker": "KXUFCMOV-26DEC05ADEKOP-KOPDEC", "track": "kalshi_patient", "ts": "2026-12-04T00:54:50Z", "type": "kpatient_fill"}
