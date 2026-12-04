@@ -2,7 +2,7 @@
  "delta": {
   "G": [
    162,
-   377
+   389
   ],
   "S:andy burnham": [
    8,
@@ -42,7 +42,7 @@
   ],
   "S:jensen huang": [
    6,
-   14
+   26
   ],
   "S:joe rogan experience": [
    7,
@@ -484,16 +484,40 @@
    0,
    1
   ],
+  "ST:jensen huang|401k/stock market": [
+   0,
+   1
+  ],
   "ST:jensen huang|affair/spy": [
    1,
+   2
+  ],
+  "ST:jensen huang|ai (30+ times)": [
+   0,
+   1
+  ],
+  "ST:jensen huang|apology": [
+   0,
+   1
+  ],
+  "ST:jensen huang|billion/million/trillion (30+ times)": [
+   0,
    1
   ],
   "ST:jensen huang|blackwell": [
    1,
-   1
+   2
   ],
   "ST:jensen huang|china (5+ times)": [
    1,
+   1
+  ],
+  "ST:jensen huang|china/chinese": [
+   0,
+   1
+  ],
+  "ST:jensen huang|colette/kress": [
+   0,
    1
   ],
   "ST:jensen huang|congress (5+ times)": [
@@ -524,6 +548,10 @@
    1,
    1
   ],
+  "ST:jensen huang|my family": [
+   0,
+   1
+  ],
   "ST:jensen huang|national security": [
    1,
    1
@@ -532,11 +560,23 @@
    0,
    1
   ],
+  "ST:jensen huang|si/super intelligence": [
+   0,
+   1
+  ],
   "ST:jensen huang|taiwan": [
    0,
    1
   ],
+  "ST:jensen huang|trump": [
+   0,
+   1
+  ],
   "ST:jensen huang|trump (5+ times)": [
+   0,
+   1
+  ],
+  "ST:jensen huang|vera rubin": [
    0,
    1
   ],
@@ -1436,13 +1476,17 @@
    0,
    1
   ],
+  "T:401k/stock market": [
+   0,
+   1
+  ],
   "T:adobe": [
    0,
    1
   ],
   "T:affair/spy": [
    1,
-   2
+   3
   ],
   "T:afford/affordability/affordable": [
    2,
@@ -1462,6 +1506,10 @@
   ],
   "T:agent/agentic#40+": [
    1,
+   1
+  ],
+  "T:ai (30+ times)": [
+   0,
    1
   ],
   "T:ai#25+": [
@@ -1511,6 +1559,10 @@
   "T:anthropic/claude": [
    1,
    2
+  ],
+  "T:apology": [
+   0,
+   1
   ],
   "T:apple/tim cook": [
    0,
@@ -1584,6 +1636,10 @@
    0,
    1
   ],
+  "T:billion/million/trillion (30+ times)": [
+   0,
+   1
+  ],
   "T:billion/million/trillion#5+": [
    1,
    2
@@ -1598,7 +1654,7 @@
   ],
   "T:blackwell": [
    2,
-   2
+   3
   ],
   "T:blockade": [
    0,
@@ -1682,7 +1738,7 @@
   ],
   "T:china/chinese": [
    1,
-   2
+   3
   ],
   "T:china/russia (15+ times)": [
    0,
@@ -1714,6 +1770,10 @@
   ],
   "T:cognitive": [
    1,
+   1
+  ],
+  "T:colette/kress": [
+   0,
    1
   ],
   "T:community": [
@@ -2232,6 +2292,10 @@
    0,
    1
   ],
+  "T:my family": [
+   0,
+   1
+  ],
   "T:national security": [
    1,
    1
@@ -2482,7 +2546,7 @@
   ],
   "T:si/super intelligence": [
    1,
-   1
+   2
   ],
   "T:si/superintelligence": [
    0,
@@ -2614,7 +2678,7 @@
   ],
   "T:trump": [
    1,
-   6
+   7
   ],
   "T:trump (5+ times)": [
    0,
@@ -2638,7 +2702,7 @@
   ],
   "T:vera rubin": [
    1,
-   1
+   2
   ],
   "T:veto": [
    1,
@@ -2715,6 +2779,10 @@
   "W:trump-weekly-mentions": [
    5,
    10
+  ],
+  "W:what will jensen huang say gtc washington d c keynote": [
+   0,
+   12
   ],
   "W:what will jensen huang say senate hearing": [
    6,
@@ -3748,6 +3816,54 @@
    1,
    1
   ],
+  "WT:what will jensen huang say gtc washington d c keynote|401k/stock market": [
+   0,
+   1
+  ],
+  "WT:what will jensen huang say gtc washington d c keynote|affair/spy": [
+   0,
+   1
+  ],
+  "WT:what will jensen huang say gtc washington d c keynote|ai (30+ times)": [
+   0,
+   1
+  ],
+  "WT:what will jensen huang say gtc washington d c keynote|apology": [
+   0,
+   1
+  ],
+  "WT:what will jensen huang say gtc washington d c keynote|billion/million/trillion (30+ times)": [
+   0,
+   1
+  ],
+  "WT:what will jensen huang say gtc washington d c keynote|blackwell": [
+   0,
+   1
+  ],
+  "WT:what will jensen huang say gtc washington d c keynote|china/chinese": [
+   0,
+   1
+  ],
+  "WT:what will jensen huang say gtc washington d c keynote|colette/kress": [
+   0,
+   1
+  ],
+  "WT:what will jensen huang say gtc washington d c keynote|my family": [
+   0,
+   1
+  ],
+  "WT:what will jensen huang say gtc washington d c keynote|si/super intelligence": [
+   0,
+   1
+  ],
+  "WT:what will jensen huang say gtc washington d c keynote|trump": [
+   0,
+   1
+  ],
+  "WT:what will jensen huang say gtc washington d c keynote|vera rubin": [
+   0,
+   1
+  ],
   "WT:what will jensen huang say senate hearing|affair/spy": [
    1,
    1
@@ -4449,6 +4565,18 @@
   "7288814": 1795478340,
   "7288815": 1795478340,
   "7288816": 1795478340,
+  "7300516": 1796169540,
+  "7300517": 1796169540,
+  "7300518": 1796169540,
+  "7300519": 1796169540,
+  "7300520": 1796169540,
+  "7300521": 1796169540,
+  "7300522": 1796169540,
+  "7300523": 1796169540,
+  "7300524": 1796169540,
+  "7300525": 1796169540,
+  "7300526": 1796169540,
+  "7300527": 1796169540,
   "7371780": 1796014740,
   "7371781": 1796014740,
   "7371782": 1796014740,
@@ -4492,5 +4620,5 @@
   "7550189": 1796360340,
   "7550190": 1796360340
  },
- "synced": 1796366233
+ "synced": 1796368073
 }
