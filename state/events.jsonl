@@ -66385,3 +66385,4 @@
 {"filled": 3.54, "price": 0.94, "side": "no", "through": true, "ticker": "KXNASDAQ100-26DEC04H1600-T27399.9900", "track": "kalshi_patient", "ts": "2026-12-04T17:33:25Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.97, "side": "no", "through": true, "ticker": "KXNCAAMBGAME-26DEC06SEMOSLU-SEMO", "track": "kalshi_patient", "ts": "2026-12-04T17:33:26Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXSILVERW-26DEC0417-T46.99", "track": "kalshi_patient", "ts": "2026-12-04T17:33:29Z", "type": "kpatient_fill"}
+{"minutes_left": 7.08, "price": 0.989, "queue": 10.0, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC041245-45", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-04T17:37:58Z", "type": "kmaker_order"}
