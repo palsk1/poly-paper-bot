@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-04T15:44:03Z",
- "last_window": "2026-12-04T15:45:00Z",
- "looks": 1691,
+ "last_look": "2026-12-04T15:59:03Z",
+ "last_window": "2026-12-04T16:00:00Z",
+ "looks": 1710,
  "orders": {
   "KXAUDUSD15M-26DEC041015-30": {
    "ask": 0.99,
@@ -213,27 +213,6 @@
    "ticker": "KXGOLD15M-26DEC041045-45",
    "title": "Gold price up in next 15 mins? (Target Price: $3,717.84)"
   },
-  "KXPALLADIUM15M-26DEC040800-00": {
-   "ask": 0.99,
-   "bid": 0.98,
-   "close": "2026-12-04T13:00:00Z",
-   "cost": 9.8,
-   "fast": true,
-   "front": false,
-   "kalshi_z": 2.35,
-   "minutes_left": 5.5,
-   "outcome": "yes",
-   "placed": "2026-12-04T12:54:32Z",
-   "price": 0.98,
-   "queue": 255.13,
-   "series": "KXPALLADIUM15M",
-   "shares": 10,
-   "side": "yes",
-   "spot_z": null,
-   "strike": 939.977,
-   "ticker": "KXPALLADIUM15M-26DEC040800-00",
-   "title": "Palladium price up in next 15 mins? (Target Price: $939.977)"
-  },
   "KXPALLADIUM15M-26DEC040815-15": {
    "ask": 0.99,
    "bid": 0.98,
@@ -444,26 +423,26 @@
    "ticker": "KXSILVER15M-26DEC041045-45",
    "title": "Silver price up in next 15 mins? (Target Price: $45.211)"
   },
-  "KXUSDJPY15M-26DEC040800-30": {
-   "ask": 0.97,
-   "bid": 0.96,
-   "close": "2026-12-04T13:00:00Z",
-   "cost": 9.6,
+  "KXUSDJPY15M-26DEC041100-30": {
+   "ask": 0.99,
+   "bid": 0.98,
+   "close": "2026-12-04T16:00:00Z",
+   "cost": 9.8,
    "fast": true,
    "front": false,
-   "kalshi_z": 2.32,
-   "minutes_left": 2.0,
+   "kalshi_z": 2.36,
+   "minutes_left": 2.5,
    "outcome": "no",
-   "placed": "2026-12-04T12:58:05Z",
-   "price": 0.96,
-   "queue": 3.6,
+   "placed": "2026-12-04T15:57:36Z",
+   "price": 0.98,
+   "queue": 108.02,
    "series": "KXUSDJPY15M",
    "shares": 10,
    "side": "no",
    "spot_z": null,
-   "strike": 161.053,
-   "ticker": "KXUSDJPY15M-26DEC040800-30",
-   "title": "USD/JPY price up in next 15 mins? (Target price: 161.053)"
+   "strike": 160.596,
+   "ticker": "KXUSDJPY15M-26DEC041100-30",
+   "title": "USD/JPY price up in next 15 mins? (Target price: 160.596)"
   }
  }
 }
