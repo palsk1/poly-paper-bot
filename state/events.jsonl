@@ -66050,3 +66050,4 @@
 {"filled": 10.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXBUNDESLIGASCORE-26DEC04BMUPAD-BMU3PAD2", "track": "kalshi_patient", "ts": "2026-12-04T15:35:20Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.93, "side": "yes", "through": true, "ticker": "KXCBDECISIONCANADA-26DEC-H25", "track": "kalshi_patient", "ts": "2026-12-04T15:35:20Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.93, "side": "yes", "through": true, "ticker": "KXINXU-26DEC04H1600-T7254.9999", "track": "kalshi_patient", "ts": "2026-12-04T15:35:21Z", "type": "kpatient_fill"}
+{"pnl": 0.8, "price": 0.92, "shares": 10.0, "side": "no", "ticker": "KXBOXING-26DEC04MCINTYWAITAI-WAITAI", "track": "kalshi_patient", "ts": "2026-12-04T15:38:16Z", "type": "kpatient_result"}
