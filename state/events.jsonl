@@ -65584,3 +65584,26 @@
 {"minutes_left": 3.14, "price": 0.993, "queue": 0, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC040745-45", "track": "kc_maker_mid", "ts": "2026-12-04T12:41:56Z", "type": "kmaker_order"}
 {"minutes_left": 3.14, "price": 0.993, "queue": 0, "shares": 23, "side": "no", "ticker": "KXXRP15M-26DEC040745-45", "track": "kc_maker_pct", "ts": "2026-12-04T12:41:56Z", "type": "kmaker_order"}
 {"minutes_left": 3.14, "price": 0.993, "queue": 0, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC040745-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-04T12:41:56Z", "type": "kmaker_order"}
+{"outcome": "Draw", "pnl": 3.96, "price": 1.0, "reason": "resolved", "title": "Will Bali United vs. PSM Makassar end in a draw?", "token": "54913402436690134384228326813435941762526899319763517343839329920673921905705", "track": "soccer_draw", "ts": "2026-12-04T12:45:53Z", "type": "paper_close"}
+{"filled": 3.24, "pnl": 0.0648, "price": 0.98, "side": "yes", "through": true, "ticker": "KXPALLADIUM15M-26DEC040745-45", "track": "kc_maker_fxmetal", "ts": "2026-12-04T12:47:44Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": false, "ticker": "KXEURUSD15M-26DEC040745-30", "track": "kc_maker_fxmetal", "ts": "2026-12-04T12:47:45Z", "type": "kmaker_fill"}
+{"filled": 3.24, "pnl": 0.0648, "price": 0.98, "side": "yes", "through": true, "ticker": "KXPALLADIUM15M-26DEC040745-45", "track": "kc_maker_fxmetal_nolast", "ts": "2026-12-04T12:47:45Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": false, "ticker": "KXEURUSD15M-26DEC040745-30", "track": "kc_maker_fxmetal_nolast", "ts": "2026-12-04T12:47:45Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.31, "price": 0.969, "side": "no", "through": true, "ticker": "KXETH15M-26DEC040745-45", "track": "kc_maker", "ts": "2026-12-04T12:47:46Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.14, "price": 0.986, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC040745-45", "track": "kc_maker", "ts": "2026-12-04T12:47:47Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.1, "price": 0.99, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC040745-45", "track": "kc_maker", "ts": "2026-12-04T12:47:47Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.07, "price": 0.993, "side": "no", "through": true, "ticker": "KXXRP15M-26DEC040745-45", "track": "kc_maker", "ts": "2026-12-04T12:47:48Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.14, "price": 0.986, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC040745-45", "track": "kc_maker_mid", "ts": "2026-12-04T12:47:48Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.1, "price": 0.99, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC040745-45", "track": "kc_maker_mid", "ts": "2026-12-04T12:47:48Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.07, "price": 0.993, "side": "no", "through": true, "ticker": "KXXRP15M-26DEC040745-45", "track": "kc_maker_mid", "ts": "2026-12-04T12:47:48Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.12, "price": 0.988, "side": "no", "through": true, "ticker": "KXXRP15M-26DEC040745-45", "track": "kc_maker_mid_fast", "ts": "2026-12-04T12:47:48Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.11, "price": 0.989, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC040745-45", "track": "kc_maker_mid_fast", "ts": "2026-12-04T12:47:48Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.06, "price": 0.994, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC040745-45", "track": "kc_maker_mid_fast", "ts": "2026-12-04T12:47:48Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.12, "price": 0.988, "side": "no", "through": true, "ticker": "KXETH15M-26DEC040745-45", "track": "kc_maker_mid_fast", "ts": "2026-12-04T12:47:48Z", "type": "kmaker_fill"}
+{"filled": 23.0, "pnl": 0.713, "price": 0.969, "side": "no", "through": true, "ticker": "KXETH15M-26DEC040745-45", "track": "kc_maker_pct", "ts": "2026-12-04T12:47:48Z", "type": "kmaker_fill"}
+{"filled": 23.0, "pnl": 0.322, "price": 0.986, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC040745-45", "track": "kc_maker_pct", "ts": "2026-12-04T12:47:48Z", "type": "kmaker_fill"}
+{"filled": 23.0, "pnl": 0.23, "price": 0.99, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC040745-45", "track": "kc_maker_pct", "ts": "2026-12-04T12:47:48Z", "type": "kmaker_fill"}
+{"filled": 23.0, "pnl": 0.161, "price": 0.993, "side": "no", "through": true, "ticker": "KXXRP15M-26DEC040745-45", "track": "kc_maker_pct", "ts": "2026-12-04T12:47:48Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.1, "price": 0.99, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC040745-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-04T12:47:48Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.07, "price": 0.993, "side": "no", "through": true, "ticker": "KXXRP15M-26DEC040745-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-04T12:47:48Z", "type": "kmaker_fill"}
+{"player": "Ivan Ivanov", "price": 0.73, "set1": "6-3", "set2_games": 0, "shares": 34, "ticker": "KXATPCHALLENGERMATCH-26DEC04IVAWIS-IVA", "track": "tennis_set", "ts": "2026-12-04T12:47:50Z", "type": "ktennis_buy"}
