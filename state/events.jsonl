@@ -67574,3 +67574,11 @@
 {"filled": 21.0, "pnl": 0.063, "price": 0.997, "side": "yes", "through": true, "ticker": "KXXRP15M-26DEC041830-30", "track": "kc_maker_pct", "ts": "2026-12-04T23:32:31Z", "type": "kmaker_fill"}
 {"outcome": "No", "pnl": -3.4607, "price": 0.0, "reason": "resolved", "title": "Will Ethereum dip to $1,300 in December?", "token": "786677629972969649066542041800462193458762196564483901930435194598480412673", "track": "w_albert_1953", "ts": "2026-12-04T23:35:37Z", "type": "paper_close"}
 {"outcome": "No", "pnl": -3.4607, "price": 0.0, "reason": "resolved", "title": "Will Ethereum dip to $1,300 in December?", "token": "786677629972969649066542041800462193458762196564483901930435194598480412673", "track": "wb_albert_1953", "ts": "2026-12-04T23:35:37Z", "type": "paper_close"}
+{"minutes_left": 2.52, "price": 0.988, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXBNB15M-26DEC041845-45", "track": "kc_maker", "ts": "2026-12-04T23:42:29Z", "type": "kmaker_order"}
+{"minutes_left": 2.52, "price": 0.988, "queue": 0, "shares": 21, "side": "yes", "ticker": "KXBNB15M-26DEC041845-45", "track": "kc_maker_pct", "ts": "2026-12-04T23:42:29Z", "type": "kmaker_order"}
+{"minutes_left": 2.52, "price": 0.995, "queue": 17012.97, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC041845-45", "track": "kc_maker", "ts": "2026-12-04T23:42:30Z", "type": "kmaker_order"}
+{"minutes_left": 2.52, "price": 0.995, "queue": 17012.97, "shares": 21, "side": "yes", "ticker": "KXBTC15M-26DEC041845-45", "track": "kc_maker_pct", "ts": "2026-12-04T23:42:30Z", "type": "kmaker_order"}
+{"minutes_left": 2.52, "price": 0.966, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXDOGE15M-26DEC041845-45", "track": "kc_maker", "ts": "2026-12-04T23:42:30Z", "type": "kmaker_order"}
+{"minutes_left": 2.52, "price": 0.966, "queue": 0, "shares": 22, "side": "yes", "ticker": "KXDOGE15M-26DEC041845-45", "track": "kc_maker_pct", "ts": "2026-12-04T23:42:31Z", "type": "kmaker_order"}
+{"minutes_left": 2.52, "price": 0.985, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC041845-45", "track": "kc_maker", "ts": "2026-12-04T23:42:32Z", "type": "kmaker_order"}
+{"minutes_left": 2.52, "price": 0.985, "queue": 0, "shares": 21, "side": "yes", "ticker": "KXETH15M-26DEC041845-45", "track": "kc_maker_pct", "ts": "2026-12-04T23:42:32Z", "type": "kmaker_order"}
