@@ -64984,3 +64984,12 @@
 {"filled": 10.0, "price": 0.94, "side": "yes", "through": true, "ticker": "KXSOLD-26DEC0404-T65.9999", "track": "kalshi_patient", "ts": "2026-12-04T09:03:17Z", "type": "kpatient_fill"}
 {"fee": 0.0249, "outcome": "No", "price": 0.888, "shares": 5, "title": "Will OpenAI's valuation hit (LOW) $750B by December 31?", "token": "31169157350044886410804803726210046121788159136957481415198375019882598967353", "track": "panic_fade", "ts": "2026-12-04T09:04:11Z", "type": "paper_buy"}
 {"pnl": 0.6, "price": 0.94, "shares": 10.0, "side": "yes", "ticker": "KXSOLD-26DEC0404-T65.9999", "track": "kalshi_patient", "ts": "2026-12-04T09:07:29Z", "type": "kpatient_result"}
+{"outcome": "Down", "pnl": 0.3467, "price": 1.0, "reason": "resolved", "title": "BNB Up or Down - December 4, 3:00AM-4:00AM ET", "token": "750706705146557658192096206175949368693916578170660967683079725806465843201", "track": "crypto_late", "ts": "2026-12-04T09:10:54Z", "type": "paper_close"}
+{"minutes_left": 2.9, "price": 0.992, "queue": 5713.68, "shares": 10, "side": "no", "ticker": "KXBTC15M-26DEC040415-15", "track": "kc_maker", "ts": "2026-12-04T09:12:06Z", "type": "kmaker_order"}
+{"minutes_left": 2.9, "price": 0.992, "queue": 5713.68, "shares": 21, "side": "no", "ticker": "KXBTC15M-26DEC040415-15", "track": "kc_maker_pct", "ts": "2026-12-04T09:12:06Z", "type": "kmaker_order"}
+{"minutes_left": 2.9, "price": 0.98, "queue": 35.65, "shares": 10, "side": "no", "ticker": "KXDOGE15M-26DEC040415-15", "track": "kc_maker", "ts": "2026-12-04T09:12:07Z", "type": "kmaker_order"}
+{"minutes_left": 2.9, "price": 0.98, "queue": 35.65, "shares": 21, "side": "no", "ticker": "KXDOGE15M-26DEC040415-15", "track": "kc_maker_pct", "ts": "2026-12-04T09:12:07Z", "type": "kmaker_order"}
+{"minutes_left": 2.9, "price": 0.985, "queue": 969.69, "shares": 10, "side": "no", "ticker": "KXETH15M-26DEC040415-15", "track": "kc_maker", "ts": "2026-12-04T09:12:08Z", "type": "kmaker_order"}
+{"minutes_left": 2.9, "price": 0.985, "queue": 969.69, "shares": 21, "side": "no", "ticker": "KXETH15M-26DEC040415-15", "track": "kc_maker_pct", "ts": "2026-12-04T09:12:08Z", "type": "kmaker_order"}
+{"minutes_left": 2.9, "price": 0.954, "queue": 0, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC040415-15", "track": "kc_maker", "ts": "2026-12-04T09:12:10Z", "type": "kmaker_order"}
+{"minutes_left": 2.9, "price": 0.954, "queue": 0, "shares": 22, "side": "no", "ticker": "KXXRP15M-26DEC040415-15", "track": "kc_maker_pct", "ts": "2026-12-04T09:12:10Z", "type": "kmaker_order"}
