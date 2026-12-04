@@ -65044,3 +65044,17 @@
 {"minutes_left": 2.9, "price": 0.977, "queue": 0, "shares": 22, "side": "yes", "ticker": "KXDOGE15M-26DEC040445-45", "track": "kc_maker_pct", "ts": "2026-12-04T09:42:07Z", "type": "kmaker_order"}
 {"minutes_left": 2.9, "price": 0.997, "queue": 1.0, "shares": 10, "side": "yes", "ticker": "KXZEC15M-26DEC040445-45", "track": "kc_maker_safe_usd_new", "ts": "2026-12-04T09:42:10Z", "type": "kmaker_order"}
 {"player": "Luka Talan Lopatic", "price": 0.78, "set1": "6-2", "set2_games": 0, "shares": 32, "ticker": "KXATPCHALLENGERMATCH-26DEC04TALLOG-TAL", "track": "tennis_set", "ts": "2026-12-04T09:42:11Z", "type": "ktennis_buy"}
+{"cost": 3.6101, "title": "Will the price of Ethereum be between $1,500 and $1,600 on December 7?", "token": "33327814887959461556198995281601548821747539373171562432433160849691324042664", "track": "crypto_no", "ts": "2026-12-04T09:54:18Z", "type": "skip_no_cash"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXAUDUSD15M-26DEC040445-30", "track": "kc_maker_fxmetal", "ts": "2026-12-04T09:54:37Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.11, "price": 0.989, "side": "yes", "through": true, "ticker": "KXGOLD15M-26DEC040445-45", "track": "kc_maker_fxmetal", "ts": "2026-12-04T09:54:37Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXAUDUSD15M-26DEC040445-30", "track": "kc_maker_fxmetal_nolast", "ts": "2026-12-04T09:54:37Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.13, "price": 0.987, "side": "yes", "through": true, "ticker": "KXGOLD15M-26DEC040445-45", "track": "kc_maker_fxmetal_nolast", "ts": "2026-12-04T09:54:37Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.23, "price": 0.977, "side": "yes", "through": true, "ticker": "KXDOGE15M-26DEC040445-45", "track": "kc_maker", "ts": "2026-12-04T09:54:38Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.13, "price": 0.987, "side": "yes", "through": true, "ticker": "KXDOGE15M-26DEC040445-45", "track": "kc_maker_mid_fast", "ts": "2026-12-04T09:54:38Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.08, "price": 0.992, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC040445-45", "track": "kc_maker_mid_fast", "ts": "2026-12-04T09:54:38Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "yes", "through": true, "ticker": "KXZEC15M-26DEC040445-45", "track": "kc_maker_safe_usd_new", "ts": "2026-12-04T09:54:38Z", "type": "kmaker_fill"}
+{"filled": 22.0, "pnl": 0.506, "price": 0.977, "side": "yes", "through": true, "ticker": "KXDOGE15M-26DEC040445-45", "track": "kc_maker_pct", "ts": "2026-12-04T09:54:38Z", "type": "kmaker_fill"}
+{"minutes_left": 5.35, "price": 0.952, "queue": 2031.62, "shares": 10, "side": "no", "ticker": "KXBTC15M-26DEC040500-00", "track": "kc_maker", "ts": "2026-12-04T09:54:40Z", "type": "kmaker_order"}
+{"minutes_left": 5.35, "price": 0.952, "queue": 2031.62, "shares": 23, "side": "no", "ticker": "KXBTC15M-26DEC040500-00", "track": "kc_maker_pct", "ts": "2026-12-04T09:54:40Z", "type": "kmaker_order"}
+{"player": "Geoffrey Blancaneaux", "price": 0.58, "set1": "6-2", "set2_games": 0, "shares": 43, "ticker": "KXATPCHALLENGERMATCH-26DEC04BLARIN-BLA", "track": "tennis_set", "ts": "2026-12-04T09:54:44Z", "type": "ktennis_buy"}
+{"filled": 10.0, "price": 0.96, "side": "no", "through": false, "ticker": "KXJLEAGUETOTAL-26DEC06MACFAG-6", "track": "kalshi_patient", "ts": "2026-12-04T09:54:46Z", "type": "kpatient_fill"}
