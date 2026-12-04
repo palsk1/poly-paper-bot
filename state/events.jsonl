@@ -65434,3 +65434,10 @@
 {"filled": 23.0, "pnl": 0.345, "price": 0.985, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC040700-00", "track": "kc_maker_pct", "ts": "2026-12-04T12:09:46Z", "type": "kmaker_fill"}
 {"filled": 22.0, "pnl": 0.132, "price": 0.994, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC040700-00", "track": "kc_maker_pct", "ts": "2026-12-04T12:09:46Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.06, "price": 0.994, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC040700-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-04T12:09:46Z", "type": "kmaker_fill"}
+{"outcome": "No", "pnl": 0.45, "price": 0.97, "reason": "take profit (now 97c), book", "title": "Will the U.S. invade Iran before 2027?", "token": "1910830010387565971650098373488592514702818137344973088263643820608151819241", "track": "fav_cut_losses", "ts": "2026-12-04T12:12:30Z", "type": "paper_close"}
+{"minutes_left": 0.9, "price": 0.962, "queue": 5.15, "shares": 10, "side": "no", "ticker": "KXSOL15M-26DEC040715-15", "track": "kc_maker", "ts": "2026-12-04T12:14:07Z", "type": "kmaker_order"}
+{"minutes_left": 0.9, "price": 0.962, "queue": 5.15, "shares": 23, "side": "no", "ticker": "KXSOL15M-26DEC040715-15", "track": "kc_maker_pct", "ts": "2026-12-04T12:14:07Z", "type": "kmaker_order"}
+{"minutes_left": 0.9, "price": 0.998, "queue": 2847.53, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC040715-15", "track": "kc_maker", "ts": "2026-12-04T12:14:08Z", "type": "kmaker_order"}
+{"minutes_left": 0.9, "price": 0.998, "queue": 2847.53, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC040715-15", "track": "kc_maker_safe", "ts": "2026-12-04T12:14:09Z", "type": "kmaker_order"}
+{"minutes_left": 0.9, "price": 0.998, "queue": 2847.53, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC040715-15", "track": "kc_maker_mid", "ts": "2026-12-04T12:14:09Z", "type": "kmaker_order"}
+{"minutes_left": 0.9, "price": 0.998, "queue": 2847.53, "shares": 22, "side": "yes", "ticker": "KXXRP15M-26DEC040715-15", "track": "kc_maker_pct", "ts": "2026-12-04T12:14:09Z", "type": "kmaker_order"}
