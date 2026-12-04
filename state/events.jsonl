@@ -67500,3 +67500,15 @@
 {"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXF1FASTLAP-ABUD26-PIA", "track": "kalshi_patient", "ts": "2026-12-04T23:07:44Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXTRUTHSOCIALD-26DEC04-T40", "track": "kalshi_patient", "ts": "2026-12-04T23:07:44Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXBULLETBRAWLTOP-26DEC05T5-FORO", "track": "kalshi_patient", "ts": "2026-12-04T23:07:44Z", "type": "kpatient_order"}
+{"cost": 3.8589, "title": "Will the price of Bitcoin be above $50,000 on December 10?", "token": "633452969555630959684136074413378014473078999196362341604504947607562354689", "track": "crypto_no", "ts": "2026-12-04T23:19:42Z", "type": "skip_no_cash"}
+{"fee": 0.0481, "outcome": "Draw", "price": 0.26, "shares": 5, "title": "Will Barrow AFC vs. Kidderminster Harriers FC end in a draw?", "token": "104837806358007572057595380939289623527301057555412156026370249198227741968706", "track": "soccer_draw", "ts": "2026-12-04T23:20:07Z", "type": "paper_buy"}
+{"fee": 0.0515, "outcome": "Draw", "price": 0.29, "shares": 5, "title": "Will LDU Quito vs. CSD Independiente del Valle end in a draw?", "token": "33848545233221997767398174409500549223200524368327983752980303818154878457856", "track": "soccer_draw", "ts": "2026-12-04T23:20:08Z", "type": "paper_buy"}
+{"filled": 10.0, "pnl": 0.11, "price": 0.989, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC041815-15", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-04T23:20:24Z", "type": "kmaker_fill"}
+{"pnl": -25.38, "side": "yes", "ticker": "KXWTACHALLENGERMATCH-26DEC04FALKOS-FAL", "track": "tennis_set", "ts": "2026-12-04T23:20:29Z", "type": "econ_settle"}
+{"filled": 10.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXBTC-26DEC0517-B47875", "track": "kalshi_patient", "ts": "2026-12-04T23:20:30Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.96, "side": "no", "through": false, "ticker": "KXBTC-26DEC1117-B55250", "track": "kalshi_patient", "ts": "2026-12-04T23:20:30Z", "type": "kpatient_fill"}
+{"pnl": 0.3, "price": 0.97, "shares": 10.0, "side": "yes", "ticker": "KXCOPPERW-26DEC0417-T5.62", "track": "kalshi_patient", "ts": "2026-12-04T23:20:31Z", "type": "kpatient_result"}
+{"pnl": 0.3, "price": 0.97, "shares": 10.0, "side": "no", "ticker": "KXGOLDW-26DEC0417-T3804.99", "track": "kalshi_patient", "ts": "2026-12-04T23:20:31Z", "type": "kpatient_result"}
+{"pnl": 0.4, "price": 0.96, "shares": 10.0, "side": "yes", "ticker": "KXNATGASW-26DEC0417-T3.199", "track": "kalshi_patient", "ts": "2026-12-04T23:20:32Z", "type": "kpatient_result"}
+{"filled": 10.0, "price": 0.914, "side": "no", "through": true, "ticker": "KXNBAESCALATORPTS-26DEC04PHIATL-ATLNALEXANDERWALKER7", "track": "kalshi_patient", "ts": "2026-12-04T23:20:33Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.92, "side": "yes", "through": true, "ticker": "KXNETFLIXRANKMOVIERUNNERUP-26DEC07-INA", "track": "kalshi_patient", "ts": "2026-12-04T23:20:36Z", "type": "kpatient_fill"}
