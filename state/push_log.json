@@ -108,16 +108,10 @@
   "2026-12-04": {
    "failed": 0,
    "muted": 61,
-   "sent": 2
+   "sent": 3
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[fade_rally] sold No at 54c (+$0.35)",
-   "track": "fade_rally",
-   "ts": "2026-11-23T09:15:46Z"
-  },
   {
    "result": "sent",
    "title": "[soccer_draw] bought 3 (practice money)",
@@ -1311,6 +1305,12 @@
    "title": "Paper top 10",
    "track": null,
    "ts": "2026-12-04T05:06:56Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_fxmetal] FLIP: a late favorite lost ($-9.70)",
+   "track": "kc_maker_fxmetal",
+   "ts": "2026-12-04T12:33:29Z"
   }
  ]
 }
