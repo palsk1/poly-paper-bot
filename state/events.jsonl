@@ -65829,3 +65829,11 @@
 {"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXNFLTDPROT-26DEC06CINCLE-CINCBROWN30-2", "track": "kalshi_patient", "ts": "2026-12-04T14:28:30Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXHYPE-26DEC0410-B62.625", "track": "kalshi_patient", "ts": "2026-12-04T14:28:30Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXNFLTD-26DEC06WASTEN-WASCOKONKWO85-2", "track": "kalshi_patient", "ts": "2026-12-04T14:28:30Z", "type": "kpatient_order"}
+{"outcome": "Draw", "pnl": -1.7561, "price": 0.0, "reason": "resolved", "title": "Will PFC Slavia Sofia vs. POFC Botev Vratsa end in a draw?", "token": "37842984364843830496802103802028348358591429088458749174088060182298438474820", "track": "soccer_draw", "ts": "2026-12-04T14:29:07Z", "type": "paper_close"}
+{"filled": 10.0, "pnl": 0.13, "price": 0.987, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC040930-30", "track": "kc_maker", "ts": "2026-12-04T14:31:27Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.1, "price": 0.99, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC040930-30", "track": "kc_maker", "ts": "2026-12-04T14:31:28Z", "type": "kmaker_fill"}
+{"filled": 18.0, "pnl": 0.18, "price": 0.99, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC040930-30", "track": "kc_maker_pct", "ts": "2026-12-04T14:31:28Z", "type": "kmaker_fill"}
+{"filled": 10.0, "price": 0.92, "side": "no", "through": true, "ticker": "KXBOXING-26DEC04ELEZAJPEJSAR-PEJSAR", "track": "kalshi_patient", "ts": "2026-12-04T14:31:30Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.97, "side": "no", "through": true, "ticker": "KXLOWTAUS-26DEC04-B49.5", "track": "kalshi_patient", "ts": "2026-12-04T14:31:31Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.92, "side": "no", "through": true, "ticker": "KXNCAAWBGAME-26DEC04YALEGONZ-YALE", "track": "kalshi_patient", "ts": "2026-12-04T14:31:32Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.93, "side": "no", "through": true, "ticker": "KXSBUXCC-26DEC07-T101.5", "track": "kalshi_patient", "ts": "2026-12-04T14:31:33Z", "type": "kpatient_fill"}
