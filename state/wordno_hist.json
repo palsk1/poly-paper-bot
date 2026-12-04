@@ -1,8 +1,8 @@
 {
  "delta": {
   "G": [
-   159,
-   367
+   162,
+   377
   ],
   "S:andy burnham": [
    8,
@@ -77,8 +77,8 @@
    8
   ],
   "S:trump": [
-   40,
-   89
+   43,
+   99
   ],
   "S:trump or melania": [
    7,
@@ -1066,7 +1066,7 @@
   ],
   "ST:trump|ballroom": [
    0,
-   1
+   2
   ],
   "ST:trump|bean/soybean": [
    0,
@@ -1085,6 +1085,10 @@
    1
   ],
   "ST:trump|biden/obama": [
+   1,
+   1
+  ],
+  "ST:trump|child": [
    1,
    1
   ],
@@ -1136,6 +1140,10 @@
    0,
    1
   ],
+  "ST:trump|first lady/melania": [
+   1,
+   1
+  ],
   "ST:trump|friend": [
    1,
    1
@@ -1145,6 +1153,14 @@
    1
   ],
   "ST:trump|gay": [
+   0,
+   1
+  ],
+  "ST:trump|gift": [
+   0,
+   1
+  ],
+  "ST:trump|god (5+ times)": [
    0,
    1
   ],
@@ -1200,11 +1216,19 @@
    1,
    1
   ],
+  "ST:trump|iran/nuclear": [
+   0,
+   1
+  ],
   "ST:trump|israel": [
    0,
    1
   ],
   "ST:trump|japan": [
+   0,
+   1
+  ],
+  "ST:trump|job (3+ times)": [
    0,
    1
   ],
@@ -1292,6 +1316,14 @@
    1,
    1
   ],
+  "ST:trump|safe/safest": [
+   1,
+   1
+  ],
+  "ST:trump|santa": [
+   0,
+   1
+  ],
   "ST:trump|shark": [
    0,
    1
@@ -1354,6 +1386,10 @@
   ],
   "ST:trump|veto": [
    1,
+   1
+  ],
+  "ST:trump|white house": [
+   0,
    1
   ],
   "ST:trump|world war": [
@@ -1510,7 +1546,7 @@
   ],
   "T:ballroom": [
    1,
-   2
+   3
   ],
   "T:bandwidth": [
    1,
@@ -1621,6 +1657,10 @@
    1
   ],
   "T:chicken/egg": [
+   1,
+   1
+  ],
+  "T:child": [
    1,
    1
   ],
@@ -1860,6 +1900,10 @@
    0,
    1
   ],
+  "T:first lady/melania": [
+   1,
+   1
+  ],
   "T:fiscal#10+": [
    0,
    1
@@ -1908,7 +1952,15 @@
    0,
    1
   ],
+  "T:gift": [
+   0,
+   1
+  ],
   "T:gigawatt": [
+   0,
+   1
+  ],
+  "T:god (5+ times)": [
    0,
    1
   ],
@@ -2080,6 +2132,10 @@
    1,
    1
   ],
+  "T:iran/nuclear": [
+   0,
+   1
+  ],
   "T:ironic/ironically": [
    0,
    1
@@ -2102,6 +2158,10 @@
   ],
   "T:jinping/xi": [
    1,
+   1
+  ],
+  "T:job (3+ times)": [
+   0,
    1
   ],
   "T:kang": [
@@ -2376,6 +2436,14 @@
    1,
    1
   ],
+  "T:safe/safest": [
+   1,
+   1
+  ],
+  "T:santa": [
+   0,
+   1
+  ],
   "T:school": [
    1,
    2
@@ -2592,6 +2660,10 @@
    1,
    1
   ],
+  "T:white house": [
+   0,
+   1
+  ],
   "T:world war": [
    0,
    1
@@ -2654,6 +2726,10 @@
   ],
   "W:what will trump say china": [
    5,
+   10
+  ],
+  "W:what will trump say national christmas tree lighting": [
+   3,
    10
   ],
   "W:what will trump say news conference": [
@@ -3816,6 +3892,46 @@
    1,
    1
   ],
+  "WT:what will trump say national christmas tree lighting|ballroom": [
+   0,
+   1
+  ],
+  "WT:what will trump say national christmas tree lighting|child": [
+   1,
+   1
+  ],
+  "WT:what will trump say national christmas tree lighting|first lady/melania": [
+   1,
+   1
+  ],
+  "WT:what will trump say national christmas tree lighting|gift": [
+   0,
+   1
+  ],
+  "WT:what will trump say national christmas tree lighting|god (5+ times)": [
+   0,
+   1
+  ],
+  "WT:what will trump say national christmas tree lighting|iran/nuclear": [
+   0,
+   1
+  ],
+  "WT:what will trump say national christmas tree lighting|job (3+ times)": [
+   0,
+   1
+  ],
+  "WT:what will trump say national christmas tree lighting|safe/safest": [
+   1,
+   1
+  ],
+  "WT:what will trump say national christmas tree lighting|santa": [
+   0,
+   1
+  ],
+  "WT:what will trump say national christmas tree lighting|white house": [
+   0,
+   1
+  ],
   "WT:what will trump say news conference|bean/soybean": [
    0,
    1
@@ -4362,9 +4478,19 @@
   "7433135": 1796360340,
   "7433136": 1796360340,
   "7433139": 1796360340,
+  "7543114": 1796360340,
+  "7543115": 1796360340,
+  "7543116": 1796360340,
+  "7543117": 1796360340,
+  "7543118": 1796360340,
+  "7543119": 1796360340,
+  "7543120": 1796360340,
+  "7543121": 1796360340,
+  "7543122": 1796360340,
+  "7543123": 1796360340,
   "7550188": 1796360340,
   "7550189": 1796360340,
   "7550190": 1796360340
  },
- "synced": 1796349424
+ "synced": 1796351261
 }
