@@ -1,8 +1,8 @@
 {
  "delta": {
   "G": [
-   164,
-   395
+   169,
+   407
   ],
   "S:andy burnham": [
    8,
@@ -77,8 +77,8 @@
    8
   ],
   "S:trump": [
-   45,
-   105
+   50,
+   117
   ],
   "S:trump or melania": [
    7,
@@ -1128,6 +1128,10 @@
    1,
    1
   ],
+  "ST:trump|billion (10+ times)/million": [
+   1,
+   1
+  ],
   "ST:trump|bitcoin/crypto": [
    0,
    1
@@ -1141,6 +1145,10 @@
    1
   ],
   "ST:trump|china (3+ times)/xi": [
+   0,
+   1
+  ],
+  "ST:trump|china (5+ times)": [
    0,
    1
   ],
@@ -1208,6 +1216,10 @@
    0,
    1
   ],
+  "ST:trump|genius": [
+   1,
+   1
+  ],
   "ST:trump|gift": [
    0,
    1
@@ -1246,7 +1258,7 @@
   ],
   "ST:trump|huang/jensen": [
    1,
-   2
+   3
   ],
   "ST:trump|illegal alien": [
    1,
@@ -1300,6 +1312,10 @@
    1,
    1
   ],
+  "ST:trump|national security": [
+   1,
+   1
+  ],
   "ST:trump|nato": [
    0,
    1
@@ -1326,7 +1342,7 @@
   ],
   "ST:trump|nvidia": [
    0,
-   1
+   2
   ],
   "ST:trump|palestine": [
    0,
@@ -1388,6 +1404,10 @@
    0,
    1
   ],
+  "ST:trump|si/super intelligence (3+ times)": [
+   1,
+   1
+  ],
   "ST:trump|si/superintelligence": [
    1,
    2
@@ -1406,19 +1426,19 @@
   ],
   "ST:trump|spy": [
    1,
-   1
+   2
   ],
   "ST:trump|stock market": [
    1,
-   1
+   2
   ],
   "ST:trump|taiwan": [
    0,
-   2
+   3
   ],
   "ST:trump|tariff": [
-   0,
-   1
+   1,
+   2
   ],
   "ST:trump|tariff (5+ times)": [
    1,
@@ -1438,6 +1458,10 @@
   ],
   "ST:trump|veto": [
    1,
+   1
+  ],
+  "ST:trump|wafer": [
+   0,
    1
   ],
   "ST:trump|white house": [
@@ -1648,6 +1672,10 @@
    0,
    1
   ],
+  "T:billion (10+ times)/million": [
+   1,
+   1
+  ],
   "T:billion/million/trillion (30+ times)": [
    0,
    1
@@ -1746,7 +1774,7 @@
   ],
   "T:china (5+ times)": [
    1,
-   1
+   2
   ],
   "T:china/chinese": [
    1,
@@ -2028,6 +2056,10 @@
    0,
    1
   ],
+  "T:genius": [
+   1,
+   1
+  ],
   "T:gift": [
    0,
    1
@@ -2118,7 +2150,7 @@
   ],
   "T:huang/jensen": [
    1,
-   2
+   3
   ],
   "T:huang/jensen/nvidia": [
    0,
@@ -2313,8 +2345,8 @@
    1
   ],
   "T:national security": [
-   1,
-   1
+   2,
+   2
   ],
   "T:nato": [
    0,
@@ -2354,7 +2386,7 @@
   ],
   "T:nvidia": [
    0,
-   1
+   2
   ],
   "T:nypd": [
    0,
@@ -2564,6 +2596,10 @@
    1,
    2
   ],
+  "T:si/super intelligence (3+ times)": [
+   1,
+   1
+  ],
   "T:si/superintelligence": [
    1,
    2
@@ -2606,7 +2642,7 @@
   ],
   "T:spy": [
    1,
-   1
+   2
   ],
   "T:star wars": [
    1,
@@ -2618,7 +2654,7 @@
   ],
   "T:stock market": [
    1,
-   1
+   2
   ],
   "T:strange": [
    0,
@@ -2638,15 +2674,15 @@
   ],
   "T:taiwan": [
    0,
-   4
+   5
   ],
   "T:talarico": [
    0,
    1
   ],
   "T:tariff": [
-   2,
-   4
+   3,
+   5
   ],
   "T:tariff (5+ times)": [
    1,
@@ -2722,6 +2758,10 @@
   ],
   "T:veto": [
    1,
+   1
+  ],
+  "T:wafer": [
+   0,
    1
   ],
   "T:wakanda": [
@@ -2830,6 +2870,10 @@
   ],
   "W:what will trump say trilateral meeting with xi and putin": [
    3,
+   12
+  ],
+  "W:what will trump say tsmc arizona groundbreaking": [
+   5,
    12
   ],
   "W:what will trump say veterans day remarks arlington": [
@@ -4220,6 +4264,54 @@
    0,
    1
   ],
+  "WT:what will trump say tsmc arizona groundbreaking|billion (10+ times)/million": [
+   1,
+   1
+  ],
+  "WT:what will trump say tsmc arizona groundbreaking|china (5+ times)": [
+   0,
+   1
+  ],
+  "WT:what will trump say tsmc arizona groundbreaking|genius": [
+   1,
+   1
+  ],
+  "WT:what will trump say tsmc arizona groundbreaking|huang/jensen": [
+   0,
+   1
+  ],
+  "WT:what will trump say tsmc arizona groundbreaking|national security": [
+   1,
+   1
+  ],
+  "WT:what will trump say tsmc arizona groundbreaking|nvidia": [
+   0,
+   1
+  ],
+  "WT:what will trump say tsmc arizona groundbreaking|si/super intelligence (3+ times)": [
+   1,
+   1
+  ],
+  "WT:what will trump say tsmc arizona groundbreaking|spy": [
+   0,
+   1
+  ],
+  "WT:what will trump say tsmc arizona groundbreaking|stock market": [
+   0,
+   1
+  ],
+  "WT:what will trump say tsmc arizona groundbreaking|taiwan": [
+   0,
+   1
+  ],
+  "WT:what will trump say tsmc arizona groundbreaking|tariff": [
+   1,
+   1
+  ],
+  "WT:what will trump say tsmc arizona groundbreaking|wafer": [
+   0,
+   1
+  ],
   "WT:what will trump say veterans day remarks arlington|allah": [
    0,
    1
@@ -4656,6 +4748,18 @@
   "7433135": 1796360340,
   "7433136": 1796360340,
   "7433139": 1796360340,
+  "7504145": 1796446740,
+  "7504150": 1796446740,
+  "7504156": 1796446740,
+  "7504164": 1796446740,
+  "7504169": 1796446740,
+  "7504176": 1796446740,
+  "7504180": 1796446740,
+  "7504185": 1796446740,
+  "7504186": 1796446740,
+  "7504187": 1796446740,
+  "7504374": 1796446740,
+  "7504388": 1796446740,
   "7543114": 1796360340,
   "7543115": 1796360340,
   "7543116": 1796360340,
@@ -4670,5 +4774,5 @@
   "7550189": 1796360340,
   "7550190": 1796360340
  },
- "synced": 1796422633
+ "synced": 1796424512
 }
