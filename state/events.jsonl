@@ -66945,3 +66945,8 @@
 {"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC041530-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-04T20:32:43Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "no", "through": false, "ticker": "KXDOGE15M-26DEC041530-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-04T20:32:43Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.12, "price": 0.988, "side": "no", "through": false, "ticker": "KXHYPE15M-26DEC041530-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-04T20:32:43Z", "type": "kmaker_fill"}
+{"outcome": "Draw", "pnl": -1.6035, "price": 0.0, "reason": "resolved", "title": "Will FK Dinamo Makhachkala vs. PFK Krylia Sovetov Samara end in a draw?", "token": "47701234066199278315601794745395368768232572008514750809091437966210552029490", "track": "soccer_draw", "ts": "2026-12-04T20:35:46Z", "type": "paper_close"}
+{"minutes_left": 7.63, "price": 0.993, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC041545-45", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-04T20:37:26Z", "type": "kmaker_order"}
+{"minutes_left": 7.63, "price": 0.991, "queue": 1406.0, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC041545-45", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-04T20:37:26Z", "type": "kmaker_order"}
+{"minutes_left": 7.63, "price": 0.984, "queue": 286.16, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC041545-45", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-04T20:37:27Z", "type": "kmaker_order"}
+{"pnl": 0.9, "price": 0.91, "shares": 10.0, "side": "yes", "ticker": "KXTEMPNYCHS-26DEC0415-T56.99", "track": "kalshi_patient", "ts": "2026-12-04T20:37:30Z", "type": "kpatient_result"}
