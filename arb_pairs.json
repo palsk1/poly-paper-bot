@@ -480,6 +480,14 @@
    "poly_outcome_for_kalshi_yes": "Yes",
    "note": "Same person/year (Hakeem Jeffries); same TIME template as the 25 approved KXTIME-26 pairs: both count several named winners and people pictured on the cover when a group they belong to wins.",
    "approved": "2026-12-02"
+  },
+  {
+   "id": "KXISRAELCONF-27FEB03-27JAN01|vote-of-confidence-passes-in-knesset-by-december-31",
+   "kalshi": "KXISRAELCONF-27FEB03-27JAN01",
+   "poly_slug": "vote-of-confidence-passes-in-knesset-by-december-31",
+   "poly_outcome_for_kalshi_yes": "Yes",
+   "note": "Both need the Knesset to pass a confidence vote in a new government by 31 Dec 2026 11:59 PM ET; failed votes, coalition deals, scheduling and caretaker government don't count on either side.",
+   "approved": "2026-12-04"
   }
  ],
  "rejected": [
@@ -6257,6 +6265,241 @@
    "id": "KXB200MS-27MAR-5.000|h200-average-rental-price-in-march-2027-above-5pt00",
    "reason": "Different index: B200 vs H200.",
    "date": "2026-12-03"
+  },
+  {
+   "id": "KXHEGSETHOUT-26APR-27JUL01|pete-hegseth-out-as-secretary-of-defense-by-june-30-2027",
+   "reason": "Polymarket resolves Yes on an announced resignation; Kalshi needs an actual departure and pays last fair price on death.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXRT-ANG-85|will-the-angry-birds-movie-3-score-at-least-75-on-the-rotten-tomatoes-tomatometer-20261228",
+   "reason": "Different thresholds: Kalshi above 85 vs Polymarket at least 75.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXNETFLIXRANKMOVIEGLOBAL-26DEC07-SPI|will-spider-man-brand-new-day-be-the-top-us-netflix-movie-this-week-20261208",
+   "reason": "Different charts: Kalshi Global Netflix #1 vs Polymarket US Netflix #1.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXBILLBOARDRUNNERUPSONG-26DEC12-JIN|will-jingle-bell-rock-bobby-helms-be-the-billboard-hot-100-1-song-for-the-week-of-december-12",
+   "reason": "Different positions: Kalshi #2 vs Polymarket #1.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXCANCPIYOY-26DEC14-T3.0|will-canadas-annual-inflation-increase-by-3pt0-in-november-20261214",
+   "reason": "Kalshi 'above 3.0%' vs Polymarket's exact-value bracket.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXGTA6UNITS-01JAN27-T33000000|how-many-gta-vi-units-sold-reported-before-2027-30m-to-33m",
+   "reason": "Kalshi 33M+ vs Polymarket 30-33M bracket.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXB200MS-27MAR-6.500|b200-average-rental-price-in-march-2027-above-6pt50",
+   "reason": "Kalshi: mean of hourly Ornn values; Polymarket: mean of finalized daily settled values (different calculation).",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXCPICORE-26NOV-T0.4|will-november-2026-core-cpi-mom-be-0pt4",
+   "reason": "Kalshi 'above 0.4%' vs Polymarket 'exactly 0.4%'.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXFACTORP-35-27JAN01|polynomial-time-classical-factoring-algorithm-found-by-december-31-2026",
+   "reason": "Different proof bar: Kalshi takes news confirmation; Polymarket needs a peer-reviewed journal or named institution.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXRT-DUNE-90|will-dune-part-three-score-at-least-90-on-the-rotten-tomatoes-tomatometer-20261221",
+   "reason": "Kalshi 'above 90' vs Polymarket 'at least 90'; Polymarket date tied to wide release.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXRSA2048-RSAB-27JAN01|will-rsa-2048-be-factored-by-january-31-2027",
+   "reason": "Different deadlines: before 1 Jan vs by 31 Jan 2027.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXNETFLIXRANKMOVIEGLOBAL2-26DEC07-DRS|will-dr-seuss-the-grinch-be-the-top-us-netflix-movie-this-week-20261208",
+   "reason": "Different markets: Global #2 vs US #1.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXNETFLIXRANKMOVIE-26DEC07-INA|will-in-a-holidaze-be-the-top-us-netflix-movie-this-week-20261208",
+   "reason": "Kalshi has no tie rule; Polymarket breaks ties alphabetically; Polymarket 'this week' end differs (9 Dec).",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXBILLBOARDRUNNERUPSONG-26DEC12-LAS|will-last-christmas-wham-be-the-billboard-hot-100-2-song-for-the-week-of-december-12",
+   "reason": "Kalshi has no tie or not-published rule; Polymarket breaks ties alphabetically and has 'Other'.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXTRUMPMEETM-27JAN01-MBS|will-trump-meet-with-mohammed-bin-salman-in-2026",
+   "reason": "Kalshi counts phone calls and only December; Polymarket needs an in-person meeting in 2026.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXTRUMPPARDON-27JAN01-RVER|will-trump-pardon-roger-ver-before-2027",
+   "reason": "Kalshi rule text has no source or definitions (secondary rules blank).",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KX30YRDIRLM-26DEC31L-T5.20|will-the-30-year-treasury-yield-dip-below-5pt20-before-2027",
+   "reason": "Different windows: Kalshi 1-31 Dec vs Polymarket since 2 Sep (can already be Yes).",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXCHINAAI-26DEC31-DEEP|will-deepseek-be-the-second-best-chinese-ai-company-at-the-end-of-december-2026",
+   "reason": "Different positions: Kalshi top Chinese company (style control removed) vs Polymarket second-best (Labs table).",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXCHINAAI-26DEC31-MINI|will-minimax-be-the-second-best-chinese-ai-company-at-the-end-of-december-2026",
+   "reason": "Different positions: Kalshi top Chinese company vs Polymarket second-best.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXSCOTUSAICOPYRIGHT-27JAN-AICOPYRIGHT|supreme-court-accepts-ai-copyright-case-before-2027",
+   "reason": "Kalshi gives no definition of an 'AI and copyright' case; Polymarket has a detailed one.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXTRUMPMEETM-27JAN01-STAK|will-trump-meet-with-sanae-takaichi-by-december-31-2026",
+   "reason": "Kalshi counts phone calls and only December; Polymarket needs an in-person meeting.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXH200MS-27JAN-6.500|h200-average-rental-price-in-january-2027-above-6pt50",
+   "reason": "Kalshi: mean of hourly Ornn values; Polymarket: mean of finalized daily settled values (different calculation).",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXGPT-ASTRA63-27FEB28|next-astra-model-6pt3-released-by-february-28-2027",
+   "reason": "'Before Feb 28' vs 'by Feb 28': one day apart.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXALBUMRELEASE-26-BIL|will-billie-eilish-be-the-1-searched-person-on-google-in-the-us-this-year-20260730192940399",
+   "reason": "Different questions: album release vs #1 Google search.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXNHLPACIFIC-27-VGK|will-the-vegas-golden-knights-record-100-points",
+   "reason": "Different questions: division winner vs 100+ points.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXTRUMPPARDON-27JAN01-JKUS|will-jared-kushner-be-time-person-of-the-year-2026",
+   "reason": "Different questions: pardon vs TIME Person of the Year.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXALBUMRELEASE-26-SAB|will-sabrina-carpenter-be-the-1-searched-person-on-google-in-the-us-this-year-20260730192940397",
+   "reason": "Different questions: album release vs #1 Google search.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXEPLTEAMPOINTS-27-AVL65|will-aston-villa-finish-in-the-top-2-of-the-2026-27-english-premier-league-season",
+   "reason": "Different questions: 65+ points vs top 2 finish.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXFEATURE-26GTA6SCORE-JHAYC|will-grand-theft-auto-vi-win-game-of-the-year-at-the-2026-game-awards-20260804145651075",
+   "reason": "Different questions: score album feature vs Game of the Year.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXGAMEAWARDS-BAD-CON|will-control-resonant-win-best-narrative-at-the-2026-game-awards-1785857783139",
+   "reason": "Different awards: Best Audio Design vs Best Narrative.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXCBDECISIONRUSSIA-26DEC18-H25|will-the-bank-of-russia-announce-a-25-bps-increase-at-the-december-2026-meeting",
+   "reason": "Kalshi 1-25 bps hike bracket vs Polymarket exactly 25 bps.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXNCAAFQF-27-USC|will-usc-make-college-football-playoff-semifinals-20260803204732779",
+   "reason": "Different rounds: quarterfinals vs semifinals.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXCLAUDE-OPUS56-26DEC16|next-claude-opus-released-by-december-16-2026",
+   "reason": "'Before Dec 16' vs 'by Dec 16'; Kalshi Opus 5.6 vs Polymarket 5.6 or higher.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXTRUMPMEETM-27JAN01-JHUA|will-trump-meet-with-jensen-huang-by-december-31-2026",
+   "reason": "Kalshi counts phone calls and only December; Polymarket needs an in-person meeting.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KX30YRDIRLM-26DEC31L-T5.31|will-the-10-year-treasury-yield-hit-5pt3-before-2027-readd",
+   "reason": "Different bonds and direction: 30-year below vs 10-year at or above.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXVOTESHUTDOWNH-DEC26-AOCO|alexandria-ocasio-cortez-democratic-nomination-odds-leader-on-december-31",
+   "reason": "Different questions: funding vote vs nomination odds leader.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXVOTEDST-26NOV-JAN01|will-daylight-savings-time-become-permanent-in-the-us-in-2026-20260715155938043",
+   "reason": "Different questions: Senate vote vs law enacted.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXDIESELMON-26DEC31-T5.50|h200-average-rental-price-in-december-2026-above-5pt50",
+   "reason": "Different questions: diesel price vs H200 rental price.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXTRUMPVISITTOWER-26OCT01-JAN01|will-donald-trump-visit-russia-in-2026",
+   "reason": "Different questions: Trump Tower vs Russia.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXPODCASTGUESTCALLHERDADDY-27JAN-SYD|will-sydney-sweeney-be-the-1-searched-actor-on-google-this-year-20260717224316126",
+   "reason": "Different questions: podcast guest vs #1 searched actor.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXUSACOMPANYSTAKE-27JAN01-MU|will-the-us-federal-government-take-a-stake-in-spacex",
+   "reason": "Different companies: Micron vs SpaceX.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXRT-DUNE-92|will-dune-part-three-be-delayed-20260720163825706",
+   "reason": "Different questions: RT score vs release delay.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXTOKENUSEM-26DEC28-T1075|will-openrouter-process-at-least-1075t-tokens-nov-30-to-dec-27-2026",
+   "reason": "Kalshi 'above 1,075T' vs Polymarket 'at least 1075T'.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXBOARDNVDA-01JAN27-JHUA|will-trump-pardon-jensen-huang-before-2027",
+   "reason": "Different questions: leaving Nvidia's board vs pardon.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXCLAUDE-OPUS56-27JAN01|will-there-be-no-next-claude-opus-model-5pt6-release-by-december-27-2026",
+   "reason": "Different deadlines and question: before 1 Jan vs release date by 27 Dec.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXUKSOCIALBAN-27-27JAN01|will-a-uk-social-media-ban-take-effect-by-december-31-2026-20260616193018844",
+   "reason": "Different tests: Kalshi 'reported in effect' by Source Agencies, accounts under 16; Polymarket ban on use by under-16s by law/Ofcom.",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "KXNCAAFSEED-27S4-UTAH|will-utah-make-the-2027-college-football-playoff-national-championship-game-20260803190747168",
+   "reason": "Different questions: #4 seed vs title game.",
+   "date": "2026-12-04"
   }
  ],
  "rejected_events": [
