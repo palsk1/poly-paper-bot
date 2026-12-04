@@ -64561,3 +64561,6 @@
 {"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC040145-45", "track": "kc_maker_mid_fast", "ts": "2026-12-04T06:47:44Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXXRP15M-26DEC040145-45", "track": "kc_maker_mid_fast", "ts": "2026-12-04T06:47:44Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": true, "ticker": "KXZEC15M-26DEC040145-45", "track": "kc_maker_safe_usd_new", "ts": "2026-12-04T06:47:44Z", "type": "kmaker_fill"}
+{"outcome": "No", "pnl": 0.4154, "price": 0.83, "reason": "take profit (now 84c), book", "title": "Another NVIDIA board member announced resignation or removal by December 31, 2026?", "token": "41025693412418842336976318986270380498301832208410456418768273081483297542680", "track": "panic_fade", "ts": "2026-12-04T06:50:51Z", "type": "paper_close"}
+{"minutes_left": 7.62, "price": 0.993, "queue": 0, "shares": 10, "side": "no", "ticker": "KXBNB15M-26DEC040200-00", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-04T06:52:23Z", "type": "kmaker_order"}
+{"minutes_left": 7.62, "price": 0.988, "queue": 1983.12, "shares": 10, "side": "no", "ticker": "KXBTC15M-26DEC040200-00", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-04T06:52:24Z", "type": "kmaker_order"}
