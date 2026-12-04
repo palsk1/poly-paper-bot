@@ -65744,3 +65744,4 @@
 {"filled": 10.0, "pnl": -9.77, "price": 0.977, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC040830-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-04T13:32:19Z", "type": "kmaker_fill"}
 {"pnl": 8.71, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26DEC04IVAWIS-IVA", "track": "tennis_set", "ts": "2026-12-04T13:32:22Z", "type": "econ_settle"}
 {"pnl": 0.6, "price": 0.94, "shares": 10.0, "side": "no", "ticker": "KXJLEAGUE1HTOTAL-26DEC04TOKKAW-4", "track": "kalshi_patient", "ts": "2026-12-04T13:32:25Z", "type": "kpatient_result"}
+{"fee": 0.0015, "outcome": "No", "price": 0.97, "shares": 5, "title": "Will the price of Ethereum be above $1,700 on December 4?", "token": "61504756093472521128306160663205043169357051851460819747788546273349780298854", "track": "endgame_sell98", "ts": "2026-12-04T13:36:41Z", "type": "paper_buy"}
