@@ -1,8 +1,8 @@
 {
  "delta": {
   "G": [
-   162,
-   389
+   164,
+   395
   ],
   "S:andy burnham": [
    8,
@@ -77,8 +77,8 @@
    8
   ],
   "S:trump": [
-   43,
-   99
+   45,
+   105
   ],
   "S:trump or melania": [
    7,
@@ -1128,7 +1128,15 @@
    1,
    1
   ],
+  "ST:trump|bitcoin/crypto": [
+   0,
+   1
+  ],
   "ST:trump|child": [
+   1,
+   1
+  ],
+  "ST:trump|china": [
    1,
    1
   ],
@@ -1164,9 +1172,13 @@
    0,
    1
   ],
+  "ST:trump|duterte": [
+   0,
+   1
+  ],
   "ST:trump|election": [
    1,
-   2
+   3
   ],
   "ST:trump|epstein": [
    0,
@@ -1377,12 +1389,12 @@
    1
   ],
   "ST:trump|si/superintelligence": [
-   0,
-   1
+   1,
+   2
   ],
   "ST:trump|six seven": [
    1,
-   1
+   2
   ],
   "ST:trump|soybean": [
    0,
@@ -1650,7 +1662,7 @@
   ],
   "T:bitcoin/crypto": [
    0,
-   1
+   2
   ],
   "T:blackwell": [
    2,
@@ -1725,8 +1737,8 @@
    1
   ],
   "T:china": [
-   0,
-   1
+   1,
+   2
   ],
   "T:china (3+ times)/xi": [
    0,
@@ -1884,6 +1896,10 @@
    1,
    1
   ],
+  "T:duterte": [
+   0,
+   1
+  ],
   "T:ebitda": [
    0,
    1
@@ -1894,7 +1910,7 @@
   ],
   "T:election": [
    1,
-   2
+   3
   ],
   "T:elon/musk": [
    0,
@@ -2549,12 +2565,12 @@
    2
   ],
   "T:si/superintelligence": [
-   0,
-   1
+   1,
+   2
   ],
   "T:six seven": [
    1,
-   1
+   2
   ],
   "T:slack#30+": [
    1,
@@ -2803,6 +2819,10 @@
   "W:what will trump say news conference": [
    9,
    12
+  ],
+  "W:what will trump say philippines": [
+   2,
+   6
   ],
   "W:what will trump say protecting american families remarks": [
    2,
@@ -4096,6 +4116,30 @@
    0,
    1
   ],
+  "WT:what will trump say philippines|bitcoin/crypto": [
+   0,
+   1
+  ],
+  "WT:what will trump say philippines|china": [
+   1,
+   1
+  ],
+  "WT:what will trump say philippines|duterte": [
+   0,
+   1
+  ],
+  "WT:what will trump say philippines|election": [
+   0,
+   1
+  ],
+  "WT:what will trump say philippines|si/superintelligence": [
+   1,
+   1
+  ],
+  "WT:what will trump say philippines|six seven": [
+   0,
+   1
+  ],
   "WT:what will trump say protecting american families remarks|animal": [
    0,
    1
@@ -4488,6 +4532,12 @@
   "7003843": 1795150740,
   "7003844": 1795150740,
   "7003845": 1795150740,
+  "7106792": 1796101140,
+  "7106793": 1796101140,
+  "7106794": 1796101140,
+  "7106795": 1796101140,
+  "7106796": 1796101140,
+  "7106797": 1796101140,
   "7106880": 1795132740,
   "7106881": 1795132740,
   "7106882": 1795132740,
@@ -4620,5 +4670,5 @@
   "7550189": 1796360340,
   "7550190": 1796360340
  },
- "synced": 1796420329
+ "synced": 1796422633
 }
