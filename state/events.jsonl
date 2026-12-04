@@ -65244,3 +65244,8 @@
 {"filled": 10.0, "pnl": 0.21, "price": 0.979, "side": "no", "through": true, "ticker": "KXETH15M-26DEC040545-45", "track": "kc_maker_mid_fast", "ts": "2026-12-04T10:46:53Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.18, "price": 0.982, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC040545-45", "track": "kc_maker_mid_fast", "ts": "2026-12-04T10:46:53Z", "type": "kmaker_fill"}
 {"filled": 23.0, "pnl": 0.874, "price": 0.962, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC040545-45", "track": "kc_maker_pct", "ts": "2026-12-04T10:46:53Z", "type": "kmaker_fill"}
+{"cost": 4.4053, "title": "Will the price of Bitcoin be above $58,000 on December 9?", "token": "480417762071737185794152023573991305453031658670401348901631441806999683073", "track": "crypto_no", "ts": "2026-12-04T11:02:35Z", "type": "skip_no_cash"}
+{"player": "Robin Catry", "price": 0.78, "set1": "6-3", "set2_games": 0, "shares": 17, "ticker": "KXATPCHALLENGERMATCH-26DEC04KARCAT-CAT", "track": "tennis_set", "ts": "2026-12-04T11:03:03Z", "type": "ktennis_buy"}
+{"filled": 10.0, "price": 0.94, "side": "no", "through": true, "ticker": "KXBTC-26DEC0406-B51950", "track": "kalshi_patient", "ts": "2026-12-04T11:03:03Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.96, "side": "yes", "through": true, "ticker": "KXETHD-26DEC0406-T1554.99", "track": "kalshi_patient", "ts": "2026-12-04T11:03:03Z", "type": "kpatient_fill"}
+{"fee": 0.0, "outcome": "No", "price": 0.87, "shares": 5, "title": "Will Somaliland join the Abraham Accords before 2027?", "token": "2604255573890777203232733890491993188465657717521065393738118576629485345716", "track": "panic_fade_4c", "ts": "2026-12-04T11:03:45Z", "type": "paper_buy"}
