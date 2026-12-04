@@ -65837,3 +65837,4 @@
 {"filled": 10.0, "price": 0.97, "side": "no", "through": true, "ticker": "KXLOWTAUS-26DEC04-B49.5", "track": "kalshi_patient", "ts": "2026-12-04T14:31:31Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.92, "side": "no", "through": true, "ticker": "KXNCAAWBGAME-26DEC04YALEGONZ-YALE", "track": "kalshi_patient", "ts": "2026-12-04T14:31:32Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.93, "side": "no", "through": true, "ticker": "KXSBUXCC-26DEC07-T101.5", "track": "kalshi_patient", "ts": "2026-12-04T14:31:33Z", "type": "kpatient_fill"}
+{"pnl": -9.41, "price": 0.94, "shares": 10.0, "side": "yes", "ticker": "KXPAYROLLS-26NOV-T0", "track": "kalshi_patient", "ts": "2026-12-04T14:33:47Z", "type": "kpatient_result"}
