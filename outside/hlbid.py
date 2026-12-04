@@ -618,6 +618,34 @@ def replay_rec(z_min=2.0, lo=0.95, start_min=5.5, stop_min=0.75):
     return out, why
 
 
+def late_trades():
+    """Every tape trade in the last 5.5 to 0.75 minutes of a replayable window where the taker got the near-sure
+    side at 95c+: who started it (buyer or seller) and what that side paid."""
+    spec, res, tape = load("spec.json", {}), load("results.json", {}), load("tape.json", {})
+    rows = []
+    for tr in tape.values():
+        oid = int(tr["c"][1:]) // 10
+        sp = spec.get(str(oid))
+        if not sp:
+            continue
+        d = kv(sp.get("desc"))
+        k = short_kind(sp.get("name"), d)
+        r = (res.get(str(oid)) or {}).get("sf")
+        if not k or r not in (0.0, 1.0):
+            continue
+        T, t = end_of(d), tr["t"] / 1000
+        x = taker_dir0(tr)
+        if not T or not x or not (T - 330 <= t < T - 45):
+            continue
+        py, tkbuy = x
+        for side, q in ((0, py), (1, 1 - py)):
+            if 0.95 <= q < 1:
+                buyer_started = tkbuy == (side == 0)
+                rows.append({"oid": oid, "kind": k, "t": t, "side": side, "q": q, "sz": tr["sz"],
+                             "won": (r == 1.0) == (side == 0), "buyer_started": buyer_started})
+    return rows
+
+
 def report(arg=None):
     sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     import exam
@@ -642,7 +670,7 @@ def report(arg=None):
                                   (2.0, 0.95, 5.5, 0.98, "fixed 98c bid"),
                                   (2.0, 0.95, 5.5, 0.99, "fixed 99c bid"),
                                   (0.0, 0.95, 5.5, None, "no cushion check, 95c+")):
-        b, why = replay_tape(zm, lo, st, fx)
+        b, why = replay_tape(zm, lo, st, 0.75, fx)
         tries += 1
         allbets[lab] = b
         rows.append(line(b, lab))
@@ -673,9 +701,19 @@ def report(arg=None):
     say(line(rb23, "recording, z2.3"))
     for b in rb:
         say(f"  {b['ev']} {b['kind']} {b['u']} {'won' if b['won'] else 'LOST'} at {b['q'] * 100:.3f}c {b['sh']:.0f} sh z {b['z']}")
+    say("## Who trades the near-sure side late (history)")
+    lt = late_trades()
+    say(f"trades at 95c+ in the last 5.5 min: {len(lt)}; started by a seller (what fills a waiting bid): "
+        f"{sum(1 for x in lt if not x['buyer_started'])}; by a buyer taking an offer: {sum(1 for x in lt if x['buyer_started'])}")
+    pq = collections.Counter(("<98c" if x["q"] < 0.98 else "98-99.5c" if x["q"] < 0.995 else "99.5c+") for x in lt)
+    say(f"prices: {dict(pq)}; that side lost {sum(1 for x in lt if not x['won'])} times")
+    cb = [bet_row(x["oid"], x["t"], x["side"], x["q"], x["sz"], x["won"], x["kind"]) for x in lt if x["buyer_started"]]
+    say(line(cb, "copy the late buyers at their price"))
     say("## Exam")
     exam.score(main, "Hyperliquid short crypto windows, kc_maker bid", tries=tries + 1, src="outside/hlbid.py report",
-               note="history rebuilt from wallet fills (partial tape)")
+               note="0 fills: late near-sure trades are all buyers at 99.9c+", status="dropped")
+    exam.score(cb, "Hyperliquid late buyers at 95c+ (copying the takers)", tries=tries + 2, src="outside/hlbid.py report",
+               status="dropped")
     say("=== DONE ===")
 
 
