@@ -2,9 +2,9 @@
 
 Kept by `exam.py`. One line per idea. A new line is added every time an idea sits the exam (`exam.score`). Rebuild this page with `python3 exam.py ledger`.
 
-**363 ideas examined, in about 188,868 versions.** 287 dropped, 76 still being tested or waiting. **Looks real: 16.**
+**365 ideas examined, in about 188,885 versions.** 289 dropped, 76 still being tested or waiting. **Looks real: 16.**
 
-Why count: if you test 363 ideas that are all worthless, the luckiest one still looks good. With 363 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
+Why count: if you test 365 ideas that are all worthless, the luckiest one still looks good. With 365 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
 
 | Date | Idea | Versions tried | Separate bets | Per $100 | Verdict | Now | Where |
 |---|---|---|---|---|---|---|---|
@@ -371,5 +371,7 @@ Why count: if you test 363 ideas that are all worthless, the luckiest one still 
 | 2026-12-03 | Kalshi vs Polymarket: Polymarket moved 5c+ in 1h, Kalshi stood still: buy on Kalshi | 8 | 135 | -$13.92 | Behind, but could be bad luck | dropped | xsite.py run |
 | 2026-12-03 | Kalshi vs Polymarket: Polymarket moved 5c+ in 3h, Kalshi stood still: buy on Kalshi | 8 | 142 | -$6.28 | Behind, but could be bad luck | dropped | xsite.py run |
 | 2026-12-03 | real Kalshi bid, looking every second instead of every 20 s (kfirst) | 13 | 953 | +$0.48 | Ahead, but could be luck | not built: +0.54 a day at $5 bids against the 20 s loop, could be luck (the verdict is the Kalshi bid itself) | kfirst.py report |
+| 2026-12-04 | Hyperliquid late buyers at 95c+ (copying the takers) | 9 | 17 | -$0.07 | Losing | dropped | outside/hlbid.py report |
+| 2026-12-04 | Hyperliquid short crypto windows, kc_maker bid | 8 | 0 |  | Too early to tell | dropped | outside/hlbid.py report |
 
 "Per $100" is the strictest number the dig reported (real or pessimistic prices). Lines from before 2026-11-10 were filled in by hand from the reports: their verdicts are the dig's own words put into the exam's five verdicts, and their version counts are estimates.

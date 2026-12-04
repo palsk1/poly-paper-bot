@@ -4660,6 +4660,32 @@
    "verdict": "Promising, needs more bets",
    "status": "dropped",
    "src": "stages.py sweep"
+  },
+  {
+   "id": "hyperliquid_short_crypto_windows_kc_maker_bid",
+   "date": "2026-12-04",
+   "what": "Hyperliquid short crypto windows, kc_maker bid",
+   "tries": 8,
+   "bets": 0,
+   "groups": 0,
+   "per100": null,
+   "floor100": null,
+   "verdict": "Too early to tell",
+   "status": "dropped",
+   "src": "outside/hlbid.py report"
+  },
+  {
+   "id": "hyperliquid_late_buyers_at_95c_copying_the_takers",
+   "date": "2026-12-04",
+   "what": "Hyperliquid late buyers at 95c+ (copying the takers)",
+   "tries": 9,
+   "bets": 1220,
+   "groups": 17,
+   "per100": -0.07,
+   "floor100": -23.56,
+   "verdict": "Losing",
+   "status": "dropped",
+   "src": "outside/hlbid.py report"
   }
  ]
 }
