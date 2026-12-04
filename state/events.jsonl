@@ -64727,3 +64727,9 @@
 {"filled": 10.0, "price": 0.93, "side": "no", "through": true, "ticker": "KXHIGHCHI-26DEC04-B60.5", "track": "kalshi_patient", "ts": "2026-12-04T07:45:05Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.94, "side": "no", "through": true, "ticker": "KXJLEAGUE1HTOTAL-26DEC04TOKKAW-4", "track": "kalshi_patient", "ts": "2026-12-04T07:45:05Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.94, "side": "yes", "through": true, "ticker": "KXPAYROLLS-26NOV-T0", "track": "kalshi_patient", "ts": "2026-12-04T07:45:08Z", "type": "kpatient_fill"}
+{"fee": 0.0163, "outcome": "Yes", "price": 0.93, "shares": 5, "title": "Will Joy O'Donnell win the 2026 Brantford\u2014Brant South by-election?", "token": "37648585243752897885549190421422790810579153194592270018499191621921777241716", "track": "w_lpgb", "ts": "2026-12-04T07:45:44Z", "type": "paper_buy"}
+{"fee": 0.0163, "outcome": "Yes", "price": 0.93, "shares": 5, "title": "Will Joy O'Donnell win the 2026 Brantford\u2014Brant South by-election?", "token": "37648585243752897885549190421422790810579153194592270018499191621921777241716", "track": "wb_lpgb", "ts": "2026-12-04T07:45:44Z", "type": "paper_buy"}
+{"filled": 10.0, "pnl": 0.4, "price": 0.96, "side": "yes", "through": true, "ticker": "KXEURUSD15M-26DEC040245-30", "track": "kc_maker_fxmetal", "ts": "2026-12-04T07:46:43Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.4, "price": 0.96, "side": "yes", "through": true, "ticker": "KXEURUSD15M-26DEC040245-30", "track": "kc_maker_fxmetal_nolast", "ts": "2026-12-04T07:46:43Z", "type": "kmaker_fill"}
+{"filled": 5.82, "pnl": 0.0291, "price": 0.995, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC040245-45", "track": "kc_maker_mid_fast", "ts": "2026-12-04T07:46:44Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "no", "through": false, "ticker": "KXSOL15M-26DEC040245-45", "track": "kc_maker_mid_fast", "ts": "2026-12-04T07:46:44Z", "type": "kmaker_fill"}
