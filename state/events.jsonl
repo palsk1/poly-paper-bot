@@ -66092,3 +66092,10 @@
 {"filled": 19.0, "pnl": 0.437, "price": 0.977, "side": "yes", "through": true, "ticker": "KXDOGE15M-26DEC041045-45", "track": "kc_maker_pct", "ts": "2026-12-04T15:47:44Z", "type": "kmaker_fill"}
 {"filled": 19.0, "pnl": 0.342, "price": 0.982, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC041045-45", "track": "kc_maker_pct", "ts": "2026-12-04T15:47:44Z", "type": "kmaker_fill"}
 {"filled": 19.0, "pnl": 0.152, "price": 0.992, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC041045-45", "track": "kc_maker_pct", "ts": "2026-12-04T15:47:44Z", "type": "kmaker_fill"}
+{"outcome": "Draw", "pnl": 3.6007, "price": 1.0, "reason": "resolved", "title": "Will Bhayangkara Presisi Lampung FC vs. Persija Jakarta end in a draw?", "token": "33659115124280173771354375160569891918386799732200884942970638651032208417281", "track": "soccer_draw", "ts": "2026-12-04T16:01:33Z", "type": "paper_close"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXEURUSD15M-26DEC041100-30", "track": "kc_maker_fxmetal", "ts": "2026-12-04T16:03:48Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXUSDJPY15M-26DEC041100-30", "track": "kc_maker_fxmetal_nolast", "ts": "2026-12-04T16:03:48Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.32, "price": 0.968, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC041100-00", "track": "kc_maker_mid_fast", "ts": "2026-12-04T16:03:49Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": -9.9, "price": 0.99, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC041100-00", "track": "kc_maker_mid_fast", "ts": "2026-12-04T16:03:50Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.11, "price": 0.989, "side": "no", "through": true, "ticker": "KXXRP15M-26DEC041100-00", "track": "kc_maker_mid_fast", "ts": "2026-12-04T16:03:51Z", "type": "kmaker_fill"}
+{"filled": 10.0, "price": 0.93, "side": "no", "through": true, "ticker": "KXETHD-26DEC0411-T1569.99", "track": "kalshi_patient", "ts": "2026-12-04T16:03:55Z", "type": "kpatient_fill"}

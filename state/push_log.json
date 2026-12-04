@@ -108,16 +108,10 @@
   "2026-12-04": {
    "failed": 0,
    "muted": 93,
-   "sent": 12
+   "sent": 13
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[kc_maker] FLIP: a late favorite lost ($-9.51)",
-   "track": "kc_maker",
-   "ts": "2026-11-23T17:03:38Z"
-  },
   {
    "result": "sent",
    "title": "[soccer_draw] bought 1 (practice money)",
@@ -1311,6 +1305,12 @@
    "title": "[crypto_late] bought 1 (practice money)",
    "track": "crypto_late",
    "ts": "2026-12-04T14:47:40Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_mid_fast] FLIP: a late favorite lost ($-9.90)",
+   "track": "kc_maker_mid_fast",
+   "ts": "2026-12-04T16:03:51Z"
   }
  ]
 }
