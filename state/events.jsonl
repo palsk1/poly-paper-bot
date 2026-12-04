@@ -64958,3 +64958,5 @@
 {"kind": "sports", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXNBATOTAL-26DEC04PHIATL-255", "track": "kalshi_patient", "ts": "2026-12-04T08:38:13Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXCMGCC-26DEC07-T102", "track": "kalshi_patient", "ts": "2026-12-04T08:38:13Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.97, "shares": 10, "side": "yes", "ticker": "KXUST10A-26DEC04-T4.96", "track": "kalshi_patient", "ts": "2026-12-04T08:38:13Z", "type": "kpatient_order"}
+{"cost": 4.4053, "title": "Will the price of Bitcoin be above $58,000 on December 9?", "token": "480417762071737185794152023573991305453031658670401348901631441806999683073", "track": "crypto_no", "ts": "2026-12-04T08:47:31Z", "type": "skip_no_cash"}
+{"filled": 10.0, "pnl": 0.28, "price": 0.972, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC040345-45", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-04T08:47:50Z", "type": "kmaker_fill"}
