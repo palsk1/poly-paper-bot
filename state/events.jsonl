@@ -70874,3 +70874,4 @@
 {"filled": 10.0, "price": 0.91, "side": "no", "through": true, "ticker": "KXHIGHTDAL-26DEC05-B77.5", "track": "kalshi_patient", "ts": "2026-12-05T18:37:38Z", "type": "kpatient_fill"}
 {"filled": 1.4, "price": 0.97, "side": "no", "through": true, "ticker": "KXLOWTLAX-26DEC05-B46.5", "track": "kalshi_patient", "ts": "2026-12-05T18:37:38Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.97, "side": "no", "through": true, "ticker": "KXNBA3D-26DEC05BOSDET-DETATHOMPSON9", "track": "kalshi_patient", "ts": "2026-12-05T18:37:38Z", "type": "kpatient_fill"}
+{"outcome": "No", "pnl": -0.865, "price": 0.507, "reason": "stop loss (now 53c), book", "title": "Russia military action against an EU country by December 31, 2026?", "token": "51698214404532449352833914053067171075562539196210705780429668172498799481236", "track": "fade_rally", "ts": "2026-12-05T18:40:55Z", "type": "paper_close"}
