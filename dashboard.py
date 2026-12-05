@@ -252,6 +252,30 @@ def closed_times(tr):
     return out
 
 
+def per_day(pnl, start, stop=None):
+    """Jan, 5 Dec: "give all cards daily average p/l". Total P&L (the card's top number, open bets at today's price)
+    divided by the days the strategy has run: from its start (track created / first bet) to now, or to the day it
+    stopped. Counted in whole and part days, at least 1 day so a brand-new track doesn't show a huge number.
+    Returns {"v": dollars a day, "d": days} or None."""
+    def sec(x):
+        if x is None or isinstance(x, (int, float)):
+            return x
+        x = str(x)
+        for n, f in ((16, "%Y-%m-%dT%H:%M"), (10, "%Y-%m-%d")):
+            try:
+                return calendar.timegm(time.strptime(x[:n], f))
+            except ValueError:
+                pass
+        return None
+    now = time.time()
+    t0, t1 = sec(start), sec(stop) or now
+    if t0 is None or pnl is None:
+        return None
+    t1 = min(t1, now)
+    days = max((t1 - t0) / 86400, 1.0)
+    return {"v": r2(pnl / days), "d": round(days, 1)}
+
+
 def iso_s(sec):
     return time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(sec))
 
@@ -275,7 +299,7 @@ def ext_row(name, label, bets, pot, tied=0.0, waiting=0, extra=None, notes=None,
             "realized": r2(pnl), "open": waiting, "waiting": [], "orders": [], "closed": len(bets), "wins": wins,
             "losses": len(bets) - wins, "cash": r2(pot + pnl - tied), "deposited": r2(pot), "needed": None, "risked": r2(risk),
             "trust": tr, "paper": None, "pv": bot.plain_verdict(tr), "verdict": None, "curve": cv, "bets": [], "n_bets": waiting,
-            "pace": pace([t for t, _, _ in bets]),
+            "pace": pace([t for t, _, _ in bets]), "per_day": per_day(pnl, bets[0][0] if bets else None),
             "recent": recent or [], "late": None, "first_end": None, "wnote": None, "wstyle": None, "rs": None,
             "status": None, "mk": None, "extra": extra or [], "notes": notes or [],
             "legend": "Profit from finished bets, added up over time"}
@@ -736,6 +760,7 @@ def build(offline=False):
             "cash": r2(s.get("cash")), "deposited": r2(s.get("deposited")), "needed": r2(s.get("money_needed")),
             "trust": s["trust"], "paper": s.get("trust_paper"), "pv": bot.plain_verdict(s["trust"], n.startswith("control_")), "verdict": (s.get("proof") or {}).get("verdict"),
             "pace": pace(closed_times(tr)),
+            "per_day": per_day(s["pnl"], tr.get("created"), (stopped_info(tc, tr) or {}).get("on")),
             "curve": curve(tr, s["pnl"]), "bets": ob, "n_bets": n_open, "recent": recent_closed(tr),
             "late": late_copy(tr), "first_end": first_end(tr),
             "wnote": notes.get(str(tc.get("address", "")).lower()) if tc.get("source") == "wallet" else None,

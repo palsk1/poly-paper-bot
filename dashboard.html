@@ -200,6 +200,9 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt
 const money = (x, sign = true) => x == null ? "–" : (x < 0 ? "−" : (sign ? "+" : "")) + "$" + Math.abs(x).toFixed(2);
 const cls = x => x == null ? "" : x > 0.004 ? "pos" : x < -0.004 ? "neg" : "";
 const M = (x, sign = true) => `<span class="num ${sign ? cls(x) : ""}">${money(x, sign)}</span>`;
+// Jan, 5 Dec: "daily average p/l" on every card = total P&L divided by the days since the strategy started
+const dayN = d => d < 1.5 ? "1 day" : `${Math.round(d)} days`;
+const perDay = t => t.per_day ? `avg per day ${M(t.per_day.v)} (over ${dayN(t.per_day.d)})` : "";
 const cents = x => x == null ? "–" : (Math.round(x * 10) / 10) + "c";
 const FEW = 10;  // below this many finished bets, per-$100 numbers are noise
 // worst case per $100, always shown once a bet has finished; under FEW finished bets it gets a grey "mostly luck" tag
@@ -381,7 +384,7 @@ function miniCard(t, rank) {
       <div class="grow"><div class="name">${esc(t.name)}${tags(t)}</div>
         ${t.plain && t.plain.say ? `<div class="oneliner">${esc(t.plain.say)}</div>` : ""}
         <div class="pot">${pot(t)}</div>
-        <div class="meta">today ${M(t.today)} · ${t.trust.finished} finished · ${worstLine(t)}</div><div style="margin-top:4px">${vd(t)}</div>${goDiv(t)}</div>
+        <div class="meta">today ${M(t.today)}${t.per_day ? ` · ${perDay(t)}` : ""} · ${t.trust.finished} finished · ${worstLine(t)}</div><div style="margin-top:4px">${vd(t)}</div>${goDiv(t)}</div>
       <div>${spark(t)}</div></div></div>`;
 }
 (function top() {
@@ -556,6 +559,7 @@ function detail(n) {
     <div class="tiles" style="margin-top:6px">
       <div class="tile"><div class="v">${t.open}</div><div class="k">${t.ext ? "waiting for a result" : "open bets"}</div></div>
       <div class="tile"><div class="v ${cls(t.today)}">${money(t.today)}</div><div class="k">today</div></div>
+      ${t.per_day ? `<div class="tile"><div class="v ${cls(t.per_day.v)}">${money(t.per_day.v)}</div><div class="k">avg per day (P&amp;L ÷ ${dayN(t.per_day.d)} since it started${t.stopped ? ", up to the stop" : ""})</div></div>` : ""}
       <div class="tile"><div class="v">${t.wins} / ${t.losses}</div><div class="k">won / lost</div></div>
       ${tr.finished ? `<div class="tile"><div class="v ${cls(tr.worst_per_100)}">${money(tr.worst_per_100)}</div><div class="k">worst case per $100${tr.finished < FEW ? ` (only ${tr.finished} bet${tr.finished === 1 ? "" : "s"})` : FLOOR(tr.worst_per_100) ? " (the floor)" : ""}</div></div>` : `<div class="tile"><div class="v">–</div><div class="k">worst case per $100 (no finished bets yet)</div></div>`}
       ${tr.best_per_100 != null ? `<div class="tile"><div class="v ${cls(tr.best_per_100)}">${money(tr.best_per_100)}</div><div class="k">best case per $100</div></div>` : ""}
@@ -623,6 +627,7 @@ addEventListener("resize", () => { const t = byName[pick.value]; if (t && $("cur
     ["name", "Strategy", t => t.name, false],
     ["pnl", "P&amp;L", t => t.pnl, true],
     ["today", "Today", t => t.today, true],
+    ["day", "Per day", t => t.per_day ? t.per_day.v : -1e9, true],
     ["wl", "Won / lost", t => t.wins - t.losses, true],
     ["worst", "Worst", t => t.trust.finished ? t.trust.worst_per_100 : -1e9, true],
   ];
@@ -645,9 +650,9 @@ addEventListener("resize", () => { const t = byName[pick.value]; if (t && $("cur
     ].map(([v, k]) => `<div class="tile"><div class="v" style="font-size:18px">${v}</div><div class="k">${k}</div></div>`).join("");
     $("all").innerHTML = `<table><thead><tr>${cols.map(([k, l]) => `<th class="${k === "name" ? "" : "r"}" data-k="${k}" style="cursor:pointer;white-space:nowrap">${l}${k === sortBy ? (desc ? " ▾" : " ▴") : ""}</th>`).join("")}</tr></thead><tbody>` +
       rows.map(t => `<tr class="${stopCls(t)}" data-n="${esc(t.name)}" style="cursor:pointer"><td class="allname">${t.stopped ? '<span class="tag stop" style="margin:0 3px 0 0;font-size:9px;padding:0 2px">STOP</span>' : ""}${esc(t.name)}${t.control ? '<span class="tag luck">random</span>' : ""}${t.trust.proven ? '<span class="tag proven">✓</span>' : ""}</td>` +
-        `<td class="r">${M(t.pnl)}</td><td class="r">${M(t.today)}</td><td class="r num">${t.wins} / ${t.losses}</td>` +
+        `<td class="r">${M(t.pnl)}</td><td class="r">${M(t.today)}</td><td class="r">${t.per_day ? M(t.per_day.v) : '<span class="num">–</span>'}</td><td class="r num">${t.wins} / ${t.losses}</td>` +
         `<td class="r">${t.trust.finished ? `<span class="num ${cls(t.trust.worst_per_100)}" style="${t.trust.finished < FEW ? "opacity:.55" : ""}">${money(Math.round(t.trust.worst_per_100)).replace(".00", "")}</span>` : '<span class="num">–</span>'}</td></tr>`).join("") +
-      `</tbody></table><p class="note">Worst = worst case per $100 (from finished bets only, not "every open bet loses"). −$100 is the floor: too few or too swingy bets to say. Faded number = fewer than ${FEW} finished bets, mostly luck. – = nothing finished yet. Grey row with STOP = stopped, no new bets.</p>`;
+      `</tbody></table><p class="note">Per day = total P&amp;L divided by the days since the strategy started (at least 1 day). Worst = worst case per $100 (from finished bets only, not "every open bet loses"). −$100 is the floor: too few or too swingy bets to say. Faded number = fewer than ${FEW} finished bets, mostly luck. – = nothing finished yet. Grey row with STOP = stopped, no new bets.</p>`;
     $("all").querySelectorAll("th[data-k]").forEach(th => th.onclick = () => {
       if (sortBy === th.dataset.k) desc = !desc; else { sortBy = th.dataset.k; desc = sortBy !== "name"; }
       draw();
