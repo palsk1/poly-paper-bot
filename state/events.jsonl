@@ -70543,3 +70543,10 @@
 {"kind": "other", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXMFT-26DEC08-T92", "track": "kalshi_patient", "ts": "2026-12-05T16:30:10Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXF1TOPCONSTRUCTOR-ABUD26-MCL", "track": "kalshi_patient", "ts": "2026-12-05T16:30:10Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXBTC-26DEC0512-B42450", "track": "kalshi_patient", "ts": "2026-12-05T16:30:10Z", "type": "kpatient_order"}
+{"outcome": "No", "pnl": 0.013, "price": 0.981, "reason": "take profit (now 99c), book", "title": "Will Ethereum reach $1,600 on December 5?", "token": "799653613741650313903267913058432920283232573210422752345071943135277350913", "track": "endgame_sell98", "ts": "2026-12-05T16:31:13Z", "type": "paper_close"}
+{"fee": 0.0019, "outcome": "No", "price": 0.96, "shares": 5, "title": "Will Ethereum reach $1,500 on December 5?", "token": "643625861183770351380105013291556909866911156153653243483249313958928056321", "track": "endgame_sell98", "ts": "2026-12-05T16:33:56Z", "type": "paper_buy"}
+{"filled": 10.0, "pnl": 0.37, "price": 0.963, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC051130-30", "track": "kc_maker_mid_fast", "ts": "2026-12-05T16:34:24Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.36, "price": 0.964, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC051130-30", "track": "kc_maker_mid_fast", "ts": "2026-12-05T16:34:26Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.38, "price": 0.962, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC051130-30", "track": "kc_maker_mid_fast", "ts": "2026-12-05T16:34:26Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.13, "price": 0.987, "side": "yes", "through": true, "ticker": "KXDOGE15M-26DEC051130-30", "track": "kc_maker_mid_fast", "ts": "2026-12-05T16:34:27Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.06, "price": 0.994, "side": "yes", "through": false, "ticker": "KXHYPE15M-26DEC051130-30", "track": "kc_maker_mid_fast", "ts": "2026-12-05T16:34:28Z", "type": "kmaker_fill"}
