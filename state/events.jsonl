@@ -71584,3 +71584,4 @@
 {"filled": 10.0, "price": 0.92, "side": "no", "through": true, "ticker": "KXLIGAMXSPREAD-26DEC06CDGMON-MON2", "track": "kalshi_patient", "ts": "2026-12-05T23:26:09Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXNCAAF1HFT-26DEC05INDUCLA-INDUCLA", "track": "kalshi_patient", "ts": "2026-12-05T23:26:09Z", "type": "kpatient_fill"}
 {"filled": 2.93, "price": 0.93, "side": "no", "through": true, "ticker": "KXNFLTDPROT-26DEC06CARMIN-MINJMASON27-2", "track": "kalshi_patient", "ts": "2026-12-05T23:26:10Z", "type": "kpatient_fill"}
+{"outcome": "Draw", "pnl": 3.6519, "price": 1.0, "reason": "resolved", "title": "Will Hannover 96 vs. Hertha BSC end in a draw?", "token": "97424533562176920934011746612270714825609830244866075769918645324716015051667", "track": "soccer_draw", "ts": "2026-12-05T23:26:46Z", "type": "paper_close"}
