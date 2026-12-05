@@ -174,6 +174,10 @@ def page(bots):
         out += [f"## {b['label']}", "", f"*{state(b)}*. {b['say']}", ""]
         rows = [("P&L since the start", f"**{cmoney(b.get('pnl'))}**"),
                 ("Today", f"{cmoney(b.get('today'))} ({b.get('today_n') or 0} bets)"),
+                ("Avg per day", f"{cmoney(b['per_day']['v'])} (P&L ÷ {'1 day' if b['per_day']['d'] < 1.5 else f"{b['per_day']['d']:.0f} days"} since it started"
+                 + (", up to the stop" if b.get("stopped") else "")
+                 + (f"; paper twin {cmoney(b['twin_per_day']['v'])}" if b.get("twin_per_day") else "") + ")"
+                 if b.get("per_day") else "-"),
                 ("Finished bets", f"{b.get('finished', 0):,} ({b.get('won', 0):,} won, {b.get('lost', 0):,} lost)"),
                 ("Money put in", money(b.get("put_in"), False)),
                 ("Per $100 bet", cmoney(b.get("per1"))),

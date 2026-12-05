@@ -675,6 +675,10 @@ def live_rows(tracks):
             "bal_now": r2(bal[-1][1]) if bal else None, "bal_at": bal[-1][0] if bal else None,
             "bal_start": r2(bal_since[0][1]) if bal_since else None, "wallet": mask(logins[-1].get("wallet")) if logins else None,
             "finished": len(real), "won": won, "lost": len(real) - won, "unfilled": unfilled,
+            # Jan, 5 Dec: "add daily average P/L to the live kc bot" (same rule as the paper cards, days since it went live)
+            # A stopped bot counts days only up to its stop, so its average doesn't shrink while it sits still.
+            "per_day": per_day(pnl, since, stop.get("t") if stop else None),
+            "twin_per_day": None if stop else per_day(tw_pnl, since),
             "put_in": r2(put_in), "pnl": r2(pnl), "per1": r2(pnl / put_in * 100) if put_in else None, "today": r2(today), "today_n": today_n,
             "open_n": len(opn), "open_cost": r2(sum(float(o.get("cost") or 0) for o in opn.values())),
             "open_list": live_open(opn),
