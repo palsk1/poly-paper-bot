@@ -69216,3 +69216,12 @@
 {"fee": 0.0017, "outcome": "No", "price": 0.965, "shares": 5, "title": "Will Bitcoin dip to $38,000 on December 5?", "token": "849159469366762687587763897328298541346601628356796257803402898457615138817", "track": "endgame_sell98", "ts": "2026-12-05T08:53:08Z", "type": "paper_buy"}
 {"filled": 10.0, "price": 0.93, "side": "no", "through": true, "ticker": "KXEFLCHAMPIONSHIPTOTAL-26DEC05WOLSOU-6", "track": "kalshi_patient", "ts": "2026-12-05T08:53:58Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.92, "side": "no", "through": true, "ticker": "KXHIGHTATL-26DEC05-B73.5", "track": "kalshi_patient", "ts": "2026-12-05T08:53:59Z", "type": "kpatient_fill"}
+{"outcome": "Draw", "pnl": -1.3993, "price": 0.0, "reason": "resolved", "title": "Will Jeju SK FC vs. Bucheon FC 1995 end in a draw?", "token": "59923916003218684523612605001038976319762589494988277998417345865284423258454", "track": "soccer_draw", "ts": "2026-12-05T08:55:41Z", "type": "paper_close"}
+{"minutes_left": 2.2, "price": 0.998, "queue": 67.0, "shares": 10, "side": "no", "ticker": "KXDOGE15M-26DEC050400-00", "track": "kc_maker", "ts": "2026-12-05T08:57:49Z", "type": "kmaker_order"}
+{"minutes_left": 2.2, "price": 0.998, "queue": 67.0, "shares": 10, "side": "no", "ticker": "KXDOGE15M-26DEC050400-00", "track": "kc_maker_mid", "ts": "2026-12-05T08:57:50Z", "type": "kmaker_order"}
+{"minutes_left": 2.2, "price": 0.998, "queue": 67.0, "shares": 22, "side": "no", "ticker": "KXDOGE15M-26DEC050400-00", "track": "kc_maker_pct", "ts": "2026-12-05T08:57:50Z", "type": "kmaker_order"}
+{"minutes_left": 2.2, "price": 0.998, "queue": 67.0, "shares": 10, "side": "no", "ticker": "KXDOGE15M-26DEC050400-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-05T08:57:50Z", "type": "kmaker_order"}
+{"minutes_left": 2.2, "price": 0.966, "queue": 0, "shares": 10, "side": "no", "ticker": "KXETH15M-26DEC050400-00", "track": "kc_maker", "ts": "2026-12-05T08:57:50Z", "type": "kmaker_order"}
+{"minutes_left": 2.2, "price": 0.966, "queue": 0, "shares": 23, "side": "no", "ticker": "KXETH15M-26DEC050400-00", "track": "kc_maker_pct", "ts": "2026-12-05T08:57:51Z", "type": "kmaker_order"}
+{"minutes_left": 2.2, "price": 0.988, "queue": 0, "shares": 10, "side": "no", "ticker": "KXSOL15M-26DEC050400-00", "track": "kc_maker", "ts": "2026-12-05T08:57:53Z", "type": "kmaker_order"}
+{"minutes_left": 2.2, "price": 0.988, "queue": 0, "shares": 22, "side": "no", "ticker": "KXSOL15M-26DEC050400-00", "track": "kc_maker_pct", "ts": "2026-12-05T08:57:53Z", "type": "kmaker_order"}
