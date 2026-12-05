@@ -71349,3 +71349,14 @@
 {"minutes_left": 2.96, "price": 0.997, "queue": 417.42, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC051730-30", "track": "kc_maker_safe_usd_nobtc", "ts": "2026-12-05T22:27:04Z", "type": "kmaker_order"}
 {"minutes_left": 2.96, "price": 0.997, "queue": 417.42, "shares": 26, "side": "no", "ticker": "KXHYPE15M-26DEC051730-30", "track": "kc_maker_pct", "ts": "2026-12-05T22:27:04Z", "type": "kmaker_order"}
 {"minutes_left": 2.96, "price": 0.997, "queue": 417.42, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC051730-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-05T22:27:04Z", "type": "kmaker_order"}
+{"outcome": "SK Rapid: No", "pnl": 2.4875, "price": 1.0, "reason": "resolved", "title": "Will SK Rapid win on 2026-12-05?", "token": "481106882944540062627804021590826582206415353917002095962780900383848406308", "track": "sharp_pinnacle", "ts": "2026-12-05T22:31:01Z", "type": "paper_close"}
+{"outcome": "Draw", "pnl": -1.2969, "price": 0.0, "reason": "resolved", "title": "Will SK Rapid vs. LASK Linz end in a draw?", "token": "13753176644691030862418720107526831898275312388383478900981293554679450511123", "track": "soccer_draw", "ts": "2026-12-05T22:31:01Z", "type": "paper_close"}
+{"filled": 10.0, "pnl": 0.44, "price": 0.956, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC051730-30", "track": "kc_maker_mid_fast", "ts": "2026-12-05T22:32:23Z", "type": "kmaker_fill"}
+{"pnl": 11.99, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26DEC05MELKOZ-KOZ", "track": "tennis_set", "ts": "2026-12-05T22:32:24Z", "type": "econ_settle"}
+{"filled": 10.0, "price": 0.93, "side": "no", "through": true, "ticker": "KXBOXING-26DEC05LOZADATOSI-TOSI", "track": "kalshi_patient", "ts": "2026-12-05T22:32:26Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.97, "side": "yes", "through": false, "ticker": "KXLOWTDAL-26DEC05-B57.5", "track": "kalshi_patient", "ts": "2026-12-05T22:32:26Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.94, "side": "no", "through": true, "ticker": "KXNBA3DPROT-26DEC05MEMPOR-PORDAVDIJA8", "track": "kalshi_patient", "ts": "2026-12-05T22:32:26Z", "type": "kpatient_fill"}
+{"pnl": 0.02, "price": 0.97, "shares": 1.0, "side": "yes", "ticker": "KXNCAAMBGAME-26DEC05DRKEMSU-MSU", "track": "kalshi_patient", "ts": "2026-12-05T22:32:26Z", "type": "kpatient_result"}
+{"filled": 10.0, "price": 0.92, "side": "no", "through": true, "ticker": "KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-200", "track": "kalshi_patient", "ts": "2026-12-05T22:32:29Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXNFLTOTAL-26DEC06MIADEN-61", "track": "kalshi_patient", "ts": "2026-12-05T22:32:29Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.95, "side": "yes", "through": false, "ticker": "KXUECLTOTAL-26DEC10SKBBRA-1", "track": "kalshi_patient", "ts": "2026-12-05T22:32:29Z", "type": "kpatient_fill"}
