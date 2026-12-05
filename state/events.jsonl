@@ -69599,3 +69599,5 @@
 {"kind": "sports", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUMHARRISON18-70", "track": "kalshi_patient", "ts": "2026-12-05T11:47:41Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXXRP-26DEC0517-B0.7899500", "track": "kalshi_patient", "ts": "2026-12-05T11:47:41Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXNFLSFTY-26DEC06GBNO-Y", "track": "kalshi_patient", "ts": "2026-12-05T11:47:41Z", "type": "kpatient_order"}
+{"minutes_left": 5.62, "price": 0.987, "queue": 209.03, "shares": 10, "side": "no", "ticker": "KXETH15M-26DEC050700-00", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-05T11:54:25Z", "type": "kmaker_order"}
+{"filled": 1.0, "price": 0.93, "side": "no", "through": false, "ticker": "KXUFCVICROUND-26DEC05SILFIL-SIL2", "track": "kalshi_patient", "ts": "2026-12-05T11:54:32Z", "type": "kpatient_fill"}
