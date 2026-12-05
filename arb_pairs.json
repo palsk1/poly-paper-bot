@@ -6500,6 +6500,191 @@
    "id": "KXNCAAFSEED-27S4-UTAH|will-utah-make-the-2027-college-football-playoff-national-championship-game-20260803190747168",
    "reason": "Different questions: #4 seed vs title game.",
    "date": "2026-12-04"
+  },
+  {
+   "id": "KXRT-VIO-45|will-violent-night-2-score-at-least-75-on-the-rotten-tomatoes-tomatometer-20261207",
+   "reason": "Different strikes: Kalshi above 45 vs Polymarket at least 75.",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXWHRTOP5-27MAR20-NOR|will-finland-be-top-5-in-the-world-happiness-report-2027",
+   "reason": "Different countries: Norway vs Finland.",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXRT-DUNE-92|will-dune-part-three-score-at-least-92-on-the-rotten-tomatoes-tomatometer",
+   "reason": "Kalshi strictly above 92 vs Polymarket at least 92: a score of exactly 92 splits them; Polymarket date tied to wide release.",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXWHRTOP5-27MAR20-ISR|will-israel-be-top-5-in-the-world-happiness-report-2027",
+   "reason": "Ties differ: Kalshi splits a shared rank's payout, Polymarket breaks ties by score then alphabet; Polymarket says No if no report by Jun 30 2027.",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXEPLLAST-27-CRY|will-crystal-palace-finish-in-last-place-in-the-2026-27-english-premier-league-season",
+   "reason": "Polymarket goes 'Other' if the season is cancelled/postponed and breaks ties alphabetically; Kalshi has neither rule (same as earlier last-place rejects).",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXMEASLES-26-8000|will-there-be-at-least-8000-measles-cases-in-the-uptspt-in-2026",
+   "reason": "Kalshi above 8000 vs Polymarket at least 8000 (exactly 8000 splits them); source wording differs (CDC counter named only on Polymarket).",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXBILLBOARDRUNNERUPSONG-26DEC12-JIN|will-jingle-bell-rock-bobby-helms-be-the-billboard-hot-100-2-song-for-the-week-of-december-12",
+   "reason": "Polymarket goes 'Other' if the chart is not out within 14 days and breaks ties alphabetically; Kalshi has neither clause.",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXRT-WER-70|will-werwulf-score-at-least-70-on-the-rotten-tomatoes-tomatometer-20261228",
+   "reason": "Kalshi strictly above 70 vs Polymarket at least 70: differ at exactly 70.",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXUSACOMPANYSTAKE-27JAN01-FCX|will-the-us-federal-government-take-a-stake-in-freeport-mcmoran-inc",
+   "reason": "Kalshi counts 'taken or announced it is taking'; Polymarket needs the stake actually taken (announced vs happened).",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXNETFLIXRANKMOVIEGLOBAL2-26DEC07-SPI|will-spider-man-brand-new-day-be-the-top-global-netflix-movie-this-week-20261208",
+   "reason": "Different rank: Kalshi #2 global Netflix movie vs Polymarket the top movie.",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXRSA1024-RSAB-27JAN01|will-rsa-2048-be-factored-by-january-31-2027",
+   "reason": "Different numbers and dates: RSA-1024 before 2027 vs RSA-2048 by Jan 31 2027.",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXTIME-26-REN|will-renee-good-be-the-1-searched-passing-on-google-in-the-us-this-year-20260730202206573",
+   "reason": "Different questions: Time Person of the Year vs Google's #1 searched passing.",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXCPI-26NOV-T-0.1|will-november-2026-cpi-mom-be-neg0pt1",
+   "reason": "Different outcomes: Kalshi CPI above -0.1% vs Polymarket CPI exactly -0.1%.",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXHORMUZMAX-26DEC06-DEC06|will-6-ships-transit-the-strait-of-hormuz-on-any-day-week-of-november-30",
+   "reason": "Different questions: which day had the most Hormuz transits vs whether any day reached 6+.",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXNHLHART-27-KKAPRIZOV97|will-connor-mcdavid-win-the-2026-27-hart-memorial-trophy",
+   "reason": "Different players: Kaprizov vs McDavid; Polymarket also has 'Other' and tie clauses Kalshi lacks.",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KX10YRDIRHM-26DEC31H-T5.20|will-the-2-year-treasury-yield-hit-5pt20-before-2027",
+   "reason": "Different bonds: 10-year yield vs 2-year yield, and different windows.",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXNHLATLANTIC-27-OTT|will-the-ottawa-senators-record-110-points",
+   "reason": "Different questions: Atlantic Division winner vs 110+ points.",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXCOACHOUTNBADATE-27SKER-27JUL01|nba-2026-27-coach-of-the-year-steve-kerr",
+   "reason": "Different questions: Steve Kerr leaving vs Coach of the Year.",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXCHINAAI-26DEC31-ALIB|will-alibaba-have-the-best-chinese-ai-model-at-the-end-of-december-2026",
+   "reason": "Kalshi reads at 10:00 AM ET with style control removed and splits ties; Polymarket reads at 12:00 PM ET on the default table (as earlier rejects).",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXH200MS-26DEC-7.000|h200-average-rental-price-in-december-2026-above-7pt00",
+   "reason": "Kalshi: mean of hourly Ornn values; Polymarket: mean of finalized daily values (different calculation).",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXFEATURETRAVISSCOTT-27-DRA|will-travis-scott-release-an-album-in-2026",
+   "reason": "Different questions: Drake featured on Travis Scott's album vs Travis Scott releasing an album.",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXGPT-ASTRA63-27JAN31|next-astra-model-6pt3-released-by-january-31-2027",
+   "reason": "'Before Jan 31' vs 'by Jan 31': one day apart; model-name rules differ.",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXNBADRAFTPICK-27-1-JSMI|2027-nba-draft-1st-overall-pick-jordan-smith-jr",
+   "reason": "Polymarket resolves No if the pick isn't known by its deadline (e.g. a postponed draft); Kalshi has no such clause (same as earlier draft reject).",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXNCAAWBWINS-26USC-27|2027-womens-college-basketball-national-champion-usc",
+   "reason": "Different questions: 27+ regular-season wins vs national championship.",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXFEIJOOVOTES-27APR01-AL188|will-188-189-deputies-vote-yes-in-feijoo-first-investiture-vote",
+   "reason": "Different outcomes: at least 188 votes vs exactly 188-189.",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXRT-DUNE-72|will-dune-part-three-be-delayed-20260720163825706",
+   "reason": "Different questions: Rotten Tomatoes score vs release delay.",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXPREMIERLEAGUE-27-ARS|will-chelsea-finish-in-the-top-4-of-the-2026-27-english-premier-league-season",
+   "reason": "Different questions: Arsenal winning the league vs Chelsea top 4.",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXTRUMPVISITKENNEDY-26OCT01-JAN01|will-donald-trump-visit-russia-in-2026",
+   "reason": "Different questions: Trump visiting the Kennedy Center vs visiting Russia.",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXWHPRESSBANEND-26-27JAN01|next-white-house-press-secretary-announced-by-december-31-2026",
+   "reason": "Different questions: end of press ban vs new press secretary.",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXPREMIERLEAGUE-27-BRI|will-chelsea-finish-in-the-top-2-of-the-2026-27-english-premier-league-season",
+   "reason": "Different questions: Brighton winning the league vs Chelsea top 2.",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXFEATURE-26GTA6SCORE-HALSE|will-grand-theft-auto-vi-win-game-of-the-year-at-the-2026-game-awards-20260804145651075",
+   "reason": "Different questions: Halsey on the GTA VI score vs GTA VI Game of the Year.",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXCHIPREVIEWLAW-26NOV-27JAN01|will-export-control-chip-security-become-law-this-year",
+   "reason": "Different bills: congressional review of chip export licences vs chip location-verification.",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXALBUMRELEASE-26-BIG|will-drake-release-a-new-album-by-december-31",
+   "reason": "Different artists: Big Sean vs Drake.",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXHUANGWHVISIT-26NOV11-JAN01|will-trump-pardon-jensen-huang-before-2027",
+   "reason": "Different questions: Jensen Huang visiting the White House vs being pardoned.",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXSP500ADDQ-26DEC31-HEI|spacex-ipo-officially-added-to-sp-500-in-2026-20260608202834697",
+   "reason": "Different questions: HEICO added in Q4 vs SpaceX added in 2026.",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXMEETINGS-27JAN01-PUTCAR|will-trump-meet-with-mark-carney-by-december-31-2026",
+   "reason": "Different meetings: Putin-Carney vs Trump-Carney.",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "KXNCAAWBWINS-26TEX-27|2027-womens-college-basketball-national-champion-texas",
+   "reason": "Different questions: 27+ regular-season wins vs national championship.",
+   "date": "2026-12-05"
   }
  ],
  "rejected_events": [
