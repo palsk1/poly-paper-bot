@@ -71160,3 +71160,13 @@
 {"fee": 0.0019, "outcome": "No", "price": 0.96, "shares": 5, "title": "Will \"Behemoth!\" Opening Weekend Box Office be between 3m and 4m?", "token": "1287776213234129797669806415882757642324826722581621053017310835528674836993", "track": "endgame_sell98", "ts": "2026-12-05T21:03:49Z", "type": "paper_buy"}
 {"filled": 10.0, "pnl": 0.08, "price": 0.992, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC051600-00", "track": "kc_maker_mid_fast", "ts": "2026-12-05T21:03:54Z", "type": "kmaker_fill"}
 {"pnl": 0.6, "price": 0.94, "shares": 10.0, "side": "no", "ticker": "KXNCAAWBGAME-26DEC05UNLVBU-BU", "track": "kalshi_patient", "ts": "2026-12-05T21:03:57Z", "type": "kpatient_result"}
+{"minutes_left": 0.95, "price": 0.998, "queue": 29293.0, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC051615-15", "track": "kc_maker", "ts": "2026-12-05T21:14:03Z", "type": "kmaker_order"}
+{"minutes_left": 0.95, "price": 0.998, "queue": 29293.0, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC051615-15", "track": "kc_maker_safe", "ts": "2026-12-05T21:14:04Z", "type": "kmaker_order"}
+{"minutes_left": 0.95, "price": 0.998, "queue": 29293.0, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC051615-15", "track": "kc_maker_safe_usd", "ts": "2026-12-05T21:14:04Z", "type": "kmaker_order"}
+{"minutes_left": 0.95, "price": 0.998, "queue": 29293.0, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC051615-15", "track": "kc_maker_mid", "ts": "2026-12-05T21:14:04Z", "type": "kmaker_order"}
+{"minutes_left": 0.95, "price": 0.998, "queue": 29293.0, "shares": 25, "side": "yes", "ticker": "KXBTC15M-26DEC051615-15", "track": "kc_maker_pct", "ts": "2026-12-05T21:14:04Z", "type": "kmaker_order"}
+{"minutes_left": 0.95, "price": 0.998, "queue": 29293.0, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC051615-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-05T21:14:04Z", "type": "kmaker_order"}
+{"minutes_left": 0.95, "price": 0.961, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC051615-15", "track": "kc_maker", "ts": "2026-12-05T21:14:05Z", "type": "kmaker_order"}
+{"minutes_left": 0.95, "price": 0.961, "queue": 0, "shares": 26, "side": "yes", "ticker": "KXHYPE15M-26DEC051615-15", "track": "kc_maker_pct", "ts": "2026-12-05T21:14:06Z", "type": "kmaker_order"}
+{"minutes_left": 0.95, "price": 0.975, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC051615-15", "track": "kc_maker", "ts": "2026-12-05T21:14:07Z", "type": "kmaker_order"}
+{"minutes_left": 0.95, "price": 0.975, "queue": 0, "shares": 26, "side": "yes", "ticker": "KXSOL15M-26DEC051615-15", "track": "kc_maker_pct", "ts": "2026-12-05T21:14:08Z", "type": "kmaker_order"}
