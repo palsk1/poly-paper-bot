@@ -70158,3 +70158,7 @@
 {"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXNFLTOTAL-26DEC06MIADEN-61", "track": "kalshi_patient", "ts": "2026-12-05T14:38:07Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXUSEDCARCPI-26DEC10-T179", "track": "kalshi_patient", "ts": "2026-12-05T14:38:07Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXSERIEASCORE-26DEC06GENTOR-GEN3TOR1", "track": "kalshi_patient", "ts": "2026-12-05T14:38:07Z", "type": "kpatient_order"}
+{"cost": 3.62, "title": "Will the price of Ethereum be above $1,400 on December 8?", "token": "489373552511769211969031033196171207530426743992635159902120200285469016065", "track": "crypto_no", "ts": "2026-12-05T14:49:36Z", "type": "skip_no_cash"}
+{"fee": 0.0515, "outcome": "Draw", "price": 0.29, "shares": 5, "title": "Will Everton FC vs. Fulham FC end in a draw?", "token": "94497733820777598351125526806518254662164935824182067316310878824457875255486", "track": "soccer_draw", "ts": "2026-12-05T14:50:03Z", "type": "paper_buy"}
+{"filled": 10.0, "price": 0.95, "side": "no", "through": true, "ticker": "KXLALIGASCORE-26DEC05VILRSO-VIL3RSO1", "track": "kalshi_patient", "ts": "2026-12-05T14:50:10Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXNCAAFOT-26DEC05UNTUTSA-1", "track": "kalshi_patient", "ts": "2026-12-05T14:50:13Z", "type": "kpatient_fill"}
