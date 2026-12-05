@@ -71203,3 +71203,8 @@
 {"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXNFLTDPROT-26DEC06BUFNE-BUFRDAVIS7-1", "track": "kalshi_patient", "ts": "2026-12-05T21:22:31Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXF1TOPCONSTRUCTOR-ABUD26-FER", "track": "kalshi_patient", "ts": "2026-12-05T21:22:31Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.96, "shares": 10, "side": "yes", "ticker": "KXNFLTOTAL-26DEC06BUFNE-25", "track": "kalshi_patient", "ts": "2026-12-05T21:22:31Z", "type": "kpatient_order"}
+{"cost": 4.1571, "title": "Will the price of Ethereum be between $1,400 and $1,500 on December 9?", "token": "909674480513828491792472010762515695494743141467815297927236019909979800321", "track": "crypto_no", "ts": "2026-12-05T21:34:20Z", "type": "skip_no_cash"}
+{"pnl": 0.6, "price": 0.94, "shares": 10.0, "side": "no", "ticker": "KXEPLSPREAD-26DEC05NFOBRI-BRI3", "track": "kalshi_patient", "ts": "2026-12-05T21:35:02Z", "type": "kpatient_result"}
+{"filled": 10.0, "price": 0.91, "side": "no", "through": true, "ticker": "KXFOMCDISSENTCOUNT-26DEC-3", "track": "kalshi_patient", "ts": "2026-12-05T21:35:03Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.91, "side": "no", "through": false, "ticker": "KXNCAAMBTOTAL-26DEC05STETMIA-174", "track": "kalshi_patient", "ts": "2026-12-05T21:35:07Z", "type": "kpatient_fill"}
+{"pnl": 0.8, "price": 0.92, "shares": 10.0, "side": "no", "ticker": "KXNHLGOAL-26DEC05FLAMTL-FLALELLER20-1", "track": "kalshi_patient", "ts": "2026-12-05T21:35:08Z", "type": "kpatient_result"}
