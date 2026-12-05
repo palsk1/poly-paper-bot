@@ -71550,3 +71550,4 @@
 {"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXNBA1H-26DEC05MEMPOR-TIE", "track": "kalshi_patient", "ts": "2026-12-05T23:20:07Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXNBA1QTOTAL-26DEC05MEMPOR-71", "track": "kalshi_patient", "ts": "2026-12-05T23:20:07Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXMCDFT-26DEC08-T108", "track": "kalshi_patient", "ts": "2026-12-05T23:20:07Z", "type": "kpatient_order"}
+{"outcome": "Draw", "pnl": 3.6007, "price": 1.0, "reason": "resolved", "title": "Will GKS Katowice vs. Legia Warszawa end in a draw?", "token": "8085944244703324366815370174486731448905608237155581050046042795933869067778", "track": "soccer_draw", "ts": "2026-12-05T23:20:48Z", "type": "paper_close"}
