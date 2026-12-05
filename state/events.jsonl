@@ -68726,3 +68726,5 @@
 {"filled": 10.0, "price": 0.94, "side": "no", "through": true, "ticker": "KXAPRPOTUS-26DEC11-39.2", "track": "kalshi_patient", "ts": "2026-12-05T06:03:40Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.93, "side": "no", "through": true, "ticker": "KXNCAAF1H-26DEC05INDUCLA-TIE", "track": "kalshi_patient", "ts": "2026-12-05T06:03:42Z", "type": "kpatient_fill"}
 {"pnl": 0.3, "price": 0.97, "shares": 10.0, "side": "no", "ticker": "KXNHLGOAL-26DEC04SEAANA-ANACGAUTHIER61-3", "track": "kalshi_patient", "ts": "2026-12-05T06:03:43Z", "type": "kpatient_result"}
+{"fee": 0.0015, "outcome": "No", "price": 0.969, "shares": 5, "title": "Will Bitcoin dip to $10,000 by December 31, 2026?", "token": "97833343862930818195227623308740578715592429030471213372464381617895673543337", "track": "w_tokor", "ts": "2026-12-05T06:05:36Z", "type": "paper_buy"}
+{"fee": 0.0015, "outcome": "No", "price": 0.969, "shares": 5, "title": "Will Bitcoin dip to $10,000 by December 31, 2026?", "token": "97833343862930818195227623308740578715592429030471213372464381617895673543337", "track": "wb_tokor", "ts": "2026-12-05T06:05:37Z", "type": "paper_buy"}
