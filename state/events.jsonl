@@ -68909,3 +68909,4 @@
 {"minutes_left": 2.54, "price": 0.998, "queue": 2198.57, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC050215-15", "track": "kc_maker_mid", "ts": "2026-12-05T07:12:34Z", "type": "kmaker_order"}
 {"minutes_left": 2.54, "price": 0.998, "queue": 2198.57, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC050215-15", "track": "kc_maker_safe_usd_nobtc", "ts": "2026-12-05T07:12:34Z", "type": "kmaker_order"}
 {"minutes_left": 2.54, "price": 0.998, "queue": 2198.57, "shares": 23, "side": "yes", "ticker": "KXXRP15M-26DEC050215-15", "track": "kc_maker_pct", "ts": "2026-12-05T07:12:34Z", "type": "kmaker_order"}
+{"outcome": "No", "pnl": 0.1122, "price": 0.983, "reason": "take profit (now 98c), book", "title": "Will the price of Bitcoin be above $50,000 on December 5?", "token": "65964176833714853013494224859004165325443363419651422478500590417852728613948", "track": "endgame_sell98", "ts": "2026-12-05T07:13:20Z", "type": "paper_close"}
