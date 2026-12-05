@@ -71082,3 +71082,4 @@
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC051500-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-05T20:03:02Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": true, "ticker": "KXDOGE15M-26DEC051500-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-05T20:03:02Z", "type": "kmaker_fill"}
 {"filled": 10.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXTEMPMIAH-26DEC0515-T83.99", "track": "kalshi_patient", "ts": "2026-12-05T20:03:06Z", "type": "kpatient_fill"}
+{"fee": 0.0621, "outcome": "Ak Bars Kazan", "price": 0.46, "shares": 5, "title": "KHL: Ak Bars Kazan vs. HC Dynamo Moscow", "token": "481451755488329319450633867072724175595749371693521458460119013636064673792", "track": "sharp_pinnacle", "ts": "2026-12-05T20:08:55Z", "type": "paper_buy"}
