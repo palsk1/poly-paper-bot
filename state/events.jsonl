@@ -68869,3 +68869,8 @@
 {"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXUFCVICROUND-26DEC05ANDOSM-OSM2", "track": "kalshi_patient", "ts": "2026-12-05T06:53:13Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXNFLPASSYDS-26DEC06PHIARI-PHIJMILTON10-350", "track": "kalshi_patient", "ts": "2026-12-05T06:53:13Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXNFLTDPROT-26DEC06SFNYG-NYGGDESROSIERS31-1", "track": "kalshi_patient", "ts": "2026-12-05T06:53:13Z", "type": "kpatient_order"}
+{"cost": 4.306, "title": "Will the price of Bitcoin be above $52,000 on December 10?", "token": "764623607865805494731617222441942607618048074399693794798838901390880800769", "track": "crypto_no", "ts": "2026-12-05T07:05:51Z", "type": "skip_no_cash"}
+{"fee": 0.0504, "outcome": "Draw", "price": 0.28, "shares": 5, "title": "Will Sydney FC vs. Melbourne Victory FC end in a draw?", "token": "90766436157257708637907928495836380783393089278291115942564802961447513971469", "track": "soccer_draw", "ts": "2026-12-05T07:06:24Z", "type": "paper_buy"}
+{"filled": 4.0, "price": 0.95, "side": "no", "through": false, "ticker": "KXLOWTLV-26DEC04-B42.5", "track": "kalshi_patient", "ts": "2026-12-05T07:06:32Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.93, "side": "no", "through": true, "ticker": "KXNFLTD-26DEC06SFNYG-SFGKITTLE85-2", "track": "kalshi_patient", "ts": "2026-12-05T07:06:37Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.91, "side": "no", "through": true, "ticker": "KXUFCVICROUND-26DEC05ADEKOP-ADE1", "track": "kalshi_patient", "ts": "2026-12-05T07:06:38Z", "type": "kpatient_fill"}
