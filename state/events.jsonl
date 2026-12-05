@@ -70519,3 +70519,4 @@
 {"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC051115-15", "track": "kc_maker_mid_fast", "ts": "2026-12-05T16:19:17Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "no", "through": true, "ticker": "KXETH15M-26DEC051115-15", "track": "kc_maker_mid_fast", "ts": "2026-12-05T16:19:18Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.1, "price": 0.99, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC051115-15", "track": "kc_maker_mid_fast", "ts": "2026-12-05T16:19:18Z", "type": "kmaker_fill"}
+{"outcome": "Draw", "pnl": -1.04, "price": 0.0, "reason": "resolved", "title": "Will AC Monza vs. Como 1907 end in a draw?", "token": "104186137220412365553430673528017350631529371676075990573947206496278858027042", "track": "soccer_draw", "ts": "2026-12-05T16:20:49Z", "type": "paper_close"}
