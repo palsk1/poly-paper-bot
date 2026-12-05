@@ -70359,3 +70359,5 @@
 {"kind": "sports", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXNCAAMBSPREAD-26DEC05CPUCSB-UCSB29", "track": "kalshi_patient", "ts": "2026-12-05T15:33:15Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXYTVIEWSW-TAT26DEC06-4.8M", "track": "kalshi_patient", "ts": "2026-12-05T15:33:15Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.92, "shares": 10, "side": "yes", "ticker": "KXSOLD-26DEC0511-T53.9999", "track": "kalshi_patient", "ts": "2026-12-05T15:33:15Z", "type": "kpatient_order"}
+{"annual": 0.283, "edge": 0.0224, "pair": "KXSATOSHIBTCYEAR-27|will-satoshi-move-any-bitcoin-in-2026", "title": "Will Satoshi move any Bitcoin in 2026?", "track": "arb", "ts": "2026-12-05T15:35:53Z", "type": "arb_opportunity"}
+{"minutes_left": 6.43, "price": 0.982, "queue": 0, "shares": 10, "side": "no", "ticker": "KXDOGE15M-26DEC051045-45", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-05T15:38:36Z", "type": "kmaker_order"}
