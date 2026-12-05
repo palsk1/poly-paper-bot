@@ -69212,3 +69212,7 @@
 {"kind": "other", "price": 0.92, "shares": 10, "side": "yes", "ticker": "KXSGFT-26DEC08-T111", "track": "kalshi_patient", "ts": "2026-12-05T08:49:29Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXFACUPSPREAD-26DEC05COLMAT-COL3", "track": "kalshi_patient", "ts": "2026-12-05T08:49:29Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXNFLFIRSTTD-26DEC06HOUPIT-HOUWMARKS4", "track": "kalshi_patient", "ts": "2026-12-05T08:49:29Z", "type": "kpatient_order"}
+{"outcome": "No", "pnl": 0.0726, "price": 0.983, "reason": "take profit (now 99c), book", "title": "Will Bitcoin reach $52,000 on December 5?", "token": "456062433811059376644831792872543107755884953126435219924052537171104497665", "track": "endgame_sell98", "ts": "2026-12-05T08:50:52Z", "type": "paper_close"}
+{"fee": 0.0017, "outcome": "No", "price": 0.965, "shares": 5, "title": "Will Bitcoin dip to $38,000 on December 5?", "token": "849159469366762687587763897328298541346601628356796257803402898457615138817", "track": "endgame_sell98", "ts": "2026-12-05T08:53:08Z", "type": "paper_buy"}
+{"filled": 10.0, "price": 0.93, "side": "no", "through": true, "ticker": "KXEFLCHAMPIONSHIPTOTAL-26DEC05WOLSOU-6", "track": "kalshi_patient", "ts": "2026-12-05T08:53:58Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.92, "side": "no", "through": true, "ticker": "KXHIGHTATL-26DEC05-B73.5", "track": "kalshi_patient", "ts": "2026-12-05T08:53:59Z", "type": "kpatient_fill"}
