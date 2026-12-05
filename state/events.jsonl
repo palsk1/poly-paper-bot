@@ -68077,3 +68077,21 @@
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC042145-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-05T02:48:26Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "no", "through": true, "ticker": "KXXRP15M-26DEC042145-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-05T02:48:26Z", "type": "kmaker_fill"}
 {"fee": 0.0124, "outcome": "Up", "price": 0.95, "shares": 26, "title": "Dogecoin Up or Down - December 4, 9:00PM-10:00PM ET", "token": "706052723828470473769449585230047145607440465344017831560622326838967926784", "track": "crypto_late", "ts": "2026-12-05T02:52:39Z", "type": "paper_buy"}
+{"outcome": "No", "pnl": -2.1623, "price": 0.0, "reason": "resolved", "title": "Will Trump say \"Greenland\" during his Reagan National Defense Forum keynote?", "token": "112995832627805590900136970425390404713205346834990899362571045580945378745819", "track": "word_no", "ts": "2026-12-05T02:55:44Z", "type": "paper_close"}
+{"outcome": "No", "pnl": -2.1122, "price": 0.0, "reason": "resolved", "title": "Will Trump say \"Dictator\" during his Reagan National Defense Forum keynote?", "token": "15238987250142351375927594953265795159831521568544375687649685519769736164451", "track": "word_no", "ts": "2026-12-05T02:55:44Z", "type": "paper_close"}
+{"kind": "other", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXWMTFT-26DEC08-T106", "track": "kalshi_patient", "ts": "2026-12-05T02:59:49Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXAPRPOTUS-26DEC11-37.3", "track": "kalshi_patient", "ts": "2026-12-05T02:59:49Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXOER-26DEC10-T448.7", "track": "kalshi_patient", "ts": "2026-12-05T02:59:49Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXNFLOT-26DEC06CINCLE-Y", "track": "kalshi_patient", "ts": "2026-12-05T02:59:49Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.93, "shares": 10, "side": "yes", "ticker": "KXDEEPSHARE-26DEC07-31.0", "track": "kalshi_patient", "ts": "2026-12-05T02:59:49Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.92, "shares": 10, "side": "yes", "ticker": "KXYTVIEWSW-ARI26DEC06-16.0M", "track": "kalshi_patient", "ts": "2026-12-05T02:59:49Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXNFLTOTAL-26DEC07DALSEA-73", "track": "kalshi_patient", "ts": "2026-12-05T02:59:49Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.94, "shares": 10, "side": "yes", "ticker": "KXNFLTOTAL-26DEC06HOUPIT-21", "track": "kalshi_patient", "ts": "2026-12-05T02:59:49Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXXRP-26DEC0517-B0.7899500", "track": "kalshi_patient", "ts": "2026-12-05T02:59:49Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXNFLFIRSTTD-26DEC06DETATL-DETJWILLIAMS1", "track": "kalshi_patient", "ts": "2026-12-05T02:59:49Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITDMETCALF4-80", "track": "kalshi_patient", "ts": "2026-12-05T02:59:49Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.96, "shares": 10, "side": "yes", "ticker": "KXNFLTOTAL-26DEC06BUFNE-25", "track": "kalshi_patient", "ts": "2026-12-05T02:59:49Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.96, "shares": 10, "side": "yes", "ticker": "KXUECLTOTAL-26DEC10SKBBRA-1", "track": "kalshi_patient", "ts": "2026-12-05T02:59:49Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.95, "shares": 10, "side": "yes", "ticker": "KXNCAAWBGAME-26DEC07CHSOGASO-GASO", "track": "kalshi_patient", "ts": "2026-12-05T02:59:49Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXNFLSFTY-26DEC06MIADEN-Y", "track": "kalshi_patient", "ts": "2026-12-05T02:59:49Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXNFLTD-26DEC06SFNYG-NYGILIKELY9-2", "track": "kalshi_patient", "ts": "2026-12-05T02:59:49Z", "type": "kpatient_order"}
