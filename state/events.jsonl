@@ -74517,3 +74517,11 @@
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "no", "through": false, "ticker": "KXETH15M-26DEC061430-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-06T19:33:04Z", "type": "kmaker_fill"}
 {"pnl": 0.88, "price": 0.91, "shares": 10.0, "side": "no", "ticker": "KXF1RACE-ABUD26-NOR", "track": "kalshi_patient", "ts": "2026-12-06T19:33:09Z", "type": "kpatient_result"}
 {"pnl": 0.3, "price": 0.97, "shares": 10.0, "side": "no", "ticker": "KXF1TOP10-ABUD26-ALO", "track": "kalshi_patient", "ts": "2026-12-06T19:33:09Z", "type": "kpatient_result"}
+{"pnl": 0.4, "price": 0.96, "shares": 10.0, "side": "no", "ticker": "KXTEMPMIAH-26DEC0614-T83.99", "track": "kalshi_patient", "ts": "2026-12-06T19:44:40Z", "type": "kpatient_result"}
+{"kind": "other", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXALBUMEQUIV-WOR26DEC10-50K", "track": "kalshi_patient", "ts": "2026-12-06T19:45:33Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.93, "shares": 10, "side": "yes", "ticker": "KXNBATOTAL-26DEC06MILUTA-205", "track": "kalshi_patient", "ts": "2026-12-06T19:45:33Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXSOFRD-26DEC07-T3.99", "track": "kalshi_patient", "ts": "2026-12-06T19:45:33Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXSERIEASPREAD-26DEC12CAGVEN-CAG3", "track": "kalshi_patient", "ts": "2026-12-06T19:45:33Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXZAIVREQ-06DEC26-T8P6", "track": "kalshi_patient", "ts": "2026-12-06T19:45:33Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXNBA1Q-26DEC06MILUTA-TIE", "track": "kalshi_patient", "ts": "2026-12-06T19:45:33Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXGOODHOPEWEEKLY-26DEC06-T540", "track": "kalshi_patient", "ts": "2026-12-06T19:45:33Z", "type": "kpatient_order"}
