@@ -117,17 +117,11 @@
   },
   "2026-12-06": {
    "failed": 0,
-   "muted": 23,
-   "sent": 3
+   "muted": 36,
+   "sent": 4
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[fade_rally] bought 2 (practice money)",
-   "track": "fade_rally",
-   "ts": "2026-11-24T05:03:49Z"
-  },
   {
    "result": "sent",
    "title": "Paper top 10",
@@ -1321,6 +1315,12 @@
    "title": "[kc_maker_pct] FLIP: a late favorite lost ($-26.41)",
    "track": "kc_maker_pct",
    "ts": "2026-12-06T00:47:33Z"
+  },
+  {
+   "result": "sent",
+   "title": "Paper top 10",
+   "track": null,
+   "ts": "2026-12-06T05:09:14Z"
   }
  ]
 }
