@@ -5,7 +5,7 @@ The rules were written down before any result was seen: `backtest/kraken_prereg.
 
 ## The short version
 
-**Nothing passed, twice.** First 57 known ideas, then 30 chart bots of my own (round two, further down). 57 ideas went in first. 10 looked good on the older months. On the six months they had never
+**Nothing passed, three times.** First 57 known ideas, then 30 chart bots of my own (round two), then 18 rules on all 149 coins with other information (round three). Three leads are left, all "could be luck" (table near the end). 57 ideas went in first. 10 looked good on the older months. On the six months they had never
 seen, 5 of the 10 made a little money, 5 lost, and the exam calls every winner "Ahead, but could be luck".
 The bar was "Looks real" or "Promising, needs more bets". No bot gets built from this.
 
@@ -139,6 +139,59 @@ in three and a half years, under the 100 the rule asks for, so it was not scored
 
 If a find shows up in crypto charts, assume a bug first. Three for three tonight.
 
+## Round three: all 149 coins and other information (night of 6-7 Dec)
+
+Jan: "people are making money doing this... you're just giving up?" Fair. Rounds one and two only looked at
+price charts of the 23 biggest coins, the most picked-over corner. Round three used different information.
+
+- **All 149 crypto price bets on Kraken**, once a coin trades $50,000 a day.
+- **Costs measured, not guessed:** one live look at every bet's buyer-seller gap. Result: 11c per $100 each
+  way on busy coins, 14c on middling ones, 17c on quiet ones (fee included).
+- **18 rules**, decided once a day, cut off at 1 June 2026 as before.
+
+| Kind of rule | Versions | Older months | Picked |
+|---|---|---|---|
+| Bet against brand-new listings | 3 | lost $180 to $1,760 in 2023-24, made $1,000 to $2,040 after | no |
+| A day with 5 times the usual trading: follow or fade | 4 | none ahead in both stretches | no |
+| The crowd's holding fee: bet against the crowd, with it, or collect it both ways | 4 | none ahead in both halves (only 6 months of data) | no |
+| Small coins: strong against weak, 7 or 30 days | 4 | 30 days "follow": +$365, then +$695 | 1 |
+| Any coin at a new 55-day high | 1 | +$462, then +$451 | 1 |
+| Bet up after a crash day, hold 1 or 3 days | 2 | 3 days: +$290, then +$269 | 1 |
+
+**The three picks on the locked months (1 June to 30 November 2026):**
+
+| Rule | Result on $2,000 | Exam verdict | What the bets say |
+|---|---|---|---|
+| Crash day, bet up for 3 days | +$685 | Ahead, but could be luck | Two weeks made $1,043; the other 24 weeks lost $358 together |
+| Small coins, strong against weak, 30 days | +$266 | Ahead, but could be luck | Ahead in all three stretches (+$365, +$695, +$266); 14 of 26 weeks up |
+| New 55-day high | -$1,874 | Losing | Buying highs in a falling half-year. Zcash had carried its older months |
+
+**Nothing passed, a third time.** But two things are worth saying:
+
+- **"Small coins, strong against weak" is the first rule tonight that was ahead in every stretch I cut**,
+  and it does not need coins to go up: it bets up on the 5 strongest small coins of the last 30 days and
+  down on the 5 weakest, once a week. About $1.50 a day on $2,000. By year it is patchier (2023 +$271,
+  2024 about $0, 2025 +$694, early 2026 -$70), so "could be luck" is the right label.
+- **My guess that quiet coins are mispriced was wrong.** All three picks made their money on the busy
+  coins and lost on the quiet ones, where the gap eats everything.
+- **Betting against new listings** flipped from losing to winning between the two stretches. Not picked,
+  not scored. Shorting a new coin can also lose more than the bet when it triples.
+
+## Where this leaves us after 105 rules
+
+| Lead | Newest six months | What it is |
+|---|---|---|
+| Crash day, bet up 3 days | +$685 | Two lucky weeks |
+| UniversalMACD (public bot) | +$288 | Steady but fading, and its fills are flattered |
+| Small coins, strong against weak 30 days | +$266 | Ahead in every stretch, thin |
+
+None is proven. History can't settle it any more: I have now looked at these months too many times. **The
+only honest test left is live prices that nobody has seen yet**, which means paper cards, which is Jan's call.
+
+Ceiling for the small-coin rule, rough guesses: about $1.50 on an average day; $2,000 in the account;
+grows until about $5,000 to $10,000 a coin, because it trades coins doing $1 million+ a day; a bad week
+is about -$210 to -$350.
+
 ## What the test can't see
 
 - **Fills are too kind.** Freqtrade's history test assumes we buy and sell at the exact price the rule
@@ -163,6 +216,6 @@ If a find shows up in crypto charts, assume a bug first. Three for three tonight
 ## Files
 
 - Rules written first: `backtest/kraken_prereg.md`. Plan: `backtest/kraken_plan.md`.
-- Tool: `outside/krakenbot.py` (`raw`, `dl`, `bt`, `slow`, `ta`, `own`). Data: `bt_cache/out_krakenbot/` in the price store.
+- Tool: `outside/krakenbot.py` (`raw`, `dl`, `bt`, `slow`, `ta`, `own`, `r3`, `gaps`). Data: `bt_cache/out_krakenbot/` in the price store.
 - Public bots: github.com/freqtrade/freqtrade-strategies, commit `0e5ccccd`. Freqtrade 2026.11.
 - All 10 locked-month scores are in `backtest/ledger.md`.

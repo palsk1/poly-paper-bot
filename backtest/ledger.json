@@ -4842,6 +4842,45 @@
    "verdict": "Behind, but could be bad luck",
    "status": "history test only",
    "src": "outside/krakenbot.py own_lock"
+  },
+  {
+   "id": "kraken_perps_round_3_small_coins_strong_against_weak_30d_fol",
+   "date": "2026-12-06",
+   "what": "Kraken perps, round 3: small coins, strong against weak 30d, follow",
+   "tries": 105,
+   "bets": 26,
+   "groups": 26,
+   "per100": 0.51,
+   "floor100": -16.93,
+   "verdict": "Ahead, but could be luck",
+   "status": "history test only",
+   "src": "outside/krakenbot.py r3_lock"
+  },
+  {
+   "id": "kraken_perps_round_3_all_coins_new_55_day_high_out_at_a_20_d",
+   "date": "2026-12-06",
+   "what": "Kraken perps, round 3: all coins, new 55-day high, out at a 20-day low",
+   "tries": 105,
+   "bets": 26,
+   "groups": 26,
+   "per100": -3.6,
+   "floor100": -21.4,
+   "verdict": "Losing",
+   "status": "history test only",
+   "src": "outside/krakenbot.py r3_lock"
+  },
+  {
+   "id": "kraken_perps_round_3_all_coins_crash_day_3_times_the_usual_b",
+   "date": "2026-12-06",
+   "what": "Kraken perps, round 3: all coins, crash day (3 times the usual), bet up for 3 days",
+   "tries": 105,
+   "bets": 26,
+   "groups": 26,
+   "per100": 1.32,
+   "floor100": -16.76,
+   "verdict": "Ahead, but could be luck",
+   "status": "history test only",
+   "src": "outside/krakenbot.py r3_lock"
   }
  ]
 }
