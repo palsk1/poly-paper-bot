@@ -175,6 +175,62 @@ def scan(arg=None):
     save_log("scan.txt")
 
 
+def scan2(arg=None):
+    """6 Dec: the wide scan. Every market of the whole exchange that settled in a few sample hours and lived 2 hours or
+    less, grouped by series, so a short up/down family can't hide behind an unusual name. -> scan2.txt"""
+    ser = {str(s.get("ticker")): s for s in all_series()}
+    say("Kalshi series in all:", len(ser))
+    say("frequency x category:", collections.Counter((s.get("frequency"), s.get("category")) for s in ser.values()).most_common(60))
+    wins = [x for x in (arg.split(",") if arg else ["2026-12-04T15", "2026-12-04T19", "2026-12-03T17", "2026-12-06T12", "2026-12-02T03"])]
+    agg = {}
+    for wname in wins:
+        t0 = int(dt.datetime.strptime(wname, "%Y-%m-%dT%H").replace(tzinfo=UTC).timestamp())
+        cur, n = None, 0
+        for _ in range(400):
+            q = {"status": "settled", "min_close_ts": t0, "max_close_ts": t0 + 3900, "limit": 1000, "mve_filter": "exclude"}
+            if cur:
+                q["cursor"] = cur
+            try:
+                res = kget("/markets", q)
+            except Exception as e:
+                say("  window", wname, "failed:", str(e)[:120])
+                break
+            rows = res.get("markets") or []
+            for m in rows:
+                n += 1
+                tk = str(m.get("event_ticker") or m.get("ticker") or "")
+                if tk.startswith("KXMVE"):
+                    continue
+                o, c = kc.tsec(m.get("open_time")), kc.tsec(m.get("close_time"))
+                if not o or not c or c - o > 2 * 3600 + 60:
+                    continue
+                sr = tk.split("-")[0]
+                a = agg.setdefault(sr, {"n": 0, "vol": 0.0, "dur": [], "wins": set(), "title": str(m.get("title"))[:90], "evs": set()})
+                a["n"] += 1
+                a["vol"] += vol_of(m)
+                a["dur"].append((c - o) // 60)
+                a["wins"].add(wname)
+                a["evs"].add(tk)
+            cur = res.get("cursor")
+            if not cur or not rows:
+                break
+        say(f"window {wname} UTC (+65 min): {n} settled markets read")
+    say("\nSeries with markets that lived 2 hours or less:", len(agg))
+    for sr, a in sorted(agg.items(), key=lambda kv: -kv[1]["vol"]):
+        s = ser.get(sr) or {}
+        d = sorted(a["dur"])
+        say(f"  {sr:22s} | {s.get('category')} | {s.get('frequency')} | fee {s.get('fee_type')} x{s.get('fee_multiplier')} | "
+            f"{a['n']} markets in {len(a['evs'])} events, {a['vol']:,.0f} contracts | life {d[len(d) // 2]} min | "
+            f"hours seen {len(a['wins'])}/{len(wins)} | {str(s.get('title'))[:60]} | e.g. {a['title']}")
+    say("\nSeries by name that look short (15M / 5M / hour / up or down) in any category:")
+    for tk, s in sorted(ser.items()):
+        t = str(s.get("title") or "").lower()
+        if "15M" in tk or "5M" in tk or "1H" in tk or "15 min" in t or "5 min" in t or "hour" in t or "up or down" in t \
+                or s.get("frequency") in ("fifteen_min", "hourly", "five_min"):
+            say(f"  {tk:22s} | {s.get('category')} | {s.get('frequency')} | {str(s.get('title'))[:80]} | {'seen' if tk in agg else '-'}")
+    save_log("scan2.txt")
+
+
 # ================================================================ fetch
 START = int(dt.datetime(2026, 10, 1, tzinfo=UTC).timestamp())
 
@@ -788,4 +844,4 @@ def skips(arg=None):
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "scan"
     arg = sys.argv[2] if len(sys.argv) > 2 else None
-    {"scan": scan, "fetch": fetch, "run": run, "skips": skips}[cmd](arg)
+    {"scan": scan, "scan2": scan2, "fetch": fetch, "run": run, "skips": skips}[cmd](arg)
