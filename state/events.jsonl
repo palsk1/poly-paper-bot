@@ -71975,3 +71975,13 @@
 {"minutes_left": 2.35, "price": 0.996, "queue": 1356.77, "shares": 24, "side": "yes", "ticker": "KXBNB15M-26DEC052045-45", "track": "kc_maker_pct", "ts": "2026-12-06T01:42:39Z", "type": "kmaker_order"}
 {"minutes_left": 2.35, "price": 0.98, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC052045-45", "track": "kc_maker", "ts": "2026-12-06T01:42:42Z", "type": "kmaker_order"}
 {"minutes_left": 2.35, "price": 0.98, "queue": 0, "shares": 24, "side": "yes", "ticker": "KXSOL15M-26DEC052045-45", "track": "kc_maker_pct", "ts": "2026-12-06T01:42:42Z", "type": "kmaker_order"}
+{"outcome": "Draw", "pnl": -1.5015, "price": 0.0, "reason": "resolved", "title": "Will LDU Quito vs. CSD Independiente del Valle end in a draw?", "token": "33848545233221997767398174409500549223200524368327983752980303818154878457856", "track": "soccer_draw", "ts": "2026-12-06T01:45:52Z", "type": "paper_close"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC052045-45", "track": "kc_maker", "ts": "2026-12-06T01:48:54Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": false, "ticker": "KXSOL15M-26DEC052045-45", "track": "kc_maker", "ts": "2026-12-06T01:48:54Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC052045-45", "track": "kc_maker_safe", "ts": "2026-12-06T01:48:54Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC052045-45", "track": "kc_maker_mid", "ts": "2026-12-06T01:48:54Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.09, "price": 0.991, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC052045-45", "track": "kc_maker_mid_fast", "ts": "2026-12-06T01:48:54Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "no", "through": false, "ticker": "KXHYPE15M-26DEC052045-45", "track": "kc_maker_mid_fast", "ts": "2026-12-06T01:48:55Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC052045-45", "track": "kc_maker_mid_fast", "ts": "2026-12-06T01:48:55Z", "type": "kmaker_fill"}
+{"filled": 24.0, "pnl": 0.096, "price": 0.996, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC052045-45", "track": "kc_maker_pct", "ts": "2026-12-06T01:48:55Z", "type": "kmaker_fill"}
+{"filled": 24.0, "pnl": 0.48, "price": 0.98, "side": "yes", "through": false, "ticker": "KXSOL15M-26DEC052045-45", "track": "kc_maker_pct", "ts": "2026-12-06T01:48:55Z", "type": "kmaker_fill"}
