@@ -72584,3 +72584,7 @@
 {"filled": 25.0, "pnl": 0.225, "price": 0.991, "side": "no", "through": true, "ticker": "KXETH15M-26DEC060015-15", "track": "kc_maker_pct", "ts": "2026-12-06T05:16:43Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.09, "price": 0.991, "side": "no", "through": true, "ticker": "KXETH15M-26DEC060015-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-06T05:16:43Z", "type": "kmaker_fill"}
 {"player": "Corban Crowther", "price": 0.71, "set1": "6-4", "set2_games": 0, "shares": 35, "ticker": "KXATPCHALLENGERMATCH-26DEC05CROLOM-CRO", "track": "tennis_set", "ts": "2026-12-06T05:16:46Z", "type": "ktennis_buy"}
+{"filled": 10.0, "pnl": 0.22, "price": 0.978, "side": "no", "through": true, "ticker": "KXETH15M-26DEC060015-15", "track": "kc_maker_mid_fast", "ts": "2026-12-06T05:18:58Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.3, "price": 0.97, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC060015-15", "track": "kc_maker_mid_fast", "ts": "2026-12-06T05:18:58Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.17, "price": 0.983, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC060015-15", "track": "kc_maker_mid_fast", "ts": "2026-12-06T05:19:01Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.09, "price": 0.991, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC060015-15", "track": "kc_maker_mid_fast", "ts": "2026-12-06T05:19:01Z", "type": "kmaker_fill"}
