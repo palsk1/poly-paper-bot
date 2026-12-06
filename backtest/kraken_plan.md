@@ -19,9 +19,11 @@ account or money. Every dollar number about profit below is a **rough guess** un
 3. **Kraken's price bets are cheap.** (Kraken calls them futures or perps: a bet that a coin goes up or
    down, without owning the coin.) $100 in and out costs 10c, or 4c if we wait in line ($2 or 80c on the whole
    $2,000). That is 16 times cheaper. So the plan is built on price bets, with coins only where we must hold them.
-4. **Tool: our own code first.** Freqtrade is the best tool for one kind of bot only (see the table). We
-   pick the tool after we know which idea wins, not before.
-5. **What I'd do first:** a 1-2 day history test of three simple ideas at Kraken's real fees, with the rules
+4. **Tools: Freqtrade for chart-signal bots (technical analysis), our own code for the rest.** Jan asked
+   (6 Dec): "No technical analysis bots with freqtrade?" Yes: they are in the first test now, and Freqtrade
+   is the right tool for them (see the table).
+5. **What I'd do first:** a 2-3 day history test at Kraken's real fees: a fixed list of 15-20 well-known
+   chart-signal bots in Freqtrade, plus three slow ideas in our own code, with the list and the rules
    written down before looking. It costs nothing and needs no account. Most likely result, going by our own
    record: none of them passes. Then we have saved the money.
 
@@ -53,7 +55,30 @@ Still to check before money (not needed for the history test):
 
 Ranked by how much I believe in them for a bank of up to $2,000. Ceilings are rough guesses.
 
-### 1. Trend rule on price bets (untested by us)
+### 1. Chart-signal bots, also called technical analysis (untested by us on Kraken)
+
+Added on Jan's ask. These bots read only the price chart: RSI (has it fallen too far too fast?), MACD and
+moving-average crossings (has the direction turned?), Bollinger bands (is the price far from its usual
+range?), breakouts (new high of the last N days), and mixes of them. The trend rule below is the plainest
+member of this family.
+
+- Why it fits: this is exactly what Freqtrade was built for. It supports Kraken's price bets, and its public
+  strategy collection holds dozens of ready-made bots, so a wide test is cheap.
+- Why it might fail: every one of these signals is public and decades old. On coins at 80c per $100 they
+  have no chance; on price bets at 5c they get a fair hearing. Our one earlier look (24 Nov, `kearly.md`)
+  found chart signals added nothing on Kalshi's 15-minute bets, but that is a different kind of market, so
+  it does not settle this.
+- The trap: test 20 bots and one looks great by luck. Freqtrade's "find the best settings" button makes it
+  worse. So: the list is fixed before any result, settings stay as published, the newest months stay locked,
+  and only the winners of the older months are scored on them, once. The exam bar is raised for all 20 tries.
+- **Most in an average day:** unknown until tested. Same guess as the trend rule: about $1.10 a day on
+  $2,000 for a good one.
+- **Money needed:** from $100; $2,000 fits.
+- **Stops growing at:** far above $2,000 on big coins.
+- **A bad day:** -$100 to -$200 on $2,000 with no borrowing; fast bots with a stop-loss lose less per day
+  but can lose many days in a row.
+
+### 1b. Trend rule on price bets (untested by us)
 
 Plain version: once a day (or every few hours), bet "up" on coins that have been rising for weeks, "down" or
 nothing on coins that have been falling. Hold for days. Published studies say this made money in crypto for
@@ -122,22 +147,26 @@ looking). Price moves cancel out, so it is the calmest idea here.
 |---|---|---|---|---|
 | **Our own code** (Python, like the rest of the repo) | What we have: Kraken fee and price fetchers, the shared exam, the price store, and for real money the `live/` safety kit (caps, stop switches, phone commands, self-test, real-vs-paper compare). | Research and honest history tests. Odd ideas like the two-legged carry. We know every line. | We write the Kraken order plumbing ourselves. | **Yes, for all research and the first paper tests.** |
 | **ccxt** | Not a bot. A free library that speaks to 100+ exchanges, Kraken coins and Kraken price bets included, and knows Kraken's practice site. | Saves us writing the login and order calls. | One more thing that can change under us. | **Yes, as a part inside our own code, when we first send orders.** |
-| **Freqtrade** | A complete free bot for one kind of idea: "look at price charts, buy when the signal says so, sell on a rule". Has history tests, practice mode, phone control. Supports Kraken coins and Kraken price bets. | Chart-signal bots like idea 1. Mature, big community, saves weeks. | Can't do two-legged trades (idea 4) or waiting-order ideas. Its history test uses chart bars, not real fills, and its "find the best settings" button is a machine for fooling yourself. | **Only if idea 1 passes our own test first.** Then it is truly the best tool to run it, and we'd check its numbers against ours. |
+| **Freqtrade** | A complete free bot for one kind of idea: "look at price charts, buy when the signal says so, sell on a rule". Has history tests, practice mode, phone control. Supports Kraken coins and Kraken price bets. | Chart-signal bots like idea 1. Mature, big community, saves weeks. | Can't do two-legged trades (idea 4) or waiting-order ideas. Its history test uses chart bars, not real fills, and its "find the best settings" button is a machine for fooling yourself. | **Yes, for the chart-signal test (idea 1) from day one,** with its settings search switched off and the newest months locked. If a bot passes, Freqtrade also runs it on paper and live, and we check its numbers against our own count. |
 | **Hummingbot** | A free bot for being the shop (waiting on both sides). | Shop-keeping, gaps between exchanges. | Has Kraken coins only, no Kraken price bets. Those are the two idea kinds we just ruled out. | **No.** |
 | **NautilusTrader** | A professional-grade engine. Same code for history test and live, Kraken coins and price bets, practice site supported. | The most exact history tests of any free tool. | Heavy to learn and run. Too much machine for a first test. | **Not now.** Worth a look if a slow rule works and we want to run it at $2,000 or more with exact fills. |
 | **Kraken's own command-line tool** | Kraken's official tool: prices, orders, a paper mode. | Quick checks by hand, testing an order. | It sends orders; it does not decide anything. | **Maybe, as a helper.** |
 
-So the answer to "is Freqtrade the best?": for a chart-signal bot, yes. For everything else, no. We don't
-know yet which kind we need, and the tool that picks the idea for us is the wrong way round.
+So the answer to "is Freqtrade the best?": for chart-signal bots, yes, and we use it for those. For the
+holding-fee idea and anything two-legged, no; that stays in our own code.
 
 ## What I'd do first, step by step
 
 Each step needs Jan's "go". Nothing here touches the Kalshi and Polymarket work or the 1 Jan decision.
 
-**Step 1: history test (1-2 days of my time, $0, no account).**
+**Step 1: history test (2-3 days of my time, $0, no account).**
+- Chart-signal bots: write down a list of 15-20 (the classics plus the most-used ones from Freqtrade's public
+  collection), settings as published. Run them in Freqtrade on Kraken's price bets for Bitcoin, Ethereum and
+  about 20 more coins, fee 5c per $100, no borrowing. Older months pick the winners, the locked newest
+  months score them once. Run on GitHub Actions; add one line to TOOLS.md.
 - Pull Kraken's price-bet history for all ~320 coins (hourly prices and holding fees) into the price store
   with a new mode of `outside/funding.py`. No new tool.
-- Write the rules for ideas 1, 2 and 3 down **before** looking at results (like `kmentions_prereg.md`). Pick
+- Write the rules for ideas 1b, 2 and 3 down **before** looking at results (like `kmentions_prereg.md`). Pick
   settings on the older half, score once on the newer half.
 - Count Kraken's real fee, the gap between buyer and seller, and the holding fee on every bet.
 - Every idea sits the shared exam (`exam.py`), gets its line in the list of ideas tried, and gets the four
