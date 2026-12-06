@@ -7,6 +7,9 @@ Run on Actions with probe out_krakenbot_<mode> (Kraken answers there, not from C
   fetch            everything below in one go
   raw              our own files: 1h candles + hourly holding fees (funding) of every Kraken linear perp since
                    2023 -> bt_cache/out_krakenbot/{inst,funding,candles_<n>}.json.gz
+  bt_<pick|lock>_<i>_<n>[_names]  run the public chart-signal bots in Freqtrade on the picking months (to 31 May
+                   2026) or the locked months (1 Jun-30 Nov 2026); shard i of n; for lock give the picked names
+                   joined by "-" -> bt_cache/out_krakenbot/bt_<period>/<Strategy>.{zip,txt}
   dl               Freqtrade's own download (candles 5m/15m/1h/4h/1d, mark price, funding) for the fixed coin
                    list -> bt_cache/out_krakenbot/ftdata.tar
 Public prices only, no key, no orders.
@@ -146,9 +149,236 @@ def dl():
     print("tar", os.path.getsize(f"{D}/ftdata.tar") // 1_000_000, "MB", "rc", rc)
 
 
+# ---------------------------------------------------------------- B. the three slow ideas (our own code)
+DAY, COST = 86400, 0.0008
+PICK_END = calendar.timegm(time.strptime("20260601", "%Y%m%d"))
+LOCK_END = calendar.timegm(time.strptime("20261201", "%Y%m%d"))
+
+
+def sym(c):
+    return "PF_" + {"BTC": "XBT"}.get(c, c) + "USD"
+
+
+def daily():
+    """{sym: {day_start: [open at 00:00 UTC, dollars traded that day, holding fee summed over the day (long pays +)]}}"""
+    out = {}
+    fund = load("funding", {})
+    for f in sorted(os.listdir(D)):
+        if not f.startswith("candles_"):
+            continue
+        for s, rows in load(f[:-8], {}).items():
+            d = {}
+            for t, o, h, l, c, v in rows:
+                day0 = t - t % DAY
+                e = d.setdefault(day0, [None, 0.0, 0.0])
+                if t == day0:
+                    e[0] = o
+                e[1] += v
+            for t, rel, _ in fund.get(s, []):
+                e = d.get(t - t % DAY)
+                if e and abs(rel) < 0.05:          # a few broken prints in the feed
+                    e[2] += rel
+            out[s] = {k: v for k, v in d.items() if v[0]}
+    return out
+
+
+def run_positions(dd, target, days):
+    """target(day) -> {sym: dollars (+ up, - down)}. Returns [(day, pnl after costs and holding fee)]."""
+    pos, res = {}, []
+    for d in days:
+        new = target(d, pos)
+        pnl = 0.0
+        for s in set(pos) | set(new):
+            pnl -= COST * abs(new.get(s, 0.0) - pos.get(s, 0.0))
+        for s, w in new.items():
+            a, b = dd[s].get(d), dd[s].get(d + DAY)
+            if a and b:
+                pnl += w * (b[0] / a[0] - 1) - w * a[2]
+        pos = new
+        res.append((d, pnl))
+    return res
+
+
+def weeks(res, bank=2000.0):
+    g = {}
+    for d, p in res:
+        w = (d // DAY + 3) // 7                     # weeks start on Monday
+        g[w] = g.get(w, 0.0) + p
+    return [{"cost": bank, "pay": bank + p, "t": (w * 7 - 3) * DAY, "ev": f"w{w}"} for w, p in sorted(g.items())]
+
+
+def slow_versions(dd):
+    coins = [sym(c) for c in COINS if sym(c) in dd]
+    alld = sorted({d for s in coins for d in dd[s]})
+    V = {}
+
+    def trend(n, short):
+        def f(d, pos):
+            o = {}
+            for s in coins:
+                a, b = dd[s].get(d), dd[s].get(d - n * DAY)
+                if a and b and dd[s].get(d + DAY):
+                    up = a[0] > b[0]
+                    if up or short:
+                        o[s] = (1 if up else -1) * 2000.0 / len(COINS)
+            return o
+        return f
+    for n in (10, 30, 60):
+        V[f"trend {n}d up or down"] = trend(n, True)
+        V[f"trend {n}d up or nothing"] = trend(n, False)
+
+    def cross(n, sign):
+        def f(d, pos):
+            if (d // DAY + 3) % 7 != 0:             # only Mondays change the bets
+                return {s: w for s, w in pos.items() if dd[s].get(d + DAY)}
+            r = []
+            for s in coins:
+                a, b = dd[s].get(d), dd[s].get(d - n * DAY)
+                if a and b and dd[s].get(d + DAY):
+                    r.append((a[0] / b[0], s))
+            r.sort()
+            if len(r) < 12:
+                return {}
+            o = {s: -200.0 * sign for _, s in r[:5]}
+            o.update({s: 200.0 * sign for _, s in r[-5:]})
+            return o
+        return f
+    for n in (7, 30):
+        V[f"strong vs weak {n}d follow"] = cross(n, 1)
+        V[f"strong vs weak {n}d fade"] = cross(n, -1)
+
+    def fundsig(sign):
+        age = {}
+
+        def f(d, pos):
+            o = {}
+            for s, w in pos.items():                 # hold 3 days
+                if d - age.get(s, d) < 3 * DAY and dd[s].get(d + DAY):
+                    o[s] = w
+            for s in sorted(dd):
+                if len(o) >= 10:
+                    break
+                if s in o or not dd[s].get(d) or not dd[s].get(d + DAY):
+                    continue
+                past = [dd[s][x] for x in range(d - 90 * DAY, d, DAY) if x in dd[s]]
+                if len(past) < 60 or sum(x[1] for x in past[-30:]) / 30 < 1e6:
+                    continue
+                fs = sorted(x[2] for x in past[:-1])
+                if past[-1][2] > 0 and past[-1][2] >= fs[int(len(fs) * 0.9)]:
+                    o[s] = sign * 200.0
+                    age[s] = d
+            return o
+        return f
+    V["holding fee high, bet against the crowd"] = fundsig(-1)
+    V["holding fee high, bet with the crowd"] = fundsig(1)
+    return V, alld
+
+
+def slow(period="pick"):
+    """Prints one line per version for the picking months; with 'lock' also the locked months for the picked ones."""
+    sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    import exam
+    dd = daily()
+    V, alld = slow_versions(dd)
+    alld = [d for d in alld if d < LOCK_END - DAY]
+    print("coins", len([c for c in COINS if sym(c) in dd]), "of", len(COINS), "days", len(alld),
+          time.strftime("%Y-%m-%d", time.gmtime(alld[0])), "to", time.strftime("%Y-%m-%d", time.gmtime(alld[-1])))
+    # plain holding of the same coins, $2,000 spread evenly, for scale
+    V["(for scale) just hold all the coins"] = lambda d, pos: {
+        sym(c): 2000.0 / len(COINS) for c in COINS if sym(c) in dd and dd[sym(c)].get(d) and dd[sym(c)].get(d + DAY)}
+    out = {}
+    for name, f in V.items():
+        res = run_positions(dd, f, alld)             # one pass over all days; the split is only in what we print
+        pick = [(d, p) for d, p in res if d < PICK_END]
+        lock = [(d, p) for d, p in res if d >= PICK_END]
+        h = len(pick) // 2
+        a, b = sum(p for _, p in pick[:h]), sum(p for _, p in pick[h:])
+        wk = weeks(pick)
+        ok = a + b > 0 and a > 0 and b > 0 and len(wk) >= min(100, len(weeks([(d, 0) for d in alld if d < PICK_END])))
+        worst = min((x["pay"] - x["cost"] for x in wk), default=0)
+        line = (f"{name:44s} picking months: ${a + b:+9.2f} (first half ${a:+.2f}, second ${b:+.2f}), "
+                f"{len(wk)} weeks, per year ${(a + b) / max(1, len(pick)) * 365:+.0f} on $2,000, worst week ${worst:+.0f}"
+                f"  -> {'PICKED' if ok else 'not picked'}")
+        print(line, flush=True)
+        out[name] = {"pick": a + b, "h1": a, "h2": b, "weeks": len(wk), "picked": ok}
+        if period == "lock" and (ok or name.startswith("(for scale)")):
+            lw = weeks(lock)
+            tot = sum(x["pay"] - x["cost"] for x in lw)
+            print(f"    LOCKED months: ${tot:+.2f} on $2,000 over {len(lw)} weeks, worst week ${min(x['pay'] - x['cost'] for x in lw):+.0f}")
+            out[name]["lock"] = tot
+            if ok:
+                c = exam.score(lw, f"Kraken perps, {name}", tries=57, src="outside/krakenbot.py slow_lock",
+                               note="locked Jun-Nov 2026, one bet = one week on $2,000", status="history test only")
+                out[name]["verdict"] = c.get("verdict")
+    save(f"slow_{period}", out)
+
+
+FTS_COMMIT = "0e5ccccd543c2b1311b6efe829f419237cb5a26f"
+STRATS = """Bandtastic Diamond Heracles HourBasedStrategy MultiMa PatternRecognition PowerTower Strategy001
+Strategy002 Strategy003 Strategy004 Strategy005 Supertrend SwingHighToSky TrendRiderStrategy UniversalMACD hlhb
+mabStra FAdxSmaStrategy FOttStrategy FReinforcedStrategy FSupertrendStrategy TrendFollowingStrategy
+VolatilitySystem ADXMomentum ASDTSRockwellTrading AdxSmas AverageStrategy AwesomeMacd BbandRsi BinHV27 CMCWinner
+ClucMay72018 CofiBitStrategy CombinedBinHAndCluc EMASkipPump MACDStrategy MACDStrategy_crossed MultiRSI Quickie
+ReinforcedAverageStrategy ReinforcedQuickie Simple SmoothOperator TDSequentialStrategy""".split()
+RANGES = {"pick": "-20260601", "lock": "20260601-20261201"}
+
+
+def bt(period, i=0, n=1, names=""):
+    """Freqtrade backtests, settings as in backtest/kraken_prereg.md. One strategy at a time per worker."""
+    import concurrent.futures as cf
+    ud = ft_setup()
+    sh("/tmp/ft/bin/pip install -q technical ta scipy 2>&1 | tail -2")
+    sh(f"/tmp/ft/bin/freqtrade create-userdir --userdir {ud} > /dev/null")
+    if not os.path.isdir(f"{ud}/data/krakenfutures"):
+        with tarfile.open(f"{D}/ftdata.tar") as t:
+            t.extractall(ud)
+    if not os.path.isdir("/tmp/fts"):
+        sh(f"git clone -q https://github.com/freqtrade/freqtrade-strategies /tmp/fts && git -C /tmp/fts checkout -q {FTS_COMMIT}")
+    sp = f"{ud}/pub"
+    os.makedirs(sp, exist_ok=True)
+    sh(f"cp /tmp/fts/user_data/strategies/*.py /tmp/fts/user_data/strategies/futures/*.py "
+       f"/tmp/fts/user_data/strategies/berlinguyinca/*.py {sp}/")
+    cfg = json.load(open(f"{ud}/dl.json"))
+    cfg.update(stake_amount=400, dry_run_wallet=2000, max_open_trades=5, tradable_balance_ratio=1.0,
+               entry_pricing={"price_side": "other"}, exit_pricing={"price_side": "other"})
+    json.dump(cfg, open(f"{ud}/bt.json", "w"))
+    out = f"{D}/bt_{period}"
+    os.makedirs(out, exist_ok=True)
+    todo = [s for s in (names.split("-") if names else STRATS) if s in STRATS]
+    todo = [s for k, s in enumerate(todo) if k % int(n) == int(i) and not os.path.exists(f"{out}/{s}.txt")]
+    print("to run", len(todo), todo, flush=True)
+    t0 = time.time()
+
+    def one(s):
+        if time.time() - t0 > 200 * 60:
+            return s, "skipped: out of time"
+        rd = f"{ud}/res_{s}"
+        cmd = (f"/tmp/ft/bin/freqtrade backtesting -c {ud}/bt.json --userdir {ud} --strategy-path {sp} --strategy {s} "
+               f"--timerange {RANGES[period]} --fee 0.0008 --export trades --backtest-directory {rd} --cache none")
+        try:
+            r = subprocess.run(cmd, shell=True, capture_output=True, text=True, timeout=75 * 60)
+            txt = r.stdout[-30000:] + "\n--- stderr tail ---\n" + r.stderr[-6000:]
+        except subprocess.TimeoutExpired:
+            txt = "TIMEOUT after 75 min"
+        open(f"{out}/{s}.txt", "w").write(txt)
+        zs = [f for f in (os.listdir(rd) if os.path.isdir(rd) else []) if f.endswith(".zip")]
+        if zs:
+            os.replace(f"{rd}/{zs[0]}", f"{out}/{s}.zip")
+        line = [x for x in txt.splitlines() if "TOTAL" in x][:1]
+        return s, (line[0][:220] if line else "NO RESULT: " + txt.strip().splitlines()[-1][:300] if txt.strip() else "empty")
+
+    with cf.ThreadPoolExecutor(3) as ex:
+        for s, msg in ex.map(one, todo):
+            print(f"{s}: {msg}  [{(time.time() - t0) / 60:.0f} min]", flush=True)
+
+
 if __name__ == "__main__":
     mode = sys.argv[1] if len(sys.argv) > 1 else "fetch"
     if mode in ("raw", "fetch"):
         raw()
     if mode in ("dl", "fetch"):
         dl()
+    if mode == "slow":
+        slow(*sys.argv[2:])
+    if mode == "bt":
+        bt(*sys.argv[2:])
