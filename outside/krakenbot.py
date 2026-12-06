@@ -353,7 +353,7 @@ def bt(period, i=0, n=1, names=""):
     out = f"{D}/bt_{period}"
     os.makedirs(out, exist_ok=True)
     todo = [s for s in (names.split("-") if names else STRATS) if s in STRATS]
-    todo = [s for k, s in enumerate(todo) if k % int(n) == int(i) and not os.path.exists(f"{out}/{s}.txt")]
+    todo = [s for k, s in enumerate(todo) if k % int(n) == int(i) and (names or not os.path.exists(f"{out}/{s}.txt"))]
     print("to run", len(todo), todo, flush=True)
     t0 = time.time()
 
@@ -362,16 +362,17 @@ def bt(period, i=0, n=1, names=""):
             return s, "skipped: out of time"
         rd = f"{ud}/res_{s}"
         cmd = (f"/tmp/ft/bin/freqtrade backtesting -c {ud}/bt.json --userdir {ud} --strategy-path {sp} --strategy {s} "
-               f"--timerange {RANGES[period]} --fee 0.0008 --export trades --backtest-directory {rd} --cache none")
+               f"--timerange {RANGES[period]} --fee 0.0008 --export trades --backtest-directory {rd} --cache none --breakdown month")
         try:
             r = subprocess.run(cmd, shell=True, capture_output=True, text=True, timeout=75 * 60)
-            txt = r.stdout[-30000:] + "\n--- stderr tail ---\n" + r.stderr[-6000:]
+            txt = r.stdout[-60000:] + "\n--- stderr tail ---\n" + r.stderr[-6000:]
         except subprocess.TimeoutExpired:
             txt = "TIMEOUT after 75 min"
         open(f"{out}/{s}.txt", "w").write(txt)
-        zs = [f for f in (os.listdir(rd) if os.path.isdir(rd) else []) if f.endswith(".zip")]
+        import glob                                   # this Freqtrade version writes <dir>-<time>.zip beside the folder
+        zs = sorted(glob.glob(f"{rd}*.zip") + glob.glob(f"{rd}/*.zip") + glob.glob(f"{rd}/**/*.zip", recursive=True))
         if zs:
-            os.replace(f"{rd}/{zs[0]}", f"{out}/{s}.zip")
+            os.replace(zs[-1], f"{out}/{s}.zip")
         line = [x for x in txt.splitlines() if "TOTAL" in x][:1]
         return s, (line[0][:220] if line else "NO RESULT: " + txt.strip().splitlines()[-1][:300] if txt.strip() else "empty")
 
