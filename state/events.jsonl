@@ -72713,3 +72713,5 @@
 {"minutes_left": 4.35, "price": 0.998, "queue": 2547.82, "shares": 10, "side": "no", "ticker": "KXZEC15M-26DEC060145-45", "track": "kc_maker_safe_usd_new", "ts": "2026-12-06T06:40:47Z", "type": "kmaker_order"}
 {"pnl": 0.7, "price": 0.93, "shares": 10.0, "side": "no", "ticker": "KXBOXING-26DEC05BURROWFIORIL-FIORIL", "track": "kalshi_patient", "ts": "2026-12-06T06:40:48Z", "type": "kpatient_result"}
 {"pnl": 0.7, "price": 0.93, "shares": 10.0, "side": "no", "ticker": "KXBOXING-26DEC05LOZADATOSI-TOSI", "track": "kalshi_patient", "ts": "2026-12-06T06:40:49Z", "type": "kpatient_result"}
+{"fee": 0.0576, "outcome": "KCC Egis", "price": 0.36, "shares": 5, "title": "Sonic Boom vs. KCC Egis", "token": "463211181024941277119712166824848040298075556830396950536026605102519287809", "track": "w_cigarettes", "ts": "2026-12-06T06:43:21Z", "type": "paper_buy"}
+{"fee": 0.0576, "outcome": "KCC Egis", "price": 0.36, "shares": 5, "title": "Sonic Boom vs. KCC Egis", "token": "463211181024941277119712166824848040298075556830396950536026605102519287809", "track": "wb_cigarettes", "ts": "2026-12-06T06:43:21Z", "type": "paper_buy"}
