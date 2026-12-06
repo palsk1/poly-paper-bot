@@ -192,6 +192,22 @@ Ceiling for the small-coin rule, rough guesses: about $1.50 on an average day; $
 grows until about $5,000 to $10,000 a coin, because it trades coins doing $1 million+ a day; a bad week
 is about -$210 to -$350.
 
+## Does last year predict better than 2023? (Jan's question, 6 Dec late)
+
+Jan: "why are you testing 2023 data and not this year? The crypto market is vastly different." Checked on
+44 of the rules from rounds two and three (this look uses the locked months for all of them, so they are
+spent for those rules too):
+
+| A rule that was ahead in... | How many | Also ahead in Jun-Nov 2026 | Average there |
+|---|---|---|---|
+| 2023-2024 | 25 | 17 | +$121 |
+| Jan 2025-May 2026 | 15 | 8 | -$120 |
+
+The recent record predicted no better than the old one, rather worse. The market did change, but "what
+worked last year" is not a guide to next year either. One hunch from this look: betting against new
+listings lost in 2023-24 (-$180 to -$1,760) and was ahead in 2025-May 2026 (+$1,000 to +$2,040) and in
+Jun-Nov 2026 (+$170 to +$370). Found by looking; only a live paper card can say more.
+
 ## What the test can't see
 
 - **Fills are too kind.** Freqtrade's history test assumes we buy and sell at the exact price the rule
