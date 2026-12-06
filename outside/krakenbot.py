@@ -612,6 +612,237 @@ def own(period="pick"):
     save(f"own_{period}", res)
 
 
+# ---------------------------------------------------------------- round three: all coins, other information
+NOT_CRYPTO = {"xStocks", "Equities", "Commodities", "Stablecoin", "Forex", "Pre-IPO", "Indices", "Real-world assets"}
+R3_FUND_FROM = calendar.timegm(time.strptime("20251208", "%Y%m%d"))   # first Monday with a few days of holding fees
+R3_FUND_MID = calendar.timegm(time.strptime("20260302", "%Y%m%d"))
+
+
+def panel(end):
+    """Day tables for every crypto price bet, cut at `end`. A day is decided at 00:00 UTC and traded at the 01:00 open."""
+    import numpy as np
+    t0 = calendar.timegm(time.strptime(START, "%Y%m%d"))
+    cat = {i["symbol"]: i.get("category") for i in load("inst", [])}
+    days = list(range(t0, end, DAY))
+    di = {d: k for k, d in enumerate(days)}
+    rows = {}
+    for f in sorted(os.listdir(D)):
+        if f.startswith("candles_"):
+            for s, r in load(f[:-8], {}).items():
+                if cat.get(s) not in NOT_CRYPTO and cat.get(s):
+                    rows[s] = r
+    syms = sorted(rows)
+    n = (len(days), len(syms))
+    o0, p1, vol, fee, first = np.full(n, np.nan), np.full(n, np.nan), np.zeros(n), np.zeros(n), np.full(len(syms), -1)
+    fund = load("funding", {})
+    for j, s in enumerate(syms):
+        for t, o, h, l, c, v in rows[s]:
+            if not (t0 <= t < end):
+                continue
+            k = di[t - t % DAY]
+            if first[j] < 0:
+                first[j] = k
+            if t % DAY == 0:
+                o0[k, j] = o
+            if t % DAY == 3600:
+                p1[k, j] = o
+            vol[k, j] += v
+        for t, rel, _ in fund.get(s, []):
+            if t0 <= t - 3600 < end and abs(rel) < 0.05:           # the hour 01:00-02:00 belongs to the day traded at 01:00
+                fee[di[(t - 3600) - (t - 3600) % DAY], j] += rel
+    for a in (o0, p1):                                              # an hour with no candle: carry the last price forward
+        for k in range(1, len(days)):
+            m = np.isnan(a[k])
+            a[k, m] = a[k - 1, m]
+    return {"days": days, "syms": syms, "o0": o0, "p1": p1, "vol": vol, "fee": fee, "first": first}
+
+
+def r3_versions(P):
+    """{name: (target function(day index, old bets) -> {coin index: dollars}, kind)}. Everything uses days before k only."""
+    import numpy as np
+    days, syms, o0, vol, fee, first = P["days"], P["syms"], P["o0"], P["vol"], P["fee"], P["first"]
+    T, N = o0.shape
+    cs = np.cumsum(vol, 0)
+    v30 = np.zeros((T, N))
+    v30[31:] = (cs[30:-1] - cs[:-31]) / 30                          # average of the 30 days before day k
+    age = np.arange(T)[:, None] - first[None, :]
+    ok = (v30 >= 50000) & (age >= 31) & ~np.isnan(o0)
+    big = np.array([s in [sym(c) for c in COINS] for s in syms])
+    monday = np.array([(d // DAY + 3) % 7 == 0 for d in days])
+    with np.errstate(divide="ignore", invalid="ignore"):
+        ret1 = np.full((T, N), np.nan)
+        ret1[1:] = o0[1:] / o0[:-1] - 1                             # the day that just ended
+
+        def back(n):
+            r = np.full((T, N), np.nan)
+            r[n:] = o0[n:] / o0[:-n] - 1
+            return r
+    V = {}
+
+    def hold(sig, days_held, stake=400.0, slots=5, strength=None):
+        """sig[k, j] = +1 / -1 to open a bet on day k; each bet is closed after days_held days."""
+        st = {}
+
+        def f(k, pos):
+            if k == 0:
+                st.clear()
+            o = {j: w for j, w in pos.items() if k - st[j] < days_held}
+            for j in list(st):
+                if j not in o:
+                    del st[j]
+            if len(o) < slots:
+                c = [j for j in np.nonzero(sig[k])[0] if j not in o]
+                if strength is not None:
+                    c.sort(key=lambda j: -strength[k, j])
+                for j in c[:slots - len(o)]:
+                    o[j] = stake * sig[k, j]
+                    st[j] = k
+            return o
+        return f
+
+    newv = np.zeros((T, N))
+    newv[1:] = vol[:-1]
+    for h in (7, 14, 30):                                           # N new listings slide
+        sig = -1.0 * ((age >= 2) & (age <= 3) & (newv >= 50000) & (first[None, :] > 0))
+        V[f"bet against a new listing, hold {h} days"] = (hold(sig, h, strength=-age.astype(float)), "price")
+    with np.errstate(divide="ignore", invalid="ignore"):
+        spike = np.where(v30 > 0, newv / v30, 0)
+    for up in (1, -1):                                              # S a day with 5 times the usual trading
+        base = ok & (spike >= 5) & (np.nan_to_num(ret1) * up > 0)
+        for follow in (1, -1):
+            V[f"busy day, price {'up' if up > 0 else 'down'}, then {'follow' if follow > 0 else 'fade'} for 3 days"] = (
+                hold(base * float(up * follow), 3, strength=spike), "price")
+    fc = np.cumsum(fee, 0)
+    f3 = np.zeros((T, N))
+    f3[3:] = (fc[2:-1] - np.vstack([np.zeros((1, N)), fc[:-4]])) / 3  # fee of the 3 days before day k
+
+    def weekly(score, n_long, n_short, stake, mask, need_sign=False):
+        def f(k, pos):
+            if not monday[k]:
+                return pos
+            c = [(score[k, j], j) for j in range(N) if mask[k, j] and score[k, j] == score[k, j]]
+            c.sort()
+            if len(c) < 12:
+                return {}
+            o = {}
+            for sc, j in c[::-1][:n_short]:                          # highest score: bet down
+                if not need_sign or sc > 0:
+                    o[j] = -stake
+            for sc, j in c[:n_long]:                                 # lowest score: bet up
+                if not need_sign or sc < 0:
+                    o[j] = stake
+            return o
+        return f
+    V["crowd pays to bet up: bet down on the 5 most crowded"] = (weekly(f3, 0, 5, 400.0, ok, True), "fee")
+    V["crowd pays to bet down: bet up on the 5 most crowded"] = (weekly(f3, 5, 0, 400.0, ok, True), "fee")
+    V["collect the fee both ways, 5 + 5"] = (weekly(f3, 5, 5, 200.0, ok, True), "fee")
+    V["go with the crowd: bet up on the 5 most crowded"] = (weekly(-f3, 5, 0, 400.0, ok & (f3 > 0)), "fee")
+    small = ok & ~big[None, :]
+    for n in (7, 30):                                               # M strong against weak, small coins only
+        r = back(n)
+        V[f"small coins, strong against weak {n}d, follow"] = (weekly(-r, 5, 5, 200.0, small), "price")
+        V[f"small coins, strong against weak {n}d, fade"] = (weekly(r, 5, 5, 200.0, small), "price")
+    hi = np.full((T, N), np.nan)                                    # X all coins: breakout, and fading a crash day
+    lo = np.full((T, N), np.nan)
+    for k in range(56, T):
+        hi[k] = np.nanmax(o0[k - 55:k], 0)
+        lo[k] = np.nanmin(o0[k - 20:k], 0)
+    st55 = {}
+
+    def brk(k, pos):
+        if k == 0:
+            st55.clear()
+        o = {j: w for j, w in pos.items() if not o0[k, j] < lo[k, j]}
+        if len(o) < 5:
+            c = [j for j in np.nonzero(ok[k] & (o0[k] > hi[k]))[0] if j not in o]
+            c.sort(key=lambda j: -v30[k, j])
+            for j in c[:5 - len(o)]:
+                o[j] = 400.0
+        return o
+    V["all coins, new 55-day high, out at a 20-day low"] = (brk, "price")
+    sd = np.full((T, N), np.nan)
+    for k in range(32, T):
+        sd[k] = np.nanstd(ret1[k - 31:k - 1], 0)
+    with np.errstate(divide="ignore", invalid="ignore"):
+        zz = np.nan_to_num(ret1 / sd)
+    for h in (1, 3):
+        V[f"all coins, crash day (3 times the usual), bet up for {h} day{'s' if h > 1 else ''}"] = (
+            hold(1.0 * (ok & (zz < -3)), h, strength=-zz), "price")
+    return V
+
+
+def r3_cost(P):
+    """Cost per $1 each way by how much the coin trades (fee 5c per $100 + the buyer-seller gap; see kraken_test.md)."""
+    import numpy as np
+    vol = P["vol"]
+    cs = np.cumsum(vol, 0)
+    v30 = np.zeros(vol.shape)
+    v30[31:] = (cs[30:-1] - cs[:-31]) / 30
+    return np.where(v30 >= 1e6, R3_COST[0], np.where(v30 >= 250000, R3_COST[1], R3_COST[2])) / 1e4
+
+
+R3_COST = (11.0, 14.0, 17.0)       # cents per $100 each way: fee 5c + half the gap seen live on 6 Dec (upper quarter of coins), by trading tier
+
+
+def r3_run(P, f, k0=0):
+    import numpy as np
+    p1, fee, days = P["p1"], P["fee"], P["days"]
+    cost = r3_cost(P)
+    pos, res = {}, []
+    for k in range(k0, len(days) - 1):
+        new = {j: w for j, w in f(k, dict(pos)).items() if p1[k, j] == p1[k, j] and p1[k, j] > 0}
+        pnl = 0.0
+        for j in set(pos) | set(new):
+            pnl -= cost[k, j] * abs(new.get(j, 0.0) - pos.get(j, 0.0))
+        for j, w in new.items():
+            pnl += w * (p1[k + 1, j] / p1[k, j] - 1) - w * fee[k, j]
+        pos = new
+        res.append((days[k], pnl, len(new)))
+    return res
+
+
+def r3(period="pick"):
+    """Round three. 'pick': data cut at 1 Jun 2026. 'lock': the versions named in R3_PICKED, locked months, exam."""
+    sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    P = panel(PICK_END if period == "pick" else LOCK_END)
+    V = r3_versions(P)
+    print("coins", len(P["syms"]), "days", len(P["days"]), "rules", len(V))
+    out = {}
+    for name, (f, kind) in V.items():
+        res = r3_run(P, f)
+        if kind == "fee":
+            a = [x for x in res if R3_FUND_FROM <= x[0] < R3_FUND_MID]
+            b = [x for x in res if R3_FUND_MID <= x[0] < PICK_END]
+            lab = ("Dec 25-Feb 26", "Mar-May 26")
+        else:
+            a = [x for x in res if x[0] < OWN_CHECK]
+            b = [x for x in res if OWN_CHECK <= x[0] < PICK_END]
+            lab = ("2023-24", "2025-May 26")
+        lk = [(d, p) for d, p, _ in res if d >= PICK_END]
+        sa, sb = sum(x[1] for x in a), sum(x[1] for x in b)
+        busy = sum(1 for x in a + b if x[2])
+        wk = [x["pay"] - x["cost"] for x in weeks([(d, p) for d, p, _ in a + b])]
+        ok = bool(sa > 0 and sb > 0 and busy >= (60 if kind == "fee" else 200))
+        print(f"{name:62s} {lab[0]}: ${sa:+8.0f} | {lab[1]}: ${sb:+8.0f} | days with a bet {busy:4d}, worst week ${min(wk):+.0f}"
+              f"  -> {'PICKED' if ok else 'not picked'}", flush=True)
+        out[name] = {"a": sa, "b": sb, "busy": busy, "picked": ok}
+        if period == "lock" and name in R3_PICKED:
+            import exam
+            lw = weeks(lk)
+            tot = sum(x["pay"] - x["cost"] for x in lw)
+            print(f"    LOCKED months: ${tot:+.2f} on $2,000 over {len(lw)} weeks, worst week ${min(x['pay'] - x['cost'] for x in lw):+.0f}")
+            out[name]["lock"] = tot
+            out[name]["weeks"] = [round(x["pay"] - x["cost"], 2) for x in lw]
+            cd = exam.score(lw, f"Kraken perps, round 3: {name}", tries=87 + len(V), src="outside/krakenbot.py r3_lock",
+                            note="locked Jun-Nov 2026, one bet = one week on $2,000", status="history test only")
+            out[name]["verdict"] = cd.get("verdict")
+    save(f"r3_{period}", out)
+
+
+R3_PICKED = ["small coins, strong against weak 30d, follow", "all coins, new 55-day high, out at a 20-day low",
+             "all coins, crash day (3 times the usual), bet up for 3 days"]   # kraken_prereg.md, before the locked months
+
+
 def gaps():
     """One look at every price bet's best buy and sell price right now, to size the buyer-seller gap by how much a coin trades."""
     r = get("https://futures.kraken.com/derivatives/api/v3/tickers") or {}
@@ -643,3 +874,5 @@ if __name__ == "__main__":
         bt(*sys.argv[2:])
     if mode == "own":
         own(*sys.argv[2:])
+    if mode == "r3":
+        r3(*sys.argv[2:])

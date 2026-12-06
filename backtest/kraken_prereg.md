@@ -140,3 +140,25 @@ instead of one week (the weekly exit was set to the wrong hour). Their locked-mo
 describe that broken rule and are thrown away. With the bug fixed, all four lose money in the check months
 (-$373 to -$1,254), so none is picked and none was run on the locked months. That leaves **one honest pick of
 30: "quiet week then a break, hold 3 days"**, which the bug did not touch.
+
+## Round three: all coins, other information (7 Dec, 00:00 Stockholm; Jan: "you're just giving up?")
+
+Written before the locked months are run. Code: `outside/krakenbot.py r3`.
+
+- **18 rules**, built with the data cut at 1 June 2026: bet against new listings (3), a day with 5 times
+  the usual trading (4), the crowd's holding fee (4), strong against weak among the small coins (4), a new
+  55-day high on any coin (1), bet up after a crash day (2).
+- **All 149 crypto price bets** on Kraken (stocks, gold, currencies left out), not just the 23 biggest. A coin
+  counts once it has 31 days of history and traded $50,000 a day on average over the last 30 days.
+- **Cost by how much a coin trades**, from a live look at every bet's buyer-seller gap on 6 Dec
+  (`krakenbot.py gaps`): 11c per $100 each way for coins trading $1 million+ a day, 14c for $250,000+, 17c below.
+  Holding fees counted where Kraken gives them (from Dec 2025).
+- **Decided at 00:00 UTC, traded at the 01:00 price.** $2,000 bank, no borrowing.
+- **Pick rule:** ahead in 2023-2024 AND in Jan 2025-May 2026, bets on at least 200 days. The four fee rules
+  only have six months of history (Dec 2025-May 2026): ahead in both three-month halves.
+- **Bug hunt done first:** bets opened on an hour with no trade are 3 to 53 per rule and don't carry the profit.
+- **Picked, 3 of 18:** small coins strong against weak 30 days (follow); new 55-day high, out at a 20-day low;
+  crash day, bet up for 3 days. No fee rule was picked.
+- Known weak spots, before looking: one coin (Zcash) made more than the whole profit of the 55-day-high rule;
+  all three make their money on the busy coins and lose on the quiet ones.
+- These 3 are scored once on 1 June to 30 November 2026. The exam counts 105 tries (87 + 18).
