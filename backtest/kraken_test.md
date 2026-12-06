@@ -117,7 +117,7 @@ rule decides at the end of an hour and gets the next hour's opening price.
 | Quiet week, then a break either way | 2 | both ahead | 1 ahead |
 | Coin cheap or dear against Bitcoin | 2 | both behind | both ahead |
 
-**The pattern is loud: 21 of 30 made money in 2023-2024, and 5 of 30 did afterwards.** Almost anything
+**The pattern is loud: 20 of 30 made money in 2023-2024, and 6 of 30 did afterwards.** Almost anything
 that buys coins looked clever while coins tripled. The "drops only" rules made $800 to $3,200 in the first
 two years and lost $150 to $520 after.
 
