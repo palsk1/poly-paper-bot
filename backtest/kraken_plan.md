@@ -11,6 +11,8 @@ account or money. Every dollar number about profit below is a **rough guess** un
 
 ## The short version
 
+**Update, 6 Dec evening: step 1 was run (Jan: "Run some tests"). Nothing passed. Result: `backtest/kraken_test.md`.**
+
 1. **Kraken fixes the size problem, not the "does it win" problem.** On Kalshi a $50 bid is already big. On
    Kraken's Bitcoin market, $50,000 is small. But Bitcoin is also the most picked-over market in the world.
 2. **Buying real coins on Kraken is expensive for a small account.** $100 in and out again costs $1.60 if we
