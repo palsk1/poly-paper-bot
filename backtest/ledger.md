@@ -2,9 +2,9 @@
 
 Kept by `exam.py`. One line per idea. A new line is added every time an idea sits the exam (`exam.score`). Rebuild this page with `python3 exam.py ledger`.
 
-**365 ideas examined, in about 188,885 versions.** 289 dropped, 76 still being tested or waiting. **Looks real: 16.**
+**380 ideas examined, in about 189,914 versions.** 289 dropped, 91 still being tested or waiting. **Looks real: 16.**
 
-Why count: if you test 365 ideas that are all worthless, the luckiest one still looks good. With 365 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
+Why count: if you test 380 ideas that are all worthless, the luckiest one still looks good. With 380 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
 
 | Date | Idea | Versions tried | Separate bets | Per $100 | Verdict | Now | Where |
 |---|---|---|---|---|---|---|---|
@@ -373,5 +373,20 @@ Why count: if you test 365 ideas that are all worthless, the luckiest one still 
 | 2026-12-03 | real Kalshi bid, looking every second instead of every 20 s (kfirst) | 13 | 953 | +$0.48 | Ahead, but could be luck | not built: +0.54 a day at $5 bids against the 20 s loop, could be luck (the verdict is the Kalshi bid itself) | kfirst.py report |
 | 2026-12-04 | Hyperliquid late buyers at 95c+ (copying the takers) | 9 | 17 | -$0.07 | Losing | dropped | outside/hlbid.py report |
 | 2026-12-04 | Hyperliquid short crypto windows, kc_maker bid | 8 | 0 |  | Too early to tell | dropped | outside/hlbid.py report |
+| 2026-12-06 | Kraken perps, (for scale) just hold all the coins | 57 | 26 | -$0.52 | Behind, but could be bad luck | history test only | outside/krakenbot.py slow_lock |
+| 2026-12-06 | Kraken perps, Freqtrade ADXMomentum | 57 | 164 | +$0.09 | Ahead, but could be luck | history test only | outside/krakenbot.py ta_lock |
+| 2026-12-06 | Kraken perps, Freqtrade AverageStrategy | 57 | 206 | +$0.51 | Ahead, but could be luck | history test only | outside/krakenbot.py ta_lock |
+| 2026-12-06 | Kraken perps, Freqtrade CombinedBinHAndCluc | 57 | 90 | -$0.19 | Behind, but could be bad luck | history test only | outside/krakenbot.py ta_lock |
+| 2026-12-06 | Kraken perps, Freqtrade PatternRecognition | 57 | 22 | -$1.95 | Behind, but could be bad luck | history test only | outside/krakenbot.py ta_lock |
+| 2026-12-06 | Kraken perps, Freqtrade ReinforcedAverageStrategy | 57 | 44 | -$0.37 | Behind, but could be bad luck | history test only | outside/krakenbot.py ta_lock |
+| 2026-12-06 | Kraken perps, Freqtrade UniversalMACD | 57 | 150 | +$0.48 | Ahead, but could be luck | history test only | outside/krakenbot.py ta_lock |
+| 2026-12-06 | Kraken perps, own bot: quiet week then a break, hold 3 days | 87 | 53 | -$0.54 | Behind, but could be bad luck | history test only | outside/krakenbot.py own_lock |
+| 2026-12-06 | Kraken perps, round 3: all coins, crash day (3 times the usual), bet up for 3 days | 105 | 26 | +$1.32 | Ahead, but could be luck | history test only | outside/krakenbot.py r3_lock |
+| 2026-12-06 | Kraken perps, round 3: all coins, new 55-day high, out at a 20-day low | 105 | 26 | -$3.60 | Losing | history test only | outside/krakenbot.py r3_lock |
+| 2026-12-06 | Kraken perps, round 3: small coins, strong against weak 30d, follow | 105 | 26 | +$0.51 | Ahead, but could be luck | history test only | outside/krakenbot.py r3_lock |
+| 2026-12-06 | Kraken perps, strong vs weak 7d follow | 57 | 26 | -$1.90 | Losing | history test only | outside/krakenbot.py slow_lock |
+| 2026-12-06 | Kraken perps, trend 10d up or nothing | 57 | 26 | +$0.05 | Ahead, but could be luck | history test only | outside/krakenbot.py slow_lock |
+| 2026-12-06 | Kraken perps, trend 30d up or nothing | 57 | 26 | +$0.54 | Ahead, but could be luck | history test only | outside/krakenbot.py slow_lock |
+| 2026-12-06 | Kraken perps, trend 60d up or nothing | 57 | 26 | +$0.05 | Ahead, but could be luck | history test only | outside/krakenbot.py slow_lock |
 
 "Per $100" is the strictest number the dig reported (real or pessimistic prices). Lines from before 2026-11-10 were filled in by hand from the reports: their verdicts are the dig's own words put into the exam's five verdicts, and their version counts are estimates.

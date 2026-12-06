@@ -26,6 +26,12 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           FORCE: ${{ github.event_name == 'workflow_dispatch' }}
         run: python3 bot.py daily
+      - name: Kraken paper cards (public prices only, no login, no orders)
+        # Jan, 6 Dec: three paper cards on Kraken's price bets. Every run rebuilds all bets from Kraken's public
+        # prices since 7 Dec, so a missed day loses nothing. If Kraken can't be read, yesterday's file stays.
+        run: |
+          pip install -q numpy
+          timeout 12m python3 outside/krakenbot.py paper || echo "Kraken paper cards not refreshed today (the bot is fine)"
       - name: Refresh the live part of LEARNINGS.md
         run: python3 learnings.py > /dev/null || echo "LEARNINGS.md not refreshed (research page only, the bot is fine)"
       - name: Save state
