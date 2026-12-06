@@ -72136,3 +72136,6 @@
 {"kind": "other", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXCPIELECYOY-26DEC10-T4.6", "track": "kalshi_patient", "ts": "2026-12-06T03:08:37Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXLOWTSATX-26DEC05-B69.5", "track": "kalshi_patient", "ts": "2026-12-06T03:08:37Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXWTIW-26DEC1114-B85.50", "track": "kalshi_patient", "ts": "2026-12-06T03:08:37Z", "type": "kpatient_order"}
+{"fee": 0.0018, "outcome": "No", "price": 0.962, "shares": 5, "title": "Will Bitcoin reach $46,000 on December 5?", "token": "770842990295788715186496049168836460132801109746506228038800572727083139073", "track": "endgame_sell98", "ts": "2026-12-06T03:13:01Z", "type": "paper_buy"}
+{"cost": 4.0577, "title": "Will the price of Ethereum be above $1,500 on December 9?", "token": "454366065881541612729865230806673624866450715011496507189747547522650341377", "track": "crypto_no", "ts": "2026-12-06T03:16:57Z", "type": "skip_no_cash"}
+{"filled": 10.0, "price": 0.97, "side": "no", "through": false, "ticker": "KXNFLFIRSTTD-26DEC06JACCHI-CHIKRAYMOND14", "track": "kalshi_patient", "ts": "2026-12-06T03:17:34Z", "type": "kpatient_fill"}
