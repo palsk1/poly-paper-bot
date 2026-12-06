@@ -74349,3 +74349,4 @@
 {"filled": 22.0, "pnl": 0.088, "price": 0.996, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC061330-30", "track": "kc_maker_pct", "ts": "2026-12-06T18:32:32Z", "type": "kmaker_fill"}
 {"filled": 22.0, "pnl": 0.968, "price": 0.956, "side": "no", "through": true, "ticker": "KXETH15M-26DEC061330-30", "track": "kc_maker_pct", "ts": "2026-12-06T18:32:32Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC061330-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-06T18:32:32Z", "type": "kmaker_fill"}
+{"outcome": "Draw", "pnl": -1.3481, "price": 0.0, "reason": "resolved", "title": "Will Stade Rennais FC 1901 vs. Stade Brestois 29 end in a draw?", "token": "40116629736792760888886193077561551136130158792990596132338797519908556662538", "track": "soccer_draw", "ts": "2026-12-06T18:35:46Z", "type": "paper_close"}
