@@ -238,8 +238,7 @@ def report(folder=None):
             cr += r["real"]
             cm += m
     P(f"Check of the method at the bot's real bid sizes: it agrees with Kalshi on 'bought or not' for {same:.0f} of "
-      f"{len(real)} bids; contracts really bought {cr:,.0f}, the method says {cm:,.0f}. So the method is a little "
-      f"stingy to the winning bids, not kind.\n")
+      f"{len(real)} bids; contracts really bought {cr:,.0f}, the method says {cm:,.0f}.\n")
     table(real, "The real bot's own bids (cushion 2.3), rebuilt at bigger sizes")
     for n, why in (("kc_maker_safe_usd", "the real bot's paper twin"), ("kc_maker_safe", "cushion 2.0 on Binance only, a bit "
                    "looser than the real rule"), ("kc_maker_mid", "cushion 1.5, the lower bar"), ("kc_maker", "no cushion at "
