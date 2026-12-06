@@ -331,6 +331,11 @@ def bt(period, i=0, n=1, names=""):
     sh("/tmp/ft/bin/pip install -q technical ta scipy 2>&1 | tail -2")
     sh(f"/tmp/ft/bin/freqtrade create-userdir --userdir {ud} > /dev/null")
     if not os.path.isdir(f"{ud}/data/krakenfutures"):
+        for k in range(4):                           # GitHub sometimes answers 502 on the store listing
+            if os.path.exists(f"{D}/ftdata.tar"):
+                break
+            time.sleep(20 * (k + 1))
+            sh(f"python3 store.py pull {D}")
         with tarfile.open(f"{D}/ftdata.tar") as t:
             t.extractall(ud)
     if not os.path.isdir("/tmp/fts"):
