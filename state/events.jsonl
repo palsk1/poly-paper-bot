@@ -71783,3 +71783,13 @@
 {"filled": 10.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXNBA1H-26DEC05MEMPOR-TIE", "track": "kalshi_patient", "ts": "2026-12-06T00:28:12Z", "type": "kpatient_fill"}
 {"filled": 0.15, "price": 0.93, "side": "no", "through": false, "ticker": "KXNBA1QTOTAL-26DEC05MEMPOR-71", "track": "kalshi_patient", "ts": "2026-12-06T00:28:13Z", "type": "kpatient_fill"}
 {"filled": 1.0, "price": 0.92, "side": "no", "through": false, "ticker": "KXNFLRECYDSPROT-26DEC06PHIARI-PHIZERTZ86-40", "track": "kalshi_patient", "ts": "2026-12-06T00:28:16Z", "type": "kpatient_fill"}
+{"outcome": "Draw", "pnl": -1.2969, "price": 0.0, "reason": "resolved", "title": "Will SC Braga vs. FC Arouca end in a draw?", "token": "91283548030050894915220639154580207072555851179758494678805094016548410634874", "track": "soccer_draw", "ts": "2026-12-06T00:31:09Z", "type": "paper_close"}
+{"fee": 0.0019, "outcome": "Yes", "price": 0.96, "shares": 5, "title": "Will \"Violent Night 2\" Opening Weekend Box Office be between 6m and 8m?", "token": "70918481516712508891869410379238856423180183469679514819414939740658992555609", "track": "endgame_sell98", "ts": "2026-12-06T00:33:45Z", "type": "paper_buy"}
+{"filled": 10.0, "pnl": 0.45, "price": 0.955, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC051930-30", "track": "kc_maker", "ts": "2026-12-06T00:33:51Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.44, "price": 0.956, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC051930-30", "track": "kc_maker_mid_fast", "ts": "2026-12-06T00:33:53Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.45, "price": 0.955, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC051930-30", "track": "kc_maker_mid_fast", "ts": "2026-12-06T00:33:53Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.49, "price": 0.951, "side": "yes", "through": true, "ticker": "KXDOGE15M-26DEC051930-30", "track": "kc_maker_mid_fast", "ts": "2026-12-06T00:33:53Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.36, "price": 0.964, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC051930-30", "track": "kc_maker_mid_fast", "ts": "2026-12-06T00:33:53Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.06, "price": 0.994, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC051930-30", "track": "kc_maker_mid_fast", "ts": "2026-12-06T00:33:56Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.12, "price": 0.988, "side": "yes", "through": true, "ticker": "KXXRP15M-26DEC051930-30", "track": "kc_maker_mid_fast", "ts": "2026-12-06T00:33:57Z", "type": "kmaker_fill"}
+{"filled": 28.0, "pnl": 1.26, "price": 0.955, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC051930-30", "track": "kc_maker_pct", "ts": "2026-12-06T00:33:57Z", "type": "kmaker_fill"}
