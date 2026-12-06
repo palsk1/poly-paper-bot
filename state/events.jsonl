@@ -72265,3 +72265,4 @@
 {"filled": 10.0, "pnl": 0.16, "price": 0.984, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC052245-45", "track": "kc_maker_mid_fast", "ts": "2026-12-06T03:48:35Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.07, "price": 0.993, "side": "no", "through": true, "ticker": "KXNEAR15M-26DEC052245-45", "track": "kc_maker_safe_usd_new", "ts": "2026-12-06T03:48:36Z", "type": "kmaker_fill"}
 {"filled": 25.0, "pnl": 0.15, "price": 0.994, "side": "no", "through": true, "ticker": "KXXRP15M-26DEC052245-45", "track": "kc_maker_pct", "ts": "2026-12-06T03:48:36Z", "type": "kmaker_fill"}
+{"fee": 0.0015, "outcome": "No", "price": 0.97, "shares": 5, "title": "Will it rain in New Orleans, LA on December 5?", "token": "462841552344010107060995809651958944680476697325691274544196528734117822465", "track": "endgame_sell98", "ts": "2026-12-06T03:51:59Z", "type": "paper_buy"}
