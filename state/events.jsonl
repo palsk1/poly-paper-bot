@@ -73597,3 +73597,9 @@
 {"fee": 0.0089, "outcome": "Yes", "price": 0.23, "shares": 5, "title": "Will Bitcoin dip to $35,000 in December?", "token": "820268721759953754389809845482326773022607947044096323856694830787127672832", "track": "wb_tokor", "ts": "2026-12-06T13:20:09Z", "type": "paper_buy"}
 {"filled": 10.0, "pnl": 0.37, "price": 0.963, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC060815-15", "track": "kc_maker_mid_fast", "ts": "2026-12-06T13:22:52Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": false, "ticker": "KXXRP15M-26DEC060815-15", "track": "kc_maker_mid_fast", "ts": "2026-12-06T13:22:52Z", "type": "kmaker_fill"}
+{"minutes_left": 4.26, "price": 0.987, "queue": 0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC060830-30", "track": "kc_maker", "ts": "2026-12-06T13:25:46Z", "type": "kmaker_order"}
+{"minutes_left": 4.26, "price": 0.987, "queue": 0, "shares": 23, "side": "no", "ticker": "KXHYPE15M-26DEC060830-30", "track": "kc_maker_pct", "ts": "2026-12-06T13:25:47Z", "type": "kmaker_order"}
+{"minutes_left": 4.26, "price": 0.993, "queue": 24.96, "shares": 10, "side": "no", "ticker": "KXSOL15M-26DEC060830-30", "track": "kc_maker", "ts": "2026-12-06T13:25:48Z", "type": "kmaker_order"}
+{"minutes_left": 4.26, "price": 0.993, "queue": 24.96, "shares": 23, "side": "no", "ticker": "KXSOL15M-26DEC060830-30", "track": "kc_maker_pct", "ts": "2026-12-06T13:25:49Z", "type": "kmaker_order"}
+{"minutes_left": 4.26, "price": 0.992, "queue": 161.25, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC060830-30", "track": "kc_maker", "ts": "2026-12-06T13:25:50Z", "type": "kmaker_order"}
+{"minutes_left": 4.26, "price": 0.992, "queue": 161.25, "shares": 23, "side": "no", "ticker": "KXXRP15M-26DEC060830-30", "track": "kc_maker_pct", "ts": "2026-12-06T13:25:50Z", "type": "kmaker_order"}
