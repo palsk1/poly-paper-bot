@@ -73868,3 +73868,5 @@
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "no", "through": false, "ticker": "KXZEC15M-26DEC061000-00", "track": "kc_maker_safe_usd_new", "ts": "2026-12-06T15:04:38Z", "type": "kmaker_fill"}
 {"filled": 23.0, "pnl": 0.138, "price": 0.994, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC061000-00", "track": "kc_maker_pct", "ts": "2026-12-06T15:04:38Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.06, "price": 0.994, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC061000-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-06T15:04:38Z", "type": "kmaker_fill"}
+{"player": "Billy Blaydes", "price": 0.73, "set1": "7-5", "set2_games": 0, "shares": 23, "ticker": "KXATPCHALLENGERMATCH-26DEC06BLAPER-BLA", "track": "tennis_set", "ts": "2026-12-06T15:10:13Z", "type": "ktennis_buy"}
+{"pnl": 0.042, "price": 0.97, "shares": 1.4, "side": "no", "ticker": "KXLOWTLAX-26DEC05-B46.5", "track": "kalshi_patient", "ts": "2026-12-06T15:10:13Z", "type": "kpatient_result"}
