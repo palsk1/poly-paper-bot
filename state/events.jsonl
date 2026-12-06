@@ -73940,3 +73940,6 @@
 {"filled": 23.0, "pnl": 0.092, "price": 0.996, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC061015-15", "track": "kc_maker_pct", "ts": "2026-12-06T15:17:16Z", "type": "kmaker_fill"}
 {"filled": 23.0, "pnl": 0.046, "price": 0.998, "side": "yes", "through": false, "ticker": "KXSOL15M-26DEC061015-15", "track": "kc_maker_pct", "ts": "2026-12-06T15:17:16Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": false, "ticker": "KXSOL15M-26DEC061015-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-06T15:17:16Z", "type": "kmaker_fill"}
+{"outcome": "Yes", "pnl": 0.46, "price": 0.843, "reason": "take profit (now 84c), book", "title": "US x Iran Effective Ceasefire by December 31?", "token": "107534911760778154219204212970999106844776773464649046813049832057763574754267", "track": "fade_rally", "ts": "2026-12-06T15:20:55Z", "type": "paper_close"}
+{"minutes_left": 6.63, "price": 0.992, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXDOGE15M-26DEC061030-30", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-06T15:23:24Z", "type": "kmaker_order"}
+{"minutes_left": 6.63, "price": 0.986, "queue": 20.0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC061030-30", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-06T15:23:26Z", "type": "kmaker_order"}
