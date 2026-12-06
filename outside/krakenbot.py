@@ -612,7 +612,24 @@ def own(period="pick"):
     save(f"own_{period}", res)
 
 
+def gaps():
+    """One look at every price bet's best buy and sell price right now, to size the buyer-seller gap by how much a coin trades."""
+    r = get("https://futures.kraken.com/derivatives/api/v3/tickers") or {}
+    out = []
+    for t in r.get("tickers", []):
+        if str(t.get("symbol", "")).startswith("PF_") and t.get("bid") and t.get("ask"):
+            mid = (t["bid"] + t["ask"]) / 2
+            out.append([t["symbol"], t["bid"], t["ask"], round((t["ask"] - t["bid"]) / mid * 1e4, 2),
+                        round(float(t.get("volumeQuote") or 0)), t.get("bidSize"), t.get("askSize"), int(time.time())])
+    prev = load("gaps", [])
+    save("gaps", prev + [out])
+    print("gaps saved for", len(out), "bets; looks so far:", len(prev) + 1)
+
+
 if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1] == "gaps":
+        gaps()
+        sys.exit(0)
     mode = sys.argv[1] if len(sys.argv) > 1 else "fetch"
     if mode in ("raw", "fetch"):
         raw()
