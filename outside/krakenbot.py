@@ -618,23 +618,26 @@ R3_FUND_FROM = calendar.timegm(time.strptime("20251208", "%Y%m%d"))   # first Mo
 R3_FUND_MID = calendar.timegm(time.strptime("20260302", "%Y%m%d"))
 
 
-def panel(end):
-    """Day tables for every crypto price bet, cut at `end`. A day is decided at 00:00 UTC and traded at the 01:00 open."""
+def panel(end, t0=None, rows=None, fund=None):
+    """Day tables for every crypto price bet, cut at `end`. A day is decided at 00:00 UTC and traded at the 01:00 open.
+    rows / fund: freshly fetched candles and holding fees (the paper cards); else the stored history."""
     import numpy as np
-    t0 = calendar.timegm(time.strptime(START, "%Y%m%d"))
-    cat = {i["symbol"]: i.get("category") for i in load("inst", [])}
+    t0 = t0 or calendar.timegm(time.strptime(START, "%Y%m%d"))
     days = list(range(t0, end, DAY))
     di = {d: k for k, d in enumerate(days)}
-    rows = {}
-    for f in sorted(os.listdir(D)):
-        if f.startswith("candles_"):
-            for s, r in load(f[:-8], {}).items():
-                if cat.get(s) not in NOT_CRYPTO and cat.get(s):
-                    rows[s] = r
+    if rows is None:
+        cat = {i["symbol"]: i.get("category") for i in load("inst", [])}
+        rows = {}
+        for f in sorted(os.listdir(D)):
+            if f.startswith("candles_"):
+                for s, r in load(f[:-8], {}).items():
+                    if cat.get(s) not in NOT_CRYPTO and cat.get(s):
+                        rows[s] = r
     syms = sorted(rows)
     n = (len(days), len(syms))
     o0, p1, vol, fee, first = np.full(n, np.nan), np.full(n, np.nan), np.zeros(n), np.zeros(n), np.full(len(syms), -1)
-    fund = load("funding", {})
+    fund = load("funding", {}) if fund is None else fund
+    has1 = np.zeros(n, bool)
     for j, s in enumerate(syms):
         for t, o, h, l, c, v in rows[s]:
             if not (t0 <= t < end):
@@ -646,6 +649,7 @@ def panel(end):
                 o0[k, j] = o
             if t % DAY == 3600:
                 p1[k, j] = o
+                has1[k, j] = True
             vol[k, j] += v
         for t, rel, _ in fund.get(s, []):
             if t0 <= t - 3600 < end and abs(rel) < 0.05:           # the hour 01:00-02:00 belongs to the day traded at 01:00
@@ -654,7 +658,7 @@ def panel(end):
         for k in range(1, len(days)):
             m = np.isnan(a[k])
             a[k, m] = a[k - 1, m]
-    return {"days": days, "syms": syms, "o0": o0, "p1": p1, "vol": vol, "fee": fee, "first": first}
+    return {"days": days, "syms": syms, "o0": o0, "p1": p1, "vol": vol, "fee": fee, "first": first, "has1": has1}
 
 
 def r3_versions(P):
@@ -843,6 +847,152 @@ R3_PICKED = ["small coins, strong against weak 30d, follow", "all coins, new 55-
              "all coins, crash day (3 times the usual), bet up for 3 days"]   # kraken_prereg.md, before the locked months
 
 
+# ---------------------------------------------------------------- the three Kraken paper cards (Jan, 6 Dec: "Go")
+PAPER_START = calendar.timegm(time.strptime("20261207", "%Y%m%d"))     # Monday; the first bets are decided that day
+PAPER_POT = 200.0                                                       # Jan: a small pot, shown with and without a loan
+PAPER_LOANS = (1, 2, 5, 10)
+PAPER_KEEP = 0.05                # closed out when the pot falls to 5c per $1 of open bets (Kraken's keep-deposit, rounded)
+PAPER_CARDS = {                  # card name -> the rule in r3_versions, exactly as tested in backtest/kraken_test.md
+    "kraken_strongweak": "small coins, strong against weak 30d, follow",
+    "kraken_crashday": "all coins, crash day (3 times the usual), bet up for 3 days",
+    "kraken_newlist": "bet against a new listing, hold 14 days",
+}
+
+
+def r3_trades(P, f, k0, scale=1.0):
+    """Like r3_run from day k0, but also keeps every bet: (days [(day, pnl)], closed bets, open bets).
+    A bet is one coin from the day it is opened to the day it is closed; costs and holding fees are inside its pnl."""
+    p1, fee, days, has1 = P["p1"], P["fee"], P["days"], P["has1"]
+    cost = r3_cost(P)
+    pos, book, res, closed = {}, {}, [], []
+    last = len(days) - 1
+    for k in range(k0, last + 1):
+        if k == last and not has1[k].any():          # today's 01:00 price is not out yet
+            break
+        new = {j: w * scale for j, w in f(k, {j: w / scale for j, w in pos.items()}).items() if p1[k, j] == p1[k, j] and p1[k, j] > 0}
+        pnl = 0.0
+        for j in set(pos) | set(new):
+            c = cost[k, j] * abs(new.get(j, 0.0) - pos.get(j, 0.0))
+            pnl -= c
+            if j in pos and new.get(j) != pos[j]:     # closed (or resized: booked as closed and opened again)
+                b = book.pop(j)
+                b["pnl"] -= c if j not in new else c / 2
+                b.update(t1=days[k] + 3600, p_out=float(p1[k, j]))
+                closed.append(b)
+            if j in new and j not in book:
+                book[j] = {"sym": P["syms"][j], "w": new[j], "t0": days[k] + 3600, "p_in": float(p1[k, j]),
+                           "pnl": -(c if j not in pos else c / 2)}
+        if k < last:
+            for j, w in new.items():
+                g = w * (p1[k + 1, j] / p1[k, j] - 1) - w * fee[k, j]
+                pnl += g
+                book[j]["pnl"] += g
+                book[j]["p_now"] = float(p1[k + 1, j])
+        pos = new
+        res.append((days[k], pnl))
+    return res, closed, list(book.values())
+
+
+def loans(res, pot=PAPER_POT):
+    """What the same bets do to the pot with no loan and with 2, 5 and 10 times the bets. res: [(day, pnl at 1x)]."""
+    out = {}
+    for L in PAPER_LOANS:
+        eq, low, dead = pot, pot, None
+        for d, p in res:
+            if dead:
+                break
+            eq += L * p
+            low = min(low, eq)
+            if eq <= PAPER_KEEP * L * pot:
+                dead = d
+        out[str(L)] = {"now": round(eq, 2), "low": round(low, 2), "out": dead}
+    return out
+
+
+def paper_fetch(t0):
+    r = get("https://futures.kraken.com/derivatives/api/v3/instruments") or {}
+    inst = [i for i in r.get("instruments", []) if str(i.get("symbol", "")).startswith("PF_") and str(i.get("symbol")).endswith("USD")
+            and i.get("category") and i.get("category") not in NOT_CRYPTO]
+    if len(inst) < 100:
+        raise RuntimeError(f"Kraken's list of bets looks wrong ({len(inst)} crypto bets)")
+    rows, fund, miss = {}, {}, []
+    for i in inst:
+        s = i["symbol"]
+        c = candles(s, t0)
+        if not c:
+            miss.append(s)
+            continue
+        rows[s] = c
+        f = get(f"https://futures.kraken.com/derivatives/api/v4/historicalfundingrates?symbol={s}") or {}
+        fr = []
+        for x in f.get("rates", []):
+            try:
+                fr.append([calendar.timegm(time.strptime(x["timestamp"][:19], "%Y-%m-%dT%H:%M:%S")),
+                           float(x.get("relativeFundingRate") or 0), 0.0])
+            except Exception:
+                pass
+        fund[s] = fr
+    if len(miss) > 5:
+        raise RuntimeError(f"no prices for {len(miss)} coins, not writing a half-read day: {miss[:8]}")
+    return rows, fund
+
+
+def paper(now=None, rows=None, fund=None, write=True):
+    """The paper cards: read Kraken's public prices, replay the three rules from PAPER_START, write state/kraken_paper.json.
+    Nothing is remembered between runs: every run rebuilds every bet from the prices, so a missed run loses nothing.
+    No login, no key, no orders."""
+    now = int(now or time.time())
+    t0 = PAPER_START - 80 * DAY                      # the rules look back up to 31 days; new listings need to be seen arriving
+    if rows is None:
+        rows, fund = paper_fetch(t0)
+    P = panel(now, t0=t0, rows=rows, fund=fund)
+    V = r3_versions(P)
+    k0 = P["days"].index(PAPER_START) if PAPER_START in P["days"] else None
+    out = {"updated": now, "start": PAPER_START, "pot": PAPER_POT, "coins": len(P["syms"]), "cards": {}}
+    for card, rule in PAPER_CARDS.items():
+        res, closed, opened = r3_trades(P, V[rule][0], k0, scale=PAPER_POT / 2000.0) if k0 is not None else ([], [], [])
+        out["cards"][card] = {
+            "rule": rule, "days": [[d, round(p, 4)] for d, p in res], "loans": loans(res),
+            "closed": [{k: (round(v, 6) if isinstance(v, float) else v) for k, v in b.items()} for b in closed],
+            "open": [{k: (round(v, 6) if isinstance(v, float) else v) for k, v in b.items()} for b in opened]}
+        tot = sum(p for _, p in res)
+        print(f"{card:20s} days {len(res):3d}  finished bets {len(closed):3d}  open {len(opened):2d}  P&L on ${PAPER_POT:.0f} ${tot:+.2f}  "
+              + "  ".join(f"{L}x ${v['now']:.0f}{' OUT' if v['out'] else ''}" for L, v in out["cards"][card]["loans"].items()), flush=True)
+        for b in opened[:12]:
+            print(f"     open: {b['sym']:16s} ${b['w']:+7.2f} in at {b['p_in']}")
+    if write:
+        root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        os.makedirs(os.path.join(root, "state"), exist_ok=True)
+        with open(os.path.join(root, "state", "kraken_paper.json"), "w") as f:
+            json.dump(out, f, separators=(",", ":"))
+    return out
+
+
+def paper_selftest():
+    """Offline: the stored history replayed as if the cards had started on 1 Jun 2026; the books must add up."""
+    global PAPER_START
+    keep, PAPER_START = PAPER_START, PICK_END
+    try:
+        cat = {i["symbol"]: i.get("category") for i in load("inst", [])}
+        rows = {}
+        for f in sorted(os.listdir(D)):
+            if f.startswith("candles_"):
+                for s, r in load(f[:-8], {}).items():
+                    if cat.get(s) and cat.get(s) not in NOT_CRYPTO:
+                        rows[s] = [x for x in r if x[0] >= PICK_END - 80 * DAY]
+        o = paper(now=LOCK_END, rows=rows, fund=load("funding", {}), write=False)
+        for card, c in o["cards"].items():
+            tot = sum(p for _, p in c["days"])
+            books = sum(b["pnl"] for b in c["closed"]) + sum(b["pnl"] for b in c["open"])
+            assert abs(tot - books) < 0.02, (card, tot, books)
+            assert abs(c["loans"]["1"]["now"] - (PAPER_POT + tot)) < 0.02 or c["loans"]["1"]["out"], card
+            assert all(abs(b["w"]) <= 40.01 for b in c["closed"] + c["open"]), card
+        print("paper selftest ok")
+        return o
+    finally:
+        PAPER_START = keep
+
+
 def gaps():
     """One look at every price bet's best buy and sell price right now, to size the buyer-seller gap by how much a coin trades."""
     r = get("https://futures.kraken.com/derivatives/api/v3/tickers") or {}
@@ -876,3 +1026,11 @@ if __name__ == "__main__":
         own(*sys.argv[2:])
     if mode == "r3":
         r3(*sys.argv[2:])
+    if mode == "paper":
+        if len(sys.argv) > 2:                        # a test: pretend the cards started on that day, write nothing
+            PAPER_START = calendar.timegm(time.strptime(sys.argv[2], "%Y%m%d"))
+            paper(write=False)
+        else:
+            paper()
+    if mode == "paperselftest":
+        paper_selftest()

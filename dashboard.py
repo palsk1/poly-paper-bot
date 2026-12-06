@@ -484,6 +484,60 @@ def kfast_rows():
     return out
 
 
+# ---------------------------------------------------------------- Kraken paper cards (Jan, 6 Dec: "Go")
+KRAKEN_CARDS = {
+    "kraken_strongweak": "Kraken price bets (practice, fake money, no account): once a week, on Monday, it bets up on the 5 small coins "
+                         "that rose most in the last 30 days and down on the 5 that fell most, $20 each from a $200 pot, and holds "
+                         "them for the week.",
+    "kraken_crashday": "Kraken price bets (practice, fake money, no account): when a coin has a crash day (it falls 3 times more than "
+                       "its usual day), it bets $40 that the coin goes up, and holds for 3 days. At most 5 bets at once, $200 pot.",
+    "kraken_newlist": "Kraken price bets (practice, fake money, no account): when Kraken lists a brand-new coin and people really "
+                      "trade it, it bets $40 that the coin goes down, from the coin's third day, and holds for 14 days. At most 5 "
+                      "bets at once, $200 pot. Expect only a handful of bets a year.",
+}
+
+
+def kraken_rows():
+    """The three Kraken paper cards (state/kraken_paper.json, written once a day by `outside/krakenbot.py paper`).
+    Jan, 6 Dec: one card per rule with a $200 pot, shown with no loan and with 2, 5 and 10 times the bets."""
+    try:
+        with open(os.path.join(bot.ROOT, "state", "kraken_paper.json")) as fh:
+            kp = json.load(fh)
+    except (OSError, ValueError):
+        return []
+    out = []
+    coin = lambda s: s[3:-3] if s.startswith("PF_") else s
+    for name, label in KRAKEN_CARDS.items():
+        c = (kp.get("cards") or {}).get(name)
+        if not c:
+            continue
+        bets = [(b["t1"], abs(b["w"]), b["pnl"]) for b in sorted(c["closed"], key=lambda b: b["t1"])]
+        recent = [{"t": coin(b["sym"]), "o": "UP" if b["w"] > 0 else "DOWN", "e": None, "x": None, "pnl": r2(b["pnl"]),
+                   "c": r2(abs(b["w"])), "n": None,
+                   "why": f"in at ${b['p_in']:g} on {iso_s(b['t0'])[:10]}, out at ${b['p_out']:g}", "at": iso_s(b["t1"])[:16]}
+                  for b in sorted(c["closed"], key=lambda b: -b["t1"])[:12]]
+        open_pnl = sum(b["pnl"] for b in c["open"])
+        extra = [[f"${open_pnl:+.2f}", "open bets right now"]]
+        notes = []
+        for L, v in sorted(c["loans"].items(), key=lambda kv: int(kv[0])):
+            if L == "1":
+                extra.append([f"${v['now']:.0f}", f"the $200 pot today, no loan (lowest ${v['low']:.0f})"])
+            elif v.get("out"):
+                extra.append(["wiped out", f"with a {L} times loan, on {iso_s(v['out'])[:10]}"])
+            else:
+                extra.append([f"${v['now']:.0f}", f"with a {L} times loan (lowest ${v['low']:.0f})"])
+        if c["open"]:
+            notes.append("Open now: " + ", ".join(f"{coin(b['sym'])} {'up' if b['w'] > 0 else 'down'} ${abs(b['w']):.0f}"
+                                                   for b in sorted(c["open"], key=lambda b: b["sym"])) + ".")
+        notes.append("The loan columns are the same bets made 2, 5 or 10 times bigger with borrowed money. Wins and losses grow the "
+                     "same way, and when the pot falls to 5c per $1 of open bets Kraken closes everything: \"wiped out\". "
+                     "History test: ahead, but could be luck. Prices are the first trade after 01:00 UTC, minus a cost of 11c to 17c "
+                     "per $100 each way.")
+        out.append(ext_row(name, label, bets, kp.get("pot", 200.0), tied=sum(abs(b["w"]) for b in c["open"]), waiting=len(c["open"]),
+                           extra=extra, notes=notes, recent=recent))
+    return out
+
+
 # ---------------------------------------------------------------- the two REAL-MONEY bots (live/, Jan's server)
 LIVE_BOTS = [
     {"bot": "kalshi", "label": "Kalshi: crypto 15-minute bids", "twin": "kc_maker_safe_usd",
@@ -777,7 +831,7 @@ def build(offline=False):
             quoter = {k: v for k, v in json.load(fh).items() if k != "leg_results"}
     except (OSError, ValueError):
         quoter = None
-    ext = [r for r in [combo_row(quoter), combo_legs_row(quoter), combo_pot_row(quoter), combo_pre_row(quoter)] + kfast_rows() if r]
+    ext = [r for r in [combo_row(quoter), combo_legs_row(quoter), combo_pot_row(quoter), combo_pre_row(quoter)] + kfast_rows() + kraken_rows() if r]
     order = bot.ranked(stats)
     rows += ext
     plain_words(rows)
