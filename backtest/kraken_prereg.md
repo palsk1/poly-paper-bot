@@ -87,4 +87,14 @@ a re-check on real trade-by-trade prices before it is believed.
 
 ## Changes after this was written
 
-(none yet)
+1. **6 Dec, 21:05 Stockholm, after the downloads, before any locked month was looked at.** Kraken hands out
+   only the last 12 months of hourly holding fees (from 3 Dec 2025). So:
+   - For bets before 3 Dec 2025 no holding fee is counted (A and B alike). Over the year we do have, people
+     betting up on these 23 coins were on average *paid* about $3.70 a year per $100, so this is small there;
+     in hot markets people betting up usually pay, which would shave the up-only rules in 2023-2025.
+   - Idea B3 (holding-fee signal) can only start in March 2026, which leaves about 12 picking weeks. That is
+     far under the 100 weeks the rule asks for, so **B3 is "not enough history"**, whatever it shows. A first
+     run had also counted "no fee data" as "fee was zero" (a bug, fixed before this note); the numbers in the
+     report are from the fixed version.
+2. Kraken lists 195 dollar perps today (not about 320; the rest are other contract kinds), including some
+   share-price perps. B3's "every Kraken perp" means those 195.

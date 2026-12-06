@@ -170,7 +170,7 @@ def daily():
             d = {}
             for t, o, h, l, c, v in rows:
                 day0 = t - t % DAY
-                e = d.setdefault(day0, [None, 0.0, 0.0])
+                e = d.setdefault(day0, [None, 0.0, 0.0, 0])
                 if t == day0:
                     e[0] = o
                 e[1] += v
@@ -178,6 +178,7 @@ def daily():
                 e = d.get(t - t % DAY)
                 if e and abs(rel) < 0.05:          # a few broken prints in the feed
                     e[2] += rel
+                    e[3] += 1
             out[s] = {k: v for k, v in d.items() if v[0]}
     return out
 
@@ -260,7 +261,7 @@ def slow_versions(dd):
                     break
                 if s in o or not dd[s].get(d) or not dd[s].get(d + DAY):
                     continue
-                past = [dd[s][x] for x in range(d - 90 * DAY, d, DAY) if x in dd[s]]
+                past = [dd[s][x] for x in range(d - 90 * DAY, d, DAY) if x in dd[s] and dd[s][x][3]]   # days with a real fee
                 if len(past) < 60 or sum(x[1] for x in past[-30:]) / 30 < 1e6:
                     continue
                 fs = sorted(x[2] for x in past[:-1])
