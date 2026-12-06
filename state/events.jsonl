@@ -72027,3 +72027,7 @@
 {"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXNFLPASSYDS-26DEC06SFNYG-NYGJMCCARTHY9-325", "track": "kalshi_patient", "ts": "2026-12-06T02:10:12Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXBRENTD-26DEC0717-T95.50", "track": "kalshi_patient", "ts": "2026-12-06T02:10:12Z", "type": "kpatient_order"}
 {"outcome": "Northern Colorado Bears", "pnl": 2.94, "price": 1.0, "reason": "resolved", "title": "Northern Colorado Bears vs. Eastern Washington Eagles (W)", "token": "40852831674648616270603177183014169215661877983888920156526465830031737981245", "track": "sharp_pinnacle", "ts": "2026-12-06T02:12:44Z", "type": "paper_close"}
+{"filled": 10.0, "pnl": 0.14, "price": 0.986, "side": "yes", "through": false, "ticker": "KXETH15M-26DEC052115-15", "track": "kc_maker_mid_fast", "ts": "2026-12-06T02:18:14Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.13, "price": 0.987, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC052115-15", "track": "kc_maker_mid_fast", "ts": "2026-12-06T02:18:16Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.06, "price": 0.994, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC052115-15", "track": "kc_maker_mid_fast", "ts": "2026-12-06T02:18:17Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC052115-15", "track": "kc_maker_mid_fast", "ts": "2026-12-06T02:18:17Z", "type": "kmaker_fill"}
