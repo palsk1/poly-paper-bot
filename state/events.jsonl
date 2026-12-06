@@ -72032,3 +72032,11 @@
 {"filled": 10.0, "pnl": 0.06, "price": 0.994, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC052115-15", "track": "kc_maker_mid_fast", "ts": "2026-12-06T02:18:17Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC052115-15", "track": "kc_maker_mid_fast", "ts": "2026-12-06T02:18:17Z", "type": "kmaker_fill"}
 {"filled": 5.09, "price": 0.91, "side": "yes", "through": true, "ticker": "KXCNKFT-26DEC08-T116.5", "track": "kalshi_patient", "ts": "2026-12-06T02:22:10Z", "type": "kpatient_fill"}
+{"outcome": "No", "pnl": 0.1021, "price": 0.981, "reason": "take profit (now 99c), book", "title": "Will the highest temperature in Los Angeles be between 70-71\u00b0F on December 6?", "token": "984491189571106218944768354363275595429585639056367473777089022252290148097", "track": "endgame_sell98", "ts": "2026-12-06T02:25:47Z", "type": "paper_close"}
+{"minutes_left": 2.0, "price": 0.956, "queue": 0, "shares": 10, "side": "no", "ticker": "KXBNB15M-26DEC052130-30", "track": "kc_maker", "ts": "2026-12-06T02:28:00Z", "type": "kmaker_order"}
+{"minutes_left": 2.0, "price": 0.956, "queue": 0, "shares": 25, "side": "no", "ticker": "KXBNB15M-26DEC052130-30", "track": "kc_maker_pct", "ts": "2026-12-06T02:28:00Z", "type": "kmaker_order"}
+{"minutes_left": 2.0, "price": 0.953, "queue": 15.5, "shares": 10, "side": "no", "ticker": "KXBTC15M-26DEC052130-30", "track": "kc_maker", "ts": "2026-12-06T02:28:01Z", "type": "kmaker_order"}
+{"minutes_left": 2.0, "price": 0.953, "queue": 15.5, "shares": 25, "side": "no", "ticker": "KXBTC15M-26DEC052130-30", "track": "kc_maker_pct", "ts": "2026-12-06T02:28:01Z", "type": "kmaker_order"}
+{"minutes_left": 2.0, "price": 0.995, "queue": 726.17, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC052130-30", "track": "kc_maker", "ts": "2026-12-06T02:28:04Z", "type": "kmaker_order"}
+{"minutes_left": 2.0, "price": 0.995, "queue": 726.17, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC052130-30", "track": "kc_maker_mid", "ts": "2026-12-06T02:28:05Z", "type": "kmaker_order"}
+{"minutes_left": 2.0, "price": 0.995, "queue": 726.17, "shares": 24, "side": "no", "ticker": "KXXRP15M-26DEC052130-30", "track": "kc_maker_pct", "ts": "2026-12-06T02:28:05Z", "type": "kmaker_order"}
