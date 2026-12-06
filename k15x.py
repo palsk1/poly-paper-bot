@@ -840,8 +840,90 @@ def skips(arg=None):
         print(f"- {name}: {len(bs)} bets, {sum(not b['won'] for b in bs)} lost, {money(sum(b['pnl'] for b in bs))} "
               f"({money(sum(b['pnl'] for b in bs) / days)} a day), exam {c['verdict']}, halves {c.get('half1')} / {c.get('half2')}")
 
+MORE = {"S&P 500 (KXINX15M)": ["KXINX15M"], "USD/MXN (KXUSDMXN15M)": ["KXUSDMXN15M"], "Nasdaq 100 (KXNDQ15M)": ["KXNDQ15M"],
+        "Dow Jones (KXDJIA15M)": ["KXDJIA15M"], "Coffee (KXCOFFEE15M)": ["KXCOFFEE15M"],
+        "Oil and gas (Brent, WTI, natural gas)": ["KXBRENT15M", "KXWTI15M", "KXNATGAS15M"],
+        "Hourly temperature (NYC, Miami, Chicago, LA)": ["KXTEMPNYCHS", "KXTEMPMIAH", "KXTEMPCHIHS", "KXTEMPLAXHS"]}
+
+
+def loop_rows(ws, bar=2.3, level=0.95, mins=(5, 4, 3, 2, 1)):
+    """The real bot's loop, by the minute: the first minute from 5 to 1 left where the rule passes, one bid a market."""
+    first = {}
+    for mnt in mins:
+        for r in maker_rows(ws, mnt, level):
+            if r["tk"] not in first and (bar is None or (r["z"] is not None and r["z"] >= bar)):
+                first[r["tk"]] = r
+    return list(first.values())
+
+
+def more(arg=None):
+    """6 Dec (Jan: "we're doing fx metals so why not stocks too?"): the real Kalshi bot's bid rule (cushion 2.3 on Kalshi's
+    own number, 95c+, 1c in front, 5 to 1 minutes left, fills from real contracts) on every short up/down family the
+    paper and real bots don't cover: S&P 500 and whatever else `scan2` found. -> backtest/kstocks.md tables."""
+    import exam
+    log = arg == "log"
+    L = []
+
+    def P(*a):
+        line = " ".join(str(x) for x in a)
+        print(line, flush=True)
+        L.append(line)
+    P("| Family | Windows | Trading days | Contracts a window (middle) | Signals | Lost signals | Bids that got a contract ($4) |")
+    P("|---|---|---|---|---|---|---|")
+    keep = {}
+    for name, ss in MORE.items():
+        ws = [w for s in ss for w in load(s)]
+        if not ws:
+            P(f"| {name} | 0 (no rounds, or nothing fetched) | | | | | |")
+            continue
+        days = len({w["close"] // 86400 for w in ws})
+        v = sorted(w["vol"] for w in ws)
+        rows = loop_rows(ws)
+        keep[name] = (ws, rows, days)
+        P(f"| {name} | {len(ws):,} | {days} ({iso(min(w['close'] for w in ws))[:10]} to {iso(max(w['close'] for w in ws))[:10]}) | "
+          f"{v[len(v) // 2]:,.0f} | {len(rows)} | {sum(not r['won'] for r in rows)} | {len(bets_of(rows, 4))} |")
+    P("")
+    P("| Family | Bid | Bets | Lost | Profit | A trading day | Per $100 | Worst day | Filled whole |")
+    P("|---|---|---|---|---|---|---|---|---|")
+    for name, (ws, rows, days) in keep.items():
+        for usd in (4, 10, 20, 50):
+            bs = bets_of(rows, usd)
+            n, lost, cost, pnl, per = card(bs)
+            byday = collections.defaultdict(float)
+            for b in bs:
+                byday[b["t"] // 86400] += b["pay"] - b["cost"]
+            P(f"| {name} | ${usd} | {n} | {lost} | {money(pnl)} | {money(pnl / days)} | {money(per)} | "
+              f"{money(min(byday.values()) if byday else 0)} | {sum(b['full'] for b in bs)} |")
+    P("")
+    for name, (ws, rows, days) in keep.items():
+        bs = bets_of(rows, 4)
+        if not bs:
+            continue
+        c = exam.score(bs, f"kc_maker_safe_usd (real bot's loop, cushion 2.3 on Kalshi's number) on Kalshi {name}, $4 bids, tape fills",
+                       tries=len(MORE), src="k15x.py more, backtest/kstocks.md", log=log, quiet=True)
+        P(f"- EXAM {name}: {c['verdict']} | {c['bets']} bets, {c.get('groups')} separate | {money(c.get('per100') or 0)} per $100 "
+          f"(luck {c.get('lo100')} to {c.get('hi100')}) | halves {c.get('half1')} / {c.get('half2')} | worst case {c.get('floor100')}")
+    P("")
+    P("Other bars on the same data ($4 bids): bets | lost | per $100 | profit | a trading day")
+    for name, (ws, rows, days) in keep.items():
+        cells = []
+        for bar in (None, 2.0, 2.3, 3.0):
+            cells.append(f"cushion {bar or 'none'}: {fmt(bets_of(loop_rows(ws, bar), 4), days)}")
+        P(f"- {name}: " + "; ".join(cells))
+    P("")
+    P("Lost signals one by one (filled or not):")
+    for name, (ws, rows, days) in keep.items():
+        for r in sorted(rows, key=lambda r: r["close"]):
+            if not r["won"]:
+                w = r["w"]
+                P(f"- {name}: {iso(r['close'])} UTC {r['side']} bid {r['price'] * 100:.0f}c with {r['m']} min left, cushion {r['z']:.1f}, "
+                  f"{r['sold']:,.0f} contracts sold into it, target {w['strike']}, settle {w.get('settle')}")
+    os.makedirs(CACHE, exist_ok=True)
+    with open(os.path.join(CACHE, "more.txt"), "w") as fh:
+        fh.write("\n".join(L) + "\n")
+
 
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "scan"
     arg = sys.argv[2] if len(sys.argv) > 2 else None
-    {"scan": scan, "scan2": scan2, "fetch": fetch, "run": run, "skips": skips}[cmd](arg)
+    {"scan": scan, "scan2": scan2, "fetch": fetch, "run": run, "skips": skips, "more": more}[cmd](arg)
