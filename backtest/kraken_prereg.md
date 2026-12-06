@@ -112,3 +112,25 @@ From the picking months (1 Jan 2023 to 31 May 2026), by the rule above:
 - For scale: plainly holding the 23 coins made +$2,499 on $2,000 in the same months.
 
 These 10 are now scored once on 1 June to 30 November 2026.
+
+## My own chart bots (6 Dec, 23:10 Stockholm; Jan: "I want you to create your own", "Make several")
+
+Written before the locked months are run for any of them. Code: `outside/krakenbot.py own`.
+
+- **30 rules of my own, in two batches** (16 + 14), all designed with the price data cut off at 1 June 2026,
+  so the code could not see the locked months. I do know from the first test that coins rose in Aug-Sep 2026
+  and fell in Oct-Nov; that knowledge can't be un-known, so the second batch was built not to lean on direction.
+- **Kinds:** breakout with Bitcoin's mood, dip in a trend, strongest coins with the mood, pullback then back,
+  mood only, fade a sudden move, follow Bitcoin's jump, quiet week then a break, coin against Bitcoin.
+- **Same money as before:** $2,000, 5 bets of $400, no borrowing, 8c per $100 each way. Harsher fills than
+  Freqtrade: the rule decides at an hour's close and gets the next hour's opening price.
+- **Pick rule:** profit above $0 in the design months (2023-2024) AND in the check months (Jan 2025-May 2026),
+  at least 100 bets.
+- **Two bugs found and fixed before this was written, both of which had made rules look good:**
+  the mood rule peeked one hour ahead (it looked +$1,042 in the check months, really -$626); and "follow
+  Bitcoin's jump" made all its money in hours when nobody traded the coin, at prices we could not have got.
+  Fix: no bet unless at least $20,000 traded in the signal hour. After the fix it loses.
+- **Picked, 5 of 30:** strongest coins 7 days with the mood (up only; up and down), strongest coins 30 days
+  with the mood (up only; up and down), quiet week then a break (hold 3 days). The four "strongest coins"
+  picks are ahead by $3 to $260, which is as good as nothing.
+- These 5 are scored once on 1 June to 30 November 2026. The exam counts 87 tries (57 + 30).

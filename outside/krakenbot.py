@@ -301,7 +301,7 @@ def slow(period="pick"):
                 f"{len(wk)} weeks, per year ${(a + b) / max(1, len(pick)) * 365:+.0f} on $2,000, worst week ${worst:+.0f}"
                 f"  -> {'PICKED' if ok else 'not picked'}")
         print(line, flush=True)
-        out[name] = {"pick": a + b, "h1": a, "h2": b, "weeks": len(wk), "picked": ok}
+        out[name] = {"pick": a + b, "h1": a, "h2": b, "weeks": len(wk), "picked": bool(ok)}
         if period == "lock" and (ok or name.startswith("(for scale)")):
             lw = weeks(lock)
             tot = sum(x["pay"] - x["cost"] for x in lw)
@@ -441,6 +441,175 @@ def ta(period="pick"):
             r["lock"], r["lock_n"], r["verdict"] = tot, len(tr), c.get("verdict")
     save(f"ta_{period}", out)
 
+# ---------------------------------------------------------------- own chart bots (6 Dec, Jan: "create your own")
+OWN_MIN_USD = 20000                # dollars traded in the signal hour, at least
+OWN_CHECK = calendar.timegm(time.strptime("20250101", "%Y%m%d"))   # design months before, check months after
+
+
+def hourly(end):
+    """Hourly open / high / low / close tables for the 23 coins, cut at `end` (so design code never sees later hours)."""
+    import numpy as np
+    import pandas as pd
+    t0 = calendar.timegm(time.strptime(START, "%Y%m%d"))
+    cols = {}
+    for f in sorted(os.listdir(D)):
+        if f.startswith("candles_"):
+            for s, rows in load(f[:-8], {}).items():
+                if s in [sym(c) for c in COINS]:
+                    cols[s] = {r[0]: r[1:6] for r in rows if t0 <= r[0] < end}
+    idx = list(range(t0, end, 3600))
+    out = {}
+    for k, name in enumerate(("o", "h", "l", "c", "v")):
+        out[name] = pd.DataFrame({s: [cols[s].get(t, (np.nan,) * 5)[k] for t in idx] for s in sorted(cols)}, index=idx)
+    out["c"] = out["c"].ffill(limit=6)
+    return out
+
+
+def own_versions(P):
+    """{name: (enter, exit, strength, max hold hours, trailing stop)}; enter is +1 up / -1 down / 0, decided at the hour's close."""
+    import numpy as np
+    c, h, l = P["c"], P["h"], P["l"]
+    btc = c[sym("BTC")]
+    mood = (btc > btc.rolling(1200).mean()).astype(float) * 2 - 1          # +1 Bitcoin above its 50-day average
+    mood[btc.rolling(1200).mean().isna()] = 0
+    M = np.repeat(mood.values[:, None], c.shape[1], 1)
+    up30 = (c > c.rolling(720).mean()).values
+    dn30 = (c < c.rolling(720).mean()).values
+    mom30 = (c / c.shift(720) - 1).fillna(0).values
+    V = {}
+    Z = np.zeros(c.shape)
+    for n in (480, 1320):                                                  # F1 breakout with the mood
+        hi, lo = h.shift(1).rolling(n).max(), l.shift(1).rolling(n).min()
+        xh, xl = h.shift(1).rolling(n // 2).max(), l.shift(1).rolling(n // 2).min()
+        el, es = ((c > hi).values & (M > 0)), ((c < lo).values & (M < 0))
+        ex = np.where((c < xl).values, 1, 0) + np.where((c > xh).values, -1, 0)   # 1 closes ups, -1 closes downs
+        for both in (0, 1):
+            V[f"breakout {n // 24}d, {'up and down' if both else 'up only'}"] = (
+                el * 1.0 - es * 1.0 * both, ex, np.abs(mom30), 0, 0)
+    for zt in (2.0, 2.5):                                                  # F2 dip in an uptrend
+        m, sd = c.rolling(48).mean(), c.rolling(48).std()
+        z = ((c - m) / sd).values
+        el, es = (z < -zt) & up30 & (M > 0), (z > zt) & dn30 & (M < 0)
+        ex = np.where((c > m).values, 1, 0) + np.where((c < m).values, -1, 0)
+        for both in (0, 1):
+            V[f"dip in a trend {zt}, {'up and down' if both else 'up only'}"] = (
+                el * 1.0 - es * 1.0 * both, ex, np.abs(np.nan_to_num(z)), 72, 0)
+    week = np.array([(t // 3600) % 168 == 96 for t in c.index])            # Monday 00:00 UTC
+    for n in (168, 720):                                                   # F3 strongest coins, only with the mood
+        r = (c / c.shift(n) - 1)
+        rk = r.rank(axis=1, ascending=False).values
+        rkl = r.rank(axis=1, ascending=True).values
+        el, es = (rk <= 5) & (M > 0) & week[:, None], (rkl <= 5) & (M < 0) & week[:, None]
+        ex = np.repeat(np.roll(week, -167)[:, None], c.shape[1], 1) * 2     # 2 = close everything (end of the week)
+        for both in (0, 1):
+            V[f"strongest coins {n // 24}d with the mood, {'up and down' if both else 'up only'}"] = (
+                el * 1.0 - es * 1.0 * both, ex, np.abs(r.fillna(0).values), 0, 0)
+    m5, m10 = c.rolling(120).mean(), c.rolling(240).mean()                  # F4 pullback, then back up
+    was_under = (c < m5).rolling(48).max().shift(1).fillna(0).values > 0
+    was_over = (c > m5).rolling(48).max().shift(1).fillna(0).values > 0
+    el = (c > m5).values & was_under & up30 & (M > 0) & (c.shift(1) <= m5.shift(1)).values
+    es = (c < m5).values & was_over & dn30 & (M < 0) & (c.shift(1) >= m5.shift(1)).values
+    ex = np.where((c < m10).values, 1, 0) + np.where((c > m10).values, -1, 0)
+    for both in (0, 1):
+        V[f"pullback then back, {'up and down' if both else 'up only'}"] = (el * 1.0 - es * 1.0 * both, ex, np.abs(mom30), 0, 0.10)
+    big = np.array([s in [sym(x) for x in ("BTC", "ETH", "SOL", "XRP", "DOGE")] for s in c.columns])   # F5 mood only
+    ex = Z + 3                                                             # 3 = close when the signal is no longer there
+    for both in (0, 1):
+        e = np.where(M > 0, 1.0, -1.0 * both) * big[None, :] * (M != 0)
+        V[f"mood only, 5 biggest coins, {'up and down' if both else 'up only'}"] = (e, ex, Z + 1, 0, 0)
+    # ---- second batch: rules that don't lean on coins going up
+    r1 = (c / c.shift(1) - 1)
+    sd = r1.rolling(720).std()
+    shock = (r1 / sd).values                                                # this hour's move against its usual size
+    shock = np.nan_to_num(shock)
+    for thr in (3.0, 4.0):                                                  # G2 fade a sudden move
+        for hold in (6, 24):
+            for both in (0, 1):
+                e = (shock < -thr) * 1.0 - (shock > thr) * 1.0 * both
+                V[f"fade a sudden move {thr:.0f}x, hold {hold}h, {'both ways' if both else 'drops only'}"] = (
+                    e, Z, np.abs(shock), hold, 0)
+    bs = np.nan_to_num((r1[sym("BTC")] / sd[sym("BTC")]).values)             # G4 Bitcoin moves first, the others follow
+    lag = np.abs(r1.values) < 0.5 * np.abs(r1[sym("BTC")].values)[:, None]
+    notbtc = np.array([s != sym("BTC") for s in c.columns])
+    for hold in (4, 12):
+        e = np.sign(bs)[:, None] * (np.abs(bs)[:, None] > 3) * lag * notbtc[None, :]
+        V[f"follow Bitcoin's jump, hold {hold}h"] = (np.nan_to_num(e), Z, -np.abs(np.nan_to_num(r1.values)), hold, 0)
+    rng = (h.rolling(168).max() / l.rolling(168).min() - 1)                  # G5 quiet week, then a break
+    quiet = (rng <= rng.rolling(1440).quantile(0.1)).shift(1).fillna(False).values
+    hi1, lo1 = h.shift(1).rolling(168).max(), l.shift(1).rolling(168).min()
+    e = ((c > hi1).values & quiet) * 1.0 - ((c < lo1).values & quiet) * 1.0
+    m3 = c.rolling(72).mean()
+    ex5 = np.where((c < m3).values, 1, 0) + np.where((c > m3).values, -1, 0)
+    V["quiet week then a break, out at the 3-day average"] = (e, ex5, 1 / (rng.fillna(9).values + 1e-9), 0, 0)
+    V["quiet week then a break, hold 3 days"] = (e, Z, 1 / (rng.fillna(9).values + 1e-9), 72, 0)
+    ratio = c.div(c[sym("BTC")], axis=0)                                     # G1 coin cheap or dear against Bitcoin
+    zr = np.nan_to_num(((ratio - ratio.rolling(168).mean()) / ratio.rolling(168).std()).values) * notbtc[None, :]
+    mr = ratio.rolling(168).mean()
+    exr = np.where((ratio > mr).values, 1, 0) + np.where((ratio < mr).values, -1, 0)
+    for thr in (2.5, 3.0):
+        V[f"coin against Bitcoin {thr}, back to usual"] = ((zr < -thr) * 1.0 - (zr > thr) * 1.0, exr, np.abs(zr), 168, 0)
+    return V
+
+
+def own_run(P, spec, stake=400.0, slots=5):
+    """Signals at an hour's close, orders at the next hour's open, 8c per $100 each way. Returns closed bets."""
+    import numpy as np
+    ent, ex, strength, maxh, trail = spec
+    o, c, h, l = (P[k].values for k in "ochl")
+    T, N = c.shape
+    v = P["v"].fillna(0).values      # no entry on a quiet hour: a price nobody traded at is not a price we could get
+    idx = P["c"].index
+    pos, bets = {}, []                                # coin -> [dir, entry price, entry hour, best price]
+    for t in range(T - 1):
+        nxt = o[t + 1]
+        for j in list(pos):
+            d, ep, et, best = pos[j]
+            px = c[t, j] if c[t, j] == c[t, j] else best
+            best = max(best, px) if d > 0 else min(best, px)
+            pos[j][3] = best
+            out = ex[t, j] == 2 or ex[t, j] == d or (ex[t, j] == 3 and ent[t, j] != d) or (maxh and t - et >= maxh) \
+                or (trail and ((d > 0 and px < best * (1 - trail)) or (d < 0 and px > best * (1 + trail)))) \
+                or (ent[t, j] == -d)
+            if out and nxt[j] == nxt[j]:
+                bets.append((idx[t + 1], stake * d * (nxt[j] / ep - 1) - 2 * COST * stake, P["c"].columns[j], d, t + 1 - et))
+                del pos[j]
+        if len(pos) < slots:
+            cand = [j for j in np.nonzero(ent[t])[0] if j not in pos and nxt[j] == nxt[j] and v[t, j] >= OWN_MIN_USD and ex[t, j] not in (2, ent[t, j])]
+            cand.sort(key=lambda j: -strength[t, j])
+            for j in cand[:slots - len(pos)]:
+                pos[j] = [ent[t, j], nxt[j], t + 1, nxt[j]]
+    return bets
+
+
+def own(period="pick"):
+    """My own chart bots. 'pick': design + check months only (data cut at 1 Jun 2026). 'lock': the picked ones, locked months."""
+    sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    P = hourly(PICK_END if period == "pick" else LOCK_END)
+    V = own_versions(P)
+    res = {}
+    for name, spec in V.items():
+        bets = own_run(P, spec)
+        a = [b for b in bets if b[0] < OWN_CHECK]
+        b2 = [b for b in bets if OWN_CHECK <= b[0] < PICK_END]
+        lk = [b for b in bets if b[0] >= PICK_END]
+        sa, sb = sum(x[1] for x in a), sum(x[1] for x in b2)
+        ok = sa > 0 and sb > 0 and len(a) + len(b2) >= 100
+        print(f"{name:52s} design 2023-24: {len(a):5d} bets ${sa:+9.2f} | check 2025-May 26: {len(b2):5d} bets ${sb:+9.2f}"
+              f"  -> {'PICKED' if ok else 'not picked'}", flush=True)
+        res[name] = {"design": sa, "check": sb, "n": len(a) + len(b2), "picked": bool(ok)}
+        if period == "lock" and ok:
+            import exam
+            tot = sum(x[1] for x in lk)
+            print(f"    LOCKED months: {len(lk)} bets, ${tot:+.2f} on the $2,000 bank")
+            res[name]["lock"] = tot
+            res[name]["bets"] = [[int(x[0]), round(x[1], 2), x[2], int(x[3]), int(x[4])] for x in lk]
+            if lk:
+                cd = exam.score([{"cost": 400.0, "pay": 400.0 + x[1], "t": int(x[0]), "ev": f"{x[2]}@{x[0]}"} for x in lk],
+                                f"Kraken perps, own bot: {name}", tries=57 + len(V), src="outside/krakenbot.py own_lock",
+                                note="locked Jun-Nov 2026, $400 a bet, next-hour-open fills", status="history test only")
+                res[name]["verdict"] = cd.get("verdict")
+    save(f"own_{period}", res)
+
 
 if __name__ == "__main__":
     mode = sys.argv[1] if len(sys.argv) > 1 else "fetch"
@@ -454,3 +623,5 @@ if __name__ == "__main__":
         ta(*sys.argv[2:])
     if mode == "bt":
         bt(*sys.argv[2:])
+    if mode == "own":
+        own(*sys.argv[2:])
