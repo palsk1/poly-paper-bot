@@ -72574,3 +72574,13 @@
 {"minutes_left": 3.06, "price": 0.991, "queue": 0, "shares": 10, "side": "no", "ticker": "KXETH15M-26DEC060015-15", "track": "kc_maker_mid", "ts": "2026-12-06T05:11:59Z", "type": "kmaker_order"}
 {"minutes_left": 3.06, "price": 0.991, "queue": 0, "shares": 25, "side": "no", "ticker": "KXETH15M-26DEC060015-15", "track": "kc_maker_pct", "ts": "2026-12-06T05:11:59Z", "type": "kmaker_order"}
 {"minutes_left": 3.06, "price": 0.991, "queue": 0, "shares": 10, "side": "no", "ticker": "KXETH15M-26DEC060015-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-06T05:11:59Z", "type": "kmaker_order"}
+{"fee": 0.0015, "outcome": "No", "price": 0.97, "shares": 5, "title": "Will Ethereum reach $1,550 on December 6?", "token": "828819946374009059679062029689636294478420014602619144629221663069448437761", "track": "endgame_sell98", "ts": "2026-12-06T05:16:35Z", "type": "paper_buy"}
+{"filled": 10.0, "pnl": 0.32, "price": 0.968, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC060015-15", "track": "kc_maker", "ts": "2026-12-06T05:16:39Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.25, "price": 0.975, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC060015-15", "track": "kc_maker", "ts": "2026-12-06T05:16:43Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.09, "price": 0.991, "side": "no", "through": true, "ticker": "KXETH15M-26DEC060015-15", "track": "kc_maker", "ts": "2026-12-06T05:16:43Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.09, "price": 0.991, "side": "no", "through": true, "ticker": "KXETH15M-26DEC060015-15", "track": "kc_maker_mid", "ts": "2026-12-06T05:16:43Z", "type": "kmaker_fill"}
+{"filled": 26.0, "pnl": 0.832, "price": 0.968, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC060015-15", "track": "kc_maker_pct", "ts": "2026-12-06T05:16:43Z", "type": "kmaker_fill"}
+{"filled": 26.0, "pnl": 0.65, "price": 0.975, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC060015-15", "track": "kc_maker_pct", "ts": "2026-12-06T05:16:43Z", "type": "kmaker_fill"}
+{"filled": 25.0, "pnl": 0.225, "price": 0.991, "side": "no", "through": true, "ticker": "KXETH15M-26DEC060015-15", "track": "kc_maker_pct", "ts": "2026-12-06T05:16:43Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.09, "price": 0.991, "side": "no", "through": true, "ticker": "KXETH15M-26DEC060015-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-06T05:16:43Z", "type": "kmaker_fill"}
+{"player": "Corban Crowther", "price": 0.71, "set1": "6-4", "set2_games": 0, "shares": 35, "ticker": "KXATPCHALLENGERMATCH-26DEC05CROLOM-CRO", "track": "tennis_set", "ts": "2026-12-06T05:16:46Z", "type": "ktennis_buy"}
