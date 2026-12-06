@@ -375,7 +375,7 @@ def bt(period, i=0, n=1, names=""):
         line = [x for x in txt.splitlines() if "TOTAL" in x][:1]
         return s, (line[0][:220] if line else "NO RESULT: " + txt.strip().splitlines()[-1][:300] if txt.strip() else "empty")
 
-    with cf.ThreadPoolExecutor(3) as ex:
+    with cf.ThreadPoolExecutor(1) as ex:   # 3 at once ran the runner out of memory
         for s, msg in ex.map(one, todo):
             print(f"{s}: {msg}  [{(time.time() - t0) / 60:.0f} min]", flush=True)
 
