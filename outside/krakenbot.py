@@ -341,6 +341,8 @@ def bt(period, i=0, n=1, names=""):
        f"/tmp/fts/user_data/strategies/berlinguyinca/*.py {sp}/")
     cfg = json.load(open(f"{ud}/dl.json"))
     cfg.update(stake_amount=400, dry_run_wallet=2000, max_open_trades=5, tradable_balance_ratio=1.0,
+               futures_funding_rate=0,      # Kraken gives holding fees for the last 12 months only
+              
                entry_pricing={"price_side": "other"}, exit_pricing={"price_side": "other"})
     json.dump(cfg, open(f"{ud}/bt.json", "w"))
     out = f"{D}/bt_{period}"
