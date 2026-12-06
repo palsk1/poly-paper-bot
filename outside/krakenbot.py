@@ -381,6 +381,67 @@ def bt(period, i=0, n=1, names=""):
             print(f"{s}: {msg}  [{(time.time() - t0) / 60:.0f} min]", flush=True)
 
 
+def bt_load(period, name):
+    """Closed trades of one Freqtrade run: [(close time, profit $, stake $, pair, leverage, is short)]"""
+    import zipfile
+    p = f"{D}/bt_{period}/{name}.zip"
+    if not os.path.exists(p):
+        return None
+    z = zipfile.ZipFile(p)
+    n = [x for x in z.namelist() if x.endswith(".json") and "_config" not in x and "meta" not in x][0]
+    st = json.loads(z.read(n))["strategy"][name]
+    return [(t["close_timestamp"] // 1000, t["profit_abs"], t["stake_amount"], t["pair"], t.get("leverage") or 1.0,
+             bool(t.get("is_short"))) for t in st["trades"] if not t.get("is_open")]
+
+
+def ta(period="pick"):
+    """The pick rule for the chart-signal bots (backtest/kraken_prereg.md), or with 'lock' the exam on the locked months."""
+    sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    import re
+    out = {}
+    t0 = calendar.timegm(time.strptime(START, "%Y%m%d"))
+    mid = (t0 + PICK_END) // 2
+    for name in STRATS:
+        txt = f"{D}/bt_pick/{name}.txt"
+        tot = None
+        if os.path.exists(txt):
+            m = re.search(r"TOTAL[^0-9-]+(\d+)[^0-9-]+(-?[\d.]+)[^0-9-]+(-?[\d.]+)", open(txt).read())
+            tot = (int(m.group(1)), float(m.group(3))) if m else None
+        tr = bt_load("pick", name)
+        row = {"ran": tot is not None, "n": tot[0] if tot else 0, "pick": tot[1] if tot else None}
+        if tr:
+            a = sum(x[1] for x in tr if x[0] < mid)
+            b = sum(x[1] for x in tr if x[0] >= mid)
+            row.update(h1=a, h2=b, lev=max(x[4] for x in tr), short=sum(1 for x in tr if x[5]),
+                       picked=a + b > 0 and a > 0 and b > 0 and len(tr) >= 100)
+        out[name] = row
+    for name, r in sorted(out.items(), key=lambda kv: -(kv[1]["pick"] if kv[1]["pick"] is not None else -1e9)):
+        if not r["ran"]:
+            print(f"{name:28s} did not run")
+        elif "h1" in r:
+            print(f"{name:28s} {r['n']:6d} bets  ${r['pick']:+9.2f}  first half ${r['h1']:+9.2f}  second ${r['h2']:+9.2f}  "
+                  f"bets down {r['short']}, most borrowing {r['lev']:.0f}x  -> {'PICKED' if r['picked'] else 'not picked'}")
+        else:
+            print(f"{name:28s} {r['n']:6d} bets  ${r['pick']:+9.2f}  -> not picked (lost money)")
+    if period == "lock":
+        import exam
+        for name, r in out.items():
+            if not r.get("picked"):
+                continue
+            tr = bt_load("lock", name)
+            if tr is None:
+                print(name, "no locked-months run yet")
+                continue
+            bets = [{"cost": x[2], "pay": x[2] + x[1], "t": x[0], "ev": f"{x[3]}@{x[0] // 3600}"} for x in tr]
+            tot = sum(x[1] for x in tr)
+            print(f"\n== {name}: LOCKED months {len(tr)} bets, ${tot:+.2f} on the $2,000 bank")
+            c = exam.score(bets, f"Kraken perps, Freqtrade {name}", tries=57, src="outside/krakenbot.py ta_lock",
+                           note="locked Jun-Nov 2026, public strategy as published, 8c per $100 each way",
+                           status="history test only")
+            r["lock"], r["lock_n"], r["verdict"] = tot, len(tr), c.get("verdict")
+    save(f"ta_{period}", out)
+
+
 if __name__ == "__main__":
     mode = sys.argv[1] if len(sys.argv) > 1 else "fetch"
     if mode in ("raw", "fetch"):
@@ -389,5 +450,7 @@ if __name__ == "__main__":
         dl()
     if mode == "slow":
         slow(*sys.argv[2:])
+    if mode == "ta":
+        ta(*sys.argv[2:])
     if mode == "bt":
         bt(*sys.argv[2:])

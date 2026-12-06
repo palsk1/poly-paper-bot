@@ -98,3 +98,17 @@ a re-check on real trade-by-trade prices before it is believed.
      report are from the fixed version.
 2. Kraken lists 195 dollar perps today (not about 320; the rest are other contract kinds), including some
    share-price perps. B3's "every Kraken perp" means those 195.
+
+## The picks (6 Dec, 22:35 Stockholm, written before the locked months were run)
+
+From the picking months (1 Jan 2023 to 31 May 2026), by the rule above:
+
+- **Chart-signal bots, 6 of 45 picked:** ADXMomentum, CombinedBinHAndCluc, ReinforcedAverageStrategy,
+  UniversalMACD, AverageStrategy, PatternRecognition. All six only bet up.
+  31 lost money (21 of them lost most of the $2,000), 5 made money but not in both halves (VolatilitySystem,
+  TrendFollowingStrategy, MultiMa, FSupertrendStrategy, ClucMay72018), 3 did not run in this Freqtrade version
+  (Heracles, FOttStrategy, FReinforcedStrategy).
+- **Slow ideas, 4 of 12 picked:** trend 10 / 30 / 60 days "up or nothing", strong against weak 7 days "follow".
+- For scale: plainly holding the 23 coins made +$2,499 on $2,000 in the same months.
+
+These 10 are now scored once on 1 June to 30 November 2026.
