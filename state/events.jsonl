@@ -74242,3 +74242,11 @@
 {"filled": 10.0, "pnl": 0.08, "price": 0.992, "side": "no", "through": true, "ticker": "KXXRP15M-26DEC061230-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-06T17:32:39Z", "type": "kmaker_fill"}
 {"pnl": 11.99, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26DEC06CATSEL-SEL", "track": "tennis_set", "ts": "2026-12-06T17:32:40Z", "type": "econ_settle"}
 {"outcome": "Draw", "pnl": 3.96, "price": 1.0, "reason": "resolved", "title": "Will Athletic Club vs. Real Madrid CF end in a draw?", "token": "2778638246731038645529974369279374594876437354238187827665675930287653343509", "track": "soccer_draw", "ts": "2026-12-06T17:35:41Z", "type": "paper_close"}
+{"minutes_left": 1.25, "price": 0.991, "queue": 0, "shares": 10, "side": "no", "ticker": "KXDOGE15M-26DEC061245-45", "track": "kc_maker", "ts": "2026-12-06T17:43:46Z", "type": "kmaker_order"}
+{"minutes_left": 1.25, "price": 0.991, "queue": 0, "shares": 21, "side": "no", "ticker": "KXDOGE15M-26DEC061245-45", "track": "kc_maker_pct", "ts": "2026-12-06T17:43:46Z", "type": "kmaker_order"}
+{"minutes_left": 1.25, "price": 0.998, "queue": 9397.93, "shares": 10, "side": "no", "ticker": "KXETH15M-26DEC061245-45", "track": "kc_maker", "ts": "2026-12-06T17:43:47Z", "type": "kmaker_order"}
+{"minutes_left": 1.25, "price": 0.998, "queue": 9397.93, "shares": 10, "side": "no", "ticker": "KXETH15M-26DEC061245-45", "track": "kc_maker_mid", "ts": "2026-12-06T17:43:47Z", "type": "kmaker_order"}
+{"minutes_left": 1.25, "price": 0.998, "queue": 9397.93, "shares": 21, "side": "no", "ticker": "KXETH15M-26DEC061245-45", "track": "kc_maker_pct", "ts": "2026-12-06T17:43:47Z", "type": "kmaker_order"}
+{"minutes_left": 1.25, "price": 0.978, "queue": 60.06, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC061245-45", "track": "kc_maker", "ts": "2026-12-06T17:43:49Z", "type": "kmaker_order"}
+{"minutes_left": 1.25, "price": 0.978, "queue": 60.06, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC061245-45", "track": "kc_maker_mid", "ts": "2026-12-06T17:43:50Z", "type": "kmaker_order"}
+{"minutes_left": 1.25, "price": 0.978, "queue": 60.06, "shares": 22, "side": "no", "ticker": "KXXRP15M-26DEC061245-45", "track": "kc_maker_pct", "ts": "2026-12-06T17:43:50Z", "type": "kmaker_order"}
