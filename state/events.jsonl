@@ -74436,3 +74436,4 @@
 {"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC061400-00", "track": "kc_maker_mid_fast", "ts": "2026-12-06T19:06:30Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC061400-00", "track": "kc_maker_mid_fast", "ts": "2026-12-06T19:06:30Z", "type": "kmaker_fill"}
 {"filled": 10.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXTEMPMIAH-26DEC0614-T83.99", "track": "kalshi_patient", "ts": "2026-12-06T19:06:39Z", "type": "kpatient_fill"}
+{"outcome": "Draw", "pnl": -1.0915, "price": 0.0, "reason": "resolved", "title": "Will Juventus FC vs. Udinese Calcio end in a draw?", "token": "67793103074437124601598479667132432252251951185279554423114354236726234220207", "track": "soccer_draw", "ts": "2026-12-06T19:07:17Z", "type": "paper_close"}
