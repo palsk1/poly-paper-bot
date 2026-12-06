@@ -6685,6 +6685,151 @@
    "id": "KXNCAAWBWINS-26TEX-27|2027-womens-college-basketball-national-champion-texas",
    "reason": "Different questions: 27+ regular-season wins vs national championship.",
    "date": "2026-12-05"
+  },
+  {
+   "id": "KXRT-VIO-45|will-violent-night-2-score-at-least-65-on-the-rotten-tomatoes-tomatometer-20261207",
+   "reason": "Different threshold: Kalshi score 45 rung vs Polymarket at least 65",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "KXCHINAAI-26DEC31-ALIB|will-alibaba-be-the-second-best-chinese-ai-company-at-the-end-of-december-2026",
+   "reason": "Kalshi = top Chinese AI company, Polymarket = second-best; different leaderboard view and check time",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "KXPREMIERLEAGUE-27-LFC|will-liverpool-finish-in-last-place-in-the-2026-27-english-premier-league-season",
+   "reason": "Kalshi league winner market vs Polymarket last place",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "KXWHRTOP5-27MAR20-NLD|will-finland-be-top-5-in-the-world-happiness-report-2027",
+   "reason": "Different country: Kalshi Netherlands vs Polymarket Finland",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "KXTRUMPELSAYEDMEET-27FEB01-JAN01|will-abdul-el-sayed-be-time-person-of-the-year-2026",
+   "reason": "Different event: Trump-El-Sayed meeting vs Time Person of the Year",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "KXCANCPIYOY-26DEC14-T2.9|will-canadas-annual-inflation-increase-by-2pt9-in-november-20261214",
+   "reason": "Outcomes complement (above 2.9 vs <=2.9) but Polymarket falls back to last available month if the release is late; Kalshi rule text has no matching clause; gap negative anyway",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "KXTIMESATHLETE-2026-LYAM|will-lamine-yamal-be-the-1-searched-athlete-on-google-this-year-20260730195733493",
+   "reason": "Different list/source: Kalshi Time athlete vs Google most-searched athlete",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "KXNFLNEXTTEAM-27ARODGERS8-NE|will-aaron-rodgers-sign-with-the-new-england-patriots-by-january-11-2027",
+   "reason": "Kalshi next team (no Jan 11 deadline) vs Polymarket sign with Patriots by Jan 11 2027",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "KXDCMORATORIUMLAW-27JAN01-27JUL01|will-texas-enact-a-data-center-moratorium-by-june-30-2027",
+   "reason": "Kalshi any-state moratorium window to Jul 1 vs Polymarket Texas by Jun 30",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "KX2YRDIRLM-26DEC31L-T4.40|will-the-2-year-treasury-yield-dip-below-4pt40-before-2027",
+   "reason": "Different window: Kalshi Dec 1-31 only vs Polymarket any day from market creation",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "KX5YRDIRLM-26DEC31L-T4.50|will-the-5-year-treasury-yield-dip-below-4pt50-before-2027",
+   "reason": "Different window: Kalshi Dec 1-31 only vs Polymarket from Sep 3 2026",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "KXTIME-26-EM|will-elon-musk-be-the-1-searched-person-on-google-in-the-us-this-year-20260730192940398",
+   "reason": "Time Person of the Year vs Google most-searched person",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "KXSPAINVOXMIN-27APR01-CULT|will-vox-hold-the-culture-ministry-in-the-next-spanish-government",
+   "reason": "Different ministry / government formation rules not matched",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "KXFEATURE-26GTA6SCORE-FUTUR|will-grand-theft-auto-vi-win-game-of-the-year-at-the-2026-game-awards-20260804145651075",
+   "reason": "Different question: GTA VI review score vs Game of the Year win",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "KXNHLCENTRAL-27-COL|will-the-colorado-avalanche-record-100-points",
+   "reason": "Division winner vs 100 points",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "KXNFLDRAFTPICK-27-3-CCAR|will-cj-carr-be-the-first-overall-pick-in-the-2027-pro-football-draft",
+   "reason": "Different pick/team definition (pick 3 vs first overall)",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "KXTRUMPFIRECOOK-27-JAN01|will-lisa-cook-be-arrested-before-2027",
+   "reason": "Fired vs arrested",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "KXRT-DUNE-87|will-dune-part-three-be-delayed-20260720163825706",
+   "reason": "Rotten Tomatoes score vs release delay",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "KXNCAAFQF-27-TEX|will-north-texas-make-college-football-playoff-semifinals-20260803204732778",
+   "reason": "Different team (Texas vs North Texas) and round",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "KXPREMIERLEAGUE-27-ARS|will-chelsea-finish-in-the-top-2-of-the-2026-27-english-premier-league-season",
+   "reason": "Different team and outcome (Arsenal title vs Chelsea top 2)",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "KXTBCOUNT-27JAN01-A9000|will-there-be-at-least-9000-measles-cases-in-the-uptspt-in-2026",
+   "reason": "Tuberculosis count vs measles count",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "KXWHVISIT-27JAN-LMES|will-lionel-messi-be-the-1-searched-person-on-google-in-the-us-this-year-20260730192940387",
+   "reason": "White House visit vs Google most-searched person",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "KXFIRSTSUPERBOWLSONG-JAYZ27FEB15-SUI|will-jay-z-appear-at-the-2027-big-game-halftime-show",
+   "reason": "First song played vs Jay-Z appearing",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "KXUSACOMPANYSTAKE-27JAN01-IONQ|will-the-us-federal-government-take-a-stake-in-openai",
+   "reason": "Different company: IonQ vs OpenAI",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "KXAIPARETO-26DEC31-OAI|will-openai-have-the-1-ai-model-at-the-end-of-december-2026",
+   "reason": "Artificial Analysis Pareto frontier vs Arena #1 model",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "KXALBUMRELEASE-26-USH|will-drake-release-a-new-album-by-december-31",
+   "reason": "Different artist (Usher vs Drake)",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "KXTBCOUNT-27JAN01-A8000|will-there-be-at-least-8000-measles-cases-in-the-uptspt-in-2026",
+   "reason": "Tuberculosis count vs measles count",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "KXGOOGLESEARCH-ACT27-RUS|will-russell-brand-be-the-1-searched-actor-on-google-this-year-20261116220000005",
+   "reason": "Kalshi rung RUS is not clearly Russell Brand; actor list rules not matched",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "KXEPLLAST-27-HUL|will-coventry-city-finish-in-last-place-in-the-2026-27-english-premier-league-season",
+   "reason": "Different team: Hull vs Coventry",
+   "date": "2026-12-06"
   }
  ],
  "rejected_events": [
