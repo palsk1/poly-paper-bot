@@ -118,22 +118,10 @@
   "2026-12-06": {
    "failed": 0,
    "muted": 82,
-   "sent": 16
+   "sent": 18
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[soccer_draw] bought 1 (practice money)",
-   "track": "soccer_draw",
-   "ts": "2026-11-24T18:11:59Z"
-  },
-  {
-   "result": "sent",
-   "title": "[stock_no] bought 1 (practice money)",
-   "track": "stock_no",
-   "ts": "2026-11-24T18:49:20Z"
-  },
   {
    "result": "sent",
    "title": "[soccer_draw] bought 2 (practice money)",
@@ -1321,6 +1309,18 @@
    "title": "[kc_maker_mid_fast] FLIP: a late favorite lost ($-9.80)",
    "track": "kc_maker_mid_fast",
    "ts": "2026-12-06T17:32:39Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_mid_fast] FLIP: a late favorite lost ($-9.59)",
+   "track": "kc_maker_mid_fast",
+   "ts": "2026-12-06T18:32:31Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_mid_fast] FLIP: a late favorite lost ($-9.72)",
+   "track": "kc_maker_mid_fast",
+   "ts": "2026-12-06T18:32:31Z"
   }
  ]
 }
