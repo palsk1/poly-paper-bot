@@ -38,30 +38,40 @@ FROM = "2026-11-25"      # the box logs Kalshi books since 25 Nov
 # ================================================================ fetch (GitHub runner: Kalshi is not reachable from the workspace)
 
 def _tape(m):
-    """Every trade of the last TAPE_SEC seconds of one window -> [[epoch seconds, yes price, taker bought yes, contracts]]."""
+    """Every trade of the last TAPE_SEC seconds of one window -> [[epoch seconds, yes price, taker bought yes, contracts]].
+    None = could not be read whole (left for the next run). Bug fix 6 Dec 2026: a failed or too-long read of
+    /markets/trades used to fall through to /historical/trades, which answers "no trades" for a recent window, so
+    the busiest windows (two thirds of Bitcoin's, and most windows that flipped) were saved as EMPTY lists."""
     import kcrypto as kc
     import kfast
     t0, t1 = m["close"] - TAPE_SEC, m["close"]
     for path in ("/markets/trades", "/historical/trades"):
         rows, cur, ok = [], None, False
-        for _ in range(120):
+        for _ in range(400):
             p = {"ticker": m["t"], "min_ts": int(t0), "max_ts": int(t1) + 1, "limit": 1000}
             if cur:
                 p["cursor"] = cur
-            try:
-                res = kc.get(path, p)
-            except Exception:  # noqa: BLE001
-                break
+            res = None
+            for i in range(4):
+                try:
+                    res = kc.get(path, p)
+                    break
+                except Exception:  # noqa: BLE001
+                    time.sleep(5 + 10 * i)
+            if res is None:
+                return None
             got = res.get("trades") or []
             rows += got
             cur = res.get("cursor")
             if not cur or not got:
                 ok = True
                 break
-        if ok and (rows or path == "/historical/trades"):
+        if not ok:
+            return None
+        if rows or path == "/historical/trades":
             out = [r for r in (kfast.tape_row(x) for x in rows) if r and t0 - 1 <= r[0] <= t1 + 1]
             return sorted(out)
-    return [] if ok else None
+    return None
 
 
 def _tfile(s):
@@ -82,7 +92,7 @@ def fetch(day=FROM, series=None, budget_s=250 * 60):
             print(f"{s}: market list failed: {e}", flush=True)
             continue
         st = kc.rjson(_tfile(s), {}) or {}
-        todo = [m for m in ms if m["t"] not in st]
+        todo = [m for m in ms if m["t"] not in st or not st[m["t"]]["rows"]]   # empty lists are read again (6 Dec bug)
         print(f"{s}: {len(ms)} windows, {len(todo)} to fetch", flush=True)
         bad = 0
         for a in range(0, len(todo), 200):
