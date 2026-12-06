@@ -4829,6 +4829,19 @@
    "verdict": "Behind, but could be bad luck",
    "status": "history test only",
    "src": "outside/krakenbot.py ta_lock"
+  },
+  {
+   "id": "kraken_perps_own_bot_quiet_week_then_a_break_hold_3_days",
+   "date": "2026-12-06",
+   "what": "Kraken perps, own bot: quiet week then a break, hold 3 days",
+   "tries": 87,
+   "bets": 91,
+   "groups": 53,
+   "per100": -0.54,
+   "floor100": -6.55,
+   "verdict": "Behind, but could be bad luck",
+   "status": "history test only",
+   "src": "outside/krakenbot.py own_lock"
   }
  ]
 }

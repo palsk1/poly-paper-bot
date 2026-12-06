@@ -134,3 +134,9 @@ Written before the locked months are run for any of them. Code: `outside/krakenb
   with the mood (up only; up and down), quiet week then a break (hold 3 days). The four "strongest coins"
   picks are ahead by $3 to $260, which is as good as nothing.
 - These 5 are scored once on 1 June to 30 November 2026. The exam counts 87 tries (57 + 30).
+
+**Correction, 6 Dec 23:30 Stockholm.** A third bug: the four "strongest coins" rules held each bet for one hour
+instead of one week (the weekly exit was set to the wrong hour). Their locked-months numbers (-$129 to -$168)
+describe that broken rule and are thrown away. With the bug fixed, all four lose money in the check months
+(-$373 to -$1,254), so none is picked and none was run on the locked months. That leaves **one honest pick of
+30: "quiet week then a break, hold 3 days"**, which the bug did not touch.

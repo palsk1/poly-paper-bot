@@ -2,9 +2,9 @@
 
 Kept by `exam.py`. One line per idea. A new line is added every time an idea sits the exam (`exam.score`). Rebuild this page with `python3 exam.py ledger`.
 
-**376 ideas examined, in about 189,512 versions.** 289 dropped, 87 still being tested or waiting. **Looks real: 16.**
+**377 ideas examined, in about 189,599 versions.** 289 dropped, 88 still being tested or waiting. **Looks real: 16.**
 
-Why count: if you test 376 ideas that are all worthless, the luckiest one still looks good. With 376 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
+Why count: if you test 377 ideas that are all worthless, the luckiest one still looks good. With 377 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
 
 | Date | Idea | Versions tried | Separate bets | Per $100 | Verdict | Now | Where |
 |---|---|---|---|---|---|---|---|
@@ -380,6 +380,7 @@ Why count: if you test 376 ideas that are all worthless, the luckiest one still 
 | 2026-12-06 | Kraken perps, Freqtrade PatternRecognition | 57 | 22 | -$1.95 | Behind, but could be bad luck | history test only | outside/krakenbot.py ta_lock |
 | 2026-12-06 | Kraken perps, Freqtrade ReinforcedAverageStrategy | 57 | 44 | -$0.37 | Behind, but could be bad luck | history test only | outside/krakenbot.py ta_lock |
 | 2026-12-06 | Kraken perps, Freqtrade UniversalMACD | 57 | 150 | +$0.48 | Ahead, but could be luck | history test only | outside/krakenbot.py ta_lock |
+| 2026-12-06 | Kraken perps, own bot: quiet week then a break, hold 3 days | 87 | 53 | -$0.54 | Behind, but could be bad luck | history test only | outside/krakenbot.py own_lock |
 | 2026-12-06 | Kraken perps, strong vs weak 7d follow | 57 | 26 | -$1.90 | Losing | history test only | outside/krakenbot.py slow_lock |
 | 2026-12-06 | Kraken perps, trend 10d up or nothing | 57 | 26 | +$0.05 | Ahead, but could be luck | history test only | outside/krakenbot.py slow_lock |
 | 2026-12-06 | Kraken perps, trend 30d up or nothing | 57 | 26 | +$0.54 | Ahead, but could be luck | history test only | outside/krakenbot.py slow_lock |

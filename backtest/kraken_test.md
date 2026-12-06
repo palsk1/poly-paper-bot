@@ -1,11 +1,11 @@
-# Kraken history test: 45 chart bots and 12 slow ideas (6 Dec 2026)
+# Kraken history test: 45 public chart bots, 12 slow ideas and 30 bots of my own (6 Dec 2026)
 
 Jan, 6 Dec: "Run some tests". This is step 1 of `backtest/kraken_plan.md`. No account, no money, no key.
 The rules were written down before any result was seen: `backtest/kraken_prereg.md`.
 
 ## The short version
 
-**Nothing passed.** 57 ideas went in. 10 looked good on the older months. On the six months they had never
+**Nothing passed, twice.** First 57 known ideas, then 30 chart bots of my own (round two, further down). 57 ideas went in first. 10 looked good on the older months. On the six months they had never
 seen, 5 of the 10 made a little money, 5 lost, and the exam calls every winner "Ahead, but could be luck".
 The bar was "Looks real" or "Promising, needs more bets". No bot gets built from this.
 
@@ -97,6 +97,48 @@ on thousands of small bets. Trading often is what kills them, not bad guesses.
   of several thousand dollars would still fit. Size is not the problem here; proof is.
 - **A bad day:** about -$95 in the locked months, up to -$385 in the older ones.
 
+## Round two: 30 chart bots of my own (same evening)
+
+Jan: "You tested known chart bots. I want you to create your own!", "Make several."
+
+I wrote 30 rules of my own in two batches, nine different kinds, and tested them all at once. The code was
+cut off at 1 June 2026, so it could not see the newest six months. Fills were harsher than Freqtrade's: the
+rule decides at the end of an hour and gets the next hour's opening price.
+
+| Kind of rule | Versions | 2023-2024 | Jan 2025-May 2026 |
+|---|---|---|---|
+| Breakout to a new high, only when Bitcoin is strong | 4 | 3 ahead | 2 ahead |
+| Buy the dip in a rising coin | 4 | 3 ahead | all behind |
+| Strongest coins of the week, only when Bitcoin is strong | 4 | all ahead | all behind |
+| Pullback, then back up | 2 | both ahead | both behind |
+| Follow Bitcoin's mood, 5 biggest coins | 2 | both ahead | both behind |
+| Fade a sudden move | 8 | 4 ahead | all behind |
+| Follow Bitcoin's jump in slower coins | 2 | both behind | about $0 |
+| Quiet week, then a break either way | 2 | both ahead | 1 ahead |
+| Coin cheap or dear against Bitcoin | 2 | both behind | both ahead |
+
+**The pattern is loud: 21 of 30 made money in 2023-2024, and 5 of 30 did afterwards.** Almost anything
+that buys coins looked clever while coins tripled. The "drops only" rules made $800 to $3,200 in the first
+two years and lost $150 to $520 after.
+
+**One rule of 30 was ahead in both stretches with 100+ bets: "quiet week, then a break, hold 3 days"**
+(+$503, then +$91). Scored once on the locked months: **-$196 on 91 bets, "Behind, but could be bad luck".**
+So my own bots did no better than the public ones. Nothing passed.
+
+The nearest miss was "breakout to a 55-day high, up only" (+$1,355, then +$259), but it made only 62 bets
+in three and a half years, under the 100 the rule asks for, so it was not scored.
+
+**Three bugs, and every one of them made a bad rule look good.** This is the useful lesson of the night:
+
+1. The mood rule peeked one hour into the future. It showed +$1,042 in the check months; honestly, -$626.
+2. "Follow Bitcoin's jump" looked like a winner (+$596, +$258). All of it came from hours when nobody had
+   traded the coin, so the "price" was an old one we could never have got. With a rule that the coin must
+   have really traded that hour, it loses.
+3. The "strongest coins" rules held bets for an hour instead of a week. They looked barely ahead and got
+   picked; fixed, they lose $373 to $1,254 in the check months.
+
+If a find shows up in crypto charts, assume a bug first. Three for three tonight.
+
 ## What the test can't see
 
 - **Fills are too kind.** Freqtrade's history test assumes we buy and sell at the exact price the rule
@@ -121,6 +163,6 @@ on thousands of small bets. Trading often is what kills them, not bad guesses.
 ## Files
 
 - Rules written first: `backtest/kraken_prereg.md`. Plan: `backtest/kraken_plan.md`.
-- Tool: `outside/krakenbot.py` (`raw`, `dl`, `bt`, `slow`, `ta`). Data: `bt_cache/out_krakenbot/` in the price store.
+- Tool: `outside/krakenbot.py` (`raw`, `dl`, `bt`, `slow`, `ta`, `own`). Data: `bt_cache/out_krakenbot/` in the price store.
 - Public bots: github.com/freqtrade/freqtrade-strategies, commit `0e5ccccd`. Freqtrade 2026.11.
 - All 10 locked-month scores are in `backtest/ledger.md`.

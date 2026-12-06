@@ -442,6 +442,7 @@ def ta(period="pick"):
     save(f"ta_{period}", out)
 
 # ---------------------------------------------------------------- own chart bots (6 Dec, Jan: "create your own")
+OWN_PICKED = ["quiet week then a break, hold 3 days"]   # written down in kraken_prereg.md before the locked months
 OWN_MIN_USD = 20000                # dollars traded in the signal hour, at least
 OWN_CHECK = calendar.timegm(time.strptime("20250101", "%Y%m%d"))   # design months before, check months after
 
@@ -500,7 +501,7 @@ def own_versions(P):
         rk = r.rank(axis=1, ascending=False).values
         rkl = r.rank(axis=1, ascending=True).values
         el, es = (rk <= 5) & (M > 0) & week[:, None], (rkl <= 5) & (M < 0) & week[:, None]
-        ex = np.repeat(np.roll(week, -167)[:, None], c.shape[1], 1) * 2     # 2 = close everything (end of the week)
+        ex = np.repeat(np.roll(week, 167)[:, None], c.shape[1], 1) * 2      # 2 = close everything (Sunday 23:00)
         for both in (0, 1):
             V[f"strongest coins {n // 24}d with the mood, {'up and down' if both else 'up only'}"] = (
                 el * 1.0 - es * 1.0 * both, ex, np.abs(r.fillna(0).values), 0, 0)
@@ -597,7 +598,7 @@ def own(period="pick"):
         print(f"{name:52s} design 2023-24: {len(a):5d} bets ${sa:+9.2f} | check 2025-May 26: {len(b2):5d} bets ${sb:+9.2f}"
               f"  -> {'PICKED' if ok else 'not picked'}", flush=True)
         res[name] = {"design": sa, "check": sb, "n": len(a) + len(b2), "picked": bool(ok)}
-        if period == "lock" and ok:
+        if period == "lock" and name in OWN_PICKED:          # the five written down in kraken_prereg.md
             import exam
             tot = sum(x[1] for x in lk)
             print(f"    LOCKED months: {len(lk)} bets, ${tot:+.2f} on the $2,000 bank")
