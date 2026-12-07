@@ -2,9 +2,9 @@
 
 Kept by `exam.py`. One line per idea. A new line is added every time an idea sits the exam (`exam.score`). Rebuild this page with `python3 exam.py ledger`.
 
-**373 ideas examined, in about 188,899 versions.** 297 dropped, 76 still being tested or waiting. **Looks real: 16.**
+**388 ideas examined, in about 189,928 versions.** 297 dropped, 91 still being tested or waiting. **Looks real: 16.**
 
-Why count: if you test 373 ideas that are all worthless, the luckiest one still looks good. With 373 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
+Why count: if you test 388 ideas that are all worthless, the luckiest one still looks good. With 388 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
 
 | Date | Idea | Versions tried | Separate bets | Per $100 | Verdict | Now | Where |
 |---|---|---|---|---|---|---|---|
@@ -377,6 +377,21 @@ Why count: if you test 373 ideas that are all worthless, the luckiest one still 
 | 2026-12-06 | Currencies (EUR, GBP, JPY, CAD, AUD): best first-half setting (6 to 1 min left, bid 85c+, cushion 2.3, 1c in front), fresh half only, $10 bids | 1 | 1202 | +$0.15 | Ahead, but could be luck | dropped | k15x.py sweep, backtest/kstocks.md |
 | 2026-12-06 | Gold and silver: best first-half setting (6 to 2 min left, bid 85c+, cushion none, buy now (fee paid)), fresh half only, $10 bids | 1 | 1711 | -$0.47 | Behind, but could be bad luck | dropped | k15x.py sweep, backtest/kstocks.md |
 | 2026-12-06 | kc_maker_safe_usd (real bot's loop, cushion 2.3 on Kalshi's number) on Kalshi Oil and gas (Brent, WTI, natural gas), $4 bids, tape fills | 7 | 2099 | +$0.47 | Ahead, but could be luck | dropped | k15x.py more, backtest/kstocks.md |
+| 2026-12-06 | Kraken perps, (for scale) just hold all the coins | 57 | 26 | -$0.52 | Behind, but could be bad luck | history test only | outside/krakenbot.py slow_lock |
+| 2026-12-06 | Kraken perps, Freqtrade ADXMomentum | 57 | 164 | +$0.09 | Ahead, but could be luck | history test only | outside/krakenbot.py ta_lock |
+| 2026-12-06 | Kraken perps, Freqtrade AverageStrategy | 57 | 206 | +$0.51 | Ahead, but could be luck | history test only | outside/krakenbot.py ta_lock |
+| 2026-12-06 | Kraken perps, Freqtrade CombinedBinHAndCluc | 57 | 90 | -$0.19 | Behind, but could be bad luck | history test only | outside/krakenbot.py ta_lock |
+| 2026-12-06 | Kraken perps, Freqtrade PatternRecognition | 57 | 22 | -$1.95 | Behind, but could be bad luck | history test only | outside/krakenbot.py ta_lock |
+| 2026-12-06 | Kraken perps, Freqtrade ReinforcedAverageStrategy | 57 | 44 | -$0.37 | Behind, but could be bad luck | history test only | outside/krakenbot.py ta_lock |
+| 2026-12-06 | Kraken perps, Freqtrade UniversalMACD | 57 | 150 | +$0.48 | Ahead, but could be luck | history test only | outside/krakenbot.py ta_lock |
+| 2026-12-06 | Kraken perps, own bot: quiet week then a break, hold 3 days | 87 | 53 | -$0.54 | Behind, but could be bad luck | history test only | outside/krakenbot.py own_lock |
+| 2026-12-06 | Kraken perps, round 3: all coins, crash day (3 times the usual), bet up for 3 days | 105 | 26 | +$1.32 | Ahead, but could be luck | history test only | outside/krakenbot.py r3_lock |
+| 2026-12-06 | Kraken perps, round 3: all coins, new 55-day high, out at a 20-day low | 105 | 26 | -$3.60 | Losing | history test only | outside/krakenbot.py r3_lock |
+| 2026-12-06 | Kraken perps, round 3: small coins, strong against weak 30d, follow | 105 | 26 | +$0.51 | Ahead, but could be luck | history test only | outside/krakenbot.py r3_lock |
+| 2026-12-06 | Kraken perps, strong vs weak 7d follow | 57 | 26 | -$1.90 | Losing | history test only | outside/krakenbot.py slow_lock |
+| 2026-12-06 | Kraken perps, trend 10d up or nothing | 57 | 26 | +$0.05 | Ahead, but could be luck | history test only | outside/krakenbot.py slow_lock |
+| 2026-12-06 | Kraken perps, trend 30d up or nothing | 57 | 26 | +$0.54 | Ahead, but could be luck | history test only | outside/krakenbot.py slow_lock |
+| 2026-12-06 | Kraken perps, trend 60d up or nothing | 57 | 26 | +$0.05 | Ahead, but could be luck | history test only | outside/krakenbot.py slow_lock |
 | 2026-12-06 | Natural gas: best first-half setting (6 to 1 min left, bid 85c+, cushion 1.5, buy now (fee paid)), fresh half only, $10 bids | 1 | 1278 | +$0.58 | Ahead, but could be luck | dropped | k15x.py sweep, backtest/kstocks.md |
 | 2026-12-06 | Oil (Brent, WTI): best first-half setting (6 to 1 min left, bid 85c+, cushion 1.5, 1c in front), fresh half only, $10 bids | 1 | 1321 | -$0.43 | Behind, but could be bad luck | dropped | k15x.py sweep, backtest/kstocks.md |
 | 2026-12-06 | S&P 500: best first-half setting (6 to 1 min left, bid 85c+, cushion none, buy now (fee paid)), fresh half only, $10 bids | 1 | 221 | -$1.54 | Behind, but could be bad luck | dropped | k15x.py sweep, backtest/kstocks.md |

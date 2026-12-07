@@ -260,6 +260,23 @@ logged-in quoters, so the live paper test runs on Jan's own server (AWS Lightsai
 writes down what it would have quoted, and sees the winning price. It never quotes and holds no private key.
 Setup and rules: `quoter/README.md`, PROTOCOL.md 5c. Score: probe `cmb_qscore`.
 
+## Kraken paper cards (added 2026-12-07, `outside/krakenbot.py paper`, UNTESTED)
+
+The first tracks outside Kalshi and Polymarket. Kraken is a crypto exchange; its "price bets" (perps) are bets
+that a coin goes up or down, without owning the coin. Fake money, no account, no key, no orders.
+
+- `kraken_strongweak`: every Monday, bet up $20 each on the 5 small coins that rose most in the last 30 days and
+  down $20 each on the 5 that fell most. Hold for the week.
+- `kraken_crashday`: when a coin falls 3 times more than its usual day, bet $40 that it goes up, hold 3 days,
+  at most 5 bets at once.
+- `kraken_newlist`: bet $40 down on a brand-new listing from its third day, hold 14 days. A handful of bets a year.
+
+Each card has a $200 pot and also shows what the same bets would do with a 2, 5 or 10 times loan, including
+"wiped out" when the pot falls to 5c per $1 of open bets. Once a day `daily.yml` reads Kraken's public hourly
+prices and replays every bet from 7 Dec 2026: decided at 00:00 UTC, priced at the first trade after 01:00 UTC,
+cost 11c to 17c per $100 each way, holding fees counted. These are not order-book fills, so treat the numbers
+as a bit kind. History test and how the rules were found: `backtest/kraken_test.md`.
+
 ## Maker: get paid to quote (added 2026-11-08)
 
 **Stopped 12 Nov 2026 (Jan: "Dump them").** All five maker tracks lost $416 of $1,000 in 3-4 days and earned $7.39 in rewards: a bot that looks every 5 minutes only gets filled by people with fresher news. A track with `"retired"` in config closes its open markets once (pairs merged, the rest sold at the real bid) and then stays frozen on the scoreboard (`bot.maker_retire`).
