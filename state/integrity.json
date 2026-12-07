@@ -1,33 +1,38 @@
 {
  "alerted": {},
- "checked": "2026-12-07T11:08:00Z",
+ "checked": "2026-12-07T19:47:44Z",
  "deep_checked": "2026-12-07T05:07:43Z",
  "deep_problems": [],
  "problems": [
   {
    "key": "too_good",
    "track": "endgame",
-   "what": "30 finished trades and not one loss: check the fills before trusting it"
+   "what": "31 finished trades and not one loss: check the fills before trusting it"
   },
   {
    "key": "too_good",
    "track": "kc_maker_fxmetal_nosmall",
-   "what": "62 finished trades and not one loss: check the fills before trusting it"
+   "what": "120 finished trades and not one loss: check the fills before trusting it"
   },
   {
    "key": "too_good",
    "track": "kc_maker_safe_usd_10m",
-   "what": "716 finished trades and not one loss: check the fills before trusting it"
+   "what": "730 finished trades and not one loss: check the fills before trusting it"
   },
   {
    "key": "too_good",
    "track": "kc_maker_safe_usd_new",
-   "what": "206 finished trades and not one loss: check the fills before trusting it"
+   "what": "214 finished trades and not one loss: check the fills before trusting it"
   },
   {
    "key": "too_good",
    "track": "kc_maker_safe_usd_nobtc",
-   "what": "439 finished trades and not one loss: check the fills before trusting it"
+   "what": "447 finished trades and not one loss: check the fills before trusting it"
+  },
+  {
+   "key": "too_good",
+   "track": "kc_take_natgas",
+   "what": "53 finished trades and not one loss: check the fills before trusting it"
   }
  ]
 }

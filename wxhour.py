@@ -591,7 +591,206 @@ def dry(arg=None):
             P(f"  {tk} {o['side']} {o['price'] * 100:.0f}c x{o['shares']} (best bid {o['bid'] * 100:.0f}c, ask {o['ask'] * 100:.0f}c, "
               f"{o['minutes_left']} min left, cushion {o.get('wx_z')}, reading {o.get('wx_age_s')} s old, queue {o['queue']})")
 
+# ---- hobby weather stations near the index airports (7 Dec, Jan: "Do it") ----
+AIRPORTS = {
+    "nyc": {"KLGA": (40.777, -73.873), "KEWR": (40.692, -74.169), "KTEB": (40.850, -74.061), "KCDW": (40.875, -74.281),
+            "KHPN": (41.067, -73.708), "KFRG": (40.729, -73.413), "KSMQ": (40.626, -74.670), "KISP": (40.795, -73.100)},
+    "miami": {"KMIA": (25.793, -80.291), "KFLL": (26.072, -80.153), "KFXE": (26.197, -80.171), "KOPF": (25.907, -80.278),
+              "KPMP": (26.247, -80.111)},
+    "chicago": {"KORD": (41.979, -87.905), "KMDW": (41.786, -87.752), "KARR": (41.772, -88.476), "KDPA": (41.908, -88.249),
+                "KPWK": (42.114, -87.902)},
+    "la-coastal": {"KLAX": (33.942, -118.408), "KHHR": (33.923, -118.335), "KLGB": (33.818, -118.152),
+                   "KSMO": (34.016, -118.451), "KSNA": (33.676, -117.868)},
+}
+HOBBY_BOX = 0.05      # degrees around the airport, about 5 km
+
+
+def amb(lat_, lon_, box=HOBBY_BOX):
+    """Ambient Weather Network's public map (no key): stations in a box, each with its newest reading."""
+    import urllib.request
+    from urllib.parse import quote
+    dx = box / max(0.2, __import__("math").cos(lat_ * 3.14159 / 180))
+    q = [("$publicBox[0][0]", lon_ - dx), ("$publicBox[0][1]", lat_ - box), ("$publicBox[1][0]", lon_ + dx),
+         ("$publicBox[1][1]", lat_ + box), ("$limit", 300)]
+    url = "https://lightning.ambientweather.net/devices?" + "&".join(f"{quote(k, safe='$')}={v}" for k, v in q)
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0", "Accept": "application/json"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        d = json.loads(r.read().decode())
+    out = []
+    for x in (d.get("data") if isinstance(d, dict) else d) or []:
+        ld = x.get("lastData") or {}
+        c = ((x.get("info") or {}).get("coords") or {}).get("coords") or {}
+        if ld.get("tempf") is None or not ld.get("dateutc"):
+            continue
+        out.append([str(x.get("_id") or x.get("macAddress") or "")[-10:], c.get("lat"), c.get("lon"),
+                    int(ld["dateutc"]) // 1000, ld.get("tempf"), ld.get("created_at") and int(ld["created_at"]) // 1000])
+    return out
+
+
+def hobby_score(lead=2):
+    """Do the hobby stations show the official number early? Reads every bt_cache/nf/wxhour/hobby_*.json.gz.
+    Test 1: the hobby stations' change over the minutes Kalshi's feed has not shown yet against the city number's
+    change. Test 2: the official thermometers report whole degrees Celsius, so line the hobby stations up at every
+    official step and let them call the next one, against the plain guess "nothing changed"."""
+    import collections
+    import glob
+    import statistics as st
+    tot = collections.Counter()
+    for f in sorted(glob.glob(os.path.join(CACHE, "hobby_*.json.gz"))):
+        d = k15x.rj(f, {}) or {}
+        P(f"\n{os.path.basename(f)} from {k15x.iso(d['start'])}: {len(d['rec'])} hobby stations, "
+          f"{sum(len(r['obs']) for r in d['rec'].values())} readings")
+        for city, off in (d.get("official") or {}).items():
+            mins = sorted(int(k) for k in off)
+            idx = {m: off[str(m)][0] for m in mins if off[str(m)][0] is not None}
+            ready, cel = {}, collections.defaultdict(dict)
+            for m in mins:
+                ls = [x[2] for x in off[str(m)][1] if x[1] is not None and x[2] is not None]
+                if ls and off[str(m)][0] is not None:
+                    ready[m] = m + max(ls)
+                for sid, tf, _l in off[str(m)][1]:
+                    if tf is not None:
+                        cel[sid[:4]][m] = (tf - 32) / 1.8
+            hs = collections.defaultdict(lambda: collections.defaultdict(dict))
+            for key, r in d["rec"].items():
+                c, ap, sid = key.split("|")
+                if c == city:
+                    for ts, tf, seen in r["obs"]:
+                        hs[ap][sid][ts // 60 * 60] = (tf, seen)
+            # test 1
+            rows = []
+            for tau in range(d["start"] + 900, max(mins) - 60, 60):
+                ks = [m for m, rt in ready.items() if rt <= tau]
+                if not ks:
+                    continue
+                k = max(ks)
+                for j in range(tau // 60 * 60, k, -60):
+                    apd = []
+                    for ap in hs:
+                        ds = [o[j][0] - o[k][0] for o in hs[ap].values() if j in o and o[j][1] <= tau and k in o]
+                        if len(ds) >= 3:
+                            apd.append(st.median(ds))
+                    if len(apd) >= len(hs) - 1 and apd and j in idx and k in idx:
+                        rows.append((j - k, idx[j] - idx[k], sum(apd) / len(apd)))
+                        break
+            if rows:
+                n = len(rows)
+                rms = lambda v: (sum(x * x for x in v) / len(v)) ** 0.5
+                sxx = sum(r[2] ** 2 for r in rows)
+                beta = sum(r[1] * r[2] for r in rows) / sxx if sxx else 0
+                P(f"  {city}: {n} looks, hobby readings {st.mean(r[0] for r in rows) / 60:.1f} min ahead of the feed; city number moved "
+                  f"{rms([r[1] for r in rows]):.3f} F in that time, hobby stations {rms([r[2] for r in rows]):.3f} F; miss after adding the hobby "
+                  f"move {rms([r[1] - r[2] for r in rows]):.3f} F (best weight {beta:.2f}: {rms([r[1] - beta * r[2] for r in rows]):.3f} F)")
+            # test 2
+            cc = collections.Counter()
+            err = collections.defaultdict(lambda: [0, 0])
+            for ap, c in cel.items():
+                an = {}
+                for o in hs[ap].values():
+                    if len(o) < 100:
+                        continue
+                    mu = st.mean(v[0] for v in o.values())
+                    for m, v in o.items():
+                        an.setdefault(m, []).append(v[0] - mu)
+                h = {m: st.median(v) / 1.8 for m, v in an.items() if len(v) >= 3}
+                anchor, ms = None, sorted(c)
+                for i, m in enumerate(ms):
+                    if i and round(c[m]) != round(c[ms[i - 1]]) and m in h:
+                        anchor = ((round(c[ms[i - 1]]) + round(c[m])) / 2, h[m])
+                    j = m + 60 * lead
+                    if j not in c:
+                        continue
+                    base, true, pred = round(c[m]), round(c[j]), round(c[m])
+                    if anchor and (j - 60) in h:
+                        pred = round(anchor[0] + h[j - 60] - anchor[1])
+                        if abs(pred - base) > 1:
+                            pred = base
+                    cc["n"] += 1
+                    cc["same right"] += base == true
+                    cc["hobby right"] += pred == true
+                    cc["steps"] += base != true
+                    cc["steps caught"] += base != true and pred == true
+                    cc["calls"] += pred != base
+                    cc["calls right"] += pred != base and pred == true
+                    err[j][0] += (true - base) * 1.8
+                    err[j][1] += (true - pred) * 1.8
+            if err:
+                ns = len(cel)
+                rb = (sum((a / ns) ** 2 for a, _b in err.values()) / len(err)) ** 0.5
+                rh = (sum((b / ns) ** 2 for _a, b in err.values()) / len(err)) ** 0.5
+                P(f"     steps: {dict(cc)}; miss on the city number: nothing-changed {rb:.3f} F, hobby call {rh:.3f} F")
+            tot.update(cc)
+    P("\nall recordings:", dict(tot))
+
+
+def hobby(arg=None):
+    """Hobby stations near the 23 index airports. `hobby look` (probe nfx_wxhour_hobby_look): how many there are and
+    how fresh their readings. `hobby score`: the answer from the recordings. `hobby <minutes>` records every station's new readings (a pass every ~30 s) and at the
+    end the official per-thermometer feed of the same hours -> bt_cache/nf/wxhour/hobby_<start>.json.gz"""
+    if arg == "score":
+        return hobby_score()
+    if (arg or "look") == "look":
+        for city, aps in AIRPORTS.items():
+            for ap, (la, lo) in aps.items():
+                try:
+                    now = time.time()
+                    st = amb(la, lo)
+                except Exception as e:
+                    P(f"{city} {ap}: failed {str(e)[:200]}")
+                    continue
+                ages = sorted(round(now - x[3]) for x in st)
+                fresh = [a for a in ages if a < 600]
+                P(f"{city} {ap}: {len(st)} stations, {len(fresh)} with a reading under 10 min old, ages s {ages[:12]}, "
+                  f"temps {sorted(x[4] for x in st if now - x[3] < 600)[:12]}")
+                if ap in ("KLGA", "KMIA"):
+                    P("   sample:", st[:3])
+        return
+    mins = float(arg)
+    start = int(time.time())
+    path = os.path.join(CACHE, f"hobby_{start}.json.gz")
+    rec = {}       # "city|airport|station" -> {"pos": [lat, lon], "obs": [[reading time, temp, first seen], ...]}
+    end = start + mins * 60
+    n = bad = 0
+    while time.time() < end:
+        t0 = time.time()
+        for city, aps in AIRPORTS.items():
+            for ap, (la, lo) in aps.items():
+                try:
+                    st = amb(la, lo)
+                except Exception:
+                    bad += 1
+                    continue
+                seen = int(time.time())
+                for sid, a, b, ts, tf, _c in st:
+                    r = rec.setdefault(f"{city}|{ap}|{sid}", {"pos": [a, b], "obs": []})
+                    if not r["obs"] or r["obs"][-1][0] != ts:
+                        r["obs"].append([ts, tf, seen])
+        n += 1
+        if n % 20 == 0:
+            k15x.wj(path, {"start": start, "rec": rec})
+            P(f"pass {n}: {len(rec)} stations, {sum(len(r['obs']) for r in rec.values())} readings, {bad} failed calls, "
+              f"a pass takes {time.time() - t0:.0f}s")
+        time.sleep(max(0, 30 - (time.time() - t0)))
+    time.sleep(420)    # let Kalshi finish the last minutes
+    off = {}
+    for city in AIRPORTS:
+        off[city] = {}
+        for h0 in range(start // 3600 * 3600 - 3600, int(time.time()), 3 * 3600):
+            try:
+                res = kget(f"/live_data/weather/{city}", {"from": h0 * 1000, "to": (h0 + 3 * 3600 - 60) * 1000, "detailed": "true"})
+            except Exception as e:
+                P(f"feed {city} failed: {str(e)[:150]}")
+                continue
+            for q in res.get("timeseries") or []:
+                t = int(q.get("t") or 0) // 1000
+                off[city][str(t)] = [q.get("v"), [[x.get("station_id"), x.get("temp_f"),
+                                                   None if not x.get("received_at_ms") else round(x["received_at_ms"] / 1000 - t, 1)]
+                                                  for x in q.get("stations") or []]]
+    k15x.wj(path, {"start": start, "rec": rec, "official": off})
+    P(f"saved {path}: {len(rec)} stations, {sum(len(r['obs']) for r in rec.values())} readings, "
+      f"official minutes {[len(v) for v in off.values()]}, {bad} failed calls")
+
 
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "look"
-    {"look": look, "fetch": fetch, "run": run, "feed": feed, "lat": lat, "dry": dry}[cmd](*sys.argv[2:3])
+    {"look": look, "fetch": fetch, "run": run, "feed": feed, "lat": lat, "dry": dry, "hobby": hobby}[cmd](*sys.argv[2:3])

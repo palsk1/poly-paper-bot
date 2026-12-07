@@ -1,0 +1,51 @@
+{
+ "last_look": "2026-12-07T19:14:05Z",
+ "last_window": "2026-12-07T19:15:00Z",
+ "looks": 481,
+ "orders": {
+  "KXTEMPLAXHS-26DEC0712-T60.99": {
+   "ask": 0.96,
+   "bid": 0.95,
+   "close": "2026-12-07T17:00:00Z",
+   "cost": 9.5,
+   "fast": true,
+   "front": false,
+   "minutes_left": 3.96,
+   "outcome": "no",
+   "placed": "2026-12-07T16:56:03Z",
+   "price": 0.95,
+   "queue": 225.0,
+   "series": "KXTEMPLAXHS",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 60.99,
+   "ticker": "KXTEMPLAXHS-26DEC0712-T60.99",
+   "title": "Will the temp in Coastal Los Angeles be above 60.99\u00b0 on Dec 7, 2026 at 12pm EST? (61\u00b0 or above)",
+   "wx_age_s": 184,
+   "wx_z": 2.84
+  },
+  "KXTEMPNYCHS-26DEC0712-T62.99": {
+   "ask": 0.99,
+   "bid": 0.98,
+   "close": "2026-12-07T17:00:00Z",
+   "cost": 9.8,
+   "fast": true,
+   "front": false,
+   "minutes_left": 5.0,
+   "outcome": "yes",
+   "placed": "2026-12-07T16:55:04Z",
+   "price": 0.98,
+   "queue": 3800.42,
+   "series": "KXTEMPNYCHS",
+   "shares": 10,
+   "side": "yes",
+   "spot_z": null,
+   "strike": 62.99,
+   "ticker": "KXTEMPNYCHS-26DEC0712-T62.99",
+   "title": "Will the temp in New York City be above 62.99\u00b0 on Dec 7, 2026 at 12pm EST? (63\u00b0 or above)",
+   "wx_age_s": 184,
+   "wx_z": 4.5
+  }
+ }
+}

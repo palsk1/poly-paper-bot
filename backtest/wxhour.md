@@ -161,6 +161,35 @@ month is about $3.30 a day. So a paid source only pays from roughly $25 bids up.
 The same thermometers going silent (Synoptic outage) hits every source at once; then Kalshi falls
 back to hourly airport reports and the cards simply make no bids (newest number too old).
 
+## Hobby weather stations as an early warning (7 Dec, Jan's idea: "a research grade thermometer at the airport")
+
+Jan's idea: put our own thermometer at the airport and be minutes ahead. The free version of it: hobby stations
+already stand near every one of the 23 airports. Ambient Weather's public map (no key) shows 4 to 50 live ones
+within about 5 km of each, with a fresh reading every minute, about 1 minute old. It keeps no history, so two live
+recordings were made on 7 Dec (08:02-12:27 and 12:48-17:13 UTC: US night, sunrise and morning), about 690 stations
+and 243,000 readings, next to Kalshi's official per-thermometer feed. `python3 wxhour.py hobby score`,
+`backtest/wxhour_hobby_run.txt`.
+
+**Answer: no help. Dropped.**
+
+- The official thermometers report in **whole degrees Celsius**. Each one sits still and then jumps a full step
+  (1.8 Fahrenheit degrees). In the two minutes our feed has not shown yet, the city number moves 0.11-0.33 F, and
+  nearly all of that is such steps. The real air (the hobby stations) moves 0.01-0.15 F in the same time.
+- Adding the hobby stations' move to our newest number: the miss stays the same in 6 of 8 city-rounds and shrinks a
+  little in two (New York by day 0.131 -> 0.126 F, Los Angeles by day 0.325 -> 0.311 F). Too small to move a bid.
+- Letting the hobby stations call the next official step (lined up at every step before): they called a step 2,483
+  times and were right 284 times, about 1 in 9. "Nothing changed" was right 15,084 times of 16,160; with the hobby
+  call 13,201. The miss on the city number got bigger in every city, day and night, from a fifth more (Chicago at
+  night) to more than double (Miami at night).
+
+Why: a hobby station a few km away differs from the airport's by more than the half degree that decides a step, and
+that difference drifts with sun, wind and sea breeze. The same would hit an own thermometer outside the fence: the
+official one rounds to whole degrees, and "about right" is not enough to know which side of a rounding line it is on.
+
+Limits: one day, no weather front passed. A front would move everything by several degrees at once, and there
+hobby stations probably do warn early, but those are also the hours when the rule's cushion already keeps the cards
+out. Don't redo without a front day or a faster official source.
+
 ## Traps
 
 - `live_data/events/{event}` for these rounds gives `v` as a bundle (`temp_f`, `status`), not a number.
