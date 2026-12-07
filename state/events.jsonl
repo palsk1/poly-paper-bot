@@ -77801,3 +77801,6 @@
 {"filled": 25.0, "pnl": 0.45, "price": 0.982, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC070730-30", "track": "kc_maker_pct", "ts": "2026-12-07T12:33:02Z", "type": "kmaker_fill"}
 {"filled": 25.0, "pnl": 0.1, "price": 0.996, "side": "no", "through": true, "ticker": "KXETH15M-26DEC070730-30", "track": "kc_maker_pct", "ts": "2026-12-07T12:33:02Z", "type": "kmaker_fill"}
 {"filled": 25.0, "pnl": 0.45, "price": 0.982, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC070730-30", "track": "kc_maker_pct", "ts": "2026-12-07T12:33:02Z", "type": "kmaker_fill"}
+{"pnl": 9.64, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26DEC07HECPIE-PIE", "track": "tennis_set", "ts": "2026-12-07T12:37:26Z", "type": "econ_settle"}
+{"player": "Oskari Paldanius", "price": 0.78, "set1": "6-4", "set2_games": 0, "shares": 32, "ticker": "KXATPCHALLENGERMATCH-26DEC07PALMCH-PAL", "track": "tennis_set", "ts": "2026-12-07T12:37:28Z", "type": "ktennis_buy"}
+{"player": "John Sperle", "price": 0.64, "set1": "6-2", "set2_games": 1, "shares": 39, "ticker": "KXATPCHALLENGERMATCH-26DEC07SPEVRB-SPE", "track": "tennis_set", "ts": "2026-12-07T12:37:28Z", "type": "ktennis_buy"}
