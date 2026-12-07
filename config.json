@@ -608,6 +608,7 @@
       "rules": "wallet_copy"
     },
     "w_debased": {
+      "hidden": "2026-12-07: clear loser, hidden from the dashboard (Jan: \"remove all obvious losers\"; still runs, lab frozen to 1 Jan). -30.66 per $100 on 27 finished bets at $25 a bet; lucky end -15.08.",
       "label": "Copy wallet debased: economics + tech, profitable all-time. Leaderboard profit this month $354,996, all-time $185,879. 5 shares per copy, no cash limit",
       "start_cash": null,
       "source": "wallet",
@@ -635,6 +636,7 @@
       "rules": "wallet_copy"
     },
     "w_cigarettes": {
+      "hidden": "2026-12-07: clear loser, hidden from the dashboard (Jan: \"remove all obvious losers\"; still runs, lab frozen to 1 Jan). -11.92 per $100 on 228 finished bets at $25 a bet; lucky end -0.14.",
       "label": "Copy wallet cigarettes: economics, profitable all-time. Leaderboard profit this month $302,844, all-time $135,385. 5 shares per copy, no cash limit",
       "start_cash": null,
       "source": "wallet",
@@ -671,6 +673,7 @@
       "rules": "wallet_copy"
     },
     "w_wan123": {
+      "hidden": "2026-12-07: hidden with its twin (Jan: \"remove all obvious losers\"; still runs, lab frozen to 1 Jan). 9 finished bets, -$140.17 at $25 a bet; the twin is Losing.",
       "label": "Copy wallet wan123: politics + sports, profitable all-time. Leaderboard profit this month $198,737, all-time $1,828,202. 5 shares per copy, no cash limit",
       "start_cash": null,
       "source": "wallet",
@@ -680,6 +683,7 @@
       "rules": "wallet_copy"
     },
     "w_anoin123": {
+      "hidden": "2026-12-07: clear loser, hidden from the dashboard (Jan: \"remove all obvious losers\"; still runs, lab frozen to 1 Jan). -23.53 per $100 on 47 finished bets at $25 a bet; lucky end -9.47.",
       "label": "Copy wallet anoin123: world news (Iran, Russia/Ukraine, elections), buys both sides and merges pairs. Picked on a +$196,039 month (8 Nov); its all-time is really about -$4.7 million, nearly all from one Iran-strike bet (checked 22 Nov, walletpnl.py). 5 shares per copy, no cash limit",
       "start_cash": null,
       "source": "wallet",
@@ -698,6 +702,7 @@
       "rules": "wallet_copy"
     },
     "w_betwick": {
+      "hidden": "2026-12-07: clear loser, hidden from the dashboard (Jan: \"remove all obvious losers\"; still runs, lab frozen to 1 Jan). -35.71 per $100 on 14 finished bets at $25 a bet; lucky end -8.38.",
       "label": "Copy wallet betwick: finance + mentions, profitable all-time. Leaderboard profit this month $117,415, all-time $65,310. 5 shares per copy, no cash limit",
       "start_cash": null,
       "source": "wallet",
@@ -716,6 +721,7 @@
       "rules": "wallet_copy"
     },
     "w_ecash": {
+      "hidden": "2026-12-07: clear loser, hidden from the dashboard (Jan: \"remove all obvious losers\"; still runs, lab frozen to 1 Jan). -45.99 per $100 on 14 finished bets at $25 a bet; lucky end -22.60.",
       "label": "Copy wallet eCash: tech, profitable all-time. Leaderboard profit this month $13,820, all-time $43,633. 5 shares per copy, no cash limit",
       "start_cash": null,
       "source": "wallet",
@@ -788,6 +794,7 @@
       "rules": "wallet_copy"
     },
     "w_youngalphagoat": {
+      "hidden": "2026-12-07: hidden with its twin (Jan: \"remove all obvious losers\"; still runs, lab frozen to 1 Jan). no finished bets yet; the twin is Losing.",
       "label": "Copy wallet YoungAlphaGoat: economics + finance, profitable all-time. Leaderboard profit this month $11,504, all-time $73,489. 5 shares per copy, no cash limit",
       "start_cash": null,
       "source": "wallet",
@@ -890,6 +897,7 @@
       "rules": "wallet_copy"
     },
     "w_lpgb": {
+      "hidden": "2026-12-07: clear loser, hidden from the dashboard (Jan: \"remove all obvious losers\"; still runs, lab frozen to 1 Jan). -11.27 per $100 on 89 finished bets at $25 a bet; lucky end -7.22.",
       "label": "Copy wallet lpgb: election-month hot hand: does it last?. Leaderboard profit this month $979,268. 5 shares per copy, no cash limit",
       "start_cash": null,
       "source": "wallet",
@@ -994,6 +1002,7 @@
       "backfill": true
     },
     "wb_debased": {
+      "hidden": "2026-12-07: clear loser, hidden from the dashboard (Jan: \"remove all obvious losers\"; still runs, lab frozen to 1 Jan). -23.71 per $100 on 32 finished bets at $25 a bet; lucky end -9.54.",
       "label": "Copy wallet debased, filled up: starts by buying 5 shares of each of its (up to 30 biggest) open positions at today's price, then copies new ones like w_debased. No cash limit",
       "start_cash": null,
       "source": "wallet",
@@ -1024,6 +1033,7 @@
       "backfill": true
     },
     "wb_cigarettes": {
+      "hidden": "2026-12-07: clear loser, hidden from the dashboard (Jan: \"remove all obvious losers\"; still runs, lab frozen to 1 Jan). -11.48 per $100 on 237 finished bets at $25 a bet; lucky end -0.19.",
       "label": "Copy wallet cigarettes, filled up: starts by buying 5 shares of each of its (up to 30 biggest) open positions at today's price, then copies new ones like w_cigarettes. No cash limit",
       "start_cash": null,
       "source": "wallet",
@@ -1064,6 +1074,7 @@
       "backfill": true
     },
     "wb_wan123": {
+      "hidden": "2026-12-07: clear loser, hidden from the dashboard (Jan: \"remove all obvious losers\"; still runs, lab frozen to 1 Jan). -39.62 per $100 on 12 finished bets at $25 a bet; lucky end -2.62.",
       "label": "Copy wallet wan123, filled up: starts by buying 5 shares of each of its (up to 30 biggest) open positions at today's price, then copies new ones like w_wan123. No cash limit",
       "start_cash": null,
       "source": "wallet",
@@ -1074,6 +1085,7 @@
       "backfill": true
     },
     "wb_anoin123": {
+      "hidden": "2026-12-07: clear loser, hidden from the dashboard (Jan: \"remove all obvious losers\"; still runs, lab frozen to 1 Jan). -19.28 per $100 on 54 finished bets at $25 a bet; lucky end -6.93.",
       "label": "Copy wallet anoin123, filled up: starts by buying 5 shares of each of its (up to 30 biggest) open positions at today's price, then copies new ones like w_anoin123. No cash limit",
       "start_cash": null,
       "source": "wallet",
@@ -1094,6 +1106,7 @@
       "backfill": true
     },
     "wb_betwick": {
+      "hidden": "2026-12-07: clear loser, hidden from the dashboard (Jan: \"remove all obvious losers\"; still runs, lab frozen to 1 Jan). -25.20 per $100 on 20 finished bets at $25 a bet; lucky end -3.10.",
       "label": "Copy wallet betwick, filled up: starts by buying 5 shares of each of its (up to 30 biggest) open positions at today's price, then copies new ones like w_betwick. No cash limit",
       "start_cash": null,
       "source": "wallet",
@@ -1114,6 +1127,7 @@
       "backfill": true
     },
     "wb_ecash": {
+      "hidden": "2026-12-07: clear loser, hidden from the dashboard (Jan: \"remove all obvious losers\"; still runs, lab frozen to 1 Jan). -28.08 per $100 on 24 finished bets at $25 a bet; lucky end -11.00.",
       "label": "Copy wallet eCash, filled up: starts by buying 5 shares of each of its (up to 30 biggest) open positions at today's price, then copies new ones like w_ecash. No cash limit",
       "start_cash": null,
       "source": "wallet",
@@ -1194,6 +1208,7 @@
       "backfill": true
     },
     "wb_youngalphagoat": {
+      "hidden": "2026-12-07: clear loser, hidden from the dashboard (Jan: \"remove all obvious losers\"; still runs, lab frozen to 1 Jan). -47.98 per $100 on 19 finished bets at $25 a bet; lucky end -28.46.",
       "label": "Copy wallet YoungAlphaGoat, filled up: starts by buying 5 shares of each of its (up to 30 biggest) open positions at today's price, then copies new ones like w_youngalphagoat. No cash limit",
       "start_cash": null,
       "source": "wallet",
@@ -1307,6 +1322,7 @@
       "backfill": true
     },
     "wb_lpgb": {
+      "hidden": "2026-12-07: clear loser, hidden from the dashboard (Jan: \"remove all obvious losers\"; still runs, lab frozen to 1 Jan). -13.07 per $100 on 94 finished bets at $25 a bet; lucky end -8.95.",
       "label": "Copy wallet lpgb, filled up: starts by buying 5 shares of each of its (up to 30 biggest) open positions at today's price, then copies new ones like w_lpgb. No cash limit",
       "start_cash": null,
       "source": "wallet",
