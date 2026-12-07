@@ -44,7 +44,13 @@ A full read of the repo, the real bots' logs and the shared folder, one month be
    of 100 sales a leg moved 5%+ against us in the buyer's 10 seconds: those 377 sales lost $105, all the others
    made $58. Filters written down first and scored on the unseen week: no 2-leg parlays +$0.58, 3-6 legs +$1.38,
    3 legs at +3% +$1.90 (plain rule -$1.24), all "Ahead, but could be luck". Polymarket lets any quoter cancel a
-   quote before the buyer accepts, so a real house could pull stale quotes; untested. Nothing changed live.
+   quote before the buyer accepts, so a real house could pull stale quotes. Nothing changed live.
+   **Pull test (7 Dec, `combolosses.py pull`, Jan: "why aren't we testing this?"):** on 3-6 Dec (the listener's
+   leg price paths, legs read about every 3 s), a house that pulls its quote once the legs reach its price, 1.5 s
+   before the sale: 2-4 legs (`main`) **+$0.55 -> +$1.86 per $100** (3,239 sales), 2 legs alone -$1.65 -> +$1.37,
+   but 3-6 legs (`combo_legs36`) only +$1.69 -> +$1.80: the stale-price leak is a 2-leg problem. Only 4 days and
+   found by looking; a real house would need second-by-second leg prices and a working cancel. Ceiling (rough
+   guess): about $15 a day at $1 a parlay for `main` with pulling.
 4. **The 1 Jan checklist has a hole.** Check 1 says "passed its locked test", but the rule Jan would really fund
    (`kc_maker_safe_usd`, the real bot) has no locked test: only its cousin `kc_maker_safe` has one (2,480 of 2,500
    bets, +$0.47 per $100, bar +$0.22, due about 1 Dec). And nothing is written down for the real bot itself.

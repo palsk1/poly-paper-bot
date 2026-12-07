@@ -439,7 +439,8 @@ def combo_legs_row(q):
     if ns.get("settled"):
         notes.insert(1, f"Without the {ns.get('stale', 0)} sales where a game had moved against us before the buyer said yes, "
                         f"the result would be {bot.usd(ns.get('pnl', 0) * k)}. "
-                        "A real house could try to pull such prices in time. Not tested yet.")
+                        "Pulling those prices in time was replayed on 3-6 Dec: for 3 to 6 games it barely helps "
+                        "(+$1.69 to +$1.80 per $100); it helps 2-game parlays a lot (backtest/combolosses.md, 7 Dec).")
     row = ext_row("combo_legs36", "Combo house, 3 to 6 games only (practice, same server, same prices): the same pretend parlay house, "
                   "but it skips parlays with only 2 games. Counting from 3 Dec.",
                   bets, COMBO_POT, tied=tied, waiting=p.get("waiting") or 0, extra=extra, notes=notes, recent=recent[:12])
