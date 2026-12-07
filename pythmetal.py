@@ -37,7 +37,7 @@ BAR = 2.3
 
 
 DUKA = "https://datafeed.dukascopy.com/datafeed/{sym}/{y}/{m:02d}/{d:02d}/BID_candles_min_1.bi5"
-DSYMS = {"Copper": ["COPPERCMDUSD", "XCUUSD"], "Platinum": ["XPTUSD", "XPTCMDUSD"], "Palladium": ["XPDUSD", "XPDCMDUSD"],
+DSYMS = {"Copper": ["COPPERCMDUSD"], "Platinum": ["XPTCMDUSD"], "Palladium": ["XPDCMDUSD"],
          "Gold": ["XAUUSD"], "Silver": ["XAGUSD"]}
 
 
