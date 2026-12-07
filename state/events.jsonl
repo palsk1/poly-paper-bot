@@ -77804,3 +77804,9 @@
 {"pnl": 9.64, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26DEC07HECPIE-PIE", "track": "tennis_set", "ts": "2026-12-07T12:37:26Z", "type": "econ_settle"}
 {"player": "Oskari Paldanius", "price": 0.78, "set1": "6-4", "set2_games": 0, "shares": 32, "ticker": "KXATPCHALLENGERMATCH-26DEC07PALMCH-PAL", "track": "tennis_set", "ts": "2026-12-07T12:37:28Z", "type": "ktennis_buy"}
 {"player": "John Sperle", "price": 0.64, "set1": "6-2", "set2_games": 1, "shares": 39, "ticker": "KXATPCHALLENGERMATCH-26DEC07SPEVRB-SPE", "track": "tennis_set", "ts": "2026-12-07T12:37:28Z", "type": "ktennis_buy"}
+{"outcome": "No", "pnl": 0.12, "price": 1.0, "reason": "resolved", "title": "Eritrea invades Ethiopia by October 31?", "token": "73990293257762740446329441726210816236433525282117609895692915154666632106974", "track": "endgame", "ts": "2026-12-07T12:40:52Z", "type": "paper_close"}
+{"minutes_left": 3.02, "price": 0.995, "queue": 0, "shares": 10, "side": "no", "ticker": "KXBNB15M-26DEC070745-45", "track": "kc_maker", "ts": "2026-12-07T12:41:58Z", "type": "kmaker_order"}
+{"minutes_left": 3.02, "price": 0.995, "queue": 0, "shares": 10, "side": "no", "ticker": "KXBNB15M-26DEC070745-45", "track": "kc_maker_mid", "ts": "2026-12-07T12:41:59Z", "type": "kmaker_order"}
+{"minutes_left": 3.02, "price": 0.995, "queue": 0, "shares": 25, "side": "no", "ticker": "KXBNB15M-26DEC070745-45", "track": "kc_maker_pct", "ts": "2026-12-07T12:41:59Z", "type": "kmaker_order"}
+{"minutes_left": 3.02, "price": 0.991, "queue": 14930.57, "shares": 10, "side": "no", "ticker": "KXBTC15M-26DEC070745-45", "track": "kc_maker", "ts": "2026-12-07T12:41:59Z", "type": "kmaker_order"}
+{"minutes_left": 3.02, "price": 0.991, "queue": 14930.57, "shares": 25, "side": "no", "ticker": "KXBTC15M-26DEC070745-45", "track": "kc_maker_pct", "ts": "2026-12-07T12:42:00Z", "type": "kmaker_order"}
