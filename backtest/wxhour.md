@@ -127,10 +127,12 @@ in almost every row. Waiting on the likely side is the same side of the trade ou
 - The per-thermometer feed must keep showing unfinished minutes. Kalshi could switch that off any day.
 - A real bot would need money in the right part of the Kalshi account (these sit in "exchange index" 0, not Crypto).
 
-## What I would do
+## What happened next
 
-A paper card with the real bot's rule and the free faster feed, next to a twin on the slow number, in the same
-15-second loop as the fx metals cards. Two weeks of paper tells us if the fills are real. Jan decides.
+Jan picked "Build both paper cards" (7 Dec). Two paper cards run it in the 15-second loop next to the fx metals cards:
+`kc_maker_temp` (cushion on the free faster feed) and `kc_maker_temp_slow` (cushion on Kalshi's slow finished number).
+$100 paper pot each, $10 bids, the real bot's bid unchanged. First compare about 21 Dec. The live cards count fills more
+strictly than this history test, so expect smaller numbers.
 
 ## Traps
 

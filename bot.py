@@ -3209,6 +3209,8 @@ def kmaker_place(tracks, names):
                         ls = "yes" if (lb + la) / 2 >= 0.5 else "no"
                         if (lb if ls == "yes" else 1 - la) < r.get("level", 0.95) - 0.03:
                             continue
+                        if (la if ls == "yes" else 1 - lb) >= 1 - EPS:
+                            continue   # nobody bids on the other side: the book check below would skip it anyway
                         zw0, _ = kmaker_wz(series, fnum(m.get("floor_strike"), None), close.timestamp(), ls, r.get("wx_src", "feed"))
                         if zw0 is None or zw0 < r["min_wx_z"]:
                             tr.setdefault("last_check", {})[series] = {"ts": iso(), "left": round(left, 1), "side": ls, "placed": False,
