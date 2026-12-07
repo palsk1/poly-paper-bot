@@ -34,6 +34,7 @@ SYMS = {"Copper": "Commodities.Index.CU/USD", "Platinum": "Metal.XPT/USD", "Pall
 KALSHI = {"Copper": "KXCOPPER15M", "Platinum": "KXPLATINUM15M", "Palladium": "KXPALLADIUM15M", "Gold": "KXGOLD15M",
           "Silver": "KXSILVER15M"}
 BAR = 2.3
+T_GO = time.time()
 
 
 DUKA = "https://datafeed.dukascopy.com/datafeed/{sym}/{y}/{m:02d}/{d:02d}/BID_candles_min_1.bi5"
@@ -118,6 +119,9 @@ def fetch(arg=None):
                         bars.update(r)
                 json.dump({str(k): v for k, v in bars.items()}, gzip.open(path(name), "wt"))
                 print(f"  {name}: {c0 + len(part)}/{len(days)} days ({time.time() - t0:.0f}s)", flush=True)
+                if time.time() - T_GO > 240 * 60:     # stop well before the probe's 280-minute kill, which skips the store push
+                    print("  time budget used up; run again to continue", flush=True)
+                    break
         ks = sorted(bars)
         print(f"{name} ({sym}): {len(bars):,} 1-minute bars, {dt.datetime.fromtimestamp(ks[0], UTC) if ks else '-'} to "
               f"{dt.datetime.fromtimestamp(ks[-1], UTC) if ks else '-'}, {bad} days failed ({time.time() - t0:.0f}s)", flush=True)
