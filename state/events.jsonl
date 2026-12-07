@@ -77874,3 +77874,6 @@
 {"filled": 10.0, "pnl": 0.5, "price": 0.95, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC070815-15", "track": "kc_maker_mid_fast", "ts": "2026-12-07T13:16:53Z", "type": "kmaker_fill"}
 {"filled": 26.0, "pnl": 0.78, "price": 0.97, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC070815-15", "track": "kc_maker_pct", "ts": "2026-12-07T13:16:54Z", "type": "kmaker_fill"}
 {"player": "Alberto Barroso Campos", "price": 0.62, "set1": "6-3", "set2_games": 0, "shares": 40, "ticker": "KXATPCHALLENGERMATCH-26DEC07IANBAR-BAR", "track": "tennis_set", "ts": "2026-12-07T13:16:57Z", "type": "ktennis_buy"}
+{"pnl": 13.41, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26DEC07SPEVRB-SPE", "track": "tennis_set", "ts": "2026-12-07T13:21:40Z", "type": "econ_settle"}
+{"pnl": 0.8, "price": 0.92, "shares": 10.0, "side": "yes", "ticker": "KXRAINWKND-26DEC05-ATL", "track": "kalshi_patient", "ts": "2026-12-07T13:21:43Z", "type": "kpatient_result"}
+{"filled": 10.0, "price": 0.97, "side": "no", "through": true, "ticker": "KXWMTFT-26DEC08-T115", "track": "kalshi_patient", "ts": "2026-12-07T13:21:43Z", "type": "kpatient_fill"}
