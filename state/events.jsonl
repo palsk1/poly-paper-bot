@@ -77866,3 +77866,11 @@
 {"kind": "sports", "price": 0.92, "shares": 10, "side": "yes", "ticker": "KXNCAAWBGAME-26DEC08WIUKSU-KSU", "track": "kalshi_patient", "ts": "2026-12-07T13:12:14Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXUCLSCORE-26DEC08AVLPSG-AVL1PSG4", "track": "kalshi_patient", "ts": "2026-12-07T13:12:14Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXBTC-26DEC0709-B46450", "track": "kalshi_patient", "ts": "2026-12-07T13:12:14Z", "type": "kpatient_order"}
+{"filled": 10.0, "pnl": 0.35, "price": 0.965, "side": "yes", "through": false, "ticker": "KXWTI15M-26DEC070815-15", "track": "kc_maker_oil", "ts": "2026-12-07T13:16:51Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": false, "ticker": "KXUSDCAD15M-26DEC070815-30", "track": "kc_maker_fxmetal_nosmall", "ts": "2026-12-07T13:16:51Z", "type": "kmaker_fill"}
+{"filled": 11.0, "pnl": 1.03, "price": 0.9, "side": "yes", "through": false, "ticker": "KXNATGAS15M-26DEC070815-15", "track": "kc_take_natgas", "ts": "2026-12-07T13:16:51Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.3, "price": 0.97, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC070815-15", "track": "kc_maker", "ts": "2026-12-07T13:16:53Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.3, "price": 0.97, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC070815-15", "track": "kc_maker_mid", "ts": "2026-12-07T13:16:53Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.5, "price": 0.95, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC070815-15", "track": "kc_maker_mid_fast", "ts": "2026-12-07T13:16:53Z", "type": "kmaker_fill"}
+{"filled": 26.0, "pnl": 0.78, "price": 0.97, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC070815-15", "track": "kc_maker_pct", "ts": "2026-12-07T13:16:54Z", "type": "kmaker_fill"}
+{"player": "Alberto Barroso Campos", "price": 0.62, "set1": "6-3", "set2_games": 0, "shares": 40, "ticker": "KXATPCHALLENGERMATCH-26DEC07IANBAR-BAR", "track": "tennis_set", "ts": "2026-12-07T13:16:57Z", "type": "ktennis_buy"}
