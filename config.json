@@ -67,6 +67,22 @@
       "rules": "kc_take_natgas",
       "fast_only": true
     },
+    "kc_maker_temp": {
+      "label": "Hourly temperature, faster feed (7 Dec, Jan: 'Build both paper cards'): Kalshi's hourly temperature rounds in New York, Miami, Los Angeles and Chicago ('will New York be at 47 or above at 6 PM'). The real Kalshi bot's bid: 1c in front of the best bid on the winning side, 95c+, 5 to 1 minutes left, held to the result, $10 bids, looks every 15 seconds (fast loop only). The cushion (2.3 usual moves between the temperature and the rung) is measured on Kalshi's free per-thermometer feed, about 2.5 minutes old. History, 45 days: 1,817 bets, 8 lost, +$4.58 a day at $10 bids, 7 of 7 weeks ahead, exam 'Looks real' (backtest/wxhour.md). $100 paper",
+      "start_cash": 100,
+      "refill": true,
+      "source": "kmaker",
+      "rules": "kc_maker_temp",
+      "fast_only": true
+    },
+    "kc_maker_temp_slow": {
+      "label": "Hourly temperature, slow number (7 Dec, Jan: 'Build both paper cards'): the twin of kc_maker_temp. Same rounds, same bid, same 2.3 cushion, but measured only on the finished temperature number Kalshi publishes 5 to 6 minutes late. It shows on paper what the faster feed is worth. History, 45 days: 1,391 bets, 8 lost, +$2.85 a day at $10 bids, second half thinner, exam 'Promising, needs more bets' (backtest/wxhour.md). $100 paper",
+      "start_cash": 100,
+      "refill": true,
+      "source": "kmaker",
+      "rules": "kc_maker_temp_slow",
+      "fast_only": true
+    },
     "kc_maker": {
       "label": "Kalshi late favorite (Reddit bot): in the last ~5 minutes of Kalshi's 15-minute BTC/ETH/SOL/XRP/DOGE/HYPE/BNB up-or-down windows, rests a buy order one tick in front of the best bid on the side that's winning (95c+), held to the result. Maker, no fee. Fills from the real trade tape after the close, behind anyone already waiting at that price. $10 an order, $100 paper",
       "start_cash": 100,
@@ -1373,6 +1389,27 @@
       "min_kalshi_z": 1.5,
       "min_minutes_left": 1.0,
       "max_minutes_left": 6.0
+    },
+    "kc_maker_temp": {
+      "inherit": "kc_maker",
+      "why": "7 Dec, Jan: 'Build both paper cards' after the weather dig (backtest/wxhour.md). The real bot's bid on Kalshi's hourly temperature rungs; the cushion is in degrees on Kalshi's public per-thermometer feed (bot.kmaker_wx / kmaker_wz, wx_src feed). Found by looking, 45 days of history only, so the live card is the test. Compare with kc_maker_temp_slow about 21 Dec. Paper only. Claude's track, rule changes reported.",
+      "series": [
+        "KXTEMPNYCHS",
+        "KXTEMPMIAH",
+        "KXTEMPLAXHS",
+        "KXTEMPCHIHS"
+      ],
+      "min_minutes_left": 1.0,
+      "max_minutes_left": 5.0,
+      "tick": 0.01,
+      "list_limit": 40,
+      "min_wx_z": 2.3,
+      "wx_src": "feed"
+    },
+    "kc_maker_temp_slow": {
+      "inherit": "kc_maker_temp",
+      "why": "7 Dec, Jan: 'Build both paper cards'. The twin of kc_maker_temp with the cushion on Kalshi's finished temperature number only (5 to 6 minutes old). Paper only. Claude's track, rule changes reported.",
+      "wx_src": "slow"
     },
     "kc_maker": {
       "why": "2026-11-09, Jan's ask: test the Reddit '$50 to $3,000 on Kalshi 15-minute crypto' bot. Inferred method: a few minutes before a 15-minute window closes, rest a buy order on the side that's winning and hold it to the result. Makers pay no fee on these series (fee_type quadratic, checked 2026-11-09). Paper fills from the real trade tape after the close: a full fill only if something traded below our price, otherwise only sells at our price after the queue that was ahead of us. Backtest: kcrypto.py, backtest/kcrypto.md. Claude's track, rule changes reported.",
