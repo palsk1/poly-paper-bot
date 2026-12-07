@@ -76803,3 +76803,21 @@
 {"minutes_left": 2.58, "price": 0.951, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC070130-30", "track": "kc_maker", "ts": "2026-12-07T06:27:30Z", "type": "kmaker_order"}
 {"minutes_left": 2.58, "price": 0.951, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC070130-30", "track": "kc_maker_mid", "ts": "2026-12-07T06:27:31Z", "type": "kmaker_order"}
 {"minutes_left": 2.58, "price": 0.951, "queue": 0, "shares": 24, "side": "yes", "ticker": "KXXRP15M-26DEC070130-30", "track": "kc_maker_pct", "ts": "2026-12-07T06:27:31Z", "type": "kmaker_order"}
+{"outcome": "No", "pnl": 0.8429, "price": 1.0, "reason": "resolved", "title": "Will Donald Trump post 40-59 Truth Social posts from December 4 to December 11, 2026?", "token": "96667341902203400278058850817253896072545969359168922313636733030022133567621", "track": "postcount_no", "ts": "2026-12-07T06:31:13Z", "type": "paper_close"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": false, "ticker": "KXCOPPER15M-26DEC070130-30", "track": "kc_maker_fxmetal", "ts": "2026-12-07T06:32:57Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.11, "price": 0.989, "side": "no", "through": true, "ticker": "KXSILVER15M-26DEC070130-30", "track": "kc_maker_fxmetal", "ts": "2026-12-07T06:32:58Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": false, "ticker": "KXCOPPER15M-26DEC070130-30", "track": "kc_maker_fxmetal_nolast", "ts": "2026-12-07T06:32:58Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.11, "price": 0.989, "side": "no", "through": true, "ticker": "KXSILVER15M-26DEC070130-30", "track": "kc_maker_fxmetal_nolast", "ts": "2026-12-07T06:32:58Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.27, "price": 0.973, "side": "no", "through": true, "ticker": "KXWTI15M-26DEC070130-30", "track": "kc_maker_oil", "ts": "2026-12-07T06:32:58Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.3, "price": 0.97, "side": "no", "through": true, "ticker": "KXBRENT15M-26DEC070130-30", "track": "kc_maker_oil", "ts": "2026-12-07T06:32:59Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.09, "price": 0.991, "side": "no", "through": true, "ticker": "KXSILVER15M-26DEC070130-30", "track": "kc_maker_fxmetal_nosmall", "ts": "2026-12-07T06:32:59Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC070130-30", "track": "kc_maker", "ts": "2026-12-07T06:32:59Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.49, "price": 0.951, "side": "yes", "through": true, "ticker": "KXXRP15M-26DEC070130-30", "track": "kc_maker", "ts": "2026-12-07T06:33:00Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC070130-30", "track": "kc_maker_safe", "ts": "2026-12-07T06:33:00Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC070130-30", "track": "kc_maker_mid", "ts": "2026-12-07T06:33:00Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": -9.69, "price": 0.969, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC070130-30", "track": "kc_maker_mid_fast", "ts": "2026-12-07T06:33:01Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.22, "price": 0.978, "side": "yes", "through": true, "ticker": "KXXRP15M-26DEC070130-30", "track": "kc_maker_mid_fast", "ts": "2026-12-07T06:33:02Z", "type": "kmaker_fill"}
+{"filled": 23.0, "pnl": 0.092, "price": 0.996, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC070130-30", "track": "kc_maker_pct", "ts": "2026-12-07T06:33:02Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC070130-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-07T06:33:02Z", "type": "kmaker_fill"}
+{"pnl": 0.9, "price": 0.91, "shares": 10.0, "side": "no", "ticker": "KXBOXING-26DEC06REDSTABRANKA-BRANKA", "track": "kalshi_patient", "ts": "2026-12-07T06:33:07Z", "type": "kpatient_result"}
+{"filled": 10.0, "price": 0.91, "side": "no", "through": true, "ticker": "KXBTCD-26DEC0717-T50999.99", "track": "kalshi_patient", "ts": "2026-12-07T06:33:07Z", "type": "kpatient_fill"}
