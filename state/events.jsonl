@@ -77083,3 +77083,5 @@
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "no", "through": true, "ticker": "KXETH15M-26DEC070245-45", "track": "kc_maker_safe_usd_nobtc", "ts": "2026-12-07T07:46:53Z", "type": "kmaker_fill"}
 {"filled": 24.0, "pnl": 0.048, "price": 0.998, "side": "no", "through": true, "ticker": "KXETH15M-26DEC070245-45", "track": "kc_maker_pct", "ts": "2026-12-07T07:46:53Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "no", "through": true, "ticker": "KXETH15M-26DEC070245-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-07T07:46:53Z", "type": "kmaker_fill"}
+{"cost": 3.9086, "title": "Will the price of Ethereum be above $1,600 on December 12?", "token": "616038705256662397531464606173704497728457210835144822159566870521625706497", "track": "crypto_no", "ts": "2026-12-07T07:59:31Z", "type": "skip_no_cash"}
+{"fee": 0.0429, "outcome": "Draw", "price": 0.22, "shares": 5, "title": "Will Benevento Calcio vs. Calcio Padova end in a draw?", "token": "1271967138646173820784368399507828989335152676672522610795681208194599747840", "track": "soccer_draw", "ts": "2026-12-07T07:59:39Z", "type": "paper_buy"}
