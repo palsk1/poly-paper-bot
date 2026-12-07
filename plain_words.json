@@ -318,6 +318,13 @@
       "loses": "The 2-game losses were just bad luck, or games move against us before the buyer says yes.",
       "status": "Counting from 3 Dec. No pass test fixed yet."
     },
+    "combo_pulled": {
+      "say": "The main pretend parlay 'house' (2 to 4 games), but as if we had taken our price back whenever the games moved against us before the buyer said yes. The server saves each game's price every few seconds, so we can see when that happened.",
+      "example": "We offer 'Hawks AND Thunder win' for 30c. Five seconds later the Hawks score twice and those two games together are worth 33c. A real house would pull its 30c offer right then, so the sale that follows doesn't count here.",
+      "wins": "Most of the main card's losses come from buyers grabbing prices that just went stale. Without those, the rest makes money.",
+      "loses": "The 7 Dec replay was only 4 days, or a real house can't pull its price fast enough (we only see the games every few seconds, and the buyer may say yes first).",
+      "status": "Counting from 3 Dec. A score only, nothing is pulled for real. No pass test fixed yet."
+    },
     "kfast_take45_z4": {
       "say": "Kalshi's 15-minute 'Will Bitcoin be up or down?' bets. 45 seconds before the end, if Bitcoin is far enough from the start price, it buys the winning side right away for about 99c.",
       "group": "kfast"

@@ -116,3 +116,30 @@ For "3 to 6 legs" at $1 a parlay, about 1,200 sales on a full day:
 - `after` lines only exist from 25 Nov, so the stale-sale numbers come from the check days alone (found by looking).
 - Gamma takes 20 `clob_token_ids` in one call (repeat the parameter); 27,677 legs took 150 seconds.
 - The 11-16 Nov logs only hold parlays sold 00:00-02:20 UTC; 22-25 Nov, 27-28 Nov and 1-2 Dec have gaps.
+
+## Pull test on the price paths (7 Dec, Jan: "why aren't we testing this?")
+
+The listener writes every sold parlay's leg prices from our quote to the sale since 3 Dec (`quoter.py` `watch`,
+legs read about every 3.3 s, 1 in 10 gaps over 5 s; the sale comes a median 10.7 s after we see the request).
+`python3 combolosses.py pull` (2-4 legs) plus the same cut for 2 legs and 3-6 legs, 3-6 Dec, fair count:
+
+| Parlays | All sales | Pull at our price -2%, 0.5 s before the sale | Pull at our price, 1.5 s before | Pull at +5%, 3 s before |
+|---|---|---|---|---|
+| 2 legs | 1,347, **-$1.65** per $100 | +$2.12 (279 pulled) | +$1.37 (202 pulled) | +$1.11 (125 pulled) |
+| 3-6 legs (`combo_legs36`) | 3,227, **+$1.69** | +$1.86 (423 pulled) | +$1.80 (247 pulled) | +$1.50 (128 pulled) |
+| 2-4 legs (`main`) | 3,239, **+$0.55** | +$2.27 (609 pulled) | +$1.86 (404 pulled) | +$1.55 (236 pulled) |
+
+The pulled 2-leg sales lost $16-29 per $100; the pulled 3-6 leg sales were about even. So pulling fixes most of the
+2-leg leak and adds little to `combo_legs36` (that is why its card shows nearly the same number "without stale
+sales"). `main` with pulling: first half +$0.51, second half +$3.25 per $100, both ahead.
+
+Weak spots: 4 days, found by looking. We don't know the exact second the buyer said yes (hence the 0.5-3 s
+gaps). Legs read every ~3 s here; a real house would want the price feed by the second, which would pull more
+sales sooner. Polymarket's docs allow cancelling a quote before it is accepted, but nobody here has tried it live.
+**Live score added (7 Dec, Jan: "Go"):** `combos.qstate` now writes `quoter.json` "pulled" (the main card's finished
+sales since 3 Dec, as they ran and without the ones pulled in time, `combos.pulled_in_time`, 1.5 s gap), shown as
+the dashboard card "Combo house, pulling stale prices" (`combo_pulled`). First reading (3-7 Dec logs): 3,080 sales,
++$1.16 per $100 as run, +$2.39 with 376 pulled. A score only; nothing is pulled for real.
+
+Ceiling (rough guess): `main` with pulling about $15 a day at $1 a parlay (about 800 sales a day), money needed
+about $300-1,000, a bad day about -$15.
