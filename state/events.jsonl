@@ -79290,3 +79290,9 @@
 {"outcome": "Draw", "pnl": -1.2969, "price": 0.0, "reason": "resolved", "title": "Will ACF Fiorentina vs. Cagliari Calcio end in a draw?", "token": "23260940852403200273381722288561367728617376563390078990525269689191529727857", "track": "soccer_draw", "ts": "2026-12-07T22:06:57Z", "type": "paper_close"}
 {"pnl": 0.9, "price": 0.91, "shares": 10.0, "side": "yes", "ticker": "KXINXU-26DEC07H1600-T7179.9999", "track": "kalshi_patient", "ts": "2026-12-07T22:09:05Z", "type": "kpatient_result"}
 {"pnl": 0.8, "price": 0.92, "shares": 10.0, "side": "no", "ticker": "KXTGAW-26DEC07-T900", "track": "kalshi_patient", "ts": "2026-12-07T22:09:05Z", "type": "kpatient_result"}
+{"minutes_left": 3.26, "price": 0.97, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXAUDUSD15M-26DEC071715-30", "track": "kc_maker_fxmetal", "ts": "2026-12-07T22:11:44Z", "type": "kmaker_order"}
+{"minutes_left": 3.26, "price": 0.98, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXUSDJPY15M-26DEC071715-30", "track": "kc_maker_fxmetal", "ts": "2026-12-07T22:11:47Z", "type": "kmaker_order"}
+{"filled": 10.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXDDSFT-26DEC08-T88", "track": "kalshi_patient", "ts": "2026-12-07T22:11:49Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.97, "side": "no", "through": false, "ticker": "KXEFLCHAMPIONSHIPSPREAD-26DEC08QPRWOL-QPR3", "track": "kalshi_patient", "ts": "2026-12-07T22:11:49Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.96, "side": "yes", "through": true, "ticker": "KXHIGHTOKC-26DEC07-B48.5", "track": "kalshi_patient", "ts": "2026-12-07T22:11:49Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.91, "side": "no", "through": true, "ticker": "KXNFLRECYDSPROT-26DEC07DALSEA-SEAJSMITHNJIGBA11-200", "track": "kalshi_patient", "ts": "2026-12-07T22:11:52Z", "type": "kpatient_fill"}
