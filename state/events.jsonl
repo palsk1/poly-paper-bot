@@ -75520,3 +75520,14 @@
 {"fee": 0.006, "outcome": "Yes", "price": 0.86, "shares": 5, "title": "Will Bitcoin reach $47,500 in December?", "token": "675478419822962801364078793457184587193853125199469649441178267048753496064", "track": "w_tokor", "ts": "2026-12-07T01:05:39Z", "type": "paper_buy"}
 {"fee": 0.006, "outcome": "Yes", "price": 0.86, "shares": 5, "title": "Will Bitcoin reach $47,500 in December?", "token": "675478419822962801364078793457184587193853125199469649441178267048753496064", "track": "wb_tokor", "ts": "2026-12-07T01:05:39Z", "type": "paper_buy"}
 {"pnl": 0.08, "price": 0.92, "shares": 1.0, "side": "no", "ticker": "KXNFLRECYDSPROT-26DEC06PHIARI-PHIZERTZ86-40", "track": "kalshi_patient", "ts": "2026-12-07T01:07:19Z", "type": "kpatient_result"}
+{"minutes_left": 2.5, "price": 0.984, "queue": 0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC062015-15", "track": "kc_maker", "ts": "2026-12-07T01:12:32Z", "type": "kmaker_order"}
+{"minutes_left": 2.5, "price": 0.984, "queue": 0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC062015-15", "track": "kc_maker_safe", "ts": "2026-12-07T01:12:32Z", "type": "kmaker_order"}
+{"minutes_left": 2.5, "price": 0.984, "queue": 0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC062015-15", "track": "kc_maker_safe_usd", "ts": "2026-12-07T01:12:32Z", "type": "kmaker_order"}
+{"minutes_left": 2.5, "price": 0.984, "queue": 0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC062015-15", "track": "kc_maker_mid", "ts": "2026-12-07T01:12:32Z", "type": "kmaker_order"}
+{"minutes_left": 2.5, "price": 0.984, "queue": 0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC062015-15", "track": "kc_maker_safe_usd_nobtc", "ts": "2026-12-07T01:12:32Z", "type": "kmaker_order"}
+{"minutes_left": 2.5, "price": 0.984, "queue": 0, "shares": 22, "side": "no", "ticker": "KXHYPE15M-26DEC062015-15", "track": "kc_maker_pct", "ts": "2026-12-07T01:12:32Z", "type": "kmaker_order"}
+{"minutes_left": 2.5, "price": 0.984, "queue": 0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC062015-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-07T01:12:33Z", "type": "kmaker_order"}
+{"minutes_left": 2.5, "price": 0.99, "queue": 46.0, "shares": 10, "side": "no", "ticker": "KXNEAR15M-26DEC062015-15", "track": "kc_maker_safe_usd_new", "ts": "2026-12-07T01:12:34Z", "type": "kmaker_order"}
+{"minutes_left": 2.5, "price": 0.967, "queue": 66.0, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC062015-15", "track": "kc_maker", "ts": "2026-12-07T01:12:34Z", "type": "kmaker_order"}
+{"minutes_left": 2.5, "price": 0.967, "queue": 66.0, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC062015-15", "track": "kc_maker_mid", "ts": "2026-12-07T01:12:35Z", "type": "kmaker_order"}
+{"minutes_left": 2.5, "price": 0.967, "queue": 66.0, "shares": 22, "side": "no", "ticker": "KXXRP15M-26DEC062015-15", "track": "kc_maker_pct", "ts": "2026-12-07T01:12:35Z", "type": "kmaker_order"}
