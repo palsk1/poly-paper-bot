@@ -143,3 +143,29 @@ the dashboard card "Combo house, pulling stale prices" (`combo_pulled`). First r
 
 Ceiling (rough guess): `main` with pulling about $15 a day at $1 a parlay (about 800 sales a day), money needed
 about $300-1,000, a bad day about -$15.
+
+## Losers of the 3-6 games card (7 Dec evening, Jan: "find any patterns of the losers in legs36")
+
+3,812 finished `combo_legs36` parlays, 3-7 Dec, fair count (`combolosses.load()`), 431 lost, +$2.33 per $100
+(+$89 at $1 a parlay). Cut 12 ways; nothing clearly bad, most pockets inside their luck range:
+
+| Cut | Sales | Per $100 |
+|---|---|---|
+| 3 games / 4 / 5 / 6 | 1,184 / 1,042 / 814 / 772 | +$4.34 / +$0.75 / +$2.05 / +$1.69 |
+| our price under 5c / 5-10c / 10-20c / 20-30c / 30-50c / 50c+ | 1,441 / 776 / 820 / 349 / 294 / 132 | +$0.34 / +$1.82 / +$0.80 / +$5.47 / +$1.73 / +$29.63 |
+| we were 20%+ under the pro | 525 | **-$2.12** (+-0.99) |
+| mixed sports in one parlay | 652 | -$2.29 (+-3.83) |
+| sold 6-12 UTC | 667 | -$2.06 (+-2.48) |
+| a game moved 5%+ against us before the sale | 153 | -$1.92 (-$3 at $1) |
+| all games before kick-off / 3+ playing | 1,056 / 1,521 | +$3.41 / +$0.35 |
+
+Typical losing parlay was priced 24c, typical winner 7c: the house loses the likelier ones, as expected. Not the
+cause: ticket size, games already playing, the same combo sold again, single sports. 3 Dec (-$31 at $1) was many
+small losses. No filter added. The "20%+ under the pro" cut is written down for one re-check on 21 Dec
+(`combolosses_prereg.md`); everything else here counts as found by looking.
+
+**Real money, rough guess (Jan asked the same evening):** about 900 sales a day, about 750 open at once, so about
+$750 tied up to take every sale at $1 a parlay; $300 takes about half, roughly $5-12 a day; bad day about -$30;
+a bad week could take $100 of $300. Needs Polymarket keys on Jan's box, code that SENDS signed quotes within 0.4 s
+(not built; the box only listens), money in the wallet and a Sweden legal check. Every accepted quote binds us (no
+last look for small quoters). Paper until about 21 Dec, then maybe $300 at $1 a parlay.
