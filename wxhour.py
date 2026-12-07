@@ -188,15 +188,18 @@ def load(series):
     return ws
 
 
-def cushion(kv, t, lag, close, strike, side):
+def cushion(kv, t, lag, close, strike, side, k=None):
     """(plain, with drift, degrees): how many usual moves the newest KNOWN temperature (minute <= t - lag) sits on our
     side of the rung, for the minutes still to go until the full hour. Drift = the last 30 minutes' trend carried on."""
-    k = (int(t) - 60 * lag) // 60 * 60
-    for _ in range(10):
-        if k in kv:
-            break
-        k -= 60
-    else:
+    if k is None:
+        k = (int(t) - 60 * lag) // 60 * 60
+        for _ in range(10):
+            if k in kv:
+                break
+            k -= 60
+        else:
+            return None, None, None
+    elif k not in kv:
         return None, None, None
     d = [kv[k - 60 * i] - kv[k - 60 * (i + 1)] for i in range(60) if (k - 60 * i) in kv and (k - 60 * (i + 1)) in kv]
     if len(d) < 30:
@@ -211,16 +214,29 @@ def cushion(kv, t, lag, close, strike, side):
     return gap / sd, (kv[k] + slope * h - strike) * sign / sd, gap
 
 
+def feed_ready(series):
+    """{minute: second when every station's reading for it had reached Kalshi's public per-station feed} from the
+    `lat` download. With all readings in, the index for that minute is known exactly (it is their plain average)."""
+    d = k15x.rj(os.path.join(CACHE, f"feed_{CITY[series]}.json.gz"), {}) or {}
+    out = {}
+    for k, v in d.items():
+        ls = [x[2] for x in v[3] if x[1] is not None and x[2] is not None]
+        if v[0] is not None and ls:
+            out[int(k)] = int(k) + max(ls)
+    return out
+
+
 def table(series):
     """One row per rung and minute left: side, best bid / ask, cushions (Kalshi's late number and a 1-minute-late
     station feed, plain and with drift), contracts sold under / at the bid / 1c above after that minute, and the
     first real buy of that side in the next 60 s. Cached as a pickle."""
     import pickle
-    path = os.path.join(CACHE, f"table2_{series}.pkl")
+    path = os.path.join(CACHE, f"table3_{series}.pkl")
     src = wp(series, "trades")
     if os.path.exists(path) and os.path.exists(src) and os.path.getmtime(path) > os.path.getmtime(src):
         return pickle.load(open(path, "rb"))
     out = []
+    ready = feed_ready(series)
     for w in load(series):
         tab = {}
         tr = w["tr"] or []
@@ -253,7 +269,10 @@ def table(series):
             zk, zkd, gk = cushion(w["kv"], t, LAG_K, w["close"], w["strike"], side)
             zr, zrd, gr = cushion(w["kv"], t, LAG_R, w["close"], w["strike"], side)
             lags = tuple(cushion(w["kv"], t, L, w["close"], w["strike"], side)[0] for L in (2, 3, 4, 5))
-            tab[m] = (side, bid, ask, (zk, zkd, zr, zrd, gk, gr) + lags, lt, eq, eq1, hit[0] if hit else None, hit[1] if hit else 0.0)
+            kf = next((k for k in range(int(t) - 60, int(t) - 660, -60) if ready.get(k, 1e18) <= t), None)
+            zf, zfd, gf = cushion(w["kv"], t, 0, w["close"], w["strike"], side, k=kf) if kf else (None, None, None)
+            tab[m] = (side, bid, ask, (zk, zkd, zr, zrd, gk, gr) + lags + (zf, zfd, gf, None if kf is None else (t - kf) / 60),
+                      lt, eq, eq1, hit[0] if hit else None, hit[1] if hit else 0.0)
         if tab:
             out.append({"tk": w["t"], "s": series, "close": w["close"], "res": w["res"], "tab": tab, "strike": w["strike"], "vol": w["vol"],
                         "settle": w.get("settle"), "end": w["kv"].get(w["close"])})
@@ -262,7 +281,7 @@ def table(series):
 
 
 CUSH = {"kalshi": 0, "kalshi+drift": 1, "station": 2, "station+drift": 3, "kalshi degrees": 4, "station degrees": 5,
-        "2 min late": 6, "3 min late": 7, "4 min late": 8, "5 min late": 9}
+        "2 min late": 6, "3 min late": 7, "4 min late": 8, "5 min late": 9, "feed": 10, "feed+drift": 11}
 
 
 def rows_of(tabs, start, end, level, bar, style, cush="kalshi"):
@@ -364,7 +383,7 @@ def run(arg=None):
     P(f"  exam: {c['verdict']}")
     grid = [(a, b, lv, bar, st, cu) for a in (15, 10, 6, 3) for b in (1, 2) if a >= b for lv in (0.90, 0.95, 0.97)
             for st in ("front", "join", "take")
-            for bar, cu in [(None, "kalshi")] + [(x, y) for x in (1.5, 2.3, 3.0, 4.0) for y in ("kalshi", "kalshi+drift", "station", "station+drift")]]
+            for bar, cu in [(None, "kalshi")] + [(x, y) for x in (1.5, 2.3, 3.0, 4.0) for y in ("kalshi", "kalshi+drift", "feed", "feed+drift")]]
     P(f"\n## Settings grid: {len(grid)} settings; first half of the days picks, second half checks ($10 bids, all four cities)")
     h1 = [w for w in allt if w["close"] < mid]
     h2 = [w for w in allt if w["close"] >= mid]
@@ -374,8 +393,8 @@ def run(arg=None):
         r1, b1, p1 = line(rows_of(h1, *g), dh1)
         r2, b2, p2 = line(rows_of(h2, *g), dh2)
         res.append((g, len(b1), p1 / max(dh1, 1), len(b2), p2 / max(dh2, 1), r1, r2))
-    for label, pick in (("Kalshi's own number only (what our bot could do today)", lambda g: "station" not in g[5]),
-                        ("with a 1-minute-late station feed (best case for a weather source)", lambda g: "station" in g[5])):
+    for label, pick in (("Kalshi's finished number only, 5-6 minutes old (what the bot's check uses today)", lambda g: "feed" not in g[5]),
+                        ("with Kalshi's free per-station feed at its real arrival times (about 2.5 minutes old)", lambda g: "feed" in g[5])):
         P(f"\n### {label}")
         sub = [r for r in res if pick(r[0]) and r[1] >= 60]
         sub.sort(key=lambda r: -r[2])
@@ -393,20 +412,26 @@ def run(arg=None):
             P(f"Best first-half setting on the fresh half: {sub[0][6]}; exam: {c['verdict']}")
     P("\n## Same bid, Kalshi's late number against a station feed (whole period, 5 to 1 min, 95c+, 1c in front)")
     for bar in (1.5, 2.3, 3.0, 4.0):
-        for cu in ("kalshi", "station", "kalshi+drift", "station+drift"):
+        for cu in ("kalshi", "feed", "station", "kalshi+drift", "feed+drift"):
             P(f"- cushion {bar} on {cu}: {line(rows_of(allt, 5, 1, 0.95, bar, 'front', cu), days)[0]}")
     P("\n## How late may the weather feed be? (5 to 1 min, 95c+, 1c in front, cushion 2.3, $10 bids)")
-    for cu in ("station", "2 min late", "3 min late", "4 min late", "5 min late", "kalshi"):
+    ages = sorted(w["tab"][3][3][13] for w in allt if 3 in w["tab"] and w["tab"][3][3][13] is not None)
+    if ages:
+        P(f"Age of the newest complete minute in the per-station feed when we look: middle {ages[len(ages) // 2]:.0f} min, "
+          f"9 in 10 within {ages[len(ages) * 9 // 10]:.0f} min, worst {ages[-1]:.0f} min; no complete minute in the last 10: "
+          f"{sum(1 for w in allt if 3 in w['tab'] and w['tab'][3][3][13] is None)} of {sum(1 for w in allt if 3 in w['tab'])} looks")
+    for cu in ("station", "2 min late", "feed", "3 min late", "4 min late", "5 min late", "kalshi"):
         r1 = line(rows_of(h1, 5, 1, 0.95, 2.3, "front", cu), dh1)[0]
         r2 = line(rows_of(h2, 5, 1, 0.95, 2.3, "front", cu), dh2)[0]
-        P(f"- {'1 min late' if cu == 'station' else '6 min late (Kalshi)' if cu == 'kalshi' else cu}: first half {r1} | second half {r2}")
+        P(f"- {'1 min late' if cu == 'station' else '6 min late (Kalshi finished number)' if cu == 'kalshi' else 'per-station feed, real arrival times' if cu == 'feed' else cu}: first half {r1} | second half {r2}")
     P("\n## Plain versions, no cushion at all (6 to 1 min left, $10 bids): first half | second half")
     for lv in (0.90, 0.95, 0.97):
         for st in ("front", "join", "take"):
             g = (6, 1, lv, None, st, "kalshi")
             P(f"- bid {lv * 100:.0f}c+, {st}: {line(rows_of(h1, *g), dh1)[0]} | {line(rows_of(h2, *g), dh2)[0]}")
     P("\n## Candidates at other bid sizes (whole period)")
-    for nm, g in (("real rule on Kalshi's number", live), ("real rule on a 1-minute-late feed", (5, 1, 0.95, 2.3, "front", "station")),
+    for nm, g in (("real rule on Kalshi's number", live), ("real rule on the per-station feed", (5, 1, 0.95, 2.3, "front", "feed")),
+                  ("per-station feed, cushion 1.5 with drift, 90c+, 10 to 1 min", (10, 1, 0.90, 1.5, "front", "feed+drift")),
                   ("no cushion, 90c+, 1c in front, 6 to 1 min", (6, 1, 0.90, None, "front", "kalshi"))):
         for usd in (10, 20, 50, 100):
             P(f"- {nm}, ${usd}: {line(rows_of(allt, *g), days, usd)[0]}")
