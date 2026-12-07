@@ -228,12 +228,10 @@ def run(arg=None):
             P(f"- {name}: same result in {agree} of {n} rounds")
     except Exception as e:
         P(f"(self-check skipped: {e})")
-    # rough money: each metal's average price paid on Kalshi (19 Sep on, the fxmetal replay), applied to the flip rate
+    # the price alone vs the bets that really got filled on Kalshi, same weeks
     try:
-        import k15x
-        P("\nRough money at $10 bids, using each metal's average price on Kalshi since 19 Sep (bets per month = signals x "
-          "the share of Kalshi signals that really got filled):\n")
-        P("| Metal | Average price paid on Kalshi | Break-even flips per 100 | Flips per 100, before 19 Sep | Rough $ per 100 bets, before 19 Sep |")
+        P("\nSame weeks (19 Sep on): flips of the price alone vs losses of the bets that really got filled on Kalshi:\n")
+        P("| Metal | Price alone: flips per 100 signals | Kalshi filled bets: lost per 100 | Kalshi average price | Break-even per 100 |")
         P("|---|---|---|---|---|")
         for name, s in KALSHI.items():
             if name not in allr:
@@ -241,13 +239,14 @@ def run(arg=None):
             bs, rs = k15x._bets_rows(k15x.load(s))
             if not bs:
                 continue
+            lo_t = min(b["t"] for b in bs)
+            hi_t = max(b["t"] for b in bs)
+            raw = [r for r in allr[name] if lo_t <= r["t"] <= hi_t]
             avg = sum(b["price"] for b in bs) / len(bs)
-            a = [r for r in allr[name] if r["t"] < cut]
-            f = sum(r["lost"] for r in a) / max(1, len(a))
-            per = (10 / avg * (1 - f) - 10) * 100
-            P(f"| {name} | {avg * 100:.1f}c | {(1 - avg) * 100:.1f} | {f * 100:.2f} | {'+' if per >= 0 else '-'}${abs(per):.0f} |")
+            P(f"| {name} | {sum(r['lost'] for r in raw) / max(1, len(raw)) * 100:.2f} ({len(raw):,} signals) | "
+              f"{sum(not b['won'] for b in bs) / len(bs) * 100:.2f} ({len(bs):,} bets) | {avg * 100:.1f}c | {(1 - avg) * 100:.1f} |")
     except Exception as e:
-        P(f"(money skipped: {e})")
+        P(f"(comparison skipped: {e})")
     os.makedirs(CACHE, exist_ok=True)
     with open(os.path.join(CACHE, "run.txt"), "w") as fh:
         fh.write("\n".join(L) + "\n")

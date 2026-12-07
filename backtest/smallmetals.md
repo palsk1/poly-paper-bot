@@ -164,3 +164,95 @@ it can't tell which metal suffers most from it.
 
 Ceiling (rough guess): the three small metals together make about $0 a day at $10 bids; their bad day is about -$40
 at $10 (-$200 at $50). Dropping them costs about nothing and needs no money.
+
+## Further back: 2 years of the metal prices themselves (added 7 Dec evening)
+
+Jan: "Check with more backtesting. Further back." Kalshi's metal rounds only exist since mid-September, so there are no
+Kalshi prices to test before that. What can go further back is the metal price itself. Kalshi settles on Pyth, whose
+free history was shut down in August 2026, so `pythmetal.py` downloads Dukascopy's free 1-minute prices (no key) from
+January 2025 to 6 December 2026, about 23 months. About a quarter of the days failed to download and are simply
+missing, the same way for every metal.
+
+On those prices it builds made-up 15-minute rounds (:00, :15, :30, :45, start price = the price at the start) and runs
+the fxmetal cushion check: from 5 to 1 minutes left, the first minute where the price is 2.3 usual moves from the start
+price. Then: did the round flip anyway? There are no Kalshi prices here, so this counts flips only, not dollars.
+
+Does this source agree with Kalshi? Same round result in 3,347 of 3,409 gold rounds, 3,534 of 3,606 silver, 4,173 of
+4,442 copper, 3,281 of 3,438 platinum, 2,693 of 2,826 palladium. Good for gold and silver, a bit looser for the small
+metals (their prices differ more between sources).
+
+### Flips per 100 signals, month by month (signals in brackets)
+
+| Month | Copper | Platinum | Palladium | Gold | Silver |
+|---|---|---|---|---|---|
+| 2025-01 | 0.9 (664) | 0.7 (549) | 0.6 (675) | 1.2 (743) | 0.4 (556) |
+| 2025-02 | 0.7 (600) | 0.6 (1008) | 1.7 (716) | 0.7 (712) | 1.1 (751) |
+| 2025-03 | 0.3 (890) | 0.2 (846) | 0.9 (746) | 1.2 (1010) | 0.7 (565) |
+| 2025-04 | 0.5 (1061) | 0.3 (878) | 0.7 (598) | 0.6 (834) | 0.9 (1024) |
+| 2025-05 | 0.6 (970) | 0.8 (864) | 0.7 (972) | 0.8 (477) | 0.4 (505) |
+| 2025-06 | 0.9 (540) | 0.7 (576) | 0.9 (747) | 0.8 (729) | 0.4 (725) |
+| 2025-07 | 0.6 (845) | 0.7 (546) | 0.6 (1046) | 0.6 (938) | 0.7 (974) |
+| 2025-08 | 0.9 (650) | 0.6 (496) | 0.8 (629) | 0.4 (976) | 0.2 (500) |
+| 2025-09 | 1.0 (688) | 0.3 (883) | 0.5 (791) | 0.7 (1075) | 0.6 (1054) |
+| 2025-10 | 0.7 (730) | 0.1 (898) | 0.9 (941) | 0.5 (1070) | 1.3 (1085) |
+| 2025-11 | 0.8 (609) | 0.9 (646) | 0.6 (787) | 0.7 (868) | 1.4 (720) |
+| 2025-12 | 0.6 (972) | 0.5 (765) | 0.7 (908) | 0.6 (696) | 1.0 (600) |
+| 2026-01 | 0.8 (595) | 0.2 (895) | 0.5 (767) | 0.4 (942) | 0.7 (565) |
+| 2026-02 | 0.7 (406) | 0.5 (747) | 1.0 (928) | 0.6 (682) | 0.9 (557) |
+| 2026-03 | 1.1 (640) | 0.4 (796) | 0.3 (943) | 0.5 (651) | 0.9 (922) |
+| 2026-04 | 0.6 (995) | 0.5 (782) | 0.4 (963) | 0.7 (460) | 0.5 (785) |
+| 2026-05 | 0.9 (659) | 1.0 (502) | 0.7 (679) | 0.7 (838) | 0.5 (975) |
+| 2026-06 | 0.2 (457) | 0.6 (857) | 0.9 (582) | 0.6 (670) | 0.5 (740) |
+| 2026-07 | 0.7 (874) | 1.1 (976) | 0.7 (866) | 0.3 (643) | 0.8 (661) |
+| 2026-08 | 1.5 (599) | 0.6 (541) | 0.4 (787) | 0.8 (1059) | 0.9 (637) |
+| 2026-09 | 0.8 (890) | 0.1 (719) | 0.7 (597) | 1.0 (899) | 0.6 (465) |
+| 2026-10 | 1.0 (580) | 0.8 (629) | 0.4 (537) | 0.7 (937) | 0.8 (1049) |
+| 2026-11 | 0.6 (647) | 0.4 (764) | 0.2 (613) | 0.7 (1039) | 0.7 (921) |
+| 2026-12 | 0.5 (194) | 0.0 (93) | 0.8 (132) | - | 2.7 (146) |
+
+
+| Metal | Before 19 Sep 2026: signals / flips / per 100 | Since 19 Sep: signals / flips / per 100 | Months worse than 2.5 per 100 |
+|---|---|---|---|
+| Copper | 15,084 / 112 / 0.74 | 1,671 / 12 / 0.72 | 0 of 21 |
+| Platinum | 15,456 / 84 / 0.54 | 1,800 / 9 / 0.50 | 0 of 21 |
+| Palladium | 16,399 / 117 / 0.71 | 1,551 / 5 / 0.32 | 0 of 21 |
+| Gold | 16,679 / 116 / 0.70 | 2,269 / 15 / 0.66 | 0 of 21 |
+| Silver | 15,138 / 115 / 0.76 | 2,344 / 19 / 0.81 | 0 of 21 |
+
+
+**On their own, the small metals' prices are as calm as gold and silver.** Copper flipped 0.74 times per 100 signals
+over 21 months, platinum 0.54, palladium 0.71, gold 0.70, silver 0.76. No month of any metal came near the 2 in 100
+where the bid stops paying. So the price swings are not what makes the small metals worse.
+
+### So why do they lose on Kalshi? Same weeks, side by side
+
+| Metal | Price alone: flips per 100 signals | Kalshi filled bets: lost per 100 | Kalshi average price | Break-even per 100 |
+|---|---|---|---|---|
+| Copper | 0.72 (1,671 signals) | 3.00 (799 bets) | 97.7c | 2.3 |
+| Platinum | 0.50 (1,799 signals) | 1.40 (642 bets) | 98.0c | 2.0 |
+| Palladium | 0.32 (1,548 signals) | 1.91 (837 bets) | 97.8c | 2.2 |
+| Gold | 0.73 (1,906 signals) | 0.56 (1,430 bets) | 98.8c | 1.2 |
+| Silver | 0.71 (1,961 signals) | 0.57 (1,412 bets) | 98.9c | 1.1 |
+
+This is the real answer. On gold and silver, the bets that really get filled lose about as often as the price alone
+flips (0.56 against 0.73). On the small metals, the filled bets lose **2 to 6 times more often** than the price alone
+would say: copper 3.00 against 0.72, palladium 1.91 against 0.32, platinum 1.40 against 0.50. Copper loses more often
+than its price can carry (3.00 against a break-even of 2.3).
+
+The likely reason: the small metals are thin markets (3-5 million contracts in 3 days against 118 million for gold).
+When a round is about to flip, someone who sees it coming sells into our waiting bid; when it is safe, few sellers come
+and our bid often doesn't fill. With gold and silver there are so many ordinary trades that this hardly shows. The
+looser source agreement on the small metals points the same way: their price is less settled between feeds, so a
+faster or better feed has more to pick off.
+
+### What this changes
+
+- The 2-year history can't say how much money the small metals would have made (there was no Kalshi market), but it
+  rules out "a bad stretch of prices". The weakness is in who sells to us on Kalshi, so it is likely to stay.
+- That makes the case for dropping all three stronger than the 11 weeks alone, and it fits why a different metal was
+  the bad one each time: all three have the same problem, and chance decides which one shows it most in a given week.
+- Platinum and palladium still made small profits in the 11 weeks because their prices are a bit lower (98.0c and
+  97.8c), which leaves room for more losses. That room is thin: 1.4 and 1.9 losses per 100 against 2.0 and 2.2.
+- Same verdict: keep the two paper cards as they are, and leave the three small metals out of any real bot.
+
+Run it: `python3 store.py pull bt_cache/nf/pyth bt_cache/nf/k15x && python3 pythmetal.py run`.
