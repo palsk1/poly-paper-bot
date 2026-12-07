@@ -134,6 +134,33 @@ Jan picked "Build both paper cards" (7 Dec). Two paper cards run it in the 15-se
 $100 paper pot each, $10 bids, the real bot's bid unchanged. First compare about 21 Dec. The live cards count fills more
 strictly than this history test, so expect smaller numbers.
 
+## If Kalshi closes the faster feed (checked 7 Dec, Jan's ask)
+
+The faster feed is not a leak: Kalshi lists it in its own API papers ("Get Weather Index", with the
+unfinished minutes), so closing it is less likely than feared. If it goes anyway, in order:
+
+1. **Kalshi's finished number** (5-6 minutes old). Free, and `kc_maker_temp_slow` already runs on it.
+   History: +$2.85 a day at $10 against +$4.58 for the faster feed.
+2. **wethr.net "Hourly Index API".** A weather site for bettors that rebuilds Kalshi's number itself,
+   "usually 2 to 3 minutes before Kalshi publishes the minute", about the speed of the feed we use now.
+   $99 a month (Developer plan). It is their guess, not Kalshi's number, and it never shows the
+   single thermometers. Not tested by us.
+3. **Synoptic Data, the firm Kalshi buys from.** Same thermometers (ids like KLGA1M). Paid business
+   plans only, price on request; the free plan is for US students. The instant line is only in the
+   dearer plans. Readings reach Synoptic 2-5 minutes after the minute, so not faster than today.
+   Synoptic calls this feed "experimental", with outages of hours to days.
+4. **NOAA's MADIS** (the government source behind Synoptic). Free with a form and about a week's wait,
+   but it is worked through in 5-minute batches and one of its own pages says the public only gets
+   every fifth minute. Slower than Kalshi's finished number: no use.
+5. **Normal airport reports (METAR)**, free, about once an hour. Only good as a sanity check.
+
+The one-minute archive at Iowa State is 12-36 hours late (history only).
+
+In money: the faster feed is worth about $1.70 a day more than the slow number at $10 bids, and $99 a
+month is about $3.30 a day. So a paid source only pays from roughly $25 bids up. Rough guess.
+The same thermometers going silent (Synoptic outage) hits every source at once; then Kalshi falls
+back to hourly airport reports and the cards simply make no bids (newest number too old).
+
 ## Traps
 
 - `live_data/events/{event}` for these rounds gives `v` as a bundle (`temp_f`, `status`), not a number.
