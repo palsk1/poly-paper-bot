@@ -78622,3 +78622,10 @@
 {"kind": "other", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXBIGGESTQUAKE-07DEC26-6.2", "track": "kalshi_patient", "ts": "2026-12-07T18:02:10Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXSPEECHAI-26DEC11-MINI", "track": "kalshi_patient", "ts": "2026-12-07T18:02:10Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXWTIW-26DEC1114-B87.50", "track": "kalshi_patient", "ts": "2026-12-07T18:02:10Z", "type": "kpatient_order"}
+{"outcome": "Draw", "pnl": -1.5015, "price": 0.0, "reason": "resolved", "title": "Will Burgos CF vs. C\u00e1diz CF end in a draw?", "token": "981822578107073703970750756341992131815245971762787730942714011160022089984", "track": "soccer_draw", "ts": "2026-12-07T18:04:47Z", "type": "paper_close"}
+{"fee": 0.0073, "outcome": "No", "price": 0.97, "shares": 5, "title": "S&P 500 (SPY) closes above $725 on December 7?", "token": "662503835961937153645209151038476372093641898508687628539583762860295061505", "track": "endgame_sell98", "ts": "2026-12-07T18:05:38Z", "type": "paper_buy"}
+{"filled": 10.0, "pnl": 0.4, "price": 0.96, "side": "no", "through": true, "ticker": "KXCOPPER15M-26DEC071300-00", "track": "kc_maker_fxmetal", "ts": "2026-12-07T18:05:44Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.46, "price": 0.95, "side": "no", "through": false, "ticker": "KXNATGAS15M-26DEC071300-00", "track": "kc_take_natgas", "ts": "2026-12-07T18:05:44Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.26, "price": 0.974, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC071300-00", "track": "kc_maker_mid_fast", "ts": "2026-12-07T18:05:44Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.23, "price": 0.977, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC071300-00", "track": "kc_maker_mid_fast", "ts": "2026-12-07T18:05:44Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.09, "price": 0.991, "side": "no", "through": true, "ticker": "KXETH15M-26DEC071300-00", "track": "kc_maker_mid_fast", "ts": "2026-12-07T18:05:44Z", "type": "kmaker_fill"}
