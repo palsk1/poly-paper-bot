@@ -76895,3 +76895,4 @@
 {"minutes_left": 5.0, "price": 0.989, "queue": 4.0, "shares": 10, "side": "no", "ticker": "KXSOL15M-26DEC070200-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-07T06:55:04Z", "type": "kmaker_order"}
 {"minutes_left": 5.0, "price": 0.968, "queue": 5.0, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC070200-00", "track": "kc_maker", "ts": "2026-12-07T06:55:04Z", "type": "kmaker_order"}
 {"minutes_left": 5.0, "price": 0.968, "queue": 5.0, "shares": 24, "side": "no", "ticker": "KXXRP15M-26DEC070200-00", "track": "kc_maker_pct", "ts": "2026-12-07T06:55:05Z", "type": "kmaker_order"}
+{"outcome": "No", "pnl": 0.0375, "price": 0.978, "reason": "take profit (now 99c), book", "title": "Will the highest temperature in Houston be between 64-65\u00b0F on December 7?", "token": "1286420371029023958108850963416334297347993219155798622846433888792496572161", "track": "endgame_sell98", "ts": "2026-12-07T06:57:34Z", "type": "paper_close"}
