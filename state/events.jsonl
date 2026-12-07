@@ -78313,3 +78313,24 @@
 {"minutes_left": 3.19, "price": 0.967, "queue": 5307.74, "shares": 26, "side": "yes", "ticker": "KXBTC15M-26DEC071100-00", "track": "kc_maker_pct", "ts": "2026-12-07T15:56:49Z", "type": "kmaker_order"}
 {"minutes_left": 3.19, "price": 0.958, "queue": 216.76, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC071100-00", "track": "kc_maker", "ts": "2026-12-07T15:56:49Z", "type": "kmaker_order"}
 {"minutes_left": 3.19, "price": 0.958, "queue": 216.76, "shares": 27, "side": "yes", "ticker": "KXETH15M-26DEC071100-00", "track": "kc_maker_pct", "ts": "2026-12-07T15:56:50Z", "type": "kmaker_order"}
+{"fee": 0.0073, "outcome": "Yes", "price": 0.97, "shares": 5, "title": "Will Amazon (AMZN) close above $250 on December 7?", "token": "567585885762583050737099571266995171643234717607514034777786324540022849536", "track": "endgame_sell98", "ts": "2026-12-07T16:02:16Z", "type": "paper_buy"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXGBPUSD15M-26DEC071100-30", "track": "kc_maker_fxmetal", "ts": "2026-12-07T16:02:30Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.3, "price": 0.97, "side": "no", "through": false, "ticker": "KXGBPUSD15M-26DEC071100-30", "track": "kc_maker_fxmetal_nolast", "ts": "2026-12-07T16:02:30Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.46, "price": 0.95, "side": "no", "through": false, "ticker": "KXNATGAS15M-26DEC071100-00", "track": "kc_take_natgas", "ts": "2026-12-07T16:02:30Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.33, "price": 0.967, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC071100-00", "track": "kc_maker", "ts": "2026-12-07T16:02:33Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": -9.58, "price": 0.958, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC071100-00", "track": "kc_maker", "ts": "2026-12-07T16:02:35Z", "type": "kmaker_fill"}
+{"filled": 26.0, "pnl": 0.858, "price": 0.967, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC071100-00", "track": "kc_maker_pct", "ts": "2026-12-07T16:02:35Z", "type": "kmaker_fill"}
+{"filled": 27.0, "pnl": -25.866, "price": 0.958, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC071100-00", "track": "kc_maker_pct", "ts": "2026-12-07T16:02:35Z", "type": "kmaker_fill"}
+{"player": "Andres Urrea", "price": 0.73, "set1": "6-4", "set2_games": 0, "shares": 34, "ticker": "KXATPCHALLENGERMATCH-26DEC07BINURR-URR", "track": "tennis_set", "ts": "2026-12-07T16:02:46Z", "type": "ktennis_buy"}
+{"kind": "other", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXSILVERW-26DEC1117-T50.99", "track": "kalshi_patient", "ts": "2026-12-07T16:03:01Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXUELTOTAL-26DEC10LPOFTC-6", "track": "kalshi_patient", "ts": "2026-12-07T16:03:01Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.92, "shares": 10, "side": "yes", "ticker": "KXITFWMATCH-26DEC07GIAAPI-API", "track": "kalshi_patient", "ts": "2026-12-07T16:03:01Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXHORMUZMAX-26DEC06-DEC05", "track": "kalshi_patient", "ts": "2026-12-07T16:03:01Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXNHLGOAL-26DEC07COLNYI-NYIBHORVAT14-2", "track": "kalshi_patient", "ts": "2026-12-07T16:03:01Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXMXCPIYOY-26DEC09-T4.2", "track": "kalshi_patient", "ts": "2026-12-07T16:03:01Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.92, "shares": 10, "side": "yes", "ticker": "KXEHSALES-26DEC09-T3.40", "track": "kalshi_patient", "ts": "2026-12-07T16:03:01Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXAFCCLGAME-26DEC08ALGALN-ALG", "track": "kalshi_patient", "ts": "2026-12-07T16:03:01Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.93, "shares": 10, "side": "yes", "ticker": "KXITFWMATCH-26DEC07HARTSE-TSE", "track": "kalshi_patient", "ts": "2026-12-07T16:03:01Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXNFLPASSINTPROT-26DEC07DALSEA-DALDPRESCOTT4-3", "track": "kalshi_patient", "ts": "2026-12-07T16:03:01Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXMICHELINLOSE-NYC14DEC26LOSE-DANIEL", "track": "kalshi_patient", "ts": "2026-12-07T16:03:01Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXUCLSCORE-26DEC08BARMCI-BAR4MCI2", "track": "kalshi_patient", "ts": "2026-12-07T16:03:01Z", "type": "kpatient_order"}
