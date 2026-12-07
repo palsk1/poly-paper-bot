@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-07T23:29:11Z",
- "last_window": "2026-12-07T23:30:00Z",
- "looks": 8122,
+ "last_look": "2026-12-07T23:44:06Z",
+ "last_window": "2026-12-07T23:45:00Z",
+ "looks": 8143,
  "orders": {
   "KXBNB15M-26DEC071745-45": {
    "ask": 0.96,
@@ -86,6 +86,27 @@
    "strike": 452.62,
    "ticker": "KXBNB15M-26DEC071830-30",
    "title": "BNB price up in next 15 mins? (Target Price: $452.62)"
+  },
+  "KXBNB15M-26DEC071845-45": {
+   "ask": 0.995,
+   "bid": 0.994,
+   "close": "2026-12-07T23:45:00Z",
+   "cost": 9.94,
+   "fast": true,
+   "front": false,
+   "minutes_left": 5.5,
+   "outcome": "no",
+   "placed": "2026-12-07T23:39:30Z",
+   "price": 0.994,
+   "queue": 15.01,
+   "series": "KXBNB15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "spot_z_usd": 2.42,
+   "strike": 454.07,
+   "ticker": "KXBNB15M-26DEC071845-45",
+   "title": "BNB price up in next 15 mins? (Target Price: $454.07)"
   },
   "KXBTC15M-26DEC071730-30": {
    "ask": 0.962,
@@ -192,6 +213,27 @@
    "ticker": "KXBTC15M-26DEC071830-30",
    "title": "BTC price up in next 15 mins? (Target Price: $47,801.57)"
   },
+  "KXBTC15M-26DEC071845-45": {
+   "ask": 0.987,
+   "bid": 0.986,
+   "close": "2026-12-07T23:45:00Z",
+   "cost": 9.86,
+   "fast": true,
+   "front": false,
+   "minutes_left": 5.5,
+   "outcome": "no",
+   "placed": "2026-12-07T23:39:31Z",
+   "price": 0.986,
+   "queue": 4269.42,
+   "series": "KXBTC15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "spot_z_usd": 2.24,
+   "strike": 47995.91,
+   "ticker": "KXBTC15M-26DEC071845-45",
+   "title": "BTC price up in next 15 mins? (Target Price: $47,995.91)"
+  },
   "KXDOGE15M-26DEC071715-15": {
    "ask": 0.956,
    "bid": 0.955,
@@ -254,6 +296,27 @@
    "strike": 0.049111,
    "ticker": "KXDOGE15M-26DEC071800-00",
    "title": "DOGE price up in next 15 mins? (Target Price: $0.0491113)"
+  },
+  "KXDOGE15M-26DEC071845-45": {
+   "ask": 0.988,
+   "bid": 0.985,
+   "close": "2026-12-07T23:45:00Z",
+   "cost": 9.86,
+   "fast": true,
+   "front": true,
+   "minutes_left": 5.5,
+   "outcome": "no",
+   "placed": "2026-12-07T23:39:32Z",
+   "price": 0.986,
+   "queue": 0,
+   "series": "KXDOGE15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "spot_z_usd": 1.85,
+   "strike": 0.049017,
+   "ticker": "KXDOGE15M-26DEC071845-45",
+   "title": "DOGE price up in next 15 mins? (Target Price: $0.0490172)"
   },
   "KXETH15M-26DEC071715-15": {
    "ask": 0.968,
@@ -360,6 +423,27 @@
    "ticker": "KXETH15M-26DEC071830-30",
    "title": "ETH price up in next 15 mins? (Target Price: $1,455.74)"
   },
+  "KXETH15M-26DEC071845-45": {
+   "ask": 0.993,
+   "bid": 0.992,
+   "close": "2026-12-07T23:45:00Z",
+   "cost": 9.92,
+   "fast": true,
+   "front": false,
+   "minutes_left": 5.5,
+   "outcome": "no",
+   "placed": "2026-12-07T23:39:33Z",
+   "price": 0.992,
+   "queue": 1.0,
+   "series": "KXETH15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "spot_z_usd": 2.17,
+   "strike": 1459.0,
+   "ticker": "KXETH15M-26DEC071845-45",
+   "title": "ETH price up in next 15 mins? (Target Price: $1,459.00)"
+  },
   "KXHYPE15M-26DEC071715-15": {
    "ask": 0.971,
    "bid": 0.962,
@@ -443,6 +527,27 @@
    "strike": 58.117,
    "ticker": "KXHYPE15M-26DEC071815-15",
    "title": "HYPE price up in next 15 mins? (Target Price: $58.1170)"
+  },
+  "KXHYPE15M-26DEC071845-45": {
+   "ask": 0.995,
+   "bid": 0.994,
+   "close": "2026-12-07T23:45:00Z",
+   "cost": 9.94,
+   "fast": true,
+   "front": false,
+   "minutes_left": 5.5,
+   "outcome": "no",
+   "placed": "2026-12-07T23:39:33Z",
+   "price": 0.994,
+   "queue": 501.92,
+   "series": "KXHYPE15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "spot_z_usd": 2.26,
+   "strike": 58.3498,
+   "ticker": "KXHYPE15M-26DEC071845-45",
+   "title": "HYPE price up in next 15 mins? (Target Price: $58.3498)"
   },
   "KXSOL15M-26DEC071745-45": {
    "ask": 0.955,
@@ -528,6 +633,27 @@
    "ticker": "KXSOL15M-26DEC071830-30",
    "title": "SOL price up in next 15 mins? (Target Price: $59.3977)"
   },
+  "KXSOL15M-26DEC071845-45": {
+   "ask": 0.987,
+   "bid": 0.985,
+   "close": "2026-12-07T23:45:00Z",
+   "cost": 9.86,
+   "fast": true,
+   "front": true,
+   "minutes_left": 4.5,
+   "outcome": "no",
+   "placed": "2026-12-07T23:40:35Z",
+   "price": 0.986,
+   "queue": 0,
+   "series": "KXSOL15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "spot_z_usd": 1.53,
+   "strike": 59.6247,
+   "ticker": "KXSOL15M-26DEC071845-45",
+   "title": "SOL price up in next 15 mins? (Target Price: $59.6247)"
+  },
   "KXXRP15M-26DEC071715-15": {
    "ask": 0.997,
    "bid": 0.996,
@@ -590,6 +716,27 @@
    "strike": 0.793,
    "ticker": "KXXRP15M-26DEC071830-30",
    "title": "XRP price up in next 15 mins? (Target Price: $0.7930)"
+  },
+  "KXXRP15M-26DEC071845-45": {
+   "ask": 0.995,
+   "bid": 0.994,
+   "close": "2026-12-07T23:45:00Z",
+   "cost": 9.94,
+   "fast": true,
+   "front": false,
+   "minutes_left": 5.5,
+   "outcome": "no",
+   "placed": "2026-12-07T23:39:35Z",
+   "price": 0.994,
+   "queue": 14.0,
+   "series": "KXXRP15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "spot_z_usd": 2.35,
+   "strike": 0.7952,
+   "ticker": "KXXRP15M-26DEC071845-45",
+   "title": "XRP price up in next 15 mins? (Target Price: $0.7952)"
   }
  }
 }
