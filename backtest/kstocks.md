@@ -201,6 +201,22 @@ says" = how many losses the prices paid for):
   price but a bundle of readings, so the cushion can't be worked out the same way and the download crashed on it
   (fixed: `live_idx` now skips them). They need their own dig with a weather source.
 
+## Fresh days, 28 Nov to 5 Dec (added 7 Dec)
+
+Nine days the settings never saw, $10 bets, same counting:
+
+| Rule | Bets | Lost | Total | A day | Verdict |
+|---|---|---|---|---|---|
+| Oil, real rule | 263 | 5 | -$2.16 | -$0.24 | Behind, but could be bad luck |
+| Natural gas, buy now (cushion 1.5) | 342 | 14 | -$11.93 | -$1.33 | Behind, but could be bad luck |
+| Natural gas, real rule (waiting bid) | 85 | 2 | +$0.66 | +$0.07 | Ahead, but could be luck |
+
+Both leads were slightly behind on the fresh days. Nine days is too few to call either way (oil lost 5 bets where about
+3 would be usual), but it is not the confirmation we hoped for. The same download also reached further back (WTI to
+31 Jul, gas to 27 Aug): over all older days oil made +$123.98 on 2,260 bets (26 lost) and gas buy-now +$167.38 on 3,126
+bets (99 lost), so the long record is still ahead, with quieter early months (about +$1.06 and +$1.80 a day).
+The paper cards are the real test.
+
 ## What Jan picked (7 Dec)
 
 "All three." Paper cards since 7 Dec, $100 pot, $10 bets, looking every 15 seconds: `kc_maker_oil` (Brent, WTI, the
