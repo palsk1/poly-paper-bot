@@ -4985,6 +4985,84 @@
    "verdict": "Ahead, but could be luck",
    "status": "history test only",
    "src": "outside/krakenbot.py r3_lock"
+  },
+  {
+   "id": "real_kalshi_bid_rule_on_hourly_temperature_rounds_4_cities_1",
+   "date": "2026-12-07",
+   "what": "Real Kalshi bid rule on hourly temperature rounds (4 cities), $10 bids, tape fills",
+   "tries": 1,
+   "bets": 1391,
+   "groups": 753,
+   "per100": 0.97,
+   "floor100": 0.05,
+   "verdict": "Looks real",
+   "status": "dropped",
+   "src": "wxhour.py run, backtest/wxhour.md"
+  },
+  {
+   "id": "hourly_temperature_best_first_half_setting_15_to_1_min_bid_9",
+   "date": "2026-12-07",
+   "what": "Hourly temperature, best first-half setting (15 to 1 min, bid 90c+, cushion 1.5 on feed+drift, front), fresh half, $10",
+   "tries": 639,
+   "bets": 2207,
+   "groups": 538,
+   "per100": 0.98,
+   "floor100": -0.53,
+   "verdict": "Promising, needs more bets",
+   "status": "dropped",
+   "src": "wxhour.py run, backtest/wxhour.md"
+  },
+  {
+   "id": "hourly_temperature_real_rule_on_kalshi_s_number_10",
+   "date": "2026-12-07",
+   "what": "Hourly temperature: real rule on Kalshi's number, $10",
+   "tries": 1224,
+   "bets": 1391,
+   "groups": 753,
+   "per100": 0.97,
+   "floor100": -0.04,
+   "verdict": "Promising, needs more bets",
+   "status": "lead",
+   "src": "wxhour.py run, backtest/wxhour.md"
+  },
+  {
+   "id": "hourly_temperature_real_rule_on_the_per_station_feed_10",
+   "date": "2026-12-07",
+   "what": "Hourly temperature: real rule on the per-station feed, $10",
+   "tries": 1224,
+   "bets": 1817,
+   "groups": 848,
+   "per100": 1.21,
+   "floor100": 0.32,
+   "verdict": "Looks real",
+   "status": "lead",
+   "src": "wxhour.py run, backtest/wxhour.md"
+  },
+  {
+   "id": "hourly_temperature_per_station_feed_cushion_1_5_with_drift_9",
+   "date": "2026-12-07",
+   "what": "Hourly temperature: per-station feed, cushion 1.5 with drift, 90c+, 10 to 1 min, $10",
+   "tries": 1224,
+   "bets": 4218,
+   "groups": 1051,
+   "per100": 1.21,
+   "floor100": 0.21,
+   "verdict": "Looks real",
+   "status": "lead",
+   "src": "wxhour.py run, backtest/wxhour.md"
+  },
+  {
+   "id": "hourly_temperature_no_cushion_90c_1c_in_front_6_to_1_min_10",
+   "date": "2026-12-07",
+   "what": "Hourly temperature: no cushion, 90c+, 1c in front, 6 to 1 min, $10",
+   "tries": 1224,
+   "bets": 4926,
+   "groups": 1059,
+   "per100": 0.7,
+   "floor100": -0.42,
+   "verdict": "Promising, needs more bets",
+   "status": "lead",
+   "src": "wxhour.py run, backtest/wxhour.md"
   }
  ]
 }

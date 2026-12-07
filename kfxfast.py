@@ -2,7 +2,9 @@
 and kc_maker_mid_fast (Jan, 3 Dec: "Go": the lower bar of kc_maker_mid with the real bot's looking speed, on crypto)
 and kc_maker_fxmetal_nolast (Jan, 3 Dec: kc_maker_fxmetal without bids in the last 1.5 minutes, backtest/fxloss.md)
 and kc_maker_oil, kc_maker_fxmetal_nosmall, kc_take_natgas (Jan, 7 Dec: "All three", backtest/kstocks.md; the last
-one buys from a real seller instead of waiting, bot.kmaker_take).
+one buys from a real seller instead of waiting, bot.kmaker_take)
+and kc_maker_temp, kc_maker_temp_slow (Jan, 7 Dec: "Build both paper cards": Kalshi's hourly temperature rounds, the
+cushion on Kalshi's free per-thermometer feed and on its slow finished number, bot.kmaker_wz, backtest/wxhour.md).
 Both ride in the same job, each with its own file and its own thread, so nothing new runs on GitHub.
 
 The main paper bot only looks every 5 minutes, so on Kalshi's 15-minute currency and metals windows it sees each
@@ -67,6 +69,7 @@ def look(d, track=TRACK, clear=True):
     if clear:
         bot._kmaker_spot.clear()      # these caches are meant for one 5-minute run; here every look needs fresh prices
         bot._kmaker_kidx.clear()
+        bot._kmaker_wx.clear()
     orders = d.setdefault("orders", {})
     fake = {track: {"orders": {}, "done": list(orders), "cash": 1e9, "unlimited": True, "positions": {},
                     "peak_open_cost": 0.0, "skipped_no_cash": 0, "closed": [], "deposited": 0.0, "refills": 0}}
@@ -87,6 +90,7 @@ def look_all(ds):
     bot.log_event = quiet_log
     bot._kmaker_spot.clear()
     bot._kmaker_kidx.clear()
+    bot._kmaker_wx.clear()
 
     def one(n):
         try:
