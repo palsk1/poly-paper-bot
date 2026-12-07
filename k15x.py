@@ -319,6 +319,11 @@ def live_idx(ev):
 
 
 def fetch(arg=None):
+    """`fetch S1,S2 [YYYYMMDD]`: the optional date reaches back further than 1 Oct (7 Dec, small metals: probe
+    nfx_k15x_fetch_KXCOPPER15M_20260801). Kalshi's own settle number goes back about 125 days."""
+    global START
+    if len(sys.argv) > 3 and sys.argv[3].isdigit():
+        START = int(dt.datetime.strptime(sys.argv[3], "%Y%m%d").replace(tzinfo=UTC).timestamp())
     t_go = time.time()
     names = [x for x in (arg.split(",") if arg else TARGETS)]
     budget = float(os.environ.get("K15X_MIN", "150")) * 60
