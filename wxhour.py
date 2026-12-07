@@ -165,6 +165,261 @@ def fetch(arg=None):
             break
 
 
+# ================================================================ replay
+MINS = (15, 10, 8, 6, 5, 4, 3, 2, 1)
+LAG_K, LAG_R = 6, 1     # minutes: Kalshi's public number is 5-6 minutes behind; a direct station feed about 1
+EPS = 1e-9
+NAMES = {"KXTEMPNYCHS": "New York", "KXTEMPMIAH": "Miami", "KXTEMPLAXHS": "Los Angeles", "KXTEMPCHIHS": "Chicago"}
+
+
+def load(series):
+    ms = k15x.rj(wp(series, "markets"), []) or []
+    cs = k15x.rj(wp(series, "candles"), {}) or {}
+    tr = k15x.rj(wp(series, "trades"), {}) or {}
+    ix = k15x.rj(wp(series, "idx"), {}) or {}
+    ws = []
+    for m in ms:
+        c = {r[0]: r[1:] for r in cs.get(m["t"]) or [] if r and r[0]}
+        if not c or m["t"] not in tr or m.get("strike") is None:
+            continue
+        kc.fix_cents(c)
+        kv = {int(k): v[0] for k, v in (ix.get(m["ev"]) or {}).items()}
+        ws.append({**m, "c": c, "tr": tr[m["t"]], "kv": kv})
+    return ws
+
+
+def cushion(kv, t, lag, close, strike, side):
+    """(plain, with drift, degrees): how many usual moves the newest KNOWN temperature (minute <= t - lag) sits on our
+    side of the rung, for the minutes still to go until the full hour. Drift = the last 30 minutes' trend carried on."""
+    k = (int(t) - 60 * lag) // 60 * 60
+    for _ in range(10):
+        if k in kv:
+            break
+        k -= 60
+    else:
+        return None, None, None
+    d = [kv[k - 60 * i] - kv[k - 60 * (i + 1)] for i in range(60) if (k - 60 * i) in kv and (k - 60 * (i + 1)) in kv]
+    if len(d) < 30:
+        return None, None, None
+    h = max((close - k) / 60.0, 0.5)
+    sd = (sum(x * x for x in d) / len(d)) ** 0.5 * h ** 0.5
+    if sd <= 0:
+        sd = 0.02 * h ** 0.5
+    sign = 1 if side == "yes" else -1
+    slope = (kv[k] - kv[k - 1800]) / 30.0 if (k - 1800) in kv else 0.0
+    gap = (kv[k] - strike) * sign
+    return gap / sd, (kv[k] + slope * h - strike) * sign / sd, gap
+
+
+def table(series):
+    """One row per rung and minute left: side, best bid / ask, cushions (Kalshi's late number and a 1-minute-late
+    station feed, plain and with drift), contracts sold under / at the bid / 1c above after that minute, and the
+    first real buy of that side in the next 60 s. Cached as a pickle."""
+    import pickle
+    path = os.path.join(CACHE, f"table_{series}.pkl")
+    src = wp(series, "trades")
+    if os.path.exists(path) and os.path.exists(src) and os.path.getmtime(path) > os.path.getmtime(src):
+        return pickle.load(open(path, "rb"))
+    out = []
+    for w in load(series):
+        tab = {}
+        tr = w["tr"] or []
+        for m in MINS:
+            t = w["close"] - 60 * m
+            row = w["c"].get(t)
+            side = k15x.leader(row) if row else None
+            if not side:
+                continue
+            bid, ask, _, _ = kc.side_view(row, side)
+            lt = eq = eq1 = 0.0
+            hit = None
+            sell, buy = ("n", "y") if side == "yes" else ("y", "n")
+            for ts, yp, n, tk in tr:
+                if ts <= t:
+                    continue
+                px = yp if side == "yes" else 1 - yp
+                if tk == sell:
+                    if px < bid - EPS:
+                        lt += n
+                    elif px <= bid + EPS:
+                        eq += n
+                    elif px <= bid + 0.01 + EPS:
+                        eq1 += n
+                elif tk == buy and ts < t + 60:
+                    if hit is None:
+                        hit = [px, 0.0, ts]
+                    if int(ts) == int(hit[2]) and abs(px - hit[0]) < EPS:
+                        hit[1] += n
+            zk, zkd, gk = cushion(w["kv"], t, LAG_K, w["close"], w["strike"], side)
+            zr, zrd, gr = cushion(w["kv"], t, LAG_R, w["close"], w["strike"], side)
+            tab[m] = (side, bid, ask, (zk, zkd, zr, zrd, gk, gr), lt, eq, eq1, hit[0] if hit else None, hit[1] if hit else 0.0)
+        if tab:
+            out.append({"tk": w["t"], "s": series, "close": w["close"], "res": w["res"], "tab": tab, "strike": w["strike"],
+                        "settle": w.get("settle"), "end": w["kv"].get(w["close"])})
+    pickle.dump(out, open(path, "wb"))
+    return out
+
+
+CUSH = {"kalshi": 0, "kalshi+drift": 1, "station": 2, "station+drift": 3, "kalshi degrees": 4, "station degrees": 5}
+
+
+def rows_of(tabs, start, end, level, bar, style, cush="kalshi"):
+    """The first minute from `start` down to `end` where the rung fits: one bet per rung."""
+    ci = CUSH[cush]
+    out = []
+    for w in tabs:
+        for m in MINS:
+            if m > start or m < end:
+                continue
+            r = w["tab"].get(m)
+            if not r:
+                continue
+            side, bid, ask, zs, lt, eq, eq1, hpx, hn = r
+            z = zs[ci]
+            if bid < level - EPS or bid >= 1 - EPS or (bar is not None and (z is None or z < bar)):
+                continue
+            if style == "take":
+                if hpx is None or hpx > 0.99 + EPS or hpx < level - EPS:
+                    continue
+                price, sold = hpx, hn
+            elif style == "front" and bid + 0.01 < ask - EPS:
+                price, sold = round(bid + 0.01, 2), lt + eq + eq1
+            else:
+                price, sold = bid, lt
+            out.append({"tk": w["tk"], "s": w["s"], "t": w["close"] - 60 * m, "close": w["close"], "side": side, "price": price,
+                        "sold": sold, "won": w["res"] == side, "z": z, "m": m, "taker": style == "take"})
+            break
+    return out
+
+
+def line(rows, days, usd=10):
+    import collections
+    bs = k15x.bets_of(rows, usd)
+    n, lost, cost, pnl, per = k15x.card(bs)
+    byday = collections.defaultdict(float)
+    for b in bs:
+        byday[int(b["t"]) // 86400] += b["pay"] - b["cost"]
+    return (f"{n} bets, {lost} lost, {k15x.money(pnl)} total, {k15x.money(pnl / max(days, 1))} a day, "
+            f"{k15x.money(per)} per $100, worst day {k15x.money(min(byday.values()) if byday else 0)}"), bs, pnl
+
+
+def name_of(g):
+    return f"{g[0]} to {g[1]} min, bid {g[2] * 100:.0f}c+, cushion {g[3] or 'none'}{'' if g[3] is None else ' on ' + g[5]}, {g[4]}"
+
+
+def run(arg=None):
+    """Tables for backtest/wxhour.md: what the rounds look like, how often a late favourite flips, the real bot's bid,
+    a grid of settings (first half of the days picks, second half checks), and what a faster weather feed would add."""
+    import exam
+    log = arg == "log"
+    tabs = {s: table(s) for s in SERIES}
+    allt = [w for s in SERIES for w in tabs[s]]
+    if not allt:
+        P("no data")
+        return
+    d0, d1 = min(w["close"] for w in allt) // 86400, max(w["close"] for w in allt) // 86400
+    days = d1 - d0 + 1
+    mid = (d0 + d1 + 1) // 2 * 86400
+    P(f"{len(allt)} traded rungs, {len({(w['s'], w['close']) for w in allt})} city-hours, {k15x.iso(d0 * 86400)[:10]} to {k15x.iso(d1 * 86400)[:10]} ({days} days)")
+    for s in SERIES:
+        t = tabs[s]
+        chk = [(w["end"], w["settle"]) for w in t if w["end"] is not None and w["settle"] is not None]
+        same = sum(1 for a, b in chk if abs(a - b) < 0.011)
+        P(f"  {NAMES[s]}: {len(t)} rungs, {len({w['close'] for w in t})} hours; index at the full hour = settle value in {same} of {len(chk)}")
+    P("\n## How often does the leading side lose? (all four cities, by minutes left and best bid)")
+    P("| Minutes left | Bid 85-89c | 90-94c | 95-96c | 97-98c | 99c |")
+    P("|---|---|---|---|---|---|")
+    for m in MINS:
+        cells = []
+        for lo, hi in ((0.85, 0.895), (0.90, 0.945), (0.95, 0.965), (0.97, 0.985), (0.99, 0.995)):
+            g = [w for w in allt if m in w["tab"] and lo - EPS <= w["tab"][m][1] <= hi]
+            lost = sum(1 for w in g if w["res"] != w["tab"][m][0])
+            cells.append(f"{lost} of {len(g)}" + (f" (1 in {len(g) / lost:.0f})" if lost else ""))
+        P(f"| {m} | " + " | ".join(cells) + " |")
+    P("\n## Where is the temperature when a 95c+ side still loses? (4 minutes left)")
+    for name, gi in (("Kalshi's number (6 min old)", 4), ("station feed (1 min old)", 5)):
+        g = [(w["tab"][4][3][gi], w["res"] == w["tab"][4][0]) for w in allt
+             if 4 in w["tab"] and w["tab"][4][1] >= 0.95 - EPS and w["tab"][4][3][gi] is not None]
+        P(f"{name}: degrees on our side of the rung -> lost of bets")
+        for lo, hi in ((-9, 0), (0, 0.25), (0.25, 0.5), (0.5, 1), (1, 2), (2, 99)):
+            gg = [ok for d, ok in g if lo <= d < hi]
+            P(f"  {lo} to {hi}: {sum(1 for ok in gg if not ok)} of {len(gg)}")
+    live = (5, 1, 0.95, 2.3, "front", "kalshi")
+    P("\n## The real bot's bid (5 to 1 min left, best bid 95c+, 1c in front, cushion 2.3 on Kalshi's number), $10 bids")
+    for s in SERIES + ["ALL"]:
+        t = allt if s == "ALL" else tabs[s]
+        P(f"- {NAMES.get(s, 'All four')}: {line(rows_of(t, *live), days)[0]}")
+    for usd in (4, 20, 50):
+        P(f"- All four at ${usd} bids: {line(rows_of(allt, *live), days, usd)[0]}")
+    c = exam.score(line(rows_of(allt, *live), days)[1], "Real Kalshi bid rule on hourly temperature rounds (4 cities), $10 bids, tape fills",
+                   tries=1, src="wxhour.py run, backtest/wxhour.md", status="dropped", log=log, quiet=True)
+    P(f"  exam: {c['verdict']}")
+    grid = [(a, b, lv, bar, st, cu) for a in (15, 10, 6, 3) for b in (1, 2) if a >= b for lv in (0.90, 0.95, 0.97)
+            for st in ("front", "join", "take")
+            for bar, cu in [(None, "kalshi")] + [(x, y) for x in (1.5, 2.3, 3.0, 4.0) for y in ("kalshi", "kalshi+drift", "station", "station+drift")]]
+    P(f"\n## Settings grid: {len(grid)} settings; first half of the days picks, second half checks ($10 bids, all four cities)")
+    h1 = [w for w in allt if w["close"] < mid]
+    h2 = [w for w in allt if w["close"] >= mid]
+    dh1, dh2 = (mid // 86400 - d0), (d1 - mid // 86400 + 1)
+    res = []
+    for g in grid:
+        r1, b1, p1 = line(rows_of(h1, *g), dh1)
+        r2, b2, p2 = line(rows_of(h2, *g), dh2)
+        res.append((g, len(b1), p1 / max(dh1, 1), len(b2), p2 / max(dh2, 1), r1, r2))
+    for label, pick in (("Kalshi's own number only (what our bot could do today)", lambda g: "station" not in g[5]),
+                        ("with a 1-minute-late station feed (best case for a weather source)", lambda g: "station" in g[5])):
+        P(f"\n### {label}")
+        sub = [r for r in res if pick(r[0]) and r[1] >= 60]
+        sub.sort(key=lambda r: -r[2])
+        P("| Setting | First half: bets | a day | Second half: bets | a day |")
+        P("|---|---|---|---|---|")
+        for g, n1, a1, n2, a2, _, _ in sub[:10]:
+            P(f"| {name_of(g)} | {n1} | {k15x.money(a1)} | {n2} | {k15x.money(a2)} |")
+        both = [r for r in sub if r[2] > 0 and r[4] > 0]
+        P(f"{len(sub)} settings with 60+ first-half bets; ahead in the first half {sum(1 for r in sub if r[2] > 0)}, "
+          f"ahead in both halves {len(both)}; of the first-half top 10, ahead in the second half: {sum(1 for r in sub[:10] if r[4] > 0)}")
+        if sub:
+            g = sub[0][0]
+            c = exam.score(line(rows_of(h2, *g), dh2)[1], f"Hourly temperature, best first-half setting ({name_of(g)}), fresh half, $10",
+                           tries=len(sub), prereg=True, src="wxhour.py run, backtest/wxhour.md", status="dropped", log=log, quiet=True)
+            P(f"Best first-half setting on the fresh half: {sub[0][6]}; exam: {c['verdict']}")
+    P("\n## Same bid, Kalshi's late number against a station feed (whole period, 5 to 1 min, 95c+, 1c in front)")
+    for bar in (1.5, 2.3, 3.0, 4.0):
+        for cu in ("kalshi", "station", "kalshi+drift", "station+drift"):
+            P(f"- cushion {bar} on {cu}: {line(rows_of(allt, 5, 1, 0.95, bar, 'front', cu), days)[0]}")
+    P("\n## Backward look: who was right late? Every real trade of the last 10 minutes")
+    buyers()
+
+
+def buyers():
+    """Every real trade in the last 10 minutes: the side that was in a hurry (taker) and the side that waited."""
+    P("| Minutes left | Price paid by the buyer in a hurry | Contracts | Hurry side per $100 (after fee) | Waiting side per $100 |")
+    P("|---|---|---|---|---|")
+    agg = {}
+    for s in SERIES:
+        for w in load(s):
+            for ts, yp, n, tk in w["tr"]:
+                left = (w["close"] - ts) / 60
+                if left < 0 or left > 10 or tk not in ("y", "n"):
+                    continue
+                px = yp if tk == "y" else 1 - yp
+                won = (w["res"] == "yes") == (tk == "y")
+                mb = "10-5" if left > 5 else "5-2" if left > 2 else "2-0"
+                pb = "under 50c" if px < 0.5 else "50-80c" if px < 0.8 else "80-95c" if px < 0.95 else "95-99c"
+                a = agg.setdefault((mb, pb), [0.0, 0.0, 0.0, 0.0, 0.0])
+                f = 0.07 * n * px * (1 - px)
+                a[0] += n
+                a[1] += n * px + f
+                a[2] += n if won else 0.0
+                a[3] += n * (1 - px)
+                a[4] += 0.0 if won else n
+    for mb in ("10-5", "5-2", "2-0"):
+        for pb in ("under 50c", "50-80c", "80-95c", "95-99c"):
+            a = agg.get((mb, pb))
+            if a and a[1] > 0 and a[3] > 0:
+                P(f"| {mb} | {pb} | {a[0]:,.0f} | {k15x.money((a[2] - a[1]) / a[1] * 100)} | {k15x.money((a[4] - a[3]) / a[3] * 100)} |")
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "look"
-    {"look": look, "fetch": fetch}[cmd](*sys.argv[2:3])
+    {"look": look, "fetch": fetch, "run": run}[cmd](*sys.argv[2:3])
