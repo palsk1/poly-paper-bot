@@ -5063,6 +5063,19 @@
    "verdict": "Promising, needs more bets",
    "status": "lead",
    "src": "wxhour.py run, backtest/wxhour.md"
+  },
+  {
+   "id": "kc_maker_fxmetal_rule_15_s_loop_replay_cushion_2_3_10_on_kal",
+   "date": "2026-12-07",
+   "what": "kc_maker_fxmetal rule (15-s loop replay, cushion 2.3, $10) on Kalshi Palladium 15-minute rounds",
+   "tries": 3,
+   "bets": 837,
+   "groups": 837,
+   "per100": 0.27,
+   "floor100": -1.63,
+   "verdict": "Ahead, but could be luck",
+   "status": "dropped",
+   "src": "k15x.py metals, backtest/smallmetals.md"
   }
  ]
 }
