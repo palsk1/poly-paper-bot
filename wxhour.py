@@ -216,7 +216,7 @@ def table(series):
     station feed, plain and with drift), contracts sold under / at the bid / 1c above after that minute, and the
     first real buy of that side in the next 60 s. Cached as a pickle."""
     import pickle
-    path = os.path.join(CACHE, f"table_{series}.pkl")
+    path = os.path.join(CACHE, f"table2_{series}.pkl")
     src = wp(series, "trades")
     if os.path.exists(path) and os.path.exists(src) and os.path.getmtime(path) > os.path.getmtime(src):
         return pickle.load(open(path, "rb"))
@@ -252,15 +252,17 @@ def table(series):
                         hit[1] += n
             zk, zkd, gk = cushion(w["kv"], t, LAG_K, w["close"], w["strike"], side)
             zr, zrd, gr = cushion(w["kv"], t, LAG_R, w["close"], w["strike"], side)
-            tab[m] = (side, bid, ask, (zk, zkd, zr, zrd, gk, gr), lt, eq, eq1, hit[0] if hit else None, hit[1] if hit else 0.0)
+            lags = tuple(cushion(w["kv"], t, L, w["close"], w["strike"], side)[0] for L in (2, 3, 4, 5))
+            tab[m] = (side, bid, ask, (zk, zkd, zr, zrd, gk, gr) + lags, lt, eq, eq1, hit[0] if hit else None, hit[1] if hit else 0.0)
         if tab:
-            out.append({"tk": w["t"], "s": series, "close": w["close"], "res": w["res"], "tab": tab, "strike": w["strike"],
+            out.append({"tk": w["t"], "s": series, "close": w["close"], "res": w["res"], "tab": tab, "strike": w["strike"], "vol": w["vol"],
                         "settle": w.get("settle"), "end": w["kv"].get(w["close"])})
     pickle.dump(out, open(path, "wb"))
     return out
 
 
-CUSH = {"kalshi": 0, "kalshi+drift": 1, "station": 2, "station+drift": 3, "kalshi degrees": 4, "station degrees": 5}
+CUSH = {"kalshi": 0, "kalshi+drift": 1, "station": 2, "station+drift": 3, "kalshi degrees": 4, "station degrees": 5,
+        "2 min late": 6, "3 min late": 7, "4 min late": 8, "5 min late": 9}
 
 
 def rows_of(tabs, start, end, level, bar, style, cush="kalshi"):
@@ -312,8 +314,14 @@ def run(arg=None):
     a grid of settings (first half of the days picks, second half checks), and what a faster weather feed would add."""
     import exam
     log = arg == "log"
-    tabs = {s: table(s) for s in SERIES}
+    tabs = {s: table(s) for s in SERIES if os.path.exists(wp(s, "trades"))}
+    for s in SERIES:
+        tabs.setdefault(s, [])
+    every = sum(len(t) for t in tabs.values())
+    # Kalshi keeps its temperature number for about the last 44 days only: the test uses the hours that have it
+    tabs = {s: [w for w in t if w["end"] is not None] for s, t in tabs.items()}
     allt = [w for s in SERIES for w in tabs[s]]
+    P(f"traded rungs downloaded: {every}; with Kalshi's temperature number: {len(allt)}")
     if not allt:
         P("no data")
         return
@@ -387,39 +395,135 @@ def run(arg=None):
     for bar in (1.5, 2.3, 3.0, 4.0):
         for cu in ("kalshi", "station", "kalshi+drift", "station+drift"):
             P(f"- cushion {bar} on {cu}: {line(rows_of(allt, 5, 1, 0.95, bar, 'front', cu), days)[0]}")
+    P("\n## How late may the weather feed be? (5 to 1 min, 95c+, 1c in front, cushion 2.3, $10 bids)")
+    for cu in ("station", "2 min late", "3 min late", "4 min late", "5 min late", "kalshi"):
+        r1 = line(rows_of(h1, 5, 1, 0.95, 2.3, "front", cu), dh1)[0]
+        r2 = line(rows_of(h2, 5, 1, 0.95, 2.3, "front", cu), dh2)[0]
+        P(f"- {'1 min late' if cu == 'station' else '6 min late (Kalshi)' if cu == 'kalshi' else cu}: first half {r1} | second half {r2}")
+    P("\n## Plain versions, no cushion at all (6 to 1 min left, $10 bids): first half | second half")
+    for lv in (0.90, 0.95, 0.97):
+        for st in ("front", "join", "take"):
+            g = (6, 1, lv, None, st, "kalshi")
+            P(f"- bid {lv * 100:.0f}c+, {st}: {line(rows_of(h1, *g), dh1)[0]} | {line(rows_of(h2, *g), dh2)[0]}")
+    P("\n## Candidates at other bid sizes (whole period)")
+    for nm, g in (("real rule on Kalshi's number", live), ("real rule on a 1-minute-late feed", (5, 1, 0.95, 2.3, "front", "station")),
+                  ("no cushion, 90c+, 1c in front, 6 to 1 min", (6, 1, 0.90, None, "front", "kalshi"))):
+        for usd in (10, 20, 50, 100):
+            P(f"- {nm}, ${usd}: {line(rows_of(allt, *g), days, usd)[0]}")
+        bs = line(rows_of(allt, *g), days)[1]
+        c = exam.score(bs, f"Hourly temperature: {nm}, $10", tries=len(grid), src="wxhour.py run, backtest/wxhour.md", status="lead", log=log, quiet=True)
+        import collections
+        wk = collections.defaultdict(float)
+        for b in bs:
+            wk[int(b["t"]) // (7 * 86400)] += b["pay"] - b["cost"]
+        P(f"  exam: {c['verdict']}; weeks ahead {sum(1 for v in wk.values() if v > 0)} of {len(wk)}: " + ", ".join(k15x.money(v, 0) for _, v in sorted(wk.items())))
     P("\n## Backward look: who was right late? Every real trade of the last 10 minutes")
     buyers()
 
 
 def buyers():
-    """Every real trade in the last 10 minutes: the side that was in a hurry (taker) and the side that waited."""
-    P("| Minutes left | Price paid by the buyer in a hurry | Contracts | Hurry side per $100 (after fee) | Waiting side per $100 |")
-    P("|---|---|---|---|---|")
+    """Every real trade in the last 10 minutes, both parties: each by the price it paid for its own side, and whether
+    it was the one in a hurry (crossed the gap, pays the fee) or the one whose waiting order was hit (no fee)."""
+    P("| Minutes left | Own side bought at | In a hurry: contracts | per $100 after fee | Waiting: contracts | per $100 |")
+    P("|---|---|---|---|---|---|")
     agg = {}
     for s in SERIES:
+        if not os.path.exists(wp(s, "trades")):
+            continue
         for w in load(s):
             for ts, yp, n, tk in w["tr"]:
                 left = (w["close"] - ts) / 60
                 if left < 0 or left > 10 or tk not in ("y", "n"):
                     continue
-                px = yp if tk == "y" else 1 - yp
-                won = (w["res"] == "yes") == (tk == "y")
                 mb = "10-5" if left > 5 else "5-2" if left > 2 else "2-0"
-                pb = "under 50c" if px < 0.5 else "50-80c" if px < 0.8 else "80-95c" if px < 0.95 else "95-99c"
-                a = agg.setdefault((mb, pb), [0.0, 0.0, 0.0, 0.0, 0.0])
-                f = 0.07 * n * px * (1 - px)
-                a[0] += n
-                a[1] += n * px + f
-                a[2] += n if won else 0.0
-                a[3] += n * (1 - px)
-                a[4] += 0.0 if won else n
+                for side, px in (("y", yp), ("n", 1 - yp)):
+                    won = (w["res"] == "yes") == (side == "y")
+                    pb = "under 50c" if px < 0.5 else "50-80c" if px < 0.8 else "80-90c" if px < 0.9 else "90-95c" if px < 0.95 else "95-99c"
+                    hurry = tk == side
+                    a = agg.setdefault((mb, pb, hurry), [0.0, 0.0, 0.0])
+                    a[0] += n
+                    a[1] += n * px + (0.07 * n * px * (1 - px) if hurry else 0.0)
+                    a[2] += n if won else 0.0
     for mb in ("10-5", "5-2", "2-0"):
-        for pb in ("under 50c", "50-80c", "80-95c", "95-99c"):
-            a = agg.get((mb, pb))
-            if a and a[1] > 0 and a[3] > 0:
-                P(f"| {mb} | {pb} | {a[0]:,.0f} | {k15x.money((a[2] - a[1]) / a[1] * 100)} | {k15x.money((a[4] - a[3]) / a[3] * 100)} |")
+        for pb in ("under 50c", "50-80c", "80-90c", "90-95c", "95-99c"):
+            h, q = agg.get((mb, pb, True)), agg.get((mb, pb, False))
+            f = lambda a: (f"{a[0]:,.0f} | {k15x.money((a[2] - a[1]) / a[1] * 100)}" if a and a[1] > 0 else "- | -")
+            P(f"| {mb} | {pb} | {f(h)} | {f(q)} |")
+
+
+CITY = {"KXTEMPNYCHS": "nyc", "KXTEMPMIAH": "miami", "KXTEMPLAXHS": "la", "KXTEMPCHIHS": "chicago"}
+
+
+def feed(arg=None):
+    """Live look at Kalshi's public per-station feed (GET /live_data/weather/{city}?detailed=true, no key): how soon
+    after its minute does each station's reading show, and what does the answer look like? Three looks, 25 s apart."""
+    cities = set()
+    for s in SERIES:
+        try:
+            ev = (kget("/markets", {"series_ticker": s, "status": "open", "limit": 1}).get("markets") or [{}])[0].get("event_ticker")
+            d = (kget(f"/live_data/events/{ev}").get("live_data") or {}).get("details") or {}
+            P(f"{s}: city id {d.get('city')}")
+            cities.add(d.get("city"))
+        except Exception as e:
+            P(f"{s}: {e}")
+    for i in range(3):
+        for city in sorted(c for c in cities if c):
+            now = time.time()
+            try:
+                res = kget(f"/live_data/weather/{city}", {"last_sec": 720, "detailed": "true"})
+            except Exception as e:
+                P(f"{city}: failed {e}")
+                continue
+            ts = res.get("timeseries") or []
+            P(f"\n{city} at {time.strftime('%H:%M:%S', time.gmtime(now))} UTC, config {res.get('config_version')}, {len(ts)} points; keys {sorted(res.keys())}")
+            if i == 0 and ts:
+                P("first point in full:", cut(ts[0], 3000))
+            for q in ts:
+                t = int(q.get("t") or 0) / 1000
+                st = q.get("stations") or []
+                got = [x for x in st if x.get("temp_f") is not None]
+                lags = sorted(round((x.get("received_at_ms") or 0) / 1000 - t) for x in got if x.get("received_at_ms"))
+                P(f"  minute {time.strftime('%H:%M', time.gmtime(t))} (age {now - t:.0f}s): v={q.get('v')} status={q.get('status')} "
+                  f"contributors={q.get('contributors')} stations with a reading {len(got)}/{len(st)} codes={sorted(str(x.get('code')) for x in st)} "
+                  f"seconds from minute to receipt: {lags}")
+        if i < 2:
+            time.sleep(25)
+
+
+def lat(arg=None):
+    """History of the per-station feed: for every minute, when each station's reading reached Kalshi. Saves per city
+    {minute: [v, status, [[station, temp_f, seconds late, code, source], ...]]} -> bt_cache/nf/wxhour/feed_<city>.json.gz"""
+    days = int(arg or 46)
+    for s in SERIES:
+        city = CITY[s]
+        path = os.path.join(CACHE, f"feed_{city}.json.gz")
+        os.makedirs(CACHE, exist_ok=True)
+        out = k15x.rj(path, {}) or {}
+        end = int(time.time()) // 3600 * 3600
+        bad = 0
+        for h0 in range(end - days * 86400, end, 6 * 3600):
+            if str(h0) in out and str(h0 + 6 * 3600 - 60) in out:
+                continue
+            try:
+                res = kget(f"/live_data/weather/{city}", {"from": h0 * 1000, "to": (h0 + 6 * 3600 - 60) * 1000, "detailed": "true"})
+            except Exception as e:
+                bad += 1
+                if bad <= 3:
+                    P(f"  {city} {k15x.iso(h0)} failed: {str(e)[:200]}")
+                continue
+            for q in res.get("timeseries") or []:
+                t = int(q.get("t") or 0) // 1000
+                out[str(t)] = [q.get("v"), str(q.get("status"))[:3], q.get("receipt_basis"),
+                               [[x.get("station_id"), x.get("temp_f"),
+                                 None if not x.get("received_at_ms") else round(x["received_at_ms"] / 1000 - t, 1),
+                                 x.get("code"), x.get("source")] for x in q.get("stations") or []]]
+            if (h0 // (6 * 3600)) % 8 == 0:
+                k15x.wj(path, out)
+                P(f"  {city} to {k15x.iso(h0)}: {len(out)} minutes")
+        k15x.wj(path, out)
+        P(f"{city}: {len(out)} minutes kept, {bad} calls failed")
 
 
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "look"
-    {"look": look, "fetch": fetch, "run": run}[cmd](*sys.argv[2:3])
+    {"look": look, "fetch": fetch, "run": run, "feed": feed, "lat": lat}[cmd](*sys.argv[2:3])
