@@ -334,6 +334,22 @@ def combo_list(listed, k, stake=None):
     return recent, wait
 
 
+def real_pot_card(rp):
+    """Jan, 7 Dec: a combo card with a real pot at $1 a parlay (combos.qstate "realpot"). Returns bets, tied money,
+    the finished / waiting lists and the extra tiles, or None when the scoreboard doesn't have it yet."""
+    if not rp or rp.get("all") is None:
+        return None
+    st = rp.get("stake", 1.0)
+    bets = [(t, c, p) for t, c, p in rp["all"]]
+    recent, wait = combo_list(rp.get("bets"), st / 25.0, st)
+    extra = [[f"{rp.get('taken', 0):,}", "parlays it could afford"], [f"{rp.get('skipped', 0):,}", f"skipped, no free ${st:.0f}"]]
+    note = (f"A real ${rp['pot']:.0f} pot at ${st:.0f} a parlay. Each parlay's ${st:.0f} is stuck until its games end, "
+            f"and when no ${st:.0f} is free the parlay is skipped, so free cash never goes below $0. "
+            f"Lowest free cash so far: {bot.usd(rp.get('low_free') or 0)}. The finish time of a parlay is a guess "
+            "(a few hours after its deciding game started). Per $100 at risk the profit is the same at any bet size.")
+    return bets, st * (rp.get("open") or 0), recent, wait, extra, note
+
+
 def combo_row(q):
     if not q or "all" not in q:
         return None
@@ -342,31 +358,40 @@ def combo_row(q):
     recent, wait = combo_list(q.get("bets"), k)
     last = iso_s(q["last_seen"]) if q.get("last_seen") else None
     tied = COMBO_STAKE * (q.get("waiting") or 0)
+    pot = COMBO_POT
     extra = [[f"{q['heard']:,}", "price requests heard"], [f"{q['trades']:,}", "parlays really sold"],
              [f"{q['would_win']:,}", "we'd have been cheapest"]]
-    notes = [f"It starts with ${COMBO_POT:.0f} and risks ${COMBO_STAKE:.0f} on every parlay it would have sold, as if there were always money for the next one. "
+    first = (f"It starts with ${COMBO_POT:.0f} and risks ${COMBO_STAKE:.0f} on every parlay it would have sold, as if there were always money for the next one. "
              "So it can go below $0 in free cash: a real pot this size would have run out and skipped parlays, and the "
-             "result would differ (the \"$100 pot\" card shows that). Per $100 at risk, the profit is the same at any bet size.",
+             "result would differ (the \"$100 pot\" card shows that). Per $100 at risk, the profit is the same at any bet size.")
+    rc = real_pot_card(q.get("realpot"))
+    if rc:
+        bets, tied, recent, wait, more, first = rc
+        pot = q["realpot"]["pot"]
+        first += (" Counted from 17 Nov, the first full day the server wrote down. Every sale since 11 Nov is still scored "
+                  "in the background for the pass rule below.")
+        extra = extra + more
+    notes = [first,
              q.get("pass_rule", "") + ".",
              "Fair counting since 3 Dec: a parlay is counted 12 hours after its last game started. Before, a win was counted "
              "the moment one game lost but a loss only when the last game ended, so the card read too high (about 65c per $100).",
-             "Why the line jumps once a night: until 15 Nov the server's daily notebook filled up by about 03:00 Stockholm time, "
-             "so it only wrote down parlays sold between 01:00 and 03:00. The rest of each day was missed, and the line sat flat. "
-             "Fixed on 15 Nov (it now only writes down requests that really sold), live since you restarted the server on 16 Nov.",
              {"last_seen": last}]
-    if tied > COMBO_POT:
-        notes.insert(1, f"Right now {q.get('waiting')} parlays are waiting, which needs ${tied:,.0f}. That is more than the ${COMBO_POT:.0f} pot, "
-                        f"so a real pot this size would have had to skip some of them.")
+    if not rc:
+        notes.insert(-1, "Why the line jumps once a night: until 15 Nov the server's daily notebook filled up by about 03:00 Stockholm time, "
+                         "so it only wrote down parlays sold between 01:00 and 03:00. Fixed on 15 Nov, live since 16 Nov.")
+        if tied > COMBO_POT:
+            notes.insert(1, f"Right now {q.get('waiting')} parlays are waiting, which needs ${tied:,.0f}. That is more than the ${COMBO_POT:.0f} pot, "
+                            f"so a real pot this size would have had to skip some of them.")
     row = ext_row("combo_house", "Combo house (practice, on your AWS server): the server listens to people asking for parlay prices. "
                   "For each one it writes down the price we would have offered (the legs multiplied, plus 5%; 2-4 legs, no two from the same game). "
                   "When the parlay really sells and our price was lower than the pro's, we count it as our sale. No real money moves.",
-                  bets, COMBO_POT, tied=tied, waiting=q.get("waiting") or 0, extra=extra, notes=notes, recent=recent[:12])
+                  bets, pot, tied=tied, waiting=(q["realpot"].get("open") if rc else q.get("waiting")) or 0,
+                  extra=extra, notes=notes, recent=recent[:12])
+    if rc and q["realpot"].get("cash") is not None:
+        row["cash"] = r2(q["realpot"]["cash"])
     row["open_list"] = wait[:30]
-    park_future(row, "Running on paper, no real money in it yet. To take every parlay it could have sold (about 1,400 a day, 17-22 Nov), "
-                     "up to about 950 sat waiting for their games at once: about $4,800 tied up at $5 a parlay, or about $950 at $1. "
-                     "Real money stays on hold (your call, 22 Nov). Since 25 Nov it listens again on paper, on its own server, "
-                     "for more days and to check how often the games moved before a buyer said yes. "
-                     "With partial fills, $300 at $1 a parlay would do (backtest/combo_money.md).")
+    park_future(row, "Running on paper, no real money in it yet. Since 7 Dec (your pick) the card is a real $700 pot at $1 a parlay: "
+                     "that takes almost every parlay it could have sold. Real money stays on hold until you decide.")
     return row
 
 
@@ -412,7 +437,7 @@ def combo_pre_row(q):
                    extra=[[f"{p.get('would_win', 0):,}", "we'd have been cheapest"]],
                    notes=["Why: on the first 842 parlays, the ones sold before kick-off made about $9.60 per $100 and the ones sold "
                           "during a game lost about $2.70. We found that by looking back, so it could be luck. Only parlays from 16 Nov on count here.",
-                          "Same $300 pot and $5 a parlay as the main combo house card."],
+                          "$300 pot and $5 a parlay, counted as if money never ran out (the main card is a real $700 pot at $1 a parlay since 7 Dec)."],
                   recent=recent[:12])
     row["open_list"] = wait[:30]
     park_future(row, "The same combo house as the main card: running on paper, no real money in it yet. "
@@ -436,7 +461,7 @@ def combo_pulled_row(q):
              f"and made {bot.usd(p['pnl_kept'] * k)} ({per(p['pnl_kept'], p.get('at_risk_kept'))}).",
              "A score only: nothing is pulled for real. A real house would need the game prices every second (the server reads "
              "them every 3 seconds or so) and a cancel that works before the buyer says yes.",
-             "Same $300 pot and $5 a parlay as the main combo house card."]
+             "$300 pot and $5 a parlay, counted as if money never ran out (the main card is a real $700 pot at $1 a parlay since 7 Dec)."]
     row = ext_row("combo_pulled", "Combo house, pulling stale prices (practice, same server, same prices): the main card's sales, "
                   "minus the ones where the games had moved against us before the buyer said yes. Counting from 3 Dec.",
                   bets, COMBO_POT, notes=notes)
@@ -456,10 +481,18 @@ def combo_legs_row(q):
     recent, wait = combo_list(p.get("bets"), k)
     ns = p.get("nostale") or {}
     extra = [[f"{p.get('would_win', 0):,}", "we'd have been cheapest"]]
+    last = "$300 pot and $5 a parlay, counted as if money never ran out."
+    rc = real_pot_card(p.get("realpot"))
+    pot, waiting = COMBO_POT, p.get("waiting") or 0
+    if rc:
+        bets, tied, recent, wait, more, last = rc
+        pot, waiting = p["realpot"]["pot"], p["realpot"].get("open") or 0
+        extra = extra + more
+        k = p["realpot"].get("stake", 1.0) / 25.0
     notes = ["Why: in the first 14,378 parlays, the 2-game ones lost about $3.80 per $100 and were half of all losses. "
              "3 and 4 games made about $2.90 per $100. We found that by looking back, so only parlays from 3 Dec on count here.",
              "A parlay is counted 12 hours after its last game started, so wins and losses are counted at the same speed.",
-             "Same $300 pot and $5 a parlay as the main combo house card."]
+             last]
     if ns.get("settled"):
         notes.insert(1, f"Without the {ns.get('stale', 0)} sales where a game had moved against us before the buyer said yes, "
                         f"the result would be {bot.usd(ns.get('pnl', 0) * k)}. "
@@ -467,7 +500,9 @@ def combo_legs_row(q):
                         "(+$1.69 to +$1.80 per $100); it helps 2-game parlays a lot (backtest/combolosses.md, 7 Dec).")
     row = ext_row("combo_legs36", "Combo house, 3 to 6 games only (practice, same server, same prices): the same pretend parlay house, "
                   "but it skips parlays with only 2 games. Counting from 3 Dec.",
-                  bets, COMBO_POT, tied=tied, waiting=p.get("waiting") or 0, extra=extra, notes=notes, recent=recent[:12])
+                  bets, pot, tied=tied, waiting=waiting, extra=extra, notes=notes, recent=recent[:12])
+    if rc and p["realpot"].get("cash") is not None:
+        row["cash"] = r2(p["realpot"]["cash"])
     row["open_list"] = wait[:30]
     park_future(row, "The same combo house as the main card: running on paper, no real money in it yet.")
     return row
