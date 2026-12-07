@@ -451,7 +451,7 @@ def buyers():
             P(f"| {mb} | {pb} | {f(h)} | {f(q)} |")
 
 
-CITY = {"KXTEMPNYCHS": "nyc", "KXTEMPMIAH": "miami", "KXTEMPLAXHS": "la", "KXTEMPCHIHS": "chicago"}
+CITY = {"KXTEMPNYCHS": "nyc", "KXTEMPMIAH": "miami", "KXTEMPLAXHS": "la-coastal", "KXTEMPCHIHS": "chicago"}
 
 
 def feed(arg=None):
