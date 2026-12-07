@@ -78275,3 +78275,4 @@
 {"filled": 26.0, "pnl": 0.416, "price": 0.984, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC071030-30", "track": "kc_maker_pct", "ts": "2026-12-07T15:32:37Z", "type": "kmaker_fill"}
 {"player": "Daniel Siniakov", "price": 0.75, "set1": "7-6", "set2_games": 0, "shares": 33, "ticker": "KXATPCHALLENGERMATCH-26DEC07PLASIN-SIN", "track": "tennis_set", "ts": "2026-12-07T15:32:41Z", "type": "ktennis_buy"}
 {"pnl": 0.5, "price": 0.95, "shares": 10.0, "side": "no", "ticker": "KXRT-VIO-60", "track": "kalshi_patient", "ts": "2026-12-07T15:32:41Z", "type": "kpatient_result"}
+{"minutes_left": 8.22, "price": 0.99, "queue": 53.0, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC071045-45", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-07T15:36:50Z", "type": "kmaker_order"}
