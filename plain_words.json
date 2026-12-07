@@ -248,6 +248,20 @@
       "loses": "Gas swings back across the start price before the close. One loss eats about 10 to 30 wins. In past data about 1 bet in 33 lost.",
       "group": "kcmaker"
     },
+    "kc_maker_temp": {
+      "say": "Every hour Kalshi asks things like: will New York be at 47 degrees or above at 6 PM? The answer is the average of a few airport thermometers. This card makes the real Kalshi bot's late bet on those questions. It reads the thermometers from a free Kalshi page that is about 2.5 minutes old, and only bets when the temperature is far clear of the line.",
+      "example": "The question is 47 or above at 6 PM. At 5:56 the thermometers say 48.6, far clear for four minutes. We offer 97c for Yes. It stays above 47: the $0.97 pays $1.00.",
+      "wins": "The temperature stays on the same side of the line for the last few minutes, which it almost always does when it is that far clear.",
+      "loses": "The temperature moves across the line in the last minutes, or one thermometer drops out and the average jumps. One loss eats about 40 wins. In past data about 1 bet in 230 lost.",
+      "group": "kcmaker"
+    },
+    "kc_maker_temp_slow": {
+      "say": "The twin of the temperature card. Same bet, but it only uses the finished temperature number Kalshi shows, which is 5 to 6 minutes old. It is here to show what the faster thermometer page is really worth.",
+      "example": "The question is 47 or above at 6 PM. At 5:56 Kalshi's newest finished number, from 5:51, says 48.6. We offer 97c for Yes. It stays above 47: the $0.97 pays $1.00.",
+      "wins": "The temperature stays on the same side of the line to the full hour.",
+      "loses": "The temperature moved in the minutes this card could not see yet. One loss eats about 40 wins. In past data about 1 bet in 175 lost.",
+      "group": "kcmaker"
+    },
     "kc_maker_safe_usd_new": {
       "say": "The real Kalshi bot's exact rule, tried on two coins it doesn't trade yet: NEAR and Zcash. A paper test before anyone adds them to the real bot.",
       "example": "NEAR started the 15 minutes at $2.10. With 3 minutes left it is at $2.16, far clear. We offer 99.2c for Yes. NEAR stays above: the $0.992 pays $1.00.",

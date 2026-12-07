@@ -3083,6 +3083,75 @@ def kmaker_kz(event_ticker, strike, minutes_left, side, fix=1.5):
     return z if side == "yes" else -z
 
 
+KMAKER_WX_CITY = {"KXTEMPNYCHS": "nyc", "KXTEMPMIAH": "miami", "KXTEMPLAXHS": "la-coastal", "KXTEMPCHIHS": "chicago"}
+KMAKER_WX_MAX_AGE_S = 600   # newest usable temperature minute older than this: no cushion, no bid
+_kmaker_wx = {}
+
+
+def kmaker_wx(series):
+    """Kalshi's public per-thermometer feed for one city of the hourly temperature rounds (kc_maker_temp, 7 Dec, Jan:
+    "Build both paper cards", backtest/wxhour.md). GET /live_data/weather/{city}?detailed=true (no key) -> two
+    {minute: degrees F} maps: "slow" = only minutes Kalshi has finished (published about 5 minutes late, the number the
+    bets settle on), "feed" = those plus newer minutes where every thermometer's own reading for that minute is already
+    in (their plain average IS the finished number, about 2.5 minutes after the minute). None when it can't be read."""
+    city = KMAKER_WX_CITY.get(series)
+    if not city:
+        return None
+    if city not in _kmaker_wx:
+        try:
+            res = kalshi_get(f"/live_data/weather/{city}", {"last_sec": 5400, "detailed": "true"})
+            slow, new, full = {}, [], []
+            for q in (res or {}).get("timeseries") or []:
+                t = int(fnum(q.get("t"))) // 1000
+                st = q.get("stations") or []
+                v = q.get("v")
+                if isinstance(v, (int, float)):
+                    slow[t] = float(v)
+                    if q.get("status") == "normal":
+                        full.append(len(st))
+                    continue
+                # a reading counts only when it arrived after its own minute began (an old one carried over doesn't)
+                temps = [float(x["temp_f"]) for x in st if isinstance(x.get("temp_f"), (int, float))
+                         and fnum(x.get("received_at_ms"), 0) >= t * 1000]
+                new.append((t, temps))
+            need = max(set(full), key=full.count) if full else None   # how many thermometers a whole minute has
+            feed = dict(slow)
+            for t, temps in new:
+                if need and len(temps) >= need:
+                    feed[t] = sum(temps) / len(temps)
+            _kmaker_wx[city] = {"slow": slow, "feed": feed} if slow else None
+        except Exception as e:
+            print(f"kalshi weather feed failed for {city}: {e}")
+            _kmaker_wx[city] = None
+    return _kmaker_wx[city]
+
+
+def kmaker_wz(series, strike, close_ts, side, src="feed", at=None):
+    """Cushion for an hourly temperature rung, same formula as the history test (wxhour.cushion, plain version): how
+    many usual moves the newest known temperature sits on our side of the rung. Usual move = the last hour's
+    minute-to-minute changes in degrees, scaled to the minutes from that reading to the full hour.
+    -> (cushion, age of the reading in seconds) or (None, None)."""
+    got = kmaker_wx(series)
+    if not got or strike is None:
+        return None, None
+    kv = got["feed" if src == "feed" else "slow"]
+    if not kv:
+        return None, None
+    k = max(kv)
+    age = (at if at is not None else now().timestamp()) - k
+    if age > KMAKER_WX_MAX_AGE_S:
+        return None, None
+    d = [kv[k - 60 * i] - kv[k - 60 * (i + 1)] for i in range(60) if (k - 60 * i) in kv and (k - 60 * (i + 1)) in kv]
+    if len(d) < 30:
+        return None, None
+    h = max((close_ts - k) / 60.0, 0.5)
+    sd = math.sqrt(sum(x * x for x in d) / len(d)) * math.sqrt(h)
+    if sd <= 0:
+        sd = 0.02 * math.sqrt(h)
+    z = (kv[k] - strike) / sd
+    return (z if side == "yes" else -z), age
+
+
 def kmaker_tick(p):
     return 0.001 if p >= 0.9 - 1e-9 or p < 0.1 else 0.01
 
@@ -3104,9 +3173,9 @@ def kmaker_price(r, bid, ask):
     return (p, True) if p < ask - EPS else (bid, False)
 
 
-def kmaker_open_markets(series):
+def kmaker_open_markets(series, limit=10):
     try:
-        rows = kalshi_get("/markets", {"series_ticker": series, "status": "open", "limit": 10}).get("markets") or []
+        rows = kalshi_get("/markets", {"series_ticker": series, "status": "open", "limit": limit}).get("markets") or []
     except Exception as e:
         print(f"kalshi {series} list failed: {e}")
         return []
@@ -3117,7 +3186,9 @@ def kmaker_place(tracks, names):
     t_now = now()
     books = {}
     for series in sorted({s for n in names for s in rules_for(n).get("series", [])}):
-        for m in kmaker_open_markets(series):
+        # the hourly temperature rounds list ten or more rungs an hour (rule key list_limit)
+        for m in kmaker_open_markets(series, max([10] + [rules_for(n).get("list_limit", 10) for n in names
+                                                         if series in rules_for(n).get("series", [])])):
             close = parse_iso(m.get("close_time"))
             if not close:
                 continue
@@ -3130,6 +3201,19 @@ def kmaker_place(tracks, names):
                 tk = m.get("ticker")
                 if tk in tr["orders"] or tk in tr.get("done", []):
                     continue
+                if r.get("min_wx_z") is not None:
+                    # forty rungs an hour: look at the listed price and the cushion first, read the book only for
+                    # rungs that could pass (the real check on the book's own prices follows below)
+                    lb, la = kpx(m, "yes_bid"), kpx(m, "yes_ask")
+                    if lb is not None and la is not None and 0 < lb < la <= 1:
+                        ls = "yes" if (lb + la) / 2 >= 0.5 else "no"
+                        if (lb if ls == "yes" else 1 - la) < r.get("level", 0.95) - 0.03:
+                            continue
+                        zw0, _ = kmaker_wz(series, fnum(m.get("floor_strike"), None), close.timestamp(), ls, r.get("wx_src", "feed"))
+                        if zw0 is None or zw0 < r["min_wx_z"]:
+                            tr.setdefault("last_check", {})[series] = {"ts": iso(), "left": round(left, 1), "side": ls, "placed": False,
+                                                                       "wx_z": None if zw0 is None else round(zw0, 2)}
+                            continue
                 if tk not in books:
                     books[tk] = kalshi_book_sides(tk)
                 bk = books[tk]
@@ -3180,6 +3264,16 @@ def kmaker_place(tracks, names):
                                                                    "bid": bid, "ask": ask, "placed": False,
                                                                    "z_kalshi": None if zk is None else round(zk, 2)}
                         continue
+                zw, wx_age = None, None
+                if r.get("min_wx_z") is not None:   # hourly temperature rounds: cushion on the temperature itself
+                    if str(m.get("strike_type") or "greater") != "greater":
+                        continue
+                    zw, wx_age = kmaker_wz(series, fnum(m.get("floor_strike"), None), close.timestamp(), side, r.get("wx_src", "feed"))
+                    if zw is None or zw < r["min_wx_z"]:
+                        tr.setdefault("last_check", {})[series] = {"ts": iso(), "left": round(left, 1), "side": side,
+                                                                   "bid": bid, "ask": ask, "placed": False,
+                                                                   "wx_z": None if zw is None else round(zw, 2)}
+                        continue
                 queue = sum(sz for p, sz in bk[side] if abs(p - price) < 1e-6)
                 usd = r.get("usd_per_order", 10)
                 if r.get("kind") == "take":
@@ -3204,7 +3298,8 @@ def kmaker_place(tracks, names):
                                     "strike": fnum(m.get("floor_strike"), None),
                                     "spot_z": None if z is None else round(z, 2),
                                     **({"spot_z_usd": round(zu, 2)} if zu is not None else {}),
-                                    **({"kalshi_z": round(zk, 2)} if zk is not None else {})}
+                                    **({"kalshi_z": round(zk, 2)} if zk is not None else {}),
+                                    **({"wx_z": round(zw, 2), "wx_age_s": round(wx_age)} if zw is not None else {})}
                 tr["peak_open_cost"] = round(max(tr["peak_open_cost"], sum(o["cost"] for o in tr["orders"].values())), 6)
                 tr.setdefault("last_check", {})[series] = {"ts": iso(), "left": round(left, 1), "side": side,
                                                            "bid": bid, "ask": ask, "placed": True}
@@ -3379,7 +3474,10 @@ KMAKER_FAST = {"kc_maker_fxmetal": os.path.join(STATE, "kfx_fast", "pending.json
                # 7 Dec, Jan: "All three" (backtest/kstocks.md)
                "kc_maker_oil": os.path.join(STATE, "kfx_fast", "pending_oil.json"),
                "kc_maker_fxmetal_nosmall": os.path.join(STATE, "kfx_fast", "pending_nosmall.json"),
-               "kc_take_natgas": os.path.join(STATE, "kfx_fast", "pending_natgas.json")}
+               "kc_take_natgas": os.path.join(STATE, "kfx_fast", "pending_natgas.json"),
+               # 7 Dec, Jan: "Build both paper cards" (hourly temperature rounds, backtest/wxhour.md)
+               "kc_maker_temp": os.path.join(STATE, "kfx_fast", "pending_temp.json"),
+               "kc_maker_temp_slow": os.path.join(STATE, "kfx_fast", "pending_temp_slow.json")}
 KMAKER_FAST_ALIVE_MIN = 20
 
 

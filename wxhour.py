@@ -549,6 +549,49 @@ def lat(arg=None):
         P(f"{city}: {len(out)} minutes kept, {bad} calls failed")
 
 
+def dry(arg=None):
+    """Live dry run of the two paper cards' code (bot.kmaker_wx / kmaker_wz / kmaker_place), nothing saved: what the
+    feed gives right now, every open rung with both cushions, then the bids each card would make if the hour ended
+    within `arg` minutes (default 60, so it shows something at any time of the hour)."""
+    import bot
+    import kfxfast
+    now = time.time()
+    for s_ in SERIES:
+        got = bot.kmaker_wx(s_)
+        if not got:
+            P(f"{s_}: no feed")
+            continue
+        sl, fd = got["slow"], got["feed"]
+        P(f"\n{s_} ({NAMES[s_]}): finished minutes {len(sl)}, newest {now - max(sl):.0f} s old = {sl[max(sl)]:.2f}F; "
+          f"with the per-thermometer minutes {len(fd)}, newest {now - max(fd):.0f} s old = {fd[max(fd)]:.2f}F; "
+          f"minutes only in the feed: {[(round(now - k), round(v, 2)) for k, v in sorted(fd.items()) if k not in sl]}")
+        ms = bot.kmaker_open_markets(s_, 40)
+        P(f"  open rungs: {len(ms)}")
+        for m in sorted(ms, key=lambda m: bot.fnum(m.get("floor_strike"), 0)):
+            close = bot.parse_iso(m.get("close_time"))
+            yb, ya = bot.kpx(m, "yes_bid"), bot.kpx(m, "yes_ask")
+            side = "yes" if ((yb or 0) + (ya or 1)) / 2 >= 0.5 else "no"
+            st = bot.fnum(m.get("floor_strike"), None)
+            zs, a1 = bot.kmaker_wz(s_, st, close.timestamp(), side, "slow")
+            zf, a2 = bot.kmaker_wz(s_, st, close.timestamp(), side, "feed")
+            P(f"  {m.get('ticker')} strike {st} type {m.get('strike_type')} closes in {(close.timestamp() - now) / 60:.1f} min, "
+              f"listed yes {yb}/{ya}, side {side}, cushion slow {None if zs is None else round(zs, 2)} (age {a1 and round(a1)}s), "
+              f"feed {None if zf is None else round(zf, 2)} (age {a2 and round(a2)}s)")
+    wide = float(arg or 60)
+    for n in ("kc_maker_temp", "kc_maker_temp_slow"):
+        r = bot.CFG["rules"][n]
+        old = (r.get("max_minutes_left"), r.get("min_minutes_left"))
+        if n == "kc_maker_temp":
+            r["max_minutes_left"] = wide
+        else:
+            bot.CFG["rules"]["kc_maker_temp"]["max_minutes_left"] = wide
+        new = kfxfast.look({}, n)
+        P(f"\n{n} with up to {wide:.0f} min left: {len(new)} bid(s)")
+        for tk, o in sorted(new.items()):
+            P(f"  {tk} {o['side']} {o['price'] * 100:.0f}c x{o['shares']} (best bid {o['bid'] * 100:.0f}c, ask {o['ask'] * 100:.0f}c, "
+              f"{o['minutes_left']} min left, cushion {o.get('wx_z')}, reading {o.get('wx_age_s')} s old, queue {o['queue']})")
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "look"
-    {"look": look, "fetch": fetch, "run": run, "feed": feed, "lat": lat}[cmd](*sys.argv[2:3])
+    {"look": look, "fetch": fetch, "run": run, "feed": feed, "lat": lat, "dry": dry}[cmd](*sys.argv[2:3])
