@@ -78568,3 +78568,17 @@
 {"pnl": 0.6, "price": 0.94, "shares": 10.0, "side": "no", "ticker": "KXOPENVREQ-06DEC26-T19P2", "track": "kalshi_patient", "ts": "2026-12-07T17:37:13Z", "type": "kpatient_result"}
 {"pnl": 0.6, "price": 0.94, "shares": 10.0, "side": "yes", "ticker": "KXTECHRANKLISTAICODE-26DEC07-CLAU", "track": "kalshi_patient", "ts": "2026-12-07T17:37:13Z", "type": "kpatient_result"}
 {"pnl": 0.5, "price": 0.95, "shares": 10.0, "side": "no", "ticker": "KXTOPUSAGEAI-26NOV30-GOOG", "track": "kalshi_patient", "ts": "2026-12-07T17:37:13Z", "type": "kpatient_result"}
+{"outcome": "Draw", "pnl": 3.4985, "price": 1.0, "reason": "resolved", "title": "Will Abha Saudi Club vs. Al Kholood Saudi Club end in a draw?", "token": "62457906417497481998140122566169149744366149702815450075177708526748326269081", "track": "soccer_draw", "ts": "2026-12-07T17:40:51Z", "type": "paper_close"}
+{"minutes_left": 2.98, "price": 0.99, "queue": 1.0, "shares": 10, "side": "yes", "ticker": "KXBNB15M-26DEC071245-45", "track": "kc_maker", "ts": "2026-12-07T17:42:01Z", "type": "kmaker_order"}
+{"minutes_left": 2.98, "price": 0.99, "queue": 1.0, "shares": 10, "side": "yes", "ticker": "KXBNB15M-26DEC071245-45", "track": "kc_maker_mid", "ts": "2026-12-07T17:42:02Z", "type": "kmaker_order"}
+{"minutes_left": 2.98, "price": 0.99, "queue": 1.0, "shares": 24, "side": "yes", "ticker": "KXBNB15M-26DEC071245-45", "track": "kc_maker_pct", "ts": "2026-12-07T17:42:02Z", "type": "kmaker_order"}
+{"minutes_left": 2.98, "price": 0.974, "queue": 344.0, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC071245-45", "track": "kc_maker", "ts": "2026-12-07T17:42:03Z", "type": "kmaker_order"}
+{"minutes_left": 2.98, "price": 0.974, "queue": 344.0, "shares": 24, "side": "yes", "ticker": "KXETH15M-26DEC071245-45", "track": "kc_maker_pct", "ts": "2026-12-07T17:42:04Z", "type": "kmaker_order"}
+{"minutes_left": 2.98, "price": 0.993, "queue": 333.73, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC071245-45", "track": "kc_maker", "ts": "2026-12-07T17:42:04Z", "type": "kmaker_order"}
+{"minutes_left": 2.98, "price": 0.993, "queue": 333.73, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC071245-45", "track": "kc_maker_mid", "ts": "2026-12-07T17:42:05Z", "type": "kmaker_order"}
+{"minutes_left": 2.98, "price": 0.993, "queue": 333.73, "shares": 24, "side": "yes", "ticker": "KXHYPE15M-26DEC071245-45", "track": "kc_maker_pct", "ts": "2026-12-07T17:42:05Z", "type": "kmaker_order"}
+{"minutes_left": 2.98, "price": 0.995, "queue": 190.5, "shares": 10, "side": "yes", "ticker": "KXNEAR15M-26DEC071245-45", "track": "kc_maker_safe_usd_new", "ts": "2026-12-07T17:42:06Z", "type": "kmaker_order"}
+{"minutes_left": 2.98, "price": 0.975, "queue": 81.0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC071245-45", "track": "kc_maker", "ts": "2026-12-07T17:42:06Z", "type": "kmaker_order"}
+{"minutes_left": 2.98, "price": 0.975, "queue": 81.0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC071245-45", "track": "kc_maker_mid", "ts": "2026-12-07T17:42:07Z", "type": "kmaker_order"}
+{"minutes_left": 2.98, "price": 0.975, "queue": 81.0, "shares": 24, "side": "yes", "ticker": "KXXRP15M-26DEC071245-45", "track": "kc_maker_pct", "ts": "2026-12-07T17:42:07Z", "type": "kmaker_order"}
+{"pnl": 0.12, "price": 0.94, "shares": 2.0, "side": "no", "ticker": "KXSAUDIPLSPREAD-26DEC07ABHAKH-AKH3", "track": "kalshi_patient", "ts": "2026-12-07T17:42:08Z", "type": "kpatient_result"}
