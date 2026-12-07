@@ -3,6 +3,7 @@ and kc_maker_mid_fast (Jan, 3 Dec: "Go": the lower bar of kc_maker_mid with the 
 and kc_maker_fxmetal_nolast (Jan, 3 Dec: kc_maker_fxmetal without bids in the last 1.5 minutes, backtest/fxloss.md)
 and kc_maker_oil, kc_maker_fxmetal_nosmall, kc_take_natgas (Jan, 7 Dec: "All three", backtest/kstocks.md; the last
 one buys from a real seller instead of waiting, bot.kmaker_take)
+and kc_maker_oil_26 (Jan, 7 Dec: "Twin card at 2.6": kc_maker_oil with the cushion bar at 2.6, backtest/oilskip.md)
 and kc_maker_temp, kc_maker_temp_slow (Jan, 7 Dec: "Build both paper cards": Kalshi's hourly temperature rounds, the
 cushion on Kalshi's free per-thermometer feed and on its slow finished number, bot.kmaker_wz, backtest/wxhour.md).
 Both ride in the same job, each with its own file and its own thread, so nothing new runs on GitHub.
