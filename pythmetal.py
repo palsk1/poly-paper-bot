@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Small metals further back (7 Dec 2026, Jan: "Check with more backtesting. Further back").
 
-Kalshi's metal 15-minute rounds only exist since mid-September, but they settle on Pyth's public price feeds, which go
-back much further. This downloads Pyth's 1-minute bars (Benchmarks API, no key) and replays the kc_maker_fxmetal CUSHION
+Kalshi's metal 15-minute rounds only exist since mid-September. Kalshi settles them on Pyth, whose free history API was
+retired on 26 Aug 2026 (it now needs a paid key), so this downloads Dukascopy's free 1-minute bid candles (no key) and replays the kc_maker_fxmetal CUSHION
 rule on made-up 15-minute rounds (start price = the price at the start, like Kalshi's strike): from 5 to 1 minutes left,
 the first minute where the price sits 2.3+ usual moves (last hour's 1-minute moves, like kdocs.zk_minute) from the start
 price, "bet" that side; did the round flip? No Kalshi prices exist before September, so this counts flips only: the
@@ -10,7 +10,7 @@ bid at 95-99c breaks even at about 2-3 flips in 100.
 
 PAPER ONLY. Reads public prices, never trades.
 
-    python3 pythmetal.py search            # probe nfx_pythmetal_search: which Pyth symbols exist
+    python3 pythmetal.py search            # probe nfx_pythmetal_search: which Dukascopy names have data
     python3 pythmetal.py fetch [YYYYMMDD]  # probe nfx_pythmetal_fetch_20250101: 1-minute bars -> bt_cache/nf/pyth/
     python3 pythmetal.py run               # flips per metal, by month; checks itself against the Kalshi months
 """
@@ -36,31 +36,52 @@ KALSHI = {"Copper": "KXCOPPER15M", "Platinum": "KXPLATINUM15M", "Palladium": "KX
 BAR = 2.3
 
 
-def get(path, q):
-    url = f"{BASE}/{path}?{urllib.parse.urlencode(q)}"
-    for i in range(5):
+DUKA = "https://datafeed.dukascopy.com/datafeed/{sym}/{y}/{m:02d}/{d:02d}/BID_candles_min_1.bi5"
+DSYMS = {"Copper": ["COPPERCMDUSD", "XCUUSD"], "Platinum": ["XPTUSD", "XPTCMDUSD"], "Palladium": ["XPDUSD", "XPDCMDUSD"],
+         "Gold": ["XAUUSD"], "Silver": ["XAGUSD"]}
+
+
+def duka_day(sym, day):
+    """One UTC day of Dukascopy 1-minute bid candles: {unix second of the bar start: close}. None = failed, {} = no data.
+    Prices come as whole numbers of an unknown point size; the flip test only uses ratios, so the scale doesn't matter."""
+    import lzma
+    import struct
+    d = dt.datetime.fromtimestamp(day, UTC)
+    url = DUKA.format(sym=sym, y=d.year, m=d.month - 1, d=d.day)
+    for i in range(4):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": "paper-research/1.0"})
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
             with urllib.request.urlopen(req, timeout=30) as r:
-                return json.loads(r.read())
-        except Exception as e:
-            if i == 4:
-                print(f"  failed {url[:120]}: {e}", flush=True)
-                return None
+                raw = r.read()
+            break
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                return {}
             time.sleep(2 + 3 * i)
+        except Exception:
+            time.sleep(2 + 3 * i)
+    else:
+        return None
+    if not raw:
+        return {}
+    try:
+        data = lzma.decompress(raw)
+    except Exception:
+        return {}
+    out = {}
+    for j in range(0, len(data) - 23, 24):
+        t, o, c, lo, hi, v = struct.unpack(">5if", data[j:j + 24])
+        out[day + t] = c
+    return out
 
 
 def search(arg=None):
-    for q in ("copper", "platinum", "palladium", "gold", "silver", "XAU", "XAG", "CU"):
-        res = get("search", {"query": q, "limit": 30}) or []
-        print(f"== {q}")
-        for x in res[:30]:
-            print("  ", x.get("symbol"), "|", x.get("description"), "|", x.get("type"))
-    for name, s in SYMS.items():
-        r = get("history", {"symbol": s, "resolution": "1", "from": int(time.time()) - 7200, "to": int(time.time())})
-        print(name, s, (r or {}).get("s"), len((r or {}).get("t") or []))
-        r = get("history", {"symbol": s, "resolution": "1", "from": 1735776000, "to": 1735776000 + 7200})
-        print("   Jan 2025:", (r or {}).get("s"), len((r or {}).get("t") or []))
+    day = int(dt.datetime(2026, 11, 3, tzinfo=UTC).timestamp())
+    for name, syms in DSYMS.items():
+        for s in syms:
+            r = duka_day(s, day)
+            old = duka_day(s, int(dt.datetime(2024, 1, 9, tzinfo=UTC).timestamp()))
+            print(f"{name} {s}: 3 Nov 2026 {None if r is None else len(r)} bars, 9 Jan 2024 {None if old is None else len(old)} bars", flush=True)
 
 
 def path(name):
@@ -75,34 +96,31 @@ def load_bars(name):
 
 
 def fetch(arg=None):
+    """fetch YYYYMMDD [Name=SYM,...]: every day from the date to yesterday, 4 at a time, resumable."""
+    from concurrent.futures import ThreadPoolExecutor
     os.makedirs(CACHE, exist_ok=True)
-    start = dt.datetime.strptime(arg or "20250101", "%Y%m%d").replace(tzinfo=UTC)
-    names = sys.argv[3].split(",") if len(sys.argv) > 3 else list(SYMS)
-    end = int(time.time()) - 600
-    for name in names:
-        s = SYMS[name]
-        bars = load_bars(name)
+    start = int(dt.datetime.strptime(arg or "20250101", "%Y%m%d").replace(tzinfo=UTC).timestamp())
+    pick = dict(x.split("=") for x in sys.argv[3].split(",")) if len(sys.argv) > 3 else {k: v[0] for k, v in DSYMS.items()}
+    end = (int(time.time()) // 86400) * 86400
+    for name, sym in pick.items():
         t0 = time.time()
-        day = int(start.timestamp())
-        got = 0
-        while day < end:
-            hi = min(day + 86400, end)
-            if hi < end - 86400 and any(k in bars for k in range(day, hi, 60)):
-                day = hi
-                continue
-            r = get("history", {"symbol": s, "resolution": "1", "from": day, "to": hi})
-            if r and r.get("s") == "ok":
-                for t, c in zip(r.get("t") or [], r.get("c") or []):
-                    bars[int(t)] = c
-                    got += 1
-            day = hi
-            if (day // 86400) % 30 == 0:
-                print(f"  {name}: up to {dt.datetime.fromtimestamp(day, UTC):%Y-%m-%d}, {len(bars):,} bars ({time.time() - t0:.0f}s)", flush=True)
+        bars = load_bars(name)
+        have = {k // 86400 * 86400 for k in bars}
+        days = [d for d in range(start, end, 86400) if d not in have and dt.datetime.fromtimestamp(d, UTC).weekday() != 5]
+        bad = 0
+        with ThreadPoolExecutor(4) as ex:
+            for c0 in range(0, len(days), 60):
+                part = days[c0:c0 + 60]
+                for d, r in zip(part, ex.map(lambda d: duka_day(sym, d), part)):
+                    if r is None:
+                        bad += 1
+                    else:
+                        bars.update(r)
                 json.dump({str(k): v for k, v in bars.items()}, gzip.open(path(name), "wt"))
-        json.dump({str(k): v for k, v in bars.items()}, gzip.open(path(name), "wt"))
+                print(f"  {name}: {c0 + len(part)}/{len(days)} days ({time.time() - t0:.0f}s)", flush=True)
         ks = sorted(bars)
-        print(f"{name} ({s}): {len(bars):,} 1-minute bars, {dt.datetime.fromtimestamp(ks[0], UTC) if ks else '-'} to "
-              f"{dt.datetime.fromtimestamp(ks[-1], UTC) if ks else '-'}, +{got:,} this run ({time.time() - t0:.0f}s)", flush=True)
+        print(f"{name} ({sym}): {len(bars):,} 1-minute bars, {dt.datetime.fromtimestamp(ks[0], UTC) if ks else '-'} to "
+              f"{dt.datetime.fromtimestamp(ks[-1], UTC) if ks else '-'}, {bad} days failed ({time.time() - t0:.0f}s)", flush=True)
 
 
 def price_at(bars, t):
@@ -156,7 +174,7 @@ def run(arg=None):
         print(line, flush=True)
         L.append(line)
     allr = {}
-    for name in SYMS:
+    for name in DSYMS:
         bars = load_bars(name)
         if not bars:
             P(f"{name}: no data")
@@ -191,7 +209,7 @@ def run(arg=None):
         import k15x
         import k15x
         P("")
-        P("Kalshi's real result vs Pyth's made-up round (start price and end price from Pyth):")
+        P("Kalshi's real result vs Pyth's made-up round (start price and end price from Dukascopy):")
         for name, s in KALSHI.items():
             bars = load_bars(name)
             if not bars:
