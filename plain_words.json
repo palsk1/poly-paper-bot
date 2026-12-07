@@ -234,6 +234,13 @@
       "loses": "Oil swings back to or across the start price before the close. One loss eats about 50 wins. In past data about 1 bet in 80 lost.",
       "group": "kcmaker"
     },
+    "kc_maker_oil_26": {
+      "say": "The same oil bet as kc_maker_oil, but it waits until oil is further clear of the start price (a safety bar of 2.6 instead of 2.3). Fewer bets, and in past data far fewer losses.",
+      "example": "Brent oil started the 15 minutes at $74.20. With 3 minutes left it is at $74.31. kc_maker_oil already bids 98c for Yes; this card waits until oil is a bit further clear, then bids. Oil stays above: the $0.98 pays $1.00.",
+      "wins": "Oil stays on the winning side to the end, which it almost always does when it is that far clear.",
+      "loses": "Oil swings back across the start price before the close. One loss eats about 50 wins. In past data about 1 bet in 180 lost (1 in 80 for kc_maker_oil).",
+      "group": "kcmaker"
+    },
     "kc_maker_fxmetal_nosmall": {
       "say": "The same currency and metal bet as kc_maker_fxmetal, but without copper, platinum and palladium. Those three small metals lost money in past data, so this card tests whether leaving them out does better.",
       "example": "Gold started the 15 minutes at $2,650.00. With 3 minutes left it is at $2,652.40, far clear for gold. We offer 98c for Yes. Gold stays above: the $0.98 pays $1.00. The same setup on palladium: this card sits it out.",

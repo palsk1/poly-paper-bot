@@ -51,6 +51,14 @@
       "rules": "kc_maker_oil",
       "fast_only": true
     },
+    "kc_maker_oil_26": {
+      "label": "Twin of kc_maker_oil with a higher safety bar (7 Dec, Jan picked 'Twin card at 2.6'): the same bid on Brent and WTI oil (S&P 500 rides along), but only once the cushion on Kalshi's own number is 2.6 or more instead of 2.3. 1c in front of the best bid on the winning side, 95c+, $10 bids, looks every 15 seconds (fast loop only). History, 76 days of oil at $10 bids: 2.6 made +$190 with 12 lost against +$122 with 31 lost for 2.3, both halves ahead; found by looking at 8 bars (backtest/oilskip.md). Compare with kc_maker_oil. $100 paper",
+      "start_cash": 100,
+      "refill": true,
+      "source": "kmaker",
+      "rules": "kc_maker_oil_26",
+      "fast_only": true
+    },
     "kc_maker_fxmetal_nosmall": {
       "label": "kc_maker_fxmetal without the three small metals (7 Dec, Jan: 'All three'): the same bid on the 5 currency pairs, gold and silver only, no copper, platinum or palladium. 1c in front of the best bid on the winning side, 95c+, cushion 2.3 on Kalshi's own number, $10 bids, looks every 15 seconds (fast loop only). History at $10 bids: currencies +$3.48 a day, gold and silver +$3.39, the three small metals -$1.19 a day, but a different metal was the bad one each time, so this is a test and not a proof (backtest/kstocks.md). Compare with kc_maker_fxmetal. $100 paper",
       "start_cash": 100,
@@ -1362,6 +1370,11 @@
         "KXWTI15M",
         "KXINX15M"
       ]
+    },
+    "kc_maker_oil_26": {
+      "inherit": "kc_maker_oil",
+      "why": "7 Dec, Jan picked 'Twin card at 2.6' (backtest/oilskip.md): kc_maker_oil's rule with the cushion bar at 2.6 instead of 2.3; kc_maker_oil itself is untouched. Found by looking (8 bars). Paper only. Claude's track, rule changes reported.",
+      "min_kalshi_z": 2.6
     },
     "kc_maker_fxmetal_nosmall": {
       "inherit": "kc_maker_fxmetal",
