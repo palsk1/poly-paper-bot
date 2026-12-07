@@ -355,6 +355,28 @@ Numbers at $25 a bet, from 22 Nov. "Lucky end" = the best it could really be, gi
 - In the 21 Dec holdout or still being scored, not touched: `crypto_no` (20 bets, -$20.25), `boring_no`, `soccer_draw`, `panic_fade_10c`, `postcount_no` (29 bets, too early), the `kc_maker*` tracks and the real-money bots in `live/`.
 - Never bet in 2 weeks (clutter, not losers): `w_flawfence`, `w_railcool`, `wb_railcool`, `w_youngalphagoat`, `sab_big`.
 
+**Second clean-up (7 Dec, Jan: "remove all obvious losers from the dashboard, it's getting to be too much"):** 16 more
+copy-wallet lab tracks hidden the same way (they keep running, lab frozen to 1 Jan). Rule: "Losing" even at the lucky
+end, on 10+ finished bets; a twin with no real record of its own goes with its pair. Numbers at $25 a bet, 7 Dec.
+Together they lost about $3,700 on paper. The lesson is the same for all: copying a wallet 5 minutes late at its
+prices loses, and a great past month on a leaderboard says little about the next one.
+
+| Wallet (copy / filled-up twin) | Finished bets | Per $100 | Lucky end | Lost at $25 a bet |
+|---|---|---|---|---|
+| `cigarettes` | 228 / 237 | -$11.92 / -$11.48 | -$0.14 / -$0.19 | $561 / $543 |
+| `lpgb` | 89 / 94 | -$11.27 / -$13.07 | -$7.22 / -$8.95 | $236 / $294 |
+| `anoin123` | 47 / 54 | -$23.53 / -$19.28 | -$9.47 / -$6.93 | $272 / $267 |
+| `debased` | 27 / 32 | -$30.66 / -$23.71 | -$15.08 / -$9.54 | $212 / $195 |
+| `ecash` | 14 / 24 | -$45.99 / -$28.08 | -$22.60 / -$11.00 | $163 / $171 |
+| `betwick` | 14 / 20 | -$35.71 / -$25.20 | -$8.38 / -$3.10 | $126 / $127 |
+| `wan123` | 9 / 12 | -$61.47 / -$39.62 | -$18.40 / -$2.62 | $140 / $121 |
+| `youngalphagoat` | 0 / 19 | none / -$47.98 | none / -$28.46 | $0 / $233 |
+
+Kept (borderline, "Behind, but could be bad luck"): `wb_tokor`, `w_/wb_underperformingforal`, `w_/wb_rabbitfoot1`,
+`w_/wb_0x448861`, `consensus_3`, `momentum_week`, `fade_rally`, `fav_short_95_98` and the young or locked tracks
+(`kalshi_patient`, `tennis_set`, `kc_maker_oil`, `sharp_pinnacle`, `crypto_no`, `quiet_no`). Every card with a check
+booked for 12 or 21 Dec, the real bots' paper twins and the combo cards are untouched.
+
 **Combo house: running on paper again since 25 Nov (own AWS box, since 28 Nov the $24 box "combo-check-24plan"); real money not in it yet. It was parked 22-25 Nov.** On paper it is ahead (6,612 finished parlays, about +$3 per $100),
 but it needs money tied up in every parlay until the games end. On full days (17-22 Nov, about 1,400 sales a day) up
 to about 950 parlays waited at once: about $4,800 at $5 a parlay, or about $950 at $1 (the "1,984 waiting" on the card
