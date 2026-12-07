@@ -79162,3 +79162,4 @@
 {"filled": 20.0, "pnl": 0.52, "price": 0.974, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC071630-30", "track": "kc_maker_pct", "ts": "2026-12-07T21:32:25Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC071630-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-07T21:32:25Z", "type": "kmaker_fill"}
 {"player": "Matteo Covato", "price": 0.55, "set1": "6-3", "set2_games": 0, "shares": 45, "ticker": "KXATPCHALLENGERMATCH-26DEC07COVCHE-COV", "track": "tennis_set", "ts": "2026-12-07T21:32:30Z", "type": "ktennis_buy"}
+{"minutes_left": 7.83, "price": 0.986, "queue": 4.0, "shares": 10, "side": "no", "ticker": "KXSOL15M-26DEC071645-45", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-07T21:37:12Z", "type": "kmaker_order"}
