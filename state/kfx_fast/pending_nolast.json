@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-07T07:44:10Z",
- "last_window": "2026-12-07T07:45:00Z",
- "looks": 6601,
+ "last_look": "2026-12-07T07:59:05Z",
+ "last_window": "2026-12-07T08:00:00Z",
+ "looks": 6622,
  "orders": {
   "KXAUDUSD15M-26DEC070115-30": {
    "ask": 0.99,
@@ -129,26 +129,26 @@
    "ticker": "KXCOPPER15M-26DEC070215-15",
    "title": "Copper price up in next 15 mins? (Target Price: $5.59700)"
   },
-  "KXEURUSD15M-26DEC070000-30": {
-   "ask": 0.99,
-   "bid": 0.98,
-   "close": "2026-12-07T05:00:00Z",
-   "cost": 9.8,
+  "KXCOPPER15M-26DEC070300-00": {
+   "ask": 0.97,
+   "bid": 0.96,
+   "close": "2026-12-07T08:00:00Z",
+   "cost": 9.6,
    "fast": true,
    "front": false,
-   "kalshi_z": 2.48,
-   "minutes_left": 4.0,
+   "kalshi_z": 2.32,
+   "minutes_left": 2.5,
    "outcome": "no",
-   "placed": "2026-12-07T04:56:03Z",
-   "price": 0.98,
-   "queue": 21.71,
-   "series": "KXEURUSD15M",
+   "placed": "2026-12-07T07:57:30Z",
+   "price": 0.96,
+   "queue": 4500.19,
+   "series": "KXCOPPER15M",
    "shares": 10,
    "side": "no",
    "spot_z": null,
-   "strike": 1.08213,
-   "ticker": "KXEURUSD15M-26DEC070000-30",
-   "title": "EUR/USD price up in next 15 mins? (Target price: 1.08213)"
+   "strike": 5.60375,
+   "ticker": "KXCOPPER15M-26DEC070300-00",
+   "title": "Copper price up in next 15 mins? (Target Price: $5.60375)"
   },
   "KXEURUSD15M-26DEC070045-30": {
    "ask": 0.99,
@@ -444,6 +444,27 @@
    "ticker": "KXPALLADIUM15M-26DEC070130-30",
    "title": "Palladium price up in next 15 mins? (Target Price: $988.265)"
   },
+  "KXPALLADIUM15M-26DEC070300-00": {
+   "ask": 0.99,
+   "bid": 0.98,
+   "close": "2026-12-07T08:00:00Z",
+   "cost": 9.8,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.39,
+   "minutes_left": 2.5,
+   "outcome": "no",
+   "placed": "2026-12-07T07:57:37Z",
+   "price": 0.98,
+   "queue": 353.22,
+   "series": "KXPALLADIUM15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 984.187,
+   "ticker": "KXPALLADIUM15M-26DEC070300-00",
+   "title": "Palladium price up in next 15 mins? (Target Price: $984.187)"
+  },
   "KXPLATINUM15M-26DEC070245-45": {
    "ask": 0.99,
    "bid": 0.98,
@@ -570,6 +591,27 @@
    "ticker": "KXSILVER15M-26DEC070245-45",
    "title": "Silver price up in next 15 mins? (Target Price: $45.857)"
   },
+  "KXSILVER15M-26DEC070300-00": {
+   "ask": 0.994,
+   "bid": 0.993,
+   "close": "2026-12-07T08:00:00Z",
+   "cost": 9.93,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.36,
+   "minutes_left": 3.5,
+   "outcome": "no",
+   "placed": "2026-12-07T07:56:37Z",
+   "price": 0.993,
+   "queue": 716.54,
+   "series": "KXSILVER15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 45.939,
+   "ticker": "KXSILVER15M-26DEC070300-00",
+   "title": "Silver price up in next 15 mins? (Target Price: $45.939)"
+  },
   "KXUSDCAD15M-26DEC070015-30": {
    "ask": 0.99,
    "bid": 0.98,
@@ -675,26 +717,26 @@
    "ticker": "KXUSDCAD15M-26DEC070215-30",
    "title": "USD/CAD price up in next 15 mins? (Target price: 1.42303)"
   },
-  "KXUSDJPY15M-26DEC070000-30": {
-   "ask": 0.99,
-   "bid": 0.98,
-   "close": "2026-12-07T05:00:00Z",
-   "cost": 9.8,
+  "KXUSDCAD15M-26DEC070300-30": {
+   "ask": 0.98,
+   "bid": 0.96,
+   "close": "2026-12-07T08:00:00Z",
+   "cost": 9.7,
    "fast": true,
-   "front": false,
-   "kalshi_z": 2.31,
-   "minutes_left": 3.75,
-   "outcome": "yes",
-   "placed": "2026-12-07T04:56:22Z",
-   "price": 0.98,
-   "queue": 109.07,
-   "series": "KXUSDJPY15M",
+   "front": true,
+   "kalshi_z": 2.49,
+   "minutes_left": 4.5,
+   "outcome": "no",
+   "placed": "2026-12-07T07:55:37Z",
+   "price": 0.97,
+   "queue": 0,
+   "series": "KXUSDCAD15M",
    "shares": 10,
-   "side": "yes",
+   "side": "no",
    "spot_z": null,
-   "strike": 160.865,
-   "ticker": "KXUSDJPY15M-26DEC070000-30",
-   "title": "USD/JPY price up in next 15 mins? (Target price: 160.865)"
+   "strike": 1.4229,
+   "ticker": "KXUSDCAD15M-26DEC070300-30",
+   "title": "USD/CAD price up in next 15 mins? (Target price: 1.42290)"
   }
  }
 }
