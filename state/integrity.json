@@ -1,6 +1,6 @@
 {
  "alerted": {},
- "checked": "2026-12-07T15:27:58Z",
+ "checked": "2026-12-07T15:32:41Z",
  "deep_checked": "2026-12-07T05:07:43Z",
  "deep_problems": [],
  "problems": [
@@ -12,7 +12,7 @@
   {
    "key": "too_good",
    "track": "kc_maker_fxmetal_nosmall",
-   "what": "99 finished trades and not one loss: check the fills before trusting it"
+   "what": "100 finished trades and not one loss: check the fills before trusting it"
   },
   {
    "key": "too_good",
@@ -32,7 +32,7 @@
   {
    "key": "too_good",
    "track": "kc_take_natgas",
-   "what": "39 finished trades and not one loss: check the fills before trusting it"
+   "what": "40 finished trades and not one loss: check the fills before trusting it"
   }
  ]
 }
