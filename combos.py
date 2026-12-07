@@ -594,8 +594,43 @@ def q_match(lines, rule, result=leg_result, stake=25.0, ripe_at=None, legs=None,
             pending += 1
             continue
         bets.append({"ev": r.get("cid") or r["rfq"], "t": (r.get("seen") or 0) / 1000, "cost": stake, "pay": pay,
-                     "price": price, "q": q, "toks": toks, "rfq": r.get("rfq")})
+                     "price": price, "q": q, "toks": toks, "rfq": r.get("rfq"), "seen_ms": r.get("seen"), "at_ms": tr.get("at")})
     return reqs, trades, won, pending, bets
+
+
+PULL_GAP_MS = 1500   # "pulled in time" = our price was pulled at least this long before the sale was heard
+
+
+def pull_at(path, seen_ms, q):
+    """First millisecond after our quote at which the legs multiplied (from the listener's price path, quoter.py
+    watch, 3 Dec) were at or above our price q, i.e. when a house watching its legs would pull the quote.
+    None = never seen before the last read. Same logic as combolosses.pull_time."""
+    cur, ev = [], []
+    for i, leg in enumerate(path or []):
+        first = [x for x in leg if x[0] <= seen_ms][-1:] or leg[:1]
+        if not first:
+            return None
+        cur.append(first[0][1])
+        ev += [(x[0], i, x[1]) for x in leg if x[0] > seen_ms]
+    if not cur:
+        return None
+    for t, i, mid in sorted(ev):
+        cur[i] = mid
+        f = 1.0
+        for v in cur:
+            f *= v
+        if f >= q:
+            return t
+    return None
+
+
+def pulled_in_time(b, after):
+    """True = a house watching its legs would have pulled this sale's quote in time; False = kept; None = no path."""
+    a = after.get(b.get("rfq"))
+    if not a or not a.get("path") or not b.get("seen_ms") or not b.get("at_ms"):
+        return None
+    t = pull_at(a["path"], b["seen_ms"], b["q"])
+    return t is not None and t + PULL_GAP_MS <= b["at_ms"]
 
 
 def qscore(local=None):
@@ -645,6 +680,13 @@ def qtest():
           "quotes": {"main": 0.20, "m3": 0.19, "all5": 0.20}, "leg_info": [{"token": "t1"}]},
          {"k": "trade", "rfq": "a", "price": 330000}, {"k": "trade", "rfq": "b", "price": 480000},
          {"k": "trade", "rfq": "c", "price": 450000}, {"k": "trade", "rfq": "d", "price": 250000}]
+    # pulling: legs 0.5 x 0.4 = 0.20 at our quote; leg 1 reaches 0.6 at 3000 ms -> 0.24 >= q 0.22 -> pulled then
+    pth = [[[900, 0.5], [3000, 0.6]], [[950, 0.4], [2000, 0.4]]]
+    assert pull_at(pth, 1000, 0.22) == 3000 and pull_at(pth, 1000, 0.30) is None and pull_at([[], []], 1000, 0.2) is None
+    af = {"x": {"path": pth}}
+    assert pulled_in_time({"rfq": "x", "q": 0.22, "seen_ms": 1000, "at_ms": 4500}, af) is True
+    assert pulled_in_time({"rfq": "x", "q": 0.22, "seen_ms": 1000, "at_ms": 4000}, af) is False
+    assert pulled_in_time({"rfq": "y", "q": 0.22, "seen_ms": 1000, "at_ms": 4500}, af) is None
     res = {"t1": 1, "t2": 0, "t3": 1, "t4": 1, "t5": None}.get
     reqs, trades, won, pending, bets = q_match(L, "main", result=res)
     # a: cheaper (30 < 33), a leg lost -> we keep $25 + buyer's money; b: pro cheaper, not ours; c: ours, still open;
@@ -848,6 +890,18 @@ def qstate(path="state/quoter.json", min_age=1500, max_lookups=300):
                      "nostale": {"settled": len(ns), "stale": sum(1 for b_ in lb if fresh(b_) is False),
                                  "pnl": round(sum(b_["pay"] - b_["cost"] for b_ in ns), 2)},
                      "bets": listing(lw, "all5")}
+    # "Main, with pulling" (Jan: "Go", 7 Dec, backtest/combolosses.md "Pull test"): the main card's own finished sales
+    # that carry a price path (sold from 3 Dec on), scored twice: as they ran, and without the sales whose legs reached
+    # our price at least PULL_GAP_MS before the buyer's yes was heard (what a house that pulls stale quotes keeps).
+    pp = [(b_, pulled_in_time(b_, after)) for b_ in bets if b_["t"] >= L36_FROM]
+    pp = [(b_, x) for b_, x in pp if x is not None]
+    kept = [b_ for b_, x in pp if not x]
+    out["pulled"] = {"from": L36_FROM, "gap_ms": PULL_GAP_MS, "settled": len(pp), "pulled": len(pp) - len(kept),
+                     "pnl_all": round(sum(b_["pay"] - b_["cost"] for b_, _ in pp), 2),
+                     "pnl_kept": round(sum(b_["pay"] - b_["cost"] for b_ in kept), 2),
+                     "at_risk_all": round(sum(b_["cost"] for b_, _ in pp), 2),
+                     "at_risk_kept": round(sum(b_["cost"] for b_ in kept), 2),
+                     "all": [[round(b_["t"]), round(b_["cost"], 2), round(b_["pay"], 2)] for b_ in sorted(kept, key=lambda b_: b_["t"])]}
     taken, skipped, open_n = pot_sim(won, trades, cache, names, now=now, fair=True)
     by_sale = {(r.get("seen") or 0) / 1000: r for r in won}
     pot_list = listing([by_sale[t_] for t_, _, _ in taken if t_ in by_sale])
@@ -856,7 +910,7 @@ def qstate(path="state/quoter.json", min_age=1500, max_lookups=300):
                      "all": [[round(t), c, round(p, 2)] for t, c, p in taken], "bets": pot_list}
     os.makedirs(os.path.dirname(path), exist_ok=True)
     json.dump(out, open(path, "w"), separators=(",", ":"))
-    print({k: v for k, v in out.items() if k not in ("leg_results", "bets", "all", "pre", "legs36", "pot100")},
+    print({k: v for k, v in out.items() if k not in ("leg_results", "bets", "all", "pre", "legs36", "pot100", "pulled")},
           {k: v for k, v in out["legs36"].items() if k not in ("all", "bets")},
           {k: v for k, v in out["pre"].items() if k != "all"},
           {k: v for k, v in out["pot100"].items() if k != "all"}, "lookups", lookups[0], "listed", len(recent))
