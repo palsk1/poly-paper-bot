@@ -76922,3 +76922,6 @@
 {"player": "Moerani Bouzige", "price": 0.76, "set1": "6-2", "set2_games": 0, "shares": 32, "ticker": "KXATPCHALLENGERMATCH-26DEC07SINBOU-BOU", "track": "tennis_set", "ts": "2026-12-07T07:02:34Z", "type": "ktennis_buy"}
 {"filled": 10.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXBTC-26DEC0702-B48550", "track": "kalshi_patient", "ts": "2026-12-07T07:02:34Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.97, "side": "no", "through": true, "ticker": "KXXRPD-26DEC0702-T0.7999", "track": "kalshi_patient", "ts": "2026-12-07T07:02:35Z", "type": "kpatient_fill"}
+{"fee": 0.0019, "outcome": "No", "price": 0.96, "shares": 5, "title": "Will Your Friends & Neighbors be nominated for Best Television Series \u2013 Drama at the 84th Golden Globes?", "token": "18307720700048759819250366508301031260674939483426026023299252091243093629386", "track": "endgame_sell98", "ts": "2026-12-07T07:06:21Z", "type": "paper_buy"}
+{"pnl": 0.4, "price": 0.96, "shares": 10.0, "side": "no", "ticker": "KXBTC-26DEC0702-B48550", "track": "kalshi_patient", "ts": "2026-12-07T07:06:32Z", "type": "kpatient_result"}
+{"pnl": 0.3, "price": 0.97, "shares": 10.0, "side": "no", "ticker": "KXXRPD-26DEC0702-T0.7999", "track": "kalshi_patient", "ts": "2026-12-07T07:06:32Z", "type": "kpatient_result"}
