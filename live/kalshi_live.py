@@ -20,7 +20,10 @@ Settings in ~/.live.env (Jan's file on the server; none of this is in the repo):
   LIVE=yes                          without this line it only writes down what it WOULD do
   KALSHI_BID_SHARE=0.1              every bid is this share of the Crypto money (cash + money in our own bids); a tenth
                                     since 1 Dec (Jan). 0 = a fixed bid of KALSHI_USD_PER_ORDER
-  KALSHI_MAX_BID_USD=20             a share bid never goes above this (bigger bids are untested)
+  KALSHI_SMALL_MAX_BID_USD=10       while the account is under KALSHI_GROW_FROM_USD, a bid never goes above this (7 Dec, Jan)
+  KALSHI_GROW_FROM_USD=200          from this account size on, every bid is KALSHI_BIG_BID_SHARE of the account instead
+  KALSHI_BIG_BID_SHARE=0.05         5 cents per $1 in the account ($200 -> $10, $300 -> $15) (7 Dec, Jan)
+  KALSHI_MAX_BID_USD=20             no bid ever goes above this, whatever the account (bigger bids are untested)
   KALSHI_USD_PER_ORDER=4            money per bid when KALSHI_BID_SHARE=0, and in a dry run
   KALSHI_MAX_OPEN_USD=30            most money in bids at once (with a share bid: this or 7 bids, whichever is more)
   KALSHI_DAY_LOST_BETS=2            stop new bids for the rest of the day (UTC) after this many lost bids (1 Dec, Jan);
@@ -216,21 +219,27 @@ COINS_AT_ONCE = 7       # one bid per coin can be open in the same round
 
 
 def bid_usd(book, cash):
-    """Money for one bid. Jan, 1 Dec: a tenth of the account, so the bid grows (and shrinks) with the money without
-    him changing it by hand. The account is measured only while none of our bids is open, and that number is kept
-    until the bids are all settled again. Bug fix, 1 Dec: it used to be cash + our open bids at every look, but
-    Kalshi takes the cash when a bid FILLS, not when it is placed, so waiting bids were counted twice and the bid
-    crept up inside one window ($5.32 -> $6.31 -> $7.01 with $53 in the account). With bids open and no kept
-    number (a restart), cash alone is used: never too big. Never above KALSHI_MAX_BID_USD. A dry run, or share 0,
-    uses the fixed KALSHI_USD_PER_ORDER."""
+    """Money for one bid. Jan, 1 Dec: a share of the account, so the bid grows (and shrinks) with the money without
+    him changing it by hand. Jan, 7 Dec ("build a buffer up to 200, then 5% of pool per bet"): under $200 in the
+    account a bid is a tenth of it but never above $10; from $200 on it is 5 cents per $1 of the account ($200 -> $10,
+    so the two steps join without a jump). Never above KALSHI_MAX_BID_USD ($20) and never more than a seventh.
+    The account is measured only while none of our bids is open, and that number is kept until the bids are all
+    settled again. Bug fix, 1 Dec: it used to be cash + our open bids at every look, but Kalshi takes the cash when a
+    bid FILLS, not when it is placed, so waiting bids were counted twice and the bid crept up inside one window
+    ($5.32 -> $6.31 -> $7.01 with $53 in the account). With bids open and no kept number (a restart), cash alone is
+    used: never too big. A dry run, or share 0, uses the fixed KALSHI_USD_PER_ORDER."""
     share = C.envf("KALSHI_BID_SHARE", 0.1)
     if not C.is_live() or share <= 0 or cash is None:
         return C.envf("KALSHI_USD_PER_ORDER", 4), None
     if book.open_cost() <= 0 or not book.state.get("account"):
         book.state["account"] = round(cash, 4)
     account = book.state["account"]
-    usd = min(C.envf("KALSHI_MAX_BID_USD", 20), min(share, 1.0 / COINS_AT_ONCE) * account)
-    return int(usd * 100) / 100, round(account, 2)
+    if account < C.envf("KALSHI_GROW_FROM_USD", 200):
+        usd = min(C.envf("KALSHI_SMALL_MAX_BID_USD", 10), share * account)
+    else:
+        usd = C.envf("KALSHI_BIG_BID_SHARE", 0.05) * account
+    usd = min(C.envf("KALSHI_MAX_BID_USD", 20), usd, account / COINS_AT_ONCE)
+    return int(usd * 100 + 1e-6) / 100, round(account, 2)
 
 
 def place(book):
@@ -335,6 +344,8 @@ def run():
     book = C.Book("kalshi")
     book.log("start", rule=TRACK, usd_per_order=C.envf("KALSHI_USD_PER_ORDER", 4),
              bid_share=C.envf("KALSHI_BID_SHARE", 0.1), max_bid=C.envf("KALSHI_MAX_BID_USD", 20),
+             small_max_bid=C.envf("KALSHI_SMALL_MAX_BID_USD", 10), grow_from=C.envf("KALSHI_GROW_FROM_USD", 200),
+             big_bid_share=C.envf("KALSHI_BIG_BID_SHARE", 0.05),
              day_lost_bets=C.day_lost_bets("kalshi"),
              max_open=C.envf("KALSHI_MAX_OPEN_USD", 30), mode="LIVE (real money)" if C.is_live() else "dry run",
              **C.read_balance(balance_log))

@@ -189,9 +189,14 @@ def test_kalshi():
     br = C.Book("kalshi-s1b")
     br.state["open"]["X"] = {"cost": 5.3}
     check(K.bid_usd(br, 47.8) == (4.78, 47.8), "share bid after a restart with bids open: cash alone, never too big")
+    # Jan, 7 Dec: at most $10 a bid until the account reaches $200, then 5 cents per $1 of the account
+    check(K.bid_usd(C.Book("kalshi-s5"), 150.0)[0] == 10.0, "under $200: a tenth, but never above $10 ($150 -> $10)")
+    check(K.bid_usd(C.Book("kalshi-s6"), 199.99)[0] == 10.0 and K.bid_usd(C.Book("kalshi-s7"), 200.0)[0] == 10.0,
+          "at $200 the bid switches to 5 cents per $1 without a jump ($10 either side)")
+    check(K.bid_usd(C.Book("kalshi-s8"), 300.0)[0] == 15.0, "from $200: 5 cents per $1 ($300 -> $15)")
     check(K.bid_usd(C.Book("kalshi-s2"), 500.0)[0] == 20.0, "share bid never goes above the $20 top bid")
     os.environ["KALSHI_BID_SHARE"] = "0.5"
-    check(abs(K.bid_usd(C.Book("kalshi-s3"), 70.0)[0] - 10.0) < 1e-9,
+    check(abs(K.bid_usd(C.Book("kalshi-s3"), 63.0)[0] - 9.0) < 1e-9,
           "share bid never takes more than a seventh of the account (7 coins can be open at once)")
     del os.environ["KALSHI_BID_SHARE"]
     BREAK[0] = [{"exchange_index": 0, "balance": "0.0000"}, {"exchange_index": 2, "balance": "60.0000"}]

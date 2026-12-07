@@ -59,6 +59,7 @@ A full read of the repo, the real bots' logs and the shared folder, one month be
    **1 Dec, Jan: "set it to 10%", "go with two":** the real bot now bids a tenth of its account by itself (top bid $20,
    never more than a seventh) and pauses for the day after 2 lost bids. So the bid steps up as the money grows, with
    no new money needed: $53 gives a $5.31 bid. A lost bid costs a tenth of the account. Bug fixed the same night (Jan spotted a $7 bid): waiting bids were counted twice, so bids crept up to $7.01 on $53; the account is now measured only while no bid is open. The total stop is unchanged.
+   **7 Dec, Jan: "max 10 dollar bets... build a buffer up to 200, then 5% of pool per bet":** under $200 a bid is a tenth of the account but never above $10; from $200 it is 5 cents per $1 ($200 -> $10, $300 -> $15, top $20). So a bad day costs less once the account grows: at $87 (7 Dec) the bid stays $8.71, at $150 it is $10 instead of $15.
 6. **Everything that works is one bet on one site.** 7 of the dashboard's top 10 are the same Kalshi bid in different
    coats. If Kalshi adds its maker fee to these windows (1c an order would eat a third of a $4 bid's profit), shuts
    Swedish accounts (the ESMA note of 3 Jul 2026, still open, check 5), or more bots queue in front, the plan is gone.
