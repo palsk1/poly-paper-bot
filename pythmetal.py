@@ -224,6 +224,26 @@ def run(arg=None):
             P(f"- {name}: same result in {agree} of {n} rounds")
     except Exception as e:
         P(f"(self-check skipped: {e})")
+    # rough money: each metal's average price paid on Kalshi (19 Sep on, the fxmetal replay), applied to the flip rate
+    try:
+        import k15x
+        P("\nRough money at $10 bids, using each metal's average price on Kalshi since 19 Sep (bets per month = signals x "
+          "the share of Kalshi signals that really got filled):\n")
+        P("| Metal | Average price paid on Kalshi | Break-even flips per 100 | Flips per 100, before 19 Sep | Rough $ per 100 bets, before 19 Sep |")
+        P("|---|---|---|---|---|")
+        for name, s in KALSHI.items():
+            if name not in allr:
+                continue
+            bs, rs = k15x._bets_rows(k15x.load(s))
+            if not bs:
+                continue
+            avg = sum(b["price"] for b in bs) / len(bs)
+            a = [r for r in allr[name] if r["t"] < cut]
+            f = sum(r["lost"] for r in a) / max(1, len(a))
+            per = (10 / avg * (1 - f) - 10) * 100
+            P(f"| {name} | {avg * 100:.1f}c | {(1 - avg) * 100:.1f} | {f * 100:.2f} | {'+' if per >= 0 else '-'}${abs(per):.0f} |")
+    except Exception as e:
+        P(f"(money skipped: {e})")
     os.makedirs(CACHE, exist_ok=True)
     with open(os.path.join(CACHE, "run.txt"), "w") as fh:
         fh.write("\n".join(L) + "\n")
