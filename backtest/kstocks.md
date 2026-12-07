@@ -197,6 +197,10 @@ says" = how many losses the prices paid for):
   then: if Nasdaq / Dow rounds start, `python3 k15x.py fetch KXNDQ15M,KXDJIA15M` and `more` test them in minutes
   (add them to `FAMS` for the sweep).
 
+- Hourly temperature rounds (KXTEMPNYCHS and friends) were NOT tested. Kalshi's live number for them is not one
+  price but a bundle of readings, so the cushion can't be worked out the same way and the download crashed on it
+  (fixed: `live_idx` now skips them). They need their own dig with a weather source.
+
 ## What Jan picked (7 Dec)
 
 "All three." Paper cards since 7 Dec, $100 pot, $10 bets, looking every 15 seconds: `kc_maker_oil` (Brent, WTI, the

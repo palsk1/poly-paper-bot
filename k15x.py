@@ -314,7 +314,8 @@ def live_idx(ev):
     except Exception as e:
         return None
     ts = d.get("timeseries") or []
-    return {str(int(bot.fnum(q.get("t"), 0)) // 1000): round(float(q["v"]), 8) for q in ts if q.get("v") is not None}
+    return {str(int(bot.fnum(q.get("t"), 0)) // 1000): round(float(q["v"]), 8) for q in ts
+            if isinstance(q.get("v"), (int, float, str))}   # hourly temperature rounds send a dict here: no single number, no cushion
 
 
 def fetch(arg=None):
