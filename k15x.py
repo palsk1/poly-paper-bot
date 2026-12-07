@@ -319,6 +319,11 @@ def live_idx(ev):
 
 
 def fetch(arg=None):
+    """`fetch S1,S2 [YYYYMMDD]`: the optional date reaches back further than 1 Oct (7 Dec, small metals: probe
+    nfx_k15x_fetch_KXCOPPER15M_20260801). Kalshi's own settle number goes back about 125 days."""
+    global START
+    if len(sys.argv) > 3 and sys.argv[3].isdigit():
+        START = int(dt.datetime.strptime(sys.argv[3], "%Y%m%d").replace(tzinfo=UTC).timestamp())
     t_go = time.time()
     names = [x for x in (arg.split(",") if arg else TARGETS)]
     budget = float(os.environ.get("K15X_MIN", "150")) * 60
@@ -1081,7 +1086,135 @@ def sweep(arg=None):
         fh.write("\n".join(L) + "\n")
 
 
+# ================================================================ small metals (7 Dec, Jan: "test the small metals on a backtest ... a couple months")
+SMALL = ["KXCOPPER15M", "KXPLATINUM15M", "KXPALLADIUM15M"]
+BIG = {"Gold": ["KXGOLD15M"], "Silver": ["KXSILVER15M"],
+       "Currencies (5 pairs)": ["KXEURUSD15M", "KXGBPUSD15M", "KXUSDJPY15M", "KXUSDCAD15M", "KXAUDUSD15M"]}
+
+
+def metals(arg=None):
+    """kc_maker_fxmetal's exact rule (first minute from 5 to 1 left where the leader's best bid is 95c+ and the cushion on
+    Kalshi's own number is 2.3+, bid 1c in front, $10, fills only from contracts really sold into us) on copper, platinum
+    and palladium, metal by metal: bets, lost, $ a day, worst day, week by week, the price's own loss count, the exam,
+    plus gold / silver / currencies on the same days as a yardstick and the live paper card. -> backtest/smallmetals.md"""
+    import exam
+    log = arg == "log"
+    L = []
+
+    def P(*a):
+        line = " ".join(str(x) for x in a)
+        print(line, flush=True)
+        L.append(line)
+
+    def bets(ss):
+        out = []
+        for s in ss:
+            for b, r in zip(*_bets_rows(load(s))):
+                out.append(b)
+        return out
+    allb = {NAMES[s]: bets([s]) for s in SMALL}
+    allb["All three"] = [b for s in SMALL for b in allb[NAMES[s]]]
+    t_lo = min(b["t"] for b in allb["All three"])
+    t_hi = max(b["t"] for b in allb["All three"])
+    for name, ss in BIG.items():
+        allb[name] = [b for b in bets(ss) if t_lo <= b["t"] <= t_hi]
+    days = sorted({b["t"] // 86400 for b in allb["All three"]})
+    nd = len(days)
+    P(f"Data: {iso(t_lo)[:10]} to {iso(t_hi)[:10]}, {nd} trading days. $10 bids. Gold / silver / currencies only where "
+      f"their downloads cover the same days.\n")
+    P("| Metal | Bets | Lost | Price says lost | Per $100 | Profit | A trading day | Worst day | Best day | Weeks ahead |")
+    P("|---|---|---|---|---|---|---|---|---|---|")
+    weeks = {}
+    for name, bs in allb.items():
+        if not bs:
+            P(f"| {name} | 0 | | | | | | | | |")
+            continue
+        n, lost, cost, pnl, per = card(bs)
+        exp = sum((1 - b["price"]) * b["sh"] for b in bs) / max(1, sum(b["sh"] for b in bs)) * n
+        byday = collections.defaultdict(float)
+        byweek = collections.defaultdict(float)
+        for b in bs:
+            byday[b["t"] // 86400] += b["pay"] - b["cost"]
+            wk = dt.datetime.fromtimestamp(b["t"], UTC)
+            wk = (wk - dt.timedelta(days=wk.weekday())).strftime("%d %b")
+            byweek[wk] += b["pay"] - b["cost"]
+        weeks[name] = byweek
+        nd_own = len({b["t"] // 86400 for b in bs}) if name in BIG else nd
+        P(f"| {name} | {n:,} | {lost} | {exp:.0f} | {money(per)} | {money(pnl)} | {money(pnl / nd_own)} | "
+          f"{money(min(byday.values()))} | {money(max(byday.values()))} | {sum(v > 0 for v in byweek.values())} of {len(byweek)} |")
+    P("")
+    P("Week by week (Monday the week starts), $10 bids:\n")
+    wks = sorted({w for k in (NAMES[s] for s in SMALL) for w in weeks.get(k, {})},
+                 key=lambda w: dt.datetime.strptime(w + " 2026", "%d %b %Y"))
+    cols = [NAMES[s] for s in SMALL] + ["All three", "Gold", "Silver"]
+    P("| Week of | " + " | ".join(cols) + " |")
+    P("|---|" + "---|" * len(cols))
+    for w in wks:
+        P(f"| {w} | " + " | ".join(money(weeks.get(c, {}).get(w, 0.0)) if w in weeks.get(c, {}) else "-" for c in cols) + " |")
+    P("")
+    # halves and thirds: is one metal bad every time?
+    P("Each metal in three equal stretches of days (profit at $10 bids, lost bids):\n")
+    cuts = [days[0], days[nd // 3], days[2 * nd // 3], days[-1] + 1]
+    P("| Metal | " + " | ".join(f"{iso(cuts[i] * 86400)[:10]} to {iso((cuts[i + 1] - 1) * 86400)[:10]}" for i in range(3)) + " |")
+    P("|---|---|---|---|")
+    for name in [NAMES[s] for s in SMALL] + ["All three", "Gold", "Silver", "Currencies (5 pairs)"]:
+        cells = []
+        for i in range(3):
+            bs = [b for b in allb.get(name, []) if cuts[i] <= b["t"] // 86400 < cuts[i + 1]]
+            n, lost, cost, pnl, per = card(bs)
+            cells.append(f"{money(pnl)} ({lost} lost of {n})" if n else "-")
+        P(f"| {name} | " + " | ".join(cells) + " |")
+    P("")
+    for name, bs in allb.items():
+        if not bs:
+            continue
+        c = exam.score(bs, f"kc_maker_fxmetal rule (15-s loop replay, cushion 2.3, $10) on Kalshi {name} 15-minute rounds",
+                       tries=3, src="k15x.py metals, backtest/smallmetals.md", log=log and name in [NAMES[s] for s in SMALL],
+                       quiet=True)
+        P(f"- EXAM {name}: {c['verdict']} | {c['bets']} bets | {money(c.get('per100') or 0)} per $100 "
+          f"(luck {c.get('lo100')} to {c.get('hi100')}) | halves {c.get('half1')} / {c.get('half2')}")
+    P("")
+    P("Lost bids one by one (small metals):\n")
+    for s in SMALL:
+        rows = loop_rows(load(s))
+        for r in sorted(rows, key=lambda r: r["close"]):
+            if r["won"]:
+                continue
+            got = min(int(10 / r["price"] + EPS), int(r["sold"] or 0))
+            if got < 1:
+                continue
+            P(f"- {NAMES[s]}: {iso(r['close'])} UTC, {r['side']} at {r['price'] * 100:.0f}c, {r['m']} min left, cushion {r['z']:.2f}, "
+              f"{got} contracts, -${got * r['price']:.2f}")
+    # the live paper card
+    try:
+        tr = json.load(open("state/tracks.json"))
+        tr = tr.get("tracks", tr)
+        live = tr["kc_maker_fxmetal"]["closed"]
+        P("\nLive paper card kc_maker_fxmetal (since 28 Nov):\n")
+        P("| Metal | Bets | Lost | P&L |")
+        P("|---|---|---|---|")
+        for s in SMALL + ["KXGOLD15M", "KXSILVER15M"]:
+            cs = [c for c in live if c.get("series") == s]
+            P(f"| {NAMES[s]} | {len(cs)} | {sum(c['pnl'] <= 0 for c in cs)} | {money(sum(c['pnl'] for c in cs))} |")
+    except Exception as e:
+        P(f"(live card not read: {e})")
+    os.makedirs(CACHE, exist_ok=True)
+    with open(os.path.join(CACHE, "metals.txt"), "w") as fh:
+        fh.write("\n".join(L) + "\n")
+
+
+def _bets_rows(ws):
+    rows = loop_rows(ws)
+    bs, rs = [], []
+    for r in rows:
+        b = bets_of([r], 10)
+        if b:
+            bs.append(b[0])
+            rs.append(r)
+    return bs, rs
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "scan"
     arg = sys.argv[2] if len(sys.argv) > 2 else None
-    {"scan": scan, "scan2": scan2, "fetch": fetch, "run": run, "skips": skips, "more": more, "sweep": sweep}[cmd](arg)
+    {"scan": scan, "scan2": scan2, "fetch": fetch, "run": run, "skips": skips, "more": more, "sweep": sweep, "metals": metals}[cmd](arg)
