@@ -21,3 +21,11 @@ Pass for a rule: on the held-back days it is ahead of plain `main` per $100 at r
 don't count as tests (too weak on the search days): parlays with e-sports or tennis legs, sales 21:00-24:00 UTC,
 2-leg parlays with exactly one leg already playing, and the "legs moved after the sale" check (`after` lines only
 exist from 25 Nov).
+
+## Written down 7 Dec 2026 (before the days it is scored on)
+
+Rule P6: `combo_legs36` (3-6 legs, no same-game legs, legs x 1.05, our quote cheapest) but skip sales where the
+winning pro's price is 20%+ above our quote (`price / (fair x 1.05) - 1 >= 0.20`). Found by looking on 3-7 Dec
+(-$2.12 per $100 on 525 skipped sales). Score ONCE on 21 Dec, on sales from 8 Dec 00:00 UTC whose last game started
+12 h+ before the results were read (`combolosses.load()`). Pass: P6 ahead of plain legs36 per $100 at risk AND the
+skipped sales below $0. Otherwise drop it.

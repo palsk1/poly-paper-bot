@@ -52,6 +52,13 @@ A full read of the repo, the real bots' logs and the shared folder, one month be
    found by looking; a real house would need second-by-second leg prices and a working cancel. Ceiling (rough
    guess): about $15 a day at $1 a parlay for `main` with pulling. Jan said "Go": the dashboard card `combo_pulled`
    keeps this score on every new day (first reading +$1.16 -> +$2.39 per $100 on 3,080 sales).
+   **legs36 losers (7 Dec evening, Jan: "find any patterns of the losers"):** 3,812 finished 3-6 game parlays
+   (3-7 Dec, fair count), 431 lost, +$2.33 per $100. No strong pattern; no filter added. Losers are the likelier
+   parlays (typical price 24c against 7c for winners), which is normal. Only steady bad pocket: sales where we were
+   20%+ under the pro, -$2.12 per $100 on 525 (-$11 at $1 a parlay); written down for a one-time re-check on
+   21 Dec on unseen days (`backtest/combolosses_prereg.md`). Real-money view: about 750 parlays open at once, so
+   about $750 to take every sale at $1 a parlay; $300 takes about half, roughly $5-12 a day (rough guess); needs
+   quote-sending code that isn't built. Paper until about 21 Dec.
 4. **The 1 Jan checklist has a hole.** Check 1 says "passed its locked test", but the rule Jan would really fund
    (`kc_maker_safe_usd`, the real bot) has no locked test: only its cousin `kc_maker_safe` has one (2,480 of 2,500
    bets, +$0.47 per $100, bar +$0.22, due about 1 Dec). And nothing is written down for the real bot itself.
