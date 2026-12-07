@@ -5063,6 +5063,18 @@
    "verdict": "Promising, needs more bets",
    "status": "lead",
    "src": "wxhour.py run, backtest/wxhour.md"
+  },
+  {
+   "id": "hourly_temperature_hobby_stations",
+   "date": "2026-12-07",
+   "what": "Hobby weather stations near the airports as an early look at Kalshi's temperature number (two live recordings, no bets)",
+   "tries": 2,
+   "bets": null,
+   "groups": null,
+   "per100": "guess got worse (1 step call in 9 right)",
+   "verdict": "Losing",
+   "status": "dropped",
+   "src": "wxhour.py hobby score, backtest/wxhour.md"
   }
  ]
 }

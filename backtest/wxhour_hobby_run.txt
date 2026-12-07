@@ -1,0 +1,22 @@
+
+hobby_1796630569.json.gz from 2026-12-07 08:02: 689 hobby stations, 121356 readings
+  nyc: 251 looks, hobby readings 1.9 min ahead of the feed; city number moved 0.108 F in that time, hobby stations 0.018 F; miss after adding the hobby move 0.106 F (best weight 1.30: 0.106 F)
+     steps: {'n': 2648, 'same right': 2564, 'hobby right': 2240, 'steps': 84, 'steps caught': 26, 'calls': 376, 'calls right': 26}; miss on the city number: nothing-changed 0.120 F, hobby call 0.252 F
+  miami: 252 looks, hobby readings 1.5 min ahead of the feed; city number moved 0.194 F in that time, hobby stations 0.014 F; miss after adding the hobby move 0.195 F (best weight -1.24: 0.193 F)
+     steps: {'n': 1655, 'same right': 1555, 'hobby right': 1225, 'steps': 100, 'steps caught': 30, 'calls': 392, 'calls right': 30}; miss on the city number: nothing-changed 0.217 F, hobby call 0.501 F
+  chicago: 252 looks, hobby readings 1.6 min ahead of the feed; city number moved 0.120 F in that time, hobby stations 0.011 F; miss after adding the hobby move 0.120 F (best weight 0.50: 0.120 F)
+     steps: {'n': 1640, 'same right': 1604, 'hobby right': 1588, 'steps': 36, 'steps caught': 13, 'calls': 42, 'calls right': 13}; miss on the city number: nothing-changed 0.119 F, hobby call 0.143 F
+  la-coastal: 252 looks, hobby readings 2.0 min ahead of the feed; city number moved 0.257 F in that time, hobby stations 0.036 F; miss after adding the hobby move 0.256 F (best weight 0.65: 0.255 F)
+     steps: {'n': 1655, 'same right': 1476, 'hobby right': 1197, 'steps': 179, 'steps caught': 64, 'calls': 415, 'calls right': 64}; miss on the city number: nothing-changed 0.247 F, hobby call 0.388 F
+
+hobby_1796647730.json.gz from 2026-12-07 12:48: 692 hobby stations, 122103 readings
+  nyc: 251 looks, hobby readings 1.8 min ahead of the feed; city number moved 0.131 F in that time, hobby stations 0.046 F; miss after adding the hobby move 0.126 F (best weight 0.85: 0.125 F)
+     steps: {'n': 3016, 'same right': 2849, 'hobby right': 2574, 'steps': 167, 'steps caught': 26, 'calls': 333, 'calls right': 26}; miss on the city number: nothing-changed 0.133 F, hobby call 0.216 F
+  miami: 252 looks, hobby readings 1.6 min ahead of the feed; city number moved 0.238 F in that time, hobby stations 0.076 F; miss after adding the hobby move 0.240 F (best weight 0.42: 0.236 F)
+     steps: {'n': 1885, 'same right': 1696, 'hobby right': 1420, 'steps': 189, 'steps caught': 53, 'calls': 386, 'calls right': 53}; miss on the city number: nothing-changed 0.264 F, hobby call 0.417 F
+  chicago: 252 looks, hobby readings 1.9 min ahead of the feed; city number moved 0.217 F in that time, hobby stations 0.043 F; miss after adding the hobby move 0.220 F (best weight 0.18: 0.217 F)
+     steps: {'n': 1786, 'same right': 1722, 'hobby right': 1618, 'steps': 64, 'steps caught': 19, 'calls': 142, 'calls right': 19}; miss on the city number: nothing-changed 0.150 F, hobby call 0.254 F
+  la-coastal: 252 looks, hobby readings 2.0 min ahead of the feed; city number moved 0.325 F in that time, hobby stations 0.152 F; miss after adding the hobby move 0.311 F (best weight 0.70: 0.307 F)
+     steps: {'n': 1875, 'same right': 1618, 'hobby right': 1339, 'steps': 257, 'steps caught': 53, 'calls': 397, 'calls right': 53}; miss on the city number: nothing-changed 0.314 F, hobby call 0.475 F
+
+all recordings: {'n': 16160, 'same right': 15084, 'hobby right': 13201, 'steps': 1076, 'steps caught': 284, 'calls': 2483, 'calls right': 284}
