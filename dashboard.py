@@ -420,6 +420,30 @@ def combo_pre_row(q):
     return row
 
 
+def combo_pulled_row(q):
+    """Main combo house rule, but without the sales a house watching its legs would have pulled in time (Jan: "Go",
+    7 Dec; backtest/combolosses.md "Pull test"). Same finished sales as the main card, only those sold from 3 Dec on
+    (when the server began saving each game's price path)."""
+    p = (q or {}).get("pulled")
+    if not p or not p.get("settled"):
+        return None
+    k = COMBO_STAKE / 25.0
+    bets = [(t, c * k, (pay - c) * k) for t, c, pay in p.get("all") or []]
+    per = lambda pnl, risk: f"{bot.usd(100 * pnl / risk)} per $100" if risk else "-"
+    notes = [f"Same {p['settled']:,} finished sales as the main card since 3 Dec. As it really ran: {bot.usd(p['pnl_all'] * k)} "
+             f"({per(p['pnl_all'], p.get('at_risk_all'))}). Pulling our price when the games reached it, at least "
+             f"{p.get('gap_ms', 1500) / 1000:.1f} seconds before the buyer said yes, would have skipped {p['pulled']:,} of them "
+             f"and made {bot.usd(p['pnl_kept'] * k)} ({per(p['pnl_kept'], p.get('at_risk_kept'))}).",
+             "A score only: nothing is pulled for real. A real house would need the game prices every second (the server reads "
+             "them every 3 seconds or so) and a cancel that works before the buyer says yes.",
+             "Same $300 pot and $5 a parlay as the main combo house card."]
+    row = ext_row("combo_pulled", "Combo house, pulling stale prices (practice, same server, same prices): the main card's sales, "
+                  "minus the ones where the games had moved against us before the buyer said yes. Counting from 3 Dec.",
+                  bets, COMBO_POT, notes=notes)
+    park_future(row, "The same combo house as the main card: running on paper, no real money in it yet.")
+    return row
+
+
 def combo_legs_row(q):
     """Jan, 3 Dec ("Both: fair count + new paper card"): the same combo house without 2-leg parlays, which were half
     of all its losses (backtest/combolosses.md). 3 to 6 legs, same price, only parlays sold from 3 Dec on."""
@@ -832,7 +856,7 @@ def build(offline=False):
             quoter = {k: v for k, v in json.load(fh).items() if k != "leg_results"}
     except (OSError, ValueError):
         quoter = None
-    ext = [r for r in [combo_row(quoter), combo_legs_row(quoter), combo_pot_row(quoter), combo_pre_row(quoter)] + kfast_rows() + kraken_rows() if r]
+    ext = [r for r in [combo_row(quoter), combo_legs_row(quoter), combo_pulled_row(quoter), combo_pot_row(quoter), combo_pre_row(quoter)] + kfast_rows() + kraken_rows() if r]
     order = bot.ranked(stats)
     rows += ext
     plain_words(rows)

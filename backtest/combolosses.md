@@ -136,5 +136,10 @@ sales"). `main` with pulling: first half +$0.51, second half +$3.25 per $100, bo
 Weak spots: 4 days, found by looking. We don't know the exact second the buyer said yes (hence the 0.5-3 s
 gaps). Legs read every ~3 s here; a real house would want the price feed by the second, which would pull more
 sales sooner. Polymarket's docs allow cancelling a quote before it is accepted, but nobody here has tried it live.
+**Live score added (7 Dec, Jan: "Go"):** `combos.qstate` now writes `quoter.json` "pulled" (the main card's finished
+sales since 3 Dec, as they ran and without the ones pulled in time, `combos.pulled_in_time`, 1.5 s gap), shown as
+the dashboard card "Combo house, pulling stale prices" (`combo_pulled`). First reading (3-7 Dec logs): 3,080 sales,
++$1.16 per $100 as run, +$2.39 with 376 pulled. A score only; nothing is pulled for real.
+
 Ceiling (rough guess): `main` with pulling about $15 a day at $1 a parlay (about 800 sales a day), money needed
 about $300-1,000, a bad day about -$15.
