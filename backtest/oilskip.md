@@ -32,8 +32,6 @@ then three ways to dodge the loss: no last-minute bid, a higher cushion bar, onl
 | One oil bid per window | 2,157 | 24 | 0 | +$117.25 | +$1.54 | -$26.46 | +$76.78 | +$40.47 |
 | One per window + no last minute | 1,535 | 19 | 0 | +$92.52 | +$1.22 | -$27.63 | +$47.81 | +$44.71 |
 
-- EXAM Real rule (the paper card): Promising, needs more bets | 2524 bets | +$0.50 per $100 (luck 0.1 to 0.89)
-
 Cushion bars one by one (real rule otherwise, $10 bids, profit / first half / second half):
 
 | Bar | Bets | Lost | Profit | First half | Second half |
@@ -58,6 +56,7 @@ Live card (first day, 7 Dec): 38 bets, 2 lost, -$11.87; the 12 bets with a cushi
 
 ## Exams and lost bids
 
+- EXAM Real rule (the paper card): Promising, needs more bets | 2524 bets | +$0.50 per $100 (luck 0.1 to 0.89)
 - EXAM No bid with 1 minute left: Ahead, but could be luck | 1809 bets | +$0.52 per $100 (luck 0.02 to 1.03)
 - EXAM Higher bar: cushion 2.6: Looks real | 2155 bets | +$0.90 per $100 (luck 0.61 to 1.2)
 - EXAM Higher bar: cushion 3.0: Promising, needs more bets | 1731 bets | +$0.82 per $100 (luck 0.52 to 1.11)
