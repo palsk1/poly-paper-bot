@@ -75585,3 +75585,7 @@
 {"kind": "sports", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXEPLSPREAD-26DEC13CRYMUN-MUN3", "track": "kalshi_patient", "ts": "2026-12-07T01:33:30Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXLALIGASPREAD-26DEC13RSOGET-GET2", "track": "kalshi_patient", "ts": "2026-12-07T01:33:30Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXNETFLIXRANKMOVIEGLOBAL2-26DEC07-SPI", "track": "kalshi_patient", "ts": "2026-12-07T01:33:30Z", "type": "kpatient_order"}
+{"fee": 0.0015, "outcome": "No", "price": 0.968, "shares": 5, "title": "Will Bitcoin dip to $44,000 November 30-December 6?", "token": "66543648360951250532563877215625272947419874444355256494083179112083277979409", "track": "endgame_sell98", "ts": "2026-12-07T01:41:48Z", "type": "paper_buy"}
+{"minutes_left": 3.08, "price": 0.961, "queue": 0, "shares": 10, "side": "no", "ticker": "KXDOGE15M-26DEC062045-45", "track": "kc_maker", "ts": "2026-12-07T01:41:55Z", "type": "kmaker_order"}
+{"minutes_left": 3.08, "price": 0.961, "queue": 0, "shares": 22, "side": "no", "ticker": "KXDOGE15M-26DEC062045-45", "track": "kc_maker_pct", "ts": "2026-12-07T01:41:56Z", "type": "kmaker_order"}
+{"minutes_left": 3.08, "price": 0.998, "queue": 2670.75, "shares": 10, "side": "no", "ticker": "KXNEAR15M-26DEC062045-45", "track": "kc_maker_safe_usd_new", "ts": "2026-12-07T01:41:57Z", "type": "kmaker_order"}
