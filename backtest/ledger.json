@@ -5088,6 +5088,71 @@
    "verdict": "Losing",
    "status": "dropped",
    "src": "wxhour.py hobby score, backtest/wxhour.md"
+  },
+  {
+   "id": "kc_maker_oil_rule_variant_on_brent_wti_no_bid_with_1_minute_",
+   "date": "2026-12-07",
+   "what": "kc_maker_oil rule variant on Brent + WTI (No bid with 1 minute left), minute replay, $10",
+   "tries": 5,
+   "bets": 1809,
+   "groups": 1535,
+   "per100": 0.52,
+   "floor100": -0.72,
+   "verdict": "Ahead, but could be luck",
+   "status": "dropped",
+   "src": "k15x.py oil, backtest/oilskip.md"
+  },
+  {
+   "id": "kc_maker_oil_rule_variant_on_brent_wti_higher_bar_cushion_2_",
+   "date": "2026-12-07",
+   "what": "kc_maker_oil rule variant on Brent + WTI (Higher bar: cushion 2.6), minute replay, $10",
+   "tries": 5,
+   "bets": 2155,
+   "groups": 1870,
+   "per100": 0.9,
+   "floor100": 0.1,
+   "verdict": "Looks real",
+   "status": "open",
+   "src": "k15x.py oil, backtest/oilskip.md"
+  },
+  {
+   "id": "kc_maker_oil_rule_variant_on_brent_wti_higher_bar_cushion_3_",
+   "date": "2026-12-07",
+   "what": "kc_maker_oil rule variant on Brent + WTI (Higher bar: cushion 3.0), minute replay, $10",
+   "tries": 5,
+   "bets": 1731,
+   "groups": 1531,
+   "per100": 0.82,
+   "floor100": -0.05,
+   "verdict": "Promising, needs more bets",
+   "status": "open",
+   "src": "k15x.py oil, backtest/oilskip.md"
+  },
+  {
+   "id": "kc_maker_oil_rule_variant_on_brent_wti_one_oil_bid_per_windo",
+   "date": "2026-12-07",
+   "what": "kc_maker_oil rule variant on Brent + WTI (One oil bid per window), minute replay, $10",
+   "tries": 5,
+   "bets": 2157,
+   "groups": 2157,
+   "per100": 0.56,
+   "floor100": -0.31,
+   "verdict": "Promising, needs more bets",
+   "status": "open",
+   "src": "k15x.py oil, backtest/oilskip.md"
+  },
+  {
+   "id": "kc_maker_oil_rule_variant_on_brent_wti_one_per_window_no_las",
+   "date": "2026-12-07",
+   "what": "kc_maker_oil rule variant on Brent + WTI (One per window + no last minute), minute replay, $10",
+   "tries": 5,
+   "bets": 1535,
+   "groups": 1535,
+   "per100": 0.62,
+   "floor100": -0.48,
+   "verdict": "Promising, needs more bets",
+   "status": "open",
+   "src": "k15x.py oil, backtest/oilskip.md"
   }
  ]
 }

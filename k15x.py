@@ -1203,6 +1203,86 @@ def metals(arg=None):
         fh.write("\n".join(L) + "\n")
 
 
+def oil(arg=None):
+    """Three ways to dodge oil's double losses (7 Dec, Jan: "Couldn't have been avoided?" -> "Do it"), on kc_maker_oil's
+    rule (kc_maker_fxmetal's: 5 to 1 min left, 95c+, cushion 2.3 on Kalshi's own number, 1c in front, $10, fills from
+    real contracts) replayed by the minute on Brent + WTI: no bid in the last minute, a higher cushion bar, only one oil
+    bid per window (the first one; Brent and WTI close together and move together). -> backtest/oilskip.md"""
+    import exam
+    log = arg == "log"
+    L = []
+
+    def P(*a):
+        line = " ".join(str(x) for x in a)
+        print(line, flush=True)
+        L.append(line)
+
+    OIL = ["KXBRENT15M", "KXWTI15M"]
+    W = {s: load(s) for s in OIL}
+
+    def rows(bar=2.3, mins=(5, 4, 3, 2, 1)):
+        out = []
+        for s in OIL:
+            for r in loop_rows(W[s], bar=bar, mins=mins):
+                b = bets_of([r], 10)
+                if b:
+                    out.append((b[0], r))
+        return out
+
+    def one_per(rs):
+        best = {}
+        for b, r in rs:
+            k = r["close"]
+            if k not in best or (b["t"], -(r["z"] or 0)) < (best[k][0]["t"], -(best[k][1]["z"] or 0)):
+                best[k] = (b, r)
+        return list(best.values())
+
+    V = [("Real rule (the paper card)", rows()),
+         ("No bid with 1 minute left", rows(mins=(5, 4, 3, 2))),
+         ("Higher bar: cushion 2.6", rows(bar=2.6)),
+         ("Higher bar: cushion 3.0", rows(bar=3.0)),
+         ("One oil bid per window", one_per(rows())),
+         ("One per window + no last minute", one_per(rows(mins=(5, 4, 3, 2))))]
+    allt = [b["t"] for b, r in V[0][1]]
+    days = sorted({t // 86400 for t in allt})
+    nd = len(days)
+    mid = days[nd // 2]
+    P(f"Data: {iso(min(allt))[:10]} to {iso(max(allt))[:10]}, {nd} trading days with oil bets (WTI from mid-Sep, Brent from "
+      f"21 Oct). $10 bids, replayed by the minute.\n")
+    P("| Rule | Bets | Lost | Windows where both oils lost | Profit | A day | Worst day | First half | Second half |")
+    P("|---|---|---|---|---|---|---|---|---|")
+    res = {}
+    for name, rs in V:
+        bs = [b for b, r in rs]
+        n, lost, cost, pnl, per = card(bs)
+        byday = collections.defaultdict(float)
+        lw = collections.Counter()
+        for b, r in rs:
+            byday[b["t"] // 86400] += b["pay"] - b["cost"]
+            if not b["won"]:
+                lw[r["close"]] += 1
+        h1 = sum(b["pay"] - b["cost"] for b in bs if b["t"] // 86400 < mid)
+        h2 = pnl - h1
+        P(f"| {name} | {n:,} | {lost} | {sum(v > 1 for v in lw.values())} | {money(pnl)} | {money(pnl / nd)} | "
+          f"{money(min(byday.values()))} | {money(h1)} | {money(h2)} |")
+        res[name] = bs
+    P("")
+    for name, bs in res.items():
+        c = exam.score(bs, f"kc_maker_oil rule variant on Brent + WTI ({name}), minute replay, $10",
+                       tries=len(V) - 1, src="k15x.py oil, backtest/oilskip.md", log=log and name != V[0][0], quiet=True)
+        P(f"- EXAM {name}: {c['verdict']} | {c['bets']} bets | {money(c.get('per100') or 0)} per $100 "
+          f"(luck {c.get('lo100')} to {c.get('hi100')})")
+    P("")
+    P("Lost bids of the real rule one by one:\n")
+    for b, r in sorted(V[0][1], key=lambda x: x[1]["close"]):
+        if not b["won"]:
+            P(f"- {NAMES.get(r['s'], r['s'])}: window ending {iso(r['close'])} UTC, {r['side']} at {r['price'] * 100:.0f}c, "
+              f"{r['m']} min left, cushion {r['z']:.2f}, -${b['cost']:.2f}")
+    os.makedirs(CACHE, exist_ok=True)
+    with open(os.path.join(CACHE, "oil.txt"), "w") as fh:
+        fh.write("\n".join(L) + "\n")
+
+
 def _bets_rows(ws):
     rows = loop_rows(ws)
     bs, rs = [], []
@@ -1217,4 +1297,4 @@ def _bets_rows(ws):
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "scan"
     arg = sys.argv[2] if len(sys.argv) > 2 else None
-    {"scan": scan, "scan2": scan2, "fetch": fetch, "run": run, "skips": skips, "more": more, "sweep": sweep, "metals": metals}[cmd](arg)
+    {"scan": scan, "scan2": scan2, "fetch": fetch, "run": run, "skips": skips, "more": more, "sweep": sweep, "metals": metals, "oil": oil}[cmd](arg)
