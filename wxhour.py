@@ -627,10 +627,108 @@ def amb(lat_, lon_, box=HOBBY_BOX):
     return out
 
 
+def hobby_score(lead=2):
+    """Do the hobby stations show the official number early? Reads every bt_cache/nf/wxhour/hobby_*.json.gz.
+    Test 1: the hobby stations' change over the minutes Kalshi's feed has not shown yet against the city number's
+    change. Test 2: the official thermometers report whole degrees Celsius, so line the hobby stations up at every
+    official step and let them call the next one, against the plain guess "nothing changed"."""
+    import collections
+    import glob
+    import statistics as st
+    tot = collections.Counter()
+    for f in sorted(glob.glob(os.path.join(CACHE, "hobby_*.json.gz"))):
+        d = k15x.rj(f, {}) or {}
+        P(f"\n{os.path.basename(f)} from {k15x.iso(d['start'])}: {len(d['rec'])} hobby stations, "
+          f"{sum(len(r['obs']) for r in d['rec'].values())} readings")
+        for city, off in (d.get("official") or {}).items():
+            mins = sorted(int(k) for k in off)
+            idx = {m: off[str(m)][0] for m in mins if off[str(m)][0] is not None}
+            ready, cel = {}, collections.defaultdict(dict)
+            for m in mins:
+                ls = [x[2] for x in off[str(m)][1] if x[1] is not None and x[2] is not None]
+                if ls and off[str(m)][0] is not None:
+                    ready[m] = m + max(ls)
+                for sid, tf, _l in off[str(m)][1]:
+                    if tf is not None:
+                        cel[sid[:4]][m] = (tf - 32) / 1.8
+            hs = collections.defaultdict(lambda: collections.defaultdict(dict))
+            for key, r in d["rec"].items():
+                c, ap, sid = key.split("|")
+                if c == city:
+                    for ts, tf, seen in r["obs"]:
+                        hs[ap][sid][ts // 60 * 60] = (tf, seen)
+            # test 1
+            rows = []
+            for tau in range(d["start"] + 900, max(mins) - 60, 60):
+                ks = [m for m, rt in ready.items() if rt <= tau]
+                if not ks:
+                    continue
+                k = max(ks)
+                for j in range(tau // 60 * 60, k, -60):
+                    apd = []
+                    for ap in hs:
+                        ds = [o[j][0] - o[k][0] for o in hs[ap].values() if j in o and o[j][1] <= tau and k in o]
+                        if len(ds) >= 3:
+                            apd.append(st.median(ds))
+                    if len(apd) >= len(hs) - 1 and apd and j in idx and k in idx:
+                        rows.append((j - k, idx[j] - idx[k], sum(apd) / len(apd)))
+                        break
+            if rows:
+                n = len(rows)
+                rms = lambda v: (sum(x * x for x in v) / len(v)) ** 0.5
+                sxx = sum(r[2] ** 2 for r in rows)
+                beta = sum(r[1] * r[2] for r in rows) / sxx if sxx else 0
+                P(f"  {city}: {n} looks, hobby readings {st.mean(r[0] for r in rows) / 60:.1f} min ahead of the feed; city number moved "
+                  f"{rms([r[1] for r in rows]):.3f} F in that time, hobby stations {rms([r[2] for r in rows]):.3f} F; miss after adding the hobby "
+                  f"move {rms([r[1] - r[2] for r in rows]):.3f} F (best weight {beta:.2f}: {rms([r[1] - beta * r[2] for r in rows]):.3f} F)")
+            # test 2
+            cc = collections.Counter()
+            err = collections.defaultdict(lambda: [0, 0])
+            for ap, c in cel.items():
+                an = {}
+                for o in hs[ap].values():
+                    if len(o) < 100:
+                        continue
+                    mu = st.mean(v[0] for v in o.values())
+                    for m, v in o.items():
+                        an.setdefault(m, []).append(v[0] - mu)
+                h = {m: st.median(v) / 1.8 for m, v in an.items() if len(v) >= 3}
+                anchor, ms = None, sorted(c)
+                for i, m in enumerate(ms):
+                    if i and round(c[m]) != round(c[ms[i - 1]]) and m in h:
+                        anchor = ((round(c[ms[i - 1]]) + round(c[m])) / 2, h[m])
+                    j = m + 60 * lead
+                    if j not in c:
+                        continue
+                    base, true, pred = round(c[m]), round(c[j]), round(c[m])
+                    if anchor and (j - 60) in h:
+                        pred = round(anchor[0] + h[j - 60] - anchor[1])
+                        if abs(pred - base) > 1:
+                            pred = base
+                    cc["n"] += 1
+                    cc["same right"] += base == true
+                    cc["hobby right"] += pred == true
+                    cc["steps"] += base != true
+                    cc["steps caught"] += base != true and pred == true
+                    cc["calls"] += pred != base
+                    cc["calls right"] += pred != base and pred == true
+                    err[j][0] += (true - base) * 1.8
+                    err[j][1] += (true - pred) * 1.8
+            if err:
+                ns = len(cel)
+                rb = (sum((a / ns) ** 2 for a, _b in err.values()) / len(err)) ** 0.5
+                rh = (sum((b / ns) ** 2 for _a, b in err.values()) / len(err)) ** 0.5
+                P(f"     steps: {dict(cc)}; miss on the city number: nothing-changed {rb:.3f} F, hobby call {rh:.3f} F")
+            tot.update(cc)
+    P("\nall recordings:", dict(tot))
+
+
 def hobby(arg=None):
     """Hobby stations near the 23 index airports. `hobby look` (probe nfx_wxhour_hobby_look): how many there are and
-    how fresh their readings. `hobby <minutes>` records every station's new readings (a pass every ~30 s) and at the
+    how fresh their readings. `hobby score`: the answer from the recordings. `hobby <minutes>` records every station's new readings (a pass every ~30 s) and at the
     end the official per-thermometer feed of the same hours -> bt_cache/nf/wxhour/hobby_<start>.json.gz"""
+    if arg == "score":
+        return hobby_score()
     if (arg or "look") == "look":
         for city, aps in AIRPORTS.items():
             for ap, (la, lo) in aps.items():

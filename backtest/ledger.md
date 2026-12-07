@@ -2,9 +2,9 @@
 
 Kept by `exam.py`. One line per idea. A new line is added every time an idea sits the exam (`exam.score`). Rebuild this page with `python3 exam.py ledger`.
 
-**394 ideas examined, in about 195,464 versions.** 299 dropped, 95 still being tested or waiting. **Looks real: 19.**
+**395 ideas examined, in about 195,466 versions.** 300 dropped, 95 still being tested or waiting. **Looks real: 19.**
 
-Why count: if you test 394 ideas that are all worthless, the luckiest one still looks good. With 394 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
+Why count: if you test 395 ideas that are all worthless, the luckiest one still looks good. With 395 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
 
 | Date | Idea | Versions tried | Separate bets | Per $100 | Verdict | Now | Where |
 |---|---|---|---|---|---|---|---|
@@ -397,6 +397,7 @@ Why count: if you test 394 ideas that are all worthless, the luckiest one still 
 | 2026-12-06 | S&P 500: best first-half setting (6 to 1 min left, bid 85c+, cushion none, buy now (fee paid)), fresh half only, $10 bids | 1 | 221 | -$1.54 | Behind, but could be bad luck | dropped | k15x.py sweep, backtest/kstocks.md |
 | 2026-12-06 | USD/MXN: best first-half setting (6 to 1 min left, bid 85c+, cushion 1.5, 1c in front), fresh half only, $10 bids | 1 | 147 | -$3.54 | Behind, but could be bad luck | dropped | k15x.py sweep, backtest/kstocks.md |
 | 2026-12-07 | Hourly temperature, best first-half setting (15 to 1 min, bid 90c+, cushion 1.5 on feed+drift, front), fresh half, $10 | 639 | 538 | +$0.98 | Promising, needs more bets | dropped | wxhour.py run, backtest/wxhour.md |
+| 2026-12-07 | Hobby weather stations near the airports as an early look at Kalshi's temperature number (two live recordings, no bets) | 2 |  | guess got worse (1 step call in 9 right) | Losing | dropped | wxhour.py hobby score, backtest/wxhour.md |
 | 2026-12-07 | Hourly temperature: no cushion, 90c+, 1c in front, 6 to 1 min, $10 | 1,224 | 1059 | +$0.70 | Promising, needs more bets | lead | wxhour.py run, backtest/wxhour.md |
 | 2026-12-07 | Hourly temperature: per-station feed, cushion 1.5 with drift, 90c+, 10 to 1 min, $10 | 1,224 | 1051 | +$1.21 | Looks real | lead | wxhour.py run, backtest/wxhour.md |
 | 2026-12-07 | Hourly temperature: real rule on Kalshi's number, $10 | 1,224 | 753 | +$0.97 | Promising, needs more bets | lead | wxhour.py run, backtest/wxhour.md |
