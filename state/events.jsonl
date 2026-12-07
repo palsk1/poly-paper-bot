@@ -79287,3 +79287,6 @@
 {"kind": "sports", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXNFLSPREAD-26DEC13TENDET-TEN5", "track": "kalshi_patient", "ts": "2026-12-07T22:04:14Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.92, "shares": 10, "side": "yes", "ticker": "KXEHSALES-26DEC09-T3.40", "track": "kalshi_patient", "ts": "2026-12-07T22:04:14Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.92, "shares": 10, "side": "yes", "ticker": "KXWTI-26DEC0814-T78.99", "track": "kalshi_patient", "ts": "2026-12-07T22:04:14Z", "type": "kpatient_order"}
+{"outcome": "Draw", "pnl": -1.2969, "price": 0.0, "reason": "resolved", "title": "Will ACF Fiorentina vs. Cagliari Calcio end in a draw?", "token": "23260940852403200273381722288561367728617376563390078990525269689191529727857", "track": "soccer_draw", "ts": "2026-12-07T22:06:57Z", "type": "paper_close"}
+{"pnl": 0.9, "price": 0.91, "shares": 10.0, "side": "yes", "ticker": "KXINXU-26DEC07H1600-T7179.9999", "track": "kalshi_patient", "ts": "2026-12-07T22:09:05Z", "type": "kpatient_result"}
+{"pnl": 0.8, "price": 0.92, "shares": 10.0, "side": "no", "ticker": "KXTGAW-26DEC07-T900", "track": "kalshi_patient", "ts": "2026-12-07T22:09:05Z", "type": "kpatient_result"}
