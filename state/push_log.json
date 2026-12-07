@@ -123,16 +123,10 @@
   "2026-12-07": {
    "failed": 0,
    "muted": 130,
-   "sent": 12
+   "sent": 13
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[stock_no] bought 7 (practice money)",
-   "track": "stock_no",
-   "ts": "2026-11-25T17:02:37Z"
-  },
   {
    "result": "sent",
    "title": "[endgame] bought 1 (practice money)",
@@ -1326,6 +1320,12 @@
    "title": "[endgame_sell98] FLIP: a 'sure thing' lost ($-4.90)",
    "track": null,
    "ts": "2026-12-07T17:31:10Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_mid_fast] FLIP: a late favorite lost ($-9.63)",
+   "track": "kc_maker_mid_fast",
+   "ts": "2026-12-07T17:47:48Z"
   }
  ]
 }
