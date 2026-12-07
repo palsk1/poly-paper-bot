@@ -75517,3 +75517,6 @@
 {"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC062000-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-07T01:02:58Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC062000-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-07T01:02:58Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC062000-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-07T01:02:58Z", "type": "kmaker_fill"}
+{"fee": 0.006, "outcome": "Yes", "price": 0.86, "shares": 5, "title": "Will Bitcoin reach $47,500 in December?", "token": "675478419822962801364078793457184587193853125199469649441178267048753496064", "track": "w_tokor", "ts": "2026-12-07T01:05:39Z", "type": "paper_buy"}
+{"fee": 0.006, "outcome": "Yes", "price": 0.86, "shares": 5, "title": "Will Bitcoin reach $47,500 in December?", "token": "675478419822962801364078793457184587193853125199469649441178267048753496064", "track": "wb_tokor", "ts": "2026-12-07T01:05:39Z", "type": "paper_buy"}
+{"pnl": 0.08, "price": 0.92, "shares": 1.0, "side": "no", "ticker": "KXNFLRECYDSPROT-26DEC06PHIARI-PHIZERTZ86-40", "track": "kalshi_patient", "ts": "2026-12-07T01:07:19Z", "type": "kpatient_result"}
