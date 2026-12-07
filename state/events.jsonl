@@ -77976,3 +77976,19 @@
 {"minutes_left": 2.18, "price": 0.964, "queue": 0, "shares": 26, "side": "yes", "ticker": "KXETH15M-26DEC070915-15", "track": "kc_maker_pct", "ts": "2026-12-07T14:12:51Z", "type": "kmaker_order"}
 {"minutes_left": 2.18, "price": 0.981, "queue": 1402.99, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC070915-15", "track": "kc_maker", "ts": "2026-12-07T14:12:53Z", "type": "kmaker_order"}
 {"minutes_left": 2.18, "price": 0.981, "queue": 1402.99, "shares": 26, "side": "yes", "ticker": "KXSOL15M-26DEC070915-15", "track": "kc_maker_pct", "ts": "2026-12-07T14:12:53Z", "type": "kmaker_order"}
+{"fee": 0.0609, "outcome": "SS Monopoli: No", "price": 0.42, "shares": 5, "title": "Will SS Monopoli win on 2026-12-07?", "token": "62239284033659201538956661603827754262631338094405899988935380681042245140444", "track": "sharp_pinnacle", "ts": "2026-12-07T14:17:43Z", "type": "paper_buy"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXPALLADIUM15M-26DEC070915-15", "track": "kc_maker_fxmetal", "ts": "2026-12-07T14:17:43Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXPLATINUM15M-26DEC070915-15", "track": "kc_maker_fxmetal", "ts": "2026-12-07T14:17:44Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXEURUSD15M-26DEC070915-30", "track": "kc_maker_fxmetal", "ts": "2026-12-07T14:17:44Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXPALLADIUM15M-26DEC070915-15", "track": "kc_maker_fxmetal_nolast", "ts": "2026-12-07T14:17:44Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXPLATINUM15M-26DEC070915-15", "track": "kc_maker_fxmetal_nolast", "ts": "2026-12-07T14:17:44Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXEURUSD15M-26DEC070915-30", "track": "kc_maker_fxmetal_nolast", "ts": "2026-12-07T14:17:44Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.3, "price": 0.97, "side": "no", "through": false, "ticker": "KXEURUSD15M-26DEC070915-30", "track": "kc_maker_fxmetal_nosmall", "ts": "2026-12-07T14:17:45Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.27, "price": 0.97, "side": "no", "through": false, "ticker": "KXNATGAS15M-26DEC070915-15", "track": "kc_take_natgas", "ts": "2026-12-07T14:17:45Z", "type": "kmaker_fill"}
+{"filled": 2.6, "pnl": 0.0936, "price": 0.964, "side": "yes", "through": false, "ticker": "KXETH15M-26DEC070915-15", "track": "kc_maker", "ts": "2026-12-07T14:17:46Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.19, "price": 0.981, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC070915-15", "track": "kc_maker", "ts": "2026-12-07T14:17:46Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": -9.5, "price": 0.95, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC070915-15", "track": "kc_maker_mid_fast", "ts": "2026-12-07T14:17:47Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.06, "price": 0.994, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC070915-15", "track": "kc_maker_mid_fast", "ts": "2026-12-07T14:17:47Z", "type": "kmaker_fill"}
+{"filled": 2.6, "pnl": 0.0936, "price": 0.964, "side": "yes", "through": false, "ticker": "KXETH15M-26DEC070915-15", "track": "kc_maker_pct", "ts": "2026-12-07T14:17:47Z", "type": "kmaker_fill"}
+{"filled": 16.94, "pnl": 0.3219, "price": 0.981, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC070915-15", "track": "kc_maker_pct", "ts": "2026-12-07T14:17:47Z", "type": "kmaker_fill"}
+{"player": "Milos Karol", "price": 0.78, "set1": "7-5", "set2_games": 0, "shares": 32, "ticker": "KXATPCHALLENGERMATCH-26DEC07GRAKAR-KAR", "track": "tennis_set", "ts": "2026-12-07T14:17:51Z", "type": "ktennis_buy"}
