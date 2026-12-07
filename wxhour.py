@@ -591,7 +591,108 @@ def dry(arg=None):
             P(f"  {tk} {o['side']} {o['price'] * 100:.0f}c x{o['shares']} (best bid {o['bid'] * 100:.0f}c, ask {o['ask'] * 100:.0f}c, "
               f"{o['minutes_left']} min left, cushion {o.get('wx_z')}, reading {o.get('wx_age_s')} s old, queue {o['queue']})")
 
+# ---- hobby weather stations near the index airports (7 Dec, Jan: "Do it") ----
+AIRPORTS = {
+    "nyc": {"KLGA": (40.777, -73.873), "KEWR": (40.692, -74.169), "KTEB": (40.850, -74.061), "KCDW": (40.875, -74.281),
+            "KHPN": (41.067, -73.708), "KFRG": (40.729, -73.413), "KSMQ": (40.626, -74.670), "KISP": (40.795, -73.100)},
+    "miami": {"KMIA": (25.793, -80.291), "KFLL": (26.072, -80.153), "KFXE": (26.197, -80.171), "KOPF": (25.907, -80.278),
+              "KPMP": (26.247, -80.111)},
+    "chicago": {"KORD": (41.979, -87.905), "KMDW": (41.786, -87.752), "KARR": (41.772, -88.476), "KDPA": (41.908, -88.249),
+                "KPWK": (42.114, -87.902)},
+    "la-coastal": {"KLAX": (33.942, -118.408), "KHHR": (33.923, -118.335), "KLGB": (33.818, -118.152),
+                   "KSMO": (34.016, -118.451), "KSNA": (33.676, -117.868)},
+}
+HOBBY_BOX = 0.05      # degrees around the airport, about 5 km
+
+
+def amb(lat_, lon_, box=HOBBY_BOX):
+    """Ambient Weather Network's public map (no key): stations in a box, each with its newest reading."""
+    import urllib.request
+    from urllib.parse import quote
+    dx = box / max(0.2, __import__("math").cos(lat_ * 3.14159 / 180))
+    q = [("$publicBox[0][0]", lon_ - dx), ("$publicBox[0][1]", lat_ - box), ("$publicBox[1][0]", lon_ + dx),
+         ("$publicBox[1][1]", lat_ + box), ("$limit", 300)]
+    url = "https://lightning.ambientweather.net/devices?" + "&".join(f"{quote(k, safe='$')}={v}" for k, v in q)
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0", "Accept": "application/json"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        d = json.loads(r.read().decode())
+    out = []
+    for x in (d.get("data") if isinstance(d, dict) else d) or []:
+        ld = x.get("lastData") or {}
+        c = ((x.get("info") or {}).get("coords") or {}).get("coords") or {}
+        if ld.get("tempf") is None or not ld.get("dateutc"):
+            continue
+        out.append([str(x.get("_id") or x.get("macAddress") or "")[-10:], c.get("lat"), c.get("lon"),
+                    int(ld["dateutc"]) // 1000, ld.get("tempf"), ld.get("created_at") and int(ld["created_at"]) // 1000])
+    return out
+
+
+def hobby(arg=None):
+    """Hobby stations near the 23 index airports. `hobby look` (probe nfx_wxhour_hobby_look): how many there are and
+    how fresh their readings. `hobby <minutes>` records every station's new readings (a pass every ~30 s) and at the
+    end the official per-thermometer feed of the same hours -> bt_cache/nf/wxhour/hobby_<start>.json.gz"""
+    if (arg or "look") == "look":
+        for city, aps in AIRPORTS.items():
+            for ap, (la, lo) in aps.items():
+                try:
+                    now = time.time()
+                    st = amb(la, lo)
+                except Exception as e:
+                    P(f"{city} {ap}: failed {str(e)[:200]}")
+                    continue
+                ages = sorted(round(now - x[3]) for x in st)
+                fresh = [a for a in ages if a < 600]
+                P(f"{city} {ap}: {len(st)} stations, {len(fresh)} with a reading under 10 min old, ages s {ages[:12]}, "
+                  f"temps {sorted(x[4] for x in st if now - x[3] < 600)[:12]}")
+                if ap in ("KLGA", "KMIA"):
+                    P("   sample:", st[:3])
+        return
+    mins = float(arg)
+    start = int(time.time())
+    path = os.path.join(CACHE, f"hobby_{start}.json.gz")
+    rec = {}       # "city|airport|station" -> {"pos": [lat, lon], "obs": [[reading time, temp, first seen], ...]}
+    end = start + mins * 60
+    n = bad = 0
+    while time.time() < end:
+        t0 = time.time()
+        for city, aps in AIRPORTS.items():
+            for ap, (la, lo) in aps.items():
+                try:
+                    st = amb(la, lo)
+                except Exception:
+                    bad += 1
+                    continue
+                seen = int(time.time())
+                for sid, a, b, ts, tf, _c in st:
+                    r = rec.setdefault(f"{city}|{ap}|{sid}", {"pos": [a, b], "obs": []})
+                    if not r["obs"] or r["obs"][-1][0] != ts:
+                        r["obs"].append([ts, tf, seen])
+        n += 1
+        if n % 20 == 0:
+            k15x.wj(path, {"start": start, "rec": rec})
+            P(f"pass {n}: {len(rec)} stations, {sum(len(r['obs']) for r in rec.values())} readings, {bad} failed calls, "
+              f"a pass takes {time.time() - t0:.0f}s")
+        time.sleep(max(0, 30 - (time.time() - t0)))
+    time.sleep(420)    # let Kalshi finish the last minutes
+    off = {}
+    for city in AIRPORTS:
+        off[city] = {}
+        for h0 in range(start // 3600 * 3600 - 3600, int(time.time()), 3 * 3600):
+            try:
+                res = kget(f"/live_data/weather/{city}", {"from": h0 * 1000, "to": (h0 + 3 * 3600 - 60) * 1000, "detailed": "true"})
+            except Exception as e:
+                P(f"feed {city} failed: {str(e)[:150]}")
+                continue
+            for q in res.get("timeseries") or []:
+                t = int(q.get("t") or 0) // 1000
+                off[city][str(t)] = [q.get("v"), [[x.get("station_id"), x.get("temp_f"),
+                                                   None if not x.get("received_at_ms") else round(x["received_at_ms"] / 1000 - t, 1)]
+                                                  for x in q.get("stations") or []]]
+    k15x.wj(path, {"start": start, "rec": rec, "official": off})
+    P(f"saved {path}: {len(rec)} stations, {sum(len(r['obs']) for r in rec.values())} readings, "
+      f"official minutes {[len(v) for v in off.values()]}, {bad} failed calls")
+
 
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "look"
-    {"look": look, "fetch": fetch, "run": run, "feed": feed, "lat": lat, "dry": dry}[cmd](*sys.argv[2:3])
+    {"look": look, "fetch": fetch, "run": run, "feed": feed, "lat": lat, "dry": dry, "hobby": hobby}[cmd](*sys.argv[2:3])
