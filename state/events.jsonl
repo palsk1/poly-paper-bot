@@ -75836,3 +75836,14 @@
 {"kind": "sports", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXUECLTOTAL-26DEC10ALMCSU-6", "track": "kalshi_patient", "ts": "2026-12-07T02:35:27Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXANTHVREQ-08DEC26-T11P5", "track": "kalshi_patient", "ts": "2026-12-07T02:35:27Z", "type": "kpatient_order"}
 {"fee": 0.0047, "outcome": "No", "price": 0.895, "shares": 5, "title": "Will Elon Musk post 380-399 tweets from December 1 to December 8, 2026?", "token": "77926181360455530914090180653281879971403571427038651619041406841245736816038", "track": "postcount_no", "ts": "2026-12-07T02:37:55Z", "type": "paper_buy"}
+{"minutes_left": 3.01, "price": 0.97, "queue": 1233.96, "shares": 10, "side": "no", "ticker": "KXBNB15M-26DEC062145-45", "track": "kc_maker", "ts": "2026-12-07T02:41:59Z", "type": "kmaker_order"}
+{"minutes_left": 3.01, "price": 0.97, "queue": 1233.96, "shares": 22, "side": "no", "ticker": "KXBNB15M-26DEC062145-45", "track": "kc_maker_pct", "ts": "2026-12-07T02:42:00Z", "type": "kmaker_order"}
+{"minutes_left": 3.01, "price": 0.958, "queue": 0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC062145-45", "track": "kc_maker", "ts": "2026-12-07T02:42:00Z", "type": "kmaker_order"}
+{"minutes_left": 3.01, "price": 0.958, "queue": 0, "shares": 23, "side": "no", "ticker": "KXHYPE15M-26DEC062145-45", "track": "kc_maker_pct", "ts": "2026-12-07T02:42:01Z", "type": "kmaker_order"}
+{"minutes_left": 3.01, "price": 0.974, "queue": 107.0, "shares": 10, "side": "no", "ticker": "KXSOL15M-26DEC062145-45", "track": "kc_maker", "ts": "2026-12-07T02:42:02Z", "type": "kmaker_order"}
+{"minutes_left": 3.01, "price": 0.974, "queue": 107.0, "shares": 22, "side": "no", "ticker": "KXSOL15M-26DEC062145-45", "track": "kc_maker_pct", "ts": "2026-12-07T02:42:03Z", "type": "kmaker_order"}
+{"minutes_left": 3.01, "price": 0.989, "queue": 0, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC062145-45", "track": "kc_maker", "ts": "2026-12-07T02:42:03Z", "type": "kmaker_order"}
+{"minutes_left": 3.01, "price": 0.989, "queue": 0, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC062145-45", "track": "kc_maker_mid", "ts": "2026-12-07T02:42:04Z", "type": "kmaker_order"}
+{"minutes_left": 3.01, "price": 0.989, "queue": 0, "shares": 22, "side": "no", "ticker": "KXXRP15M-26DEC062145-45", "track": "kc_maker_pct", "ts": "2026-12-07T02:42:04Z", "type": "kmaker_order"}
+{"filled": 10.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXBTC-26DEC0717-B46375", "track": "kalshi_patient", "ts": "2026-12-07T02:42:04Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.92, "side": "no", "through": true, "ticker": "KXTGAW-26DEC07-T900", "track": "kalshi_patient", "ts": "2026-12-07T02:42:05Z", "type": "kpatient_fill"}
