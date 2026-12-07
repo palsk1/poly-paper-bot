@@ -75365,3 +75365,8 @@
 {"fee": 0.0112, "outcome": "No", "price": 0.66, "shares": 5, "title": "Will Elon Musk post 320-339 tweets from December 1 to December 8, 2026?", "token": "59292638394032097258193253621019958079952650379623320203446975417845882875717", "track": "postcount_no", "ts": "2026-12-07T00:30:02Z", "type": "paper_buy"}
 {"pnl": -9.1, "price": 0.91, "shares": 10.0, "side": "no", "ticker": "KXMLSSPREAD-26DEC06DALSTL-STL2", "track": "kalshi_patient", "ts": "2026-12-07T00:30:15Z", "type": "kpatient_result"}
 {"pnl": 0.7, "price": 0.93, "shares": 10.0, "side": "no", "ticker": "KXNFL1H-26DEC06BUFNE-TIE", "track": "kalshi_patient", "ts": "2026-12-07T00:30:18Z", "type": "kpatient_result"}
+{"filled": 10.0, "pnl": 0.4, "price": 0.96, "side": "no", "through": true, "ticker": "KXAUDUSD15M-26DEC061930-30", "track": "kc_maker_fxmetal", "ts": "2026-12-07T00:32:10Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.4, "price": 0.96, "side": "no", "through": true, "ticker": "KXAUDUSD15M-26DEC061930-30", "track": "kc_maker_fxmetal_nolast", "ts": "2026-12-07T00:32:10Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.41, "price": 0.959, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC061930-30", "track": "kc_maker_mid_fast", "ts": "2026-12-07T00:32:10Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.21, "price": 0.979, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC061930-30", "track": "kc_maker_mid_fast", "ts": "2026-12-07T00:32:10Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.1, "price": 0.99, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC061930-30", "track": "kc_maker_mid_fast", "ts": "2026-12-07T00:32:10Z", "type": "kmaker_fill"}
