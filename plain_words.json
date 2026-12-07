@@ -227,6 +227,27 @@
       "loses": "The price swings back to or across the start price before the close. One loss eats about 50 wins.",
       "group": "kcmaker"
     },
+    "kc_maker_oil": {
+      "say": "The real Kalshi bot's exact bet, tried on Kalshi's 15-minute oil rounds (Brent and WTI). The small S&P 500 stock rounds ride along. A paper test before any real money.",
+      "example": "Brent oil started the 15 minutes at $74.20. With 3 minutes left it is at $74.31, far clear for oil. We offer 98c for Yes. Oil stays above: the $0.98 pays $1.00.",
+      "wins": "The price stays on the winning side to the end, which it almost always does when it is that far clear.",
+      "loses": "Oil swings back to or across the start price before the close. One loss eats about 50 wins. In past data about 1 bet in 80 lost.",
+      "group": "kcmaker"
+    },
+    "kc_maker_fxmetal_nosmall": {
+      "say": "The same currency and metal bet as kc_maker_fxmetal, but without copper, platinum and palladium. Those three small metals lost money in past data, so this card tests whether leaving them out does better.",
+      "example": "Gold started the 15 minutes at $2,650.00. With 3 minutes left it is at $2,652.40, far clear for gold. We offer 98c for Yes. Gold stays above: the $0.98 pays $1.00. The same setup on palladium: this card sits it out.",
+      "wins": "The price stays on the winning side to the end, which it almost always does when it is that far clear.",
+      "loses": "The price swings back to or across the start price before the close. One loss eats about 50 wins.",
+      "group": "kcmaker"
+    },
+    "kc_take_natgas": {
+      "say": "Natural gas rounds on Kalshi, but this card does not wait in line. When one side is clearly winning with 1 to 6 minutes left, it buys right away from whoever is selling and pays Kalshi's fee. It buys earlier and cheaper than the other cards, so it wins more per bet and loses more often.",
+      "example": "Natural gas started the 15 minutes at $3.412. With 4 minutes left it is at $3.420, clear enough. Someone sells Yes at 91c. We buy 10 for $9.10 plus a 6c fee. Gas stays above: we get $10.00, a gain of 84c.",
+      "wins": "The price stays on the winning side to the end. A win brings in more than on the waiting cards, because it buys at 85c to 99c.",
+      "loses": "Gas swings back across the start price before the close. One loss eats about 10 to 30 wins. In past data about 1 bet in 33 lost.",
+      "group": "kcmaker"
+    },
     "kc_maker_safe_usd_new": {
       "say": "The real Kalshi bot's exact rule, tried on two coins it doesn't trade yet: NEAR and Zcash. A paper test before anyone adds them to the real bot.",
       "example": "NEAR started the 15 minutes at $2.10. With 3 minutes left it is at $2.16, far clear. We offer 99.2c for Yes. NEAR stays above: the $0.992 pays $1.00.",

@@ -3096,6 +3096,8 @@ def kmaker_price(r, bid, ask):
         return lvl, lvl > bid + EPS
     if bid < lvl - EPS:
         return None
+    if kind == "take":   # buy now from a real seller and pay the fee (kc_take_natgas, 7 Dec, backtest/kstocks.md)
+        return (ask, True) if ask <= r.get("max_ask", 0.99) + EPS else None
     if kind == "join":
         return bid, False
     p = round(bid + (r.get("tick") or kmaker_tick(bid)), 4)   # tick 0.01: the non-crypto series move in 1c steps
@@ -3180,6 +3182,11 @@ def kmaker_place(tracks, names):
                         continue
                 queue = sum(sz for p, sz in bk[side] if abs(p - price) < 1e-6)
                 usd = r.get("usd_per_order", 10)
+                if r.get("kind") == "take":
+                    if kmaker_take(tr, n, r, m, tk, series, side, bid, ask, left, close, bk, zk, usd):
+                        tr.setdefault("last_check", {})[series] = {"ts": iso(), "left": round(left, 1), "side": side,
+                                                                   "bid": bid, "ask": ask, "placed": True}
+                    continue
                 if r.get("bid_share"):   # bid a share of the pot, so it grows and shrinks with it (27 Nov, Jan's ask)
                     pot = tr["cash"] + sum(o["cost"] for o in tr["orders"].values())
                     usd = min(r.get("max_usd_per_order", 100), max(1.0, pot * r["bid_share"]))
@@ -3205,6 +3212,54 @@ def kmaker_place(tracks, names):
                            "shares": shares, "queue": round(queue, 2), "minutes_left": round(left, 2)})
                 print(f"{n}: bid {side.upper()} {price * 100:.1f}c x{shares} on {tk} ({left:.1f} min left, "
                       f"queue ahead {queue:.0f}, best bid {bid * 100:.1f}c ask {ask * 100:.1f}c)")
+
+
+def kmaker_walk(bk, side, usd, max_ask):
+    """Buy `side` now for up to `usd` from the sell offers really in the book (a sell offer for Yes is a No bid at
+    1 - price), cheapest first, never above max_ask. -> (contracts, money paid before the fee)."""
+    got, paid = 0, 0.0
+    for p, sz in bk["no" if side == "yes" else "yes"]:
+        a = round(1 - p, 4)
+        if a > max_ask + EPS or a <= 0:
+            break
+        take = min(int(sz), int((usd - paid) / a + 1e-9))
+        if take < 1:
+            break
+        got, paid = got + take, paid + take * a
+    return got, round(paid, 6)
+
+
+def kmaker_take(tr, n, r, m, tk, series, side, bid, ask, left, close, bk, zk, usd):
+    """Buy-now version of the bid (rule kind "take", 7 Dec, Jan: "All three", backtest/kstocks.md): instead of waiting
+    in line it buys from the sellers in the real book at this moment and pays Kalshi's fee. Filled at once, so no
+    trade-list check later; the bet is booked as an order that kmaker_settle pays out at the result."""
+    cap = min(r.get("max_ask", 0.99), ask + r.get("max_over_ask", 0.01))
+    shares, paid = kmaker_walk(bk, side, usd, cap)
+    if shares < 1:
+        return False
+    fee = kalshi_fee(shares, paid / shares)
+    cost = round(paid + fee, 6)
+    maybe_refill(tr, n, cost)
+    if cost > tr["cash"] + EPS:
+        tr["skipped_no_cash"] += 1
+        return False
+    rs = {}
+    for usd_ in rs_sizes():
+        s2, p2 = kmaker_walk(bk, side, usd_, cap)
+        rs[str(usd_)] = [s2, p2]
+    price = round(paid / shares, 6)
+    tr["cash"] = round(tr["cash"] - cost, 6)
+    tr["orders"][tk] = {"ticker": tk, "series": series, "title": f"{m.get('title')} ({m.get('yes_sub_title', '')})",
+                        "outcome": side, "side": side, "price": price, "front": True, "queue": 0.0, "shares": shares,
+                        "cost": cost, "fee": fee, "taken": True, "rs_take": rs, "placed": iso(), "close": iso(close),
+                        "minutes_left": round(left, 2), "bid": bid, "ask": ask, "strike": fnum(m.get("floor_strike"), None),
+                        "spot_z": None, **({"kalshi_z": round(zk, 2)} if zk is not None else {})}
+    tr["peak_open_cost"] = round(max(tr["peak_open_cost"], sum(o["cost"] for o in tr["orders"].values())), 6)
+    log_event({"type": "kmaker_take", "track": n, "ticker": tk, "side": side, "price": price, "shares": shares,
+               "fee": fee, "minutes_left": round(left, 2)})
+    print(f"{n}: bought {side.upper()} {price * 100:.1f}c x{shares} on {tk} (fee ${fee:.2f}, {left:.1f} min left, "
+          f"best bid {bid * 100:.1f}c ask {ask * 100:.1f}c)")
+    return True
 
 
 def kalshi_trades(ticker, t0, t1, max_pages=40):
@@ -3269,14 +3324,18 @@ def kmaker_settle(tracks, names):
                 if now() - close > dt.timedelta(hours=6):
                     print(f"{n}: {tk} still has no result 6h after the close")
                 continue
-            if tk not in tapes:
-                try:
-                    tapes[tk] = kalshi_trades(tk, parse_iso(first[tk]).timestamp(), close.timestamp())
-                except Exception as e:
-                    print(f"{n}: trades for {tk} failed: {e}")
-                    continue
-            trades, complete = tapes[tk]
-            filled, through = kmaker_fill(o, trades)
+            taken, fee = bool(o.get("taken")), 0.0
+            if taken:   # bought from a real seller at the time (kmaker_take): filled then, fee paid
+                trades, complete, filled, through, fee = [], True, float(o["shares"]), False, float(o.get("fee", 0.0))
+            else:
+                if tk not in tapes:
+                    try:
+                        tapes[tk] = kalshi_trades(tk, parse_iso(first[tk]).timestamp(), close.timestamp())
+                    except Exception as e:
+                        print(f"{n}: trades for {tk} failed: {e}")
+                        continue
+                trades, complete = tapes[tk]
+                filled, through = kmaker_fill(o, trades)
             tr["cash"] = round(tr["cash"] + o["cost"], 6)   # release the money set aside
             del tr["orders"][tk]
             tr["done"] = (tr.get("done", []) + [tk])[-300:]
@@ -3286,23 +3345,28 @@ def kmaker_settle(tracks, names):
                 tr["unfilled_log"] = tr["unfilled_log"][-500:]
                 continue
             pay = 1.0 if res == o["side"] else 0.0
-            cost = filled * o["price"]
+            cost = filled * o["price"] + fee
             pnl = filled * pay - cost
             tr["cash"] = round(tr["cash"] - cost + filled * pay, 6)
             tr["realized"] = round(tr["realized"] + pnl, 6)
             rs = {}
             for usd_ in rs_sizes():
+                if taken:
+                    s2, p2 = (o.get("rs_take") or {}).get(str(usd_)) or (0, 0.0)
+                    c2 = p2 + (kalshi_fee(s2, p2 / s2) if s2 else 0.0)
+                    rs[str(usd_)] = [round(c2, 4), round(s2 * pay - c2, 4), round(min(1.0, p2 / usd_), 4)]
+                    continue
                 want = usd_ / o["price"]
                 f2 = max(0.0, min(want, kmaker_fill(o, trades, want)[0]))
                 rs[str(usd_)] = [round(f2 * o["price"], 4), round(f2 * pay - f2 * o["price"], 4), round(f2 / want, 4)]
-            rec = {**o, "shares": round(filled, 4), "entry": o["price"], "entry_fee": 0.0, "exit": pay, "exit_fee": 0.0,
+            rec = {**o, "shares": round(filled, 4), "entry": o["price"], "entry_fee": fee, "exit": pay, "exit_fee": 0.0,
                    "pnl": round(pnl, 6), "cost": round(cost, 6), "through": through, "tape_complete": complete,
                    "price_source": "book", "reason": "resolved", "closed_at": iso(), "opened": o["placed"], "rs_pnl": rs}
             tr["closed"].append(rec)
             log_event({"type": "kmaker_fill", "track": n, "ticker": tk, "side": o["side"], "price": o["price"],
                        "filled": round(filled, 2), "through": through, "pnl": round(pnl, 4)})
             print(f"{n}: {tk} {o['side'].upper()} {o['price'] * 100:.1f}c filled {filled:.0f}/{o['shares']} "
-                  f"({'traded through' if through else 'at our price'}), result {res}, P&L {pnl:+.2f}")
+                  f"({'bought now' if taken else 'traded through' if through else 'at our price'}), result {res}, P&L {pnl:+.2f}")
             if pnl < 0 and push_allowed(n):
                 push(f"[{n}] FLIP: a late favorite lost (${pnl:+.2f})",
                      f"{o['title']}\nBought {o['side'].upper()} at {cents(o['price'])} with {o['minutes_left']:.1f} min "
@@ -3311,7 +3375,11 @@ def kmaker_settle(tracks, names):
 
 KMAKER_FAST = {"kc_maker_fxmetal": os.path.join(STATE, "kfx_fast", "pending.json"),
                "kc_maker_mid_fast": os.path.join(STATE, "kfx_fast", "pending_mid.json"),   # 3 Dec, Jan: "Go"
-               "kc_maker_fxmetal_nolast": os.path.join(STATE, "kfx_fast", "pending_nolast.json")}   # 3 Dec, Jan: twin card, backtest/fxloss.md
+               "kc_maker_fxmetal_nolast": os.path.join(STATE, "kfx_fast", "pending_nolast.json"),   # 3 Dec, Jan: twin card, backtest/fxloss.md
+               # 7 Dec, Jan: "All three" (backtest/kstocks.md)
+               "kc_maker_oil": os.path.join(STATE, "kfx_fast", "pending_oil.json"),
+               "kc_maker_fxmetal_nosmall": os.path.join(STATE, "kfx_fast", "pending_nosmall.json"),
+               "kc_take_natgas": os.path.join(STATE, "kfx_fast", "pending_natgas.json")}
 KMAKER_FAST_ALIVE_MIN = 20
 
 

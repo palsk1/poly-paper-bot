@@ -197,5 +197,11 @@ says" = how many losses the prices paid for):
   then: if Nasdaq / Dow rounds start, `python3 k15x.py fetch KXNDQ15M,KXDJIA15M` and `more` test them in minutes
   (add them to `FAMS` for the sweep).
 
+## What Jan picked (7 Dec)
+
+"All three." Paper cards since 7 Dec, $100 pot, $10 bets, looking every 15 seconds: `kc_maker_oil` (Brent, WTI, the
+S&P 500 rides along), `kc_take_natgas` (buys from a real seller, pays the fee) and `kc_maker_fxmetal_nosmall` (the fx
+metals card without copper, platinum, palladium). First compare about 21 Dec.
+
 Code: `python3 k15x.py scan2` (probe `nfx_k15x_scan2`), `fetch <series,...>` (probe `nfx_k15x_fetch_<series,...>`),
 `more [log]`, `sweep [log]`. Data `bt_cache/nf/k15x/` in the price store (`sweep_<series>.pkl` tables are local only).
