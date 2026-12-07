@@ -175,6 +175,62 @@ def scan(arg=None):
     save_log("scan.txt")
 
 
+def scan2(arg=None):
+    """6 Dec: the wide scan. Every market of the whole exchange that settled in a few sample hours and lived 2 hours or
+    less, grouped by series, so a short up/down family can't hide behind an unusual name. -> scan2.txt"""
+    ser = {str(s.get("ticker")): s for s in all_series()}
+    say("Kalshi series in all:", len(ser))
+    say("frequency x category:", collections.Counter((s.get("frequency"), s.get("category")) for s in ser.values()).most_common(60))
+    wins = [x for x in (arg.split(",") if arg else ["2026-12-04T15", "2026-12-04T19", "2026-12-03T17", "2026-12-06T12", "2026-12-02T03"])]
+    agg = {}
+    for wname in wins:
+        t0 = int(dt.datetime.strptime(wname, "%Y-%m-%dT%H").replace(tzinfo=UTC).timestamp())
+        cur, n = None, 0
+        for _ in range(400):
+            q = {"status": "settled", "min_close_ts": t0, "max_close_ts": t0 + 3900, "limit": 1000, "mve_filter": "exclude"}
+            if cur:
+                q["cursor"] = cur
+            try:
+                res = kget("/markets", q)
+            except Exception as e:
+                say("  window", wname, "failed:", str(e)[:120])
+                break
+            rows = res.get("markets") or []
+            for m in rows:
+                n += 1
+                tk = str(m.get("event_ticker") or m.get("ticker") or "")
+                if tk.startswith("KXMVE"):
+                    continue
+                o, c = kc.tsec(m.get("open_time")), kc.tsec(m.get("close_time"))
+                if not o or not c or c - o > 2 * 3600 + 60:
+                    continue
+                sr = tk.split("-")[0]
+                a = agg.setdefault(sr, {"n": 0, "vol": 0.0, "dur": [], "wins": set(), "title": str(m.get("title"))[:90], "evs": set()})
+                a["n"] += 1
+                a["vol"] += vol_of(m)
+                a["dur"].append((c - o) // 60)
+                a["wins"].add(wname)
+                a["evs"].add(tk)
+            cur = res.get("cursor")
+            if not cur or not rows:
+                break
+        say(f"window {wname} UTC (+65 min): {n} settled markets read")
+    say("\nSeries with markets that lived 2 hours or less:", len(agg))
+    for sr, a in sorted(agg.items(), key=lambda kv: -kv[1]["vol"]):
+        s = ser.get(sr) or {}
+        d = sorted(a["dur"])
+        say(f"  {sr:22s} | {s.get('category')} | {s.get('frequency')} | fee {s.get('fee_type')} x{s.get('fee_multiplier')} | "
+            f"{a['n']} markets in {len(a['evs'])} events, {a['vol']:,.0f} contracts | life {d[len(d) // 2]} min | "
+            f"hours seen {len(a['wins'])}/{len(wins)} | {str(s.get('title'))[:60]} | e.g. {a['title']}")
+    say("\nSeries by name that look short (15M / 5M / hour / up or down) in any category:")
+    for tk, s in sorted(ser.items()):
+        t = str(s.get("title") or "").lower()
+        if "15M" in tk or "5M" in tk or "1H" in tk or "15 min" in t or "5 min" in t or "hour" in t or "up or down" in t \
+                or s.get("frequency") in ("fifteen_min", "hourly", "five_min"):
+            say(f"  {tk:22s} | {s.get('category')} | {s.get('frequency')} | {str(s.get('title'))[:80]} | {'seen' if tk in agg else '-'}")
+    save_log("scan2.txt")
+
+
 # ================================================================ fetch
 START = int(dt.datetime(2026, 10, 1, tzinfo=UTC).timestamp())
 
@@ -258,7 +314,8 @@ def live_idx(ev):
     except Exception as e:
         return None
     ts = d.get("timeseries") or []
-    return {str(int(bot.fnum(q.get("t"), 0)) // 1000): round(float(q["v"]), 8) for q in ts if q.get("v") is not None}
+    return {str(int(bot.fnum(q.get("t"), 0)) // 1000): round(float(q["v"]), 8) for q in ts
+            if isinstance(q.get("v"), (int, float, str))}   # hourly temperature rounds send a dict here: no single number, no cushion
 
 
 def fetch(arg=None):
@@ -784,8 +841,247 @@ def skips(arg=None):
         print(f"- {name}: {len(bs)} bets, {sum(not b['won'] for b in bs)} lost, {money(sum(b['pnl'] for b in bs))} "
               f"({money(sum(b['pnl'] for b in bs) / days)} a day), exam {c['verdict']}, halves {c.get('half1')} / {c.get('half2')}")
 
+MORE = {"S&P 500 (KXINX15M)": ["KXINX15M"], "USD/MXN (KXUSDMXN15M)": ["KXUSDMXN15M"], "Nasdaq 100 (KXNDQ15M)": ["KXNDQ15M"],
+        "Dow Jones (KXDJIA15M)": ["KXDJIA15M"], "Coffee (KXCOFFEE15M)": ["KXCOFFEE15M"],
+        "Oil and gas (Brent, WTI, natural gas)": ["KXBRENT15M", "KXWTI15M", "KXNATGAS15M"],
+        "Hourly temperature (NYC, Miami, Chicago, LA)": ["KXTEMPNYCHS", "KXTEMPMIAH", "KXTEMPCHIHS", "KXTEMPLAXHS"]}
+
+
+def loop_rows(ws, bar=2.3, level=0.95, mins=(5, 4, 3, 2, 1)):
+    """The real bot's loop, by the minute: the first minute from 5 to 1 left where the rule passes, one bid a market."""
+    first = {}
+    for mnt in mins:
+        for r in maker_rows(ws, mnt, level):
+            if r["tk"] not in first and (bar is None or (r["z"] is not None and r["z"] >= bar)):
+                first[r["tk"]] = r
+    return list(first.values())
+
+
+def more(arg=None):
+    """6 Dec (Jan: "we're doing fx metals so why not stocks too?"): the real Kalshi bot's bid rule (cushion 2.3 on Kalshi's
+    own number, 95c+, 1c in front, 5 to 1 minutes left, fills from real contracts) on every short up/down family the
+    paper and real bots don't cover: S&P 500 and whatever else `scan2` found. -> backtest/kstocks.md tables."""
+    import exam
+    log = arg == "log"
+    L = []
+
+    def P(*a):
+        line = " ".join(str(x) for x in a)
+        print(line, flush=True)
+        L.append(line)
+    P("| Family | Windows | Trading days | Contracts a window (middle) | Signals | Lost signals | Bids that got a contract ($4) |")
+    P("|---|---|---|---|---|---|---|")
+    keep = {}
+    for name, ss in MORE.items():
+        ws = [w for s in ss for w in load(s)]
+        if not ws:
+            P(f"| {name} | 0 (no rounds, or nothing fetched) | | | | | |")
+            continue
+        days = len({w["close"] // 86400 for w in ws})
+        v = sorted(w["vol"] for w in ws)
+        rows = loop_rows(ws)
+        keep[name] = (ws, rows, days)
+        P(f"| {name} | {len(ws):,} | {days} ({iso(min(w['close'] for w in ws))[:10]} to {iso(max(w['close'] for w in ws))[:10]}) | "
+          f"{v[len(v) // 2]:,.0f} | {len(rows)} | {sum(not r['won'] for r in rows)} | {len(bets_of(rows, 4))} |")
+    P("")
+    P("| Family | Bid | Bets | Lost | Profit | A trading day | Per $100 | Worst day | Filled whole |")
+    P("|---|---|---|---|---|---|---|---|---|")
+    for name, (ws, rows, days) in keep.items():
+        for usd in (4, 10, 20, 50):
+            bs = bets_of(rows, usd)
+            n, lost, cost, pnl, per = card(bs)
+            byday = collections.defaultdict(float)
+            for b in bs:
+                byday[b["t"] // 86400] += b["pay"] - b["cost"]
+            P(f"| {name} | ${usd} | {n} | {lost} | {money(pnl)} | {money(pnl / days)} | {money(per)} | "
+              f"{money(min(byday.values()) if byday else 0)} | {sum(b['full'] for b in bs)} |")
+    P("")
+    for name, (ws, rows, days) in keep.items():
+        bs = bets_of(rows, 4)
+        if not bs:
+            continue
+        c = exam.score(bs, f"kc_maker_safe_usd (real bot's loop, cushion 2.3 on Kalshi's number) on Kalshi {name}, $4 bids, tape fills",
+                       tries=len(MORE), src="k15x.py more, backtest/kstocks.md", log=log, quiet=True)
+        P(f"- EXAM {name}: {c['verdict']} | {c['bets']} bets, {c.get('groups')} separate | {money(c.get('per100') or 0)} per $100 "
+          f"(luck {c.get('lo100')} to {c.get('hi100')}) | halves {c.get('half1')} / {c.get('half2')} | worst case {c.get('floor100')}")
+    P("")
+    P("Other bars on the same data ($4 bids): bets | lost | per $100 | profit | a trading day")
+    for name, (ws, rows, days) in keep.items():
+        cells = []
+        for bar in (None, 2.0, 2.3, 3.0):
+            cells.append(f"cushion {bar or 'none'}: {fmt(bets_of(loop_rows(ws, bar), 4), days)}")
+        P(f"- {name}: " + "; ".join(cells))
+    P("")
+    P("Lost signals one by one (filled or not):")
+    for name, (ws, rows, days) in keep.items():
+        for r in sorted(rows, key=lambda r: r["close"]):
+            if not r["won"]:
+                w = r["w"]
+                P(f"- {name}: {iso(r['close'])} UTC {r['side']} bid {r['price'] * 100:.0f}c with {r['m']} min left, cushion {r['z']:.1f}, "
+                  f"{r['sold']:,.0f} contracts sold into it, target {w['strike']}, settle {w.get('settle')}")
+    os.makedirs(CACHE, exist_ok=True)
+    with open(os.path.join(CACHE, "more.txt"), "w") as fh:
+        fh.write("\n".join(L) + "\n")
+
+# ================================================================ sweep (6 Dec, Jan: "don't just test it on exactly the live bot rules")
+FAMS = {"S&P 500": ["KXINX15M"], "Oil (Brent, WTI)": ["KXBRENT15M", "KXWTI15M"], "Natural gas": ["KXNATGAS15M"],
+        "Gold and silver": ["KXGOLD15M", "KXSILVER15M"], "Copper, platinum, palladium": ["KXCOPPER15M", "KXPLATINUM15M", "KXPALLADIUM15M"],
+        "Currencies (EUR, GBP, JPY, CAD, AUD)": ["KXEURUSD15M", "KXGBPUSD15M", "KXUSDJPY15M", "KXUSDCAD15M", "KXAUDUSD15M"],
+        "USD/MXN": ["KXUSDMXN15M"]}
+S_START, S_END, S_LEVEL, S_BAR = (6, 5, 4, 3, 2), (1, 2), (0.85, 0.90, 0.95, 0.97), (None, 1.5, 2.0, 2.3, 2.75, 3.0, 4.0)
+S_STYLE = ("front", "join", "take")
+
+
+def sweep_table(series):
+    """One small row per window and minute (6..1 left): side, best bid / ask, cushion, contracts sold under / at the best
+    bid / 1c above it after that minute, and the first real buy of that side in the next 60 s. Cached as a pickle."""
+    import pickle
+    path = os.path.join(CACHE, f"sweep_{series}.pkl")
+    src = p(series, "trades")
+    if os.path.exists(path) and os.path.exists(src) and os.path.getmtime(path) > os.path.getmtime(src):
+        return pickle.load(open(path, "rb"))
+    out = []
+    for w in load(series):
+        tab = {}
+        tr = w["tr"] or []
+        for m in range(6, 0, -1):
+            t = w["close"] - 60 * m
+            row = w["c"].get(t)
+            side = leader(row) if row else None
+            if not side:
+                continue
+            bid, ask, _, _ = kc.side_view(row, side)
+            lt = eq = eq1 = 0.0
+            hit = None
+            sell, buy = ("n", "y") if side == "yes" else ("y", "n")
+            for ts, yp, n, tk in tr:
+                if ts <= t:
+                    continue
+                px = yp if side == "yes" else 1 - yp
+                if tk == sell:
+                    if px < bid - EPS:
+                        lt += n
+                    elif px <= bid + EPS:
+                        eq += n
+                    elif px <= bid + 0.01 + EPS:
+                        eq1 += n
+                elif tk == buy and ts < t + 60:
+                    if hit is None:
+                        hit = [px, 0.0, ts]
+                    if int(ts) == int(hit[2]) and abs(px - hit[0]) < EPS:
+                        hit[1] += n
+            tab[m] = (side, bid, ask, zk(w, t, m, side), lt, eq, eq1, hit[0] if hit else None, hit[1] if hit else 0.0)
+        if tab:
+            out.append({"tk": w["t"], "s": series, "close": w["close"], "res": w["res"], "tab": tab})
+    pickle.dump(out, open(path, "wb"))
+    return out
+
+
+def sweep_rows(tabs, start, end, level, bar, style):
+    out = []
+    for w in tabs:
+        for m in range(start, end - 1, -1):
+            r = w["tab"].get(m)
+            if not r:
+                continue
+            side, bid, ask, z, lt, eq, eq1, hpx, hn = r
+            if bid < level - EPS or bid >= 1 - EPS or (bar is not None and (z is None or z < bar)):
+                continue
+            if style == "take":
+                if hpx is None or hpx > 0.99 + EPS or hpx < level - EPS:
+                    continue
+                price, sold = hpx, hn
+            elif style == "front" and bid + 0.01 < ask - EPS:
+                price, sold = round(bid + 0.01, 2), lt + eq + eq1
+            else:
+                price, sold = bid, lt
+            out.append({"tk": w["tk"], "s": w["s"], "t": w["close"] - 60 * m, "close": w["close"], "side": side, "price": price,
+                        "sold": sold, "won": w["res"] == side, "z": z, "m": m, "taker": style == "take"})
+            break
+    return out
+
+
+def sweep(arg=None):
+    """Every setting of the waiting bid (and a buy-now version) per family: first minute looked at (6..2 left), last
+    minute (1 or 2), best bid at least 85 / 90 / 95 / 97c, cushion bar none..4, bid 1c in front / join the line / buy
+    from a real seller. $10 bids, fills from real contracts. First half of each family's days picks, second half checks."""
+    import exam
+    log = arg == "log"
+    L = []
+
+    def P(*a):
+        line = " ".join(str(x) for x in a)
+        print(line, flush=True)
+        L.append(line)
+    grid = [(a, b, c, d, e) for a in S_START for b in S_END if a >= b for c in S_LEVEL for d in S_BAR for e in S_STYLE]
+    P(f"Settings tried per family: {len(grid)} (first minute x last minute x best bid x cushion x bid style)\n")
+    live = (5, 1, 0.95, 2.3, "front")
+    name_of = lambda g: (f"{g[0]} to {g[1]} min left, bid {g[2] * 100:.0f}c+, cushion {g[3] or 'none'}, "
+                         f"{ {'front': '1c in front', 'join': 'join the line', 'take': 'buy now (fee paid)'}[g[4]]}")
+    picks = {}
+    for fam, ss in FAMS.items():
+        tabs = [w for s in ss for w in sweep_table(s)]
+        if not tabs:
+            P(f"## {fam}: no data\n")
+            continue
+        alld = sorted({w["close"] // 86400 for w in tabs})
+        mid = alld[len(alld) // 2] * 86400
+        d1, d2 = len([d for d in alld if d * 86400 < mid]), len([d for d in alld if d * 86400 >= mid])
+        P(f"## {fam}: {len(tabs):,} windows, {len(alld)} trading days ({iso(min(w['close'] for w in tabs))[:10]} to "
+          f"{iso(max(w['close'] for w in tabs))[:10]}), halves {d1} / {d2} days. $10 bids: bets | lost | per $100 | profit | a day\n")
+        res = {}
+        for g in grid:
+            rows = sweep_rows(tabs, *g)
+            b1 = bets_of([r for r in rows if r["t"] < mid], 10)
+            b2 = bets_of([r for r in rows if r["t"] >= mid], 10)
+            res[g] = (b1, b2, rows)
+        P("One knob at a time around the live rule (first half | fresh half):")
+        for knob, idx, vals in (("first minute", 0, S_START), ("last minute", 1, S_END), ("best bid at least", 2, S_LEVEL),
+                                ("cushion", 3, S_BAR), ("style", 4, S_STYLE)):
+            for v in vals:
+                g = tuple(v if i == idx else live[i] for i in range(5))
+                if g not in res:
+                    continue
+                b1, b2, _ = res[g]
+                P(f"- {knob} = {v}{' (LIVE RULE)' if g == live else ''}: {fmt(b1, d1)} || {fmt(b2, d2)}")
+        both = [g for g, (b1, b2, _) in res.items() if len(b1) >= 20 and len(b2) >= 20 and card(b1)[3] > 0 and card(b2)[3] > 0]
+        enough = [g for g, (b1, b2, _) in res.items() if len(b1) >= 20 and len(b2) >= 20]
+        P(f"\nSettings with 20+ bets in each half: {len(enough)}; ahead in both halves: {len(both)}")
+        ok = [g for g in enough if len(res[g][0]) >= 30]
+        top = sorted(ok, key=lambda g: -card(res[g][0])[3])[:5]
+        P("Best 5 on the first half (picked there), and what they did on the fresh half:")
+        for g in top:
+            b1, b2, _ = res[g]
+            P(f"- {name_of(g)}: {fmt(b1, d1)} || {fmt(b2, d2)}")
+        if top:
+            g = top[0]
+            b2 = res[g][1]
+            c = exam.score(b2, f"{fam}: best first-half setting ({name_of(g)}), fresh half only, $10 bids",
+                           tries=1, prereg=True, src="k15x.py sweep, backtest/kstocks.md", log=log, quiet=True)
+            P(f"  EXAM of the pick on the fresh half: {c['verdict']} | {c['bets']} bets | {money(c.get('per100') or 0)} per $100 "
+              f"(luck {c.get('lo100')} to {c.get('hi100')}) | worst case {c.get('floor100')}")
+            picks[fam] = (g, res[g][2], len(alld), mid, d2)
+        bl = res[live]
+        c = exam.score(bl[0] + bl[1], f"{fam}: the live rule ({name_of(live)}), $10 bids", tries=len(FAMS), log=False, quiet=True)
+        P(f"  EXAM of the live rule, all days: {c['verdict']} | {c['bets']} bets | {money(c.get('per100') or 0)} per $100 "
+          f"(luck {c.get('lo100')} to {c.get('hi100')}) | halves {c.get('half1')} / {c.get('half2')}")
+        top2 = sorted(ok, key=lambda g: -card(res[g][1])[3])[:3]
+        P("For comparison only (picked on the fresh half itself, so it flatters): " + "; ".join(
+            f"{name_of(g)}: {fmt(res[g][0], d1)} || {fmt(res[g][1], d2)}" for g in top2))
+        P("")
+    P("## The picks at other bid sizes (fresh half only): bets | lost | per $100 | profit | a day | worst day\n")
+    for fam, (g, rows, nd, mid, d2) in picks.items():
+        for usd in (4, 10, 20, 50):
+            bs = bets_of([r for r in rows if r["t"] >= mid], usd)
+            byday = collections.defaultdict(float)
+            for b in bs:
+                byday[b["t"] // 86400] += b["pay"] - b["cost"]
+            P(f"- {fam} | {name_of(g)} | ${usd}: {fmt(bs, d2)} | {money(min(byday.values()) if byday else 0)}")
+    with open(os.path.join(CACHE, "sweep.txt"), "w") as fh:
+        fh.write("\n".join(L) + "\n")
+
 
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "scan"
     arg = sys.argv[2] if len(sys.argv) > 2 else None
-    {"scan": scan, "fetch": fetch, "run": run, "skips": skips}[cmd](arg)
+    {"scan": scan, "scan2": scan2, "fetch": fetch, "run": run, "skips": skips, "more": more, "sweep": sweep}[cmd](arg)

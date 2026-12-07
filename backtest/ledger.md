@@ -2,9 +2,9 @@
 
 Kept by `exam.py`. One line per idea. A new line is added every time an idea sits the exam (`exam.score`). Rebuild this page with `python3 exam.py ledger`.
 
-**380 ideas examined, in about 189,914 versions.** 289 dropped, 91 still being tested or waiting. **Looks real: 16.**
+**388 ideas examined, in about 189,928 versions.** 297 dropped, 91 still being tested or waiting. **Looks real: 16.**
 
-Why count: if you test 380 ideas that are all worthless, the luckiest one still looks good. With 380 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
+Why count: if you test 388 ideas that are all worthless, the luckiest one still looks good. With 388 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
 
 | Date | Idea | Versions tried | Separate bets | Per $100 | Verdict | Now | Where |
 |---|---|---|---|---|---|---|---|
@@ -373,6 +373,10 @@ Why count: if you test 380 ideas that are all worthless, the luckiest one still 
 | 2026-12-03 | real Kalshi bid, looking every second instead of every 20 s (kfirst) | 13 | 953 | +$0.48 | Ahead, but could be luck | not built: +0.54 a day at $5 bids against the 20 s loop, could be luck (the verdict is the Kalshi bid itself) | kfirst.py report |
 | 2026-12-04 | Hyperliquid late buyers at 95c+ (copying the takers) | 9 | 17 | -$0.07 | Losing | dropped | outside/hlbid.py report |
 | 2026-12-04 | Hyperliquid short crypto windows, kc_maker bid | 8 | 0 |  | Too early to tell | dropped | outside/hlbid.py report |
+| 2026-12-06 | Copper, platinum, palladium: best first-half setting (6 to 1 min left, bid 85c+, cushion 1.5, buy now (fee paid)), fresh half only, $10 bids | 1 | 1652 | -$0.37 | Behind, but could be bad luck | dropped | k15x.py sweep, backtest/kstocks.md |
+| 2026-12-06 | Currencies (EUR, GBP, JPY, CAD, AUD): best first-half setting (6 to 1 min left, bid 85c+, cushion 2.3, 1c in front), fresh half only, $10 bids | 1 | 1202 | +$0.15 | Ahead, but could be luck | dropped | k15x.py sweep, backtest/kstocks.md |
+| 2026-12-06 | Gold and silver: best first-half setting (6 to 2 min left, bid 85c+, cushion none, buy now (fee paid)), fresh half only, $10 bids | 1 | 1711 | -$0.47 | Behind, but could be bad luck | dropped | k15x.py sweep, backtest/kstocks.md |
+| 2026-12-06 | kc_maker_safe_usd (real bot's loop, cushion 2.3 on Kalshi's number) on Kalshi Oil and gas (Brent, WTI, natural gas), $4 bids, tape fills | 7 | 2099 | +$0.47 | Ahead, but could be luck | dropped | k15x.py more, backtest/kstocks.md |
 | 2026-12-06 | Kraken perps, (for scale) just hold all the coins | 57 | 26 | -$0.52 | Behind, but could be bad luck | history test only | outside/krakenbot.py slow_lock |
 | 2026-12-06 | Kraken perps, Freqtrade ADXMomentum | 57 | 164 | +$0.09 | Ahead, but could be luck | history test only | outside/krakenbot.py ta_lock |
 | 2026-12-06 | Kraken perps, Freqtrade AverageStrategy | 57 | 206 | +$0.51 | Ahead, but could be luck | history test only | outside/krakenbot.py ta_lock |
@@ -388,5 +392,9 @@ Why count: if you test 380 ideas that are all worthless, the luckiest one still 
 | 2026-12-06 | Kraken perps, trend 10d up or nothing | 57 | 26 | +$0.05 | Ahead, but could be luck | history test only | outside/krakenbot.py slow_lock |
 | 2026-12-06 | Kraken perps, trend 30d up or nothing | 57 | 26 | +$0.54 | Ahead, but could be luck | history test only | outside/krakenbot.py slow_lock |
 | 2026-12-06 | Kraken perps, trend 60d up or nothing | 57 | 26 | +$0.05 | Ahead, but could be luck | history test only | outside/krakenbot.py slow_lock |
+| 2026-12-06 | Natural gas: best first-half setting (6 to 1 min left, bid 85c+, cushion 1.5, buy now (fee paid)), fresh half only, $10 bids | 1 | 1278 | +$0.58 | Ahead, but could be luck | dropped | k15x.py sweep, backtest/kstocks.md |
+| 2026-12-06 | Oil (Brent, WTI): best first-half setting (6 to 1 min left, bid 85c+, cushion 1.5, 1c in front), fresh half only, $10 bids | 1 | 1321 | -$0.43 | Behind, but could be bad luck | dropped | k15x.py sweep, backtest/kstocks.md |
+| 2026-12-06 | S&P 500: best first-half setting (6 to 1 min left, bid 85c+, cushion none, buy now (fee paid)), fresh half only, $10 bids | 1 | 221 | -$1.54 | Behind, but could be bad luck | dropped | k15x.py sweep, backtest/kstocks.md |
+| 2026-12-06 | USD/MXN: best first-half setting (6 to 1 min left, bid 85c+, cushion 1.5, 1c in front), fresh half only, $10 bids | 1 | 147 | -$3.54 | Behind, but could be bad luck | dropped | k15x.py sweep, backtest/kstocks.md |
 
 "Per $100" is the strictest number the dig reported (real or pessimistic prices). Lines from before 2026-11-10 were filled in by hand from the reports: their verdicts are the dig's own words put into the exam's five verdicts, and their version counts are estimates.
