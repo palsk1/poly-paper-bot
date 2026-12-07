@@ -710,6 +710,8 @@ def qtest():
 # +$9.57 per $100 on 132, sold with a game already on -$2.68 on 710). That split was found by looking, so only
 # parlays sold from PRE_FROM on count. Same rule `main`, same logs, nothing changes on the server.
 PRE_FROM = 1794821400        # 2026-11-16 09:30 UTC
+REAL_FROM = 1794873600       # 2026-11-17 00:00 UTC: first full day of logs (before, only ~2 h a night were written)
+REAL_STAKE, REAL_POT_MAIN, REAL_POT_L36 = 1.0, 700.0, 300.0   # Jan, 7 Dec: real pots at $1 a parlay
 L36_FROM = 1796256000        # 2026-12-03 00:00 UTC: the "3 to 6 legs" side scorecard counts parlays sold from here on
 
 
@@ -736,17 +738,19 @@ def pre_kickoff(toks, seen, names):
 GAME_HOURS = 3.0             # a game's result is taken as known this long after its start (our guess, see pot_sim)
 
 
-def pot_sim(won, trades, results, names, pot=100.0, stake=5.0, now=None, fair=False):
+def pot_sim(won, trades, results, names, pot=100.0, stake=5.0, now=None, fair=False, rule="main", info=None):
     """Jan, 17 Nov: "I wouldn't have started with more than 100 dollars". Replays the main rule's would-be sales in
     the order they came, with a real pot: each parlay ties up `stake` from its sale until it settles, and a sale is
     skipped when free cash is under `stake`. The logs don't say when a parlay settled, so it is taken as GAME_HOURS
     after the start of the first losing leg (we keep the money as soon as one leg loses) or of the last leg (all won).
-    Unsettled parlays stay tied up. Returns taken bets [(sale s, cost, pnl)] oldest first, skipped count, open count."""
+    Unsettled parlays stay tied up. Returns taken bets [(sale s, cost, pnl)] oldest first, skipped count, open count.
+    rule: which quote prices the parlay ("all5" for the 3-6 legs card). info (a dict): gets "cash", the free money
+    at the end, and "low_free", the least free money it ever had."""
     now = now or time.time()
     events = []                      # (sale s, free s or None, pnl or None)
     for r in sorted(won, key=lambda r: r.get("seen") or 0):
         toks = r.get("tokens") or [lg["token"] for lg in r.get("leg_info") or []]
-        q = r["quotes"]["main"]
+        q = r["quotes"][rule]
         rs = [results.get(t) for t in toks]
         st = [_start_ts((names.get(t) or {}).get("start")) for t in toks]
         sale = (r.get("seen") or 0) / 1000
@@ -762,8 +766,8 @@ def pot_sim(won, trades, results, names, pot=100.0, stake=5.0, now=None, fair=Fa
         else:
             free, pnl = None, None
         events.append((sale, None if free is None else max(free, sale), pnl))
-    held, taken, skipped, cash = [], [], 0, pot      # held: (free s, pnl)
-    for sale, free, pnl in events:
+    held, taken, skipped, cash, low = [], [], 0, pot, pot      # held: (free s, pnl)
+    for sale, free, pnl in events + [(now, None, None)]:
         keep = []
         for f, p in held:
             if f is not None and f <= sale:
@@ -771,13 +775,18 @@ def pot_sim(won, trades, results, names, pot=100.0, stake=5.0, now=None, fair=Fa
             else:
                 keep.append((f, p))
         held = keep
+        if sale >= now:
+            break                                    # the last entry only frees what has finished by now
         if cash < stake - 1e-9:
             skipped += 1
             continue
         cash -= stake
+        low = min(low, cash)
         held.append((free, pnl))
         if pnl is not None:
             taken.append((sale, stake, pnl))
+    if info is not None:
+        info.update(cash=round(cash, 2), low_free=round(low, 2))
     open_n = sum(1 for f, p in held if p is None or f > now)
     return taken, skipped, open_n
 
@@ -902,6 +911,20 @@ def qstate(path="state/quoter.json", min_age=1500, max_lookups=300):
                      "at_risk_all": round(sum(b_["cost"] for b_, _ in pp), 2),
                      "at_risk_kept": round(sum(b_["cost"] for b_ in kept), 2),
                      "all": [[round(b_["t"]), round(b_["cost"], 2), round(b_["pay"], 2)] for b_ in sorted(kept, key=lambda b_: b_["t"])]}
+    # Real pots at $1 a parlay (Jan, 7 Dec: the cards showed "-$2,300 free" because they count every sale as if money
+    # never ran out; he picked "$700 main, $300 for 3-6"). Same sales, replayed in order with pot_sim: a parlay is only
+    # taken when $1 is free, and its $1 is stuck until its games end. The per-$100 scores above stay as they are.
+    def real_pot(won_, pot, rule, since):
+        info = {}
+        tk, sk, on = pot_sim([r for r in won_ if (r.get("seen") or 0) / 1000 >= since], trades, cache, names,
+                             pot=pot, stake=REAL_STAKE, now=now, fair=True, rule=rule, info=info)
+        by = {(r.get("seen") or 0) / 1000: r for r in won_}
+        return {"pot": pot, "stake": REAL_STAKE, "from": since, "taken": len(tk), "skipped": sk, "open": on,
+                "cash": info.get("cash"), "low_free": info.get("low_free"), "pnl": round(sum(p for _, _, p in tk), 2),
+                "all": [[round(t), c, round(p, 2)] for t, c, p in tk],
+                "bets": listing([by[t_] for t_, _, _ in tk if t_ in by], rule)}
+    out["realpot"] = real_pot(won, REAL_POT_MAIN, "main", REAL_FROM)
+    out["legs36"]["realpot"] = real_pot(lw, REAL_POT_L36, "all5", L36_FROM)
     taken, skipped, open_n = pot_sim(won, trades, cache, names, now=now, fair=True)
     by_sale = {(r.get("seen") or 0) / 1000: r for r in won}
     pot_list = listing([by_sale[t_] for t_, _, _ in taken if t_ in by_sale])
@@ -910,8 +933,10 @@ def qstate(path="state/quoter.json", min_age=1500, max_lookups=300):
                      "all": [[round(t), c, round(p, 2)] for t, c, p in taken], "bets": pot_list}
     os.makedirs(os.path.dirname(path), exist_ok=True)
     json.dump(out, open(path, "w"), separators=(",", ":"))
-    print({k: v for k, v in out.items() if k not in ("leg_results", "bets", "all", "pre", "legs36", "pot100", "pulled")},
-          {k: v for k, v in out["legs36"].items() if k not in ("all", "bets")},
+    print({k: v for k, v in out.items() if k not in ("leg_results", "bets", "all", "pre", "legs36", "pot100", "pulled", "realpot")},
+          {k: v for k, v in out["legs36"].items() if k not in ("all", "bets", "realpot")},
+          {k: v for k, v in out["realpot"].items() if k not in ("all", "bets")},
+          {k: v for k, v in out["legs36"]["realpot"].items() if k not in ("all", "bets")},
           {k: v for k, v in out["pre"].items() if k != "all"},
           {k: v for k, v in out["pot100"].items() if k != "all"}, "lookups", lookups[0], "listed", len(recent))
 
