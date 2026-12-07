@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-07T13:44:14Z",
- "last_window": "2026-12-07T13:45:00Z",
- "looks": 987,
+ "last_look": "2026-12-07T13:59:19Z",
+ "last_window": "2026-12-07T14:00:00Z",
+ "looks": 1008,
  "orders": {
   "KXAUDUSD15M-26DEC070630-30": {
    "ask": 0.99,
@@ -150,27 +150,6 @@
    "ticker": "KXAUDUSD15M-26DEC070845-30",
    "title": "AUD/USD price up in next 15 mins? (Target price: 0.65906)"
   },
-  "KXEURUSD15M-26DEC070600-30": {
-   "ask": 0.99,
-   "bid": 0.98,
-   "close": "2026-12-07T11:00:00Z",
-   "cost": 9.8,
-   "fast": true,
-   "front": false,
-   "kalshi_z": 2.49,
-   "minutes_left": 2.5,
-   "outcome": "yes",
-   "placed": "2026-12-07T10:57:30Z",
-   "price": 0.98,
-   "queue": 79.35,
-   "series": "KXEURUSD15M",
-   "shares": 10,
-   "side": "yes",
-   "spot_z": null,
-   "strike": 1.08634,
-   "ticker": "KXEURUSD15M-26DEC070600-30",
-   "title": "EUR/USD price up in next 15 mins? (Target price: 1.08634)"
-  },
   "KXEURUSD15M-26DEC070700-30": {
    "ask": 0.99,
    "bid": 0.97,
@@ -297,6 +276,27 @@
    "ticker": "KXGBPUSD15M-26DEC070845-30",
    "title": "GBP/USD price up in next 15 mins? (Target price: 1.29915)"
   },
+  "KXGBPUSD15M-26DEC070900-30": {
+   "ask": 0.99,
+   "bid": 0.98,
+   "close": "2026-12-07T14:00:00Z",
+   "cost": 9.8,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.51,
+   "minutes_left": 1.62,
+   "outcome": "no",
+   "placed": "2026-12-07T13:58:30Z",
+   "price": 0.98,
+   "queue": 145.74,
+   "series": "KXGBPUSD15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 1.29952,
+   "ticker": "KXGBPUSD15M-26DEC070900-30",
+   "title": "GBP/USD price up in next 15 mins? (Target price: 1.29952)"
+  },
   "KXGOLD15M-26DEC070615-15": {
    "ask": 0.998,
    "bid": 0.997,
@@ -380,6 +380,27 @@
    "strike": 3758.51,
    "ticker": "KXGOLD15M-26DEC070845-45",
    "title": "Gold price up in next 15 mins? (Target Price: $3,758.51)"
+  },
+  "KXGOLD15M-26DEC070900-00": {
+   "ask": 0.995,
+   "bid": 0.994,
+   "close": "2026-12-07T14:00:00Z",
+   "cost": 9.94,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.47,
+   "minutes_left": 0.85,
+   "outcome": "no",
+   "placed": "2026-12-07T13:59:19Z",
+   "price": 0.994,
+   "queue": 3110.0,
+   "series": "KXGOLD15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 3761.87,
+   "ticker": "KXGOLD15M-26DEC070900-00",
+   "title": "Gold price up in next 15 mins? (Target Price: $3,761.87)"
   },
   "KXSILVER15M-26DEC070615-15": {
    "ask": 0.997,
@@ -485,6 +506,27 @@
    "strike": 45.305,
    "ticker": "KXSILVER15M-26DEC070730-30",
    "title": "Silver price up in next 15 mins? (Target Price: $45.305)"
+  },
+  "KXSILVER15M-26DEC070900-00": {
+   "ask": 0.997,
+   "bid": 0.996,
+   "close": "2026-12-07T14:00:00Z",
+   "cost": 9.96,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.81,
+   "minutes_left": 0.85,
+   "outcome": "no",
+   "placed": "2026-12-07T13:59:19Z",
+   "price": 0.996,
+   "queue": 615.6,
+   "series": "KXSILVER15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 45.207,
+   "ticker": "KXSILVER15M-26DEC070900-00",
+   "title": "Silver price up in next 15 mins? (Target Price: $45.207)"
   },
   "KXUSDCAD15M-26DEC070715-30": {
    "ask": 0.99,
@@ -653,6 +695,27 @@
    "strike": 160.396,
    "ticker": "KXUSDJPY15M-26DEC070800-30",
    "title": "USD/JPY price up in next 15 mins? (Target price: 160.396)"
+  },
+  "KXUSDJPY15M-26DEC070900-30": {
+   "ask": 0.99,
+   "bid": 0.98,
+   "close": "2026-12-07T14:00:00Z",
+   "cost": 9.8,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.53,
+   "minutes_left": 1.62,
+   "outcome": "yes",
+   "placed": "2026-12-07T13:58:33Z",
+   "price": 0.98,
+   "queue": 4.54,
+   "series": "KXUSDJPY15M",
+   "shares": 10,
+   "side": "yes",
+   "spot_z": null,
+   "strike": 160.381,
+   "ticker": "KXUSDJPY15M-26DEC070900-30",
+   "title": "USD/JPY price up in next 15 mins? (Target price: 160.381)"
   }
  }
 }

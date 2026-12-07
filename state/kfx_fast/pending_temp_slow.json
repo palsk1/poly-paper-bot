@@ -1,6 +1,51 @@
 {
- "last_look": "2026-12-07T13:44:14Z",
- "last_window": "2026-12-07T13:45:00Z",
- "looks": 21,
- "orders": {}
+ "last_look": "2026-12-07T13:59:16Z",
+ "last_window": "2026-12-07T14:00:00Z",
+ "looks": 42,
+ "orders": {
+  "KXTEMPCHIHS-26DEC0709-T34.99": {
+   "ask": 0.99,
+   "bid": 0.98,
+   "close": "2026-12-07T14:00:00Z",
+   "cost": 9.8,
+   "fast": true,
+   "front": false,
+   "minutes_left": 5.0,
+   "outcome": "no",
+   "placed": "2026-12-07T13:55:00Z",
+   "price": 0.98,
+   "queue": 35.0,
+   "series": "KXTEMPCHIHS",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 34.99,
+   "ticker": "KXTEMPCHIHS-26DEC0709-T34.99",
+   "title": "Will the temp in Chicago Metro Area be above 34.99\u00b0 on Dec 7, 2026 at 9am EST? (35\u00b0 or above)",
+   "wx_age_s": 361,
+   "wx_z": 3.18
+  },
+  "KXTEMPNYCHS-26DEC0709-T64.99": {
+   "ask": 0.99,
+   "bid": 0.98,
+   "close": "2026-12-07T14:00:00Z",
+   "cost": 9.8,
+   "fast": true,
+   "front": false,
+   "minutes_left": 2.93,
+   "outcome": "no",
+   "placed": "2026-12-07T13:57:12Z",
+   "price": 0.98,
+   "queue": 106.89,
+   "series": "KXTEMPNYCHS",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 64.99,
+   "ticker": "KXTEMPNYCHS-26DEC0709-T64.99",
+   "title": "Will the temp in New York City be above 64.99\u00b0 on Dec 7, 2026 at 9am EST? (65\u00b0 or above)",
+   "wx_age_s": 313,
+   "wx_z": 2.54
+  }
+ }
 }
