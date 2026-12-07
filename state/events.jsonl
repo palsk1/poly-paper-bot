@@ -78434,3 +78434,14 @@
 {"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXUCLSPREAD-26DEC09ARSRMA-RMA3", "track": "kalshi_patient", "ts": "2026-12-07T17:01:56Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXOPENSOURCESHARE-26DEC08-T70.1", "track": "kalshi_patient", "ts": "2026-12-07T17:01:56Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.92, "shares": 10, "side": "yes", "ticker": "KXNHLTEAMTOTAL-26DEC07WSHVAN-WSH2", "track": "kalshi_patient", "ts": "2026-12-07T17:01:56Z", "type": "kpatient_order"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXAUDUSD15M-26DEC071200-30", "track": "kc_maker_fxmetal", "ts": "2026-12-07T17:06:24Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "no", "through": true, "ticker": "KXGOLD15M-26DEC071200-00", "track": "kc_maker_fxmetal", "ts": "2026-12-07T17:06:24Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXAUDUSD15M-26DEC071200-30", "track": "kc_maker_fxmetal_nolast", "ts": "2026-12-07T17:06:24Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXAUDUSD15M-26DEC071200-30", "track": "kc_maker_fxmetal_nosmall", "ts": "2026-12-07T17:06:25Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.08, "price": 0.992, "side": "no", "through": true, "ticker": "KXGOLD15M-26DEC071200-00", "track": "kc_maker_fxmetal_nosmall", "ts": "2026-12-07T17:06:25Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.37, "price": 0.96, "side": "no", "through": false, "ticker": "KXNATGAS15M-26DEC071200-00", "track": "kc_take_natgas", "ts": "2026-12-07T17:06:25Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.44, "price": 0.956, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC071200-00", "track": "kc_maker", "ts": "2026-12-07T17:06:26Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": -9.55, "price": 0.955, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC071200-00", "track": "kc_maker_mid_fast", "ts": "2026-12-07T17:06:41Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC071200-00", "track": "kc_maker_mid_fast", "ts": "2026-12-07T17:06:42Z", "type": "kmaker_fill"}
+{"filled": 24.0, "pnl": 1.056, "price": 0.956, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC071200-00", "track": "kc_maker_pct", "ts": "2026-12-07T17:06:42Z", "type": "kmaker_fill"}
+{"fee": 0.0083, "outcome": "No", "price": 0.79, "shares": 5, "title": "No change in Bank of England\u2019s interest rates after December 2026 meeting?", "token": "50444092743209377238346016359977105884343102252762469414009424639857529650029", "track": "panic_fade_4c", "ts": "2026-12-07T17:07:34Z", "type": "paper_buy"}
