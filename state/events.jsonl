@@ -80302,3 +80302,9 @@
 {"fee": 0.0019, "outcome": "No", "price": 0.96, "shares": 5, "title": "Will Ethereum dip to $1,400 on December 7?", "token": "494647412543037266669577701545838973900766421988448702399587882020611555329", "track": "endgame_sell98", "ts": "2026-12-08T03:22:44Z", "type": "paper_buy"}
 {"minutes_left": 3.07, "price": 0.969, "queue": 258.29, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC072230-30", "track": "kc_maker", "ts": "2026-12-08T03:26:57Z", "type": "kmaker_order"}
 {"minutes_left": 3.07, "price": 0.969, "queue": 258.29, "shares": 23, "side": "yes", "ticker": "KXHYPE15M-26DEC072230-30", "track": "kc_maker_pct", "ts": "2026-12-08T03:26:58Z", "type": "kmaker_order"}
+{"filled": 10.0, "pnl": 0.27, "price": 0.97, "side": "yes", "through": false, "ticker": "KXNATGAS15M-26DEC072230-30", "track": "kc_take_natgas", "ts": "2026-12-08T03:33:06Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.27, "price": 0.973, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC072230-30", "track": "kc_maker_mid_fast", "ts": "2026-12-08T03:33:07Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.12, "price": 0.988, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC072230-30", "track": "kc_maker_mid_fast", "ts": "2026-12-08T03:33:07Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.4, "price": 0.96, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC072230-30", "track": "kc_maker_mid_fast", "ts": "2026-12-08T03:33:09Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.19, "price": 0.981, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC072230-30", "track": "kc_maker_mid_fast", "ts": "2026-12-08T03:33:10Z", "type": "kmaker_fill"}
+{"pnl": 0.59, "price": 0.94, "shares": 10.0, "side": "no", "ticker": "KXNBASPREAD-26DEC07CHATOR-CHA15", "track": "kalshi_patient", "ts": "2026-12-08T03:33:13Z", "type": "kpatient_result"}
