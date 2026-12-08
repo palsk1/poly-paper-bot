@@ -98,10 +98,396 @@ def fetch(first_year=2012):
                   f"{os.path.getsize(path) / 1e6:.1f} MB")
 
 
+# ------------------------------------------------------------------ load
+def load(key):
+    """All years of one index: 1-minute arrays on the minutes where both BID and ASK traded.
+    Returns dict t (unix), loc (New York clock as fake unix seconds), bo/bh/bl/bc (bid), ao/ah/al/ac (ask), v. Index points."""
+    import glob
+    from zoneinfo import ZoneInfo
+    side = {}
+    for sd in ("bid", "ask"):
+        parts = [np.load(f) for f in sorted(glob.glob(f"{DIR}/{key}_{sd}_*.npz"))]
+        if not parts:
+            raise SystemExit(f"no files for {key} in {DIR}: run `python3 store.py pull {DIR}` first")
+        side[sd] = {k: np.concatenate([p[k] for p in parts]) for k in ("t", "o", "h", "l", "c", "v")}
+        o = np.argsort(side[sd]["t"], kind="stable")
+        side[sd] = {k: a[o] for k, a in side[sd].items()}
+    t, ib, ia = np.intersect1d(side["bid"]["t"], side["ask"]["t"], return_indices=True)
+    d = {"t": t, "v": side["bid"]["v"][ib].astype(np.float64)}
+    for sd, idx, pre in (("bid", ib, "b"), ("ask", ia, "a")):
+        for k in "ohlc":
+            d[pre + k] = side[sd][k][idx] / POINT
+    ny = ZoneInfo("America/New_York")
+    days = t // 86400
+    ud = np.unique(days)
+    off = np.array([dt.datetime.fromtimestamp(int(x) * 86400 + 15 * 3600, ny).utcoffset().total_seconds() for x in ud], dtype=np.int64)
+    d["loc"] = t + off[np.searchsorted(ud, days)]
+    return d
+
+
+def bars5(d):
+    """5-minute BID candles on the New York clock. end = the candle's closing time (fake unix), last = index of its last minute."""
+    b = d["loc"] // 300
+    first = np.flatnonzero(np.r_[True, b[1:] != b[:-1]])
+    last = np.r_[first[1:] - 1, len(b) - 1]
+    return {"end": (b[first] + 1) * 300, "o": d["bo"][first], "h": np.maximum.reduceat(d["bh"], first),
+            "l": np.minimum.reduceat(d["bl"], first), "c": d["bc"][last], "last": last}
+
+
+def ema(x, n):
+    a = 2.0 / (n + 1)
+    out = np.empty(len(x))
+    e = x[0]
+    for i, v in enumerate(x):
+        e += a * (v - e)
+        out[i] = e
+    return out
+
+
+def roll(x, n, fn):
+    """fn over the n values ENDING at each place (first n-1 places nan)."""
+    from numpy.lib.stride_tricks import sliding_window_view as sw
+    out = np.full(len(x), np.nan)
+    out[n - 1:] = fn(sw(x, n), axis=1)
+    return out
+
+
+def eff_ratio(c, n=20):
+    out = np.full(len(c), np.nan)
+    step = np.abs(np.diff(c))
+    path = roll(step, n, np.sum)
+    out[n:] = np.abs(c[n:] - c[:-n]) / np.where(path[n - 1:] > 0, path[n - 1:], np.nan)
+    return out
+
+
+def atr(b, n=14):
+    pc = np.r_[b["c"][0], b["c"][:-1]]
+    tr = np.maximum(b["h"], pc) - np.minimum(b["l"], pc)
+    return roll(tr, n, np.mean)
+
+
+def sessions(d, b, look=14):
+    """Per trading day: 9:30 open, 16:00 close, and the paper's noise boundary on every 5-minute candle of 9:35-16:00.
+    Returns ub, lb (per 5-minute candle, nan outside), tod (minute of the New York day at the candle's close), day."""
+    tod = (b["end"] % 86400) // 60
+    day = (b["end"] - 1) // 86400
+    mtod = (d["loc"] % 86400) // 60
+    mday = d["loc"] // 86400
+    ub = np.full(len(tod), np.nan)
+    lb = np.full(len(tod), np.nan)
+    insess = (tod > 570) & (tod <= 960)
+    hist = []                      # per finished session: {slot: move}
+    prev_close = None
+    info = {}
+    idx_by_day = {}
+    starts = np.flatnonzero(np.r_[True, day[1:] != day[:-1]])
+    ends = np.r_[starts[1:], len(day)]
+    ms = np.flatnonzero(np.r_[True, mday[1:] != mday[:-1]])
+    me = np.r_[ms[1:], len(mday)]
+    mrange = {int(mday[s]): (s, e) for s, e in zip(ms, me)}
+    for s, e in zip(starts, ends):
+        dy = int(day[s])
+        if dy not in mrange:
+            continue
+        m0, m1 = mrange[dy]
+        mt = mtod[m0:m1]
+        k = np.searchsorted(mt, 570)
+        cash = int(((mt >= 570) & (mt < 960)).sum())
+        if k >= len(mt) or mt[k] > 574 or cash < 300 or dt.date.fromordinal(719163 + dy).weekday() > 4:
+            continue
+        op = d["bo"][m0 + k]
+        k2 = np.searchsorted(mt, 960) - 1
+        cl = d["bc"][m0 + k2]
+        ii = np.arange(s, e)[insess[s:e]]
+        slots = tod[ii]
+        mv = np.abs(b["c"][ii] / op - 1)
+        if len(hist) >= look and prev_close is not None:
+            sig = np.full(len(ii), np.nan)
+            for j, sl in enumerate(slots):
+                vals = [h[sl] for h in hist[-look:] if sl in h]
+                if len(vals) == look:
+                    sig[j] = sum(vals) / look
+            ub[ii] = max(op, prev_close) * (1 + sig)
+            lb[ii] = min(op, prev_close) * (1 - sig)
+        hist.append(dict(zip(slots.tolist(), mv.tolist())))
+        info[dy] = (op, cl, m0, m1)
+        prev_close = cl
+    return ub, lb, tod, day, info
+
+
+# ------------------------------------------------------------------ the post's rule
+def prep(key):
+    d = load(key)
+    b = bars5(d)
+    ub, lb, tod, day, info = sessions(d, b)
+    c = b["c"]
+    e = ema(c, 16)
+    e3 = np.r_[[np.nan] * 3, e[:-3]]
+    hi8 = np.r_[np.nan, roll(b["h"], 8, np.max)[:-1]]
+    lo8 = np.r_[np.nan, roll(b["l"], 8, np.min)[:-1]]
+    er = eff_ratio(c, 20)
+    a = atr(b, 14)
+    mtod = (d["loc"] % 86400) // 60
+    mday = d["loc"] // 86400
+    return dict(d=d, b=b, ub=ub, lb=lb, tod=tod, day=day, info=info, c=c, e=e, e3=e3, hi8=hi8, lo8=lo8, er=er, atr=a,
+                mtod=mtod, mday=mday)
+
+
+def signals(S, er_min=0.40, noise=True, t0=580, t1=900):
+    """+1 / -1 / 0 per 5-minute candle."""
+    w = (S["tod"] >= t0) & (S["tod"] <= t1) & np.isfinite(S["atr"]) & np.isfinite(S["ub"])
+    with np.errstate(invalid="ignore"):
+        up = w & (S["c"] > S["e"]) & (S["e"] > S["e3"]) & (S["c"] > S["hi8"]) & (S["er"] > er_min)
+        dn = w & (S["c"] < S["e"]) & (S["e"] < S["e3"]) & (S["c"] < S["lo8"]) & (S["er"] > er_min)
+        if noise:
+            up &= S["c"] > S["ub"]
+            dn &= S["c"] < S["lb"]
+    return up.astype(int) - dn.astype(int)
+
+
+def one_trade(S, i0, side, A, k_stop=2.0, k_trail=3.5, be=False, flat=955):
+    """One bet from 1-minute index i0. Returns (profit in points before extra slip, R size in points, exit index, entry price)."""
+    d = S["d"]
+    dy = S["mday"][i0]
+    m0, m1 = S["info"][int(dy)][2:4]
+    i1 = m0 + int(np.searchsorted(S["mtod"][m0:m1], flat))
+    if i1 <= i0:
+        return None
+    R = k_stop * A
+    if side > 0:
+        entry = d["ao"][i0]
+        o, hi, lo = d["bo"][i0:i1], d["bh"][i0:i1], d["bl"][i0:i1]
+        peak = np.r_[o[0], np.maximum.accumulate(hi)[:-1]]
+        stop = np.full(len(o), entry - R)
+        if k_trail:
+            stop = np.maximum(stop, peak - k_trail * A)
+        if be:
+            stop = np.where(peak >= entry + R, np.maximum(stop, entry), stop)
+        hit = lo <= stop
+        if hit.any():
+            j = int(np.argmax(hit))
+            return min(stop[j], o[j]) - entry, R, i0 + j, entry
+        px = d["bo"][i1] if i1 < m1 else d["bc"][i1 - 1]
+        return px - entry, R, min(i1, m1 - 1), entry
+    entry = d["bo"][i0]
+    o, hi, lo = d["ao"][i0:i1], d["ah"][i0:i1], d["al"][i0:i1]
+    peak = np.r_[o[0], np.minimum.accumulate(lo)[:-1]]
+    stop = np.full(len(o), entry + R)
+    if k_trail:
+        stop = np.minimum(stop, peak + k_trail * A)
+    if be:
+        stop = np.where(peak <= entry - R, np.minimum(stop, entry), stop)
+    hit = hi >= stop
+    if hit.any():
+        j = int(np.argmax(hit))
+        return entry - max(stop[j], o[j]), R, i0 + j, entry
+    px = d["ao"][i1] if i1 < m1 else d["ac"][i1 - 1]
+    return entry - px, R, min(i1, m1 - 1), entry
+
+
+def replay(S, sig, rng=None, **kw):
+    """Walk the signals in time order, one bet at a time. Rows: (entry unix, side, points, R points, gap paid at entry, entry price)."""
+    d, b = S["d"], S["b"]
+    out = []
+    busy_until = -1
+    for bi in np.flatnonzero(sig):
+        i0 = int(b["last"][bi]) + 1
+        if i0 >= len(d["t"]) or i0 <= busy_until:
+            continue
+        if d["loc"][i0] - b["end"][bi] > 120 or S["mday"][i0] != S["day"][bi] or int(S["mday"][i0]) not in S["info"]:
+            continue
+        side = int(sig[bi]) if rng is None else (1 if rng.random() < 0.5 else -1)
+        r = one_trade(S, i0, side, float(S["atr"][bi]), **kw)
+        if r is None:
+            continue
+        pts, R, ix, entry = r
+        out.append((int(d["t"][i0]), side, pts, R, d["ao"][i0] - d["bo"][i0], entry))
+        busy_until = ix
+    return np.array(out, dtype=np.float64).reshape(-1, 6)
+
+
+def stats(tr, slip=0.0):
+    """slip = extra index points lost on EACH fill (2 fills a bet)."""
+    if len(tr) == 0:
+        return dict(n=0, R=0.0, win=0.0, pf=0.0, pts=0.0)
+    r = (tr[:, 2] - 2 * slip) / tr[:, 3]
+    g, l = r[r > 0].sum(), -r[r < 0].sum()
+    return dict(n=len(r), R=float(r.sum()), win=float((r > 0).mean()), pf=float(g / l) if l else 9.99,
+                pts=float((tr[:, 2] - 2 * slip).sum()), r=r)
+
+
+def year_of(tr):
+    return np.array([dt.datetime.fromtimestamp(x, UTC).year for x in tr[:, 0]])
+
+
+def table(name, tr, slips=(0.0, 0.5, 1.0), split=2020):
+    y = year_of(tr) if len(tr) else np.array([])
+    P(f"\n### {name}")
+    P("| years | bets | won | R at the real gap | win $ per lose $ | R, +0.5 pt a fill | R, +1.0 pt a fill |")
+    P("|---|---|---|---|---|---|---|")
+    rows = [(f"before {split}", y < split), (f"{split} on", y >= split)] + [(str(int(v)), y == v) for v in np.unique(y)]
+    for lab, m in rows:
+        s = [stats(tr[m], x) for x in slips]
+        if s[0]["n"] == 0:
+            continue
+        P(f"| {lab} | {s[0]['n']:,} | {s[0]['win'] * 100:.0f} in 100 | {s[0]['R']:+.1f} | {s[0]['pf']:.2f} | {s[1]['R']:+.1f} | {s[2]['R']:+.1f} |")
+
+
+def drawdown(r):
+    eq = np.cumsum(r)
+    return float((np.maximum.accumulate(np.r_[0, eq]) - np.r_[0, eq]).max())
+
+
+def exam_bets(tr, slip=0.0, risk=100.0):
+    r = (tr[:, 2] - 2 * slip) / tr[:, 3]
+    return [{"ev": i, "t": int(tr[i, 0]), "cost": risk, "pay": max(0.0, risk * (1 + r[i])), "sh": 0} for i in range(len(r))]
+
+
+# ------------------------------------------------------------------ the paper's rule
+def paper(S, cost=True):
+    """Zarattini-Aziz-Barbon, current band + VWAP, looks every half hour, 1x. Returns (day ordinals, daily returns, bets)."""
+    d, b = S["d"], S["b"]
+    by_day = {}
+    for bi in np.flatnonzero(np.isfinite(S["ub"]) & (S["tod"] % 30 == 0) & (S["tod"] >= 600) & (S["tod"] <= 930)):
+        by_day.setdefault(int(S["day"][bi]), []).append(int(bi))
+    days, rets, n = [], [], 0
+    for dy in sorted(by_day):
+        op, cl, m0, m1 = S["info"][dy]
+        mt = S["mtod"][m0:m1]
+        a0, a1 = m0 + int(np.searchsorted(mt, 570)), m0 + int(np.searchsorted(mt, 960))
+        typ = (d["bh"][a0:a1] + d["bl"][a0:a1] + d["bc"][a0:a1]) / 3
+        vw = np.cumsum(typ * d["v"][a0:a1]) / np.cumsum(d["v"][a0:a1])
+        pos, entry, ret = 0, 0.0, 0.0
+        buy = d["ao"] if cost else d["bo"]
+        for bi in by_day[dy]:
+            i = int(b["last"][bi])
+            p, u, l, w = b["c"][bi], S["ub"][bi], S["lb"][bi], vw[i - a0]
+            nx = min(i + 1, m1 - 1)
+            if pos > 0 and p < max(u, w):
+                ret += (d["bo"][nx] - entry) / op
+                pos = 0
+            elif pos < 0 and p > min(l, w):
+                ret += (entry - buy[nx]) / op
+                pos = 0
+            if pos == 0 and p > u:
+                pos, entry, n = 1, buy[nx], n + 1
+            elif pos == 0 and p < l:
+                pos, entry, n = -1, d["bo"][nx], n + 1
+        if pos > 0:
+            ret += (d["bc"][a1 - 1] - entry) / op
+        elif pos < 0:
+            ret += (entry - (d["ac"] if cost else d["bc"])[a1 - 1]) / op
+        days.append(dy)
+        rets.append(ret)
+    return np.array(days), np.array(rets), n
+
+
+def paper_table(name, S):
+    P(f"\n### The paper's rule on {name}")
+    P("| years | days | a year per 100, real gap | Sharpe, real gap | a year per 100, no cost | Sharpe, no cost | bets a day |")
+    P("|---|---|---|---|---|---|---|")
+    dy, r1, n1 = paper(S, True)
+    _, r0, _ = paper(S, False)
+    yr = np.array([dt.date.fromordinal(719163 + int(x)).year for x in dy])
+    for lab, m in [("all", yr > 0), ("before 2020", yr < 2020), ("2020 on", yr >= 2020)]:
+        if m.sum() < 30:
+            continue
+        f = lambda r: (r[m].mean() * 252 * 100, r[m].mean() / r[m].std() * 252 ** 0.5)
+        P(f"| {lab} | {int(m.sum()):,} | {f(r1)[0]:+.1f} | {f(r1)[1]:.2f} | {f(r0)[0]:+.1f} | {f(r0)[1]:.2f} | {n1 / len(dy):.1f} |")
+
+
+# ------------------------------------------------------------------ run
+def run():
+    sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    import exam
+    S = prep("nas")
+    d = S["d"]
+    yrs = [dt.datetime.fromtimestamp(int(x), UTC).year for x in (d["t"][0], d["t"][-1])]
+    gap = d["ao"] - d["bo"]
+    cash = (S["mtod"] >= 570) & (S["mtod"] < 960)
+    P(f"Nasdaq 100 price bet: {len(d['t']):,} minutes, {yrs[0]}-{yrs[1]}, {len(S['info']):,} trading days.")
+    P(f"Buy/sell gap in New York hours: middle {np.median(gap[cash]):.2f} points, average {gap[cash].mean():.2f}; price {d['bc'][0]:,.0f} -> {d['bc'][-1]:,.0f}.")
+    for y in range(yrs[0], yrs[1] + 1):
+        m = cash & (np.array(d["t"] // 31557600 + 1970) == y)
+        if m.any():
+            P(f"  {y}: gap middle {np.median(gap[m]):.2f} pts, average price {d['bc'][m].mean():,.0f}")
+    sig = signals(S)
+    ver = {"P0 the post's rule": replay(S, sig),
+           "P1 with breakeven at 1 R": replay(S, sig, be=True),
+           "P2 simple exit (no trailing stop)": replay(S, sig, k_trail=0),
+           "P3 without the noise boundary": replay(S, signals(S, noise=False))}
+    for k, tr in ver.items():
+        table(k, tr)
+    p0 = ver["P0 the post's rule"]
+    y = year_of(p0)
+    for lab, m in (("before 2020", y < 2020), ("2020 on", y >= 2020)):
+        s = stats(p0[m])
+        if s["n"]:
+            r = s["r"]
+            top = np.sort(r)[::-1]
+            k5 = max(1, len(r) // 20)
+            P(f"\nP0 {lab}: {s['n']} bets, {s['n'] / max(1, len(np.unique(y[m]))):.0f} a year, R total {s['R']:+.1f}, deepest dip {drawdown(r):.1f} R, "
+              f"without its best 1 in 20 bets {top[k5:].sum():+.1f} R, average R size {p0[m][:, 3].mean():.1f} points, "
+              f"gap paid at entry {p0[m][:, 4].mean():.2f} points, buy bets {int((p0[m][:, 1] > 0).sum())} ({stats(p0[m][p0[m][:, 1] > 0])['R']:+.1f} R), "
+              f"sell bets {int((p0[m][:, 1] < 0).sum())} ({stats(p0[m][p0[m][:, 1] < 0])['R']:+.1f} R)")
+    P("\n### P4 coin flip (P0's moments, random direction, 200 runs)")
+    for lab, lo, hi in (("before 2020", 0, 2020), ("2020 on", 2020, 9999)):
+        tot = []
+        for seed in range(200):
+            tr = replay(S, sig, rng=np.random.default_rng(seed))
+            yy = year_of(tr)
+            tot.append(stats(tr[(yy >= lo) & (yy < hi)])["R"])
+        tot = np.sort(tot)
+        real = stats(p0[(y >= lo) & (y < hi)])["R"]
+        P(f"{lab}: coin flips middle {np.median(tot):+.1f} R, best {tot[-1]:+.1f}, worst {tot[0]:+.1f}; the rule {real:+.1f} R beats {int((tot < real).sum())} of 200")
+    P("\n### The shared exam, P0 on the years before 2020 (never seen by the post or the video)")
+    pre = p0[y < 2020]
+    for slip in (0.0, 1.0):
+        P(f"-- extra {slip} points a fill")
+        exam.score(exam_bets(pre, slip), f"Nasdaq noise-filter trend (forum post), before 2020, +{slip} pt a fill", tries=5,
+                   src="outside/nastrend.py run, backtest/nastrend.md", status="dropped", log=(slip == 0.0))
+    P("\n-- 2020 on (the stretch it was tuned on), for comparison, not logged")
+    exam.score(exam_bets(p0[y >= 2020]), "Nasdaq noise-filter trend, 2020 on", tries=5, log=False)
+    paper_table("the Nasdaq 100 price bet", S)
+    try:
+        paper_table("the S&P 500 price bet", prep("spx"))
+        S2 = prep("spx")
+        table("P0 on the S&P 500 price bet", replay(S2, signals(S2)), slips=(0.0, 0.1, 0.25))
+    except SystemExit as e:
+        P(str(e))
+
+
+def selftest():
+    c = np.arange(1.0, 60.0)
+    assert abs(eff_ratio(c, 20)[-1] - 1.0) < 1e-9
+    z = np.array([1.0, 2.0] * 30)
+    assert eff_ratio(z, 20)[-1] == 0.0
+    assert abs(ema(np.full(50, 7.0), 16)[-1] - 7.0) < 1e-12
+    assert roll(np.arange(10.0), 3, np.max)[-1] == 9 and np.isnan(roll(np.arange(10.0), 3, np.max)[1])
+    # a made-up day: one long bet stopped at -1 R, one that runs to the close
+    n = 400
+    loc = 20000 * 86400 + (570 + np.arange(n)) * 60
+    px = np.full(n, 100.0)
+    d = {k: px.copy() for k in ("bo", "bh", "bl", "bc")}
+    d.update({k: px + 1.0 for k in ("ao", "ah", "al", "ac")})
+    d["t"] = loc
+    d["loc"] = loc
+    S = dict(d=d, mday=loc // 86400, mtod=(loc % 86400) // 60, info={20000: (100.0, 100.0, 0, n)})
+    d["bl"][50] = 90.0
+    pts, R, ix, entry = one_trade(S, 10, 1, 2.0)
+    assert entry == 101.0 and R == 4.0 and ix == 50 and abs(pts + 4.0) < 1e-9, (pts, R, ix, entry)
+    d["bl"][50] = 100.0
+    pts, R, ix, entry = one_trade(S, 10, 1, 2.0)
+    assert abs(pts + 1.0) < 1e-9 and ix == 385, (pts, ix)            # flat at 15:55, lost only the gap
+    pts, R, ix, entry = one_trade(S, 10, -1, 2.0)
+    assert abs(pts + 1.0) < 1e-9
+    P("nastrend selftest ok")
+
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "run"
     if cmd == "fetch":
         fetch(int(sys.argv[2]) if len(sys.argv) > 2 else 2012)
     else:
-        import nastrend_run
-        getattr(nastrend_run, cmd)(*sys.argv[2:])
+        {"run": run, "selftest": selftest}[cmd]()
