@@ -98,6 +98,73 @@ def fetch(first_year=2012):
                   f"{os.path.getsize(path) / 1e6:.1f} MB")
 
 
+# ------------------------------------------------------------------ second source: histdata.com (BID only, no volume)
+HD = "https://www.histdata.com/download-free-forex-historical-data/?/ascii/1-minute-bar-quotes/{pair}/{path}"
+HDS = {"nas": "nsxusd", "spx": "spxusd"}
+
+
+def hd_get(pair, year, month=None):
+    """One year (or one month of the running year) of histdata.com 1-minute BID candles -> rows, or None."""
+    import io
+    import re
+    import urllib.parse
+    import zipfile
+    page = HD.format(pair=pair, path=f"{year}/{month}" if month else str(year))
+    ua = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
+    try:
+        with urllib.request.urlopen(urllib.request.Request(page, headers=ua), timeout=60) as r:
+            html = r.read().decode("utf-8", "replace")
+        f = dict(re.findall(r'id="(tk|date|datemonth|platform|timeframe|fxpair)" value="([^"]*)"', html))
+        if "tk" not in f:
+            P("  no form on", page, len(html))
+            return None
+        body = urllib.parse.urlencode(f).encode()
+        req = urllib.request.Request("https://www.histdata.com/get.php", data=body, headers=dict(ua, Referer=page,
+                                     **{"Content-Type": "application/x-www-form-urlencoded"}))
+        with urllib.request.urlopen(req, timeout=180) as r:
+            raw = r.read()
+        z = zipfile.ZipFile(io.BytesIO(raw))
+        name = [n for n in z.namelist() if n.lower().endswith(".csv")][0]
+        txt = z.read(name).decode()
+    except Exception as e:
+        P("  failed", page, str(e)[:120])
+        return None
+    rows = []
+    for ln in txt.splitlines():
+        a = ln.split(";")
+        if len(a) < 5:
+            continue
+        s = a[0]
+        t = int(dt.datetime(int(s[:4]), int(s[4:6]), int(s[6:8]), int(s[9:11]), int(s[11:13]), tzinfo=UTC).timestamp()) + 5 * 3600
+        rows.append((t, float(a[1]), float(a[2]), float(a[3]), float(a[4])))          # file clock = New York winter time, all year
+    return rows
+
+
+def fetch2(first_year=2010):
+    os.makedirs(DIR, exist_ok=True)
+    now = dt.datetime.now(UTC)
+    for key, pair in HDS.items():
+        for year in range(int(first_year), now.year + 1):
+            path = f"{DIR}/hd_{key}_{year}.npz"
+            if os.path.exists(path) and year < now.year:
+                continue
+            rows = hd_get(pair, year)
+            if rows is None and year == now.year:
+                rows = []
+                for m in range(1, now.month + 1):
+                    r = hd_get(pair, year, m)
+                    rows += r or []
+                    time.sleep(1)
+            if not rows:
+                P(f"{key} {year}: nothing")
+                continue
+            a = np.array(rows, dtype=np.float64)
+            np.savez_compressed(path, t=a[:, 0].astype(np.int64), o=a[:, 1].astype(np.float32), h=a[:, 2].astype(np.float32),
+                                l=a[:, 3].astype(np.float32), c=a[:, 4].astype(np.float32))
+            P(f"{key} {year}: {len(rows):,} minutes, first {rows[0]}, {os.path.getsize(path) / 1e6:.1f} MB")
+            time.sleep(1)
+
+
 # ------------------------------------------------------------------ load
 def load(key):
     """All years of one index: 1-minute arrays on the minutes where both BID and ASK traded.
@@ -497,7 +564,9 @@ def selftest():
 
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "run"
-    if cmd == "fetch":
+    if cmd == "fetch2":
+        fetch2(*sys.argv[2:])
+    elif cmd == "fetch":
         fetch(int(sys.argv[2]) if len(sys.argv) > 2 else 2012)
     else:
         {"run": run, "selftest": selftest, "peek": peek}[cmd]()
