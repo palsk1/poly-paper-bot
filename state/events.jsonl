@@ -81563,3 +81563,5 @@
 {"filled": 24.0, "pnl": 0.072, "price": 0.997, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC080600-00", "track": "kc_maker_pct", "ts": "2026-12-08T11:02:23Z", "type": "kmaker_fill"}
 {"filled": 24.0, "pnl": 0.696, "price": 0.971, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC080600-00", "track": "kc_maker_pct", "ts": "2026-12-08T11:02:23Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC080600-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-08T11:02:23Z", "type": "kmaker_fill"}
+{"fee": 0.0124, "outcome": "No", "price": 0.451, "shares": 5, "title": "Will Bitcoin dip to $42,500 in December?", "token": "493427951847848914091377238159270178081748004350930948614687775202320842753", "track": "w_tokor", "ts": "2026-12-08T11:05:43Z", "type": "paper_buy"}
+{"fee": 0.0124, "outcome": "No", "price": 0.451, "shares": 5, "title": "Will Bitcoin dip to $42,500 in December?", "token": "493427951847848914091377238159270178081748004350930948614687775202320842753", "track": "wb_tokor", "ts": "2026-12-08T11:05:43Z", "type": "paper_buy"}
