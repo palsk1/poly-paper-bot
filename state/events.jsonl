@@ -81922,3 +81922,9 @@
 {"filled": 10.0, "pnl": 0.08, "price": 0.992, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC080815-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-08T13:17:16Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC080815-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-08T13:17:16Z", "type": "kmaker_fill"}
 {"pnl": 9.64, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26DEC08KRAGEN-KRA", "track": "tennis_set", "ts": "2026-12-08T13:17:19Z", "type": "econ_settle"}
+{"fee": 0.0158, "outcome": "Yes", "price": 0.068, "shares": 5, "title": "Will Kamala Harris win the 2028 Democratic presidential nomination?", "token": "38171024903091354977195167437673496224420673639143973968032407064172828043588", "track": "w_monopoly_money", "ts": "2026-12-08T13:20:46Z", "type": "paper_buy"}
+{"fee": 0.0158, "outcome": "Yes", "price": 0.068, "shares": 5, "title": "Will Kamala Harris win the 2028 Democratic presidential nomination?", "token": "38171024903091354977195167437673496224420673639143973968032407064172828043588", "track": "wb_monopoly_money", "ts": "2026-12-08T13:20:47Z", "type": "paper_buy"}
+{"pnl": 0.9, "price": 0.91, "shares": 10.0, "side": "no", "ticker": "KXHIGHTATL-26DEC07-B70.5", "track": "kalshi_patient", "ts": "2026-12-08T13:22:21Z", "type": "kpatient_result"}
+{"pnl": -9.2, "price": 0.92, "shares": 10.0, "side": "no", "ticker": "KXHIGHTBOS-26DEC07-B69.5", "track": "kalshi_patient", "ts": "2026-12-08T13:22:21Z", "type": "kpatient_result"}
+{"pnl": 0.9, "price": 0.91, "shares": 10.0, "side": "no", "ticker": "KXLOWTBOS-26DEC07-B39.5", "track": "kalshi_patient", "ts": "2026-12-08T13:22:22Z", "type": "kpatient_result"}
+{"pnl": -9.4, "price": 0.94, "shares": 10.0, "side": "no", "ticker": "KXRAIN-26DEC07-DTW", "track": "kalshi_patient", "ts": "2026-12-08T13:22:25Z", "type": "kpatient_result"}
