@@ -3205,12 +3205,10 @@ def kmaker_place(tracks, names):
                     # forty rungs an hour: look at the listed price and the cushion first, read the book only for
                     # rungs that could pass (the real check on the book's own prices follows below)
                     lb, la = kpx(m, "yes_bid"), kpx(m, "yes_ask")
-                    if lb is not None and la is not None and 0 < lb < la <= 1:
+                    if lb is not None and la is not None and 0 <= lb < la <= 1:
                         ls = "yes" if (lb + la) / 2 >= 0.5 else "no"
                         if (lb if ls == "yes" else 1 - la) < r.get("level", 0.95) - 0.03:
                             continue
-                        if (la if ls == "yes" else 1 - lb) >= 1 - EPS:
-                            continue   # nobody bids on the other side: the book check below would skip it anyway
                         zw0, _ = kmaker_wz(series, fnum(m.get("floor_strike"), None), close.timestamp(), ls, r.get("wx_src", "feed"))
                         if zw0 is None or zw0 < r["min_wx_z"]:
                             tr.setdefault("last_check", {})[series] = {"ts": iso(), "left": round(left, 1), "side": ls, "placed": False,
@@ -3219,10 +3217,16 @@ def kmaker_place(tracks, names):
                 if tk not in books:
                     books[tk] = kalshi_book_sides(tk)
                 bk = books[tk]
-                if not bk or not bk["yes"] or not bk["no"]:
+                wx = r.get("min_wx_z") is not None
+                # Bug fix 8 Dec (Jan: "why is weather trading so little"): on the temperature rungs the far side is
+                # often empty (99c bid, nobody on the other side = ask $1.00). The history test joined the 99c bid
+                # there and most of its filled bets were such rungs; the live card skipped them. For the weather
+                # cards an empty far side now means ask $1.00 (backtest/wxhour.md "Why so few bets").
+                if not bk or ((not bk["yes"] or not bk["no"]) and not (wx and (bk["yes"] or bk["no"]))):
                     continue
-                yb, ya = bk["yes"][0][0], round(1 - bk["no"][0][0], 4)
-                if not (0 < yb < ya < 1):
+                yb = bk["yes"][0][0] if bk["yes"] else 0.0
+                ya = round(1 - bk["no"][0][0], 4) if bk["no"] else 1.0
+                if not ((0 < yb < ya < 1) or (wx and 0 <= yb < ya <= 1)):
                     continue
                 side = "yes" if (yb + ya) / 2 >= 0.5 else "no"
                 bid, ask = (yb, ya) if side == "yes" else (round(1 - ya, 4), round(1 - yb, 4))
