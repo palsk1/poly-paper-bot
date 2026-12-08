@@ -814,6 +814,38 @@ def stopped_info(tc, tr):
     return {"on": on, "why": (m.group(2) if m else why)[:300]}
 
 
+def safety_bar(tc):
+    """Jan, 8 Dec: "show what safety bar the kc makers are running in each card". One plain line read straight from
+    the track's rules (bot.rule_set), so it can't drift from what the bot really does. Display only."""
+    if tc.get("source") != "kmaker":
+        return None
+    r = bot.rule_set(tc.get("rules", ""))
+    f = lambda x: f"{float(x):.1f}"
+    checks = []
+    ku = max([float(x) for x in (r.get("min_spot_z") if r.get("usd_gap") else None, r.get("min_usd_z")) if x is not None], default=None)
+    if r.get("min_spot_z") is not None and ku is not None and f(ku) == f(r["min_spot_z"]):
+        checks.append(f"{f(ku)} on Binance, checked both on Binance's own price and moved onto Kalshi's")
+    else:
+        if r.get("min_spot_z") is not None:
+            checks.append(f"{f(r['min_spot_z'])} on Binance")
+        if ku is not None:
+            checks.append(f"{f(ku)} on Binance moved onto Kalshi's price")
+    if r.get("min_kalshi_z") is not None:
+        checks.append(f"{f(r['min_kalshi_z'])} on Kalshi's own price")
+    if r.get("min_wx_z") is not None:
+        src = "the thermometer feed, about 2.5 min old" if r.get("wx_src", "feed") == "feed" else "Kalshi's finished number, 5-6 min old"
+        bar = f"Safety bar: the temperature ({src}) must be {f(r['min_wx_z'])} usual moves away from the line."
+    elif checks:
+        bar = "Safety bar: the price must be " + checks[0].replace(" on ", " usual moves past the start price, measured on ", 1) + "".join(", and " + c for c in checks[1:]) + "."
+    else:
+        bar = "Safety bar: none, it bids on any window where the winning side is high enough."
+    lo, hi = r.get("min_minutes_left"), r.get("max_minutes_left")
+    lvl = round(float(r.get("level", 0.95)) * 100)
+    verb = "Buys now" if r.get("kind") == "take" else "Bids"
+    when = f" with {hi:g} to {lo:g} min left" if lo is not None and hi is not None else ""
+    return f"{bar} {verb} at {lvl}c+{when}."
+
+
 def plain_words(rows):
     """Jan, 14 Nov: "I can barely explain the explanations to my friend". Adds a plain card ("plain": say / example /
     wins / loses / status) to every row from plain_words.json. Display only. Wallet copies use the w_ / wb_ templates."""
@@ -878,6 +910,7 @@ def build(offline=False):
             "cash": r2(s.get("cash")), "deposited": r2(s.get("deposited")), "needed": r2(s.get("money_needed")),
             "trust": s["trust"], "paper": s.get("trust_paper"), "pv": bot.plain_verdict(s["trust"], n.startswith("control_")), "verdict": (s.get("proof") or {}).get("verdict"),
             "pace": pace(closed_times(tr)),
+            "bar": safety_bar(tc),
             "per_day": per_day(s["pnl"], tr.get("created"), (stopped_info(tc, tr) or {}).get("on")),
             "curve": curve(tr, s["pnl"]), "bets": ob, "n_bets": n_open, "recent": recent_closed(tr),
             "late": late_copy(tr), "first_end": first_end(tr),
