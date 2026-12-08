@@ -82463,3 +82463,4 @@
 {"filled": 26.0, "pnl": 0.338, "price": 0.987, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC081045-45", "track": "kc_maker_pct", "ts": "2026-12-08T15:47:02Z", "type": "kmaker_fill"}
 {"filled": 26.0, "pnl": 0.208, "price": 0.992, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC081045-45", "track": "kc_maker_pct", "ts": "2026-12-08T15:47:02Z", "type": "kmaker_fill"}
 {"filled": 26.0, "pnl": 0.312, "price": 0.988, "side": "no", "through": true, "ticker": "KXETH15M-26DEC081045-45", "track": "kc_maker_pct", "ts": "2026-12-08T15:47:02Z", "type": "kmaker_fill"}
+{"fee": 0.0051, "outcome": "Yes", "price": 0.979, "shares": 5, "title": "Will Apple (AAPL) close above $345 on December 8?", "token": "608856174857294307900484922588130064246407654719117433162399228561109024768", "track": "endgame_sell98", "ts": "2026-12-08T15:51:42Z", "type": "paper_buy"}
