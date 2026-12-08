@@ -83135,3 +83135,4 @@
 {"kind": "other", "price": 0.91, "shares": 10, "side": "yes", "ticker": "KXDJI-08DEC26-GE50625P00", "track": "kalshi_patient", "ts": "2026-12-08T20:19:00Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.94, "shares": 10, "side": "yes", "ticker": "KXCBDTURKEY-26DEC10-HOLD", "track": "kalshi_patient", "ts": "2026-12-08T20:19:00Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXNCAAMBSPREAD-26DEC08UTRGVTXST-TXST32", "track": "kalshi_patient", "ts": "2026-12-08T20:19:00Z", "type": "kpatient_order"}
+{"outcome": "No", "pnl": 0.165, "price": 1.0, "reason": "resolved", "title": "Strait of Hormuz traffic returns to normal by November 30?", "token": "106375876055695859045413141458606643340242853794519126089005356920987236120368", "track": "no_only_90_97", "ts": "2026-12-08T20:20:57Z", "type": "paper_close"}
