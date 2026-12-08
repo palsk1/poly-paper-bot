@@ -5153,6 +5153,19 @@
    "verdict": "Promising, needs more bets",
    "status": "open",
    "src": "k15x.py oil, backtest/oilskip.md"
+  },
+  {
+   "id": "btc_5_min_seller_offers_4c_on_the_safe_side_of_fair_0_1_s_sk",
+   "date": "2026-12-08",
+   "what": "BTC 5-min seller, offers 4c on the safe side of fair, 0.1 s, skip first 12 s (re-check 28 Nov-8 Dec, fixed 27 Nov)",
+   "tries": 1,
+   "bets": 2918,
+   "groups": 2918,
+   "per100": 2.96,
+   "floor100": 1.51,
+   "verdict": "Looks real",
+   "status": "open",
+   "src": "maker5m.py (re-check)"
   }
  ]
 }
