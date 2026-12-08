@@ -1,8 +1,30 @@
 {
- "last_look": "2026-12-08T02:44:06Z",
- "last_window": "2026-12-08T02:45:00Z",
- "looks": 873,
+ "last_look": "2026-12-08T02:59:06Z",
+ "last_window": "2026-12-08T03:00:00Z",
+ "looks": 893,
  "orders": {
+  "KXTEMPCHIHS-26DEC0722-T33.99": {
+   "ask": 0.96,
+   "bid": 0.95,
+   "close": "2026-12-08T03:00:00Z",
+   "cost": 9.5,
+   "fast": true,
+   "front": false,
+   "minutes_left": 3.64,
+   "outcome": "yes",
+   "placed": "2026-12-08T02:56:24Z",
+   "price": 0.95,
+   "queue": 97.0,
+   "series": "KXTEMPCHIHS",
+   "shares": 10,
+   "side": "yes",
+   "spot_z": null,
+   "strike": 33.99,
+   "ticker": "KXTEMPCHIHS-26DEC0722-T33.99",
+   "title": "Will the temp in Chicago Metro Area be above 33.99\u00b0 on Dec 7, 2026 at 10pm EST? (34\u00b0 or above)",
+   "wx_age_s": 145,
+   "wx_z": 2.32
+  },
   "KXTEMPNYCHS-26DEC0721-T44.99": {
    "ask": 0.99,
    "bid": 0.97,
