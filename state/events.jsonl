@@ -82525,3 +82525,4 @@
 {"kind": "other", "price": 0.96, "shares": 10, "side": "yes", "ticker": "KXTEMPLAXHS-26DEC0812-T56.99", "track": "kalshi_patient", "ts": "2026-12-08T16:32:43Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.92, "shares": 10, "side": "yes", "ticker": "KXNCAAWBGAME-26DEC09ISUIOWA-IOWA", "track": "kalshi_patient", "ts": "2026-12-08T16:32:43Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXNBASPREAD-26DEC08SASMEM-SAS28", "track": "kalshi_patient", "ts": "2026-12-08T16:32:43Z", "type": "kpatient_order"}
+{"fee": 0.0016, "outcome": "Yes", "price": 0.967, "shares": 5, "title": "Will the price of Ethereum be above $1,400 on December 8?", "token": "489373552511769211969031033196171207530426743992635159902120200285469016064", "track": "endgame_sell98", "ts": "2026-12-08T16:36:58Z", "type": "paper_buy"}
