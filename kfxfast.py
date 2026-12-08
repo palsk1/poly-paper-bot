@@ -6,6 +6,9 @@ one buys from a real seller instead of waiting, bot.kmaker_take)
 and kc_maker_oil_26 (Jan, 7 Dec: "Twin card at 2.6": kc_maker_oil with the cushion bar at 2.6, backtest/oilskip.md)
 and kc_maker_temp, kc_maker_temp_slow (Jan, 7 Dec: "Build both paper cards": Kalshi's hourly temperature rounds, the
 cushion on Kalshi's free per-thermometer feed and on its slow finished number, bot.kmaker_wz, backtest/wxhour.md).
+and kc_maker_safe_usd_10m_fast (Jan, 8 Dec: kc_maker_safe_usd_10m's rule, 90c+ from 10 minutes left, at 15-s looks; with it
+and kc_maker_mid_10m_fast (Jan, 8 Dec: kc_maker_mid_fast's 1.5 bar with the same 90c, 10-minute window); with them
+the loop's looking stretch starts 10 minutes before each close instead of 5.5; every card still checks its own window).
 Both ride in the same job, each with its own file and its own thread, so nothing new runs on GitHub.
 
 The main paper bot only looks every 5 minutes, so on Kalshi's 15-minute currency and metals windows it sees each

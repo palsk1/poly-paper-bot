@@ -3480,7 +3480,10 @@ KMAKER_FAST = {"kc_maker_fxmetal": os.path.join(STATE, "kfx_fast", "pending.json
                "kc_take_natgas": os.path.join(STATE, "kfx_fast", "pending_natgas.json"),
                # 7 Dec, Jan: "Build both paper cards" (hourly temperature rounds, backtest/wxhour.md)
                "kc_maker_temp": os.path.join(STATE, "kfx_fast", "pending_temp.json"),
-               "kc_maker_temp_slow": os.path.join(STATE, "kfx_fast", "pending_temp_slow.json")}
+               "kc_maker_temp_slow": os.path.join(STATE, "kfx_fast", "pending_temp_slow.json"),
+               # 8 Dec, Jan: a 90c, 10-minute card that looks fast = kc_maker_safe_usd_10m at the real bot's speed
+               "kc_maker_safe_usd_10m_fast": os.path.join(STATE, "kfx_fast", "pending_10m.json"),
+               "kc_maker_mid_10m_fast": os.path.join(STATE, "kfx_fast", "pending_mid10m.json")}   # 8 Dec, Jan: mid_fast at 90c, 10 min
 KMAKER_FAST_ALIVE_MIN = 20
 
 

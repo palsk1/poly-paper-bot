@@ -119,6 +119,22 @@
       "source": "kmaker",
       "rules": "kc_maker_safe_usd_10m"
     },
+    "kc_maker_safe_usd_10m_fast": {
+      "label": "kc_maker_safe_usd_10m with the real bot's looking speed (8 Dec, Jan asked for a 90c, 10-minute card that looks fast): the exact rule of kc_maker_safe_usd_10m (one tick in front of the best bid on the winning side, 90c+, 0.75-10 minutes left, the price-gap check and the real bot's 2.3 cushion, $10 bids), but it looks every 15 seconds like the real bot instead of every 5 minutes. This is what the real bot would do if it switched to the 10-minute rule. Bids come only from the fast loop (kfxfast.py). Compare with kc_maker_safe_usd_10m and the real bot. $100 paper",
+      "start_cash": 100,
+      "refill": true,
+      "source": "kmaker",
+      "rules": "kc_maker_safe_usd_10m",
+      "fast_only": true
+    },
+    "kc_maker_mid_10m_fast": {
+      "label": "kc_maker_mid_fast with a longer window (8 Dec, Jan: 'with 90c lowest and 10 minutes out with the same safety bar'): the same lower bar (Binance, moved onto Kalshi's price, at least 1.5 'typical moves until the close' past the start price; the real bot asks 2.3), one tick in front of the best bid on the winning side, $10 bids, looks every 15 seconds, but it may bid from 10 minutes left (not 5.5) and at 90c+ (not 95c+). Not tested on history first; the riskiest kc card: expect several lost bids a day. Bids come only from the fast loop (kfxfast.py). Compare with kc_maker_mid_fast and kc_maker_safe_usd_10m_fast. $100 paper",
+      "start_cash": 100,
+      "refill": true,
+      "source": "kmaker",
+      "rules": "kc_maker_mid_10m",
+      "fast_only": true
+    },
     "kc_maker_mid": {
       "label": "kc_maker with a middle cushion (26 Nov, Jan picked 'Paper twin first'): same bid as kc_maker (one tick in front of the best bid on the winning side, 95c+, last 0.75-5.5 minutes, $10), but it skips windows where Binance, moved onto Kalshi's price, sits less than 1.5 'typical moves until the close' past the start price (kc_maker uses no check, the real bot 2.3). The flips were the near-the-line bets: on kc_maker's own 9-24 Nov bets this kept 2 in 3 bets, +$122 instead of +$105, worst day -$3.45 instead of -$10.17 (backtest/kcflip.md). $100 paper",
       "start_cash": 100,
@@ -1474,6 +1490,12 @@
     "kc_maker_mid": {
       "inherit": "kc_maker",
       "min_usd_z": 1.5
+    },
+    "kc_maker_mid_10m": {
+      "inherit": "kc_maker_mid",
+      "why": "8 Dec, Jan: 'make this one [kc_maker_mid_fast] but with 90c lowest and 10 minutes out with the same safety bar'. kc_maker_mid's rule (1.5 on Kalshi's scale) with kc_maker_safe_usd_10m's window and price. Paper only, fast loop only. Claude's track, rule changes reported.",
+      "level": 0.9,
+      "max_minutes_left": 10.0
     },
     "kc_maker_safe_usd_new": {
       "inherit": "kc_maker_safe_usd",
