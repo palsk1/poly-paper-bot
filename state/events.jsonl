@@ -80321,3 +80321,11 @@
 {"kind": "sports", "price": 0.92, "shares": 10, "side": "yes", "ticker": "KXNBATOTAL-26DEC08SASMEM-195", "track": "kalshi_patient", "ts": "2026-12-08T03:52:08Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXLOWTSDF-26DEC07-B32.5", "track": "kalshi_patient", "ts": "2026-12-08T03:52:08Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXEFLCHAMPIONSHIPSPREAD-26DEC08WHUMID-WHU3", "track": "kalshi_patient", "ts": "2026-12-08T03:52:08Z", "type": "kpatient_order"}
+{"fee": 0.0124, "outcome": "Yes", "price": 0.45, "shares": 5, "title": "Next Israeli government formed by December 11, 2026?", "token": "108063188057336444709770537730065322637293901159355185425863574549259655953844", "track": "w_anoin123", "ts": "2026-12-08T03:55:39Z", "type": "paper_buy"}
+{"fee": 0.0124, "outcome": "Yes", "price": 0.45, "shares": 5, "title": "Next Israeli government formed by December 11, 2026?", "token": "108063188057336444709770537730065322637293901159355185425863574549259655953844", "track": "wb_anoin123", "ts": "2026-12-08T03:55:39Z", "type": "paper_buy"}
+{"cost": 4.306, "title": "Will the price of Bitcoin be above $52,000 on December 13?", "token": "682211180148695474639114488363000847345584303262223815225587364281402261505", "track": "crypto_no", "ts": "2026-12-08T04:02:47Z", "type": "skip_no_cash"}
+{"filled": 10.0, "price": 0.95, "side": "no", "through": true, "ticker": "KXBTC-26DEC0817-B46625", "track": "kalshi_patient", "ts": "2026-12-08T04:03:07Z", "type": "kpatient_fill"}
+{"pnl": 0.4, "price": 0.96, "shares": 10.0, "side": "no", "ticker": "KXNBA1H-26DEC07BKNCHI-TIE", "track": "kalshi_patient", "ts": "2026-12-08T04:03:08Z", "type": "kpatient_result"}
+{"filled": 2.34, "price": 0.97, "side": "no", "through": true, "ticker": "KXNCAAMBGAME-26DEC09PFWXAV-PFW", "track": "kalshi_patient", "ts": "2026-12-08T04:03:11Z", "type": "kpatient_fill"}
+{"filled": 1.16, "price": 0.97, "side": "yes", "through": true, "ticker": "KXNETFLIXRANKMOVIEGLOBAL2-26DEC07-DRS", "track": "kalshi_patient", "ts": "2026-12-08T04:03:12Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.91, "side": "no", "through": true, "ticker": "KXUCLSCORE-26DEC08VIKFEY-VIK1FEY1", "track": "kalshi_patient", "ts": "2026-12-08T04:03:14Z", "type": "kpatient_fill"}
