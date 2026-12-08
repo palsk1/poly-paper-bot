@@ -1445,13 +1445,13 @@
     "annual": -0.233,
     "edge": -0.0176,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:59Z"
+    "ts": "2026-12-08T14:31:40Z"
    },
    "KX10YRDIRHM-27JAN01H-T5.49|will-the-10-year-treasury-yield-hit-5pt5-before-2027-997-245": {
-    "annual": -0.358,
+    "annual": -0.359,
     "edge": -0.0273,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:58Z"
+    "ts": "2026-12-08T14:31:39Z"
    },
    "KX30YRDIRHM-26NOV30H-T5.52|will-the-30-year-treasury-yield-hit-5pt53-in-november": {
     "annual": -11.542,
@@ -1463,37 +1463,37 @@
     "annual": -0.028,
     "edge": -0.0021,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:50Z"
+    "ts": "2026-12-08T14:31:27Z"
    },
    "KXAOCRUN-28-27APR01|will-aoc-announce-a-presidential-run-by-march-31-2027": {
-    "annual": -0.08,
-    "edge": -0.0265,
+    "annual": -0.103,
+    "edge": -0.0343,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:53Z"
+    "ts": "2026-12-08T14:31:31Z"
    },
    "KXAOCRUN-28-27JAN01|will-alexandria-ocasio-cortez-announce-a-presidential-run-before-2027": {
     "annual": -0.055,
     "edge": -0.0041,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:54Z"
+    "ts": "2026-12-08T14:31:33Z"
    },
    "KXAOCRUN-28-27JUL01|will-aoc-announce-a-presidential-run-by-june-30-2027": {
-    "annual": 0.045,
-    "edge": 0.0252,
+    "annual": 0.009,
+    "edge": 0.0053,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:57Z"
+    "ts": "2026-12-08T14:31:37Z"
    },
    "KXBESHEARRUN-28-27JAN01|will-andy-beshear-announce-a-presidential-run-before-2027": {
     "annual": -0.254,
     "edge": -0.0191,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:51Z"
+    "ts": "2026-12-08T14:31:28Z"
    },
    "KXBUTTIGIEGRUN-28-27JAN01|will-pete-buttigieg-announce-a-presidential-run-before-2027": {
-    "annual": -0.411,
-    "edge": -0.0314,
+    "annual": -0.408,
+    "edge": -0.0311,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:52Z"
+    "ts": "2026-12-08T14:31:30Z"
    },
    "KXCOMMISHFDA-26AUG20-DEC01|will-heidi-overton-be-confirmed-as-fda-commissioner-by-november-30": {
     "annual": -0.905,
@@ -1505,115 +1505,115 @@
     "annual": -0.002,
     "edge": -0.0002,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:53Z"
+    "ts": "2026-12-08T14:31:31Z"
    },
    "KXDESANTISRUN-28-27JAN01|will-ron-desantis-announce-a-presidential-run-before-2027": {
-    "annual": -0.281,
-    "edge": -0.0213,
+    "annual": -0.151,
+    "edge": -0.0113,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:51Z"
+    "ts": "2026-12-08T14:31:28Z"
    },
    "KXEMANUELRUN-28-27JAN01|will-rahm-emanuel-announce-a-presidential-run-before-2027": {
     "annual": -0.227,
     "edge": -0.0171,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:51Z"
+    "ts": "2026-12-08T14:31:29Z"
    },
    "KXISRAELCONF-27FEB03-27JAN01|vote-of-confidence-passes-in-knesset-by-december-31": {
     "annual": -0.225,
     "edge": -0.0167,
     "opportunity": false,
-    "ts": "2026-12-08T14:26:05Z"
+    "ts": "2026-12-08T14:31:48Z"
    },
    "KXKAMALARUN-28-27JAN01|will-kamala-harris-announce-a-presidential-run-before-2027": {
     "annual": -0.138,
     "edge": -0.0103,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:51Z"
+    "ts": "2026-12-08T14:31:29Z"
    },
    "KXKELLYRUN-28-27JAN01|will-mark-kelly-announce-a-presidential-run-before-2027": {
     "annual": -0.415,
     "edge": -0.0317,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:55Z"
+    "ts": "2026-12-08T14:31:34Z"
    },
    "KXNEWSOMRUN-28-27APR01|will-gavin-newsom-announce-a-presidential-run-by-march-31-2027": {
     "annual": -0.271,
     "edge": -0.0953,
     "opportunity": false,
-    "ts": "2026-12-08T14:26:02Z"
+    "ts": "2026-12-08T14:31:44Z"
    },
    "KXNEWSOMRUN-28-27JAN01|will-gavin-newsom-announce-a-presidential-run-before-2027": {
-    "annual": -0.1,
-    "edge": -0.0075,
+    "annual": -0.073,
+    "edge": -0.0055,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:56Z"
+    "ts": "2026-12-08T14:31:36Z"
    },
    "KXNYSECIRCUIT-27|nyse-marketwide-circuit-breaker-before-2027": {
     "annual": -0.075,
     "edge": -0.0056,
     "opportunity": false,
-    "ts": "2026-12-08T14:26:01Z"
+    "ts": "2026-12-08T14:31:43Z"
    },
    "KXOSSOFFRUN-28-27APR01|will-jon-ossoff-announce-a-presidential-run-by-march-31-2027": {
     "annual": -0.166,
     "edge": -0.0561,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:52Z"
+    "ts": "2026-12-08T14:31:30Z"
    },
    "KXOSSOFFRUN-28-27JUL01|will-jon-ossoff-announce-a-presidential-run-by-june-30-2027": {
     "annual": -0.001,
     "edge": -0.0005,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:54Z"
+    "ts": "2026-12-08T14:31:32Z"
    },
    "KXREACTOR-26DEC31|us-grants-license-for-new-nuclear-reactor-in-2026": {
     "annual": -0.229,
     "edge": -0.017,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:55Z"
+    "ts": "2026-12-08T14:31:34Z"
    },
    "KXRECOGSOMALI-29-27|will-trump-recognize-somaliland-before-2027": {
     "annual": -0.2,
     "edge": -0.015,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:50Z"
+    "ts": "2026-12-08T14:31:28Z"
    },
    "KXRUBIORUN-28-27APR01|will-marco-rubio-announce-a-presidential-run-by-march-31-2027": {
     "annual": -0.153,
     "edge": -0.0515,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:52Z"
+    "ts": "2026-12-08T14:31:31Z"
    },
    "KXRUBIORUN-28-27JAN01|will-marco-rubio-announce-a-presidential-run-before-2027": {
     "annual": -0.123,
     "edge": -0.0092,
     "opportunity": false,
-    "ts": "2026-12-08T14:26:03Z"
+    "ts": "2026-12-08T14:31:45Z"
    },
    "KXRUBIORUN-28-27JUL01|will-marco-rubio-announce-a-presidential-run-by-june-30-2027": {
     "annual": -0.018,
     "edge": -0.0105,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:54Z"
+    "ts": "2026-12-08T14:31:33Z"
    },
    "KXSATOSHIBTCYEAR-27|will-satoshi-move-any-bitcoin-in-2026": {
     "annual": -0.045,
     "edge": -0.0033,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:43Z"
+    "ts": "2026-12-08T14:31:16Z"
    },
    "KXSENATEREC-26JUN-27JAN01|will-the-senate-pass-a-reconciliation-bill-by-december-31-20260626182136411": {
     "annual": -0.072,
     "edge": -0.0054,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:59Z"
+    "ts": "2026-12-08T14:31:41Z"
    },
    "KXSP500ADDQ-26DEC31-ALAB|will-astera-labs-alab-be-added-to-the-sp-500-by-december-31-2026": {
-    "annual": -0.756,
-    "edge": -0.0583,
+    "annual": -0.732,
+    "edge": -0.0564,
     "opportunity": false,
-    "ts": "2026-12-08T14:26:02Z"
+    "ts": "2026-12-08T14:31:44Z"
    },
    "KXSP500ADDQ-26DEC31-LNG|will-cheniere-energy-lng-be-added-to-the-sp-500-by-december-31-2026": {
     "annual": -0.498,
@@ -1628,178 +1628,178 @@
     "ts": "2026-11-30T13:06:07Z"
    },
    "KXTIME-26-ABD|will-abdul-el-sayed-be-time-person-of-the-year-2026": {
-    "annual": -0.315,
+    "annual": -0.316,
     "edge": -0.0235,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:50Z"
+    "ts": "2026-12-08T14:31:27Z"
    },
    "KXTIME-26-ALE|will-alexandria-ocasio-cortez-be-time-person-of-the-year-2026": {
     "annual": -0.059,
     "edge": -0.0043,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:48Z"
+    "ts": "2026-12-08T14:31:24Z"
    },
    "KXTIME-26-BER|will-bernie-sanders-be-time-person-of-the-year-2026": {
     "annual": -0.204,
     "edge": -0.0151,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:44Z"
+    "ts": "2026-12-08T14:31:18Z"
    },
    "KXTIME-26-CHR|will-christina-koch-be-time-person-of-the-year-2026": {
     "annual": -0.087,
     "edge": -0.0064,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:46Z"
+    "ts": "2026-12-08T14:31:21Z"
    },
    "KXTIME-26-DAR|will-dario-amodei-be-time-person-of-the-year-2026": {
-    "annual": -0.159,
-    "edge": -0.0117,
+    "annual": -0.172,
+    "edge": -0.0127,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:43Z"
+    "ts": "2026-12-08T14:31:17Z"
    },
    "KXTIME-26-DT|will-donald-trump-be-time-person-of-the-year-2026": {
     "annual": -0.021,
     "edge": -0.0015,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:49Z"
+    "ts": "2026-12-08T14:31:25Z"
    },
    "KXTIME-26-HAK|will-hakeem-jeffries-be-time-person-of-the-year-2026": {
     "annual": -0.113,
     "edge": -0.0083,
     "opportunity": false,
-    "ts": "2026-12-08T14:26:05Z"
+    "ts": "2026-12-08T14:31:48Z"
    },
    "KXTIME-26-JAM|will-james-talarico-be-time-person-of-the-year-2026": {
-    "annual": -0.185,
-    "edge": -0.0137,
+    "annual": -0.176,
+    "edge": -0.013,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:44Z"
+    "ts": "2026-12-08T14:31:17Z"
    },
    "KXTIME-26-JEN|will-jensen-huang-be-time-person-of-the-year-2026": {
-    "annual": -0.22,
-    "edge": -0.0163,
+    "annual": -0.086,
+    "edge": -0.0063,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:57Z"
+    "ts": "2026-12-08T14:31:37Z"
    },
    "KXTIME-26-JON|will-jon-ossoff-be-time-person-of-the-year-2026": {
     "annual": 0.012,
     "edge": 0.0009,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:58Z"
+    "ts": "2026-12-08T14:31:39Z"
    },
    "KXTIME-26-LUI|will-lula-da-silva-be-time-person-of-the-year-2026": {
     "annual": -0.017,
     "edge": -0.0012,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:55Z"
+    "ts": "2026-12-08T14:31:35Z"
    },
    "KXTIME-26-MARK|will-mark-carney-be-time-person-of-the-year-2026": {
     "annual": -0.092,
     "edge": -0.0067,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:47Z"
+    "ts": "2026-12-08T14:31:23Z"
    },
    "KXTIME-26-MARY|will-mary-peltola-be-time-person-of-the-year-2026": {
     "annual": -0.123,
     "edge": -0.0091,
     "opportunity": false,
-    "ts": "2026-12-08T14:26:04Z"
+    "ts": "2026-12-08T14:31:47Z"
    },
    "KXTIME-26-MAR|will-marco-rubio-be-time-person-of-the-year-2026": {
     "annual": -0.032,
     "edge": -0.0023,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:48Z"
+    "ts": "2026-12-08T14:31:24Z"
    },
    "KXTIME-26-MOH|will-mohammad-bagher-ghalibaf-be-time-person-of-the-year-2026": {
     "annual": -0.218,
     "edge": -0.0162,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:47Z"
+    "ts": "2026-12-08T14:31:22Z"
    },
    "KXTIME-26-MOJ|will-mojtaba-khamenei-be-time-person-of-the-year-2026": {
     "annual": -0.087,
     "edge": -0.0064,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:48Z"
+    "ts": "2026-12-08T14:31:25Z"
    },
    "KXTIME-26-PET|will-pter-magyar-be-time-person-of-the-year-2026": {
     "annual": -0.233,
     "edge": -0.0172,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:45Z"
+    "ts": "2026-12-08T14:31:20Z"
    },
    "KXTIME-26-PHEG|will-pete-hegseth-be-time-person-of-the-year-2026": {
     "annual": -0.152,
     "edge": -0.0112,
     "opportunity": false,
-    "ts": "2026-12-08T14:26:00Z"
+    "ts": "2026-12-08T14:31:42Z"
    },
    "KXTIME-26-POP|will-pope-leo-xiv-be-time-person-of-the-year-2026": {
-    "annual": -0.158,
-    "edge": -0.0116,
+    "annual": -0.117,
+    "edge": -0.0086,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:44Z"
+    "ts": "2026-12-08T14:31:19Z"
    },
    "KXTIME-26-REI|will-reid-wiseman-be-time-person-of-the-year-2026": {
     "annual": -0.288,
     "edge": -0.0214,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:49Z"
+    "ts": "2026-12-08T14:31:26Z"
    },
    "KXTIME-26-SA|will-sam-altman-be-time-person-of-the-year-2026": {
     "annual": -0.256,
     "edge": -0.019,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:46Z"
+    "ts": "2026-12-08T14:31:21Z"
    },
    "KXTIME-26-SCO|will-scott-colom-be-time-person-of-the-year-2026": {
-    "annual": -0.315,
+    "annual": -0.316,
     "edge": -0.0235,
     "opportunity": false,
-    "ts": "2026-12-08T14:26:03Z"
+    "ts": "2026-12-08T14:31:46Z"
    },
    "KXTIME-26-SHE|will-shehbaz-sharif-be-time-person-of-the-year-2026": {
-    "annual": -0.192,
-    "edge": -0.0142,
+    "annual": -0.152,
+    "edge": -0.0112,
     "opportunity": false,
-    "ts": "2026-12-08T14:26:01Z"
+    "ts": "2026-12-08T14:31:43Z"
    },
    "KXTIME-26-TRO|will-troy-jackson-be-time-person-of-the-year-2026": {
     "annual": -0.258,
     "edge": -0.0191,
     "opportunity": false,
-    "ts": "2026-12-08T14:26:04Z"
+    "ts": "2026-12-08T14:31:46Z"
    },
    "KXTIME-26-VIC|will-victor-glover-be-time-person-of-the-year-2026": {
-    "annual": -0.046,
-    "edge": -0.0034,
+    "annual": -0.032,
+    "edge": -0.0024,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:46Z"
+    "ts": "2026-12-08T14:31:22Z"
    },
    "KXTIME-26-ZOH|will-zohran-mamdani-be-time-person-of-the-year-2026": {
     "annual": -0.154,
     "edge": -0.0113,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:45Z"
+    "ts": "2026-12-08T14:31:19Z"
    },
    "KXTRUMPFLAVIOMEET-26DEC01-JAN01|will-trump-meet-with-flavio-bolsonaro-in-2026": {
     "annual": -0.189,
     "edge": -0.014,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:56Z"
+    "ts": "2026-12-08T14:31:35Z"
    },
    "KXTRUMPKIMMEET-29JAN01-27JAN01|will-trump-meet-with-kim-jong-un-in-2026": {
     "annual": -0.206,
     "edge": -0.0152,
     "opportunity": false,
-    "ts": "2026-12-08T14:25:57Z"
+    "ts": "2026-12-08T14:31:38Z"
    },
    "KXTRUMPKIMMEET-29JAN01-27JUL01|trump-meets-with-kim-jong-un-by-june-30-2027": {
     "annual": -0.074,
     "edge": -0.0437,
     "opportunity": false,
-    "ts": "2026-12-08T14:26:00Z"
+    "ts": "2026-12-08T14:31:42Z"
    }
   },
   "min_cash": 0.0,
@@ -13335,8 +13335,8 @@
   "skipped_other_side": 6,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
-   "msg": "113 markets held by 2+ of the copied wallets right now (40 wallets read).",
+   "at": "2026-12-08T14:33:22Z",
+   "msg": "111 markets held by 2+ of the copied wallets right now (40 wallets read).",
    "skips": {}
   },
   "unlimited": true
@@ -18504,7 +18504,7 @@
   "skipped_other_side": 8,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "40 markets held by 3+ of the copied wallets right now (40 wallets read).",
    "skips": {}
   },
@@ -34605,7 +34605,7 @@
   "skipped_no_cash": 0,
   "start_cash": 500,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "0 markets matched its rules, bought 0",
    "skips": {}
   },
@@ -38575,10 +38575,10 @@
   ],
   "last_check": {
    "markets_in_window": 61,
-   "ts": "2026-12-08T13:33:00Z",
+   "ts": "2026-12-08T14:32:57Z",
    "with_forecast": 61
   },
-  "last_scan": "2026-12-08T13:33:00Z",
+  "last_scan": "2026-12-08T14:32:57Z",
   "min_cash": 0.0,
   "orders": {
    "KXJOBLESSCLAIMS-26DEC10-205000": {
@@ -41223,7 +41223,7 @@
   "skipped_no_cash": 0,
   "start_cash": 100,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "0 markets matched its rules, bought 0",
    "skips": {}
   },
@@ -220608,11 +220608,11 @@
   "skipped_no_cash": 0,
   "start_cash": 500,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
-   "msg": "12 markets matched its rules, bought 0",
+   "at": "2026-12-08T14:33:22Z",
+   "msg": "11 markets matched its rules, bought 0",
    "skips": {
-    "already holds this market": 11,
-    "real price outside its range": 1
+    "already holds this market": 9,
+    "real price outside its range": 2
    }
   },
   "tp_thin_skips": 289,
@@ -223663,7 +223663,7 @@
   "skipped_no_cash": 0,
   "start_cash": 500,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "0 markets matched its rules, bought 0",
    "skips": {}
   },
@@ -258380,14 +258380,14 @@
   "skipped_no_cash": 13,
   "start_cash": 20,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching his 80 open positions. Last new one seen: 2026-12-06.",
    "skips": {}
   },
   "unlimited": false
  },
  "kalshi_patient": {
-  "cash": 225.091851,
+  "cash": 8.191851,
   "closed": [
    {
     "ask": 0.99,
@@ -337070,23 +337070,23 @@
    "KXLIGUE1SPREAD-26DEC12ANGRCS"
   ],
   "last_check": {
-   "fit": 290,
-   "games_with_start": 4110,
-   "markets": 37934,
-   "placed": 10,
-   "ts": "2026-12-08T13:33:15Z",
+   "fit": 363,
+   "games_with_start": 4148,
+   "markets": 37752,
+   "placed": 23,
+   "ts": "2026-12-08T14:33:08Z",
    "why_not": {
-    "already bet or waiting": 90,
-    "gap too small": 830,
-    "no two-sided price": 13602,
-    "outside 90-97c": 19606,
+    "already bet or waiting": 74,
+    "gap too small": 754,
+    "no two-sided price": 13674,
+    "outside 90-97c": 19144,
     "skipped kind": 32,
-    "sports, game on or about to start": 14,
-    "too far off": 50,
-    "too little traded": 3413
+    "sports, game on or about to start": 23,
+    "too far off": 49,
+    "too little traded": 3634
    }
   },
-  "last_scan": "2026-12-08T13:33:15Z",
+  "last_scan": "2026-12-08T14:33:08Z",
   "min_cash": 0.0,
   "orders": {
    "KXAFCCLGAME-26DEC08ALGALN-ALG": {
@@ -337236,11 +337236,30 @@
     "title": "Will the President's approval rating be above 39.1 according to RealClearPolitics? (Above 39.1)",
     "what": "bought NO on Kalshi, waiting for the result"
    },
+   "KXATCFUNDING-26NOV-26DEC12": {
+    "ask": 0.92,
+    "bid": 0.9,
+    "close": "2026-12-12T05:00:00Z",
+    "cost": 9.1,
+    "event": "KXATCFUNDING-26NOV",
+    "expires": "2026-12-08T15:38:08Z",
+    "front": true,
+    "kind": "other",
+    "outcome": "no",
+    "placed": "2026-12-08T14:33:08Z",
+    "price": 0.91,
+    "queue": 0.0,
+    "series": "KXATCFUNDING",
+    "shares": 10,
+    "side": "no",
+    "ticker": "KXATCFUNDING-26NOV-26DEC12",
+    "title": "Will legislation providing new funding for air traffic control modernization become law before Dec 12, 2026? (Before Dec 12, 2026)"
+   },
    "KXBKFT-26DEC08-T102.5": {
     "ask": 0.98,
     "bid": 0.93,
     "chance": 0.94,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-12-08T04:59:00Z",
     "cost": 9.4,
     "entry_fee": 0.0,
@@ -337273,7 +337292,7 @@
     "ask": 0.98,
     "bid": 0.95,
     "chance": 0.96,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-12-06T06:30:00Z",
     "cost": 9.6,
     "entry_fee": 0.0,
@@ -337301,6 +337320,25 @@
     "ticker": "KXBOXING-26DEC05MACACHAZAR-MACA",
     "title": "Adam Maca wins (Adam Maca)",
     "what": "bought YES on Kalshi, waiting for the result"
+   },
+   "KXBRENTD-26DEC0817-T92.50": {
+    "ask": 0.98,
+    "bid": 0.96,
+    "close": "2026-12-08T22:00:00Z",
+    "cost": 9.7,
+    "event": "KXBRENTD-26DEC0817",
+    "expires": "2026-12-08T15:38:08Z",
+    "front": true,
+    "kind": "other",
+    "outcome": "no",
+    "placed": "2026-12-08T14:33:08Z",
+    "price": 0.97,
+    "queue": 0.0,
+    "series": "KXBRENTD",
+    "shares": 10,
+    "side": "no",
+    "ticker": "KXBRENTD-26DEC0817-T92.50",
+    "title": "Will the brent crude oil close price be above 92.50 USD/Bbl on December 08, 2026 at 5:00 PM EST? (Above $92.50)"
    },
    "KXBTC-26DEC0817-B46625": {
     "ask": 0.96,
@@ -337434,7 +337472,7 @@
     "ask": 0.98,
     "bid": 0.9,
     "chance": 0.91,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-12-08T04:59:00Z",
     "cost": 4.6319,
     "entry_fee": 0.0,
@@ -337467,7 +337505,7 @@
     "ask": 0.98,
     "bid": 0.9,
     "chance": 0.91,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-12-08T04:59:00Z",
     "cost": 9.1,
     "entry_fee": 0.0,
@@ -337500,7 +337538,7 @@
     "ask": 0.99,
     "bid": 0.95,
     "chance": 0.96,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-12-08T04:59:00Z",
     "cost": 9.6,
     "entry_fee": 0.0,
@@ -337533,7 +337571,7 @@
     "ask": 0.94,
     "bid": 0.92,
     "chance": 0.93,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-12-08T04:59:00Z",
     "cost": 1.86,
     "entry_fee": 0.0,
@@ -337664,6 +337702,25 @@
     "ticker": "KXETH-26DEC0817-B1520",
     "title": "Ethereum price at Dec 8, 2026 at 5pm EST? ($1,500 to 1,539.99)"
    },
+   "KXETHD-26DEC0810-T1459.99": {
+    "ask": 0.93,
+    "bid": 0.91,
+    "close": "2026-12-08T15:00:00Z",
+    "cost": 9.2,
+    "event": "KXETHD-26DEC0810",
+    "expires": "2026-12-08T15:00:00Z",
+    "front": true,
+    "kind": "other",
+    "outcome": "no",
+    "placed": "2026-12-08T14:33:08Z",
+    "price": 0.92,
+    "queue": 0.0,
+    "series": "KXETHD",
+    "shares": 10,
+    "side": "no",
+    "ticker": "KXETHD-26DEC0810-T1459.99",
+    "title": "Ethereum price at Dec 8, 2026 at 10am EST? ($1,460 or above)"
+   },
    "KXETHD-26DEC1117-T1019.99": {
     "ask": 0.98,
     "bid": 0.96,
@@ -337760,6 +337817,25 @@
     "title": "How many dissenting votes at the next Fed meeting? (3)",
     "what": "bought NO on Kalshi, waiting for the result"
    },
+   "KXGOLDH-26DEC0810-T3763.99": {
+    "ask": 0.97,
+    "bid": 0.91,
+    "close": "2026-12-08T15:00:00Z",
+    "cost": 9.2,
+    "event": "KXGOLDH-26DEC0810",
+    "expires": "2026-12-08T15:00:00Z",
+    "front": true,
+    "kind": "other",
+    "outcome": "yes",
+    "placed": "2026-12-08T14:33:08Z",
+    "price": 0.92,
+    "queue": 0.0,
+    "series": "KXGOLDH",
+    "shares": 10,
+    "side": "yes",
+    "ticker": "KXGOLDH-26DEC0810-T3763.99",
+    "title": "Will the gold close price be above 3763.99 USD/ounce on December 08, 2026 at 10:00 AM ET? (Above $3763.99)"
+   },
    "KXGOVTFULLFUND-26DEC-26DEC10": {
     "ask": 0.97,
     "bid": 0.94,
@@ -337828,7 +337904,7 @@
     "ask": 0.94,
     "bid": 0.92,
     "chance": 0.93,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-12-05T21:00:00Z",
     "cost": 9.3,
     "entry_fee": 0.0,
@@ -337888,6 +337964,44 @@
     "ticker": "KXHORMUZWEEKLY-26DEC06-T23",
     "title": "Will there be more than 23 transit calls through the Strait of Hormuz from Nov 30, 2026 to Dec 6, 2026? (Above 23)",
     "what": "bought NO on Kalshi, waiting for the result"
+   },
+   "KXINXU-26DEC08H1000-T7279.9999": {
+    "ask": 0.99,
+    "bid": 0.95,
+    "close": "2026-12-08T15:00:00Z",
+    "cost": 9.6,
+    "event": "KXINXU-26DEC08H1000",
+    "expires": "2026-12-08T15:00:00Z",
+    "front": true,
+    "kind": "other",
+    "outcome": "no",
+    "placed": "2026-12-08T14:33:08Z",
+    "price": 0.96,
+    "queue": 0.0,
+    "series": "KXINXU",
+    "shares": 10,
+    "side": "no",
+    "ticker": "KXINXU-26DEC08H1000-T7279.9999",
+    "title": "Will the S&P 500 be above 7279.9999 on Dec 8, 2026 at 10am EST? (7,280 or above)"
+   },
+   "KXITFWMATCH-26DEC08NGXSHA-SHA": {
+    "ask": 0.97,
+    "bid": 0.94,
+    "close": "2026-12-09T07:00:00Z",
+    "cost": 9.5,
+    "event": "KXITFWMATCH-26DEC08NGXSHA",
+    "expires": "2026-12-08T15:38:08Z",
+    "front": true,
+    "kind": "sports",
+    "outcome": "yes",
+    "placed": "2026-12-08T14:33:08Z",
+    "price": 0.95,
+    "queue": 0.0,
+    "series": "KXITFWMATCH",
+    "shares": 10,
+    "side": "yes",
+    "ticker": "KXITFWMATCH-26DEC08NGXSHA-SHA",
+    "title": "Yushan Shao wins (Yushan Shao)"
    },
    "KXLALIGASPREAD-26DEC13DEPATH-ATH3": {
     "ask": 0.95,
@@ -338017,6 +338131,25 @@
     "title": "Will over 5.5 goals be scored? (Over 5.5 goals scored)",
     "what": "bought NO on Kalshi, waiting for the result"
    },
+   "KXLOWTEWR-26DEC08-B34.5": {
+    "ask": 0.99,
+    "bid": 0.96,
+    "close": "2026-12-09T06:00:00Z",
+    "cost": 9.7,
+    "event": "KXLOWTEWR-26DEC08",
+    "expires": "2026-12-08T15:38:08Z",
+    "front": true,
+    "kind": "other",
+    "outcome": "no",
+    "placed": "2026-12-08T14:33:08Z",
+    "price": 0.97,
+    "queue": 0.0,
+    "series": "KXLOWTEWR",
+    "shares": 10,
+    "side": "no",
+    "ticker": "KXLOWTEWR-26DEC08-B34.5",
+    "title": "Will the minimum temperature be 34-35\u00b0 on Dec 8, 2026? (34\u00b0 to 35\u00b0)"
+   },
    "KXLOWTOKC-26DEC08-B23.5": {
     "ask": 0.99,
     "bid": 0.93,
@@ -338053,7 +338186,7 @@
     "ask": 0.99,
     "bid": 0.96,
     "chance": 0.97,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-12-08T04:59:00Z",
     "cost": 9.7,
     "entry_fee": 0.0,
@@ -338086,7 +338219,7 @@
     "ask": 0.99,
     "bid": 0.96,
     "chance": 0.97,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-12-08T04:59:00Z",
     "cost": 9.409,
     "entry_fee": 0.0,
@@ -338119,7 +338252,7 @@
     "ask": 0.94,
     "bid": 0.9,
     "chance": 0.91,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-11-23T05:00:00Z",
     "cost": 9.1,
     "entry_fee": 0.0,
@@ -338148,11 +338281,30 @@
     "title": "Giannis Antetokounmpo: Triple Double (Giannis Antetokounmpo)",
     "what": "bought NO on Kalshi, waiting for the result"
    },
+   "KXNBA3PT-26DEC08BOSATL-BOSPGEORGE13-1": {
+    "ask": 0.92,
+    "bid": 0.9,
+    "close": "2026-12-09T03:00:00Z",
+    "cost": 9.1,
+    "event": "KXNBA3PT-26DEC08BOSATL",
+    "expires": "2026-12-08T15:38:08Z",
+    "front": true,
+    "kind": "sports",
+    "outcome": "yes",
+    "placed": "2026-12-08T14:33:08Z",
+    "price": 0.91,
+    "queue": 0.0,
+    "series": "KXNBA3PT",
+    "shares": 10,
+    "side": "yes",
+    "ticker": "KXNBA3PT-26DEC08BOSATL-BOSPGEORGE13-1",
+    "title": "Paul George: 1+ threes (Paul George: 1+)"
+   },
    "KXNBA3PT-26NOV19PORMIL-MILMTURNER3-5": {
     "ask": 0.96,
     "bid": 0.92,
     "chance": 0.93,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-11-20T04:00:00Z",
     "cost": 9.3,
     "entry_fee": 0.0,
@@ -338185,7 +338337,7 @@
     "ask": 0.9284,
     "bid": 0.9017,
     "chance": 0.9117,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-11-20T04:00:00Z",
     "cost": 9.117,
     "entry_fee": 0.0,
@@ -338218,7 +338370,7 @@
     "ask": 0.9645,
     "bid": 0.9301,
     "chance": 0.9401,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-11-22T03:30:00Z",
     "cost": 9.401,
     "entry_fee": 0.0,
@@ -338251,7 +338403,7 @@
     "ask": 0.9597,
     "bid": 0.9327,
     "chance": 0.9427,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-12-02T07:00:00Z",
     "cost": 9.427,
     "entry_fee": 0.0,
@@ -338284,7 +338436,7 @@
     "ask": 0.9309,
     "bid": 0.904,
     "chance": 0.914,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-12-05T03:00:00Z",
     "cost": 9.14,
     "entry_fee": 0.0,
@@ -338317,7 +338469,7 @@
     "ask": 0.9647,
     "bid": 0.9196,
     "chance": 0.9296,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-11-13T04:00:00Z",
     "cost": 9.296,
     "entry_fee": 0.0,
@@ -338350,7 +338502,7 @@
     "ask": 0.9958,
     "bid": 0.9481,
     "chance": 0.9581,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-11-16T00:00:00Z",
     "cost": 9.581,
     "entry_fee": 0.0,
@@ -338383,7 +338535,7 @@
     "ask": 0.9762,
     "bid": 0.9296,
     "chance": 0.9396,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-11-16T01:00:00Z",
     "cost": 9.396,
     "entry_fee": 0.0,
@@ -338416,7 +338568,7 @@
     "ask": 0.9353,
     "bid": 0.91,
     "chance": 0.92,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-11-20T04:00:00Z",
     "cost": 9.2,
     "entry_fee": 0.0,
@@ -338449,7 +338601,7 @@
     "ask": 0.9952,
     "bid": 0.9564,
     "chance": 0.9664,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-11-21T06:00:00Z",
     "cost": 9.664,
     "entry_fee": 0.0,
@@ -338482,7 +338634,7 @@
     "ask": 0.9845,
     "bid": 0.9046,
     "chance": 0.9146,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-11-24T06:00:00Z",
     "cost": 9.146,
     "entry_fee": 0.0,
@@ -338515,7 +338667,7 @@
     "ask": 0.9958,
     "bid": 0.9696,
     "chance": 0.9796,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-12-01T03:00:00Z",
     "cost": 7.54292,
     "entry_fee": 0.0,
@@ -338548,7 +338700,7 @@
     "ask": 0.96,
     "bid": 0.94,
     "chance": 0.95,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-11-20T07:00:00Z",
     "cost": 9.5,
     "entry_fee": 0.0,
@@ -338576,6 +338728,25 @@
     "ticker": "KXNBAPTS-26NOV19GSWMEM-MEMZEDEY14-20",
     "title": "Zach Edey: 20+ points (Zach Edey: 20+)",
     "what": "bought NO on Kalshi, waiting for the result"
+   },
+   "KXNBATOTAL-26DEC08SASMEM-247": {
+    "ask": 0.95,
+    "bid": 0.92,
+    "close": "2026-12-09T05:30:00Z",
+    "cost": 9.3,
+    "event": "KXNBATOTAL-26DEC08SASMEM",
+    "expires": "2026-12-08T15:38:08Z",
+    "front": true,
+    "kind": "sports",
+    "outcome": "no",
+    "placed": "2026-12-08T14:33:08Z",
+    "price": 0.93,
+    "queue": 0.0,
+    "series": "KXNBATOTAL",
+    "shares": 10,
+    "side": "no",
+    "ticker": "KXNBATOTAL-26DEC08SASMEM-247",
+    "title": "Full Game: Over 246.5 points scored (Over 246.5 points)"
    },
    "KXNCAAMBGAME-26DEC08FAIRPROV-FAIR": {
     "ask": 0.97,
@@ -338641,6 +338812,25 @@
     "title": "Purdue Fort Wayne wins (Purdue Fort Wayne)",
     "what": "bought NO on Kalshi, waiting for the result"
    },
+   "KXNCAAWBGAME-26DEC09PEAYBELL-PEAY": {
+    "ask": 0.96,
+    "bid": 0.93,
+    "close": "2026-12-10T02:30:00Z",
+    "cost": 9.4,
+    "event": "KXNCAAWBGAME-26DEC09PEAYBELL",
+    "expires": "2026-12-08T15:38:08Z",
+    "front": true,
+    "kind": "sports",
+    "outcome": "yes",
+    "placed": "2026-12-08T14:33:08Z",
+    "price": 0.94,
+    "queue": 0.0,
+    "series": "KXNCAAWBGAME",
+    "shares": 10,
+    "side": "yes",
+    "ticker": "KXNCAAWBGAME-26DEC09PEAYBELL-PEAY",
+    "title": "Austin Peay wins (Austin Peay)"
+   },
    "KXNCAAWBGAME-26DEC09SELATULN-TULN": {
     "ask": 0.98,
     "bid": 0.95,
@@ -338660,11 +338850,30 @@
     "ticker": "KXNCAAWBGAME-26DEC09SELATULN-TULN",
     "title": "Tulane wins (Tulane)"
    },
+   "KXNCAAWBGAME-26DEC10CMUPUR-PUR": {
+    "ask": 0.97,
+    "bid": 0.95,
+    "close": "2026-12-10T19:00:00Z",
+    "cost": 9.6,
+    "event": "KXNCAAWBGAME-26DEC10CMUPUR",
+    "expires": "2026-12-08T15:38:08Z",
+    "front": true,
+    "kind": "sports",
+    "outcome": "yes",
+    "placed": "2026-12-08T14:33:08Z",
+    "price": 0.96,
+    "queue": 0.0,
+    "series": "KXNCAAWBGAME",
+    "shares": 10,
+    "side": "yes",
+    "ticker": "KXNCAAWBGAME-26DEC10CMUPUR-PUR",
+    "title": "Purdue wins (Purdue)"
+   },
    "KXNCAAWBGAME-26NOV14LBSUPORT-PORT": {
     "ask": 0.95,
     "bid": 0.93,
     "chance": 0.94,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-11-15T04:00:00Z",
     "cost": 0.0846,
     "entry_fee": 0.0,
@@ -338693,11 +338902,30 @@
     "title": "Portland wins (Portland)",
     "what": "bought YES on Kalshi, waiting for the result"
    },
+   "KXNCAAWBSPREAD-26DEC08UNDNEB-NEB24": {
+    "ask": 0.99,
+    "bid": 0.95,
+    "close": "2026-12-09T04:00:00Z",
+    "cost": 9.6,
+    "event": "KXNCAAWBSPREAD-26DEC08UNDNEB",
+    "expires": "2026-12-08T15:38:08Z",
+    "front": true,
+    "kind": "sports",
+    "outcome": "yes",
+    "placed": "2026-12-08T14:33:08Z",
+    "price": 0.96,
+    "queue": 0.0,
+    "series": "KXNCAAWBSPREAD",
+    "shares": 10,
+    "side": "yes",
+    "ticker": "KXNCAAWBSPREAD-26DEC08UNDNEB-NEB24",
+    "title": "Nebraska wins by over 23.5 points (Nebraska wins by over 23.5 points)"
+   },
    "KXNETFLIXRANKMOVIE-26DEC07-THE": {
     "ask": 0.92,
     "bid": 0.9,
     "chance": 0.91,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-12-08T04:59:00Z",
     "cost": 6.37,
     "entry_fee": 0.0,
@@ -338730,7 +338958,7 @@
     "ask": 0.98,
     "bid": 0.96,
     "chance": 0.97,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-12-08T04:59:00Z",
     "cost": 1.1252,
     "entry_fee": 0.0,
@@ -338763,7 +338991,7 @@
     "ask": 0.94,
     "bid": 0.91,
     "chance": 0.92,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-12-08T04:59:00Z",
     "cost": 9.2,
     "entry_fee": 0.0,
@@ -338796,7 +339024,7 @@
     "ask": 0.95,
     "bid": 0.91,
     "chance": 0.92,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-12-08T04:59:00Z",
     "cost": 9.2,
     "entry_fee": 0.0,
@@ -338829,7 +339057,7 @@
     "ask": 0.9517,
     "bid": 0.9317,
     "chance": 0.9417,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-11-16T00:25:00Z",
     "cost": 1.290129,
     "entry_fee": 0.0,
@@ -338927,7 +339155,7 @@
     "ask": 0.94,
     "bid": 0.92,
     "chance": 0.93,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-11-16T00:05:00Z",
     "cost": 9.3,
     "entry_fee": 0.0,
@@ -338960,7 +339188,7 @@
     "ask": 0.97,
     "bid": 0.95,
     "chance": 0.96,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-11-20T04:15:00Z",
     "cost": 9.6,
     "entry_fee": 0.0,
@@ -338988,6 +339216,25 @@
     "ticker": "KXNFLLADDERRSHYDS-26NOV19INDHOU-HOUCSTROUD7",
     "title": "C.J. Stroud rushing yards ladder (C.J. Stroud)",
     "what": "bought NO on Kalshi, waiting for the result"
+   },
+   "KXNFLSPREAD-26DEC10MINNE-NE10": {
+    "ask": 0.92,
+    "bid": 0.9,
+    "close": "2026-12-11T04:15:00Z",
+    "cost": 9.1,
+    "event": "KXNFLSPREAD-26DEC10MINNE",
+    "expires": "2026-12-08T15:38:08Z",
+    "front": true,
+    "kind": "sports",
+    "outcome": "no",
+    "placed": "2026-12-08T14:33:08Z",
+    "price": 0.91,
+    "queue": 0.0,
+    "series": "KXNFLSPREAD",
+    "shares": 10,
+    "side": "no",
+    "ticker": "KXNFLSPREAD-26DEC10MINNE-NE10",
+    "title": "New England wins by over 9.5 points? (New England wins by over 9.5 points)"
    },
    "KXNFLSPREAD-26DEC13CHIMIA-CHI36": {
     "ask": 0.97,
@@ -339053,6 +339300,25 @@
     "title": "Denver wins by over 20.5 points? (Denver wins by over 20.5 points)",
     "what": "bought NO on Kalshi, waiting for the result"
    },
+   "KXNFLSPREAD-26DEC13TENDET-TEN6": {
+    "ask": 0.93,
+    "bid": 0.91,
+    "close": "2026-12-13T21:00:00Z",
+    "cost": 9.2,
+    "event": "KXNFLSPREAD-26DEC13TENDET",
+    "expires": "2026-12-08T15:38:08Z",
+    "front": true,
+    "kind": "sports",
+    "outcome": "no",
+    "placed": "2026-12-08T14:33:08Z",
+    "price": 0.92,
+    "queue": 0.0,
+    "series": "KXNFLSPREAD",
+    "shares": 10,
+    "side": "no",
+    "ticker": "KXNFLSPREAD-26DEC13TENDET-TEN6",
+    "title": "Tennessee wins by over 5.5 points? (Tennessee wins by over 5.5 points)"
+   },
    "KXNFLTD-26DEC10MINNE-MINGBARTHOLOMEW86-1": {
     "ask": 0.96,
     "bid": 0.94,
@@ -339071,6 +339337,25 @@
     "side": "no",
     "ticker": "KXNFLTD-26DEC10MINNE-MINGBARTHOLOMEW86-1",
     "title": "Gavin Bartholomew: 1+ touchdowns (Gavin Bartholomew: 1+)"
+   },
+   "KXNHLFIRSTGOAL-26DEC08BOSFLA-BOSDPASTRNAK88": {
+    "ask": 0.96,
+    "bid": 0.93,
+    "close": "2026-12-09T03:00:00Z",
+    "cost": 9.4,
+    "event": "KXNHLFIRSTGOAL-26DEC08BOSFLA",
+    "expires": "2026-12-08T15:38:08Z",
+    "front": true,
+    "kind": "sports",
+    "outcome": "no",
+    "placed": "2026-12-08T14:33:08Z",
+    "price": 0.94,
+    "queue": 0.0,
+    "series": "KXNHLFIRSTGOAL",
+    "shares": 10,
+    "side": "no",
+    "ticker": "KXNHLFIRSTGOAL-26DEC08BOSFLA-BOSDPASTRNAK88",
+    "title": "David Pastrnak: First Goalscorer (David Pastrnak)"
    },
    "KXOPENVREQ-08DEC26-T19P4": {
     "ask": 0.97,
@@ -339140,7 +339425,7 @@
     "ask": 0.99,
     "bid": 0.93,
     "chance": 0.94,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-12-01T04:59:59Z",
     "cost": 9.4,
     "entry_fee": 0.0,
@@ -339220,6 +339505,63 @@
     "title": "Will the silver close price be above 44 USD/t.oz on December 08, 2026 at 5:00 PM EST? (Above $44)",
     "what": "bought YES on Kalshi, waiting for the result"
    },
+   "KXSILVERW-26DEC1117-T49.99": {
+    "ask": 0.97,
+    "bid": 0.95,
+    "close": "2026-12-11T22:00:00Z",
+    "cost": 9.6,
+    "event": "KXSILVERW-26DEC1117",
+    "expires": "2026-12-08T15:38:08Z",
+    "front": true,
+    "kind": "other",
+    "outcome": "no",
+    "placed": "2026-12-08T14:33:08Z",
+    "price": 0.96,
+    "queue": 0.0,
+    "series": "KXSILVERW",
+    "shares": 10,
+    "side": "no",
+    "ticker": "KXSILVERW-26DEC1117-T49.99",
+    "title": "Will the silver close price be above 49.99 USD/t.oz on December 11, 2026 at 5:00 PM EST? (Above $49.99)"
+   },
+   "KXSOLD-26DEC0810-T58.7499": {
+    "ask": 0.99,
+    "bid": 0.95,
+    "close": "2026-12-08T15:00:00Z",
+    "cost": 9.6,
+    "event": "KXSOLD-26DEC0810",
+    "expires": "2026-12-08T15:00:00Z",
+    "front": true,
+    "kind": "other",
+    "outcome": "yes",
+    "placed": "2026-12-08T14:33:08Z",
+    "price": 0.96,
+    "queue": 0.0,
+    "series": "KXSOLD",
+    "shares": 10,
+    "side": "yes",
+    "ticker": "KXSOLD-26DEC0810-T58.7499",
+    "title": "SOL price on Dec 8, 2026? ($58.75 or above)"
+   },
+   "KXSOLD-26DEC0817-T55.9999": {
+    "ask": 0.99,
+    "bid": 0.95,
+    "close": "2026-12-08T22:00:00Z",
+    "cost": 9.6,
+    "event": "KXSOLD-26DEC0817",
+    "expires": "2026-12-08T15:38:08Z",
+    "front": true,
+    "kind": "other",
+    "outcome": "yes",
+    "placed": "2026-12-08T14:33:08Z",
+    "price": 0.96,
+    "queue": 0.0,
+    "series": "KXSOLD",
+    "shares": 10,
+    "side": "yes",
+    "ticker": "KXSOLD-26DEC0817-T55.9999",
+    "title": "SOL price on Dec 8, 2026? ($56 or above)"
+   },
    "KXSUEZWEEKLY-26DEC06-T300": {
     "ask": 0.92,
     "bid": 0.9,
@@ -339256,7 +339598,7 @@
     "ask": 0.99,
     "bid": 0.96,
     "chance": 0.97,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-12-08T04:59:00Z",
     "cost": 9.7,
     "entry_fee": 0.0,
@@ -339321,7 +339663,7 @@
     "ask": 0.98,
     "bid": 0.94,
     "chance": 0.95,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-12-07T04:59:00Z",
     "cost": 1.9,
     "entry_fee": 0.0,
@@ -339349,6 +339691,25 @@
     "ticker": "KXTOPALBUM-26DEC12-GRA",
     "title": "Will GRAND THEFT AUTO VI: THE ALBUM be #1 on the Billboard 200 during the week of Dec 12, 2026 (GRAND THEFT AUTO VI: THE ALBUM)",
     "what": "bought YES on Kalshi, waiting for the result"
+   },
+   "KXTRUMPPHOTO-26DEC13-7": {
+    "ask": 0.95,
+    "bid": 0.93,
+    "close": "2026-12-14T15:00:00Z",
+    "cost": 9.4,
+    "event": "KXTRUMPPHOTO-26DEC13",
+    "expires": "2026-12-08T15:38:08Z",
+    "front": true,
+    "kind": "other",
+    "outcome": "no",
+    "placed": "2026-12-08T14:33:08Z",
+    "price": 0.94,
+    "queue": 0.0,
+    "series": "KXTRUMPPHOTO",
+    "shares": 10,
+    "side": "no",
+    "ticker": "KXTRUMPPHOTO-26DEC13-7",
+    "title": "Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 7 between Dec 7, 2026 and Dec 13, 2026? (7)"
    },
    "KXTRUTHSOCIAL-26DEC12-T60": {
     "ask": 0.98,
@@ -339445,6 +339806,25 @@
     "ticker": "KXUCL1HSCORE-26DEC08BMUSLA-BMU0SLA1",
     "title": "Will the 1st half score be Slavia Prague wins 1-0? (Slavia Prague wins 1H 1-0)",
     "what": "bought NO on Kalshi, waiting for the result"
+   },
+   "KXUCL1HSPREAD-26DEC08MUNRBL-RBL2": {
+    "ask": 0.93,
+    "bid": 0.91,
+    "close": "2026-12-09T00:00:00Z",
+    "cost": 9.2,
+    "event": "KXUCL1HSPREAD-26DEC08MUNRBL",
+    "expires": "2026-12-08T15:38:08Z",
+    "front": true,
+    "kind": "sports",
+    "outcome": "no",
+    "placed": "2026-12-08T14:33:08Z",
+    "price": 0.92,
+    "queue": 0.0,
+    "series": "KXUCL1HSPREAD",
+    "shares": 10,
+    "side": "no",
+    "ticker": "KXUCL1HSPREAD-26DEC08MUNRBL-RBL2",
+    "title": "Leipzig wins by more than 1.5 goals in the 1st Half (Leipzig wins the 1H by more than 1.5 goals)"
    },
    "KXUCL1HSPREAD-26DEC09ARSRMA-RMA2": {
     "ask": 0.94,
@@ -339561,6 +339941,25 @@
     "title": "Final score Draw 1-1? (Draw 1-1)",
     "what": "bought NO on Kalshi, waiting for the result"
    },
+   "KXUCLSCORE-26DEC09ARSRMA-ARS2RMA3": {
+    "ask": 0.98,
+    "bid": 0.96,
+    "close": "2026-12-09T23:00:00Z",
+    "cost": 9.7,
+    "event": "KXUCLSCORE-26DEC09ARSRMA",
+    "expires": "2026-12-08T15:38:08Z",
+    "front": true,
+    "kind": "sports",
+    "outcome": "no",
+    "placed": "2026-12-08T14:33:08Z",
+    "price": 0.97,
+    "queue": 0.0,
+    "series": "KXUCLSCORE",
+    "shares": 10,
+    "side": "no",
+    "ticker": "KXUCLSCORE-26DEC09ARSRMA-ARS2RMA3",
+    "title": "Final score Real Madrid wins 3-2? (Real Madrid wins 3-2)"
+   },
    "KXUECLSPREAD-26DEC10MJAPAF-MJA3": {
     "ask": 0.96,
     "bid": 0.93,
@@ -339644,6 +340043,25 @@
     "title": "Will over 0.5 goals be scored? (Over 0.5 goals scored)",
     "what": "bought YES on Kalshi, waiting for the result"
    },
+   "KXUSDJPY-26DEC0810-B160.375": {
+    "ask": 0.97,
+    "bid": 0.93,
+    "close": "2026-12-08T15:00:00Z",
+    "cost": 9.4,
+    "event": "KXUSDJPY-26DEC0810",
+    "expires": "2026-12-08T15:00:00Z",
+    "front": true,
+    "kind": "other",
+    "outcome": "no",
+    "placed": "2026-12-08T14:33:08Z",
+    "price": 0.94,
+    "queue": 0.0,
+    "series": "KXUSDJPY",
+    "shares": 10,
+    "side": "no",
+    "ticker": "KXUSDJPY-26DEC0810-B160.375",
+    "title": "Will the USD/JPY open price be between 160.250 and 160.499 at Dec 8, 2026 at 10am EST? (160.250 to 160.499)"
+   },
    "KXUSEDCARCPI-26DEC10-T183": {
     "ask": 0.99,
     "bid": 0.93,
@@ -339663,11 +340081,30 @@
     "ticker": "KXUSEDCARCPI-26DEC10-T183",
     "title": "Will US used cars and trucks CPI for November 2026 be above 183? (Above 183)"
    },
+   "KXUST10AD-26DEC08-T4.91": {
+    "ask": 0.99,
+    "bid": 0.96,
+    "close": "2026-12-08T20:30:00Z",
+    "cost": 9.7,
+    "event": "KXUST10AD-26DEC08",
+    "expires": "2026-12-08T15:38:08Z",
+    "front": true,
+    "kind": "other",
+    "outcome": "yes",
+    "placed": "2026-12-08T14:33:08Z",
+    "price": 0.97,
+    "queue": 0.0,
+    "series": "KXUST10AD",
+    "shares": 10,
+    "side": "yes",
+    "ticker": "KXUST10AD-26DEC08-T4.91",
+    "title": "Will the 10Y U.S. Treasury yield be above 4.91% on Dec 8, 2026? (4.92% or above)"
+   },
    "KXVICTORIA3RD-26NOV28-ALP": {
     "ask": 0.94,
     "bid": 0.92,
     "chance": 0.93,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-11-28T04:59:00Z",
     "cost": 9.3,
     "entry_fee": 0.0,
@@ -339700,7 +340137,7 @@
     "ask": 0.99,
     "bid": 0.9,
     "chance": 0.91,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-11-16T04:59:00Z",
     "cost": 9.1,
     "entry_fee": 0.0,
@@ -339733,7 +340170,7 @@
     "ask": 0.99,
     "bid": 0.96,
     "chance": 0.97,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-12-08T04:59:00Z",
     "cost": 9.7,
     "entry_fee": 0.0,
@@ -339830,7 +340267,7 @@
     "ask": 0.98,
     "bid": 0.91,
     "chance": 0.92,
-    "check_after": "2026-12-08T14:29:36Z",
+    "check_after": "2026-12-08T15:03:05Z",
     "close": "2026-12-08T04:59:00Z",
     "cost": 9.2,
     "entry_fee": 0.0,
@@ -339864,13 +340301,13 @@
   "positions": {},
   "realized": -57.6114,
   "refills": 0,
-  "skipped_no_cash": 503,
+  "skipped_no_cash": 504,
   "start_cash": 1000,
   "unfilled": 9325,
   "unlimited": false
  },
  "kc_maker": {
-  "cash": 265.69024,
+  "cash": 305.69024,
   "closed": [
    {
     "ask": 0.997,
@@ -679119,15 +679556,219 @@
     "through": true,
     "ticker": "KXBNB15M-26DEC080915-15",
     "title": "BNB price up in next 15 mins? (Target Price: $446.38)"
+   },
+   {
+    "ask": 0.976,
+    "bid": 0.975,
+    "close": "2026-12-08T14:30:00Z",
+    "closed_at": "2026-12-08T14:32:49Z",
+    "cost": 9.75,
+    "entry": 0.975,
+    "entry_fee": 0.0,
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "front": false,
+    "minutes_left": 3.42,
+    "opened": "2026-12-08T14:26:35Z",
+    "outcome": "no",
+    "placed": "2026-12-08T14:26:35Z",
+    "pnl": 0.25,
+    "price": 0.975,
+    "price_source": "book",
+    "queue": 4.0,
+    "reason": "resolved",
+    "rs_pnl": {
+     "10": [
+      10.0,
+      0.2564,
+      1.0
+     ],
+     "100": [
+      100.0,
+      2.5641,
+      1.0
+     ],
+     "25": [
+      25.0,
+      0.641,
+      1.0
+     ],
+     "50": [
+      50.0,
+      1.2821,
+      1.0
+     ]
+    },
+    "series": "KXBNB15M",
+    "shares": 10.0,
+    "side": "no",
+    "spot_z": null,
+    "strike": 447.27,
+    "tape_complete": true,
+    "through": true,
+    "ticker": "KXBNB15M-26DEC080930-30",
+    "title": "BNB price up in next 15 mins? (Target Price: $447.27)"
+   },
+   {
+    "ask": 0.968,
+    "bid": 0.962,
+    "close": "2026-12-08T14:30:00Z",
+    "closed_at": "2026-12-08T14:32:49Z",
+    "cost": 9.63,
+    "entry": 0.963,
+    "entry_fee": 0.0,
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "front": true,
+    "minutes_left": 3.42,
+    "opened": "2026-12-08T14:26:36Z",
+    "outcome": "no",
+    "placed": "2026-12-08T14:26:36Z",
+    "pnl": 0.37,
+    "price": 0.963,
+    "price_source": "book",
+    "queue": 0,
+    "reason": "resolved",
+    "rs_pnl": {
+     "10": [
+      10.0,
+      0.3842,
+      1.0
+     ],
+     "100": [
+      100.0,
+      3.8422,
+      1.0
+     ],
+     "25": [
+      25.0,
+      0.9605,
+      1.0
+     ],
+     "50": [
+      50.0,
+      1.9211,
+      1.0
+     ]
+    },
+    "series": "KXDOGE15M",
+    "shares": 10.0,
+    "side": "no",
+    "spot_z": null,
+    "strike": 0.049007,
+    "tape_complete": true,
+    "through": true,
+    "ticker": "KXDOGE15M-26DEC080930-30",
+    "title": "DOGE price up in next 15 mins? (Target Price: $0.0490075)"
+   },
+   {
+    "ask": 0.957,
+    "bid": 0.956,
+    "close": "2026-12-08T14:30:00Z",
+    "closed_at": "2026-12-08T14:32:50Z",
+    "cost": 9.56,
+    "entry": 0.956,
+    "entry_fee": 0.0,
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "front": false,
+    "minutes_left": 3.42,
+    "opened": "2026-12-08T14:26:37Z",
+    "outcome": "no",
+    "placed": "2026-12-08T14:26:37Z",
+    "pnl": 0.44,
+    "price": 0.956,
+    "price_source": "book",
+    "queue": 432.19,
+    "reason": "resolved",
+    "rs_pnl": {
+     "10": [
+      10.0,
+      0.4603,
+      1.0
+     ],
+     "100": [
+      100.0,
+      4.6025,
+      1.0
+     ],
+     "25": [
+      25.0,
+      1.1506,
+      1.0
+     ],
+     "50": [
+      50.0,
+      2.3013,
+      1.0
+     ]
+    },
+    "series": "KXETH15M",
+    "shares": 10.0,
+    "side": "no",
+    "spot_z": null,
+    "strike": 1448.13,
+    "tape_complete": true,
+    "through": true,
+    "ticker": "KXETH15M-26DEC080930-30",
+    "title": "ETH price up in next 15 mins? (Target Price: $1,448.13)"
+   },
+   {
+    "ask": 0.991,
+    "bid": 0.99,
+    "close": "2026-12-08T14:30:00Z",
+    "closed_at": "2026-12-08T14:32:50Z",
+    "cost": 9.9,
+    "entry": 0.99,
+    "entry_fee": 0.0,
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "front": false,
+    "minutes_left": 3.42,
+    "opened": "2026-12-08T14:26:38Z",
+    "outcome": "no",
+    "placed": "2026-12-08T14:26:38Z",
+    "pnl": 0.1,
+    "price": 0.99,
+    "price_source": "book",
+    "queue": 176.0,
+    "reason": "resolved",
+    "rs_pnl": {
+     "10": [
+      10.0,
+      0.101,
+      1.0
+     ],
+     "100": [
+      100.0,
+      1.0101,
+      1.0
+     ],
+     "25": [
+      25.0,
+      0.2525,
+      1.0
+     ],
+     "50": [
+      50.0,
+      0.5051,
+      1.0
+     ]
+    },
+    "series": "KXSOL15M",
+    "shares": 10.0,
+    "side": "no",
+    "spot_z": null,
+    "strike": 59.8737,
+    "tape_complete": true,
+    "through": true,
+    "ticker": "KXSOL15M-26DEC080930-30",
+    "title": "SOL price up in next 15 mins? (Target Price: $59.8737)"
    }
   ],
   "created": "2026-11-09T19:01:00Z",
   "deposited": 100.0,
   "done": [
-   "KXHYPE15M-26DEC070545-45",
-   "KXSOL15M-26DEC070545-45",
-   "KXXRP15M-26DEC070545-45",
-   "KXXRP15M-26DEC070630-30",
    "KXDOGE15M-26DEC070645-45",
    "KXSOL15M-26DEC070645-45",
    "KXBNB15M-26DEC070700-00",
@@ -679423,7 +680064,11 @@
    "KXBNB15M-26DEC080845-45",
    "KXBTC15M-26DEC080845-45",
    "KXXRP15M-26DEC080845-45",
-   "KXBNB15M-26DEC080915-15"
+   "KXBNB15M-26DEC080915-15",
+   "KXBNB15M-26DEC080930-30",
+   "KXDOGE15M-26DEC080930-30",
+   "KXETH15M-26DEC080930-30",
+   "KXSOL15M-26DEC080930-30"
   ],
   "last_check": {
    "KXBNB15M": {
@@ -679484,87 +680129,10 @@
    }
   },
   "min_cash": 0.0,
-  "orders": {
-   "KXBNB15M-26DEC080930-30": {
-    "ask": 0.976,
-    "bid": 0.975,
-    "close": "2026-12-08T14:30:00Z",
-    "cost": 9.75,
-    "front": false,
-    "minutes_left": 3.42,
-    "outcome": "no",
-    "placed": "2026-12-08T14:26:35Z",
-    "price": 0.975,
-    "queue": 4.0,
-    "series": "KXBNB15M",
-    "shares": 10,
-    "side": "no",
-    "spot_z": null,
-    "strike": 447.27,
-    "ticker": "KXBNB15M-26DEC080930-30",
-    "title": "BNB price up in next 15 mins? (Target Price: $447.27)"
-   },
-   "KXDOGE15M-26DEC080930-30": {
-    "ask": 0.968,
-    "bid": 0.962,
-    "close": "2026-12-08T14:30:00Z",
-    "cost": 9.63,
-    "front": true,
-    "minutes_left": 3.42,
-    "outcome": "no",
-    "placed": "2026-12-08T14:26:36Z",
-    "price": 0.963,
-    "queue": 0,
-    "series": "KXDOGE15M",
-    "shares": 10,
-    "side": "no",
-    "spot_z": null,
-    "strike": 0.049007,
-    "ticker": "KXDOGE15M-26DEC080930-30",
-    "title": "DOGE price up in next 15 mins? (Target Price: $0.0490075)"
-   },
-   "KXETH15M-26DEC080930-30": {
-    "ask": 0.957,
-    "bid": 0.956,
-    "close": "2026-12-08T14:30:00Z",
-    "cost": 9.56,
-    "front": false,
-    "minutes_left": 3.42,
-    "outcome": "no",
-    "placed": "2026-12-08T14:26:37Z",
-    "price": 0.956,
-    "queue": 432.19,
-    "series": "KXETH15M",
-    "shares": 10,
-    "side": "no",
-    "spot_z": null,
-    "strike": 1448.13,
-    "ticker": "KXETH15M-26DEC080930-30",
-    "title": "ETH price up in next 15 mins? (Target Price: $1,448.13)"
-   },
-   "KXSOL15M-26DEC080930-30": {
-    "ask": 0.991,
-    "bid": 0.99,
-    "close": "2026-12-08T14:30:00Z",
-    "cost": 9.9,
-    "front": false,
-    "minutes_left": 3.42,
-    "outcome": "no",
-    "placed": "2026-12-08T14:26:38Z",
-    "price": 0.99,
-    "queue": 176.0,
-    "series": "KXSOL15M",
-    "shares": 10,
-    "side": "no",
-    "spot_z": null,
-    "strike": 59.8737,
-    "ticker": "KXSOL15M-26DEC080930-30",
-    "title": "SOL price up in next 15 mins? (Target Price: $59.8737)"
-   }
-  },
+  "orders": {},
   "peak_open_cost": 69.84,
   "positions": {},
-  "realized": 204.53024,
+  "realized": 205.69024,
   "refills": 0,
   "skipped_no_cash": 0,
   "start_cash": 100,
@@ -701028,7 +701596,7 @@
   "unlimited": false
  },
  "kc_maker_fxmetal": {
-  "cash": 179.21243,
+  "cash": 179.33243,
   "closed": [
    {
     "ask": 0.99,
@@ -754696,13 +755264,119 @@
     "through": true,
     "ticker": "KXGBPUSD15M-26DEC080900-30",
     "title": "GBP/USD price up in next 15 mins? (Target price: 1.29920)"
+   },
+   {
+    "ask": 0.991,
+    "bid": 0.99,
+    "close": "2026-12-08T14:30:00Z",
+    "closed_at": "2026-12-08T14:32:48Z",
+    "cost": 9.9,
+    "entry": 0.99,
+    "entry_fee": 0.0,
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "fast": true,
+    "front": false,
+    "kalshi_z": 2.46,
+    "minutes_left": 3.38,
+    "opened": "2026-12-08T14:26:41Z",
+    "outcome": "yes",
+    "placed": "2026-12-08T14:26:41Z",
+    "pnl": 0.1,
+    "price": 0.99,
+    "price_source": "book",
+    "queue": 2489.7,
+    "reason": "resolved",
+    "rs_pnl": {
+     "10": [
+      10.0,
+      0.101,
+      1.0
+     ],
+     "100": [
+      100.0,
+      1.0101,
+      1.0
+     ],
+     "25": [
+      25.0,
+      0.2525,
+      1.0
+     ],
+     "50": [
+      50.0,
+      0.5051,
+      1.0
+     ]
+    },
+    "series": "KXGOLD15M",
+    "shares": 10.0,
+    "side": "yes",
+    "spot_z": null,
+    "strike": 3773.77,
+    "tape_complete": true,
+    "through": true,
+    "ticker": "KXGOLD15M-26DEC080930-30",
+    "title": "Gold price up in next 15 mins? (Target Price: $3,773.77)"
+   },
+   {
+    "ask": 0.999,
+    "bid": 0.998,
+    "close": "2026-12-08T14:30:00Z",
+    "closed_at": "2026-12-08T14:32:48Z",
+    "cost": 9.98,
+    "entry": 0.998,
+    "entry_fee": 0.0,
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "fast": true,
+    "front": false,
+    "kalshi_z": 2.93,
+    "minutes_left": 1.56,
+    "opened": "2026-12-08T14:28:38Z",
+    "outcome": "yes",
+    "placed": "2026-12-08T14:28:38Z",
+    "pnl": 0.02,
+    "price": 0.998,
+    "price_source": "book",
+    "queue": 915.0,
+    "reason": "resolved",
+    "rs_pnl": {
+     "10": [
+      10.0,
+      0.02,
+      1.0
+     ],
+     "100": [
+      100.0,
+      0.2004,
+      1.0
+     ],
+     "25": [
+      25.0,
+      0.0501,
+      1.0
+     ],
+     "50": [
+      50.0,
+      0.1002,
+      1.0
+     ]
+    },
+    "series": "KXSILVER15M",
+    "shares": 10.0,
+    "side": "yes",
+    "spot_z": null,
+    "strike": 45.178,
+    "tape_complete": true,
+    "through": false,
+    "ticker": "KXSILVER15M-26DEC080930-30",
+    "title": "Silver price up in next 15 mins? (Target Price: $45.178)"
    }
   ],
   "created": "2026-11-27T23:55:25Z",
   "deposited": 100.0,
   "done": [
-   "KXUSDJPY15M-26DEC070945-30",
-   "KXGOLD15M-26DEC071000-00",
    "KXUSDJPY15M-26DEC071000-30",
    "KXSILVER15M-26DEC071000-00",
    "KXPLATINUM15M-26DEC071000-00",
@@ -755000,9 +755674,11 @@
    "KXSILVER15M-26DEC080900-00",
    "KXAUDUSD15M-26DEC080900-30",
    "KXGBPUSD15M-26DEC080900-30",
-   "KXCOPPER15M-26DEC080915-15"
+   "KXCOPPER15M-26DEC080915-15",
+   "KXGOLD15M-26DEC080930-30",
+   "KXSILVER15M-26DEC080930-30"
   ],
-  "fast_bids": 1399,
+  "fast_bids": 1401,
   "last_check": {
    "KXAUDUSD15M": {
     "ask": 0.98,
@@ -755090,7 +755766,7 @@
   "orders": {},
   "peak_open_cost": 97.57,
   "positions": {},
-  "realized": 79.21243,
+  "realized": 79.33243,
   "refills": 0,
   "skipped_no_cash": 0,
   "start_cash": 100,
@@ -757600,7 +758276,7 @@
   "unlimited": false
  },
  "kc_maker_fxmetal_nolast": {
-  "cash": 159.15423,
+  "cash": 159.37423,
   "closed": [
    {
     "ask": 0.991,
@@ -783575,14 +784251,119 @@
     "through": true,
     "ticker": "KXGBPUSD15M-26DEC080915-30",
     "title": "GBP/USD price up in next 15 mins? (Target price: 1.29911)"
+   },
+   {
+    "ask": 0.99,
+    "bid": 0.98,
+    "close": "2026-12-08T14:30:00Z",
+    "closed_at": "2026-12-08T14:32:48Z",
+    "cost": 9.8,
+    "entry": 0.98,
+    "entry_fee": 0.0,
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "fast": true,
+    "front": false,
+    "kalshi_z": 2.7,
+    "minutes_left": 2.08,
+    "opened": "2026-12-08T14:28:01Z",
+    "outcome": "yes",
+    "placed": "2026-12-08T14:28:01Z",
+    "pnl": 0.2,
+    "price": 0.98,
+    "price_source": "book",
+    "queue": 362.0,
+    "reason": "resolved",
+    "rs_pnl": {
+     "10": [
+      10.0,
+      0.2041,
+      1.0
+     ],
+     "100": [
+      63.7,
+      1.3,
+      0.637
+     ],
+     "25": [
+      25.0,
+      0.5102,
+      1.0
+     ],
+     "50": [
+      50.0,
+      1.0204,
+      1.0
+     ]
+    },
+    "series": "KXGBPUSD15M",
+    "shares": 10.0,
+    "side": "yes",
+    "spot_z": null,
+    "strike": 1.29947,
+    "tape_complete": true,
+    "through": true,
+    "ticker": "KXGBPUSD15M-26DEC080930-30",
+    "title": "GBP/USD price up in next 15 mins? (Target price: 1.29947)"
+   },
+   {
+    "ask": 0.999,
+    "bid": 0.998,
+    "close": "2026-12-08T14:30:00Z",
+    "closed_at": "2026-12-08T14:32:48Z",
+    "cost": 9.98,
+    "entry": 0.998,
+    "entry_fee": 0.0,
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "fast": true,
+    "front": false,
+    "kalshi_z": 2.93,
+    "minutes_left": 1.56,
+    "opened": "2026-12-08T14:28:38Z",
+    "outcome": "yes",
+    "placed": "2026-12-08T14:28:38Z",
+    "pnl": 0.02,
+    "price": 0.998,
+    "price_source": "book",
+    "queue": 915.0,
+    "reason": "resolved",
+    "rs_pnl": {
+     "10": [
+      10.0,
+      0.02,
+      1.0
+     ],
+     "100": [
+      100.0,
+      0.2004,
+      1.0
+     ],
+     "25": [
+      25.0,
+      0.0501,
+      1.0
+     ],
+     "50": [
+      50.0,
+      0.1002,
+      1.0
+     ]
+    },
+    "series": "KXSILVER15M",
+    "shares": 10.0,
+    "side": "yes",
+    "spot_z": null,
+    "strike": 45.178,
+    "tape_complete": true,
+    "through": false,
+    "ticker": "KXSILVER15M-26DEC080930-30",
+    "title": "Silver price up in next 15 mins? (Target Price: $45.178)"
    }
   ],
   "created": "2026-12-03T15:50:41Z",
   "deposited": 100.0,
   "done": [
-   "KXGOLD15M-26DEC070515-15",
-   "KXCOPPER15M-26DEC070530-30",
-   "KXCOPPER15M-26DEC070545-45",
    "KXGOLD15M-26DEC070545-45",
    "KXUSDCAD15M-26DEC070545-30",
    "KXEURUSD15M-26DEC070545-30",
@@ -783879,19 +784660,22 @@
    "KXSILVER15M-26DEC080900-00",
    "KXEURUSD15M-26DEC080915-30",
    "KXCOPPER15M-26DEC080915-15",
-   "KXGBPUSD15M-26DEC080915-30"
+   "KXGBPUSD15M-26DEC080915-30",
+   "KXGOLD15M-26DEC080930-30",
+   "KXGBPUSD15M-26DEC080930-30",
+   "KXSILVER15M-26DEC080930-30"
   ],
-  "fast_bids": 732,
+  "fast_bids": 735,
   "last_check": {},
   "min_cash": 0.0,
   "orders": {},
   "peak_open_cost": 78.65,
   "positions": {},
-  "realized": 59.15423,
+  "realized": 59.37423,
   "refills": 0,
   "skipped_no_cash": 0,
   "start_cash": 100,
-  "unfilled": 251,
+  "unfilled": 252,
   "unfilled_log": [
    {
     "price": 0.98,
@@ -785147,12 +785931,17 @@
     "price": 0.98,
     "ticker": "KXCOPPER15M-26DEC080915-15",
     "won": true
+   },
+   {
+    "price": 0.989,
+    "ticker": "KXGOLD15M-26DEC080930-30",
+    "won": true
    }
   ],
   "unlimited": false
  },
  "kc_maker_fxmetal_nosmall": {
-  "cash": 116.61424,
+  "cash": 116.93424,
   "closed": [
    {
     "ask": 0.996,
@@ -798167,14 +798956,173 @@
     "through": true,
     "ticker": "KXGBPUSD15M-26DEC080915-30",
     "title": "GBP/USD price up in next 15 mins? (Target price: 1.29911)"
+   },
+   {
+    "ask": 0.992,
+    "bid": 0.991,
+    "close": "2026-12-08T14:30:00Z",
+    "closed_at": "2026-12-08T14:32:48Z",
+    "cost": 9.91,
+    "entry": 0.991,
+    "entry_fee": 0.0,
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "fast": true,
+    "front": false,
+    "kalshi_z": 2.46,
+    "minutes_left": 3.38,
+    "opened": "2026-12-08T14:26:45Z",
+    "outcome": "yes",
+    "placed": "2026-12-08T14:26:45Z",
+    "pnl": 0.09,
+    "price": 0.991,
+    "price_source": "book",
+    "queue": 1008.7,
+    "reason": "resolved",
+    "rs_pnl": {
+     "10": [
+      10.0,
+      0.0908,
+      1.0
+     ],
+     "100": [
+      100.0,
+      0.9082,
+      1.0
+     ],
+     "25": [
+      25.0,
+      0.227,
+      1.0
+     ],
+     "50": [
+      50.0,
+      0.4541,
+      1.0
+     ]
+    },
+    "series": "KXGOLD15M",
+    "shares": 10.0,
+    "side": "yes",
+    "spot_z": null,
+    "strike": 3773.77,
+    "tape_complete": true,
+    "through": true,
+    "ticker": "KXGOLD15M-26DEC080930-30",
+    "title": "Gold price up in next 15 mins? (Target Price: $3,773.77)"
+   },
+   {
+    "ask": 0.99,
+    "bid": 0.98,
+    "close": "2026-12-08T14:30:00Z",
+    "closed_at": "2026-12-08T14:32:48Z",
+    "cost": 9.8,
+    "entry": 0.98,
+    "entry_fee": 0.0,
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "fast": true,
+    "front": false,
+    "kalshi_z": 2.7,
+    "minutes_left": 2.08,
+    "opened": "2026-12-08T14:28:01Z",
+    "outcome": "yes",
+    "placed": "2026-12-08T14:28:01Z",
+    "pnl": 0.2,
+    "price": 0.98,
+    "price_source": "book",
+    "queue": 362.0,
+    "reason": "resolved",
+    "rs_pnl": {
+     "10": [
+      10.0,
+      0.2041,
+      1.0
+     ],
+     "100": [
+      63.7,
+      1.3,
+      0.637
+     ],
+     "25": [
+      25.0,
+      0.5102,
+      1.0
+     ],
+     "50": [
+      50.0,
+      1.0204,
+      1.0
+     ]
+    },
+    "series": "KXGBPUSD15M",
+    "shares": 10.0,
+    "side": "yes",
+    "spot_z": null,
+    "strike": 1.29947,
+    "tape_complete": true,
+    "through": true,
+    "ticker": "KXGBPUSD15M-26DEC080930-30",
+    "title": "GBP/USD price up in next 15 mins? (Target price: 1.29947)"
+   },
+   {
+    "ask": 0.998,
+    "bid": 0.997,
+    "close": "2026-12-08T14:30:00Z",
+    "closed_at": "2026-12-08T14:32:48Z",
+    "cost": 9.97,
+    "entry": 0.997,
+    "entry_fee": 0.0,
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "fast": true,
+    "front": false,
+    "kalshi_z": 2.93,
+    "minutes_left": 1.56,
+    "opened": "2026-12-08T14:28:35Z",
+    "outcome": "yes",
+    "placed": "2026-12-08T14:28:35Z",
+    "pnl": 0.03,
+    "price": 0.997,
+    "price_source": "book",
+    "queue": 405.2,
+    "reason": "resolved",
+    "rs_pnl": {
+     "10": [
+      10.0,
+      0.0301,
+      1.0
+     ],
+     "100": [
+      100.0,
+      0.3009,
+      1.0
+     ],
+     "25": [
+      25.0,
+      0.0752,
+      1.0
+     ],
+     "50": [
+      50.0,
+      0.1505,
+      1.0
+     ]
+    },
+    "series": "KXSILVER15M",
+    "shares": 10.0,
+    "side": "yes",
+    "spot_z": null,
+    "strike": 45.178,
+    "tape_complete": true,
+    "through": false,
+    "ticker": "KXSILVER15M-26DEC080930-30",
+    "title": "Silver price up in next 15 mins? (Target Price: $45.178)"
    }
   ],
   "created": "2026-12-07T00:27:04Z",
   "deposited": 100.0,
   "done": [
-   "KXSILVER15M-26DEC070045-45",
-   "KXEURUSD15M-26DEC070100-30",
-   "KXSILVER15M-26DEC070100-00",
    "KXGOLD15M-26DEC070115-15",
    "KXSILVER15M-26DEC070115-15",
    "KXEURUSD15M-26DEC070115-30",
@@ -798471,15 +799419,18 @@
    "KXAUDUSD15M-26DEC080900-30",
    "KXGBPUSD15M-26DEC080900-30",
    "KXGBPUSD15M-26DEC080915-30",
-   "KXGOLD15M-26DEC080915-15"
+   "KXGOLD15M-26DEC080915-15",
+   "KXGOLD15M-26DEC080930-30",
+   "KXGBPUSD15M-26DEC080930-30",
+   "KXSILVER15M-26DEC080930-30"
   ],
-  "fast_bids": 338,
+  "fast_bids": 341,
   "last_check": {},
   "min_cash": 0.0,
   "orders": {},
   "peak_open_cost": 59.07,
   "positions": {},
-  "realized": 16.61424,
+  "realized": 16.93424,
   "refills": 0,
   "skipped_no_cash": 0,
   "start_cash": 100,
@@ -798974,7 +799925,7 @@
   "unlimited": false
  },
  "kc_maker_mid": {
-  "cash": 92.7926,
+  "cash": 122.7926,
   "closed": [
    {
     "ask": 0.988,
@@ -895117,14 +896068,170 @@
     "through": true,
     "ticker": "KXBNB15M-26DEC080915-15",
     "title": "BNB price up in next 15 mins? (Target Price: $446.38)"
+   },
+   {
+    "ask": 0.968,
+    "bid": 0.962,
+    "close": "2026-12-08T14:30:00Z",
+    "closed_at": "2026-12-08T14:32:50Z",
+    "cost": 9.63,
+    "entry": 0.963,
+    "entry_fee": 0.0,
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "front": true,
+    "minutes_left": 3.42,
+    "opened": "2026-12-08T14:26:36Z",
+    "outcome": "no",
+    "placed": "2026-12-08T14:26:36Z",
+    "pnl": 0.37,
+    "price": 0.963,
+    "price_source": "book",
+    "queue": 0,
+    "reason": "resolved",
+    "rs_pnl": {
+     "10": [
+      10.0,
+      0.3842,
+      1.0
+     ],
+     "100": [
+      100.0,
+      3.8422,
+      1.0
+     ],
+     "25": [
+      25.0,
+      0.9605,
+      1.0
+     ],
+     "50": [
+      50.0,
+      1.9211,
+      1.0
+     ]
+    },
+    "series": "KXDOGE15M",
+    "shares": 10.0,
+    "side": "no",
+    "spot_z": null,
+    "spot_z_usd": 1.81,
+    "strike": 0.049007,
+    "tape_complete": true,
+    "through": true,
+    "ticker": "KXDOGE15M-26DEC080930-30",
+    "title": "DOGE price up in next 15 mins? (Target Price: $0.0490075)"
+   },
+   {
+    "ask": 0.957,
+    "bid": 0.956,
+    "close": "2026-12-08T14:30:00Z",
+    "closed_at": "2026-12-08T14:32:50Z",
+    "cost": 9.56,
+    "entry": 0.956,
+    "entry_fee": 0.0,
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "front": false,
+    "minutes_left": 3.42,
+    "opened": "2026-12-08T14:26:37Z",
+    "outcome": "no",
+    "placed": "2026-12-08T14:26:37Z",
+    "pnl": 0.44,
+    "price": 0.956,
+    "price_source": "book",
+    "queue": 432.19,
+    "reason": "resolved",
+    "rs_pnl": {
+     "10": [
+      10.0,
+      0.4603,
+      1.0
+     ],
+     "100": [
+      100.0,
+      4.6025,
+      1.0
+     ],
+     "25": [
+      25.0,
+      1.1506,
+      1.0
+     ],
+     "50": [
+      50.0,
+      2.3013,
+      1.0
+     ]
+    },
+    "series": "KXETH15M",
+    "shares": 10.0,
+    "side": "no",
+    "spot_z": null,
+    "spot_z_usd": 1.51,
+    "strike": 1448.13,
+    "tape_complete": true,
+    "through": true,
+    "ticker": "KXETH15M-26DEC080930-30",
+    "title": "ETH price up in next 15 mins? (Target Price: $1,448.13)"
+   },
+   {
+    "ask": 0.991,
+    "bid": 0.99,
+    "close": "2026-12-08T14:30:00Z",
+    "closed_at": "2026-12-08T14:32:50Z",
+    "cost": 9.9,
+    "entry": 0.99,
+    "entry_fee": 0.0,
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "front": false,
+    "minutes_left": 3.42,
+    "opened": "2026-12-08T14:26:39Z",
+    "outcome": "no",
+    "placed": "2026-12-08T14:26:39Z",
+    "pnl": 0.1,
+    "price": 0.99,
+    "price_source": "book",
+    "queue": 176.0,
+    "reason": "resolved",
+    "rs_pnl": {
+     "10": [
+      10.0,
+      0.101,
+      1.0
+     ],
+     "100": [
+      100.0,
+      1.0101,
+      1.0
+     ],
+     "25": [
+      25.0,
+      0.2525,
+      1.0
+     ],
+     "50": [
+      50.0,
+      0.5051,
+      1.0
+     ]
+    },
+    "series": "KXSOL15M",
+    "shares": 10.0,
+    "side": "no",
+    "spot_z": null,
+    "spot_z_usd": 2.23,
+    "strike": 59.8737,
+    "tape_complete": true,
+    "through": true,
+    "ticker": "KXSOL15M-26DEC080930-30",
+    "title": "SOL price up in next 15 mins? (Target Price: $59.8737)"
    }
   ],
   "created": "2026-11-26T19:30:50Z",
   "deposited": 100.0,
   "done": [
-   "KXXRP15M-26DEC062215-15",
-   "KXBNB15M-26DEC062315-15",
-   "KXHYPE15M-26DEC062315-15",
    "KXSOL15M-26DEC062315-15",
    "KXBNB15M-26DEC062330-30",
    "KXBTC15M-26DEC062330-30",
@@ -895421,7 +896528,10 @@
    "KXBNB15M-26DEC080845-45",
    "KXBTC15M-26DEC080845-45",
    "KXXRP15M-26DEC080845-45",
-   "KXBNB15M-26DEC080915-15"
+   "KXBNB15M-26DEC080915-15",
+   "KXDOGE15M-26DEC080930-30",
+   "KXETH15M-26DEC080930-30",
+   "KXSOL15M-26DEC080930-30"
   ],
   "last_check": {
    "KXBNB15M": {
@@ -895483,71 +896593,10 @@
    }
   },
   "min_cash": 0.0,
-  "orders": {
-   "KXDOGE15M-26DEC080930-30": {
-    "ask": 0.968,
-    "bid": 0.962,
-    "close": "2026-12-08T14:30:00Z",
-    "cost": 9.63,
-    "front": true,
-    "minutes_left": 3.42,
-    "outcome": "no",
-    "placed": "2026-12-08T14:26:36Z",
-    "price": 0.963,
-    "queue": 0,
-    "series": "KXDOGE15M",
-    "shares": 10,
-    "side": "no",
-    "spot_z": null,
-    "spot_z_usd": 1.81,
-    "strike": 0.049007,
-    "ticker": "KXDOGE15M-26DEC080930-30",
-    "title": "DOGE price up in next 15 mins? (Target Price: $0.0490075)"
-   },
-   "KXETH15M-26DEC080930-30": {
-    "ask": 0.957,
-    "bid": 0.956,
-    "close": "2026-12-08T14:30:00Z",
-    "cost": 9.56,
-    "front": false,
-    "minutes_left": 3.42,
-    "outcome": "no",
-    "placed": "2026-12-08T14:26:37Z",
-    "price": 0.956,
-    "queue": 432.19,
-    "series": "KXETH15M",
-    "shares": 10,
-    "side": "no",
-    "spot_z": null,
-    "spot_z_usd": 1.51,
-    "strike": 1448.13,
-    "ticker": "KXETH15M-26DEC080930-30",
-    "title": "ETH price up in next 15 mins? (Target Price: $1,448.13)"
-   },
-   "KXSOL15M-26DEC080930-30": {
-    "ask": 0.991,
-    "bid": 0.99,
-    "close": "2026-12-08T14:30:00Z",
-    "cost": 9.9,
-    "front": false,
-    "minutes_left": 3.42,
-    "outcome": "no",
-    "placed": "2026-12-08T14:26:39Z",
-    "price": 0.99,
-    "queue": 176.0,
-    "series": "KXSOL15M",
-    "shares": 10,
-    "side": "no",
-    "spot_z": null,
-    "spot_z_usd": 2.23,
-    "strike": 59.8737,
-    "ticker": "KXSOL15M-26DEC080930-30",
-    "title": "SOL price up in next 15 mins? (Target Price: $59.8737)"
-   }
-  },
+  "orders": {},
   "peak_open_cost": 69.83,
   "positions": {},
-  "realized": 21.8826,
+  "realized": 22.7926,
   "refills": 0,
   "skipped_no_cash": 0,
   "start_cash": 100,
@@ -898057,7 +899106,7 @@
   "unlimited": false
  },
  "kc_maker_mid_fast": {
-  "cash": 201.6199,
+  "cash": 203.2699,
   "closed": [
    {
     "ask": 0.993,
@@ -1009190,17 +1010239,335 @@
     "through": true,
     "ticker": "KXSOL15M-26DEC080915-15",
     "title": "SOL price up in next 15 mins? (Target Price: $59.8405)"
+   },
+   {
+    "ask": 0.96,
+    "bid": 0.957,
+    "close": "2026-12-08T14:30:00Z",
+    "closed_at": "2026-12-08T14:32:50Z",
+    "cost": 9.58,
+    "entry": 0.958,
+    "entry_fee": 0.0,
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "fast": true,
+    "front": true,
+    "minutes_left": 5.48,
+    "opened": "2026-12-08T14:24:37Z",
+    "outcome": "no",
+    "placed": "2026-12-08T14:24:37Z",
+    "pnl": 0.42,
+    "price": 0.958,
+    "price_source": "book",
+    "queue": 0,
+    "reason": "resolved",
+    "rs_pnl": {
+     "10": [
+      10.0,
+      0.4384,
+      1.0
+     ],
+     "100": [
+      100.0,
+      4.3841,
+      1.0
+     ],
+     "25": [
+      25.0,
+      1.096,
+      1.0
+     ],
+     "50": [
+      50.0,
+      2.1921,
+      1.0
+     ]
+    },
+    "series": "KXDOGE15M",
+    "shares": 10.0,
+    "side": "no",
+    "spot_z": null,
+    "spot_z_usd": 1.66,
+    "strike": 0.049007,
+    "tape_complete": true,
+    "through": true,
+    "ticker": "KXDOGE15M-26DEC080930-30",
+    "title": "DOGE price up in next 15 mins? (Target Price: $0.0490075)"
+   },
+   {
+    "ask": 0.973,
+    "bid": 0.965,
+    "close": "2026-12-08T14:30:00Z",
+    "closed_at": "2026-12-08T14:32:50Z",
+    "cost": 9.66,
+    "entry": 0.966,
+    "entry_fee": 0.0,
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "fast": true,
+    "front": true,
+    "minutes_left": 4.96,
+    "opened": "2026-12-08T14:25:03Z",
+    "outcome": "no",
+    "placed": "2026-12-08T14:25:03Z",
+    "pnl": 0.34,
+    "price": 0.966,
+    "price_source": "book",
+    "queue": 0,
+    "reason": "resolved",
+    "rs_pnl": {
+     "10": [
+      10.0,
+      0.352,
+      1.0
+     ],
+     "100": [
+      100.0,
+      3.5197,
+      1.0
+     ],
+     "25": [
+      25.0,
+      0.8799,
+      1.0
+     ],
+     "50": [
+      50.0,
+      1.7598,
+      1.0
+     ]
+    },
+    "series": "KXBNB15M",
+    "shares": 10.0,
+    "side": "no",
+    "spot_z": null,
+    "spot_z_usd": 1.65,
+    "strike": 447.27,
+    "tape_complete": true,
+    "through": true,
+    "ticker": "KXBNB15M-26DEC080930-30",
+    "title": "BNB price up in next 15 mins? (Target Price: $447.27)"
+   },
+   {
+    "ask": 0.972,
+    "bid": 0.971,
+    "close": "2026-12-08T14:30:00Z",
+    "closed_at": "2026-12-08T14:32:50Z",
+    "cost": 9.71,
+    "entry": 0.971,
+    "entry_fee": 0.0,
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "fast": true,
+    "front": false,
+    "minutes_left": 4.96,
+    "opened": "2026-12-08T14:25:04Z",
+    "outcome": "no",
+    "placed": "2026-12-08T14:25:04Z",
+    "pnl": 0.29,
+    "price": 0.971,
+    "price_source": "book",
+    "queue": 1163.0,
+    "reason": "resolved",
+    "rs_pnl": {
+     "10": [
+      10.0,
+      0.2987,
+      1.0
+     ],
+     "100": [
+      100.0,
+      2.9866,
+      1.0
+     ],
+     "25": [
+      25.0,
+      0.7467,
+      1.0
+     ],
+     "50": [
+      50.0,
+      1.4933,
+      1.0
+     ]
+    },
+    "series": "KXETH15M",
+    "shares": 10.0,
+    "side": "no",
+    "spot_z": null,
+    "spot_z_usd": 1.83,
+    "strike": 1448.13,
+    "tape_complete": true,
+    "through": true,
+    "ticker": "KXETH15M-26DEC080930-30",
+    "title": "ETH price up in next 15 mins? (Target Price: $1,448.13)"
+   },
+   {
+    "ask": 0.977,
+    "bid": 0.976,
+    "close": "2026-12-08T14:30:00Z",
+    "closed_at": "2026-12-08T14:32:50Z",
+    "cost": 9.76,
+    "entry": 0.976,
+    "entry_fee": 0.0,
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "fast": true,
+    "front": false,
+    "minutes_left": 4.96,
+    "opened": "2026-12-08T14:25:05Z",
+    "outcome": "no",
+    "placed": "2026-12-08T14:25:05Z",
+    "pnl": 0.24,
+    "price": 0.976,
+    "price_source": "book",
+    "queue": 155.71,
+    "reason": "resolved",
+    "rs_pnl": {
+     "10": [
+      10.0,
+      0.2459,
+      1.0
+     ],
+     "100": [
+      100.0,
+      2.459,
+      1.0
+     ],
+     "25": [
+      25.0,
+      0.6148,
+      1.0
+     ],
+     "50": [
+      50.0,
+      1.2295,
+      1.0
+     ]
+    },
+    "series": "KXSOL15M",
+    "shares": 10.0,
+    "side": "no",
+    "spot_z": null,
+    "spot_z_usd": 1.92,
+    "strike": 59.8737,
+    "tape_complete": true,
+    "through": true,
+    "ticker": "KXSOL15M-26DEC080930-30",
+    "title": "SOL price up in next 15 mins? (Target Price: $59.8737)"
+   },
+   {
+    "ask": 0.972,
+    "bid": 0.971,
+    "close": "2026-12-08T14:30:00Z",
+    "closed_at": "2026-12-08T14:32:53Z",
+    "cost": 9.71,
+    "entry": 0.971,
+    "entry_fee": 0.0,
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "fast": true,
+    "front": false,
+    "minutes_left": 2.63,
+    "opened": "2026-12-08T14:27:23Z",
+    "outcome": "no",
+    "placed": "2026-12-08T14:27:23Z",
+    "pnl": 0.29,
+    "price": 0.971,
+    "price_source": "book",
+    "queue": 850.46,
+    "reason": "resolved",
+    "rs_pnl": {
+     "10": [
+      10.0,
+      0.2987,
+      1.0
+     ],
+     "100": [
+      100.0,
+      2.9866,
+      1.0
+     ],
+     "25": [
+      25.0,
+      0.7467,
+      1.0
+     ],
+     "50": [
+      50.0,
+      1.4933,
+      1.0
+     ]
+    },
+    "series": "KXBTC15M",
+    "shares": 10.0,
+    "side": "no",
+    "spot_z": null,
+    "spot_z_usd": 1.86,
+    "strike": 47616.35,
+    "tape_complete": true,
+    "through": true,
+    "ticker": "KXBTC15M-26DEC080930-30",
+    "title": "BTC price up in next 15 mins? (Target Price: $47,616.35)"
+   },
+   {
+    "ask": 0.994,
+    "bid": 0.992,
+    "close": "2026-12-08T14:30:00Z",
+    "closed_at": "2026-12-08T14:32:53Z",
+    "cost": 9.93,
+    "entry": 0.993,
+    "entry_fee": 0.0,
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "fast": true,
+    "front": true,
+    "minutes_left": 1.06,
+    "opened": "2026-12-08T14:29:05Z",
+    "outcome": "no",
+    "placed": "2026-12-08T14:29:05Z",
+    "pnl": 0.07,
+    "price": 0.993,
+    "price_source": "book",
+    "queue": 0,
+    "reason": "resolved",
+    "rs_pnl": {
+     "10": [
+      10.0,
+      0.0705,
+      1.0
+     ],
+     "100": [
+      100.0,
+      0.7049,
+      1.0
+     ],
+     "25": [
+      25.0,
+      0.1762,
+      1.0
+     ],
+     "50": [
+      50.0,
+      0.3525,
+      1.0
+     ]
+    },
+    "series": "KXXRP15M",
+    "shares": 10.0,
+    "side": "no",
+    "spot_z": null,
+    "spot_z_usd": 1.6,
+    "strike": 0.8012,
+    "tape_complete": true,
+    "through": true,
+    "ticker": "KXXRP15M-26DEC080930-30",
+    "title": "XRP price up in next 15 mins? (Target Price: $0.8012)"
    }
   ],
   "created": "2026-12-03T08:15:37Z",
   "deposited": 100.0,
   "done": [
-   "KXETH15M-26DEC071800-00",
-   "KXHYPE15M-26DEC071800-00",
-   "KXSOL15M-26DEC071815-15",
-   "KXBNB15M-26DEC071815-15",
-   "KXBTC15M-26DEC071815-15",
-   "KXETH15M-26DEC071815-15",
    "KXHYPE15M-26DEC071815-15",
    "KXBNB15M-26DEC071830-30",
    "KXBTC15M-26DEC071830-30",
@@ -1009494,15 +1010861,21 @@
    "KXHYPE15M-26DEC080915-15",
    "KXXRP15M-26DEC080915-15",
    "KXETH15M-26DEC080915-15",
-   "KXSOL15M-26DEC080915-15"
+   "KXSOL15M-26DEC080915-15",
+   "KXDOGE15M-26DEC080930-30",
+   "KXBNB15M-26DEC080930-30",
+   "KXETH15M-26DEC080930-30",
+   "KXSOL15M-26DEC080930-30",
+   "KXBTC15M-26DEC080930-30",
+   "KXXRP15M-26DEC080930-30"
   ],
-  "fast_bids": 2416,
+  "fast_bids": 2422,
   "last_check": {},
   "min_cash": 0.0,
   "orders": {},
   "peak_open_cost": 69.7,
   "positions": {},
-  "realized": 101.6199,
+  "realized": 103.2699,
   "refills": 0,
   "skipped_no_cash": 0,
   "start_cash": 100,
@@ -1015325,9 +1016698,10 @@
    "KXBRENT15M-26DEC080830-30",
    "KXBRENT15M-26DEC080845-45",
    "KXBRENT15M-26DEC080900-00",
-   "KXWTI15M-26DEC080915-15"
+   "KXWTI15M-26DEC080915-15",
+   "KXWTI15M-26DEC080930-30"
   ],
-  "fast_bids": 130,
+  "fast_bids": 131,
   "last_check": {},
   "min_cash": 0.0,
   "orders": {},
@@ -1015337,7 +1016711,7 @@
   "refills": 0,
   "skipped_no_cash": 0,
   "start_cash": 100,
-  "unfilled": 58,
+  "unfilled": 59,
   "unfilled_log": [
    {
     "price": 0.97,
@@ -1015627,6 +1017001,11 @@
    {
     "price": 0.96,
     "ticker": "KXBRENT15M-26DEC080845-45",
+    "won": true
+   },
+   {
+    "price": 0.991,
+    "ticker": "KXWTI15M-26DEC080930-30",
     "won": true
    }
   ],
@@ -1016801,9 +1018180,10 @@
    "KXWTI15M-26DEC080745-45",
    "KXBRENT15M-26DEC080845-45",
    "KXBRENT15M-26DEC080900-00",
-   "KXWTI15M-26DEC080915-15"
+   "KXWTI15M-26DEC080915-15",
+   "KXWTI15M-26DEC080930-30"
   ],
-  "fast_bids": 29,
+  "fast_bids": 30,
   "last_check": {},
   "min_cash": 0.0,
   "orders": {},
@@ -1016813,7 +1018193,7 @@
   "refills": 0,
   "skipped_no_cash": 0,
   "start_cash": 100,
-  "unfilled": 8,
+  "unfilled": 9,
   "unfilled_log": [
    {
     "price": 0.98,
@@ -1016854,12 +1018234,17 @@
     "price": 0.96,
     "ticker": "KXBRENT15M-26DEC080845-45",
     "won": true
+   },
+   {
+    "price": 0.991,
+    "ticker": "KXWTI15M-26DEC080930-30",
+    "won": true
    }
   ],
   "unlimited": false
  },
  "kc_maker_pct": {
-  "cash": 151.47632,
+  "cash": 253.47632,
   "closed": [
    {
     "ask": 0.961,
@@ -1143532,15 +1144917,219 @@
     "through": true,
     "ticker": "KXBNB15M-26DEC080915-15",
     "title": "BNB price up in next 15 mins? (Target Price: $446.38)"
+   },
+   {
+    "ask": 0.976,
+    "bid": 0.975,
+    "close": "2026-12-08T14:30:00Z",
+    "closed_at": "2026-12-08T14:32:53Z",
+    "cost": 24.375,
+    "entry": 0.975,
+    "entry_fee": 0.0,
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "front": false,
+    "minutes_left": 3.42,
+    "opened": "2026-12-08T14:26:35Z",
+    "outcome": "no",
+    "placed": "2026-12-08T14:26:35Z",
+    "pnl": 0.625,
+    "price": 0.975,
+    "price_source": "book",
+    "queue": 4.0,
+    "reason": "resolved",
+    "rs_pnl": {
+     "10": [
+      10.0,
+      0.2564,
+      1.0
+     ],
+     "100": [
+      100.0,
+      2.5641,
+      1.0
+     ],
+     "25": [
+      25.0,
+      0.641,
+      1.0
+     ],
+     "50": [
+      50.0,
+      1.2821,
+      1.0
+     ]
+    },
+    "series": "KXBNB15M",
+    "shares": 25.0,
+    "side": "no",
+    "spot_z": null,
+    "strike": 447.27,
+    "tape_complete": true,
+    "through": true,
+    "ticker": "KXBNB15M-26DEC080930-30",
+    "title": "BNB price up in next 15 mins? (Target Price: $447.27)"
+   },
+   {
+    "ask": 0.968,
+    "bid": 0.962,
+    "close": "2026-12-08T14:30:00Z",
+    "closed_at": "2026-12-08T14:32:53Z",
+    "cost": 25.038,
+    "entry": 0.963,
+    "entry_fee": 0.0,
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "front": true,
+    "minutes_left": 3.42,
+    "opened": "2026-12-08T14:26:36Z",
+    "outcome": "no",
+    "placed": "2026-12-08T14:26:36Z",
+    "pnl": 0.962,
+    "price": 0.963,
+    "price_source": "book",
+    "queue": 0,
+    "reason": "resolved",
+    "rs_pnl": {
+     "10": [
+      10.0,
+      0.3842,
+      1.0
+     ],
+     "100": [
+      100.0,
+      3.8422,
+      1.0
+     ],
+     "25": [
+      25.0,
+      0.9605,
+      1.0
+     ],
+     "50": [
+      50.0,
+      1.9211,
+      1.0
+     ]
+    },
+    "series": "KXDOGE15M",
+    "shares": 26.0,
+    "side": "no",
+    "spot_z": null,
+    "strike": 0.049007,
+    "tape_complete": true,
+    "through": true,
+    "ticker": "KXDOGE15M-26DEC080930-30",
+    "title": "DOGE price up in next 15 mins? (Target Price: $0.0490075)"
+   },
+   {
+    "ask": 0.957,
+    "bid": 0.956,
+    "close": "2026-12-08T14:30:00Z",
+    "closed_at": "2026-12-08T14:32:53Z",
+    "cost": 24.856,
+    "entry": 0.956,
+    "entry_fee": 0.0,
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "front": false,
+    "minutes_left": 3.42,
+    "opened": "2026-12-08T14:26:37Z",
+    "outcome": "no",
+    "placed": "2026-12-08T14:26:37Z",
+    "pnl": 1.144,
+    "price": 0.956,
+    "price_source": "book",
+    "queue": 432.19,
+    "reason": "resolved",
+    "rs_pnl": {
+     "10": [
+      10.0,
+      0.4603,
+      1.0
+     ],
+     "100": [
+      100.0,
+      4.6025,
+      1.0
+     ],
+     "25": [
+      25.0,
+      1.1506,
+      1.0
+     ],
+     "50": [
+      50.0,
+      2.3013,
+      1.0
+     ]
+    },
+    "series": "KXETH15M",
+    "shares": 26.0,
+    "side": "no",
+    "spot_z": null,
+    "strike": 1448.13,
+    "tape_complete": true,
+    "through": true,
+    "ticker": "KXETH15M-26DEC080930-30",
+    "title": "ETH price up in next 15 mins? (Target Price: $1,448.13)"
+   },
+   {
+    "ask": 0.991,
+    "bid": 0.99,
+    "close": "2026-12-08T14:30:00Z",
+    "closed_at": "2026-12-08T14:32:53Z",
+    "cost": 24.75,
+    "entry": 0.99,
+    "entry_fee": 0.0,
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "front": false,
+    "minutes_left": 3.42,
+    "opened": "2026-12-08T14:26:39Z",
+    "outcome": "no",
+    "placed": "2026-12-08T14:26:39Z",
+    "pnl": 0.25,
+    "price": 0.99,
+    "price_source": "book",
+    "queue": 176.0,
+    "reason": "resolved",
+    "rs_pnl": {
+     "10": [
+      10.0,
+      0.101,
+      1.0
+     ],
+     "100": [
+      100.0,
+      1.0101,
+      1.0
+     ],
+     "25": [
+      25.0,
+      0.2525,
+      1.0
+     ],
+     "50": [
+      50.0,
+      0.5051,
+      1.0
+     ]
+    },
+    "series": "KXSOL15M",
+    "shares": 25.0,
+    "side": "no",
+    "spot_z": null,
+    "strike": 59.8737,
+    "tape_complete": true,
+    "through": true,
+    "ticker": "KXSOL15M-26DEC080930-30",
+    "title": "SOL price up in next 15 mins? (Target Price: $59.8737)"
    }
   ],
   "created": "2026-11-27T12:25:24Z",
   "deposited": 250.0,
   "done": [
-   "KXHYPE15M-26DEC070545-45",
-   "KXSOL15M-26DEC070545-45",
-   "KXXRP15M-26DEC070545-45",
-   "KXXRP15M-26DEC070630-30",
    "KXDOGE15M-26DEC070645-45",
    "KXSOL15M-26DEC070645-45",
    "KXBNB15M-26DEC070700-00",
@@ -1143836,7 +1145425,11 @@
    "KXBNB15M-26DEC080845-45",
    "KXBTC15M-26DEC080845-45",
    "KXXRP15M-26DEC080845-45",
-   "KXBNB15M-26DEC080915-15"
+   "KXBNB15M-26DEC080915-15",
+   "KXBNB15M-26DEC080930-30",
+   "KXDOGE15M-26DEC080930-30",
+   "KXETH15M-26DEC080930-30",
+   "KXSOL15M-26DEC080930-30"
   ],
   "last_check": {
    "KXBNB15M": {
@@ -1143897,87 +1145490,10 @@
    }
   },
   "min_cash": 0.0,
-  "orders": {
-   "KXBNB15M-26DEC080930-30": {
-    "ask": 0.976,
-    "bid": 0.975,
-    "close": "2026-12-08T14:30:00Z",
-    "cost": 24.375,
-    "front": false,
-    "minutes_left": 3.42,
-    "outcome": "no",
-    "placed": "2026-12-08T14:26:35Z",
-    "price": 0.975,
-    "queue": 4.0,
-    "series": "KXBNB15M",
-    "shares": 25,
-    "side": "no",
-    "spot_z": null,
-    "strike": 447.27,
-    "ticker": "KXBNB15M-26DEC080930-30",
-    "title": "BNB price up in next 15 mins? (Target Price: $447.27)"
-   },
-   "KXDOGE15M-26DEC080930-30": {
-    "ask": 0.968,
-    "bid": 0.962,
-    "close": "2026-12-08T14:30:00Z",
-    "cost": 25.038,
-    "front": true,
-    "minutes_left": 3.42,
-    "outcome": "no",
-    "placed": "2026-12-08T14:26:36Z",
-    "price": 0.963,
-    "queue": 0,
-    "series": "KXDOGE15M",
-    "shares": 26,
-    "side": "no",
-    "spot_z": null,
-    "strike": 0.049007,
-    "ticker": "KXDOGE15M-26DEC080930-30",
-    "title": "DOGE price up in next 15 mins? (Target Price: $0.0490075)"
-   },
-   "KXETH15M-26DEC080930-30": {
-    "ask": 0.957,
-    "bid": 0.956,
-    "close": "2026-12-08T14:30:00Z",
-    "cost": 24.856,
-    "front": false,
-    "minutes_left": 3.42,
-    "outcome": "no",
-    "placed": "2026-12-08T14:26:37Z",
-    "price": 0.956,
-    "queue": 432.19,
-    "series": "KXETH15M",
-    "shares": 26,
-    "side": "no",
-    "spot_z": null,
-    "strike": 1448.13,
-    "ticker": "KXETH15M-26DEC080930-30",
-    "title": "ETH price up in next 15 mins? (Target Price: $1,448.13)"
-   },
-   "KXSOL15M-26DEC080930-30": {
-    "ask": 0.991,
-    "bid": 0.99,
-    "close": "2026-12-08T14:30:00Z",
-    "cost": 24.75,
-    "front": false,
-    "minutes_left": 3.42,
-    "outcome": "no",
-    "placed": "2026-12-08T14:26:39Z",
-    "price": 0.99,
-    "queue": 176.0,
-    "series": "KXSOL15M",
-    "shares": 25,
-    "side": "no",
-    "spot_z": null,
-    "strike": 59.8737,
-    "ticker": "KXSOL15M-26DEC080930-30",
-    "title": "SOL price up in next 15 mins? (Target Price: $59.8737)"
-   }
-  },
+  "orders": {},
   "peak_open_cost": 216.411,
   "positions": {},
-  "realized": 0.49532,
+  "realized": 3.47632,
   "refills": 0,
   "skipped_no_cash": 0,
   "start_cash": 250,
@@ -1319046,7 +1320562,7 @@
   "unlimited": false
  },
  "kc_maker_safe_kprice": {
-  "cash": 146.07368,
+  "cash": 156.07368,
   "closed": [
    {
     "ask": 0.998,
@@ -1415189,12 +1416705,64 @@
     "through": true,
     "ticker": "KXBTC15M-26DEC080845-45",
     "title": "BTC price up in next 15 mins? (Target Price: $47,416.38)"
+   },
+   {
+    "ask": 0.991,
+    "bid": 0.99,
+    "close": "2026-12-08T14:30:00Z",
+    "closed_at": "2026-12-08T14:32:53Z",
+    "cost": 9.9,
+    "entry": 0.99,
+    "entry_fee": 0.0,
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "front": false,
+    "kalshi_z": 2.01,
+    "minutes_left": 3.42,
+    "opened": "2026-12-08T14:26:39Z",
+    "outcome": "no",
+    "placed": "2026-12-08T14:26:39Z",
+    "pnl": 0.1,
+    "price": 0.99,
+    "price_source": "book",
+    "queue": 176.0,
+    "reason": "resolved",
+    "rs_pnl": {
+     "10": [
+      10.0,
+      0.101,
+      1.0
+     ],
+     "100": [
+      100.0,
+      1.0101,
+      1.0
+     ],
+     "25": [
+      25.0,
+      0.2525,
+      1.0
+     ],
+     "50": [
+      50.0,
+      0.5051,
+      1.0
+     ]
+    },
+    "series": "KXSOL15M",
+    "shares": 10.0,
+    "side": "no",
+    "spot_z": null,
+    "strike": 59.8737,
+    "tape_complete": true,
+    "through": true,
+    "ticker": "KXSOL15M-26DEC080930-30",
+    "title": "SOL price up in next 15 mins? (Target Price: $59.8737)"
    }
   ],
   "created": "2026-11-19T11:55:21Z",
   "deposited": 100.0,
   "done": [
-   "KXBNB15M-26DEC060145-45",
    "KXETH15M-26DEC060230-30",
    "KXHYPE15M-26DEC060230-30",
    "KXHYPE15M-26DEC060300-00",
@@ -1415493,7 +1417061,8 @@
    "KXBTC15M-26DEC080815-15",
    "KXHYPE15M-26DEC080815-15",
    "KXBNB15M-26DEC080845-45",
-   "KXBTC15M-26DEC080845-45"
+   "KXBTC15M-26DEC080845-45",
+   "KXSOL15M-26DEC080930-30"
   ],
   "last_check": {
    "KXBNB15M": {
@@ -1415557,31 +1417126,10 @@
    }
   },
   "min_cash": 0.0,
-  "orders": {
-   "KXSOL15M-26DEC080930-30": {
-    "ask": 0.991,
-    "bid": 0.99,
-    "close": "2026-12-08T14:30:00Z",
-    "cost": 9.9,
-    "front": false,
-    "kalshi_z": 2.01,
-    "minutes_left": 3.42,
-    "outcome": "no",
-    "placed": "2026-12-08T14:26:39Z",
-    "price": 0.99,
-    "queue": 176.0,
-    "series": "KXSOL15M",
-    "shares": 10,
-    "side": "no",
-    "spot_z": null,
-    "strike": 59.8737,
-    "ticker": "KXSOL15M-26DEC080930-30",
-    "title": "SOL price up in next 15 mins? (Target Price: $59.8737)"
-   }
-  },
+  "orders": {},
   "peak_open_cost": 69.83,
   "positions": {},
-  "realized": 55.97368,
+  "realized": 56.07368,
   "refills": 0,
   "skipped_no_cash": 0,
   "start_cash": 100,
@@ -1565492,7 +1567040,7 @@
   "unlimited": false
  },
  "kc_maker_safe_usd_new": {
-  "cash": 99.037,
+  "cash": 109.037,
   "closed": [
    {
     "ask": 0.999,
@@ -1577418,12 +1578966,64 @@
     "through": true,
     "ticker": "KXZEC15M-26DEC080830-30",
     "title": "ZEC price up in next 15 mins? (Target Price: $751.2025)"
+   },
+   {
+    "ask": 0.995,
+    "bid": 0.994,
+    "close": "2026-12-08T14:30:00Z",
+    "closed_at": "2026-12-08T14:32:53Z",
+    "cost": 9.94,
+    "entry": 0.994,
+    "entry_fee": 0.0,
+    "exit": 1.0,
+    "exit_fee": 0.0,
+    "front": false,
+    "minutes_left": 3.42,
+    "opened": "2026-12-08T14:26:38Z",
+    "outcome": "yes",
+    "placed": "2026-12-08T14:26:38Z",
+    "pnl": 0.06,
+    "price": 0.994,
+    "price_source": "book",
+    "queue": 80.84,
+    "reason": "resolved",
+    "rs_pnl": {
+     "10": [
+      10.0,
+      0.0604,
+      1.0
+     ],
+     "100": [
+      100.0,
+      0.6036,
+      1.0
+     ],
+     "25": [
+      25.0,
+      0.1509,
+      1.0
+     ],
+     "50": [
+      50.0,
+      0.3018,
+      1.0
+     ]
+    },
+    "series": "KXNEAR15M",
+    "shares": 10.0,
+    "side": "yes",
+    "spot_z": 2.73,
+    "spot_z_usd": 2.54,
+    "strike": 2.9427,
+    "tape_complete": true,
+    "through": false,
+    "ticker": "KXNEAR15M-26DEC080930-30",
+    "title": "NEAR price up in next 15 mins? (Target Price: $2.9427)"
    }
   ],
   "created": "2026-11-27T19:33:38Z",
   "deposited": 100.0,
   "done": [
-   "KXZEC15M-26NOV272030-30",
    "KXNEAR15M-26NOV280015-15",
    "KXZEC15M-26NOV280015-15",
    "KXNEAR15M-26NOV280130-30",
@@ -1577722,7 +1579322,8 @@
    "KXZEC15M-26DEC080230-30",
    "KXNEAR15M-26DEC080545-45",
    "KXNEAR15M-26DEC080800-00",
-   "KXZEC15M-26DEC080830-30"
+   "KXZEC15M-26DEC080830-30",
+   "KXNEAR15M-26DEC080930-30"
   ],
   "last_check": {
    "KXNEAR15M": {
@@ -1577743,31 +1579344,10 @@
    }
   },
   "min_cash": 0.0,
-  "orders": {
-   "KXNEAR15M-26DEC080930-30": {
-    "ask": 0.995,
-    "bid": 0.994,
-    "close": "2026-12-08T14:30:00Z",
-    "cost": 9.94,
-    "front": false,
-    "minutes_left": 3.42,
-    "outcome": "yes",
-    "placed": "2026-12-08T14:26:38Z",
-    "price": 0.994,
-    "queue": 80.84,
-    "series": "KXNEAR15M",
-    "shares": 10,
-    "side": "yes",
-    "spot_z": 2.73,
-    "spot_z_usd": 2.54,
-    "strike": 2.9427,
-    "ticker": "KXNEAR15M-26DEC080930-30",
-    "title": "NEAR price up in next 15 mins? (Target Price: $2.9427)"
-   }
-  },
+  "orders": {},
   "peak_open_cost": 19.96,
   "positions": {},
-  "realized": 8.977,
+  "realized": 9.037,
   "refills": 0,
   "skipped_no_cash": 0,
   "start_cash": 100,
@@ -1617072,7 +1618652,7 @@
   "skipped_no_cash": 17,
   "start_cash": 20,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching his 80 open positions. Last new one seen: 2026-12-06.",
    "skips": {}
   },
@@ -1618213,7 +1619793,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching his 80 open positions. Last new one seen: 2026-12-06.",
    "skips": {}
   },
@@ -1649980,10 +1651560,10 @@
   "skipped_no_cash": 48,
   "start_cash": 100,
   "status": {
-   "at": "2026-12-08T14:03:47Z",
-   "msg": "7 markets matched its rules, bought 0",
+   "at": "2026-12-08T14:33:22Z",
+   "msg": "6 markets matched its rules, bought 0",
    "skips": {
-    "already holds this market": 7
+    "already holds this market": 6
    }
   },
   "unlimited": false
@@ -1651518,7 +1653098,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching his 80 open positions. Last new one seen: 2026-12-06.",
    "skips": {}
   },
@@ -1652563,7 +1654143,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching his 80 open positions. Last new one seen: 2026-12-06.",
    "skips": {}
   },
@@ -1658942,7 +1660522,7 @@
   "skipped_no_cash": 0,
   "start_cash": 100,
   "status": {
-   "at": "2026-12-08T14:17:32Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "0 markets matched its rules, bought 0",
    "skips": {}
   },
@@ -1722835,7 +1724415,7 @@
   "skipped_no_cash": 0,
   "start_cash": 100,
   "status": {
-   "at": "2026-12-08T14:03:47Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "0 markets matched its rules, bought 0",
    "skips": {}
   },
@@ -1736129,9 +1737709,9 @@
    "markets_in_window": 15,
    "open_matches": 56,
    "signals": 0,
-   "ts": "2026-12-08T14:26:40Z"
+   "ts": "2026-12-08T14:33:05Z"
   },
-  "last_scan": "2026-12-08T14:26:40Z",
+  "last_scan": "2026-12-08T14:33:05Z",
   "min_cash": 0.0,
   "missed_price": 46,
   "orders": {
@@ -1736185,6 +1737765,7 @@
     "ask": 0.68,
     "bid": 0.67,
     "chance": 0.68,
+    "checked": "2026-12-08T14:33:04Z",
     "close": "2026-12-08T16:22:34Z",
     "cost": 25.03,
     "entry": 0.68,
@@ -1736276,6 +1737857,7 @@
     "ask": 0.67,
     "bid": 0.66,
     "chance": 0.67,
+    "checked": "2026-12-08T14:33:04Z",
     "close": "2026-12-08T16:22:34Z",
     "cost": 25.37,
     "entry": 0.67,
@@ -1737124,9 +1738706,9 @@
    "markets_in_window": 0,
    "open_matches": 56,
    "signals": 0,
-   "ts": "2026-12-08T14:26:40Z"
+   "ts": "2026-12-08T14:33:05Z"
   },
-  "last_scan": "2026-12-08T14:26:40Z",
+  "last_scan": "2026-12-08T14:33:05Z",
   "min_cash": 0.0,
   "orders": {},
   "peak_open_cost": 0.0,
@@ -1737164,9 +1738746,9 @@
   "done": [],
   "last_check": {
    "markets_in_window": 0,
-   "ts": "2026-12-08T13:33:12Z"
+   "ts": "2026-12-08T14:33:04Z"
   },
-  "last_scan": "2026-12-08T13:33:12Z",
+  "last_scan": "2026-12-08T14:33:04Z",
   "min_cash": 0.0,
   "orders": {},
   "peak_open_cost": 0.0,
@@ -1740919,7 +1742501,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 9 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1741152,7 +1742734,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 9 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1744275,7 +1745857,7 @@
   "skipped_split": 10,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 1379 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1751364,8 +1752946,8 @@
   "skipped_split": 267,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
-   "msg": "Watching 1029 open positions of this wallet; 1 new since the last check. Watching since 2026-11-08.",
+   "at": "2026-12-08T14:33:22Z",
+   "msg": "Watching 1029 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
   "unlimited": true
@@ -1752093,7 +1753675,7 @@
   "skipped_split": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 107 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1752766,7 +1754348,7 @@
   "skipped_split": 11,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 43 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1754039,7 +1755621,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 76 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1768300,7 +1769882,7 @@
   "skipped_split": 125,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 3802 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1769939,7 +1771521,7 @@
   "skipped_split": 9,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 38 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1790021,16 +1791603,18 @@
   },
   "realized": -46.819894,
   "refills": 0,
-  "skipped_cap": 15273,
+  "skipped_cap": 15275,
   "skipped_chase": 115,
   "skipped_no_cash": 0,
   "skipped_other_side": 1,
   "skipped_split": 2059,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
-   "msg": "Watching 3999 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
-   "skips": {}
+   "at": "2026-12-08T14:33:22Z",
+   "msg": "Watching 3999 open positions of this wallet; 2 new since the last check. Watching since 2026-11-08.",
+   "skips": {
+    "daily copy limit reached": 2
+   }
   },
   "unlimited": true
  },
@@ -1792647,7 +1794231,7 @@
   "skipped_split": 56,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 430 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1794151,7 +1795735,7 @@
   "skipped_split": 8,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 29 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1795178,7 +1796762,7 @@
   "skipped_split": 6,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 175 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1796171,7 +1797755,7 @@
   "skipped_split": 5,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 73 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1798705,7 +1800289,7 @@
   "skipped_split": 6,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 72 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1799923,7 +1801507,7 @@
   "skipped_split": 1,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 226 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1799993,7 +1801577,7 @@
   "skipped_split": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 415 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1803100,7 +1804684,7 @@
   "skipped_split": 2,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 198 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1803762,7 +1805346,7 @@
   "skipped_split": 17,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 30 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1804506,7 +1806090,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 4 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1809345,7 +1810929,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 910 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1811658,7 +1813242,7 @@
   "skipped_split": 31,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 65 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1811756,7 +1813340,7 @@
   "skipped_split": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 41 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1813878,7 +1815462,7 @@
   "skipped_split": 18,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 227 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1820467,8 +1822051,8 @@
   "skipped_split": 61,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
-   "msg": "Watching 1189 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
+   "at": "2026-12-08T14:33:22Z",
+   "msg": "Watching 1188 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
   "unlimited": true
@@ -1820903,7 +1822487,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 89 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1821018,7 +1822602,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 122 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1821943,7 +1823527,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 124 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1825665,7 +1827249,7 @@
   "skipped_split": 30,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 1448 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1825688,7 +1827272,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 19 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1826799,7 +1828383,7 @@
   "skipped_split": 56,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 921 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1835841,7 +1837425,7 @@
   "skipped_split": 114,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 227 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1837451,7 +1839035,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 68 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1837714,7 +1839298,7 @@
   "skipped_split": 1,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 57 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1856972,7 +1858556,7 @@
   "skipped_split": 623,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 131 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1859016,7 +1860600,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 50 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1864655,7 +1866239,7 @@
   "skipped_split": 13,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 33 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1864890,7 +1866474,7 @@
   "skipped_split": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 5 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1865749,7 +1867333,7 @@
   "skipped_split": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 392 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1865820,7 +1867404,7 @@
   "skipped_split": 3,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 101 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1869632,7 +1871216,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 9 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1870111,7 +1871695,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 9 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1873925,7 +1875509,7 @@
   "skipped_split": 10,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 1379 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1881599,8 +1883183,8 @@
   "skipped_split": 267,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
-   "msg": "Watching 1029 open positions of this wallet; 1 new since the last check. Watching since 2026-11-08.",
+   "at": "2026-12-08T14:33:22Z",
+   "msg": "Watching 1029 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
   "unlimited": true
@@ -1882737,7 +1884321,7 @@
   "skipped_split": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 107 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1884244,7 +1885828,7 @@
   "skipped_split": 11,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 43 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1886294,7 +1887878,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 76 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1901219,7 +1902803,7 @@
   "skipped_split": 125,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 3802 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1903912,7 +1905496,7 @@
   "skipped_split": 9,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 38 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1925190,16 +1926774,18 @@
   },
   "realized": -43.927356,
   "refills": 0,
-  "skipped_cap": 15102,
+  "skipped_cap": 15104,
   "skipped_chase": 112,
   "skipped_no_cash": 0,
   "skipped_other_side": 2,
   "skipped_split": 2059,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
-   "msg": "Watching 3999 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
-   "skips": {}
+   "at": "2026-12-08T14:33:22Z",
+   "msg": "Watching 3999 open positions of this wallet; 2 new since the last check. Watching since 2026-11-08.",
+   "skips": {
+    "daily copy limit reached": 2
+   }
   },
   "unlimited": true
  },
@@ -1928577,7 +1930163,7 @@
   "skipped_split": 56,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 430 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1930459,7 +1932045,7 @@
   "skipped_split": 8,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 29 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1932120,7 +1933706,7 @@
   "skipped_split": 6,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 175 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1933423,7 +1935009,7 @@
   "skipped_split": 5,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 73 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1937320,7 +1938906,7 @@
   "skipped_split": 6,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 72 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1939172,7 +1940758,7 @@
   "skipped_split": 1,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 226 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1939878,7 +1941464,7 @@
   "skipped_split": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 415 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1944446,7 +1946032,7 @@
   "skipped_split": 2,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 198 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1945923,7 +1947509,7 @@
   "skipped_split": 17,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 30 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1947139,7 +1948725,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 4 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1953565,7 +1955151,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 910 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1956667,7 +1958253,7 @@
   "skipped_split": 31,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 65 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1956985,7 +1958571,7 @@
   "skipped_split": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 41 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1959507,7 +1961093,7 @@
   "skipped_split": 18,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 227 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1966459,8 +1968045,8 @@
   "skipped_split": 61,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
-   "msg": "Watching 1189 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
+   "at": "2026-12-08T14:33:22Z",
+   "msg": "Watching 1188 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
   "unlimited": true
@@ -1968230,7 +1969816,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 89 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1968750,7 +1970336,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 122 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1970128,7 +1971714,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 124 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1973931,7 +1975517,7 @@
   "skipped_split": 30,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 1448 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1973970,7 +1975556,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 19 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1976458,7 +1978044,7 @@
   "skipped_split": 56,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 921 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1986005,7 +1987591,7 @@
   "skipped_split": 114,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 227 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1988486,7 +1990072,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 68 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -1989636,7 +1991222,7 @@
   "skipped_split": 1,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 57 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -2010383,7 +2011969,7 @@
   "skipped_split": 623,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 131 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -2012574,7 +2014160,7 @@
   "skipped_no_cash": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 50 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -2018150,7 +2019736,7 @@
   "skipped_split": 13,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 33 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -2018687,7 +2020273,7 @@
   "skipped_split": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 5 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -2020252,7 +2021838,7 @@
   "skipped_split": 0,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 392 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -2021981,7 +2023567,7 @@
   "skipped_split": 3,
   "start_cash": null,
   "status": {
-   "at": "2026-12-08T14:26:41Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "Watching 101 open positions of this wallet; 0 new since the last check. Watching since 2026-11-08.",
    "skips": {}
   },
@@ -2022976,7 +2024562,7 @@
   "skipped_no_cash": 0,
   "start_cash": 100,
   "status": {
-   "at": "2026-12-08T14:03:47Z",
+   "at": "2026-12-08T14:33:22Z",
    "msg": "0 markets matched its rules, bought 0",
    "skips": {}
   },
