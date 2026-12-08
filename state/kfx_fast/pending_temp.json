@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-08T11:44:11Z",
- "last_window": "2026-12-08T11:45:00Z",
- "looks": 1624,
+ "last_look": "2026-12-08T11:59:20Z",
+ "last_window": "2026-12-08T12:00:00Z",
+ "looks": 1645,
  "orders": {
   "KXTEMPLAXHS-26DEC0806-T50.99": {
    "ask": 0.99,
@@ -68,6 +68,28 @@
    "title": "Will the temp in New York City be above 36.99\u00b0 on Dec 8, 2026 at 5am EST? (37\u00b0 or above)",
    "wx_age_s": 154,
    "wx_z": 2.32
+  },
+  "KXTEMPNYCHS-26DEC0807-T36.99": {
+   "ask": 0.99,
+   "bid": 0.98,
+   "close": "2026-12-08T12:00:00Z",
+   "cost": 9.8,
+   "fast": true,
+   "front": false,
+   "minutes_left": 3.69,
+   "outcome": "no",
+   "placed": "2026-12-08T11:56:29Z",
+   "price": 0.98,
+   "queue": 874.82,
+   "series": "KXTEMPNYCHS",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 36.99,
+   "ticker": "KXTEMPNYCHS-26DEC0807-T36.99",
+   "title": "Will the temp in New York City be above 36.99\u00b0 on Dec 8, 2026 at 7am EST? (37\u00b0 or above)",
+   "wx_age_s": 150,
+   "wx_z": 3.15
   }
  }
 }
