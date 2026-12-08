@@ -128,16 +128,10 @@
   "2026-12-08": {
    "failed": 0,
    "muted": 49,
-   "sent": 6
+   "sent": 7
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[yes_fav_85_95] bought 2 (practice money)",
-   "track": "yes_fav_85_95",
-   "ts": "2026-11-26T05:04:56Z"
-  },
   {
    "result": "sent",
    "title": "Paper top 10",
@@ -1331,6 +1325,12 @@
    "title": "Paper top 10",
    "track": null,
    "ts": "2026-12-08T05:11:52Z"
+  },
+  {
+   "result": "sent",
+   "title": "Paper top 10",
+   "track": null,
+   "ts": "2026-12-08T07:21:50Z"
   }
  ]
 }
