@@ -5153,6 +5153,19 @@
    "verdict": "Promising, needs more bets",
    "status": "open",
    "src": "k15x.py oil, backtest/oilskip.md"
+  },
+  {
+   "id": "nasdaq_noise_filter_intraday_trend_forum_post_the_unseen_yea",
+   "date": "2026-12-08",
+   "what": "Nasdaq noise-filter intraday trend (forum post), the unseen years 2011-2019",
+   "tries": 5,
+   "bets": 1542,
+   "groups": 1542,
+   "per100": 11.8,
+   "floor100": -2.47,
+   "verdict": "Promising, needs more bets",
+   "status": "lead",
+   "src": "outside/nastrend.py run, backtest/nastrend.md"
   }
  ]
 }
