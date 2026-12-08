@@ -591,6 +591,68 @@ def dry(arg=None):
             P(f"  {tk} {o['side']} {o['price'] * 100:.0f}c x{o['shares']} (best bid {o['bid'] * 100:.0f}c, ask {o['ask'] * 100:.0f}c, "
               f"{o['minutes_left']} min left, cushion {o.get('wx_z')}, reading {o.get('wx_age_s')} s old, queue {o['queue']})")
 
+def livecheck(arg=None):
+    """Jan, 8 Dec: "check why weather is trading so little". Downloads the newest hours (fetch + 3 days of the feed's
+    arrival times), then replays the cards' exact rule on the hours the live cards ran and puts it next to what
+    kc_maker_temp / kc_maker_temp_slow really bid (state/tracks.json): which rungs history would have bet, which the
+    live loop bid, which it missed, and how many bets really traded."""
+    if arg != "nofetch":
+        fetch()
+        lat("3")
+    import pickle
+    for s in SERIES:     # the tables are cached: drop them so the new hours are in
+        p = os.path.join(CACHE, f"table3_{s}.pkl")
+        if os.path.exists(p):
+            os.remove(p)
+    tracks = json.load(open(os.path.join(k15x.ROOT, "state", "tracks.json")))
+    import calendar
+    t0 = calendar.timegm((2026, 12, 7, 13, 0, 0))     # the cards' first live look
+    t1 = int(time.time()) - 3 * 3600
+    for card, cush in (("kc_maker_temp", "feed"), ("kc_maker_temp_slow", "kalshi")):
+        tr = tracks.get(card) or {}
+        live = set(tr.get("done") or []) | {c.get("ticker") for c in tr.get("closed") or []}
+        filled = {c.get("ticker") for c in tr.get("closed") or []}
+        P(f"\n===== {card} (cushion on {cush}), hours closing {k15x.iso(t0)} to {k15x.iso(t1)}")
+        tot = {"h": 0, "hf": 0, "l": 0, "lf": 0, "both": 0}
+        for sr in SERIES:
+            tabs = [w for w in table(sr) if t0 <= w["close"] <= t1]
+            rows = rows_of(tabs, 5, 1, 0.95, 2.3, "front", cush)
+            hs = {r["tk"]: r for r in rows}
+            hf = {tk for tk, r in hs.items() if int(10 / r["price"] + EPS) and int(r["sold"] or 0) >= 1}
+            ls = {tk for tk in live if tk.startswith(sr + "-") and t0 <= _close_of(tk, tabs, t1) <= t1}
+            lf = ls & filled
+            hours = len({w["close"] for w in tabs})
+            P(f"{NAMES[sr]}: {hours} hours, {len(tabs)} traded rungs; history rule: {len(hs)} bids, {len(hf)} with a real trade into them; "
+              f"live: {len(ls)} bids, {len(lf)} bought; both bid the same rung {len(set(hs) & ls)}")
+            for tk in sorted(set(hs) | ls):
+                r = hs.get(tk)
+                w = next((w for w in tabs if w["tk"] == tk), None)
+                tag = ("BOTH" if tk in ls else "HIST only") if r else "LIVE only"
+                P(f"   {tag:9} {tk} " + (f"at {r['m']} min, {r['side']} {r['price'] * 100:.0f}c, cushion {r['z']:.2f}, sold into it {r['sold']:.0f}, won {r['won']}" if r else "")
+                  + (f" | live bought: {tk in filled}" if tk in ls else ""))
+                if r and tk not in ls and w:
+                    P("             minute by minute (left: side bid/ask cushion): " + "; ".join(
+                        f"{m}: {w['tab'][m][0]} {w['tab'][m][1] * 100:.0f}/{w['tab'][m][2] * 100:.0f} "
+                        f"{'-' if w['tab'][m][3][CUSH[cush]] is None else round(w['tab'][m][3][CUSH[cush]], 2)}" for m in (6, 5, 4, 3, 2, 1) if m in w["tab"]))
+            for k, v in (("h", hs), ("hf", hf), ("l", ls), ("lf", lf), ("both", set(hs) & ls)):
+                tot[k] += len(v)
+        P(f"TOTAL {card}: history {tot['h']} bids / {tot['hf']} traded; live {tot['l']} bids / {tot['lf']} bought; same rung {tot['both']}")
+
+
+def _close_of(tk, tabs, t1):
+    """The hour's close from the ticker (26DEC0709 = 7 Dec, 09:00 New York = 14:00 UTC in winter)."""
+    import calendar
+    w = next((w for w in tabs if w["tk"] == tk), None)
+    if w:
+        return w["close"]
+    try:
+        c = tk.split("-")[1]
+        mon = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"].index(c[2:5]) + 1
+        return calendar.timegm((2000 + int(c[:2]), mon, int(c[5:7]), int(c[7:9]) + 5, 0, 0))
+    except (IndexError, ValueError):
+        return -1
+
+
 # ---- hobby weather stations near the index airports (7 Dec, Jan: "Do it") ----
 AIRPORTS = {
     "nyc": {"KLGA": (40.777, -73.873), "KEWR": (40.692, -74.169), "KTEB": (40.850, -74.061), "KCDW": (40.875, -74.281),
@@ -793,4 +855,4 @@ def hobby(arg=None):
 
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "look"
-    {"look": look, "fetch": fetch, "run": run, "feed": feed, "lat": lat, "dry": dry, "hobby": hobby}[cmd](*sys.argv[2:3])
+    {"look": look, "fetch": fetch, "run": run, "feed": feed, "lat": lat, "dry": dry, "hobby": hobby, "livecheck": livecheck}[cmd](*sys.argv[2:3])
