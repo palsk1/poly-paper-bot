@@ -457,6 +457,16 @@ def run():
         P(str(e))
 
 
+def peek():
+    """Probe out_nastrend_peek: is Dukascopy answering, how fast, and from which year?"""
+    for key, sym in SYMS.items():
+        for y in (2010, 2011, 2012, 2013, 2014, 2016, 2020, 2026):
+            for side in ("BID", "ASK"):
+                t0 = time.time()
+                r = duka_day(sym, side, dt.date(y, 3, 10 + (dt.date(y, 3, 10).weekday() == 5) * 2 + (dt.date(y, 3, 10).weekday() == 6)))
+                P(key, y, side, "failed" if r is None else len(r), f"{time.time() - t0:.1f}s", r[600][:5] if r and len(r) > 600 else "")
+
+
 def selftest():
     c = np.arange(1.0, 60.0)
     assert abs(eff_ratio(c, 20)[-1] - 1.0) < 1e-9
@@ -490,4 +500,4 @@ if __name__ == "__main__":
     if cmd == "fetch":
         fetch(int(sys.argv[2]) if len(sys.argv) > 2 else 2012)
     else:
-        {"run": run, "selftest": selftest}[cmd]()
+        {"run": run, "selftest": selftest, "peek": peek}[cmd]()
