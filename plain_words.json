@@ -199,6 +199,20 @@
       "loses": "The coin swings back across the start price before the close. One loss eats about 15-30 wins.",
       "group": "kcmaker"
     },
+    "kc_maker_safe_usd_10m_fast": {
+      "say": "The same bet as kc_maker_safe_usd_10m (from 10 minutes left, from 90c, the real bot's safety bar), but it looks every 15 seconds like the real Kalshi bot instead of every 5 minutes. It shows what the real bot would do if it switched to the 10-minute rule.",
+      "example": "Bitcoin started the 15 minutes at $63,400. With 8 minutes left it is $300 clear, far enough. We offer 93c for Yes. Bitcoin stays above: the $0.93 pays $1.00.",
+      "wins": "The coin stays on the winning side to the end, which it almost always does when it is that far clear. Fast looks catch about 2 to 3 times more of these chances.",
+      "loses": "The coin swings back across the start price before the close. One loss eats about 15-30 wins.",
+      "group": "kcmaker"
+    },
+    "kc_maker_mid_10m_fast": {
+      "say": "The same bet as kc_maker_mid_fast, with its lower safety bar and 15-second looks, but it may start earlier: with up to 10 minutes left instead of 5.5, and at 90c or more instead of 95c. More bets, and more losses.",
+      "example": "Bitcoin started the 15 minutes at $63,400. With 8 minutes left it is $200 clear, enough for this one but not for the real bot. We offer 92c for Yes. Bitcoin stays above: the $0.92 pays $1.00.",
+      "wins": "The coin stays on the winning side to the end, which it usually does once it has some room.",
+      "loses": "The coin swings back across the start price before the close. One loss eats about 10-30 wins, and with the lower bar and the longer wait there will be several losses a day.",
+      "group": "kcmaker"
+    },
     "kc_maker_mid": {
       "say": "Like kc_maker, but it skips the coins that sit close to their start price. Those near-the-line bets were where almost all the flips came from. It asks for less room than the real bot, so it bets more often.",
       "example": "Bitcoin started the 15 minutes at $63,400. With 3 minutes left it is $150 clear, enough for this one but not for the real bot. We offer 96c for Yes. Bitcoin stays above: the $0.96 pays $1.00.",
