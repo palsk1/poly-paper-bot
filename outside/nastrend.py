@@ -4,7 +4,8 @@ A forum post ("The Strategy I Couldn't Break") claims a 5-minute trend rule on t
 keeps making money. It borrows the "noise boundary" of Zarattini, Aziz & Barbon, "Beat the Market" (2024).
 This file gets the prices and replays both the paper's rule and the post's rule with real buy/sell gaps.
 
-    python3 outside/nastrend.py fetch [first_year]   # probe out_nastrend_fetch: Dukascopy 1-minute BID and ASK candles
+    python3 outside/nastrend.py fetch2 [first_year]  # probe out_nastrend_fetch2_2010: histdata.com 1-minute candles (used for the report)
+    python3 outside/nastrend.py fetch [first_year]   # probe out_nastrend_fetch: Dukascopy 1-minute BID and ASK candles (slow)
                                                      #   of the Nasdaq 100 and S&P 500 price bets -> bt_cache/out_nastrend/
     python3 outside/nastrend.py run                  # the tests (needs `store.py pull bt_cache/out_nastrend`); prints the report
     python3 outside/nastrend.py selftest             # offline checks of the indicator code
@@ -166,24 +167,40 @@ def fetch2(first_year=2010):
 
 
 # ------------------------------------------------------------------ load
-def load(key):
-    """All years of one index: 1-minute arrays on the minutes where both BID and ASK traded.
-    Returns dict t (unix), loc (New York clock as fake unix seconds), bo/bh/bl/bc (bid), ao/ah/al/ac (ask), v. Index points."""
+GAP = {"nas": 4e-5, "spx": 7e-5}   # buy/sell gap as a share of the price when the source has BID only: a retail broker's
+                                   # gap today (Nasdaq 1 point at 25,000, S&P 0.5 at 6,800), the same share in every year.
+                                   # load(key, gap=1.0) = a fixed number of points instead; gap=0 = no cost.
+
+
+def load(key, gap=None):
+    """All years of one index as 1-minute arrays: t (unix), loc (New York clock as fake unix seconds), bo/bh/bl/bc (bid),
+    ao/ah/al/ac (ask), v. Index points. Uses histdata.com files (hd_*, BID only: ask = bid + gap, no volume) when they
+    are there, else Dukascopy's BID and ASK files."""
     import glob
     from zoneinfo import ZoneInfo
-    side = {}
-    for sd in ("bid", "ask"):
-        parts = [np.load(f) for f in sorted(glob.glob(f"{DIR}/{key}_{sd}_*.npz"))]
-        if not parts:
-            raise SystemExit(f"no files for {key} in {DIR}: run `python3 store.py pull {DIR}` first")
-        side[sd] = {k: np.concatenate([p[k] for p in parts]) for k in ("t", "o", "h", "l", "c", "v")}
-        o = np.argsort(side[sd]["t"], kind="stable")
-        side[sd] = {k: a[o] for k, a in side[sd].items()}
-    t, ib, ia = np.intersect1d(side["bid"]["t"], side["ask"]["t"], return_indices=True)
-    d = {"t": t, "v": side["bid"]["v"][ib].astype(np.float64)}
-    for sd, idx, pre in (("bid", ib, "b"), ("ask", ia, "a")):
+    hd = sorted(glob.glob(f"{DIR}/hd_{key}_*.npz"))
+    if hd:
+        parts = [np.load(f) for f in hd]
+        raw = {k: np.concatenate([p[k] for p in parts]).astype(np.float64) for k in ("t", "o", "h", "l", "c")}
+        t, i = np.unique(raw["t"].astype(np.int64), return_index=True)
+        d = {"t": t, "v": np.ones(len(t))}
         for k in "ohlc":
-            d[pre + k] = side[sd][k][idx] / POINT
+            d["b" + k] = raw[k][i]
+            d["a" + k] = raw[k][i] * (1 + GAP[key]) if gap is None else raw[k][i] + gap
+    else:
+        side = {}
+        for sd in ("bid", "ask"):
+            parts = [np.load(f) for f in sorted(glob.glob(f"{DIR}/{key}_{sd}_*.npz"))]
+            if not parts:
+                raise SystemExit(f"no files for {key} in {DIR}: run `python3 store.py pull {DIR}` first")
+            side[sd] = {k: np.concatenate([p[k] for p in parts]) for k in ("t", "o", "h", "l", "c", "v")}
+            o = np.argsort(side[sd]["t"], kind="stable")
+            side[sd] = {k: a[o] for k, a in side[sd].items()}
+        t, ib, ia = np.intersect1d(side["bid"]["t"], side["ask"]["t"], return_indices=True)
+        d = {"t": t, "v": side["bid"]["v"][ib].astype(np.float64)}
+        for sd, idx, pre in (("bid", ib, "b"), ("ask", ia, "a")):
+            for k in "ohlc":
+                d[pre + k] = side[sd][k][idx] / POINT
     ny = ZoneInfo("America/New_York")
     days = t // 86400
     ud = np.unique(days)
@@ -283,8 +300,8 @@ def sessions(d, b, look=14):
 
 
 # ------------------------------------------------------------------ the post's rule
-def prep(key):
-    d = load(key)
+def prep(key, gap=None):
+    d = load(key, gap)
     b = bars5(d)
     ub, lb, tod, day, info = sessions(d, b)
     c = b["c"]
@@ -373,14 +390,18 @@ def replay(S, sig, rng=None, **kw):
     return np.array(out, dtype=np.float64).reshape(-1, 6)
 
 
+def net(tr, slip=0.0):
+    """Profit in R. slip = extra cost on EACH fill (2 fills a bet), as a multiple of the buy/sell gap paid at entry."""
+    return (tr[:, 2] - 2 * slip * tr[:, 4]) / tr[:, 3]
+
+
 def stats(tr, slip=0.0):
-    """slip = extra index points lost on EACH fill (2 fills a bet)."""
     if len(tr) == 0:
         return dict(n=0, R=0.0, win=0.0, pf=0.0, pts=0.0)
-    r = (tr[:, 2] - 2 * slip) / tr[:, 3]
+    r = net(tr, slip)
     g, l = r[r > 0].sum(), -r[r < 0].sum()
     return dict(n=len(r), R=float(r.sum()), win=float((r > 0).mean()), pf=float(g / l) if l else 9.99,
-                pts=float((tr[:, 2] - 2 * slip).sum()), r=r)
+                r=r)
 
 
 def year_of(tr):
@@ -390,7 +411,7 @@ def year_of(tr):
 def table(name, tr, slips=(0.0, 0.5, 1.0), split=2020):
     y = year_of(tr) if len(tr) else np.array([])
     P(f"\n### {name}")
-    P("| years | bets | won | R at the real gap | win $ per lose $ | R, +0.5 pt a fill | R, +1.0 pt a fill |")
+    P("| years | bets | won | R at today's gap | win $ per lose $ | R at 2x the gap | R at 3x the gap |")
     P("|---|---|---|---|---|---|---|")
     rows = [(f"before {split}", y < split), (f"{split} on", y >= split)] + [(str(int(v)), y == v) for v in np.unique(y)]
     for lab, m in rows:
@@ -406,7 +427,7 @@ def drawdown(r):
 
 
 def exam_bets(tr, slip=0.0, risk=100.0):
-    r = (tr[:, 2] - 2 * slip) / tr[:, 3]
+    r = net(tr, slip)
     return [{"ev": i, "t": int(tr[i, 0]), "cost": risk, "pay": max(0.0, risk * (1 + r[i])), "sh": 0} for i in range(len(r))]
 
 
@@ -470,14 +491,7 @@ def run():
     S = prep("nas")
     d = S["d"]
     yrs = [dt.datetime.fromtimestamp(int(x), UTC).year for x in (d["t"][0], d["t"][-1])]
-    gap = d["ao"] - d["bo"]
-    cash = (S["mtod"] >= 570) & (S["mtod"] < 960)
-    P(f"Nasdaq 100 price bet: {len(d['t']):,} minutes, {yrs[0]}-{yrs[1]}, {len(S['info']):,} trading days.")
-    P(f"Buy/sell gap in New York hours: middle {np.median(gap[cash]):.2f} points, average {gap[cash].mean():.2f}; price {d['bc'][0]:,.0f} -> {d['bc'][-1]:,.0f}.")
-    for y in range(yrs[0], yrs[1] + 1):
-        m = cash & (np.array(d["t"] // 31557600 + 1970) == y)
-        if m.any():
-            P(f"  {y}: gap middle {np.median(gap[m]):.2f} pts, average price {d['bc'][m].mean():,.0f}")
+    P(f"Nasdaq 100 price bet: {len(d['t']):,} minutes, {yrs[0]}-{yrs[1]}, {len(S['info']):,} trading days, price {d['bc'][0]:,.0f} -> {d['bc'][-1]:,.0f}.")
     sig = signals(S)
     ver = {"P0 the post's rule": replay(S, sig),
            "P1 with breakeven at 1 R": replay(S, sig, be=True),
@@ -509,19 +523,27 @@ def run():
         P(f"{lab}: coin flips middle {np.median(tot):+.1f} R, best {tot[-1]:+.1f}, worst {tot[0]:+.1f}; the rule {real:+.1f} R beats {int((tot < real).sum())} of 200")
     P("\n### The shared exam, P0 on the years before 2020 (never seen by the post or the video)")
     pre = p0[y < 2020]
-    for slip in (0.0, 1.0):
-        P(f"-- extra {slip} points a fill")
-        exam.score(exam_bets(pre, slip), f"Nasdaq noise-filter trend (forum post), before 2020, +{slip} pt a fill", tries=5,
-                   src="outside/nastrend.py run, backtest/nastrend.md", status="dropped", log=(slip == 0.0))
+    exam.score(exam_bets(pre), "Nasdaq noise-filter intraday trend (forum post), the unseen years 2011-2019", tries=5,
+               src="outside/nastrend.py run, backtest/nastrend.md", status="lead")
     P("\n-- 2020 on (the stretch it was tuned on), for comparison, not logged")
     exam.score(exam_bets(p0[y >= 2020]), "Nasdaq noise-filter trend, 2020 on", tries=5, log=False)
     paper_table("the Nasdaq 100 price bet", S)
     try:
-        paper_table("the S&P 500 price bet", prep("spx"))
         S2 = prep("spx")
-        table("P0 on the S&P 500 price bet", replay(S2, signals(S2)), slips=(0.0, 0.1, 0.25))
+        paper_table("the S&P 500 price bet", S2)
+        table("P0 on the S&P 500 price bet", replay(S2, signals(S2)))
     except SystemExit as e:
         P(str(e))
+    for lab, g in (("NO cost at all", 0.0), ("a fixed 1.0 point gap in every year (what a retail broker really charged)", 1.0)):
+        Sx = prep("nas", gap=g)
+        sx = signals(Sx)
+        P(f"\n## Nasdaq with {lab}")
+        for k, kw in (("P0 the post's rule", {}), ("P2 simple exit", {"k_trail": 0})):
+            tr = replay(Sx, sx, **kw)
+            yy = year_of(tr)
+            P(f"{k}: before 2020 {stats(tr[yy < 2020])['R']:+.1f} R on {int((yy < 2020).sum())} bets (win $ per lose $ {stats(tr[yy < 2020])['pf']:.2f}); "
+              f"2020 on {stats(tr[yy >= 2020])['R']:+.1f} R on {int((yy >= 2020).sum())} bets ({stats(tr[yy >= 2020])['pf']:.2f}); "
+              + ", ".join(f"{int(v)} {stats(tr[yy == v])['R']:+.0f}" for v in np.unique(yy)))
 
 
 def peek():
@@ -547,6 +569,7 @@ def selftest():
     px = np.full(n, 100.0)
     d = {k: px.copy() for k in ("bo", "bh", "bl", "bc")}
     d.update({k: px + 1.0 for k in ("ao", "ah", "al", "ac")})
+    assert abs(net(np.array([[0, 1, 2.0, 4.0, 1.0, 100.0]]), 0.5)[0] - 0.25) < 1e-12
     d["t"] = loc
     d["loc"] = loc
     S = dict(d=d, mday=loc // 86400, mtod=(loc % 86400) // 60, info={20000: (100.0, 100.0, 0, n)})
