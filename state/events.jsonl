@@ -81250,3 +81250,7 @@
 {"filled": 23.0, "pnl": 0.138, "price": 0.994, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC080400-00", "track": "kc_maker_pct", "ts": "2026-12-08T09:03:11Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.06, "price": 0.994, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC080400-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-08T09:03:11Z", "type": "kmaker_fill"}
 {"pnl": -24.87, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26DEC07DEMSIM-SIM", "track": "tennis_set", "ts": "2026-12-08T09:03:12Z", "type": "econ_settle"}
+{"outcome": "No", "pnl": 0.6046, "price": 1.0, "reason": "resolved", "title": "Will Elon Musk post 360-379 tweets from December 1 to December 8, 2026?", "token": "895860244889358323196952374338800113931568083433159206884066182245211563937", "track": "postcount_no", "ts": "2026-12-08T09:11:00Z", "type": "paper_close"}
+{"minutes_left": 2.1, "price": 0.996, "queue": 145.37, "shares": 10, "side": "no", "ticker": "KXBNB15M-26DEC080415-15", "track": "kc_maker", "ts": "2026-12-08T09:12:54Z", "type": "kmaker_order"}
+{"minutes_left": 2.1, "price": 0.996, "queue": 145.37, "shares": 10, "side": "no", "ticker": "KXBNB15M-26DEC080415-15", "track": "kc_maker_mid", "ts": "2026-12-08T09:12:54Z", "type": "kmaker_order"}
+{"minutes_left": 2.1, "price": 0.996, "queue": 145.37, "shares": 23, "side": "no", "ticker": "KXBNB15M-26DEC080415-15", "track": "kc_maker_pct", "ts": "2026-12-08T09:12:54Z", "type": "kmaker_order"}
