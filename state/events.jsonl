@@ -82944,3 +82944,16 @@
 {"kind": "other", "price": 0.93, "shares": 10, "side": "yes", "ticker": "KXERCOTWESTW-04DEC26-T25", "track": "kalshi_patient", "ts": "2026-12-08T19:22:21Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXLIGUE1SPREAD-26DEC13RENASM-ASM3", "track": "kalshi_patient", "ts": "2026-12-08T19:22:21Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXNCAAFOT-26DEC12NAVYARMY-1", "track": "kalshi_patient", "ts": "2026-12-08T19:22:21Z", "type": "kpatient_order"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXPLATINUM15M-26DEC081430-30", "track": "kc_maker_fxmetal", "ts": "2026-12-08T19:32:29Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXAUDUSD15M-26DEC081430-30", "track": "kc_maker_fxmetal", "ts": "2026-12-08T19:32:29Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXPLATINUM15M-26DEC081430-30", "track": "kc_maker_fxmetal_nolast", "ts": "2026-12-08T19:32:30Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXAUDUSD15M-26DEC081430-30", "track": "kc_maker_fxmetal_nolast", "ts": "2026-12-08T19:32:30Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "yes", "through": true, "ticker": "KXWTI15M-26DEC081430-30", "track": "kc_maker_oil_26", "ts": "2026-12-08T19:32:30Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXAUDUSD15M-26DEC081430-30", "track": "kc_maker_fxmetal_nosmall", "ts": "2026-12-08T19:32:30Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXEURUSD15M-26DEC081430-30", "track": "kc_maker_fxmetal_nosmall", "ts": "2026-12-08T19:32:30Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.27, "price": 0.973, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC081430-30", "track": "kc_maker_mid_fast", "ts": "2026-12-08T19:32:32Z", "type": "kmaker_fill"}
+{"pnl": 11.99, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26DEC08BARAGU-BAR", "track": "tennis_set", "ts": "2026-12-08T19:32:35Z", "type": "econ_settle"}
+{"player": "Nicolas Hollender", "price": 0.77, "set1": "6-3", "set2_games": 0, "shares": 32, "ticker": "KXATPCHALLENGERMATCH-26DEC08VOEHOL-HOL", "track": "tennis_set", "ts": "2026-12-08T19:32:36Z", "type": "ktennis_buy"}
+{"filled": 10.0, "price": 0.92, "side": "no", "through": true, "ticker": "KXITFMATCH-26DEC09VISHAM-VIS", "track": "kalshi_patient", "ts": "2026-12-08T19:32:36Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.95, "side": "no", "through": true, "ticker": "KXNHLFIRSTGOAL-26DEC08COLSTL-COLALEHKONEN62", "track": "kalshi_patient", "ts": "2026-12-08T19:32:40Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.97, "side": "no", "through": true, "ticker": "KXNHLFIRSTGOAL-26DEC08VGKMTL-VGKWKARLSSON71", "track": "kalshi_patient", "ts": "2026-12-08T19:32:40Z", "type": "kpatient_fill"}
