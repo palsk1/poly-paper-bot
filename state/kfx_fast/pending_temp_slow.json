@@ -1,29 +1,29 @@
 {
- "last_look": "2026-12-08T13:44:08Z",
- "last_window": "2026-12-08T13:45:00Z",
- "looks": 1791,
+ "last_look": "2026-12-08T13:59:17Z",
+ "last_window": "2026-12-08T14:00:00Z",
+ "looks": 1812,
  "orders": {
-  "KXTEMPMIAH-26DEC0806-T74.99": {
+  "KXTEMPNYCHS-26DEC0809-T42.99": {
    "ask": 0.99,
    "bid": 0.98,
-   "close": "2026-12-08T11:00:00Z",
+   "close": "2026-12-08T14:00:00Z",
    "cost": 9.8,
    "fast": true,
    "front": false,
    "minutes_left": 4.98,
    "outcome": "no",
-   "placed": "2026-12-08T10:55:11Z",
+   "placed": "2026-12-08T13:55:07Z",
    "price": 0.98,
-   "queue": 3508.04,
-   "series": "KXTEMPMIAH",
+   "queue": 1803.14,
+   "series": "KXTEMPNYCHS",
    "shares": 10,
    "side": "no",
    "spot_z": null,
-   "strike": 74.99,
-   "ticker": "KXTEMPMIAH-26DEC0806-T74.99",
-   "title": "Will the temp in Miami be above 74.99\u00b0 on Dec 8, 2026 at 6am EST? (75\u00b0 or above)",
-   "wx_age_s": 371,
-   "wx_z": 3.07
+   "strike": 42.99,
+   "ticker": "KXTEMPNYCHS-26DEC0809-T42.99",
+   "title": "Will the temp in New York City be above 42.99\u00b0 on Dec 8, 2026 at 9am EST? (43\u00b0 or above)",
+   "wx_age_s": 368,
+   "wx_z": 3.34
   }
  }
 }

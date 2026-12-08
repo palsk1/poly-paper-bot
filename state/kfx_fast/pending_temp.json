@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-08T13:44:08Z",
- "last_window": "2026-12-08T13:45:00Z",
- "looks": 1791,
+ "last_look": "2026-12-08T13:59:20Z",
+ "last_window": "2026-12-08T14:00:00Z",
+ "looks": 1812,
  "orders": {
   "KXTEMPCHIHS-26DEC0808-T32.99": {
    "ask": 0.98,
@@ -25,50 +25,6 @@
    "wx_age_s": 241,
    "wx_z": 53.21
   },
-  "KXTEMPLAXHS-26DEC0806-T50.99": {
-   "ask": 0.99,
-   "bid": 0.96,
-   "close": "2026-12-08T11:00:00Z",
-   "cost": 9.7,
-   "fast": true,
-   "front": true,
-   "minutes_left": 4.98,
-   "outcome": "yes",
-   "placed": "2026-12-08T10:55:03Z",
-   "price": 0.97,
-   "queue": 0,
-   "series": "KXTEMPLAXHS",
-   "shares": 10,
-   "side": "yes",
-   "spot_z": null,
-   "strike": 50.99,
-   "ticker": "KXTEMPLAXHS-26DEC0806-T50.99",
-   "title": "Will the temp in Coastal Los Angeles be above 50.99\u00b0 on Dec 8, 2026 at 6am EST? (51\u00b0 or above)",
-   "wx_age_s": 184,
-   "wx_z": 2.74
-  },
-  "KXTEMPMIAH-26DEC0806-T74.99": {
-   "ask": 0.99,
-   "bid": 0.98,
-   "close": "2026-12-08T11:00:00Z",
-   "cost": 9.8,
-   "fast": true,
-   "front": false,
-   "minutes_left": 4.98,
-   "outcome": "no",
-   "placed": "2026-12-08T10:55:04Z",
-   "price": 0.98,
-   "queue": 3508.04,
-   "series": "KXTEMPMIAH",
-   "shares": 10,
-   "side": "no",
-   "spot_z": null,
-   "strike": 74.99,
-   "ticker": "KXTEMPMIAH-26DEC0806-T74.99",
-   "title": "Will the temp in Miami be above 74.99\u00b0 on Dec 8, 2026 at 6am EST? (75\u00b0 or above)",
-   "wx_age_s": 185,
-   "wx_z": 4.2
-  },
   "KXTEMPNYCHS-26DEC0807-T36.99": {
    "ask": 0.99,
    "bid": 0.98,
@@ -90,6 +46,28 @@
    "title": "Will the temp in New York City be above 36.99\u00b0 on Dec 8, 2026 at 7am EST? (37\u00b0 or above)",
    "wx_age_s": 150,
    "wx_z": 3.15
+  },
+  "KXTEMPNYCHS-26DEC0809-T42.99": {
+   "ask": 0.99,
+   "bid": 0.98,
+   "close": "2026-12-08T14:00:00Z",
+   "cost": 9.8,
+   "fast": true,
+   "front": false,
+   "minutes_left": 4.98,
+   "outcome": "no",
+   "placed": "2026-12-08T13:55:04Z",
+   "price": 0.98,
+   "queue": 1302.14,
+   "series": "KXTEMPNYCHS",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 42.99,
+   "ticker": "KXTEMPNYCHS-26DEC0809-T42.99",
+   "title": "Will the temp in New York City be above 42.99\u00b0 on Dec 8, 2026 at 9am EST? (43\u00b0 or above)",
+   "wx_age_s": 185,
+   "wx_z": 3.85
   }
  }
 }
