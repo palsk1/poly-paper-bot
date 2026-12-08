@@ -384,6 +384,7 @@ function miniCard(t, rank) {
       ${rank ? `<div class="rank">${rank}</div>` : ""}
       <div class="grow"><div class="name">${esc(t.name)}${tags(t)}</div>
         ${t.plain && t.plain.say ? `<div class="oneliner">${esc(t.plain.say)}</div>` : ""}
+        ${t.bar ? `<div class="oneliner"><b>${esc(t.bar)}</b></div>` : ""}
         <div class="pot">${pot(t)}</div>
         <div class="meta">today ${M(t.today)}${t.per_day ? ` · ${perDay(t)}` : ""} · ${t.trust.finished} finished · ${worstLine(t)}</div><div style="margin-top:4px">${vd(t)}</div>${goDiv(t)}</div>
       <div>${spark(t)}</div></div></div>`;
@@ -535,6 +536,7 @@ function plainCard(t) {
   const p = t.plain; if (!p) return "";
   return `<div class="plain">
     <p class="say">${esc(p.say)}</p>
+    ${t.bar ? `<p><b>${esc(t.bar)}</b></p>` : ""}
     ${p.example ? `<p><span class="lbl">Example:</span> ${esc(p.example)}</p>` : ""}
     ${p.wins ? `<p><span class="lbl pos">Wins when:</span> ${esc(p.wins)}</p>` : ""}
     ${p.loses ? `<p><span class="lbl neg">Loses when:</span> ${esc(p.loses)}</p>` : ""}
