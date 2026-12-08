@@ -1,6 +1,29 @@
 {
- "last_look": "2026-12-08T20:44:05Z",
- "last_window": "2026-12-08T20:45:00Z",
- "looks": 2375,
- "orders": {}
+ "last_look": "2026-12-08T20:59:19Z",
+ "last_window": "2026-12-08T21:00:00Z",
+ "looks": 2396,
+ "orders": {
+  "KXTEMPMIAH-26DEC0816-T82.99": {
+   "ask": 0.99,
+   "bid": 0.98,
+   "close": "2026-12-08T21:00:00Z",
+   "cost": 9.8,
+   "fast": true,
+   "front": false,
+   "minutes_left": 2.83,
+   "outcome": "no",
+   "placed": "2026-12-08T20:57:27Z",
+   "price": 0.98,
+   "queue": 3047.32,
+   "series": "KXTEMPMIAH",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 82.99,
+   "ticker": "KXTEMPMIAH-26DEC0816-T82.99",
+   "title": "Will the temp in Miami be above 82.99\u00b0 on Dec 8, 2026 at 4pm EST? (83\u00b0 or above)",
+   "wx_age_s": 148,
+   "wx_z": 2.38
+  }
+ }
 }
