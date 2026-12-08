@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-08T06:44:09Z",
- "last_window": "2026-12-08T06:45:00Z",
- "looks": 1206,
+ "last_look": "2026-12-08T06:59:16Z",
+ "last_window": "2026-12-08T07:00:00Z",
+ "looks": 1226,
  "orders": {
   "KXTEMPCHIHS-26DEC0800-T33.99": {
    "ask": 0.99,
@@ -25,28 +25,6 @@
    "wx_age_s": 241,
    "wx_z": 3.1
   },
-  "KXTEMPLAXHS-26DEC0723-T61.99": {
-   "ask": 0.99,
-   "bid": 0.98,
-   "close": "2026-12-08T04:00:00Z",
-   "cost": 9.8,
-   "fast": true,
-   "front": false,
-   "minutes_left": 1.66,
-   "outcome": "no",
-   "placed": "2026-12-08T03:58:25Z",
-   "price": 0.98,
-   "queue": 885.1,
-   "series": "KXTEMPLAXHS",
-   "shares": 10,
-   "side": "no",
-   "spot_z": null,
-   "strike": 61.99,
-   "ticker": "KXTEMPLAXHS-26DEC0723-T61.99",
-   "title": "Will the temp in Coastal Los Angeles be above 61.99\u00b0 on Dec 7, 2026 at 11pm EST? (62\u00b0 or above)",
-   "wx_age_s": 146,
-   "wx_z": 2.56
-  },
   "KXTEMPLAXHS-26DEC0801-T56.99": {
    "ask": 0.98,
    "bid": 0.97,
@@ -68,6 +46,28 @@
    "title": "Will the temp in Coastal Los Angeles be above 56.99\u00b0 on Dec 8, 2026 at 1am EST? (57\u00b0 or above)",
    "wx_age_s": 151,
    "wx_z": 2.48
+  },
+  "KXTEMPLAXHS-26DEC0802-T55.99": {
+   "ask": 0.98,
+   "bid": 0.96,
+   "close": "2026-12-08T07:00:00Z",
+   "cost": 9.7,
+   "fast": true,
+   "front": true,
+   "minutes_left": 4.67,
+   "outcome": "yes",
+   "placed": "2026-12-08T06:55:27Z",
+   "price": 0.97,
+   "queue": 0,
+   "series": "KXTEMPLAXHS",
+   "shares": 10,
+   "side": "yes",
+   "spot_z": null,
+   "strike": 55.99,
+   "ticker": "KXTEMPLAXHS-26DEC0802-T55.99",
+   "title": "Will the temp in Coastal Los Angeles be above 55.99\u00b0 on Dec 8, 2026 at 2am EST? (56\u00b0 or above)",
+   "wx_age_s": 148,
+   "wx_z": 2.72
   },
   "KXTEMPNYCHS-26DEC0800-T41.99": {
    "ask": 0.99,
