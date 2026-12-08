@@ -1,29 +1,6 @@
 {
- "last_look": "2026-12-08T19:44:09Z",
- "last_window": "2026-12-08T19:45:00Z",
- "looks": 2292,
- "orders": {
-  "KXTEMPNYCHS-26DEC0812-T47.99": {
-   "ask": 0.99,
-   "bid": 0.98,
-   "close": "2026-12-08T17:00:00Z",
-   "cost": 9.8,
-   "fast": true,
-   "front": false,
-   "minutes_left": 5.0,
-   "outcome": "no",
-   "placed": "2026-12-08T16:55:06Z",
-   "price": 0.98,
-   "queue": 1685.57,
-   "series": "KXTEMPNYCHS",
-   "shares": 10,
-   "side": "no",
-   "spot_z": null,
-   "strike": 47.99,
-   "ticker": "KXTEMPNYCHS-26DEC0812-T47.99",
-   "title": "Will the temp in New York City be above 47.99\u00b0 on Dec 8, 2026 at 12pm EST? (48\u00b0 or above)",
-   "wx_age_s": 187,
-   "wx_z": 3.46
-  }
- }
+ "last_look": "2026-12-08T19:59:04Z",
+ "last_window": "2026-12-08T20:00:00Z",
+ "looks": 2312,
+ "orders": {}
 }
