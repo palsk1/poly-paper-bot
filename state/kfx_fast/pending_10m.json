@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-08T22:29:21Z",
- "last_window": "2026-12-08T22:30:00Z",
- "looks": 196,
+ "last_look": "2026-12-08T22:44:19Z",
+ "last_window": "2026-12-08T22:45:00Z",
+ "looks": 229,
  "orders": {
   "KXBTC15M-26DEC081645-45": {
    "ask": 0.999,
@@ -23,6 +23,27 @@
    "strike": 47423.48,
    "ticker": "KXBTC15M-26DEC081645-45",
    "title": "BTC price up in next 15 mins? (Target Price: $47,423.48)"
+  },
+  "KXBTC15M-26DEC081745-45": {
+   "ask": 0.998,
+   "bid": 0.997,
+   "close": "2026-12-08T22:45:00Z",
+   "cost": 9.97,
+   "fast": true,
+   "front": false,
+   "minutes_left": 3.17,
+   "outcome": "yes",
+   "placed": "2026-12-08T22:41:54Z",
+   "price": 0.997,
+   "queue": 9186.79,
+   "series": "KXBTC15M",
+   "shares": 10,
+   "side": "yes",
+   "spot_z": 3.39,
+   "spot_z_usd": 2.78,
+   "strike": 47380.72,
+   "ticker": "KXBTC15M-26DEC081745-45",
+   "title": "BTC price up in next 15 mins? (Target Price: $47,380.72)"
   },
   "KXDOGE15M-26DEC081630-30": {
    "ask": 0.992,
@@ -65,6 +86,48 @@
    "strike": 0.048896,
    "ticker": "KXDOGE15M-26DEC081700-00",
    "title": "DOGE price up in next 15 mins? (Target Price: $0.0488964)"
+  },
+  "KXSOL15M-26DEC081745-45": {
+   "ask": 0.996,
+   "bid": 0.995,
+   "close": "2026-12-08T22:45:00Z",
+   "cost": 9.95,
+   "fast": true,
+   "front": false,
+   "minutes_left": 4.06,
+   "outcome": "yes",
+   "placed": "2026-12-08T22:41:08Z",
+   "price": 0.995,
+   "queue": 1476.21,
+   "series": "KXSOL15M",
+   "shares": 10,
+   "side": "yes",
+   "spot_z": 2.74,
+   "spot_z_usd": 2.34,
+   "strike": 59.6833,
+   "ticker": "KXSOL15M-26DEC081745-45",
+   "title": "SOL price up in next 15 mins? (Target Price: $59.6833)"
+  },
+  "KXXRP15M-26DEC081745-45": {
+   "ask": 0.999,
+   "bid": 0.998,
+   "close": "2026-12-08T22:45:00Z",
+   "cost": 9.98,
+   "fast": true,
+   "front": false,
+   "minutes_left": 2.87,
+   "outcome": "yes",
+   "placed": "2026-12-08T22:42:13Z",
+   "price": 0.998,
+   "queue": 2077.66,
+   "series": "KXXRP15M",
+   "shares": 10,
+   "side": "yes",
+   "spot_z": 2.84,
+   "spot_z_usd": 2.39,
+   "strike": 0.7907,
+   "ticker": "KXXRP15M-26DEC081745-45",
+   "title": "XRP price up in next 15 mins? (Target Price: $0.7907)"
   }
  }
 }
