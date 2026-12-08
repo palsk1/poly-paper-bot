@@ -82353,3 +82353,6 @@
 {"filled": 10.0, "pnl": 0.17, "price": 0.983, "side": "yes", "through": true, "ticker": "KXDOGE15M-26DEC081015-15", "track": "kc_maker_mid_fast", "ts": "2026-12-08T15:16:41Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC081015-15", "track": "kc_maker_mid_fast", "ts": "2026-12-08T15:16:41Z", "type": "kmaker_fill"}
 {"filled": 8.0, "pnl": 0.064, "price": 0.992, "side": "yes", "through": true, "ticker": "KXDOGE15M-26DEC081015-15", "track": "kc_maker_pct", "ts": "2026-12-08T15:16:41Z", "type": "kmaker_fill"}
+{"fee": 0.0073, "outcome": "Yes", "price": 0.97, "shares": 5, "title": "Will Meta (META) close above $640 on December 8?", "token": "484976173966335840237989349510685571961964563571283845422064388281525600256", "track": "endgame_sell98", "ts": "2026-12-08T15:22:19Z", "type": "paper_buy"}
+{"pnl": 10.97, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26DEC08LEISAR-LEI", "track": "tennis_set", "ts": "2026-12-08T15:22:25Z", "type": "econ_settle"}
+{"pnl": -25.19, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26DEC08POKSAN-SAN", "track": "tennis_set", "ts": "2026-12-08T15:22:25Z", "type": "econ_settle"}
