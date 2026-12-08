@@ -190,6 +190,27 @@ Limits: one day, no weather front passed. A front would move everything by sever
 hobby stations probably do warn early, but those are also the hours when the rule's cushion already keeps the cards
 out. Don't redo without a front day or a faster official source.
 
+## Why so few bets (8 Dec, Jan: "check why weather is trading so little")
+
+`python3 wxhour.py livecheck` (probe `nfx_wxhour_livecheck`) downloads the newest hours and replays the history rule
+on the hours the live cards ran (7 Dec 13:00 to 8 Dec 17:00 UTC, 28 hours, four cities), next to the cards' real bids.
+
+| Card | History rule, bets that really traded | Live card, bids | Live card, bought |
+|---|---|---|---|
+| kc_maker_temp (feed) | 23 | 29 | 7 |
+| kc_maker_temp_slow | 16 | 18 | 2 |
+
+- The live cards bid the right rungs: 27 of 29 live bids are rungs the history rule also picked.
+- They missed 17 rungs that history bought, and 14 of those were 99c bids where nobody sat on the other side of the
+  book (listed ask $1.00). The history test joined the 99c bid there; the live code skipped any rung with an empty far
+  side. Miami was hit hardest (1 live bid against 7 traded history bets): its safe rungs mostly sit at 99c / $1.00.
+- **Bug fix (same day):** for the weather cards an empty far side now means ask $1.00, so they join the 99c bid like
+  the history test (`bot.kmaker_place`). Other kc cards are unchanged.
+- Smaller causes: Kalshi answered "too many requests" on about 1 in 14 of the weather list calls (the shared 15-second
+  loop reads 20+ series at once), and 3 missed rungs were 96-98c bids at a different minute.
+- Money: a 99c bet makes 10c on a $10 bid and loses $9.90 when it flips, so the fix adds many bets but little money.
+  These 28 hours were also quieter than the 45-day history (about 20 bets a day against about 40).
+
 ## Traps
 
 - `live_data/events/{event}` for these rounds gives `v` as a bundle (`temp_f`, `status`), not a number.
