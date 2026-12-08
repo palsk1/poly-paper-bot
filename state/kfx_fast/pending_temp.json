@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-08T03:44:07Z",
- "last_window": "2026-12-08T03:45:00Z",
- "looks": 956,
+ "last_look": "2026-12-08T03:59:15Z",
+ "last_window": "2026-12-08T04:00:00Z",
+ "looks": 976,
  "orders": {
   "KXTEMPCHIHS-26DEC0722-T33.99": {
    "ask": 0.96,
@@ -24,6 +24,28 @@
    "title": "Will the temp in Chicago Metro Area be above 33.99\u00b0 on Dec 7, 2026 at 10pm EST? (34\u00b0 or above)",
    "wx_age_s": 145,
    "wx_z": 2.32
+  },
+  "KXTEMPLAXHS-26DEC0723-T61.99": {
+   "ask": 0.99,
+   "bid": 0.98,
+   "close": "2026-12-08T04:00:00Z",
+   "cost": 9.8,
+   "fast": true,
+   "front": false,
+   "minutes_left": 1.66,
+   "outcome": "no",
+   "placed": "2026-12-08T03:58:25Z",
+   "price": 0.98,
+   "queue": 885.1,
+   "series": "KXTEMPLAXHS",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 61.99,
+   "ticker": "KXTEMPLAXHS-26DEC0723-T61.99",
+   "title": "Will the temp in Coastal Los Angeles be above 61.99\u00b0 on Dec 7, 2026 at 11pm EST? (62\u00b0 or above)",
+   "wx_age_s": 146,
+   "wx_z": 2.56
   },
   "KXTEMPNYCHS-26DEC0721-T44.99": {
    "ask": 0.99,
