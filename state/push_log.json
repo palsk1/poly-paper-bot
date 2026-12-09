@@ -132,17 +132,11 @@
   },
   "2026-12-09": {
    "failed": 0,
-   "muted": 26,
-   "sent": 2
+   "muted": 39,
+   "sent": 3
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "Paper top 10",
-   "track": null,
-   "ts": "2026-11-27T05:11:22Z"
-  },
   {
    "result": "sent",
    "title": "[tennis_set] BUY Alejo Sanchez Quilez at 66c",
@@ -1336,6 +1330,12 @@
    "title": "[kc_maker_fxmetal_nolast] FLIP: a late favorite lost ($-9.80)",
    "track": "kc_maker_fxmetal_nolast",
    "ts": "2026-12-09T01:02:16Z"
+  },
+  {
+   "result": "sent",
+   "title": "Paper top 10",
+   "track": null,
+   "ts": "2026-12-09T05:09:39Z"
   }
  ]
 }
