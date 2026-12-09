@@ -74,3 +74,46 @@ around **$500 a month**, many times more than any other strategy at the same ban
 $20 to about $1,000, and a $100 drop is normal. It is the only lead whose money grows with the bank. The careful next
 step would be a real quoting bot at $1 a parlay with a hard stop (for example -$60), compared every day with the
 paper listener (the listener would have to be switched back on). Jan's call; still on hold.
+
+## Two-week check on the new box (9 Dec 2026)
+
+Data: the listener's own box, 25 Nov to 8 Dec (`combos.py money` and `combos.py stale` on the `quoter-data` day files).
+The box was silent for about 20 h on 27 Nov, 9 h on 28 Nov (box move), 7 h on 1 Dec and 6 h on 2 Dec, so this is
+13.2 days of sales, not 14. **11,231 settled sales, 851 a day** (fewer than the 1,377 of 17-22 Nov, partly the gaps).
+Buyer tickets: middle $10, 1 in 10 over $216. Money locked: middle 2.7 h, 1 in 10 over 11 h. At most 749 out at once.
+
+**What a last-look pro would have refused.** After each sale the listener re-read the legs' prices (`after` lines).
+1,184 sales (about 1 in 10) had a leg move against the house right after the sale. Those are the ones a pro with
+"last look" would say no to.
+
+| Group | Sales | Result at $25 a parlay | Per $100 | Verdict |
+|---|---|---|---|---|
+| Leg moved against us (pro refuses) | 1,184 | -$4,368 | -$14.76 | Losing |
+| Leg did not move against us | 9,940 | +$4,744 | +$1.91 | Promising, needs more bets |
+| No price re-read | 107 | -$1,277 | -$47.74 | Losing |
+
+So the moved-against sales ate the whole profit and more. At $1 a parlay they cost about $175 in these 13 days.
+
+**Money now, real pot at $1 a parlay (sales in time order, skipped when no $1 is free):**
+- $300 bank: took 9,289 of 11,231, **-$53** in 13 days (about -$120 a month), worst drop $104, worst day -$27.
+- $1,000 bank: took every sale, **-$63** (about -$145 a month), worst drop $142, worst day -$37.
+- $1,000 at $2 a parlay: -$141. $5,000 at $5: -$321.
+- The all-time scoreboard (`state/quoter.json`, 19,689 settled) is down to **+$0.43 per $100**, luck range -$0.48 to
+  +$1.34, "Ahead, but could be luck". At that rate $300 at $1 would expect about $90 a month (range -$100 to +$280),
+  not the $500 of 25 Nov.
+
+**With last look (best case):** dropping the 1,184 moved-against sales leaves about +$140 in 13 days at $1 a parlay,
+roughly **$300 a month on a $300-500 bank**. That is a best case: the price re-read comes a moment after the sale, so it
+peeks a little ahead, and last look needs about $2,500 of combo volume plus a contact at Polymarket. Refusing 1 in 10
+is under the 15 in 100 line where Polymarket pauses a maker.
+
+**Verdict (9 Dec):** without last look the plain house is about break-even to losing now: don't put money in it.
+With last look it could make a few hundred dollars a month, but only a real quoter with Polymarket's OK could check that.
+Real money stays off.
+
+**3-6 legs (`combo_legs36`, Jan asked 9 Dec).** Its card (sold from 3 Dec, all 3-6 leg parlays) reads +$2.43 per $100 on
+4,353 settled, and its real $300 pot at $1 a parlay is **+$83** after about 6 days (took 3,749 sales, skipped 1,591).
+The last-look split on the 3-4 leg sales the main rule also quoted (3-8 Dec): 2,461 not moved +$1,650 at $25 a parlay
+(+$2.68 per $100, "Promising, needs more bets"), 263 moved against us -$537 (-$8.17), so moved-against sales hurt far
+less here. The 2-leg sales of the same days: 278 moved against us -$907, the rest +$707 minus 31 unread -$524.
+So the leak sits mostly in 2-leg parlays; the 3-6 leg house is the one still making money on paper. 6 days only.
