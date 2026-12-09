@@ -1,8 +1,8 @@
 {
  "delta": {
   "G": [
-   175,
-   417
+   183,
+   428
   ],
   "S:andy burnham": [
    8,
@@ -87,6 +87,10 @@
   "S:walmart": [
    4,
    9
+  ],
+  "S:warsh": [
+   8,
+   11
   ],
   "ST:andy burnham|billion/million/trillion#5+": [
    1,
@@ -1540,6 +1544,50 @@
    0,
    1
   ],
+  "ST:warsh|ai/artificial intelligence": [
+   0,
+   1
+  ],
+  "ST:warsh|dollar": [
+   1,
+   1
+  ],
+  "ST:warsh|family feud/family fight": [
+   1,
+   1
+  ],
+  "ST:warsh|gas/gasoline/natural gas": [
+   0,
+   1
+  ],
+  "ST:warsh|geopolitical": [
+   1,
+   1
+  ],
+  "ST:warsh|good day": [
+   1,
+   1
+  ],
+  "ST:warsh|inflation#20+": [
+   1,
+   1
+  ],
+  "ST:warsh|japan/japanese/yen": [
+   0,
+   1
+  ],
+  "ST:warsh|job#5+": [
+   1,
+   1
+  ],
+  "ST:warsh|president": [
+   1,
+   1
+  ],
+  "ST:warsh|volatility": [
+   1,
+   1
+  ],
   "T:401k/stock market": [
    0,
    1
@@ -1590,7 +1638,7 @@
   ],
   "T:ai/artificial intelligence": [
    0,
-   5
+   6
   ],
   "T:ai/artificial intelligence#10+": [
    1,
@@ -1936,6 +1984,10 @@
    0,
    1
   ],
+  "T:dollar": [
+   1,
+   1
+  ],
   "T:dollar#10+": [
    0,
    1
@@ -2020,6 +2072,10 @@
    1,
    2
   ],
+  "T:family feud/family fight": [
+   1,
+   1
+  ],
   "T:fantastic": [
    0,
    1
@@ -2092,6 +2148,10 @@
    0,
    1
   ],
+  "T:gas/gasoline/natural gas": [
+   0,
+   1
+  ],
   "T:gay": [
    0,
    1
@@ -2101,6 +2161,10 @@
    1
   ],
   "T:genius": [
+   1,
+   1
+  ],
+  "T:geopolitical": [
    1,
    1
   ],
@@ -2123,6 +2187,10 @@
   "T:golden dome": [
    1,
    2
+  ],
+  "T:good day": [
+   1,
+   1
   ],
   "T:governor/hochul": [
    0,
@@ -2248,6 +2316,10 @@
    0,
    1
   ],
+  "T:inflation#20+": [
+   1,
+   1
+  ],
   "T:infrastructure": [
    1,
    1
@@ -2304,6 +2376,10 @@
    0,
    1
   ],
+  "T:japan/japanese/yen": [
+   0,
+   1
+  ],
   "T:jewish": [
    0,
    1
@@ -2314,6 +2390,10 @@
   ],
   "T:job (3+ times)": [
    0,
+   1
+  ],
+  "T:job#5+": [
+   1,
    1
   ],
   "T:kang": [
@@ -2498,6 +2578,10 @@
   ],
   "T:prediction": [
    0,
+   1
+  ],
+  "T:president": [
+   1,
    1
   ],
   "T:president/trump": [
@@ -2816,6 +2900,10 @@
    1,
    1
   ],
+  "T:volatility": [
+   1,
+   1
+  ],
   "T:wafer": [
    0,
    1
@@ -2891,6 +2979,10 @@
   "W:trump-weekly-mentions": [
    5,
    10
+  ],
+  "W:warsh-mentions": [
+   8,
+   11
   ],
   "W:what will jensen huang say gtc washington d c keynote": [
    0,
@@ -3940,6 +4032,50 @@
    1,
    1
   ],
+  "WT:warsh-mentions|ai/artificial intelligence": [
+   0,
+   1
+  ],
+  "WT:warsh-mentions|dollar": [
+   1,
+   1
+  ],
+  "WT:warsh-mentions|family feud/family fight": [
+   1,
+   1
+  ],
+  "WT:warsh-mentions|gas/gasoline/natural gas": [
+   0,
+   1
+  ],
+  "WT:warsh-mentions|geopolitical": [
+   1,
+   1
+  ],
+  "WT:warsh-mentions|good day": [
+   1,
+   1
+  ],
+  "WT:warsh-mentions|inflation#20+": [
+   1,
+   1
+  ],
+  "WT:warsh-mentions|japan/japanese/yen": [
+   0,
+   1
+  ],
+  "WT:warsh-mentions|job#5+": [
+   1,
+   1
+  ],
+  "WT:warsh-mentions|president": [
+   1,
+   1
+  ],
+  "WT:warsh-mentions|volatility": [
+   1,
+   1
+  ],
   "WT:what will jensen huang say gtc washington d c keynote|401k/stock market": [
    0,
    1
@@ -4882,7 +5018,18 @@
   "7543123": 1796360340,
   "7550188": 1796360340,
   "7550189": 1796360340,
-  "7550190": 1796360340
+  "7550190": 1796360340,
+  "7660557": 1796844900,
+  "7660558": 1796844900,
+  "7660559": 1796844900,
+  "7660560": 1796844900,
+  "7660561": 1796844900,
+  "7660562": 1796844900,
+  "7660563": 1796844900,
+  "7660564": 1796844900,
+  "7660565": 1796844900,
+  "7660566": 1796844900,
+  "7692578": 1796844900
  },
- "synced": 1796856192
+ "synced": 1796858553
 }
