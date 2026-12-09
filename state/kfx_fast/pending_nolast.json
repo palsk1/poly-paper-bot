@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-09T08:59:17Z",
- "last_window": "2026-12-09T09:00:00Z",
- "looks": 11034,
+ "last_look": "2026-12-09T09:14:26Z",
+ "last_window": "2026-12-09T09:15:00Z",
+ "looks": 11067,
  "orders": {
   "KXAUDUSD15M-26DEC090200-30": {
    "ask": 0.98,
@@ -87,6 +87,27 @@
    "ticker": "KXAUDUSD15M-26DEC090345-30",
    "title": "AUD/USD price up in next 15 mins? (Target price: 0.65851)"
   },
+  "KXAUDUSD15M-26DEC090415-30": {
+   "ask": 0.99,
+   "bid": 0.98,
+   "close": "2026-12-09T09:15:00Z",
+   "cost": 9.8,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.76,
+   "minutes_left": 4.99,
+   "outcome": "no",
+   "placed": "2026-12-09T09:10:02Z",
+   "price": 0.98,
+   "queue": 37.95,
+   "series": "KXAUDUSD15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 0.65913,
+   "ticker": "KXAUDUSD15M-26DEC090415-30",
+   "title": "AUD/USD price up in next 15 mins? (Target price: 0.65913)"
+  },
   "KXCOPPER15M-26DEC090145-45": {
    "ask": 0.99,
    "bid": 0.98,
@@ -129,26 +150,26 @@
    "ticker": "KXCOPPER15M-26DEC090315-15",
    "title": "Copper price up in next 15 mins? (Target Price: $5.62550)"
   },
-  "KXEURUSD15M-26DEC090115-30": {
+  "KXCOPPER15M-26DEC090415-15": {
    "ask": 0.99,
    "bid": 0.98,
-   "close": "2026-12-09T06:15:00Z",
+   "close": "2026-12-09T09:15:00Z",
    "cost": 9.8,
    "fast": true,
    "front": false,
-   "kalshi_z": 2.58,
-   "minutes_left": 5.48,
-   "outcome": "yes",
-   "placed": "2026-12-09T06:09:32Z",
+   "kalshi_z": 2.38,
+   "minutes_left": 1.65,
+   "outcome": "no",
+   "placed": "2026-12-09T09:13:30Z",
    "price": 0.98,
-   "queue": 502.0,
-   "series": "KXEURUSD15M",
+   "queue": 382.91,
+   "series": "KXCOPPER15M",
    "shares": 10,
-   "side": "yes",
+   "side": "no",
    "spot_z": null,
-   "strike": 1.08604,
-   "ticker": "KXEURUSD15M-26DEC090115-30",
-   "title": "EUR/USD price up in next 15 mins? (Target price: 1.08604)"
+   "strike": 5.63399,
+   "ticker": "KXCOPPER15M-26DEC090415-15",
+   "title": "Copper price up in next 15 mins? (Target Price: $5.63399)"
   },
   "KXEURUSD15M-26DEC090130-30": {
    "ask": 0.99,
