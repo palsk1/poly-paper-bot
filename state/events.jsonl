@@ -86042,3 +86042,5 @@
 {"cost": 3.7096, "title": "Will the price of Ethereum be between $1,400 and $1,500 on December 15?", "token": "982955900370263628101394636581199884187408090184642961363476124586456646913", "track": "crypto_no", "ts": "2026-12-09T09:55:40Z", "type": "skip_no_cash"}
 {"fee": 0.012, "outcome": "No", "price": 0.4, "shares": 5, "title": "Will Elon Musk post 90-114 tweets from December 7 to December 9, 2026?", "token": "989583346709511862682774045628256817017804164957546444041283286432477086465", "track": "postcount_no", "ts": "2026-12-09T09:55:56Z", "type": "paper_buy"}
 {"filled": 2.0, "price": 0.94, "side": "no", "through": true, "ticker": "KXHIGHTSFO-26DEC09-T60", "track": "kalshi_patient", "ts": "2026-12-09T09:56:04Z", "type": "kpatient_fill"}
+{"minutes_left": 1.94, "price": 0.977, "queue": 203.5, "shares": 10, "side": "no", "ticker": "KXBTC15M-26DEC090500-00", "track": "kc_maker", "ts": "2026-12-09T09:58:03Z", "type": "kmaker_order"}
+{"minutes_left": 1.94, "price": 0.977, "queue": 203.5, "shares": 23, "side": "no", "ticker": "KXBTC15M-26DEC090500-00", "track": "kc_maker_pct", "ts": "2026-12-09T09:58:04Z", "type": "kmaker_order"}
