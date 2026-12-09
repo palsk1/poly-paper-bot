@@ -86789,3 +86789,7 @@
 {"minutes_left": 3.3, "price": 0.98, "queue": 229.0, "shares": 10, "side": "no", "ticker": "KXSOL15M-26DEC090930-30", "track": "kc_maker", "ts": "2026-12-09T14:26:42Z", "type": "kmaker_order"}
 {"minutes_left": 3.3, "price": 0.98, "queue": 229.0, "shares": 24, "side": "no", "ticker": "KXSOL15M-26DEC090930-30", "track": "kc_maker_pct", "ts": "2026-12-09T14:26:43Z", "type": "kmaker_order"}
 {"minutes_left": 3.3, "price": 0.995, "queue": 299.08, "shares": 10, "side": "no", "ticker": "KXZEC15M-26DEC090930-30", "track": "kc_maker_safe_usd_new", "ts": "2026-12-09T14:26:44Z", "type": "kmaker_order"}
+{"fee": 0.0051, "outcome": "No", "price": 0.979, "shares": 5, "title": "Will Google (GOOGL) close above $295 on December 9?", "token": "870961908029332555474413436322517979673088188904463269718993842329027084289", "track": "endgame_sell98", "ts": "2026-12-09T14:28:08Z", "type": "paper_buy"}
+{"minutes_left": 1.85, "price": 0.957, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC090930-30", "track": "kc_maker", "ts": "2026-12-09T14:28:09Z", "type": "kmaker_order"}
+{"minutes_left": 1.85, "price": 0.957, "queue": 0, "shares": 24, "side": "yes", "ticker": "KXETH15M-26DEC090930-30", "track": "kc_maker_pct", "ts": "2026-12-09T14:28:10Z", "type": "kmaker_order"}
+{"minutes_left": 1.85, "price": 0.987, "queue": 0, "shares": 10, "side": "no", "ticker": "KXSOL15M-26DEC090930-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-09T14:28:12Z", "type": "kmaker_order"}
