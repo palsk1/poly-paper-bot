@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-09T21:14:18Z",
- "last_window": "2026-12-09T21:15:00Z",
- "looks": 12616,
+ "last_look": "2026-12-09T21:29:26Z",
+ "last_window": "2026-12-09T21:30:00Z",
+ "looks": 12648,
  "orders": {
   "KXAUDUSD15M-26DEC091400-30": {
    "ask": 0.99,
@@ -44,27 +44,6 @@
    "strike": 0.65541,
    "ticker": "KXAUDUSD15M-26DEC091445-30",
    "title": "AUD/USD price up in next 15 mins? (Target price: 0.65541)"
-  },
-  "KXCOPPER15M-26DEC091330-30": {
-   "ask": 0.99,
-   "bid": 0.98,
-   "close": "2026-12-09T18:30:00Z",
-   "cost": 9.8,
-   "fast": true,
-   "front": false,
-   "kalshi_z": 2.38,
-   "minutes_left": 2.06,
-   "outcome": "no",
-   "placed": "2026-12-09T18:27:57Z",
-   "price": 0.98,
-   "queue": 4270.21,
-   "series": "KXCOPPER15M",
-   "shares": 10,
-   "side": "no",
-   "spot_z": null,
-   "strike": 5.65275,
-   "ticker": "KXCOPPER15M-26DEC091330-30",
-   "title": "Copper price up in next 15 mins? (Target Price: $5.65275)"
   },
   "KXCOPPER15M-26DEC091400-00": {
    "ask": 0.99,
