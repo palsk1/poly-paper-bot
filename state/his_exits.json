@@ -1057,5 +1057,23 @@
   "title": "Will at least 10 ships transit the Strait of Hormuz on any day by November 30, 2026?",
   "token": "32392763822753473124035928136248806020616344873491087876352214614828043589225",
   "ts": "2026-12-08T16:05:34Z"
+ },
+ {
+  "days_held": 7.4,
+  "days_left": 111.6,
+  "early": true,
+  "end": "2027-03-31",
+  "event_slug": "1-searched-game-on-google-2026",
+  "exit_price": null,
+  "first_seen": "2026-12-02T01:04:20Z",
+  "his_avg": 0.942,
+  "kind": "redeemed",
+  "outcome": "Yes",
+  "price_source": "his activity",
+  "shares": 130.55,
+  "slug": "will-gta-vi-be-the-1-searched-game-on-google-this-year-2026",
+  "title": "Will GTA VI be the #1 searched game on Google this year?",
+  "token": "66353149719135016505839007950465310304633640554818946381464074435615253882639",
+  "ts": "2026-12-09T10:30:58Z"
  }
 ]
