@@ -133,22 +133,10 @@
   "2026-12-09": {
    "failed": 0,
    "muted": 6,
-   "sent": 0
+   "sent": 2
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[kalshi_patient] FLIP: a nearly-sure bet lost ($-4.61)",
-   "track": "kalshi_patient",
-   "ts": "2026-11-27T01:37:54Z"
-  },
-  {
-   "result": "sent",
-   "title": "[yes_fav_85_95] bought 2 (practice money)",
-   "track": "yes_fav_85_95",
-   "ts": "2026-11-27T05:06:45Z"
-  },
   {
    "result": "sent",
    "title": "Paper top 10",
@@ -1336,6 +1324,18 @@
    "title": "[kc_maker_pct] FLIP: a late favorite lost ($-27.78)",
    "track": "kc_maker_pct",
    "ts": "2026-12-08T21:47:47Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_fxmetal] FLIP: a late favorite lost ($-9.80)",
+   "track": "kc_maker_fxmetal",
+   "ts": "2026-12-09T01:02:16Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_fxmetal_nolast] FLIP: a late favorite lost ($-9.80)",
+   "track": "kc_maker_fxmetal_nolast",
+   "ts": "2026-12-09T01:02:16Z"
   }
  ]
 }

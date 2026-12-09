@@ -84071,3 +84071,44 @@
 {"minutes_left": 2.31, "price": 0.994, "queue": 0, "shares": 20, "side": "no", "ticker": "KXSOL15M-26DEC082000-00", "track": "kc_maker_pct", "ts": "2026-12-09T00:57:47Z", "type": "kmaker_order"}
 {"minutes_left": 2.31, "price": 0.994, "queue": 0, "shares": 10, "side": "no", "ticker": "KXSOL15M-26DEC082000-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-09T00:57:47Z", "type": "kmaker_order"}
 {"fee": 0.0245, "outcome": "Anthropic", "price": 0.89, "shares": 5, "title": "Anthropic vs OpenAI - higher valuation on December 31?", "token": "103551467288214806056341660468180171341731369562339799769689433599824034029441", "track": "panic_fade_4c", "ts": "2026-12-09T00:58:32Z", "type": "paper_buy"}
+{"filled": 10.0, "pnl": -9.8, "price": 0.98, "side": "yes", "through": true, "ticker": "KXPALLADIUM15M-26DEC082000-00", "track": "kc_maker_fxmetal", "ts": "2026-12-09T01:02:16Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "no", "through": false, "ticker": "KXGOLD15M-26DEC082000-00", "track": "kc_maker_fxmetal", "ts": "2026-12-09T01:02:16Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": -9.8, "price": 0.98, "side": "yes", "through": true, "ticker": "KXPALLADIUM15M-26DEC082000-00", "track": "kc_maker_fxmetal_nolast", "ts": "2026-12-09T01:02:16Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.07, "price": 0.993, "side": "no", "through": true, "ticker": "KXSILVER15M-26DEC082000-00", "track": "kc_maker_fxmetal_nolast", "ts": "2026-12-09T01:02:16Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.07, "price": 0.993, "side": "no", "through": true, "ticker": "KXSILVER15M-26DEC082000-00", "track": "kc_maker_fxmetal_nosmall", "ts": "2026-12-09T01:02:16Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.1, "price": 0.99, "side": "no", "through": true, "ticker": "KXGOLD15M-26DEC082000-00", "track": "kc_maker_fxmetal_nosmall", "ts": "2026-12-09T01:02:16Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.37, "price": 0.96, "side": "yes", "through": false, "ticker": "KXNATGAS15M-26DEC082000-00", "track": "kc_take_natgas", "ts": "2026-12-09T01:02:16Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.37, "price": 0.963, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC082000-00", "track": "kc_maker", "ts": "2026-12-09T01:02:23Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.26, "price": 0.974, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC082000-00", "track": "kc_maker", "ts": "2026-12-09T01:02:23Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.06, "price": 0.994, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC082000-00", "track": "kc_maker", "ts": "2026-12-09T01:02:24Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "no", "through": false, "ticker": "KXBNB15M-26DEC082000-00", "track": "kc_maker_safe_usd_10m_fast", "ts": "2026-12-09T01:02:24Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.17, "price": 0.983, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC082000-00", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-09T01:02:24Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.15, "price": 0.985, "side": "no", "through": false, "ticker": "KXETH15M-26DEC082000-00", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-09T01:02:24Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC082000-00", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-09T01:02:24Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.41, "price": 0.959, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC082000-00", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-09T01:02:24Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.37, "price": 0.963, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC082000-00", "track": "kc_maker_mid", "ts": "2026-12-09T01:02:24Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.06, "price": 0.994, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC082000-00", "track": "kc_maker_mid", "ts": "2026-12-09T01:02:24Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.14, "price": 0.986, "side": "no", "through": true, "ticker": "KXETH15M-26DEC082000-00", "track": "kc_maker_mid_fast", "ts": "2026-12-09T01:02:24Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.13, "price": 0.987, "side": "no", "through": false, "ticker": "KXHYPE15M-26DEC082000-00", "track": "kc_maker_mid_fast", "ts": "2026-12-09T01:02:24Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.15, "price": 0.985, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC082000-00", "track": "kc_maker_mid_fast", "ts": "2026-12-09T01:02:24Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.41, "price": 0.959, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC082000-00", "track": "kc_maker_mid_fast", "ts": "2026-12-09T01:02:24Z", "type": "kmaker_fill"}
+{"filled": 21.0, "pnl": 0.777, "price": 0.963, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC082000-00", "track": "kc_maker_pct", "ts": "2026-12-09T01:02:25Z", "type": "kmaker_fill"}
+{"filled": 20.0, "pnl": 0.52, "price": 0.974, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC082000-00", "track": "kc_maker_pct", "ts": "2026-12-09T01:02:25Z", "type": "kmaker_fill"}
+{"filled": 20.0, "pnl": 0.12, "price": 0.994, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC082000-00", "track": "kc_maker_pct", "ts": "2026-12-09T01:02:25Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.06, "price": 0.994, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC082000-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-09T01:02:25Z", "type": "kmaker_fill"}
+{"filled": 10.0, "price": 0.95, "side": "no", "through": true, "ticker": "KXTEMPLAXHS-26DEC0820-T66.99", "track": "kalshi_patient", "ts": "2026-12-09T01:02:35Z", "type": "kpatient_fill"}
+{"kind": "other", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXMICHELINLOSE-NYC14DEC26LOSE-DANIEL", "track": "kalshi_patient", "ts": "2026-12-09T01:02:51Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXNCAAFTOTAL-26DEC12NAVYARMY-61", "track": "kalshi_patient", "ts": "2026-12-09T01:02:51Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXPAPER-15DEC26-T300", "track": "kalshi_patient", "ts": "2026-12-09T01:02:51Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXARMOMINF-26DEC15-T2.2", "track": "kalshi_patient", "ts": "2026-12-09T01:02:51Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXUECLTOTAL-26DEC10SCFPAN-6", "track": "kalshi_patient", "ts": "2026-12-09T01:02:51Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXPJMWESTW-04DEC26-T60", "track": "kalshi_patient", "ts": "2026-12-09T01:02:51Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXANTHVSPEND-10DEC26-T55P0", "track": "kalshi_patient", "ts": "2026-12-09T01:02:51Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXNBA3PTPROT-26DEC08SASMEM-SASKJOHNSON3-3", "track": "kalshi_patient", "ts": "2026-12-09T01:02:51Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXNFLSPREAD-26DEC13KCCIN-CIN17", "track": "kalshi_patient", "ts": "2026-12-09T01:02:51Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXNFLSPREAD-26DEC13NOCAR-CAR24", "track": "kalshi_patient", "ts": "2026-12-09T01:02:51Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.96, "shares": 10, "side": "yes", "ticker": "KXJOBLESSCLAIMS-26DEC10-175000", "track": "kalshi_patient", "ts": "2026-12-09T01:02:51Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXGOLDW-26DEC1117-T3943.99", "track": "kalshi_patient", "ts": "2026-12-09T01:02:51Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.92, "shares": 10, "side": "yes", "ticker": "KXNCAAWBGAME-26DEC09FAIRME-FAIR", "track": "kalshi_patient", "ts": "2026-12-09T01:02:51Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXUECLSPREAD-26DEC10SKBBRA-SKB2", "track": "kalshi_patient", "ts": "2026-12-09T01:02:51Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXNATGASW-26DEC1117-T3.599", "track": "kalshi_patient", "ts": "2026-12-09T01:02:51Z", "type": "kpatient_order"}
