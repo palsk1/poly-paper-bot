@@ -32,6 +32,12 @@ jobs:
         run: |
           pip install -q numpy
           timeout 12m python3 outside/krakenbot.py paper || echo "Kraken paper cards not refreshed today (the bot is fine)"
+      - name: Bitcoin 5-minute seller paper card (reads the speed box's recordings, no login, no orders)
+        # Jan, 9 Dec: "Yes to bitcoin". Scores yesterday (and any day the box re-uploaded) with the frozen rule.
+        # If the release can't be read, the card just stays a day behind.
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: (python3 btc5seller.py selftest && timeout 12m python3 btc5seller.py paper) || echo "Bitcoin seller card not refreshed today (the bot is fine)"
       - name: Refresh the live part of LEARNINGS.md
         run: python3 learnings.py > /dev/null || echo "LEARNINGS.md not refreshed (research page only, the bot is fine)"
       - name: Save state

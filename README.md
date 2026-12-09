@@ -277,6 +277,17 @@ prices and replays every bet from 7 Dec 2026: decided at 00:00 UTC, priced at th
 cost 11c to 17c per $100 each way, holding fees counted. These are not order-book fills, so treat the numbers
 as a bit kind. History test and how the rules were found: `backtest/kraken_test.md`.
 
+## Bitcoin 5-minute seller (added 2026-12-09, `btc5seller.py`, UNTESTED live)
+
+`btc5_seller`: on Polymarket's Bitcoin 5-minute Up/Down bets, wait as the seller on both sides (5 shares at a
+time, at most 5 shares one way and 10 a side per round), but only while the offer is at least 4c on the safe side
+of the fair price from Binance; react in 0.1 s; stay out of the first 12 s and last 20 s; hold to the result.
+The rule was fixed on 27 Nov and re-checked unchanged on 11 unseen days (`backtest/maker5m_recheck.md`).
+Listen only: nothing new runs on Jan's speed box. Once a day `daily.yml` downloads the box's own recording from
+the release `speed-data` and replays the rule on it with `maker5m.py` (fills only from real trades after the
+shares in line ahead of us). It is a day behind, our offer is not really in the line, and the seller reward is
+shown apart and not counted. A 0.25 s copy is scored as a warning light. State `state/btc5_seller.json`.
+
 ## Maker: get paid to quote (added 2026-11-08)
 
 **Stopped 12 Nov 2026 (Jan: "Dump them").** All five maker tracks lost $416 of $1,000 in 3-4 days and earned $7.39 in rewards: a bot that looks every 5 minutes only gets filled by people with fresher news. A track with `"retired"` in config closes its open markets once (pairs merged, the rest sold at the real bid) and then stays frozen on the scoreboard (`bot.maker_retire`).

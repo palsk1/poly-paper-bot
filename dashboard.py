@@ -598,6 +598,45 @@ def kraken_rows():
     return out
 
 
+# ---------------------------------------------------------------- Bitcoin 5-minute seller (Jan, 9 Dec: "Yes to bitcoin")
+BTC5_POT = 100.0
+
+
+def btc5_rows():
+    """Paper card btc5_seller (state/btc5_seller.json, written once a day by `btc5seller.py paper` from the speed box's
+    own recordings). One bet = one 5-minute window that traded. Listen only, nothing is sent to Polymarket."""
+    try:
+        import btc5seller as b5
+        st = b5.load()
+    except Exception as e:
+        print(f"dashboard: Bitcoin seller card not read ({e})")
+        return []
+    if not st.get("days"):
+        return []
+    t = b5.totals(st)
+    real = b5.bets(st)
+    # Each round counts as a $20 bet: the most the small-bank rule can have out in one round. A round's own money out
+    # swings from 5c to $20 (a 5c round is a 95c offer someone took), and scoring rounds on that made the cheap ones
+    # drown out the dollars. Dollars stay exact; "per $100" means per $100 set aside for the rounds.
+    bets = [(e, b5.ROUND_BANK, p) for e, c, p in real]
+    recent = [{"t": f"Bitcoin 5 minutes, {iso_s(e - 300)[11:16]} UTC", "o": "both sides", "e": None, "x": None, "pnl": r2(p),
+               "c": r2(c), "n": None, "why": "held to the end of the 5 minutes", "at": iso_s(e)[:16]}
+              for e, c, p in sorted(real, key=lambda x: -x[0])[:12]]
+    extra = [[f"{t['windows']:,}", "5-minute rounds watched"], [f"{t['active']:,}", "rounds where someone bought from it"],
+             [f"${t['max_out']:.2f}", "most money out in one round"],
+             [f"${t['slow_pnl']:+.2f}", "the same rule if it reacted in a quarter second instead of a tenth"],
+             [f"${t['reward']:.2f}", "Polymarket's seller reward, NOT counted (small sellers may get none)"]]
+    notes = ["Scored from the speed box's own recordings, one day at a time after the day is over, so it is a day behind. "
+             "It can't know if someone else's offer stood in front of ours, so treat it as a best case until a real test.",
+             f"Each 5-minute round counts as a ${b5.ROUND_BANK:.0f} bet, the most it can have out in one round. "
+             f"Money really out so far: ${t['cost']:,.2f} in all, ${t['per100']:+.2f} per $100 of that.",
+             "The 8 Dec history check said \"Looks real\", but 3 of 11 days made almost all the money."]
+    return [ext_row("btc5_seller", "Bitcoin 5-minute seller (practice, listens only, no account): on Polymarket's Bitcoin "
+                    "5-minute bets it waits as the seller on both sides, 5 shares at a time, but only at prices at least 4c "
+                    "better than Bitcoin's own price says is fair, and holds to the end. Fixed rule, not to be changed.",
+                    bets, BTC5_POT, extra=extra, notes=notes, recent=recent)]
+
+
 # ---------------------------------------------------------------- the two REAL-MONEY bots (live/, Jan's server)
 LIVE_BOTS = [
     {"bot": "kalshi", "label": "Kalshi: crypto 15-minute bids", "twin": "kc_maker_safe_usd",
@@ -924,7 +963,7 @@ def build(offline=False):
             quoter = {k: v for k, v in json.load(fh).items() if k != "leg_results"}
     except (OSError, ValueError):
         quoter = None
-    ext = [r for r in [combo_row(quoter), combo_legs_row(quoter), combo_pulled_row(quoter), combo_pot_row(quoter), combo_pre_row(quoter)] + kfast_rows() + kraken_rows() if r]
+    ext = [r for r in [combo_row(quoter), combo_legs_row(quoter), combo_pulled_row(quoter), combo_pot_row(quoter), combo_pre_row(quoter)] + kfast_rows() + kraken_rows() + btc5_rows() if r]
     order = bot.ranked(stats)
     rows += ext
     plain_words(rows)
