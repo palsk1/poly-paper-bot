@@ -84166,3 +84166,15 @@
 {"minutes_left": 1.71, "price": 0.957, "queue": 0, "shares": 21, "side": "yes", "ticker": "KXXRP15M-26DEC082045-45", "track": "kc_maker_pct", "ts": "2026-12-09T01:43:22Z", "type": "kmaker_order"}
 {"minutes_left": 1.71, "price": 0.998, "queue": 235.0, "shares": 10, "side": "no", "ticker": "KXZEC15M-26DEC082045-45", "track": "kc_maker_safe_usd_new", "ts": "2026-12-09T01:43:23Z", "type": "kmaker_order"}
 {"pnl": 0.5, "price": 0.95, "shares": 10.0, "side": "no", "ticker": "KXTEMPLAXHS-26DEC0820-T66.99", "track": "kalshi_patient", "ts": "2026-12-09T01:43:31Z", "type": "kpatient_result"}
+{"outcome": "Draw", "pnl": 3.9085, "price": 1.0, "reason": "resolved", "title": "Will Birmingham City FC vs. Watford FC end in a draw?", "token": "964084923056568812482964575183184258747994220205622412701587137724845916416", "track": "soccer_draw", "ts": "2026-12-09T01:45:54Z", "type": "paper_close"}
+{"filled": 10.0, "pnl": 0.56, "price": 0.94, "side": "no", "through": false, "ticker": "KXNATGAS15M-26DEC082045-45", "track": "kc_take_natgas", "ts": "2026-12-09T01:47:43Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.35, "price": 0.965, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC082045-45", "track": "kc_maker", "ts": "2026-12-09T01:47:44Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.43, "price": 0.957, "side": "yes", "through": true, "ticker": "KXXRP15M-26DEC082045-45", "track": "kc_maker", "ts": "2026-12-09T01:47:45Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.35, "price": 0.965, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC082045-45", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-09T01:47:45Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.34, "price": 0.966, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC082045-45", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-09T01:47:46Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.35, "price": 0.965, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC082045-45", "track": "kc_maker_mid", "ts": "2026-12-09T01:47:46Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.29, "price": 0.971, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC082045-45", "track": "kc_maker_mid_fast", "ts": "2026-12-09T01:47:46Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.38, "price": 0.962, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC082045-45", "track": "kc_maker_mid_fast", "ts": "2026-12-09T01:47:46Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "no", "through": true, "ticker": "KXZEC15M-26DEC082045-45", "track": "kc_maker_safe_usd_new", "ts": "2026-12-09T01:47:46Z", "type": "kmaker_fill"}
+{"filled": 21.0, "pnl": 0.735, "price": 0.965, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC082045-45", "track": "kc_maker_pct", "ts": "2026-12-09T01:47:46Z", "type": "kmaker_fill"}
+{"filled": 21.0, "pnl": 0.903, "price": 0.957, "side": "yes", "through": true, "ticker": "KXXRP15M-26DEC082045-45", "track": "kc_maker_pct", "ts": "2026-12-09T01:47:46Z", "type": "kmaker_fill"}
