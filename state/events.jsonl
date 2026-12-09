@@ -84005,3 +84005,4 @@
 {"filled": 10.0, "pnl": 0.4, "price": 0.96, "side": "no", "through": true, "ticker": "KXAUDUSD15M-26DEC081930-30", "track": "kc_maker_fxmetal_nosmall", "ts": "2026-12-09T00:32:34Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.16, "price": 0.984, "side": "yes", "through": true, "ticker": "KXSILVER15M-26DEC081930-30", "track": "kc_maker_fxmetal_nosmall", "ts": "2026-12-09T00:32:34Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.09, "price": 0.99, "side": "yes", "through": false, "ticker": "KXNATGAS15M-26DEC081930-30", "track": "kc_take_natgas", "ts": "2026-12-09T00:32:34Z", "type": "kmaker_fill"}
+{"fee": 0.0, "outcome": "Yes", "price": 0.96, "shares": 5, "title": "US x Iran effective ceasefire continues through December 7, 2026?", "token": "108277603435848313356579213623743574570896774202040663499311289056672680361066", "track": "endgame_sell98", "ts": "2026-12-09T00:36:28Z", "type": "paper_buy"}
