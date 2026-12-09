@@ -738,24 +738,33 @@ def pre_kickoff(toks, seen, names):
 GAME_HOURS = 3.0             # a game's result is taken as known this long after its start (our guess, see pot_sim)
 
 
-def pot_sim(won, trades, results, names, pot=100.0, stake=5.0, now=None, fair=False, rule="main", info=None):
+def pot_sim(won, trades, results, names, pot=100.0, stake=5.0, now=None, fair=False, rule="main", info=None,
+            early_free=False):
     """Jan, 17 Nov: "I wouldn't have started with more than 100 dollars". Replays the main rule's would-be sales in
     the order they came, with a real pot: each parlay ties up `stake` from its sale until it settles, and a sale is
     skipped when free cash is under `stake`. The logs don't say when a parlay settled, so it is taken as GAME_HOURS
     after the start of the first losing leg (we keep the money as soon as one leg loses) or of the last leg (all won).
     Unsettled parlays stay tied up. Returns taken bets [(sale s, cost, pnl)] oldest first, skipped count, open count.
     rule: which quote prices the parlay ("all5" for the 3-6 legs card). info (a dict): gets "cash", the free money
-    at the end, and "low_free", the least free money it ever had."""
+    at the end, and "low_free", the least free money it ever had.
+    early_free (Jan, 9 Dec, 3-6 legs card): with fair=True, a sale that is not ripe yet but already has a losing leg
+    (a house win) gives its $1 + winnings back to the pot GAME_HOURS after that leg's start, like real money would,
+    but is still left out of the taken list (the P&L line) until it is ripe, so the fair count is unchanged."""
     now = now or time.time()
-    events = []                      # (sale s, free s or None, pnl or None)
+    events = []                      # (sale s, free s or None, pnl or None, counted in taken)
     for r in sorted(won, key=lambda r: r.get("seen") or 0):
         toks = r.get("tokens") or [lg["token"] for lg in r.get("leg_info") or []]
         q = r["quotes"][rule]
         rs = [results.get(t) for t in toks]
         st = [_start_ts((names.get(t) or {}).get("start")) for t in toks]
         sale = (r.get("seen") or 0) / 1000
+        counted = True
         if fair and not ripe(toks, names, now, results.get):
             free, pnl = None, None                 # too young to count fairly, won or lost (see ripe())
+            if early_free and 0 in rs:
+                lost = [s for s, v in zip(st, rs) if v == 0 and s]
+                free = (min(lost) if lost else sale) + GAME_HOURS * 3600
+                pnl, counted = stake * q / (1 - q), False
         elif 0 in rs:
             lost = [s for s, v in zip(st, rs) if v == 0 and s]
             free = (min(lost) if lost else sale) + GAME_HOURS * 3600
@@ -765,9 +774,9 @@ def pot_sim(won, trades, results, names, pot=100.0, stake=5.0, now=None, fair=Fa
             pnl = -stake
         else:
             free, pnl = None, None
-        events.append((sale, None if free is None else max(free, sale), pnl))
+        events.append((sale, None if free is None else max(free, sale), pnl, counted))
     held, taken, skipped, cash, low = [], [], 0, pot, pot      # held: (free s, pnl)
-    for sale, free, pnl in events + [(now, None, None)]:
+    for sale, free, pnl, counted in events + [(now, None, None, False)]:
         keep = []
         for f, p in held:
             if f is not None and f <= sale:
@@ -783,7 +792,7 @@ def pot_sim(won, trades, results, names, pot=100.0, stake=5.0, now=None, fair=Fa
         cash -= stake
         low = min(low, cash)
         held.append((free, pnl))
-        if pnl is not None:
+        if pnl is not None and counted:
             taken.append((sale, stake, pnl))
     if info is not None:
         info.update(cash=round(cash, 2), low_free=round(low, 2))
@@ -914,17 +923,18 @@ def qstate(path="state/quoter.json", min_age=1500, max_lookups=300):
     # Real pots at $1 a parlay (Jan, 7 Dec: the cards showed "-$2,300 free" because they count every sale as if money
     # never ran out; he picked "$700 main, $300 for 3-6"). Same sales, replayed in order with pot_sim: a parlay is only
     # taken when $1 is free, and its $1 is stuck until its games end. The per-$100 scores above stay as they are.
-    def real_pot(won_, pot, rule, since):
+    def real_pot(won_, pot, rule, since, early_free=False):
         info = {}
         tk, sk, on = pot_sim([r for r in won_ if (r.get("seen") or 0) / 1000 >= since], trades, cache, names,
-                             pot=pot, stake=REAL_STAKE, now=now, fair=True, rule=rule, info=info)
+                             pot=pot, stake=REAL_STAKE, now=now, fair=True, rule=rule, info=info,
+                             early_free=early_free)
         by = {(r.get("seen") or 0) / 1000: r for r in won_}
         return {"pot": pot, "stake": REAL_STAKE, "from": since, "taken": len(tk), "skipped": sk, "open": on,
                 "cash": info.get("cash"), "low_free": info.get("low_free"), "pnl": round(sum(p for _, _, p in tk), 2),
                 "all": [[round(t), c, round(p, 2)] for t, c, p in tk],
                 "bets": listing([by[t_] for t_, _, _ in tk if t_ in by], rule)}
     out["realpot"] = real_pot(won, REAL_POT_MAIN, "main", REAL_FROM)
-    out["legs36"]["realpot"] = real_pot(lw, REAL_POT_L36, "all5", L36_FROM)
+    out["legs36"]["realpot"] = real_pot(lw, REAL_POT_L36, "all5", L36_FROM, early_free=True)
     taken, skipped, open_n = pot_sim(won, trades, cache, names, now=now, fair=True)
     by_sale = {(r.get("seen") or 0) / 1000: r for r in won}
     pot_list = listing([by_sale[t_] for t_, _, _ in taken if t_ in by_sale])
