@@ -110,3 +110,10 @@ is under the 15 in 100 line where Polymarket pauses a maker.
 **Verdict (9 Dec):** without last look the plain house is about break-even to losing now: don't put money in it.
 With last look it could make a few hundred dollars a month, but only a real quoter with Polymarket's OK could check that.
 Real money stays off.
+
+**3-6 legs (`combo_legs36`, Jan asked 9 Dec).** Its card (sold from 3 Dec, all 3-6 leg parlays) reads +$2.43 per $100 on
+4,353 settled, and its real $300 pot at $1 a parlay is **+$83** after about 6 days (took 3,749 sales, skipped 1,591).
+The last-look split on the 3-4 leg sales the main rule also quoted (3-8 Dec): 2,461 not moved +$1,650 at $25 a parlay
+(+$2.68 per $100, "Promising, needs more bets"), 263 moved against us -$537 (-$8.17), so moved-against sales hurt far
+less here. The 2-leg sales of the same days: 278 moved against us -$907, the rest +$707 minus 31 unread -$524.
+So the leak sits mostly in 2-leg parlays; the 3-6 leg house is the one still making money on paper. 6 days only.
