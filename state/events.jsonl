@@ -84483,3 +84483,11 @@
 {"pnl": 0.68, "price": 0.93, "shares": 10.0, "side": "yes", "ticker": "KXNBATOTAL-26DEC08BOSATL-193", "track": "kalshi_patient", "ts": "2026-12-09T03:02:35Z", "type": "kpatient_result"}
 {"pnl": 0.39, "price": 0.96, "shares": 10.0, "side": "no", "ticker": "KXNCAAMBGAME-26DEC08FAIRPROV-FAIR", "track": "kalshi_patient", "ts": "2026-12-09T03:02:35Z", "type": "kpatient_result"}
 {"pnl": 0.7, "price": 0.93, "shares": 10.0, "side": "no", "ticker": "KXNHLFIRSTGOAL-26DEC08ANAOTT-ANACGAUTHIER61", "track": "kalshi_patient", "ts": "2026-12-09T03:02:35Z", "type": "kpatient_result"}
+{"minutes_left": 3.05, "price": 0.968, "queue": 189.91, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC082215-15", "track": "kc_maker", "ts": "2026-12-09T03:11:57Z", "type": "kmaker_order"}
+{"minutes_left": 3.05, "price": 0.968, "queue": 189.91, "shares": 21, "side": "yes", "ticker": "KXHYPE15M-26DEC082215-15", "track": "kc_maker_pct", "ts": "2026-12-09T03:11:58Z", "type": "kmaker_order"}
+{"minutes_left": 3.05, "price": 0.998, "queue": 204.0, "shares": 10, "side": "yes", "ticker": "KXZEC15M-26DEC082215-15", "track": "kc_maker_safe_usd_new", "ts": "2026-12-09T03:12:00Z", "type": "kmaker_order"}
+{"filled": 3.18, "price": 0.92, "side": "yes", "through": true, "ticker": "KXBLEAGUEONEGAME-26DEC090505HACKUM-KUM", "track": "kalshi_patient", "ts": "2026-12-09T03:12:01Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.95, "side": "no", "through": true, "ticker": "KXGOLDD-26DEC0917-T3862", "track": "kalshi_patient", "ts": "2026-12-09T03:12:01Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.92, "side": "yes", "through": true, "ticker": "KXHORMUZWEEKLY-26DEC13-T13", "track": "kalshi_patient", "ts": "2026-12-09T03:12:01Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.93, "side": "yes", "through": false, "ticker": "KXXRPD-26DEC0917-T0.7399", "track": "kalshi_patient", "ts": "2026-12-09T03:12:04Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.92, "side": "no", "through": true, "ticker": "KXZAIVREQ-08DEC26-T4P7", "track": "kalshi_patient", "ts": "2026-12-09T03:12:04Z", "type": "kpatient_fill"}
