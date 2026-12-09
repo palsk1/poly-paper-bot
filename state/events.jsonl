@@ -86294,3 +86294,14 @@
 {"filled": 23.0, "pnl": 0.391, "price": 0.983, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC090615-15", "track": "kc_maker_pct", "ts": "2026-12-09T11:17:29Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.17, "price": 0.983, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC090615-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-09T11:17:29Z", "type": "kmaker_fill"}
 {"player": "Nikolai Barsukov", "price": 0.69, "set1": "7-6", "set2_games": 0, "shares": 36, "ticker": "KXATPCHALLENGERMATCH-26DEC09BARREC-BAR", "track": "tennis_set", "ts": "2026-12-09T11:17:32Z", "type": "ktennis_buy"}
+{"outcome": "Draw", "pnl": -1.5015, "price": 0.0, "reason": "resolved", "title": "Will Psim Yogyakarta vs. PSS Sleman end in a draw?", "token": "1138381753328905328256564038280639322397064267069696878243361525734991462656", "track": "soccer_draw", "ts": "2026-12-09T11:25:38Z", "type": "paper_close"}
+{"minutes_left": 3.3, "price": 0.986, "queue": 167.1, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC090630-30", "track": "kc_maker", "ts": "2026-12-09T11:26:43Z", "type": "kmaker_order"}
+{"minutes_left": 3.3, "price": 0.986, "queue": 167.1, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC090630-30", "track": "kc_maker_safe", "ts": "2026-12-09T11:26:43Z", "type": "kmaker_order"}
+{"minutes_left": 3.3, "price": 0.986, "queue": 167.1, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC090630-30", "track": "kc_maker_safe_usd", "ts": "2026-12-09T11:26:43Z", "type": "kmaker_order"}
+{"minutes_left": 3.3, "price": 0.986, "queue": 167.1, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC090630-30", "track": "kc_maker_mid", "ts": "2026-12-09T11:26:43Z", "type": "kmaker_order"}
+{"minutes_left": 3.3, "price": 0.986, "queue": 167.1, "shares": 23, "side": "yes", "ticker": "KXSOL15M-26DEC090630-30", "track": "kc_maker_pct", "ts": "2026-12-09T11:26:43Z", "type": "kmaker_order"}
+{"minutes_left": 3.3, "price": 0.991, "queue": 388.32, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC090630-30", "track": "kc_maker", "ts": "2026-12-09T11:26:44Z", "type": "kmaker_order"}
+{"minutes_left": 3.3, "price": 0.991, "queue": 388.32, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC090630-30", "track": "kc_maker_mid", "ts": "2026-12-09T11:26:44Z", "type": "kmaker_order"}
+{"minutes_left": 3.3, "price": 0.991, "queue": 388.32, "shares": 23, "side": "no", "ticker": "KXXRP15M-26DEC090630-30", "track": "kc_maker_pct", "ts": "2026-12-09T11:26:44Z", "type": "kmaker_order"}
+{"minutes_left": 3.3, "price": 0.991, "queue": 388.32, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC090630-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-09T11:26:45Z", "type": "kmaker_order"}
+{"player": "Robin Bertrand", "price": 0.69, "set1": "7-6", "set2_games": 0, "shares": 36, "ticker": "KXATPCHALLENGERMATCH-26DEC09BERPER-BER", "track": "tennis_set", "ts": "2026-12-09T11:26:46Z", "type": "ktennis_buy"}
