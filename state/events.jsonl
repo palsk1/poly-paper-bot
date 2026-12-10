@@ -91411,3 +91411,4 @@
 {"filled": 10.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXNBA2D-26DEC10TORMIL-MILBBURRIES0", "track": "kalshi_patient", "ts": "2026-12-10T14:52:41Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.92, "side": "no", "through": true, "ticker": "KXNFL1HFT-26DEC10MINNE-MINNE", "track": "kalshi_patient", "ts": "2026-12-10T14:52:42Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.93, "side": "no", "through": false, "ticker": "KXUEL1HSPREAD-26DEC10OMOCEL-OMO2", "track": "kalshi_patient", "ts": "2026-12-10T14:52:45Z", "type": "kpatient_fill"}
+{"fee": 0.0019, "outcome": "No", "price": 0.96, "shares": 5, "title": "Will the highest temperature in Shenzhen be 19\u00b0C on December 11?", "token": "1084705172006611311026572721783017885809035895114302644978109377284203873537", "track": "endgame_sell98", "ts": "2026-12-10T14:57:20Z", "type": "paper_buy"}
