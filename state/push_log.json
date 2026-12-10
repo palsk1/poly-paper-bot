@@ -138,16 +138,10 @@
   "2026-12-10": {
    "failed": 0,
    "muted": 44,
-   "sent": 8
+   "sent": 9
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[panic_fade_4c] sold Yes at 92c (+$0.18)",
-   "track": "panic_fade_4c",
-   "ts": "2026-11-29T08:41:04Z"
-  },
   {
    "result": "sent",
    "title": "[kc_maker] FLIP: a late favorite lost ($-9.90)",
@@ -1341,6 +1335,12 @@
    "title": "[arb] locked in 2.7c a share",
    "track": null,
    "ts": "2026-12-10T08:46:21Z"
+  },
+  {
+   "result": "sent",
+   "title": "[arb] locked in 3.2c a share",
+   "track": null,
+   "ts": "2026-12-10T09:15:55Z"
   }
  ]
 }
