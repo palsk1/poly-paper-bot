@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-10T09:29:24Z",
- "last_window": "2026-12-10T09:30:00Z",
- "looks": 4728,
+ "last_look": "2026-12-10T09:44:21Z",
+ "last_window": "2026-12-10T09:45:00Z",
+ "looks": 4763,
  "orders": {
   "KXDOGE15M-26DEC100200-00": {
    "ask": 0.996,
@@ -23,27 +23,6 @@
    "strike": 0.04877,
    "ticker": "KXDOGE15M-26DEC100200-00",
    "title": "DOGE price up in next 15 mins? (Target Price: $0.0487704)"
-  },
-  "KXHYPE15M-26DEC100145-45": {
-   "ask": 0.996,
-   "bid": 0.995,
-   "close": "2026-12-10T06:45:00Z",
-   "cost": 9.95,
-   "fast": true,
-   "front": false,
-   "minutes_left": 3.74,
-   "outcome": "no",
-   "placed": "2026-12-10T06:41:28Z",
-   "price": 0.995,
-   "queue": 1483.56,
-   "series": "KXHYPE15M",
-   "shares": 10,
-   "side": "no",
-   "spot_z": 2.49,
-   "spot_z_usd": 2.67,
-   "strike": 62.9456,
-   "ticker": "KXHYPE15M-26DEC100145-45",
-   "title": "HYPE price up in next 15 mins? (Target Price: $62.9456)"
   },
   "KXHYPE15M-26DEC100230-30": {
    "ask": 0.996,
