@@ -89734,3 +89734,11 @@
 {"filled": 10.0, "pnl": 0.1, "price": 0.99, "side": "no", "through": true, "ticker": "KXETH15M-26DEC092315-15", "track": "kc_maker_mid_fast", "ts": "2026-12-10T04:18:23Z", "type": "kmaker_fill"}
 {"filled": 10.0, "price": 0.94, "side": "no", "through": false, "ticker": "KXIDNSLSPREAD-26DEC10PJEPER-PJE2", "track": "kalshi_patient", "ts": "2026-12-10T04:18:27Z", "type": "kpatient_fill"}
 {"outcome": "No", "pnl": 0.1385, "price": 0.999, "reason": "take profit (now 100c), book", "title": "Will the highest temperature in Shanghai be 8\u00b0C on December 10?", "token": "1088069823482502523157933651592790015381549790397915385262627275924064699393", "track": "endgame_sell98", "ts": "2026-12-10T04:21:20Z", "type": "paper_close"}
+{"minutes_left": 3.31, "price": 0.986, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC092330-30", "track": "kc_maker", "ts": "2026-12-10T04:26:44Z", "type": "kmaker_order"}
+{"minutes_left": 3.31, "price": 0.986, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC092330-30", "track": "kc_maker_safe", "ts": "2026-12-10T04:26:45Z", "type": "kmaker_order"}
+{"minutes_left": 3.31, "price": 0.986, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC092330-30", "track": "kc_maker_safe_usd", "ts": "2026-12-10T04:26:45Z", "type": "kmaker_order"}
+{"minutes_left": 3.31, "price": 0.986, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC092330-30", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-10T04:26:45Z", "type": "kmaker_order"}
+{"minutes_left": 3.31, "price": 0.986, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC092330-30", "track": "kc_maker_mid", "ts": "2026-12-10T04:26:45Z", "type": "kmaker_order"}
+{"minutes_left": 3.31, "price": 0.986, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC092330-30", "track": "kc_maker_safe_usd_nobtc", "ts": "2026-12-10T04:26:45Z", "type": "kmaker_order"}
+{"minutes_left": 3.31, "price": 0.986, "queue": 0, "shares": 25, "side": "yes", "ticker": "KXXRP15M-26DEC092330-30", "track": "kc_maker_pct", "ts": "2026-12-10T04:26:45Z", "type": "kmaker_order"}
+{"minutes_left": 3.31, "price": 0.986, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC092330-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-10T04:26:45Z", "type": "kmaker_order"}
