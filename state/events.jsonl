@@ -91405,3 +91405,9 @@
 {"kind": "other", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXWTIH-26DEC1010-T82.59", "track": "kalshi_patient", "ts": "2026-12-10T14:49:02Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXEFLCUPADVANCE-26DEC15MCIBRA-BRA", "track": "kalshi_patient", "ts": "2026-12-10T14:49:02Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXNBA3PTPROT-26DEC10HOULAC-HOURSHEPPARD15-5", "track": "kalshi_patient", "ts": "2026-12-10T14:49:02Z", "type": "kpatient_order"}
+{"outcome": "Draw", "pnl": -1.5015, "price": 0.0, "reason": "resolved", "title": "Will Lion City Sailors FC vs. Persib Bandung end in a draw?", "token": "954931701124171078205635569306818203833935469088958973640970663574758228224", "track": "soccer_draw", "ts": "2026-12-10T14:50:52Z", "type": "paper_close"}
+{"filled": 10.0, "price": 0.94, "side": "yes", "through": true, "ticker": "KXIBPLGAME-26DEC101415ARMALF-ALF", "track": "kalshi_patient", "ts": "2026-12-10T14:52:39Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXLOWTDAL-26DEC10-B41.5", "track": "kalshi_patient", "ts": "2026-12-10T14:52:40Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXNBA2D-26DEC10TORMIL-MILBBURRIES0", "track": "kalshi_patient", "ts": "2026-12-10T14:52:41Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.92, "side": "no", "through": true, "ticker": "KXNFL1HFT-26DEC10MINNE-MINNE", "track": "kalshi_patient", "ts": "2026-12-10T14:52:42Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.93, "side": "no", "through": false, "ticker": "KXUEL1HSPREAD-26DEC10OMOCEL-OMO2", "track": "kalshi_patient", "ts": "2026-12-10T14:52:45Z", "type": "kpatient_fill"}
