@@ -90156,3 +90156,5 @@
 {"filled": 10.0, "pnl": 0.27, "price": 0.973, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC100130-30", "track": "kc_maker_mid_fast", "ts": "2026-12-10T06:33:45Z", "type": "kmaker_fill"}
 {"filled": 25.0, "pnl": 0.05, "price": 0.998, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC100130-30", "track": "kc_maker_pct", "ts": "2026-12-10T06:33:46Z", "type": "kmaker_fill"}
 {"filled": 26.0, "pnl": 0.91, "price": 0.965, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC100130-30", "track": "kc_maker_pct", "ts": "2026-12-10T06:33:46Z", "type": "kmaker_fill"}
+{"fee": 0.0589, "outcome": "Yes", "price": 0.62, "shares": 5, "title": "Will CD Oriente Petrolero win on 2026-12-11?", "token": "922248273011125972565670043995087339971348022878156386581353311913059024896", "track": "w_rabbitfoot1", "ts": "2026-12-10T06:35:47Z", "type": "paper_buy"}
+{"fee": 0.0589, "outcome": "Yes", "price": 0.62, "shares": 5, "title": "Will CD Oriente Petrolero win on 2026-12-11?", "token": "922248273011125972565670043995087339971348022878156386581353311913059024896", "track": "wb_rabbitfoot1", "ts": "2026-12-10T06:35:47Z", "type": "paper_buy"}
