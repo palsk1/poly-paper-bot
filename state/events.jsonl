@@ -90649,3 +90649,5 @@
 {"filled": 10.0, "price": 0.93, "side": "no", "through": true, "ticker": "KXLIGAMXSCORE-26DEC10CRACDG-CRA1CDG2", "track": "kalshi_patient", "ts": "2026-12-10T11:04:14Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.92, "side": "no", "through": false, "ticker": "KXNBA1QTOTAL-26DEC10OKCPHX-67", "track": "kalshi_patient", "ts": "2026-12-10T11:04:15Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.94, "side": "no", "through": false, "ticker": "KXNFLOT-26DEC10MINNE-Y", "track": "kalshi_patient", "ts": "2026-12-10T11:04:17Z", "type": "kpatient_fill"}
+{"fee": 0.0051, "outcome": "No", "price": 0.979, "shares": 5, "title": "Will Google (GOOGL) close above $295 on December 10?", "token": "896835488732951894579307624516651871871745807645949928815570532129631633409", "track": "endgame_sell98", "ts": "2026-12-10T11:08:54Z", "type": "paper_buy"}
+{"minutes_left": 5.68, "price": 0.991, "queue": 238.0, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC100615-15", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-10T11:09:21Z", "type": "kmaker_order"}
