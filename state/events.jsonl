@@ -89660,3 +89660,4 @@
 {"filled": 10.0, "pnl": 0.1, "price": 0.99, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC092245-45", "track": "kc_maker_mid_fast", "ts": "2026-12-10T03:50:07Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.12, "price": 0.988, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC092245-45", "track": "kc_maker_mid_fast", "ts": "2026-12-10T03:50:07Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "no", "through": false, "ticker": "KXETH15M-26DEC092245-45", "track": "kc_maker_mid_fast", "ts": "2026-12-10T03:50:07Z", "type": "kmaker_fill"}
+{"outcome": "No", "pnl": 0.1578, "price": 0.993, "reason": "take profit (now 99c), book", "title": "Will Bitcoin dip to $47,000 on December 9?", "token": "618841455502805451127828767144949639488432855065174863483191708423362183169", "track": "endgame_sell98", "ts": "2026-12-10T03:50:55Z", "type": "paper_close"}
