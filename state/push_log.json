@@ -138,16 +138,10 @@
   "2026-12-10": {
    "failed": 0,
    "muted": 41,
-   "sent": 4
+   "sent": 5
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[kalshi_patient] FLIP: a nearly-sure bet lost ($-9.40)",
-   "track": "kalshi_patient",
-   "ts": "2026-11-29T04:40:00Z"
-  },
   {
    "result": "sent",
    "title": "Paper top 10",
@@ -1341,6 +1335,12 @@
    "title": "[kc_maker_pct] FLIP: a late favorite lost ($-25.19)",
    "track": "kc_maker_pct",
    "ts": "2026-12-10T06:47:59Z"
+  },
+  {
+   "result": "sent",
+   "title": "[arb] locked in 2.4c a share",
+   "track": null,
+   "ts": "2026-12-10T08:21:37Z"
   }
  ]
 }
