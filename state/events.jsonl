@@ -92034,3 +92034,4 @@
 {"kind": "sports", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXNHLPTS-26DEC10ANAMTL-ANACGAUTHIER61-3", "track": "kalshi_patient", "ts": "2026-12-10T17:47:31Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXNFLDELAY-26DEC13BUFGB-Y", "track": "kalshi_patient", "ts": "2026-12-10T17:47:31Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXDIESELD-26DEC11-T5.345", "track": "kalshi_patient", "ts": "2026-12-10T17:47:31Z", "type": "kpatient_order"}
+{"outcome": "No", "pnl": 0.8429, "price": 1.0, "reason": "resolved", "title": "Will the price of Bitcoin be above $50,000 on December 10?", "token": "633452969555630959684136074413378014473078999196362341604504947607562354689", "track": "crypto_no", "ts": "2026-12-10T17:50:57Z", "type": "paper_close"}
