@@ -90394,3 +90394,5 @@
 {"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXBUNDESLIGASPREAD-26DEC12BVBFCA-FCA2", "track": "kalshi_patient", "ts": "2026-12-10T08:04:57Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXSERIEASPREAD-26DEC12LECSAS-LEC3", "track": "kalshi_patient", "ts": "2026-12-10T08:04:57Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXLIGAMXSPREAD-26DEC10CRACDG-CRA3", "track": "kalshi_patient", "ts": "2026-12-10T08:04:57Z", "type": "kpatient_order"}
+{"cost": 4.1074, "title": "Will the price of Bitcoin be between $48,000 and $50,000 on December 15?", "token": "1099265516476722649377746063692125277667495151729223941607587757758087169537", "track": "crypto_no", "ts": "2026-12-10T08:13:18Z", "type": "skip_no_cash"}
+{"fee": 0.0525, "outcome": "Draw", "price": 0.3, "shares": 5, "title": "Will Hapoel Petah Tikva FC vs. Ironi Tiberias end in a draw?", "token": "1311273665954755009434571662703564760481110079134257546613774661697075675392", "track": "soccer_draw", "ts": "2026-12-10T08:13:30Z", "type": "paper_buy"}
