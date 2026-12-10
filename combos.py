@@ -868,6 +868,19 @@ def legcheck(path="state/quoter.json"):
     n0 = len(cache)
     prefetch_legs(lines, names, cache, time.time())
     print("results before", n0, "after", len(cache))
+    now = time.time()
+    _, trades, lw, _, _ = q_match(lines, "all5", result=cache.get, ripe_at=now, legs=(3, 6), no_same=True, since=L36_FROM)
+    for pot in (300.0, 700.0, 1e6):
+        info = {}
+        tk, sk, on = pot_sim(lw, trades, cache, names, pot=pot, stake=REAL_STAKE, now=now, fair=True, rule="all5",
+                             info=info, early_free=True)
+        days = collections.defaultdict(lambda: [0, 0.0])
+        for t, _, p in tk:
+            d = days[time.strftime("%m-%d", time.gmtime(t))]
+            d[0] += 1
+            d[1] += p
+        print("3-6 legs pot", pot, "taken", len(tk), "skipped", sk, "open", on, info, "pnl", round(sum(p for _, _, p in tk), 2),
+              {k: (v[0], round(v[1], 2)) for k, v in sorted(days.items())})
 
 
 def qstate(path="state/quoter.json", min_age=1500, max_lookups=300):
