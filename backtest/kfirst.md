@@ -1,5 +1,41 @@
 # Does bidding sooner get the real Kalshi bid more safe fills? (3 Dec 2026)
 
+## Re-test on the fresh week, 3-9 Dec (10 Dec 2026)
+
+The written-down re-test: exactly the same table, on 4,641 windows the replay had never seen (3-9 Dec, 7 coins, 6.9 days, every trade list complete, none empty). $5 bids, net a day, lost bids in the week in brackets. The real bot's own rule is the first row.
+
+| bar | 20 s looks | 1 s looks | 15 s looks | 5 min looks |
+|---|---|---|---|---|
+| 2.3 (real bot) | $0.88 (8) | -$0.05 (13) | $0.78 (9) | $0.85 (1) |
+| 2.0 | $3.18 (9) | $1.83 (17) | | |
+| 1.5 on both checks | $7.74 (25) | $9.92 (37) | | |
+| 1.5 on Kalshi's scale only (kc_maker_mid) | $6.61 (40) | $6.29 (61) | $5.20 (45) | $0.30 (10) |
+| no bar | $6.57 (78) | $5.41 (122) | | |
+
+What it means:
+
+- **The lower bar won again, on a week it never saw.** Bar 1.5 made about $5-9 a day more than the real bar at $5 bids, both weeks. Week one (25 Nov-2 Dec): $7.92 against $3.65. Week two: $7.74 against $0.88. Two out of two.
+- **But it loses far more bids.** 25-60 lost bids a week against about 8. And one bad day (6 Dec) took $7-35 back. The real bot pauses for the day after 2 lost bids; at bar 1.5 that pause would hit most days.
+- **"Every 15-20 s" is what matters, not "every second".** At bar 1.5, 5-minute looks made $0.30 a day, 15-20 s looks $5-7. Looking every second added nothing (it adds losing bids as fast as winners). Same as week one.
+- **Bar 1.5 on both checks (Binance AND Kalshi's scale) beat kc_maker_mid's bar both weeks** with a third fewer lost bids ($7.74 with 25 lost, against $6.61 with 40). If a lower bar ever goes real, this is the safer version.
+- **The real rule had a weak week** ($0.88 a day at $5 bids). The real money agrees: +$19 over the 7 days.
+
+### The live paper cards, same days (3-9 Dec, by window close day)
+
+| card | 3 | 4 | 5 | 6 | 7 | 8 | 9 | total | lost / bought |
+|---|---|---|---|---|---|---|---|---|---|
+| Real bot (real money, ~$5-9 bids) | +0.17 | +7.89 | +9.43 | +2.32 | +1.14 | -1.85 | +0.06 | **+$19.16** | 5 / 1,172 |
+| kc_maker_mid_fast (bar 1.5, 15 s, $10) | -4.22 | +54.97 | +43.17 | -25.67 | -5.73 | +31.14 | +18.83 | **+$112.49** | 40 / 2,542 |
+| same bets with the real bot's 2-lost-bids pause | -14.28 | +20.82 | +16.57 | +3.16 | +2.16 | +35.49 | +28.26 | +$92.18 | 14 / 1,171 |
+| kc_maker_mid (bar 1.5, 5 min, $10) | -6.11 | -4.57 | +14.53 | +2.80 | -3.01 | -4.88 | +0.87 | -$0.37 | 10 / 1,038 |
+| kc_maker_safe_usd_10m (real bar, from 10 min, $10) | +2.59 | +4.39 | +3.79 | +5.35 | +3.66 | +2.91 | +5.16 | +$27.85 | 0 / 437 |
+
+(3 Dec is a part day for mid_fast: it started about 11:44 UTC.) The live cards line up with the replay: same rule, 15 s looks +$112, 5-minute looks about $0. Exam on mid_fast's live bets: +45c per $100, "Ahead, but could be luck", luck range -14c to +$1.05, both halves ahead; it needs about 1,800 more bets (about 30 Dec) to be sure.
+
+**Verdict:** the lower bar with fast looks keeps coming out ahead (two replay weeks + one live week), but it is a bumpier ride, and the 2-lost-bids pause cuts a big part of it. Not yet enough to change the real bot. Decide together with the 10-minute question around 20 Dec. Ceiling (rough guess): about $8 a day at $5 bids, ~$30 a day at $20 bids; account needed about $200 at $20 bids; a bad day about -$7 at $5 bids, -$35 at $20.
+
+---
+
 **Run again on 6 Dec 2026 on the whole trade lists.** The first run (3 Dec) used trade lists that were saved empty for the busiest windows (two thirds of Bitcoin's, and most windows that flipped), so it bought too few bids, winners and losers alike. With the full lists the real rule at 20 s makes $3.65 a day at $5 bids (was $2.80) and looking every second $3.99 (was $3.35), with 5 losing windows instead of 4. The answer is the same: a small maybe, could be luck, real bot unchanged. The lower-bar rows behind the paper card `kc_maker_mid_fast` were run again too, same days, $5 bids, net a day at 20 s / 1 s looks (lost bids in brackets): bar 2.0 $4.11 (6) / $5.35 (9); bar 1.5 on both checks $7.92 (19) / $7.16 (31); kc_maker_mid style $9.10 (35) / $8.41 (55); no bar $10.48 (74) / $8.09 (118). So the lower bar still made more in this one good week, but with more lost bids than first counted, and looking every second no longer adds anything to it (it adds losing bids faster than winning ones).
 
 Jan: "Can you backtest this now?" Short answer: **a small maybe, not worth touching the real bot for yet.**
