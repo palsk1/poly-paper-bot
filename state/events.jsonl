@@ -91108,3 +91108,5 @@
 {"filled": 24.0, "pnl": 1.128, "price": 0.953, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC100815-15", "track": "kc_maker_pct", "ts": "2026-12-10T13:17:00Z", "type": "kmaker_fill"}
 {"player": "Dominik Recek", "price": 0.7, "set1": "6-3", "set2_games": 0, "shares": 35, "ticker": "KXATPCHALLENGERMATCH-26DEC10POKREC-REC", "track": "tennis_set", "ts": "2026-12-10T13:17:03Z", "type": "ktennis_buy"}
 {"outcome": "No", "pnl": 0.992, "price": 1.0, "reason": "resolved", "title": "Will Donald Trump post 80-99 Truth Social posts from December 4 to December 11, 2026?", "token": "108940010964570469335107053648912215476760319679130054238488489687677202928167", "track": "postcount_no", "ts": "2026-12-10T13:20:54Z", "type": "paper_close"}
+{"minutes_left": 2.03, "price": 0.997, "queue": 617.65, "shares": 10, "side": "yes", "ticker": "KXNEAR15M-26DEC100830-30", "track": "kc_maker_safe_usd_new", "ts": "2026-12-10T13:28:01Z", "type": "kmaker_order"}
+{"pnl": 6.14, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26DEC09KRADEC-KRA", "track": "tennis_set", "ts": "2026-12-10T13:28:03Z", "type": "econ_settle"}
