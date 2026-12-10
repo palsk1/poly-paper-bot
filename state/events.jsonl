@@ -91284,3 +91284,5 @@
 {"filled": 10.0, "pnl": 0.07, "price": 0.993, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC100930-30", "track": "kc_maker_mid_fast", "ts": "2026-12-10T14:33:07Z", "type": "kmaker_fill"}
 {"pnl": -25.02, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26DEC10POKREC-REC", "track": "tennis_set", "ts": "2026-12-10T14:36:54Z", "type": "econ_settle"}
 {"pnl": 0.6, "price": 0.94, "shares": 10.0, "side": "no", "ticker": "KXECONSTATCORECPIYOY-26NOV-T2.7", "track": "kalshi_patient", "ts": "2026-12-10T14:36:54Z", "type": "kpatient_result"}
+{"fee": 0.0118, "outcome": "Yes", "price": 0.62, "shares": 5, "title": "Will Bitcoin reach $49,000 on December 10?", "token": "491668149485747286812789300947988046267761738797982311231120458809434177536", "track": "wb_tokor", "ts": "2026-12-10T14:40:48Z", "type": "paper_buy"}
+{"fee": 0.0119, "outcome": "No", "price": 0.95, "shares": 5, "title": "S&P 500 (SPY) closes above $735 on December 10?", "token": "745897504387795389612593713868097899962093813910045321353700390782912954369", "track": "endgame_sell98", "ts": "2026-12-10T14:41:47Z", "type": "paper_buy"}
