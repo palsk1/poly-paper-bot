@@ -91137,3 +91137,6 @@
 {"pnl": 0.5, "price": 0.95, "shares": 10.0, "side": "no", "ticker": "KXLOWTNYC-26DEC09-B35.5", "track": "kalshi_patient", "ts": "2026-12-10T13:32:16Z", "type": "kpatient_result"}
 {"pnl": 0.6, "price": 0.94, "shares": 10.0, "side": "no", "ticker": "KXRAIN-26DEC09-TPA", "track": "kalshi_patient", "ts": "2026-12-10T13:32:17Z", "type": "kpatient_result"}
 {"pnl": 0.09, "price": 0.91, "shares": 1.0, "side": "no", "ticker": "KXTXERCOTPEAKD-26DEC10-T55500", "track": "kalshi_patient", "ts": "2026-12-10T13:32:18Z", "type": "kpatient_result"}
+{"fee": 0.0015, "outcome": "No", "price": 0.97, "shares": 5, "title": "Will the lowest temperature in London be 4\u00b0C on December 11?", "token": "1310316052950682942537508383326857547856386413090009067311914646566992873473", "track": "endgame_sell98", "ts": "2026-12-10T13:36:24Z", "type": "paper_buy"}
+{"pnl": 0.61, "side": "no", "ticker": "KXJOBLESSCLAIMS-26DEC10-205000", "track": "econ_fav", "ts": "2026-12-10T13:36:35Z", "type": "econ_settle"}
+{"pnl": 0.18, "side": "no", "ticker": "KXJOBLESSCLAIMS-26DEC10-210000", "track": "econ_fav", "ts": "2026-12-10T13:36:35Z", "type": "econ_settle"}
