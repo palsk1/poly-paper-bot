@@ -91658,3 +91658,4 @@
 {"filled": 10.0, "price": 0.91, "side": "yes", "through": true, "ticker": "KXGOLDH-26DEC1011-T3735.99", "track": "kalshi_patient", "ts": "2026-12-10T16:03:41Z", "type": "kpatient_fill"}
 {"pnl": 0.6, "price": 0.94, "shares": 10.0, "side": "no", "ticker": "KXIDNSLSPREAD-26DEC10PJEPER-PJE2", "track": "kalshi_patient", "ts": "2026-12-10T16:03:41Z", "type": "kpatient_result"}
 {"pnl": 0.9, "price": 0.91, "shares": 10.0, "side": "no", "ticker": "KXSRBSLTOTAL-26DEC10RKGPAR-6", "track": "kalshi_patient", "ts": "2026-12-10T16:03:42Z", "type": "kpatient_result"}
+{"pnl": -9.1, "price": 0.91, "shares": 10.0, "side": "yes", "ticker": "KXGOLDH-26DEC1011-T3735.99", "track": "kalshi_patient", "ts": "2026-12-10T16:07:07Z", "type": "kpatient_result"}
