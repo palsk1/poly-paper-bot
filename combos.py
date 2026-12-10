@@ -800,6 +800,76 @@ def pot_sim(won, trades, results, names, pot=100.0, stake=5.0, now=None, fair=Fa
     return taken, skipped, open_n
 
 
+def prefetch_legs(lines, names, cache, now, calls=150, batch=20, workers=8):
+    """Bug fix (11 Dec, Jan: "is legs 36 working as intended? graph looks weird"). qstate looked results up one leg at
+    a time, at most 300 a run, always oldest sale first. About 300 old legs never get a result (cancelled e-sports
+    matches, "by 2027" markets), so every run spent its 300 look-ups on the same legs and the ~1,000 legs behind them
+    (games over for days) were never asked. Their parlays kept their $1 tied up forever, which filled the 3-6 legs
+    card's $300 pot by 8 Dec. Now every leg of a sold request whose game started GAME_HOURS+ ago (or has no start
+    time) and has no result yet is asked 20 at a time, newest game first, up to `calls` calls a run.
+    Returns the set of legs asked this run."""
+    from concurrent.futures import ThreadPoolExecutor
+    sold = {x["rfq"]: x for x in lines if x.get("k") == "trade" and x.get("rfq") and x.get("price") is not None}
+
+    def ours(x):                                   # a sale we'd have won with any of our prices
+        tr = sold.get(x.get("rfq"))
+        qs = [v for k, v in (x.get("quotes") or {}).items() if k in ("main", "all5") and isinstance(v, (int, float))]
+        return tr and x.get("in_time") and qs and min(qs) < float(tr["price"]) / 1e6
+    want = set()
+    for x in lines:
+        if x.get("k") == "req" and ours(x):
+            for t in x.get("tokens") or [lg["token"] for lg in x.get("leg_info") or []]:
+                if t not in cache:
+                    st = _start_ts((names.get(t) or {}).get("start"))
+                    if st is None or st <= now - GAME_HOURS * 3600:
+                        want.add(t)
+    order = sorted(want, key=lambda t: -(_start_ts((names.get(t) or {}).get("start")) or 0))
+    chunks = [order[i:i + batch] for i in range(0, len(order), batch)][:calls]
+
+    def job(chunk):
+        got = {}
+        try:
+            ms = bot.http_json(GAMMA + "/markets", {"clob_token_ids": chunk, "closed": "true", "limit": 100})
+        except Exception as e:  # noqa: BLE001
+            print("leg batch failed", e)
+            return got
+        for m in ms if isinstance(ms, list) else []:
+            try:
+                toks = json.loads(m["clobTokenIds"]) if isinstance(m.get("clobTokenIds"), str) else m.get("clobTokenIds") or []
+                px = json.loads(m["outcomePrices"]) if isinstance(m.get("outcomePrices"), str) else m.get("outcomePrices") or []
+            except (ValueError, KeyError):
+                continue
+            for i, t in enumerate(toks):
+                if t in chunk and i < len(px):
+                    p = float(px[i])
+                    if p >= 0.99 or p <= 0.01:
+                        got[t] = 1 if p >= 0.99 else 0
+        return got
+    found = 0
+    with ThreadPoolExecutor(workers) as ex:
+        for got in ex.map(job, chunks):
+            cache.update(got)
+            found += len(got)
+    asked = {t for c_ in chunks for t in c_}
+    print("legs without a result", len(order), "asked", len(asked), "found", found)
+    return asked
+
+
+def legcheck(path="state/quoter.json"):
+    """Dry run of prefetch_legs on the saved scoreboard (probe cmb_legcheck): how many legs without a result Gamma
+    answers now. Writes nothing."""
+    old = json.load(open(path))
+    cache = dict(old.get("leg_results") or {})
+    lines = q_logs(os.environ.get("QUOTER_DIR"))
+    names = {}
+    for x in lines:
+        if x.get("k") == "legs":
+            names.update(x.get("legs") or {})
+    n0 = len(cache)
+    prefetch_legs(lines, names, cache, time.time())
+    print("results before", n0, "after", len(cache))
+
+
 def qstate(path="state/quoter.json", min_age=1500, max_lookups=300):
     """Small scoreboard of the paper combo quoter for the dashboard (run by watch, at most every 25 min)."""
     import exam
@@ -829,12 +899,26 @@ def qstate(path="state/quoter.json", min_age=1500, max_lookups=300):
         return r
 
     now = time.time()
-    reqs, trades, won, pending, bets = q_match(lines, "main", result=res, ripe_at=now)
     names = {}
     for x in lines:
         if x.get("k") == "legs":
             for tok, info in (x.get("legs") or {}).items():
                 names[tok] = info
+    asked = prefetch_legs(lines, names, cache, now)
+    lookups[0] = max(0, max_lookups - 50)          # one-by-one look-ups are only a fallback now (bug fix, 11 Dec)
+
+    def res(tok):                                  # noqa: F811
+        if tok in cache:
+            return cache[tok]
+        if tok in asked or lookups[0] >= max_lookups:
+            return None
+        lookups[0] += 1
+        r = leg_result(tok)
+        if r is not None:
+            cache[tok] = r
+        return r
+
+    reqs, trades, won, pending, bets = q_match(lines, "main", result=res, ripe_at=now)
     def listing(rs_, rule="main"):
         """The newest 30 finished and 30 waiting parlays from these sales, with their legs, for the dashboard lists."""
         out_ = []
@@ -1070,6 +1154,6 @@ def stale(local=None):
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "peek"
     t0 = time.time()
-    {"peek": peek, "peek2": peek2, "peek3": peek3, "run": run, "replay": replay, "qscore": qscore, "qtest": qtest, "qstate": qstate,
+    {"peek": peek, "peek2": peek2, "peek3": peek3, "run": run, "replay": replay, "qscore": qscore, "qtest": qtest, "qstate": qstate, "legcheck": legcheck,
      "money": money, "stale": stale}[cmd]()
     print(f"done in {time.time() - t0:.0f}s")
