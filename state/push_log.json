@@ -138,16 +138,10 @@
   "2026-12-10": {
    "failed": 0,
    "muted": 41,
-   "sent": 5
+   "sent": 6
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "Paper top 10",
-   "track": null,
-   "ts": "2026-11-29T05:08:05Z"
-  },
   {
    "result": "sent",
    "title": "[panic_fade_4c] bought 1 (practice money)",
@@ -1341,6 +1335,12 @@
    "title": "[arb] locked in 2.4c a share",
    "track": null,
    "ts": "2026-12-10T08:21:37Z"
+  },
+  {
+   "result": "sent",
+   "title": "[arb] locked in 3.2c a share",
+   "track": null,
+   "ts": "2026-12-10T08:26:00Z"
   }
  ]
 }
