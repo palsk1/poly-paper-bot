@@ -350,6 +350,8 @@ def fxreport(data=None):
     for t, m in data["markets"].items():
         b, a = float(m["bid"]), float(m["ask"]); mid = (a + b) / 2
         L = m.get("leverage_estimate")
+        if not mid or not L:
+            print("\n=====", t, "no prices yet"); continue
         c = [x for x in data["m1"][t] if x["price"].get("close")]
         print("\n=====", t[2:-4], "lev %.1f" % L, "price %.5f" % mid, "gap %.2fc per $100" % ((a - b) / mid * 1e4),
               "vol24h $%.0f" % float(m.get("volume_24h_notional_value_dollars", 0)), "OI $%.0f" % float(m.get("open_interest_notional_value_dollars", 0)),
@@ -358,7 +360,8 @@ def fxreport(data=None):
         if f:
             fr = [x["funding_rate"] * 1e4 for x in sorted(f, key=lambda x: x["funding_time"])]
             print(" funding, cents per $100 per payment (longs pay +):", " ".join("%.2f" % x for x in fr[-20:]),
-                  "| n %d mean %.3f, zero %d" % (len(fr), st.mean(fr), sum(1 for x in fr if x == 0)))
+                  "| n %d mean %.3f, zero %d" % (len(fr), st.mean(fr), sum(1 for x in fr if x == 0)),
+                  "| as a yearly rate %.2f points (5 payments a week, 52 weeks)" % (st.mean(fr) * 260 / 100))
         if len(c) < 200:
             continue
         ts = [x["end_period_ts"] for x in c]; px = [float(x["price"]["close"]) for x in c]
