@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-10T19:29:17Z",
- "last_window": "2026-12-10T19:30:00Z",
- "looks": 9367,
+ "last_look": "2026-12-10T19:44:25Z",
+ "last_window": "2026-12-10T19:45:00Z",
+ "looks": 9400,
  "orders": {
   "KXEURUSD15M-26DEC101330-30": {
    "ask": 0.98,
@@ -213,6 +213,27 @@
    "ticker": "KXGOLD15M-26DEC101400-00",
    "title": "Gold price up in next 15 mins? (Target Price: $3,722.27)"
   },
+  "KXGOLD15M-26DEC101445-45": {
+   "ask": 0.99,
+   "bid": 0.989,
+   "close": "2026-12-10T19:45:00Z",
+   "cost": 9.89,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.66,
+   "minutes_left": 4.4,
+   "outcome": "no",
+   "placed": "2026-12-10T19:40:45Z",
+   "price": 0.989,
+   "queue": 19.73,
+   "series": "KXGOLD15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 3707.25,
+   "ticker": "KXGOLD15M-26DEC101445-45",
+   "title": "Gold price up in next 15 mins? (Target Price: $3,707.25)"
+  },
   "KXSILVER15M-26DEC101245-45": {
    "ask": 0.994,
    "bid": 0.993,
@@ -360,26 +381,26 @@
    "ticker": "KXUSDCAD15M-26DEC101430-30",
    "title": "USD/CAD price up in next 15 mins? (Target price: 1.44081)"
   },
-  "KXUSDJPY15M-26DEC101145-30": {
+  "KXUSDCAD15M-26DEC101445-30": {
    "ask": 0.99,
    "bid": 0.98,
-   "close": "2026-12-10T16:45:00Z",
+   "close": "2026-12-10T19:45:00Z",
    "cost": 9.8,
    "fast": true,
    "front": false,
-   "kalshi_z": 2.69,
-   "minutes_left": 5.15,
-   "outcome": "no",
-   "placed": "2026-12-10T16:40:05Z",
+   "kalshi_z": 2.8,
+   "minutes_left": 4.4,
+   "outcome": "yes",
+   "placed": "2026-12-10T19:40:45Z",
    "price": 0.98,
-   "queue": 1137.0,
-   "series": "KXUSDJPY15M",
+   "queue": 514.0,
+   "series": "KXUSDCAD15M",
    "shares": 10,
-   "side": "no",
+   "side": "yes",
    "spot_z": null,
-   "strike": 161.598,
-   "ticker": "KXUSDJPY15M-26DEC101145-30",
-   "title": "USD/JPY price up in next 15 mins? (Target price: 161.598)"
+   "strike": 1.44059,
+   "ticker": "KXUSDCAD15M-26DEC101445-30",
+   "title": "USD/CAD price up in next 15 mins? (Target price: 1.44059)"
   },
   "KXUSDJPY15M-26DEC101430-30": {
    "ask": 0.99,
