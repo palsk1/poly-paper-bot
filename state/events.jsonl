@@ -92299,3 +92299,6 @@
 {"filled": 18.0, "pnl": 0.09, "price": 0.995, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC101415-15", "track": "kc_maker_pct", "ts": "2026-12-10T19:18:13Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC101415-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-10T19:18:13Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC101415-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-10T19:18:13Z", "type": "kmaker_fill"}
+{"minutes_left": 3.26, "price": 0.998, "queue": 1226.17, "shares": 10, "side": "yes", "ticker": "KXNEAR15M-26DEC101430-30", "track": "kc_maker_safe_usd_new", "ts": "2026-12-10T19:26:46Z", "type": "kmaker_order"}
+{"minutes_left": 3.26, "price": 0.996, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXZEC15M-26DEC101430-30", "track": "kc_maker_safe_usd_new", "ts": "2026-12-10T19:26:48Z", "type": "kmaker_order"}
+{"player": "Alvaro Guillen Meza", "price": 0.63, "set1": "7-6", "set2_games": 0, "shares": 39, "ticker": "KXATPCHALLENGERMATCH-26DEC10GUIKIC-GUI", "track": "tennis_set", "ts": "2026-12-10T19:26:48Z", "type": "ktennis_buy"}
