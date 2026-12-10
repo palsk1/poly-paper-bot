@@ -92452,3 +92452,11 @@
 {"filled": 18.0, "pnl": 0.774, "price": 0.957, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC101530-30", "track": "kc_maker_pct", "ts": "2026-12-10T20:33:06Z", "type": "kmaker_fill"}
 {"filled": 19.0, "pnl": 0.931, "price": 0.951, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC101530-30", "track": "kc_maker_pct", "ts": "2026-12-10T20:33:06Z", "type": "kmaker_fill"}
 {"filled": 18.0, "pnl": 0.108, "price": 0.994, "side": "no", "through": true, "ticker": "KXETH15M-26DEC101530-30", "track": "kc_maker_pct", "ts": "2026-12-10T20:33:06Z", "type": "kmaker_fill"}
+{"cost": 3.8589, "title": "Will the price of Ethereum be between $1,500 and $1,600 on December 16?", "token": "1150976867429876155607833424928725605590851164004552309606512880247996679425", "track": "crypto_no", "ts": "2026-12-10T20:41:39Z", "type": "skip_no_cash"}
+{"minutes_left": 3.01, "price": 0.998, "queue": 3526.78, "shares": 10, "side": "yes", "ticker": "KXZEC15M-26DEC101545-45", "track": "kc_maker_safe_usd_new", "ts": "2026-12-10T20:42:02Z", "type": "kmaker_order"}
+{"kind": "other", "price": 0.95, "shares": 10, "side": "yes", "ticker": "KXSILVERW-26DEC1117-T40.99", "track": "kalshi_patient", "ts": "2026-12-10T20:42:26Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXNETFLIXRANKMOVIEGLOBAL2-26DEC14-BAD", "track": "kalshi_patient", "ts": "2026-12-10T20:42:26Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXSWPLGAME-26DEC11MONHIB-TIE", "track": "kalshi_patient", "ts": "2026-12-10T20:42:26Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXNBA2D-26DEC10NOPBKN-NOPYMISSI21", "track": "kalshi_patient", "ts": "2026-12-10T20:42:26Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.95, "shares": 10, "side": "yes", "ticker": "KXNBATOTAL-26DEC10DENGSW-204", "track": "kalshi_patient", "ts": "2026-12-10T20:42:26Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXYTVIEWSW-YOU26DEC13-11.0M", "track": "kalshi_patient", "ts": "2026-12-10T20:42:26Z", "type": "kpatient_order"}
