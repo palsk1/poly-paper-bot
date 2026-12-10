@@ -90102,3 +90102,11 @@
 {"pnl": 0.7, "price": 0.93, "shares": 10.0, "side": "no", "ticker": "KXNHLFIRSTGOAL-26DEC09SJLA-SJMCELEBRINI71", "track": "kalshi_patient", "ts": "2026-12-10T06:05:49Z", "type": "kpatient_result"}
 {"pnl": 0.3, "price": 0.97, "shares": 10.0, "side": "no", "ticker": "KXNHLGOAL-26DEC09SJLA-LAKFIALA22-2", "track": "kalshi_patient", "ts": "2026-12-10T06:05:49Z", "type": "kpatient_result"}
 {"filled": 10.0, "price": 0.97, "side": "no", "through": false, "ticker": "KXUELFTTS-26DEC10RBSSPA-NONE", "track": "kalshi_patient", "ts": "2026-12-10T06:05:49Z", "type": "kpatient_fill"}
+{"minutes_left": 1.97, "price": 0.993, "queue": 602.78, "shares": 10, "side": "yes", "ticker": "KXBNB15M-26DEC100115-15", "track": "kc_maker", "ts": "2026-12-10T06:13:02Z", "type": "kmaker_order"}
+{"minutes_left": 1.97, "price": 0.993, "queue": 602.78, "shares": 10, "side": "yes", "ticker": "KXBNB15M-26DEC100115-15", "track": "kc_maker_mid", "ts": "2026-12-10T06:13:02Z", "type": "kmaker_order"}
+{"minutes_left": 1.97, "price": 0.993, "queue": 602.78, "shares": 25, "side": "yes", "ticker": "KXBNB15M-26DEC100115-15", "track": "kc_maker_pct", "ts": "2026-12-10T06:13:02Z", "type": "kmaker_order"}
+{"minutes_left": 1.97, "price": 0.995, "queue": 264.01, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC100115-15", "track": "kc_maker", "ts": "2026-12-10T06:13:04Z", "type": "kmaker_order"}
+{"minutes_left": 1.97, "price": 0.995, "queue": 264.01, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC100115-15", "track": "kc_maker_safe", "ts": "2026-12-10T06:13:04Z", "type": "kmaker_order"}
+{"minutes_left": 1.97, "price": 0.995, "queue": 264.01, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC100115-15", "track": "kc_maker_mid", "ts": "2026-12-10T06:13:04Z", "type": "kmaker_order"}
+{"minutes_left": 1.97, "price": 0.995, "queue": 264.01, "shares": 25, "side": "yes", "ticker": "KXETH15M-26DEC100115-15", "track": "kc_maker_pct", "ts": "2026-12-10T06:13:04Z", "type": "kmaker_order"}
+{"minutes_left": 1.97, "price": 0.995, "queue": 264.01, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC100115-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-10T06:13:05Z", "type": "kmaker_order"}
