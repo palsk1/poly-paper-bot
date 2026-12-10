@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-10T01:44:12Z",
- "last_window": "2026-12-10T01:45:00Z",
- "looks": 7080,
+ "last_look": "2026-12-10T01:59:22Z",
+ "last_window": "2026-12-10T02:00:00Z",
+ "looks": 7113,
  "orders": {
   "KXAUDUSD15M-26DEC092015-30": {
    "ask": 0.98,
@@ -44,6 +44,27 @@
    "strike": 0.65861,
    "ticker": "KXAUDUSD15M-26DEC092045-30",
    "title": "AUD/USD price up in next 15 mins? (Target price: 0.65861)"
+  },
+  "KXAUDUSD15M-26DEC092100-30": {
+   "ask": 0.99,
+   "bid": 0.97,
+   "close": "2026-12-10T02:00:00Z",
+   "cost": 9.8,
+   "fast": true,
+   "front": true,
+   "kalshi_z": 2.53,
+   "minutes_left": 4.76,
+   "outcome": "yes",
+   "placed": "2026-12-10T01:55:21Z",
+   "price": 0.98,
+   "queue": 0,
+   "series": "KXAUDUSD15M",
+   "shares": 10,
+   "side": "yes",
+   "spot_z": null,
+   "strike": 0.65765,
+   "ticker": "KXAUDUSD15M-26DEC092100-30",
+   "title": "AUD/USD price up in next 15 mins? (Target price: 0.65765)"
   },
   "KXEURUSD15M-26DEC091815-30": {
    "ask": 0.96,
@@ -507,26 +528,26 @@
    "ticker": "KXUSDCAD15M-26DEC092015-30",
    "title": "USD/CAD price up in next 15 mins? (Target price: 1.42937)"
   },
-  "KXUSDJPY15M-26DEC091800-30": {
+  "KXUSDCAD15M-26DEC092100-30": {
    "ask": 0.99,
-   "bid": 0.97,
-   "close": "2026-12-09T23:00:00Z",
+   "bid": 0.98,
+   "close": "2026-12-10T02:00:00Z",
    "cost": 9.8,
    "fast": true,
-   "front": true,
-   "kalshi_z": 2.59,
-   "minutes_left": 3.27,
-   "outcome": "yes",
-   "placed": "2026-12-09T22:56:54Z",
+   "front": false,
+   "kalshi_z": 2.46,
+   "minutes_left": 5.33,
+   "outcome": "no",
+   "placed": "2026-12-10T01:54:50Z",
    "price": 0.98,
-   "queue": 0,
-   "series": "KXUSDJPY15M",
+   "queue": 19.26,
+   "series": "KXUSDCAD15M",
    "shares": 10,
-   "side": "yes",
+   "side": "no",
    "spot_z": null,
-   "strike": 161.007,
-   "ticker": "KXUSDJPY15M-26DEC091800-30",
-   "title": "USD/JPY price up in next 15 mins? (Target price: 161.007)"
+   "strike": 1.42963,
+   "ticker": "KXUSDCAD15M-26DEC092100-30",
+   "title": "USD/CAD price up in next 15 mins? (Target price: 1.42963)"
   },
   "KXUSDJPY15M-26DEC091815-30": {
    "ask": 0.98,
