@@ -90825,3 +90825,9 @@
 {"kind": "other", "price": 0.91, "shares": 10, "side": "yes", "ticker": "KXOHSENSWORNIN-26", "track": "kalshi_patient", "ts": "2026-12-10T11:53:52Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXCLAUDE-FABLE53-26DEC16", "track": "kalshi_patient", "ts": "2026-12-10T11:53:52Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXUECLFTTS-26DEC10GETESC-NONE", "track": "kalshi_patient", "ts": "2026-12-10T11:53:52Z", "type": "kpatient_order"}
+{"fee": 0.0073, "outcome": "No", "price": 0.97, "shares": 5, "title": "Will Amazon (AMZN) close above $265 on December 10?", "token": "840773834253046878984292062172891817854852592306126136358577908839570472961", "track": "endgame_sell98", "ts": "2026-12-10T11:56:30Z", "type": "paper_buy"}
+{"minutes_left": 3.4, "price": 0.978, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXBNB15M-26DEC100700-00", "track": "kc_maker", "ts": "2026-12-10T11:56:35Z", "type": "kmaker_order"}
+{"minutes_left": 3.4, "price": 0.978, "queue": 0, "shares": 24, "side": "yes", "ticker": "KXBNB15M-26DEC100700-00", "track": "kc_maker_pct", "ts": "2026-12-10T11:56:36Z", "type": "kmaker_order"}
+{"minutes_left": 3.4, "price": 0.989, "queue": 876.0, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC100700-00", "track": "kc_maker", "ts": "2026-12-10T11:56:37Z", "type": "kmaker_order"}
+{"minutes_left": 3.4, "price": 0.989, "queue": 876.0, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC100700-00", "track": "kc_maker_mid", "ts": "2026-12-10T11:56:38Z", "type": "kmaker_order"}
+{"minutes_left": 3.4, "price": 0.989, "queue": 876.0, "shares": 23, "side": "yes", "ticker": "KXHYPE15M-26DEC100700-00", "track": "kc_maker_pct", "ts": "2026-12-10T11:56:38Z", "type": "kmaker_order"}
