@@ -211,6 +211,40 @@ on the hours the live cards ran (7 Dec 13:00 to 8 Dec 17:00 UTC, 28 hours, four 
 - Money: a 99c bet makes 10c on a $10 bid and loses $9.90 when it flips, so the fix adds many bets but little money.
   These 28 hours were also quieter than the 45-day history (about 20 bets a day against about 40).
 
+## 10 Dec check: do the weather and oil cards work? (Jan: "Is weather and oil paper working as intended?")
+
+`python3 wxhour.py livecheck` (probe `nfx_wxhour_livecheck`) again, now on all hours 7 Dec 13:00 to 10 Dec 20:00 UTC.
+
+| Card | History rule on the same hours, bets that really traded | Live card, bought |
+|---|---|---|
+| kc_maker_temp (feed) | 64 | 55 |
+| kc_maker_temp_slow | 46 | 39 |
+
+- The cards work: the live card got 86 in 100 of the bets the history rule would have had on the same hours. Most of the
+  misses are from 7-8 Dec, before the 8 Dec fix (99c bids with nobody selling); since then only 3 were missed.
+- These days are quiet: the history rule itself gives about 19 bets a day here against about 40 a day over the 45-day
+  test. So "few bets" is the weather, not the code.
+- The one big loss (New York, 9 Dec 9 AM, the "below 41" side at 98c, cushion 2.4-2.6) was taken by the history rule too,
+  on both cushions. The morning warmed faster than the last hour's moves said. A real swing, not a bug.
+- **Trend check (tested, not changed):** counting the last 30 minutes' trend into the cushion (`feed+drift`) made +$5.36
+  a day instead of +$4.52 at $10 over the 47 days (1,938 bets, 6 lost, against 1,852 bets, 8 lost), but all of the
+  extra came in the first half (second half +$3.83 against +$3.84 a day). Not worth a change.
+- **Money tied up:** both cards bid many rungs at once and most 99c bids never fill (about 1 in 30 live), so up to $386
+  sat in waiting bids. The $100 paper pot ran dry on 8 Dec while no bet was lost, and the bot added $300 ("3 refills").
+  The P&L is right; the refills only mean the pot is too small for this card. A real weather bot at $10 bids would need
+  about $400 in the account, or a cap on how many rungs it bids at once.
+- **Bug fix (10 Dec):** the 15-second loop listed every series on every look, also when none of its rounds could be bid
+  (temperature rounds close only on the full hour). Kalshi answered "too many requests" 854 times in one 6-hour run
+  (13:14-19:00 UTC), on Bitcoin, S&P, euro, copper and temperature lists. Now a series is listed only when its next close
+  is inside a card's minutes-left range (`bot.kmaker_window_near`): the weather cards now list in 21 of 240 looks an hour
+  instead of every look in the loop's 10-minute windows, the oil and metal cards in 96 of 240. Rules unchanged.
+
+Oil, same day (state/tracks.json): `kc_maker_oil` (bar 2.3) 208 bets, 5 lost, -$8.55 since 7 Dec; -$20.11 on day one,
++$11.56 on 8-10 Dec. `kc_maker_oil_26` (bar 2.6) 117 bets, 1 lost, +$7.88 since 8 Dec, about +$2.60 a day, right on the
+history's +$2.50. Both bid about 40-60 times a trading day, more than history's ~26. A win pays 15-20c on $10, a loss
+costs about $9.70, so one loss eats 50-65 wins: that is why the money grows slowly. Working as intended; compare the two
+about 21 Dec.
+
 ## Traps
 
 - `live_data/events/{event}` for these rounds gives `v` as a bundle (`temp_f`, `status`), not a number.

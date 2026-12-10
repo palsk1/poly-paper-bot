@@ -3182,10 +3182,28 @@ def kmaker_open_markets(series, limit=10):
     return rows
 
 
+def kmaker_window_near(series, t_now, rules, slack_min=0.5):
+    """Bug fix 10 Dec (Jan: "is weather and oil paper working as intended?"): the 15-second loop listed every series
+    on every look, also when none of its rounds could be bid (the loop wakes 10 minutes before each quarter hour for
+    the 10-minute cards, but the hourly temperature rounds only close on the full hour and most cards bid only in the
+    last 5.5 minutes). Kalshi answered "too many requests" about 850 times in 6 hours, so some looks came back empty.
+    Every kc series closes on the quarter hour, the temperature rounds on the full hour: skip the list when the next
+    close is outside every card's minutes-left range (with half a minute of slack). Only skips calls that could not
+    lead to a bid; the rules are unchanged."""
+    period = 3600 if series in KMAKER_WX_CITY else 900
+    ts = t_now.timestamp()
+    left = (math.ceil(ts / period) * period - ts) / 60
+    hi = max([r.get("max_minutes_left", 5.5) for r in rules] or [5.5])
+    lo = min([r.get("min_minutes_left", 0.75) for r in rules] or [0.75])
+    return lo - slack_min <= left <= hi + slack_min
+
+
 def kmaker_place(tracks, names):
     t_now = now()
     books = {}
     for series in sorted({s for n in names for s in rules_for(n).get("series", [])}):
+        if not kmaker_window_near(series, t_now, [rules_for(n) for n in names if series in rules_for(n).get("series", [])]):
+            continue
         # the hourly temperature rounds list ten or more rungs an hour (rule key list_limit)
         for m in kmaker_open_markets(series, max([10] + [rules_for(n).get("list_limit", 10) for n in names
                                                          if series in rules_for(n).get("series", [])])):
