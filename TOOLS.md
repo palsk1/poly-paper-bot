@@ -170,14 +170,17 @@ and you read the result in the run log. All of it is paper only.
 
 ## The real-money bots (22 Nov, Jan's server only)
 
+**Since 11 Dec the real bots' code lives in the PRIVATE repo `palsk1/poly-live-logs`** (same layout: `live/` + frozen copies of `bot.py` / `config.json`; server folder `~/poly-live`). The `live/` folder here is the old copy: it no longer runs on the server, so changing it changes nothing real. Make real-bot changes there.
+
 | Tool | What it does | How to run it |
 |---|---|---|
+| `move_live.sh` | One-time move of the real bots on "Ubuntu-1" from this repo to the private repo (11 Dec): pauses the old auto-update, clones the private repo with `LIVE_LOG_TOKEN`, self-tests, repoints the services, turns auto-update on from there, checks the bots for 90 s, undoes everything if a step fails | Jan once: `curl -fsSL https://raw.githubusercontent.com/palsk1/poly-paper-bot/main/move_live.sh \| bash` |
 | `live/kalshi_live.py`, `live/poly_live.py` | The two small REAL-MONEY bots (kc_maker_safe_usd, soccer_draw half the signals), same rule code as `bot.py`, spend caps + off switches in `live/common.py`. Jan's server only, keys only there | `check` / `run` / `status`; setup and caps in `live/README.md` |
 | `live/compare.py` | Real bots vs their paper twins, window by window and market by market, per $100 | `python3 live/compare.py` (reads the release `live-data` via `livelogs.py` + `state/tracks.json`) |
 | `livelogs.py` | Reads one real-bot notebook file from the private log repo `palsk1/poly-live-logs` (key `LIVE_LOG_TOKEN`), else from the old public release (3 Dec) | `python3 livelogs.py` (where it reads from + state files); `livelogs.fetch("kalshi-202612.jsonl")` |
 | `livepage.py` | Jan's private real-money page: the dashboard's real-money numbers as README of `palsk1/poly-live-logs` (3 Dec) | `python3 livepage.py print`; pushed by `pages.yml` |
 | `live/selftest.py` | Offline test of both bots with fake answers (signing, order bodies, caps, switches) | `python3 live/selftest.py` (needs `cryptography`) |
-| `live/autoupdate.py` | The server updates the real bots by itself (23 Nov): every 10 min (systemd `live-update.timer`) or on the phone word `update`, tests new `live/` / `bot.py` / `config.json` code in a side folder, switches, restarts, goes back if a bot won't run; tells the phone | Jan once: `curl -fsSL .../live/autoupdate_setup.sh \| bash`; offline test `python3 live/autoupdate.py selftest` |
+| `live/autoupdate.py` (private repo since 11 Dec) | The server updates the real bots by itself (23 Nov): every 10 min (systemd `live-update.timer`) or on the phone word `update`, tests new `live/` / `bot.py` / `config.json` code in a side folder, switches, restarts, goes back if a bot won't run; tells the phone | Jan once: `curl -fsSL .../live/autoupdate_setup.sh \| bash`; offline test `python3 live/autoupdate.py selftest` |
 
 ## Already tested and dropped
 
