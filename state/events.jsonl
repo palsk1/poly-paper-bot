@@ -95304,3 +95304,4 @@
 {"filled": 18.0, "pnl": 0.09, "price": 0.995, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC110615-15", "track": "kc_maker_pct", "ts": "2026-12-11T11:17:14Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.08, "price": 0.992, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC110615-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-11T11:17:14Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC110615-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-11T11:17:14Z", "type": "kmaker_fill"}
+{"fee": 0.0066, "outcome": "No", "price": 0.973, "shares": 5, "title": "Will Meta (META) close above $670 on December 11?", "token": "721720384881323376646735759442473002175387992250762078277913014390726066177", "track": "endgame_sell98", "ts": "2026-12-11T11:21:52Z", "type": "paper_buy"}
