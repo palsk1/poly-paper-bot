@@ -751,6 +751,22 @@ def live_daily(real):
     return {d: {**x, "pnl": r2(x["pnl"]), "put_in": r2(x["put_in"])} for d, x in out.items()}
 
 
+def acct_days(rows):
+    """{day: [time, whole-account dollars]} from a real bot's notebook: the last balance reading of each UTC day,
+    preferring readings with none of its bids out (Kalshi takes the cash when a bid fills, so mid-round readings are
+    low). Display only."""
+    out, clean = {}, {}
+    for r in rows:
+        if r.get("balance") is None or not r.get("t"):
+            continue
+        t = str(r["t"])[:16]
+        v = [t, r2(float(r["balance"]))]
+        out[t[:10]] = v
+        if not float(r.get("in_bids") or 0):
+            clean[t[:10]] = v
+    return {**out, **clean}
+
+
 def live_rows(tracks):
     """Jan, 22 Nov: "will the dashboard show the live bots ... it's important they pertain all vital information,
     %earned, amount it's betting". One block per real bot: mode, money, P&L, per $1, open bets, today, last bets, and
@@ -865,6 +881,9 @@ def live_rows(tracks):
             "twin_per_day": None if stop else per_day(tw_pnl, since),
             "put_in": r2(put_in), "pnl": r2(pnl), "per1": r2(pnl / put_in * 100) if put_in else None, "today": r2(today), "today_n": today_n,
             "daily": live_daily(real),
+            # Jan, 11 Dec: "day by day should show total in account also". The whole Kalshi account (all parts) at the
+            # last reading of each UTC day, taken with none of this bot's bids out where possible: {day: [time, $]}.
+            "acct_days": acct_days(rows),
             "open_n": len(opn), "open_cost": r2(sum(float(o.get("cost") or 0) for o in opn.values())),
             "open_list": live_open(opn),
             "recent": recent,

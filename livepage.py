@@ -176,8 +176,9 @@ def daily(bots, days=14):
     def cell(x):
         return f"{cmoney(x['pnl'])} ({x['n']} bet{'' if x['n'] == 1 else 's'}, {x['lost']} lost)" if x else "-"
     out = ["## Day by day, both bots", "",
-           "Finished bets per day (days run on UTC time, 1 am to 1 am in Stockholm). \"Both\" adds only real money.", "",
-           "| Day | " + " | ".join(names) + " | Both |", "|---|" + "---|" * (len(bots) + 1)]
+           "Finished bets per day (days run on UTC time, 1 am to 1 am in Stockholm). \"Both\" adds only real money. "
+           "\"Whole account\" is all of your Kalshi money (every part) at the last reading that day.", "",
+           "| Day | " + " | ".join(names) + " | Both | Whole account |", "|---|" + "---|" * (len(bots) + 2)]
     tot = {"pnl": 0.0, "n": 0}
     for d in allday[:days]:
         xs = [(b.get("daily") or {}).get(d) for b in bots]
@@ -186,7 +187,10 @@ def daily(bots, days=14):
         tot["pnl"] += both
         tot["n"] += n
         day = dt.date.fromisoformat(d).strftime("%a %-d %b")
-        out.append(f"| {day} | " + " | ".join(cell(x) for x in xs) + f" | **{cmoney(both)}** |")
+        acct = max([(b.get("acct_days") or {}).get(d) for b in bots if (b.get("acct_days") or {}).get(d)] or [None],
+                   key=lambda a: a[0] if a else "")
+        out.append(f"| {day} | " + " | ".join(cell(x) for x in xs) + f" | **{cmoney(both)}** | "
+                   + (money(acct[1], False) if acct else "-") + " |")
     shown = min(len(allday), days)
     out += ["", f"Last {shown} day{'s' if shown != 1 else ''} with bets, both real bots together: **{cmoney(tot['pnl'])}** "
             f"on {tot['n']:,} bets, about {cmoney(tot['pnl'] / shown)} a day.", ""]
@@ -211,7 +215,6 @@ def page(bots):
     if practice:
         out += ["Not shown, still in practice mode (no real money): "
                 + ", ".join(PAGE_BOTS.get(b["bot"], b["label"]) for b in practice) + ".", ""]
-    out += daily(bots)
     for b in bots:
         out += [f"## {b['label']}", "", f"*{state(b)}*. {b['say']}", ""]
         rows = [("P&L since the start", f"**{cmoney(b.get('pnl'))}**"),
@@ -247,6 +250,8 @@ def page(bots):
                        (f"ends {se(o['close'])}" if o.get("close") else "")
                 out.append(f"- {o['t']}, {money(o.get('cost'), False)} {when}".rstrip())
             out.append("")
+    # Jan, 11 Dec: "day by day should be in the end ... as days start piling up it will take long to scroll"
+    out += daily(bots)
     out += [f"{STAMP} Updated {se(dashboard.bot.iso())} Stockholm time. Losses are real money; "
             "a week of bets is still mostly luck."]
     return "\n".join(out) + "\n"
