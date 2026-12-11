@@ -96147,3 +96147,4 @@
 {"kind": "other", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXPJMDOMW-04DEC26-T55", "track": "kalshi_patient", "ts": "2026-12-11T15:17:41Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.95, "shares": 10, "side": "yes", "ticker": "KXNBATOTAL-26DEC11SASBOS-186", "track": "kalshi_patient", "ts": "2026-12-11T15:17:41Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXOPENSOURCESHARE-26DEC12-T64.0", "track": "kalshi_patient", "ts": "2026-12-11T15:17:41Z", "type": "kpatient_order"}
+{"outcome": "Draw", "pnl": 3.4475, "price": 1.0, "reason": "resolved", "title": "Will Hapoel Petah Tikva FC vs. Ironi Tiberias end in a draw?", "token": "1311273665954755009434571662703564760481110079134257546613774661697075675392", "track": "soccer_draw", "ts": "2026-12-11T15:20:51Z", "type": "paper_close"}
