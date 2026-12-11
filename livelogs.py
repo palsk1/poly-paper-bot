@@ -109,6 +109,6 @@ def where():
 
 if __name__ == "__main__":
     print("reading from:", where())
-    for n in ("kalshi-state.json", "poly-state.json", "pspeed-state.json"):
+    for n in ("kalshi-state.json", "poly-state.json", "pspeed-state.json", "kfx-state.json"):
         b = fetch(n)
         print(n, "missing" if b is None else f"{len(b)} bytes")
