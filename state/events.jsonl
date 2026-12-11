@@ -93805,3 +93805,11 @@
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": true, "ticker": "KXXRP15M-26DEC102230-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-11T03:33:11Z", "type": "kmaker_fill"}
 {"pnl": 0.4, "price": 0.96, "shares": 10.0, "side": "no", "ticker": "KXNHLFIRSTGOAL-26DEC10BOSTB-BOSPZACHA18", "track": "kalshi_patient", "ts": "2026-12-11T03:36:44Z", "type": "kpatient_result"}
 {"pnl": 0.4109, "price": 0.93, "shares": 5.87, "side": "no", "ticker": "KXNHLPTS-26DEC10ANAMTL-ANALCARLSSON91-3", "track": "kalshi_patient", "ts": "2026-12-11T03:36:44Z", "type": "kpatient_result"}
+{"minutes_left": 2.17, "price": 0.983, "queue": 46.4, "shares": 10, "side": "no", "ticker": "KXETH15M-26DEC102245-45", "track": "kc_maker", "ts": "2026-12-11T03:42:51Z", "type": "kmaker_order"}
+{"minutes_left": 2.17, "price": 0.983, "queue": 46.4, "shares": 18, "side": "no", "ticker": "KXETH15M-26DEC102245-45", "track": "kc_maker_pct", "ts": "2026-12-11T03:42:52Z", "type": "kmaker_order"}
+{"minutes_left": 2.17, "price": 0.995, "queue": 0, "shares": 10, "side": "no", "ticker": "KXSOL15M-26DEC102245-45", "track": "kc_maker", "ts": "2026-12-11T03:42:54Z", "type": "kmaker_order"}
+{"minutes_left": 2.17, "price": 0.995, "queue": 0, "shares": 10, "side": "no", "ticker": "KXSOL15M-26DEC102245-45", "track": "kc_maker_mid", "ts": "2026-12-11T03:42:54Z", "type": "kmaker_order"}
+{"minutes_left": 2.17, "price": 0.995, "queue": 0, "shares": 17, "side": "no", "ticker": "KXSOL15M-26DEC102245-45", "track": "kc_maker_pct", "ts": "2026-12-11T03:42:54Z", "type": "kmaker_order"}
+{"minutes_left": 2.17, "price": 0.964, "queue": 0, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC102245-45", "track": "kc_maker", "ts": "2026-12-11T03:42:55Z", "type": "kmaker_order"}
+{"minutes_left": 2.17, "price": 0.964, "queue": 0, "shares": 18, "side": "no", "ticker": "KXXRP15M-26DEC102245-45", "track": "kc_maker_pct", "ts": "2026-12-11T03:42:55Z", "type": "kmaker_order"}
+{"filled": 10.0, "price": 0.92, "side": "no", "through": true, "ticker": "KXHIGHDEN-26DEC11-B59.5", "track": "kalshi_patient", "ts": "2026-12-11T03:42:58Z", "type": "kpatient_fill"}
