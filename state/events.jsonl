@@ -95560,3 +95560,4 @@
 {"filled": 18.0, "pnl": 0.18, "price": 0.99, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC110745-45", "track": "kc_maker_pct", "ts": "2026-12-11T12:46:51Z", "type": "kmaker_fill"}
 {"filled": 18.0, "pnl": 0.36, "price": 0.98, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC110745-45", "track": "kc_maker_pct", "ts": "2026-12-11T12:46:51Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.1, "price": 0.99, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC110745-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-11T12:46:51Z", "type": "kmaker_fill"}
+{"outcome": "Draw", "pnl": -1.5015, "price": 0.0, "reason": "resolved", "title": "Will Shamakhi FK vs. Sumqayit FK end in a draw?", "token": "906173568772002337709258402279690303546900170321262916457528596131034956032", "track": "soccer_draw", "ts": "2026-12-11T12:50:51Z", "type": "paper_close"}
