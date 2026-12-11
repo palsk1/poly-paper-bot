@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-11T13:44:16Z",
- "last_window": "2026-12-11T13:45:00Z",
- "looks": 20547,
+ "last_look": "2026-12-11T13:59:15Z",
+ "last_window": "2026-12-11T14:00:00Z",
+ "looks": 20579,
  "orders": {
   "KXAUDUSD15M-26DEC110715-30": {
    "ask": 0.99,
@@ -87,26 +87,26 @@
    "ticker": "KXAUDUSD15M-26DEC110845-30",
    "title": "AUD/USD price up in next 15 mins? (Target price: 0.65331)"
   },
-  "KXCOPPER15M-26DEC110600-00": {
-   "ask": 0.99,
-   "bid": 0.98,
-   "close": "2026-12-11T11:00:00Z",
-   "cost": 9.8,
+  "KXAUDUSD15M-26DEC110900-30": {
+   "ask": 0.98,
+   "bid": 0.97,
+   "close": "2026-12-11T14:00:00Z",
+   "cost": 9.7,
    "fast": true,
    "front": false,
-   "kalshi_z": 2.35,
-   "minutes_left": 3.73,
-   "outcome": "yes",
-   "placed": "2026-12-11T10:56:25Z",
-   "price": 0.98,
-   "queue": 7963.42,
-   "series": "KXCOPPER15M",
+   "kalshi_z": 2.51,
+   "minutes_left": 4.07,
+   "outcome": "no",
+   "placed": "2026-12-11T13:56:02Z",
+   "price": 0.97,
+   "queue": 13.0,
+   "series": "KXAUDUSD15M",
    "shares": 10,
-   "side": "yes",
+   "side": "no",
    "spot_z": null,
-   "strike": 5.52349,
-   "ticker": "KXCOPPER15M-26DEC110600-00",
-   "title": "Copper price up in next 15 mins? (Target Price: $5.52349)"
+   "strike": 0.65297,
+   "ticker": "KXAUDUSD15M-26DEC110900-30",
+   "title": "AUD/USD price up in next 15 mins? (Target price: 0.65297)"
   },
   "KXCOPPER15M-26DEC110645-45": {
    "ask": 0.99,
@@ -170,6 +170,27 @@
    "strike": 5.5305,
    "ticker": "KXCOPPER15M-26DEC110845-45",
    "title": "Copper price up in next 15 mins? (Target Price: $5.53050)"
+  },
+  "KXEURUSD15M-26DEC110900-30": {
+   "ask": 0.99,
+   "bid": 0.98,
+   "close": "2026-12-11T14:00:00Z",
+   "cost": 9.8,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.38,
+   "minutes_left": 2.71,
+   "outcome": "no",
+   "placed": "2026-12-11T13:57:24Z",
+   "price": 0.98,
+   "queue": 3323.0,
+   "series": "KXEURUSD15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 1.08107,
+   "ticker": "KXEURUSD15M-26DEC110900-30",
+   "title": "EUR/USD price up in next 15 mins? (Target price: 1.08107)"
   },
   "KXGBPUSD15M-26DEC110815-30": {
    "ask": 0.99,
