@@ -223,6 +223,7 @@ def page(bots):
                 ("Finished bets", f"{b.get('finished', 0):,} ({b.get('won', 0):,} won, {b.get('lost', 0):,} lost)"),
                 ("Money put in", money(b.get("put_in"), False)),
                 ("Per $100 bet", cmoney(b.get("per1"))),
+                ("Money it can bid with", f"{b['bal_parts']} ({se(b.get('bal_at'))})") if b.get("bal_parts") else
                 ("Account now", f"{money(b.get('bal_now'), False)} ({se(b.get('bal_at'))})" if b.get("bal_now") is not None else "-"),
                 ("Bet size", money(b.get("bet"), False) if isinstance(b.get("bet"), (int, float)) else str(b.get("bet") or "-")),
                 ("Open bets", f"{b.get('open_n', 0)} ({money(b.get('open_cost'), False)} out)")]

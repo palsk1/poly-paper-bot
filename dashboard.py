@@ -813,6 +813,15 @@ def live_rows(tracks):
             # highest of the last 4 readings (about 40 minutes; a 15-minute round always ends inside that).
             bal = bal[:-1] + [(bal[-1][0], max(v for _, v in bal[-4:]))]   # notes come every 10 minutes
         bal_since = [x for x in bal if str(x[0]) >= str(since or "")]
+        # Jan, 11 Dec: "cryptobot has 55 not 95 at its disposal no?" Kalshi's balance is the whole account; each bot
+        # can only bid from its own part (crypto bot: part 2; FX bot: part 0 for currencies, part 2 for gold and silver).
+        last_b = bal_rows[-1] if bal_rows else {}
+        bal_parts = None
+        if b["bot"] == "kalshi" and last_b.get("balance_crypto") is not None:
+            bal_parts = f"${float(last_b['balance_crypto']):,.2f} in its own part of the account (Crypto, part 2)"
+        elif b["bot"] == "kfx" and last_b.get("balance_part0") is not None:
+            bal_parts = (f"${float(last_b['balance_part0']):,.2f} in part 0 (currencies) and "
+                         f"${float(last_b.get('balance_part2') or 0):,.2f} in part 2 (gold, silver; shared with the crypto bot)")
         recent = []
         for r in real[::-1][:10]:
             # Jan, 29 Nov: "I cant see what the live bot paid in last bets just how much. In paper I can see that".
@@ -847,7 +856,7 @@ def live_rows(tracks):
                          f"stopped: total loss reached the cap", "at": stop.get("t")} if stop else None),
             "paused": paused, "last_seen": last, "bet": bet, "max_open": last_start.get("max_open") or last_start.get("max_open_usd"),
             "cash": (logins[-1].get("cash") if logins else None),
-            "bal_now": r2(bal[-1][1]) if bal else None, "bal_at": bal[-1][0] if bal else None,
+            "bal_now": r2(bal[-1][1]) if bal else None, "bal_at": bal[-1][0] if bal else None, "bal_parts": bal_parts,
             "bal_start": r2(bal_since[0][1]) if bal_since else None, "wallet": mask(logins[-1].get("wallet")) if logins else None,
             "finished": len(real), "won": won, "lost": len(real) - won, "unfilled": unfilled,
             # Jan, 5 Dec: "add daily average P/L to the live kc bot" (same rule as the paper cards, days since it went live)
