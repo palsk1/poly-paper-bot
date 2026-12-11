@@ -47,3 +47,8 @@ table above is the fair one.
   real cards), 3. fxmetal. Best of all would be both cuts together: same dollars a day, a third
   of the lost bets, the smallest swings. No card has both cuts; that is Jan's call.
 - Found by looking (two cuts chosen after seeing losses), so "both cuts" is promising, not proven.
+
+## Jan's answer (11 Dec)
+
+"Do a new card with that rule." Paper card `kc_maker_fxmetal_core` (7 coins, no bids with 1.5 min or
+less left, $10, fast loop only) from 11 Dec. The other three cards are untouched. First compare about 21 Dec.
