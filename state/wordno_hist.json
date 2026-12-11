@@ -2,7 +2,7 @@
  "delta": {
   "G": [
    183,
-   428
+   438
   ],
   "S:andy burnham": [
    8,
@@ -63,6 +63,10 @@
   "S:nyt front page headlines": [
    3,
    25
+  ],
+  "S:obama": [
+   0,
+   10
   ],
   "S:palo alto networks": [
    3,
@@ -944,6 +948,46 @@
    0,
    1
   ],
+  "ST:obama|affordability": [
+   0,
+   1
+  ],
+  "ST:obama|artificial": [
+   0,
+   1
+  ],
+  "ST:obama|biden": [
+   0,
+   1
+  ],
+  "ST:obama|billionaire": [
+   0,
+   1
+  ],
+  "ST:obama|dignity": [
+   0,
+   1
+  ],
+  "ST:obama|let me be clear": [
+   0,
+   1
+  ],
+  "ST:obama|medicare/obamacare": [
+   0,
+   1
+  ],
+  "ST:obama|michelle": [
+   0,
+   1
+  ],
+  "ST:obama|socialism/socialist": [
+   0,
+   1
+  ],
+  "ST:obama|trump": [
+   0,
+   1
+  ],
   "ST:palo alto networks|agent/agentic#15+": [
    1,
    1
@@ -1604,6 +1648,10 @@
    2,
    3
   ],
+  "T:affordability": [
+   0,
+   1
+  ],
   "T:affordability/affordable": [
    1,
    1
@@ -1686,7 +1734,7 @@
   ],
   "T:artificial": [
    0,
-   1
+   2
   ],
   "T:auction": [
    1,
@@ -1728,6 +1776,10 @@
    0,
    2
   ],
+  "T:biden": [
+   0,
+   1
+  ],
   "T:biden (3+ times)": [
    0,
    1
@@ -1766,7 +1818,7 @@
   ],
   "T:billionaire": [
    0,
-   2
+   3
   ],
   "T:bitcoin/crypto": [
    0,
@@ -1973,6 +2025,10 @@
    1
   ],
   "T:diesel": [
+   0,
+   1
+  ],
+  "T:dignity": [
    0,
    1
   ],
@@ -2424,6 +2480,10 @@
    0,
    1
   ],
+  "T:let me be clear": [
+   0,
+   1
+  ],
   "T:limerick": [
    1,
    1
@@ -2444,7 +2504,15 @@
    0,
    1
   ],
+  "T:medicare/obamacare": [
+   0,
+   1
+  ],
   "T:meraki": [
+   0,
+   1
+  ],
+  "T:michelle": [
    0,
    1
   ],
@@ -2752,6 +2820,10 @@
    0,
    2
   ],
+  "T:socialism/socialist": [
+   0,
+   1
+  ],
   "T:son": [
    0,
    1
@@ -2870,7 +2942,7 @@
   ],
   "T:trump": [
    1,
-   7
+   8
   ],
   "T:trump (5+ times)": [
    0,
@@ -2991,6 +3063,10 @@
   "W:what will jensen huang say senate hearing": [
    6,
    14
+  ],
+  "W:what will obama say democracy forum keynote": [
+   0,
+   10
   ],
   "W:what will trump or melania say thanksgiving turkey pardon": [
    7,
@@ -4180,6 +4256,46 @@
    0,
    1
   ],
+  "WT:what will obama say democracy forum keynote|affordability": [
+   0,
+   1
+  ],
+  "WT:what will obama say democracy forum keynote|artificial": [
+   0,
+   1
+  ],
+  "WT:what will obama say democracy forum keynote|biden": [
+   0,
+   1
+  ],
+  "WT:what will obama say democracy forum keynote|billionaire": [
+   0,
+   1
+  ],
+  "WT:what will obama say democracy forum keynote|dignity": [
+   0,
+   1
+  ],
+  "WT:what will obama say democracy forum keynote|let me be clear": [
+   0,
+   1
+  ],
+  "WT:what will obama say democracy forum keynote|medicare/obamacare": [
+   0,
+   1
+  ],
+  "WT:what will obama say democracy forum keynote|michelle": [
+   0,
+   1
+  ],
+  "WT:what will obama say democracy forum keynote|socialism/socialist": [
+   0,
+   1
+  ],
+  "WT:what will obama say democracy forum keynote|trump": [
+   0,
+   1
+  ],
   "WT:what will trump or melania say thanksgiving turkey pardon|ballroom": [
    1,
    1
@@ -4983,6 +5099,16 @@
   "7433088": 1796446740,
   "7433089": 1796446740,
   "7433090": 1796446740,
+  "7433117": 1797051540,
+  "7433118": 1797051540,
+  "7433119": 1797051540,
+  "7433120": 1797051540,
+  "7433121": 1797051540,
+  "7433122": 1797051540,
+  "7433123": 1797051540,
+  "7433124": 1797051540,
+  "7433125": 1797051540,
+  "7433126": 1797051540,
   "7433127": 1796360340,
   "7433128": 1796360340,
   "7433129": 1796360340,
@@ -5031,5 +5157,5 @@
   "7660566": 1796844900,
   "7692578": 1796844900
  },
- "synced": 1797024580
+ "synced": 1797026720
 }

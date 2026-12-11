@@ -142,23 +142,11 @@
   },
   "2026-12-11": {
    "failed": 0,
-   "muted": 143,
-   "sent": 12
+   "muted": 146,
+   "sent": 14
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[yes_fav_85_95] bought 2 (practice money)",
-   "track": "yes_fav_85_95",
-   "ts": "2026-11-30T05:03:41Z"
-  },
-  {
-   "result": "sent",
-   "title": "Paper top 10",
-   "track": null,
-   "ts": "2026-11-30T05:06:23Z"
-  },
   {
    "result": "sent",
    "title": "[panic_fade_4c] bought 1 (practice money)",
@@ -1346,6 +1334,18 @@
    "title": "[kc_take_natgas] FLIP: a late favorite lost ($-9.44)",
    "track": "kc_take_natgas",
    "ts": "2026-12-11T21:17:47Z"
+  },
+  {
+   "result": "sent",
+   "title": "[endgame_sell98] FLIP: a 'sure thing' lost ($-4.86)",
+   "track": null,
+   "ts": "2026-12-11T22:03:43Z"
+  },
+  {
+   "result": "sent",
+   "title": "[endgame_sell98] FLIP: a 'sure thing' lost ($-4.87)",
+   "track": null,
+   "ts": "2026-12-11T22:03:43Z"
   }
  ]
 }
