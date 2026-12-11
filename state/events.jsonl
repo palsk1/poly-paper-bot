@@ -94657,3 +94657,4 @@
 {"minutes_left": 8.2, "price": 0.976, "queue": 5001.7, "shares": 10, "side": "no", "ticker": "KXBTC15M-26DEC110300-00", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-11T07:51:49Z", "type": "kmaker_order"}
 {"minutes_left": 8.2, "price": 0.988, "queue": 360.21, "shares": 10, "side": "no", "ticker": "KXDOGE15M-26DEC110300-00", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-11T07:51:50Z", "type": "kmaker_order"}
 {"minutes_left": 8.2, "price": 0.987, "queue": 0, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC110300-00", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-11T07:51:53Z", "type": "kmaker_order"}
+{"fee": 0.0019, "outcome": "No", "price": 0.96, "shares": 5, "title": "Will the price of Ethereum be between $1,500 and $1,600 on December 11?", "token": "1251590178238345678803954504336785272018437733229027600589378634899376833793", "track": "endgame_sell98", "ts": "2026-12-11T07:53:23Z", "type": "paper_buy"}
