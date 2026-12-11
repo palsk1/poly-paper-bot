@@ -3499,6 +3499,7 @@ KMAKER_FAST = {"kc_maker_fxmetal": os.path.join(STATE, "kfx_fast", "pending.json
                "kc_maker_oil": os.path.join(STATE, "kfx_fast", "pending_oil.json"),
                "kc_maker_oil_26": os.path.join(STATE, "kfx_fast", "pending_oil26.json"),   # 7 Dec, Jan: twin at 2.6, backtest/oilskip.md
                "kc_maker_fxmetal_nosmall": os.path.join(STATE, "kfx_fast", "pending_nosmall.json"),
+               "kc_maker_fxmetal_core": os.path.join(STATE, "kfx_fast", "pending_core.json"),   # 11 Dec, Jan: both cuts, backtest/fxcompare.md
                "kc_take_natgas": os.path.join(STATE, "kfx_fast", "pending_natgas.json"),
                # 7 Dec, Jan: "Build both paper cards" (hourly temperature rounds, backtest/wxhour.md)
                "kc_maker_temp": os.path.join(STATE, "kfx_fast", "pending_temp.json"),

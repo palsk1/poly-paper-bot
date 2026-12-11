@@ -67,6 +67,14 @@
       "rules": "kc_maker_fxmetal_nosmall",
       "fast_only": true
     },
+    "kc_maker_fxmetal_core": {
+      "label": "kc_maker_fxmetal with both cuts (11 Dec, Jan: 'Do a new card with that rule'): the same bid on the 5 currency pairs, gold and silver only (no copper, platinum or palladium), and never with 1.5 minutes or less left. 1c in front of the best bid on the winning side, 95c+, cushion 2.3 on Kalshi's own number, $10 bids, looks every 15 seconds (fast loop only). Rebuilt from kc_maker_fxmetal's own bets on 2-10 Dec: +$18.67 a day with 3 lost of 854, against +$16.64 with 13 lost of 1,270; both cuts were picked after seeing losses (backtest/fxcompare.md). Compare with kc_maker_fxmetal, _nolast and _nosmall. $100 paper",
+      "start_cash": 100,
+      "refill": true,
+      "source": "kmaker",
+      "rules": "kc_maker_fxmetal_core",
+      "fast_only": true
+    },
     "kc_take_natgas": {
       "label": "Natural gas, buy now (7 Dec, Jan: 'All three'): Kalshi's 15-minute natural gas rounds. From 6 minutes to 1 minute before the end, when the winning side's best bid is 85c or more and Kalshi's own number is 1.5+ usual moves past the start price, it BUYS about $10 from the sellers really in the book (at most 99c, at most 1c above the cheapest seller) and pays Kalshi's fee. No waiting in line, so every bet is filled. Looks every 15 seconds (fast loop only). History: 2,617 bets, 78 lost, +$2.88 a day at $10; on the fresh half +$2.10 a day, 'Ahead, but could be luck', found by looking through 840 settings (backtest/kstocks.md). $100 paper",
       "start_cash": 100,
@@ -1407,6 +1415,11 @@
       "inherit": "kc_maker_oil",
       "why": "7 Dec, Jan picked 'Twin card at 2.6' (backtest/oilskip.md): kc_maker_oil's rule with the cushion bar at 2.6 instead of 2.3; kc_maker_oil itself is untouched. Found by looking (8 bars). Paper only. Claude's track, rule changes reported.",
       "min_kalshi_z": 2.6
+    },
+    "kc_maker_fxmetal_core": {
+      "inherit": "kc_maker_fxmetal_nosmall",
+      "why": "11 Dec, Jan: 'Do a new card with that rule' (backtest/fxcompare.md). kc_maker_fxmetal_nosmall's coins plus kc_maker_fxmetal_nolast's 1.5-minute stop; the other fx cards are untouched. Found by looking. Paper only. Claude's track, rule changes reported.",
+      "min_minutes_left": 1.5
     },
     "kc_maker_fxmetal_nosmall": {
       "inherit": "kc_maker_fxmetal",
