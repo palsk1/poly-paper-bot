@@ -93854,3 +93854,4 @@
 {"filled": 0.8, "pnl": 0.0272, "price": 0.966, "side": "yes", "through": false, "ticker": "KXSOL15M-26DEC102300-00", "track": "kc_maker_pct", "ts": "2026-12-11T04:03:00Z", "type": "kmaker_fill"}
 {"pnl": 0.9, "price": 0.91, "shares": 10.0, "side": "yes", "ticker": "KXBOXING-26DEC10DAVISRODRIG-DAVIS", "track": "kalshi_patient", "ts": "2026-12-11T04:03:01Z", "type": "kpatient_result"}
 {"pnl": 0.4, "price": 0.96, "shares": 10.0, "side": "no", "ticker": "KXNBA2D-26DEC10TORMIL-MILBBURRIES0", "track": "kalshi_patient", "ts": "2026-12-11T04:03:01Z", "type": "kpatient_result"}
+{"filled": 10.0, "pnl": 0.3, "price": 0.97, "side": "yes", "through": false, "ticker": "KXTEMPMIAH-26DEC1023-T69.99", "track": "kc_maker_temp", "ts": "2026-12-11T04:13:02Z", "type": "kmaker_fill"}
