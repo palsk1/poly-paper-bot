@@ -94544,3 +94544,5 @@
 {"kind": "other", "price": 0.97, "shares": 10, "side": "yes", "ticker": "KXXRPD-26DEC1117-T0.7199", "track": "kalshi_patient", "ts": "2026-12-11T07:32:58Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXLIGAPORTUGALSPREAD-26DEC13MORFAM-FAM3", "track": "kalshi_patient", "ts": "2026-12-11T07:32:58Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXBUNDESLIGASPREAD-26DEC13M05SCF-SCF3", "track": "kalshi_patient", "ts": "2026-12-11T07:32:58Z", "type": "kpatient_order"}
+{"fee": 0.0619, "outcome": "Matei Todoran", "price": 0.45, "shares": 5, "title": "M15 Antalya: Matei Todoran vs Nicola Rispoli", "token": "695784078243596423789546798523963430592303851200315492443322913724727033856", "track": "wb_cigarettes", "ts": "2026-12-11T07:35:41Z", "type": "paper_buy"}
+{"minutes_left": 7.37, "price": 0.988, "queue": 20.0, "shares": 10, "side": "no", "ticker": "KXSOL15M-26DEC110245-45", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-11T07:37:43Z", "type": "kmaker_order"}
