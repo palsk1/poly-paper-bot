@@ -734,6 +734,23 @@ def live_open(opn):
     return out[:60]
 
 
+def live_daily(real):
+    """Jan, 11 Dec: "a daily one that summarizes them both". Finished real bets per UTC day (the same day as the
+    "Today" line): {day: {"pnl", "n", "won", "lost", "put_in"}}. Display only."""
+    out = {}
+    for r in real:
+        d = str(r.get("t") or "")[:10]
+        if not d:
+            continue
+        x = out.setdefault(d, {"pnl": 0.0, "n": 0, "won": 0, "lost": 0, "put_in": 0.0})
+        p = float(r.get("pnl") or 0)
+        x["pnl"] += p
+        x["n"] += 1
+        x["won" if p >= 0 else "lost"] += 1
+        x["put_in"] += float(r.get("fill_cost") if r.get("fill_cost") is not None else r.get("cost") or 0) + float(r.get("fees") or 0)
+    return {d: {**x, "pnl": r2(x["pnl"]), "put_in": r2(x["put_in"])} for d, x in out.items()}
+
+
 def live_rows(tracks):
     """Jan, 22 Nov: "will the dashboard show the live bots ... it's important they pertain all vital information,
     %earned, amount it's betting". One block per real bot: mode, money, P&L, per $1, open bets, today, last bets, and
@@ -838,6 +855,7 @@ def live_rows(tracks):
             "per_day": per_day(pnl, since, stop.get("t") if stop else None),
             "twin_per_day": None if stop else per_day(tw_pnl, since),
             "put_in": r2(put_in), "pnl": r2(pnl), "per1": r2(pnl / put_in * 100) if put_in else None, "today": r2(today), "today_n": today_n,
+            "daily": live_daily(real),
             "open_n": len(opn), "open_cost": r2(sum(float(o.get("cost") or 0) for o in opn.values())),
             "open_list": live_open(opn),
             "recent": recent,
