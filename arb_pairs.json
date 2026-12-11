@@ -7400,6 +7400,186 @@
    "id": "KXNHLCENTRAL-27-DAL|will-the-dallas-stars-record-80-points",
    "reason": "Wins the division vs 80+ points.",
    "date": "2026-12-10"
+  },
+  {
+   "id": "KXRT-AVE-75|will-avengers-doomsday-score-at-least-75-on-the-rotten-tomatoes-tomatometer",
+   "reason": "Kalshi 'above 75' vs Polymarket 'at least 75': a score of exactly 75 settles differently",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KXTRUTHSOCIAL-26DEC12-B149|donald-trump-of-truth-social-posts-december-8-december-15-2026-140-159",
+   "reason": "Different week: Kalshi Dec 6-12 ET vs Polymarket Dec 8 noon-Dec 15 noon; different counters",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KXSERIEATOP-27TOP4-JUV|will-roma-finish-in-the-top-4-of-the-2026-27-serie-a-season",
+   "reason": "Different club: Kalshi Juventus vs Polymarket Roma",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KXFEDDECISION-27JUN-C25|will-the-fed-decrease-interest-rates-by-25-bps-after-the-june-2027-meeting",
+   "reason": "Kalshi: rate cut on Jun 9 (cancelled meeting = maintain); Polymarket: change after the June meeting with own delay rules; edge cases differ",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KXTRUTHSOCIAL-26DEC12-T160|donald-trump-of-truth-social-posts-december-8-december-15-2026-160-179",
+   "reason": "Kalshi '160+' for Dec 6-12 vs Polymarket '160-179' for Dec 8-15: different bracket and week",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KXALBUMRELEASE-26-FRA|will-frank-ocean-release-an-album-in-2026",
+   "reason": "Different album definitions (Kalshi counts singles/EPs and new material; Polymarket needs an album) and PT vs ET deadline",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KXNETFLIXRANKSHOWGLOBAL2-26DEC14-PRI|will-pride-and-prejudice-limited-series-be-the-2-global-netflix-show-this-week-20261215",
+   "reason": "Kalshi closes before the chart and settles on chart published Dec 15; Polymarket tie-break by title and its own fallback rules; checked too risky",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KXNETFLIXRANKSHOWRUNNERUP-26DEC14-THE|will-the-hunting-wives-season-2-be-the-top-global-netflix-show-this-week-20261215",
+   "reason": "Different outcome: Kalshi #2 US show vs Polymarket #1 global show",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KXPREMIERLEAGUE-27-BRI|will-brighton-finish-in-the-top-10-of-the-2026-27-english-premier-league-season",
+   "reason": "Different outcome: Kalshi Brighton wins the league vs Polymarket top-10 finish",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KXSONGRELEASEDATE-27NEW-JAN01|will-newjeans-release-a-song-in-2026",
+   "reason": "Kalshi: song release before Jan 1 ET (no member/subgroup rule) vs Polymarket: group release by Dec 31 PT, member releases excluded",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KXCBDSWISS-27MAR18-C25P|will-the-swiss-national-bank-decrease-the-snb-policy-rate-by-25-bps-at-the-march-2027-meeting",
+   "reason": "Different outcome: Kalshi cut MORE than 25bps vs Polymarket cut of 25bps",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KXCBDSWISS-27MAR18-H25|will-the-swiss-national-bank-increase-the-snb-policy-rate-by-25-bps-at-the-march-2027-meeting",
+   "reason": "Kalshi 'hike 1-25bps' vs Polymarket 'increase by 25 bps': different buckets",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KXNETFLIXRANKMOVIERUNNERUP-26DEC14-INA|will-in-a-holidaze-be-the-top-us-netflix-movie-this-week-20261215",
+   "reason": "Different outcome: Kalshi #2 US movie vs Polymarket #1 US movie",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KXCBDECISIONBRAZIL-27JAN27-HOLD|will-the-central-bank-of-chile-increase-the-monetary-policy-rate-by-50-bps-at-the-january-2027-meeting",
+   "reason": "Different bank and outcome: Kalshi Brazil hold vs Polymarket Chile +50bps",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KXTOUR-27-BAD|will-bad-bunny-release-an-album-in-2026",
+   "reason": "Different event: Kalshi tour announcement vs Polymarket album release",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KXFISAEXTEND-26JUN-27|will-fisa-section-702-reauthorization-become-law-this-year",
+   "reason": "Polymarket needs a two-year reauthorization of Title VII passed by both chambers; Kalshi counts any 702 reauthorization law",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KXBELGIANPL-27-KAA|will-gent-win-the-2026-27-uefa-conference-league",
+   "reason": "Different competition: Kalshi Belgian Pro League vs Polymarket Conference League",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KX30YRDIRLM-26DEC31L-T5.30|will-the-2-year-treasury-yield-hit-5pt30-before-2027",
+   "reason": "Different bond and direction: Kalshi 30-year below 5.30 vs Polymarket 2-year at or above 5.30",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KXHORMUZMAX-26DEC13-DEC10|will-12-ships-transit-the-strait-of-hormuz-week-of-december-7",
+   "reason": "Different outcome: Kalshi busiest day vs Polymarket weekly total of 12+",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KX10YRDIRHM-26DEC31H-T5.14|will-the-5-year-treasury-yield-hit-5pt15-before-2027",
+   "reason": "Different bond: Kalshi 10-year vs Polymarket 5-year; 'above 5.14' vs 'reaches 5.15'",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KXCPIYOY-26DEC-T3.4|will-december-2026-cpi-yoy-be-3pt4",
+   "reason": "Kalshi 'above 3.4' vs Polymarket 'exactly 3.4'",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KXTRUMPSTATES-27JAN01-UT|will-donald-trump-visit-israel-in-2026",
+   "reason": "Different place: Kalshi Utah vs Polymarket Israel",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KXCPI-26DEC-T0.2|will-december-2026-cpi-mom-be-0pt2",
+   "reason": "Kalshi 'above 0.2' vs Polymarket 'exactly 0.2'",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KXGPT-ASTRA63-26DEC18|next-astra-model-6pt3-released-by-december-18-2026",
+   "reason": "Deadline differs: Kalshi before Dec 18 ET (closes end of Dec 17) vs Polymarket by Dec 18; release definitions differ",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KXUEFANL-27-GER|will-the-2027-uefa-champions-league-winner-come-from-germany",
+   "reason": "Different competition: Kalshi Nations League (national team) vs Polymarket Champions League (club country)",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KXTRUMPMEETM-27JAN01-MBS|will-trump-speak-to-mohammed-bin-salman-by-december-31-2026",
+   "reason": "Kalshi: meet or call in December only vs Polymarket: any speaking from market creation; media-based vs Kalshi rules",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KXCOACHOUTNBADATE-27NNUR-27JUL01|nba-2026-27-coach-of-the-year-nick-nurse",
+   "reason": "Different event: Kalshi coach leaves vs Polymarket Coach of the Year",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KXLIGUE1-27-PSG|will-lens-win-the-2026-27-ligue-1-championship-20260701201053340",
+   "reason": "Different club: Kalshi PSG vs Polymarket Lens",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KXGOPIMPEACHTRUMP-28-27JUL01|will-the-house-impeach-donald-trump-by-june-30-2027",
+   "reason": "Kalshi: any House Republican votes yes vs Polymarket: House adopts articles",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KXGDP-27JAN28-T3.0|will-us-gdp-growth-in-q4-2026-be-between-3pt0pct-and-3pt5pct",
+   "reason": "Kalshi 'above 3.0' vs Polymarket '3.0-3.5 bracket'",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KXFRPRESCANDCOUNT-27APR17-AL13|will-13-or-more-candidates-appear-on-the-first-round-ballot-of-the-2027-french-presidential-election",
+   "reason": "Fallbacks differ: Polymarket uses the ballot if no list is published, Kalshi needs the list before Apr 18; gap only 1c",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KXGOOGSHARE-26DEC14-15.7|will-google-have-the-highest-openrouter-market-share-the-week-of-december-7",
+   "reason": "Kalshi Google share above 15.7% vs Polymarket Google has the highest share",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KXECONSTATCPIYOY-27JAN13-E3.5|will-december-2026-cpi-yoy-be-3pt5",
+   "reason": "Delay clauses differ (Polymarket falls back to the previous month, Kalshi extends); gap 0c",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KXCPIYOY-26DEC-T3.2|will-december-2026-cpi-yoy-be-3pt2-or-lower",
+   "reason": "Kalshi 'above 3.2' vs Polymarket '3.2 or lower': complements only if both settle the same way, and delay clauses differ",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KXUSAIRANAGREEMENT-27-27FEB|us-russia-nuclear-deal-by-january-31-2027",
+   "reason": "Different deal: Kalshi US-Iran vs Polymarket US-Russia",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "KXCHIPREVIEWLAW-26NOV-27JAN01|will-ai-chip-export-licensing-become-law-this-year",
+   "reason": "Different law: Kalshi advance congressional review vs Polymarket mandatory review with a statutory blocking period",
+   "date": "2026-12-11"
   }
  ],
  "rejected_events": [
