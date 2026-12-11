@@ -26,6 +26,9 @@ try:
 except Exception:          # no time zone data: show UTC
     SE = dt.timezone.utc
 PATH = "README.md"
+# Jan, 11 Dec: "i want to see only fx metals and the crypto one". The stopped Polymarket bots (soccer draws, Bitcoin
+# 5-minute) keep their logs in the repo's release, they are just not on the page any more.
+PAGE_BOTS = {"kalshi": "Crypto", "kfx": "FX metals"}
 STAMP = "<!-- updated -->"
 
 
@@ -161,15 +164,47 @@ def state(b):
     return "betting now" if b.get("live") else "practice run (no real orders)"
 
 
+def daily(bots, days=14):
+    """Jan, 11 Dec: "a daily one that summarizes them both". One line per day (newest first): each bot's P&L that
+    day and both together. A bot still in practice mode is shown but not added into "Both"."""
+    if not bots:
+        return []
+    names = [PAGE_BOTS.get(b["bot"], b["label"]) + ("" if b.get("live") else " (practice)") for b in bots]
+    allday = sorted({d for b in bots for d in (b.get("daily") or {})}, reverse=True)
+    if not allday:
+        return []
+    def cell(x):
+        return f"{cmoney(x['pnl'])} ({x['n']} bet{'' if x['n'] == 1 else 's'}, {x['lost']} lost)" if x else "-"
+    out = ["## Day by day, both bots", "",
+           "Finished bets per day (days run on UTC time, 1 am to 1 am in Stockholm). \"Both\" adds only real money.", "",
+           "| Day | " + " | ".join(names) + " | Both |", "|---|" + "---|" * (len(bots) + 1)]
+    tot = {"pnl": 0.0, "n": 0}
+    for d in allday[:days]:
+        xs = [(b.get("daily") or {}).get(d) for b in bots]
+        both = sum(x["pnl"] for b, x in zip(bots, xs) if x and b.get("live"))
+        n = sum(x["n"] for b, x in zip(bots, xs) if x and b.get("live"))
+        tot["pnl"] += both
+        tot["n"] += n
+        day = dt.date.fromisoformat(d).strftime("%a %-d %b")
+        out.append(f"| {day} | " + " | ".join(cell(x) for x in xs) + f" | **{cmoney(both)}** |")
+    shown = min(len(allday), days)
+    out += ["", f"Last {shown} day{'s' if shown != 1 else ''} with bets, both real bots together: **{cmoney(tot['pnl'])}** "
+            f"on {tot['n']:,} bets, about {cmoney(tot['pnl'] / shown)} a day.", ""]
+    return out
+
+
 def page(bots):
+    bots = [b for b in bots if b.get("bot") in PAGE_BOTS]
+    bots.sort(key=lambda b: list(PAGE_BOTS).index(b["bot"]))
     real = [b for b in bots if b.get("live")]
     out = ["# Real money bots (private)", "",
-           "Only you can see this page. Same numbers as the old \"Real money\" block on the dashboard, from the bots' "
-           "own notebooks.", "",
-           "```diff", diffline("All real bots, since the start", sum(b.get("pnl") or 0 for b in real)),
-           diffline("All real bots, today", sum(b.get("today") or 0 for b in real))]
+           "Only you can see this page: the Kalshi crypto bot and the Kalshi FX metals bot, from the bots' own "
+           "notebooks.", "",
+           "```diff", diffline("Both real bots, since the start", sum(b.get("pnl") or 0 for b in real)),
+           diffline("Both real bots, today", sum(b.get("today") or 0 for b in real))]
     out += [diffline(f"{b['label']}, since the start", b.get("pnl") or 0) for b in real]
     out += ["```", ""]
+    out += daily(bots)
     for b in bots:
         out += [f"## {b['label']}", "", f"*{state(b)}*. {b['say']}", ""]
         rows = [("P&L since the start", f"**{cmoney(b.get('pnl'))}**"),
