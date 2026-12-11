@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-11T19:11:12Z",
+ "generated": "2026-12-11T20:20:20Z",
  "tracks": [
   "kc_maker_safe_usd_10m",
   "kc_maker_safe_usd",
   "kc_maker_safe",
   "kc_maker_fxmetal",
   "kc_maker_fxmetal_nolast",
-  "kc_maker_safe_kprice",
   "kc_maker",
-  "kc_maker_safe_usd_nobtc",
+  "kc_maker_safe_kprice",
   "kc_maker_fxmetal_nosmall",
+  "kc_maker_safe_usd_nobtc",
   "kc_take_natgas"
  ]
 }
