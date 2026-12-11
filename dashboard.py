@@ -651,8 +651,8 @@ LIVE_BOTS = [
     # 11 Dec, Jan: "start fx metals with live money" (bot code in the private repo poly-live-logs, live/kalshi_fx.py)
     {"bot": "kfx", "label": "Kalshi: currencies, gold and silver 15-minute bids", "twin": "kc_maker_fxmetal_core",
      "say": "The same waiting bid as the crypto bot, on Kalshi's 15-minute currency, gold and silver bets, measured on "
-            "Kalshi's own price. No copper, platinum or palladium and no bids in the last minute and a half. $10 bids. "
-            "Started in practice mode (bids nothing) until Jan switches it to real money."},
+            "Kalshi's own price. No copper, platinum or palladium and no bids in the last minute and a half. $5 bids to start "
+            "(the phone word \"bet fx 4\" changes it)."},
 ]
 
 
@@ -751,6 +751,22 @@ def live_daily(real):
     return {d: {**x, "pnl": r2(x["pnl"]), "put_in": r2(x["put_in"])} for d, x in out.items()}
 
 
+def acct_days(rows):
+    """{day: [time, whole-account dollars]} from a real bot's notebook: the last balance reading of each UTC day,
+    preferring readings with none of its bids out (Kalshi takes the cash when a bid fills, so mid-round readings are
+    low). Display only."""
+    out, clean = {}, {}
+    for r in rows:
+        if r.get("balance") is None or not r.get("t"):
+            continue
+        t = str(r["t"])[:16]
+        v = [t, r2(float(r["balance"]))]
+        out[t[:10]] = v
+        if not float(r.get("in_bids") or 0):
+            clean[t[:10]] = v
+    return {**out, **clean}
+
+
 def live_rows(tracks):
     """Jan, 22 Nov: "will the dashboard show the live bots ... it's important they pertain all vital information,
     %earned, amount it's betting". One block per real bot: mode, money, P&L, per $1, open bets, today, last bets, and
@@ -813,6 +829,15 @@ def live_rows(tracks):
             # highest of the last 4 readings (about 40 minutes; a 15-minute round always ends inside that).
             bal = bal[:-1] + [(bal[-1][0], max(v for _, v in bal[-4:]))]   # notes come every 10 minutes
         bal_since = [x for x in bal if str(x[0]) >= str(since or "")]
+        # Jan, 11 Dec: "cryptobot has 55 not 95 at its disposal no?" Kalshi's balance is the whole account; each bot
+        # can only bid from its own part (crypto bot: part 2; FX bot: part 0 for currencies, part 2 for gold and silver).
+        last_b = bal_rows[-1] if bal_rows else {}
+        bal_parts = None
+        if b["bot"] == "kalshi" and last_b.get("balance_crypto") is not None:
+            bal_parts = f"${float(last_b['balance_crypto']):,.2f} in its own part of the account (Crypto, part 2)"
+        elif b["bot"] == "kfx" and last_b.get("balance_part0") is not None:
+            bal_parts = (f"${float(last_b['balance_part0']):,.2f} in part 0 (currencies) and "
+                         f"${float(last_b.get('balance_part2') or 0):,.2f} in part 2 (gold, silver; shared with the crypto bot)")
         recent = []
         for r in real[::-1][:10]:
             # Jan, 29 Nov: "I cant see what the live bot paid in last bets just how much. In paper I can see that".
@@ -847,7 +872,7 @@ def live_rows(tracks):
                          f"stopped: total loss reached the cap", "at": stop.get("t")} if stop else None),
             "paused": paused, "last_seen": last, "bet": bet, "max_open": last_start.get("max_open") or last_start.get("max_open_usd"),
             "cash": (logins[-1].get("cash") if logins else None),
-            "bal_now": r2(bal[-1][1]) if bal else None, "bal_at": bal[-1][0] if bal else None,
+            "bal_now": r2(bal[-1][1]) if bal else None, "bal_at": bal[-1][0] if bal else None, "bal_parts": bal_parts,
             "bal_start": r2(bal_since[0][1]) if bal_since else None, "wallet": mask(logins[-1].get("wallet")) if logins else None,
             "finished": len(real), "won": won, "lost": len(real) - won, "unfilled": unfilled,
             # Jan, 5 Dec: "add daily average P/L to the live kc bot" (same rule as the paper cards, days since it went live)
@@ -856,6 +881,9 @@ def live_rows(tracks):
             "twin_per_day": None if stop else per_day(tw_pnl, since),
             "put_in": r2(put_in), "pnl": r2(pnl), "per1": r2(pnl / put_in * 100) if put_in else None, "today": r2(today), "today_n": today_n,
             "daily": live_daily(real),
+            # Jan, 11 Dec: "day by day should show total in account also". The whole Kalshi account (all parts) at the
+            # last reading of each UTC day, taken with none of this bot's bids out where possible: {day: [time, $]}.
+            "acct_days": acct_days(rows),
             "open_n": len(opn), "open_cost": r2(sum(float(o.get("cost") or 0) for o in opn.values())),
             "open_list": live_open(opn),
             "recent": recent,

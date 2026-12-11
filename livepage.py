@@ -176,8 +176,9 @@ def daily(bots, days=14):
     def cell(x):
         return f"{cmoney(x['pnl'])} ({x['n']} bet{'' if x['n'] == 1 else 's'}, {x['lost']} lost)" if x else "-"
     out = ["## Day by day, both bots", "",
-           "Finished bets per day (days run on UTC time, 1 am to 1 am in Stockholm). \"Both\" adds only real money.", "",
-           "| Day | " + " | ".join(names) + " | Both |", "|---|" + "---|" * (len(bots) + 1)]
+           "Finished bets per day (days run on UTC time, 1 am to 1 am in Stockholm). \"Both\" adds only real money. "
+           "\"Whole account\" is all of your Kalshi money (every part) at the last reading that day.", "",
+           "| Day | " + " | ".join(names) + " | Both | Whole account |", "|---|" + "---|" * (len(bots) + 2)]
     tot = {"pnl": 0.0, "n": 0}
     for d in allday[:days]:
         xs = [(b.get("daily") or {}).get(d) for b in bots]
@@ -186,7 +187,10 @@ def daily(bots, days=14):
         tot["pnl"] += both
         tot["n"] += n
         day = dt.date.fromisoformat(d).strftime("%a %-d %b")
-        out.append(f"| {day} | " + " | ".join(cell(x) for x in xs) + f" | **{cmoney(both)}** |")
+        acct = max([(b.get("acct_days") or {}).get(d) for b in bots if (b.get("acct_days") or {}).get(d)] or [None],
+                   key=lambda a: a[0] if a else "")
+        out.append(f"| {day} | " + " | ".join(cell(x) for x in xs) + f" | **{cmoney(both)}** | "
+                   + (money(acct[1], False) if acct else "-") + " |")
     shown = min(len(allday), days)
     out += ["", f"Last {shown} day{'s' if shown != 1 else ''} with bets, both real bots together: **{cmoney(tot['pnl'])}** "
             f"on {tot['n']:,} bets, about {cmoney(tot['pnl'] / shown)} a day.", ""]
@@ -196,6 +200,10 @@ def daily(bots, days=14):
 def page(bots):
     bots = [b for b in bots if b.get("bot") in PAGE_BOTS]
     bots.sort(key=lambda b: list(PAGE_BOTS).index(b["bot"]))
+    # Jan, 11 Dec: "I don't want to see paper there". A bot still in practice mode gets one line, no card, no bets;
+    # once it bets real money its card counts only real bets (dashboard.live_rows keeps live and practice apart).
+    practice = [b for b in bots if not b.get("live")]
+    bots = [b for b in bots if b.get("live")]
     real = [b for b in bots if b.get("live")]
     out = ["# Real money bots (private)", "",
            "Only you can see this page: the Kalshi crypto bot and the Kalshi FX metals bot, from the bots' own "
@@ -204,7 +212,9 @@ def page(bots):
            diffline("Both real bots, today", sum(b.get("today") or 0 for b in real))]
     out += [diffline(f"{b['label']}, since the start", b.get("pnl") or 0) for b in real]
     out += ["```", ""]
-    out += daily(bots)
+    if practice:
+        out += ["Not shown, still in practice mode (no real money): "
+                + ", ".join(PAGE_BOTS.get(b["bot"], b["label"]) for b in practice) + ".", ""]
     for b in bots:
         out += [f"## {b['label']}", "", f"*{state(b)}*. {b['say']}", ""]
         rows = [("P&L since the start", f"**{cmoney(b.get('pnl'))}**"),
@@ -216,6 +226,7 @@ def page(bots):
                 ("Finished bets", f"{b.get('finished', 0):,} ({b.get('won', 0):,} won, {b.get('lost', 0):,} lost)"),
                 ("Money put in", money(b.get("put_in"), False)),
                 ("Per $100 bet", cmoney(b.get("per1"))),
+                ("Money it can bid with", f"{b['bal_parts']} ({se(b.get('bal_at'))})") if b.get("bal_parts") else
                 ("Account now", f"{money(b.get('bal_now'), False)} ({se(b.get('bal_at'))})" if b.get("bal_now") is not None else "-"),
                 ("Bet size", money(b.get("bet"), False) if isinstance(b.get("bet"), (int, float)) else str(b.get("bet") or "-")),
                 ("Open bets", f"{b.get('open_n', 0)} ({money(b.get('open_cost'), False)} out)")]
@@ -239,6 +250,8 @@ def page(bots):
                        (f"ends {se(o['close'])}" if o.get("close") else "")
                 out.append(f"- {o['t']}, {money(o.get('cost'), False)} {when}".rstrip())
             out.append("")
+    # Jan, 11 Dec: "day by day should be in the end ... as days start piling up it will take long to scroll"
+    out += daily(bots)
     out += [f"{STAMP} Updated {se(dashboard.bot.iso())} Stockholm time. Losses are real money; "
             "a week of bets is still mostly luck."]
     return "\n".join(out) + "\n"
