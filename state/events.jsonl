@@ -96270,3 +96270,6 @@
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC111045-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-11T15:47:01Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC111045-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-11T15:47:01Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": true, "ticker": "KXDOGE15M-26DEC111045-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-11T15:47:01Z", "type": "kmaker_fill"}
+{"fee": 0.0054, "outcome": "No", "price": 0.978, "shares": 5, "title": "Will Microsoft (MSFT) close above $450 on December 11?", "token": "709148301144792889889927872530275443145692555467064927105909956763654815745", "track": "endgame_sell98", "ts": "2026-12-11T15:52:31Z", "type": "paper_buy"}
+{"minutes_left": 6.83, "price": 0.984, "queue": 559.18, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC111100-00", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-11T15:53:11Z", "type": "kmaker_order"}
+{"minutes_left": 6.83, "price": 0.988, "queue": 93.0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC111100-00", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-11T15:53:15Z", "type": "kmaker_order"}
