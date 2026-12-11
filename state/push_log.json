@@ -142,17 +142,11 @@
   },
   "2026-12-11": {
    "failed": 0,
-   "muted": 23,
-   "sent": 4
+   "muted": 34,
+   "sent": 5
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[panic_fade_4c] sold Yes at 98c (+$0.55)",
-   "track": "panic_fade_4c",
-   "ts": "2026-11-29T20:14:05Z"
-  },
   {
    "result": "sent",
    "title": "[panic_fade_4c] sold No at 91c (+$0.30)",
@@ -1346,6 +1340,12 @@
    "title": "[kc_maker_mid_fast] FLIP: a late favorite lost ($-9.64)",
    "track": "kc_maker_mid_fast",
    "ts": "2026-12-11T00:32:32Z"
+  },
+  {
+   "result": "sent",
+   "title": "Paper top 10",
+   "track": null,
+   "ts": "2026-12-11T05:05:33Z"
   }
  ]
 }
