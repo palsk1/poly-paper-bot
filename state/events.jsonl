@@ -97118,3 +97118,4 @@
 {"filled": 19.0, "pnl": 0.038, "price": 0.998, "side": "yes", "through": true, "ticker": "KXDOGE15M-26DEC111445-45", "track": "kc_maker_pct", "ts": "2026-12-11T19:47:00Z", "type": "kmaker_fill"}
 {"filled": 20.0, "pnl": 0.48, "price": 0.976, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC111445-45", "track": "kc_maker_pct", "ts": "2026-12-11T19:47:00Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": true, "ticker": "KXDOGE15M-26DEC111445-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-11T19:47:00Z", "type": "kmaker_fill"}
+{"outcome": "Draw", "pnl": -1.5015, "price": 0.0, "reason": "resolved", "title": "Will \u00c7orum FK vs. Amed Sportif end in a draw?", "token": "914908839782850648198742211240806949068371703547000677554129771279564144896", "track": "soccer_draw", "ts": "2026-12-11T19:50:53Z", "type": "paper_close"}
