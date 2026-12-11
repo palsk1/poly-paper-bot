@@ -1,6 +1,6 @@
 {
  "alerted": {},
- "checked": "2026-12-11T16:12:11Z",
+ "checked": "2026-12-11T16:18:42Z",
  "deep_checked": "2026-12-11T05:05:30Z",
  "deep_problems": [],
  "problems": [
@@ -17,7 +17,7 @@
   {
    "key": "too_good",
    "track": "kc_maker_fxmetal_core",
-   "what": "56 finished trades and not one loss: check the fills before trusting it"
+   "what": "58 finished trades and not one loss: check the fills before trusting it"
   },
   {
    "key": "too_good",
