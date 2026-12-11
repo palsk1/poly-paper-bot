@@ -93972,3 +93972,13 @@
 {"pnl": 0.8, "price": 0.92, "shares": 10.0, "side": "no", "ticker": "KXNFLRECYDSPROT-26DEC10MINNE-MINTFELTON13-40", "track": "kalshi_patient", "ts": "2026-12-11T04:52:20Z", "type": "kpatient_result"}
 {"pnl": 0.68, "price": 0.93, "shares": 10.0, "side": "no", "ticker": "KXNFLSPREAD-26DEC10MINNE-MIN24", "track": "kalshi_patient", "ts": "2026-12-11T04:52:20Z", "type": "kpatient_result"}
 {"pnl": 0.3, "price": 0.97, "shares": 10.0, "side": "no", "ticker": "KXNFLTD-26DEC10MINNE-MINTHOCKENSON87-2", "track": "kalshi_patient", "ts": "2026-12-11T04:52:20Z", "type": "kpatient_result"}
+{"minutes_left": 3.43, "price": 0.981, "queue": 0, "shares": 10, "side": "no", "ticker": "KXBNB15M-26DEC110000-00", "track": "kc_maker", "ts": "2026-12-11T04:56:34Z", "type": "kmaker_order"}
+{"minutes_left": 3.43, "price": 0.981, "queue": 0, "shares": 10, "side": "no", "ticker": "KXBNB15M-26DEC110000-00", "track": "kc_maker_mid", "ts": "2026-12-11T04:56:35Z", "type": "kmaker_order"}
+{"minutes_left": 3.43, "price": 0.981, "queue": 0, "shares": 18, "side": "no", "ticker": "KXBNB15M-26DEC110000-00", "track": "kc_maker_pct", "ts": "2026-12-11T04:56:35Z", "type": "kmaker_order"}
+{"minutes_left": 3.43, "price": 0.953, "queue": 112.0, "shares": 10, "side": "no", "ticker": "KXDOGE15M-26DEC110000-00", "track": "kc_maker", "ts": "2026-12-11T04:56:36Z", "type": "kmaker_order"}
+{"minutes_left": 3.43, "price": 0.953, "queue": 112.0, "shares": 18, "side": "no", "ticker": "KXDOGE15M-26DEC110000-00", "track": "kc_maker_pct", "ts": "2026-12-11T04:56:37Z", "type": "kmaker_order"}
+{"minutes_left": 3.43, "price": 0.989, "queue": 0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC110000-00", "track": "kc_maker", "ts": "2026-12-11T04:56:38Z", "type": "kmaker_order"}
+{"minutes_left": 3.43, "price": 0.989, "queue": 0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC110000-00", "track": "kc_maker_mid", "ts": "2026-12-11T04:56:39Z", "type": "kmaker_order"}
+{"minutes_left": 3.43, "price": 0.989, "queue": 0, "shares": 18, "side": "no", "ticker": "KXHYPE15M-26DEC110000-00", "track": "kc_maker_pct", "ts": "2026-12-11T04:56:39Z", "type": "kmaker_order"}
+{"minutes_left": 3.43, "price": 0.989, "queue": 0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC110000-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-11T04:56:39Z", "type": "kmaker_order"}
+{"player": "Casey Hoole", "price": 0.75, "set1": "6-3", "set2_games": 0, "shares": 33, "ticker": "KXATPCHALLENGERMATCH-26DEC10HOOCUI-HOO", "track": "tennis_set", "ts": "2026-12-11T04:56:41Z", "type": "ktennis_buy"}
