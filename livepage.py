@@ -196,6 +196,10 @@ def daily(bots, days=14):
 def page(bots):
     bots = [b for b in bots if b.get("bot") in PAGE_BOTS]
     bots.sort(key=lambda b: list(PAGE_BOTS).index(b["bot"]))
+    # Jan, 11 Dec: "I don't want to see paper there". A bot still in practice mode gets one line, no card, no bets;
+    # once it bets real money its card counts only real bets (dashboard.live_rows keeps live and practice apart).
+    practice = [b for b in bots if not b.get("live")]
+    bots = [b for b in bots if b.get("live")]
     real = [b for b in bots if b.get("live")]
     out = ["# Real money bots (private)", "",
            "Only you can see this page: the Kalshi crypto bot and the Kalshi FX metals bot, from the bots' own "
@@ -204,6 +208,9 @@ def page(bots):
            diffline("Both real bots, today", sum(b.get("today") or 0 for b in real))]
     out += [diffline(f"{b['label']}, since the start", b.get("pnl") or 0) for b in real]
     out += ["```", ""]
+    if practice:
+        out += ["Not shown, still in practice mode (no real money): "
+                + ", ".join(PAGE_BOTS.get(b["bot"], b["label"]) for b in practice) + ".", ""]
     out += daily(bots)
     for b in bots:
         out += [f"## {b['label']}", "", f"*{state(b)}*. {b['say']}", ""]

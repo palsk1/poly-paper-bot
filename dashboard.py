@@ -651,8 +651,8 @@ LIVE_BOTS = [
     # 11 Dec, Jan: "start fx metals with live money" (bot code in the private repo poly-live-logs, live/kalshi_fx.py)
     {"bot": "kfx", "label": "Kalshi: currencies, gold and silver 15-minute bids", "twin": "kc_maker_fxmetal_core",
      "say": "The same waiting bid as the crypto bot, on Kalshi's 15-minute currency, gold and silver bets, measured on "
-            "Kalshi's own price. No copper, platinum or palladium and no bids in the last minute and a half. $10 bids. "
-            "Started in practice mode (bids nothing) until Jan switches it to real money."},
+            "Kalshi's own price. No copper, platinum or palladium and no bids in the last minute and a half. $5 bids to start "
+            "(the phone word \"bet fx 4\" changes it)."},
 ]
 
 
