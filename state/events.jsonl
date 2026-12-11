@@ -95422,3 +95422,4 @@
 {"filled": 18.0, "pnl": 0.27, "price": 0.985, "side": "yes", "through": true, "ticker": "KXXRP15M-26DEC110645-45", "track": "kc_maker_pct", "ts": "2026-12-11T11:47:07Z", "type": "kmaker_fill"}
 {"fee": 0.0, "outcome": "No", "price": 0.45, "shares": 5, "title": "Israel x Iran ceasefire continues through June 30, 2027?", "token": "637806619764183313870362914189630582035716713224704208644368047155135381505", "track": "w_ecash", "ts": "2026-12-11T11:50:47Z", "type": "paper_buy"}
 {"fee": 0.0, "outcome": "No", "price": 0.45, "shares": 5, "title": "Israel x Iran ceasefire continues through June 30, 2027?", "token": "637806619764183313870362914189630582035716713224704208644368047155135381505", "track": "wb_ecash", "ts": "2026-12-11T11:50:47Z", "type": "paper_buy"}
+{"pnl": 0.6, "price": 0.94, "shares": 10.0, "side": "no", "ticker": "KXITFMATCH-26DEC10CHEDUR-DUR", "track": "kalshi_patient", "ts": "2026-12-11T11:56:56Z", "type": "kpatient_result"}
