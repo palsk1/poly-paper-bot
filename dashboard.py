@@ -648,6 +648,11 @@ LIVE_BOTS = [
     {"bot": "pspeed", "label": "Polymarket: Bitcoin 5-minute speed bot", "twin": None,
      "say": "When Bitcoin jumps on Binance, buys the side it jumped toward in Polymarket's 5-minute Bitcoin bets "
             "before the old prices are gone. Small bets ($2-5). Started in practice mode (buys nothing) on 25 Nov."},
+    # 11 Dec, Jan: "start fx metals with live money" (bot code in the private repo poly-live-logs, live/kalshi_fx.py)
+    {"bot": "kfx", "label": "Kalshi: currencies, gold and silver 15-minute bids", "twin": "kc_maker_fxmetal_core",
+     "say": "The same waiting bid as the crypto bot, on Kalshi's 15-minute currency, gold and silver bets, measured on "
+            "Kalshi's own price. No copper, platinum or palladium and no bids in the last minute and a half. $10 bids. "
+            "Started in practice mode (bids nothing) until Jan switches it to real money."},
 ]
 
 
@@ -779,14 +784,14 @@ def live_rows(tracks):
         # Jan, 22 Nov: "why can't I see my Kalshi balance". The bots note the real account balance (`balance`, or `cash`
         # on the Polymarket login line); newest = balance now, first one since this mode started = started with.
         bal_rows = [r for r in rows if r.get("t") and (r.get("balance") is not None or (r.get("k") == "login" and r.get("cash") is not None))]
-        if b["bot"] == "kalshi" and any("in_bids" in r for r in bal_rows):
+        if b["bot"] in ("kalshi", "kfx") and any("in_bids" in r for r in bal_rows):
             # Jan, 25 Nov: the card said $41.96 while Kalshi said $30.01. Kalshi's balance does NOT hold back money for
             # waiting bids; it only drops by the cost of bids that already filled and haven't paid out yet. Adding all
             # waiting bids back (PR #208) counted the unfilled ones twice. So use only readings taken with no bids out,
             # which are exactly the account's cash.
             bal_rows = [r for r in bal_rows if "in_bids" not in r or not float(r.get("in_bids") or 0)]
         bal = [(r["t"], float(r.get("balance") if r.get("balance") is not None else r.get("cash"))) for r in bal_rows]
-        if b["bot"] == "kalshi" and bal and not any("in_bids" in r for r in rows[-20:]):
+        if b["bot"] in ("kalshi", "kfx") and bal and not any("in_bids" in r for r in rows[-20:]):
             # Older notes don't carry `in_bids`: a reading taken mid-round can be low by the bids that filled, so use the
             # highest of the last 4 readings (about 40 minutes; a 15-minute round always ends inside that).
             bal = bal[:-1] + [(bal[-1][0], max(v for _, v in bal[-4:]))]   # notes come every 10 minutes
