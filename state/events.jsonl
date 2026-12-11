@@ -97494,3 +97494,4 @@
 {"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "yes", "through": true, "ticker": "KXNEAR15M-26DEC111645-45", "track": "kc_maker_safe_usd_new", "ts": "2026-12-11T21:48:05Z", "type": "kmaker_fill"}
 {"filled": 20.0, "pnl": 0.34, "price": 0.983, "side": "yes", "through": true, "ticker": "KXDOGE15M-26DEC111645-45", "track": "kc_maker_pct", "ts": "2026-12-11T21:48:05Z", "type": "kmaker_fill"}
 {"filled": 20.0, "pnl": 0.16, "price": 0.992, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC111645-45", "track": "kc_maker_pct", "ts": "2026-12-11T21:48:05Z", "type": "kmaker_fill"}
+{"fee": 0.0019, "outcome": "No", "price": 0.96, "shares": 5, "title": "Will Ethereum dip to $1,400 on December 11?", "token": "595555685410703965118124741183610512282913884127013927034981603485547495425", "track": "endgame_sell98", "ts": "2026-12-11T21:51:52Z", "type": "paper_buy"}
