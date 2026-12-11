@@ -94743,3 +94743,5 @@
 {"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC110300-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-11T08:03:10Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC110300-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-11T08:03:10Z", "type": "kmaker_fill"}
 {"filled": 3.24, "price": 0.92, "side": "yes", "through": false, "ticker": "KXGOLDH-26DEC1103-T3667.99", "track": "kalshi_patient", "ts": "2026-12-11T08:03:12Z", "type": "kpatient_fill"}
+{"fee": 0.0015, "outcome": "No", "price": 0.97, "shares": 5, "title": "Will the price of Solana be between $60 and $70 on December 11?", "token": "1183158268835568300020570299749684151185576226016311316648960086028161385729", "track": "endgame_sell98", "ts": "2026-12-11T08:06:33Z", "type": "paper_buy"}
+{"pnl": 0.2592, "price": 0.92, "shares": 3.24, "side": "yes", "ticker": "KXGOLDH-26DEC1103-T3667.99", "track": "kalshi_patient", "ts": "2026-12-11T08:06:44Z", "type": "kpatient_result"}
