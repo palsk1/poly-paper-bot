@@ -94363,3 +94363,9 @@
 {"kind": "sports", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXNFLTDPROT-26DEC13TENDET-TENCTATE14-2", "track": "kalshi_patient", "ts": "2026-12-11T06:33:06Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXHORMUZPEAK-26DEC13-T8", "track": "kalshi_patient", "ts": "2026-12-11T06:33:06Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXNFLTD-26DEC13NOCAR-NOAESTIME30-2", "track": "kalshi_patient", "ts": "2026-12-11T06:33:06Z", "type": "kpatient_order"}
+{"cost": 4.4053, "title": "Will the price of Bitcoin be above $50,000 on December 14?", "token": "832354606053635357286411464732681708802956170273140953785318776544350437377", "track": "crypto_no", "ts": "2026-12-11T06:46:00Z", "type": "skip_no_cash"}
+{"filled": 10.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXBOXING-26DEC11TSUTSUFAZELD-FAZELD", "track": "kalshi_patient", "ts": "2026-12-11T06:46:20Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.94, "side": "no", "through": true, "ticker": "KXNFLRSHYDS-26DEC13KCCIN-KCEJOHNSON10-60", "track": "kalshi_patient", "ts": "2026-12-11T06:46:20Z", "type": "kpatient_fill"}
+{"pnl": 0.4, "price": 0.96, "shares": 10.0, "side": "no", "ticker": "KXTEMPMIAH-26DEC1101-T67.99", "track": "kalshi_patient", "ts": "2026-12-11T06:46:22Z", "type": "kpatient_result"}
+{"filled": 10.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXUFCMOV-26DEC12MORJOH-JOHSUB", "track": "kalshi_patient", "ts": "2026-12-11T06:46:23Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.94, "side": "no", "through": true, "ticker": "KXUFCMOV-26DEC12WELYAN-WELSUB", "track": "kalshi_patient", "ts": "2026-12-11T06:46:23Z", "type": "kpatient_fill"}
