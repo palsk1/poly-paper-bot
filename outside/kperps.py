@@ -287,6 +287,154 @@ def report():
                src="outside/kperps.py report, backtest/kperps.md", note="hedge assumed perfect; before Swedish tax")
 
 
+FX = ["KXEURUSDPERP", "KXUSDJPYPERP", "KXUSDCADPERP", "KXGBPUSDPERP", "KXAUDUSDPERP"]
+
+
+def fx():
+    """10 Dec: the currency perps only, one week in. Fetch everything public for the 5 pairs and print the report.
+    Funding (does it carry the interest gap like real FX?), price gap vs Kalshi's own reference price by the second,
+    gap and fee vs a normal move, knock-out odds, Sunday reopen, simple fade / follow rules at real fees."""
+    import bisect, collections, datetime as dt, math, statistics as st
+    now = int(time.time())
+    mk = {m["ticker"]: m for m in get(BASE + "/markets")["markets"]}
+    fxm = {t: mk[t] for t in mk if t in FX or (mk[t].get("asset_class") or "").lower() in ("fx", "currencies", "currency", "forex")}
+    print("currency tickers", list(fxm))
+    print(json.dumps(fxm.get("KXEURUSDPERP", {}))[:2500])
+    risk = get(BASE + "/risk_parameters"); print("risk keys", list(risk)[:10] if isinstance(risk, dict) else risk)
+    for k, v in (risk.items() if isinstance(risk, dict) else []):
+        if isinstance(v, dict):
+            print(k, {t: v.get(t) for t in fxm})
+    for u in ["https://docs.kalshi.com/perps_openapi.yaml"]:
+        t = get(u, raw=True)
+        if isinstance(t, str):
+            for i, ln in enumerate(t.splitlines()):
+                if re.search(r"interest|funding rate is|premium|impact|clamp|deadband", ln, re.I):
+                    print("doc:", ln.strip()[:300])
+    data = {"ts": now, "markets": fxm}
+    for t in fxm:
+        f = get(f"{BASE}/funding_rates/historical?ticker={t}")
+        data.setdefault("fund", {})[t] = f.get("funding_rates", f) if isinstance(f, dict) else f
+        data.setdefault("est", {})[t] = get(f"{BASE}/funding_rates/estimate?ticker={t}")
+        t0 = now - 14 * 86400
+        data.setdefault("m1", {})[t] = candles(t, 1, t0, now, 6 * 3600)
+        rows, cur = [], ""
+        for _ in range(10):
+            r = get(f"{BASE}/trades?ticker={t}&limit=1000" + (f"&cursor={cur}" if cur else ""))
+            rows += r.get("trades", []); cur = r.get("cursor") or ""
+            if not cur:
+                break
+            time.sleep(0.15)
+        data.setdefault("trades", {})[t] = rows
+        pts = []
+        for h in range(24, 0, -1):
+            r = get(f"{BASE}/funding_rates/premium_index?ticker={t}&start_ts={now - h * 3600}&end_ts={now - (h - 1) * 3600}")
+            pts += r.get("points", []) if isinstance(r, dict) else []
+            time.sleep(0.12)
+        data.setdefault("prem", {})[t] = pts
+        data.setdefault("book", {})[t] = get(f"{BASE}/markets/{t}/orderbook")
+        print(t, "funding", len(data["fund"][t]) if isinstance(data["fund"][t], list) else data["fund"][t], "1m", len(data["m1"][t]),
+              "trades", len(rows), "prem", len(pts), flush=True)
+    save("fx", data)
+    print("sample candle", json.dumps(data["m1"]["KXEURUSDPERP"][-1:])[:800])
+    print("sample prem", json.dumps(data["prem"]["KXEURUSDPERP"][:2])[:400])
+    print("sample fund", json.dumps(data["fund"]["KXEURUSDPERP"][:3])[:600])
+    print("estimate", json.dumps(data["est"])[:1200])
+    print("sample book", json.dumps(data["book"]["KXEURUSDPERP"])[:1200])
+    fxreport(data)
+
+
+def fxreport(data=None):
+    import collections, datetime as dt, math, statistics as st
+    data = data or load("fx")
+    FEE_T, FEE_M = 12, 5   # cents per $100 of the whole bet, each way (Kalshi PDF fee list)
+    for t, m in data["markets"].items():
+        b, a = float(m["bid"]), float(m["ask"]); mid = (a + b) / 2
+        L = m.get("leverage_estimate")
+        if not mid or not L:
+            print("\n=====", t, "no prices yet"); continue
+        c = [x for x in data["m1"][t] if x["price"].get("close")]
+        print("\n=====", t[2:-4], "lev %.1f" % L, "price %.5f" % mid, "gap %.2fc per $100" % ((a - b) / mid * 1e4),
+              "vol24h $%.0f" % float(m.get("volume_24h_notional_value_dollars", 0)), "OI $%.0f" % float(m.get("open_interest_notional_value_dollars", 0)),
+              "1m bars", len(c), "from", dt.datetime.utcfromtimestamp(c[0]["end_period_ts"]) if c else None)
+        f = data["fund"][t] if isinstance(data["fund"][t], list) else []
+        if f:
+            fr = [x["funding_rate"] * 1e4 for x in sorted(f, key=lambda x: x["funding_time"])]
+            print(" funding, cents per $100 per payment (longs pay +):", " ".join("%.2f" % x for x in fr[-20:]),
+                  "| n %d mean %.3f, zero %d" % (len(fr), st.mean(fr), sum(1 for x in fr if x == 0)),
+                  "| as a yearly rate %.2f points (5 payments a week, 52 weeks)" % (st.mean(fr) * 260 / 100))
+        if len(c) < 200:
+            continue
+        ts = [x["end_period_ts"] for x in c]; px = [float(x["price"]["close"]) for x in c]
+        def move(h):
+            out = []
+            for i in range(len(c)):
+                j = bisect_left(ts, ts[i] + h * 60)
+                if j < len(c) and ts[j] - ts[i] < h * 60 + 120:
+                    out.append(abs(px[j] / px[i] - 1) * 1e4)
+            return out
+        for h in (5, 15, 60, 240, 1440):
+            v = sorted(move(h))
+            if v:
+                print(" move in %4d min: median %.1fc, 9 in 10 under %.1fc per $100 (round trip taking costs 24c + gap)" % (h, v[len(v) // 2], v[int(.9 * len(v))]))
+        # knock-out at top leverage: entry each minute, how long until the price moves far enough
+        lev = L; move_liq = (1 / lev) * (1 - 1 / 1.3) * 1e4
+        for side in (1, -1):
+            hit = {24: [0, 0], 72: [0, 0]}
+            for i in range(0, len(c), 30):
+                p = px[i]
+                for H in (24, 72):
+                    end = ts[i] + H * 3600
+                    if end > ts[-1]:
+                        continue
+                    k = i; got = False
+                    while k < len(c) and ts[k] <= end:
+                        lo = float(c[k]["price"].get("low") or px[k]); hi = float(c[k]["price"].get("high") or px[k])
+                        if (side == 1 and (p - lo) / p * 1e4 >= move_liq) or (side == -1 and (hi - p) / p * 1e4 >= move_liq):
+                            got = True; break
+                        k += 1
+                    hit[H][0] += got; hit[H][1] += 1
+            print(" top leverage %.0fx is closed out by a %.0fc move per $100. %s: closed within 1 day %s, within 3 days %s" % (
+                lev, move_liq, "buy" if side == 1 else "short", "%d/%d" % tuple(hit[24]), "%d/%d" % tuple(hit[72])))
+        # simple rules at real fees: fade / follow a 15-min move of X, hold 60 min
+        for X in (10, 20, 40):
+            for kind in ("fade", "follow"):
+                r = []
+                i = 15
+                while i < len(c):
+                    j0 = bisect_left(ts, ts[i] - 15 * 60)
+                    if ts[i] - ts[j0] > 17 * 60:
+                        i += 1; continue
+                    mv = (px[i] / px[j0] - 1) * 1e4
+                    if abs(mv) >= X:
+                        j = bisect_left(ts, ts[i] + 60 * 60)
+                        if j < len(c) and ts[j] - ts[i] < 62 * 60:
+                            d = (px[j] / px[i] - 1) * 1e4 * (1 if mv > 0 else -1) * (1 if kind == "follow" else -1)
+                            r.append(d - 2 * FEE_T - (float(data["markets"][t]["ask"]) - float(data["markets"][t]["bid"])) / px[i] * 1e4)
+                            i = j; continue
+                    i += 1
+                if r:
+                    print(" %s a 15-min move of %dc+, hold 1 h, after fees+gap: %d bets, average %.1fc per $100 of bet, won %d" % (kind, X, len(r), st.mean(r), sum(x > 0 for x in r)))
+        # weekend: Friday last price vs Sunday first
+        wk = []
+        for i in range(1, len(c)):
+            if ts[i] - ts[i - 1] > 20 * 3600:
+                wk.append((dt.datetime.utcfromtimestamp(ts[i - 1]).strftime("%a %d %H:%M"), dt.datetime.utcfromtimestamp(ts[i]).strftime("%a %d %H:%M"), (px[i] / px[i - 1] - 1) * 1e4))
+        print(" closed stretches (last bar -> first bar, jump c per $100):", wk)
+        p = [x for x in data["prem"].get(t, [])]
+        v = sorted(float(x["premium_index"]) * 1e4 for x in p)
+        if v:
+            q = lambda f: v[int(f * (len(v) - 1))]
+            print(" perp vs real price, last 24h (%d seconds): 1 in 100 below %.1fc, median %.1fc, 99 in 100 below %.1fc; beyond 24c: %d" % (
+                len(v), q(.01), q(.5), q(.99), sum(abs(x) > 24 for x in v)))
+        tr = data["trades"].get(t, [])
+        if tr:
+            sz = sorted(float(r["count"]) * float(r["price"]) for r in tr)
+            print(" trades kept: %d, median $%.0f, 9 in 10 under $%.0f, newest %s oldest %s" % (len(tr), sz[len(sz) // 2], sz[int(.9 * len(sz))], tr[0]["created_time"][:16], tr[-1]["created_time"][:16]))
+
+
+from bisect import bisect_left
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "scan"
-    {"docs": docs, "scan": scan, "fetch": fetch, "report": report}[cmd](*sys.argv[2:])
+    {"docs": docs, "scan": scan, "fetch": fetch, "report": report, "fx": fx, "fxreport": fxreport}[cmd](*sys.argv[2:])
