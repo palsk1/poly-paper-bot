@@ -95159,3 +95159,4 @@
 {"filled": 10.0, "pnl": 0.14, "price": 0.986, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC110545-45", "track": "kc_maker_mid_fast", "ts": "2026-12-11T10:47:31Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.07, "price": 0.993, "side": "no", "through": true, "ticker": "KXXRP15M-26DEC110545-45", "track": "kc_maker_mid_fast", "ts": "2026-12-11T10:47:31Z", "type": "kmaker_fill"}
 {"filled": 18.0, "pnl": 0.432, "price": 0.976, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC110545-45", "track": "kc_maker_pct", "ts": "2026-12-11T10:47:31Z", "type": "kmaker_fill"}
+{"minutes_left": 7.37, "price": 0.995, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC110600-00", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-11T10:52:42Z", "type": "kmaker_order"}
