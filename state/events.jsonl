@@ -97215,3 +97215,19 @@
 {"minutes_left": 3.14, "price": 0.983, "queue": 0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC111530-30", "track": "kc_maker", "ts": "2026-12-11T20:26:53Z", "type": "kmaker_order"}
 {"minutes_left": 3.14, "price": 0.983, "queue": 0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC111530-30", "track": "kc_maker_mid", "ts": "2026-12-11T20:26:54Z", "type": "kmaker_order"}
 {"minutes_left": 3.14, "price": 0.983, "queue": 0, "shares": 20, "side": "no", "ticker": "KXHYPE15M-26DEC111530-30", "track": "kc_maker_pct", "ts": "2026-12-11T20:26:54Z", "type": "kmaker_order"}
+{"fee": 0.0068, "outcome": "Yes", "price": 0.972, "shares": 5, "title": "Will NVIDIA (NVDA) close above $125 on December 11?", "token": "531670971255962290595696661006742198078452615277567595994554455183507587072", "track": "endgame_sell98", "ts": "2026-12-11T20:33:15Z", "type": "paper_buy"}
+{"filled": 10.0, "pnl": 0.3, "price": 0.97, "side": "no", "through": true, "ticker": "KXUSDJPY15M-26DEC111530-30", "track": "kc_maker_fxmetal", "ts": "2026-12-11T20:33:51Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXPALLADIUM15M-26DEC111530-30", "track": "kc_maker_fxmetal", "ts": "2026-12-11T20:33:51Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.4, "price": 0.96, "side": "no", "through": true, "ticker": "KXUSDJPY15M-26DEC111530-30", "track": "kc_maker_fxmetal_nolast", "ts": "2026-12-11T20:33:51Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXPALLADIUM15M-26DEC111530-30", "track": "kc_maker_fxmetal_nolast", "ts": "2026-12-11T20:33:51Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.3, "price": 0.97, "side": "no", "through": true, "ticker": "KXUSDJPY15M-26DEC111530-30", "track": "kc_maker_fxmetal_nosmall", "ts": "2026-12-11T20:33:51Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.3, "price": 0.97, "side": "no", "through": true, "ticker": "KXUSDJPY15M-26DEC111530-30", "track": "kc_maker_fxmetal_core", "ts": "2026-12-11T20:33:51Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.17, "price": 0.983, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC111530-30", "track": "kc_maker", "ts": "2026-12-11T20:33:52Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC111530-30", "track": "kc_maker_safe_usd_10m_fast", "ts": "2026-12-11T20:33:52Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.13, "price": 0.987, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC111530-30", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-11T20:33:52Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.76, "price": 0.924, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC111530-30", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-11T20:33:53Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC111530-30", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-11T20:33:53Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.17, "price": 0.983, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC111530-30", "track": "kc_maker_mid", "ts": "2026-12-11T20:33:53Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.13, "price": 0.987, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC111530-30", "track": "kc_maker_mid_fast", "ts": "2026-12-11T20:33:53Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC111530-30", "track": "kc_maker_mid_fast", "ts": "2026-12-11T20:33:53Z", "type": "kmaker_fill"}
+{"filled": 20.0, "pnl": 0.34, "price": 0.983, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC111530-30", "track": "kc_maker_pct", "ts": "2026-12-11T20:33:53Z", "type": "kmaker_fill"}
