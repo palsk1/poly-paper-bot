@@ -1,6 +1,6 @@
 {
  "alerted": {},
- "checked": "2026-12-11T00:48:26Z",
+ "checked": "2026-12-11T00:52:12Z",
  "deep_checked": "2026-12-10T05:06:37Z",
  "deep_problems": [],
  "problems": [
@@ -12,7 +12,7 @@
   {
    "key": "too_good",
    "track": "endgame_strict",
-   "what": "34 finished trades and not one loss: check the fills before trusting it"
+   "what": "35 finished trades and not one loss: check the fills before trusting it"
   },
   {
    "key": "too_good",
