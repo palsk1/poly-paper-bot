@@ -143,28 +143,10 @@
   "2026-12-11": {
    "failed": 0,
    "muted": 1,
-   "sent": 0
+   "sent": 3
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[kc_maker] FLIP: a late favorite lost ($-9.93)",
-   "track": "kc_maker",
-   "ts": "2026-11-29T18:34:07Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker_mid] FLIP: a late favorite lost ($-9.93)",
-   "track": "kc_maker_mid",
-   "ts": "2026-11-29T18:34:08Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker_safe_kprice] FLIP: a late favorite lost ($-9.93)",
-   "track": "kc_maker_safe_kprice",
-   "ts": "2026-11-29T18:34:09Z"
-  },
   {
    "result": "sent",
    "title": "[kalshi_patient] FLIP: a nearly-sure bet lost ($-9.40)",
@@ -1346,6 +1328,24 @@
    "title": "[kc_maker_mid_fast] FLIP: a late favorite lost ($-9.85)",
    "track": "kc_maker_mid_fast",
    "ts": "2026-12-10T18:47:46Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.72)",
+   "track": "kc_maker",
+   "ts": "2026-12-11T00:16:38Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_mid_fast] FLIP: a late favorite lost ($-9.64)",
+   "track": "kc_maker_mid_fast",
+   "ts": "2026-12-11T00:16:49Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_mid_fast] FLIP: a late favorite lost ($-9.87)",
+   "track": "kc_maker_mid_fast",
+   "ts": "2026-12-11T00:16:49Z"
   }
  ]
 }
