@@ -52,6 +52,13 @@ A full read of the repo, the real bots' logs and the shared folder, one month be
    found by looking; a real house would need second-by-second leg prices and a working cancel. Ceiling (rough
    guess): about $15 a day at $1 a parlay for `main` with pulling. Jan said "Go": the dashboard card `combo_pulled`
    keeps this score on every new day (first reading +$1.16 -> +$2.39 per $100 on 3,080 sales).
+   **Stuck results bug (11 Dec, Jan: "is legs 36 working as intended? graph looks weird"):** the scoreboard asked
+   Gamma for leg results one at a time, 300 a run, oldest first; ~300 old legs never get a result (cancelled
+   matches, "by 2027" markets), so every run spent its 300 on them and ~1,200 legs of games over for days never got
+   a result. A parlay is a house win as soon as one leg loses, but a house loss needs every leg, so the missing
+   results hid losses and kept $1s stuck in the pot. Fixed (`combos.prefetch_legs`: 20 legs a call, newest first,
+   up to 3,000 a run). 3-6 legs, 3-9 Dec, with the results filled in: $300 pot **+$44** (card showed +$93), $700 pot
+   **+$109** (about $15 a day, 7 days), unlimited +$110; 7-9 Dec about $0 to +$14 a day. Main card is affected too.
    **legs36 losers (7 Dec evening, Jan: "find any patterns of the losers"):** 3,812 finished 3-6 game parlays
    (3-7 Dec, fair count), 431 lost, +$2.33 per $100. No strong pattern; no filter added. Losers are the likelier
    parlays (typical price 24c against 7c for winners), which is normal. Only steady bad pocket: sales where we were
