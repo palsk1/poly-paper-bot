@@ -147,17 +147,11 @@
   },
   "2026-12-12": {
    "failed": 0,
-   "muted": 40,
-   "sent": 3
+   "muted": 41,
+   "sent": 4
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[kc_maker] FLIP: a late favorite lost ($-9.66)",
-   "track": "kc_maker",
-   "ts": "2026-11-30T13:17:11Z"
-  },
   {
    "result": "sent",
    "title": "[crypto_late] bought 1 (practice money)",
@@ -1351,6 +1345,12 @@
    "title": "Paper top 10",
    "track": null,
    "ts": "2026-12-12T05:07:08Z"
+  },
+  {
+   "result": "sent",
+   "title": "[arb] locked in 4.6c a share",
+   "track": null,
+   "ts": "2026-12-12T08:11:25Z"
   }
  ]
 }
