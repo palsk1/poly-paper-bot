@@ -101846,3 +101846,4 @@
 {"filled": 10.0, "price": 0.93, "side": "no", "through": true, "ticker": "KXITFMATCH-26DEC12NGXLIX-NGX", "track": "kalshi_patient", "ts": "2026-12-12T23:33:06Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.93, "side": "no", "through": false, "ticker": "KXNBAAST-26DEC12GSWCLE-GSWGSANTOS15-6", "track": "kalshi_patient", "ts": "2026-12-12T23:33:06Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.94, "side": "no", "through": true, "ticker": "KXNHLFIRSTGOAL-26DEC12FLADET-FLASREINHART13", "track": "kalshi_patient", "ts": "2026-12-12T23:33:07Z", "type": "kpatient_fill"}
+{"pnl": 0.8, "price": 0.92, "shares": 10.0, "side": "no", "ticker": "KXLIGUE1SPREAD-26DEC12ANGRCS-ANG2", "track": "kalshi_patient", "ts": "2026-12-12T23:47:19Z", "type": "kpatient_result"}
