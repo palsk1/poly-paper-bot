@@ -147,29 +147,11 @@
   },
   "2026-12-12": {
    "failed": 0,
-   "muted": 41,
-   "sent": 4
+   "muted": 42,
+   "sent": 7
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[crypto_late] bought 1 (practice money)",
-   "track": "crypto_late",
-   "ts": "2026-11-30T15:33:14Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker] FLIP: a late favorite lost ($-9.55)",
-   "track": "kc_maker",
-   "ts": "2026-11-30T16:32:42Z"
-  },
-  {
-   "result": "sent",
-   "title": "[panic_fade_4c] bought 1 (practice money)",
-   "track": "panic_fade_4c",
-   "ts": "2026-11-30T16:51:23Z"
-  },
   {
    "result": "sent",
    "title": "[panic_fade_4c] sold No at 91c (+$0.19)",
@@ -1351,6 +1333,24 @@
    "title": "[arb] locked in 4.6c a share",
    "track": null,
    "ts": "2026-12-12T08:11:25Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.73)",
+   "track": "kc_maker",
+   "ts": "2026-12-12T08:17:46Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_safe] FLIP: a late favorite lost ($-9.73)",
+   "track": "kc_maker_safe",
+   "ts": "2026-12-12T08:17:47Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_safe_kprice] FLIP: a late favorite lost ($-9.73)",
+   "track": "kc_maker_safe_kprice",
+   "ts": "2026-12-12T08:17:49Z"
   }
  ]
 }
