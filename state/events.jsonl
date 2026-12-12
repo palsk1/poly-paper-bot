@@ -100083,3 +100083,9 @@
 {"pnl": 0.5, "price": 0.95, "shares": 10.0, "side": "no", "ticker": "KXLOWTNOLA-26DEC11-B42.5", "track": "kalshi_patient", "ts": "2026-12-12T13:15:19Z", "type": "kpatient_result"}
 {"pnl": 0.8, "price": 0.92, "shares": 10.0, "side": "no", "ticker": "KXLOWTNYC-26DEC11-B39.5", "track": "kalshi_patient", "ts": "2026-12-12T13:15:19Z", "type": "kpatient_result"}
 {"pnl": 0.3, "price": 0.97, "shares": 10.0, "side": "no", "ticker": "KXRAIN-26DEC11-CMH", "track": "kalshi_patient", "ts": "2026-12-12T13:15:24Z", "type": "kpatient_result"}
+{"outcome": "No", "pnl": 0.2525, "price": 1.0, "reason": "resolved", "title": "Will G2 Win the PGL Major Singapore 2026?", "token": "104414445475692555853962383459061876494646811801327437629521149089042931388957", "track": "fav_short_90_95", "ts": "2026-12-12T13:18:01Z", "type": "paper_close"}
+{"fee": 0.0011, "outcome": "No", "price": 0.977, "shares": 5, "title": "Will the highest temperature in Singapore be 31\u00b0C on December 13?", "token": "914458595157475740889804650969679868507320381264151787765108972661539603457", "track": "endgame_sell98", "ts": "2026-12-12T13:19:14Z", "type": "paper_buy"}
+{"filled": 10.0, "pnl": 0.11, "price": 0.989, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC120815-15", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-12T13:19:19Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.09, "price": 0.991, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC120815-15", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-12T13:19:20Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.11, "price": 0.989, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC120815-15", "track": "kc_maker_mid_fast", "ts": "2026-12-12T13:19:20Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.1, "price": 0.99, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC120815-15", "track": "kc_maker_mid_fast", "ts": "2026-12-12T13:19:20Z", "type": "kmaker_fill"}
