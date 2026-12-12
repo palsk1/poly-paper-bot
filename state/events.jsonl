@@ -99930,3 +99930,5 @@
 {"kind": "sports", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXNFL1H-26DEC13LARSF-TIE", "track": "kalshi_patient", "ts": "2026-12-12T12:32:49Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXNBA1H-26DEC12MINPHX-TIE", "track": "kalshi_patient", "ts": "2026-12-12T12:32:49Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXNCAAMBSPREAD-26DEC12ODUGMU-GMU28", "track": "kalshi_patient", "ts": "2026-12-12T12:32:49Z", "type": "kpatient_order"}
+{"outcome": "Yes", "pnl": 2.7019, "price": 0.74, "reason": "wallet exit (book)", "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?", "token": "58421987972100586826330616250690474504359298033602990223828098109695719571344", "track": "wb_rememberamalek", "ts": "2026-12-12T12:35:39Z", "type": "paper_close"}
+{"minutes_left": 6.99, "price": 0.984, "queue": 808.03, "shares": 10, "side": "no", "ticker": "KXSOL15M-26DEC120745-45", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-12T12:38:03Z", "type": "kmaker_order"}
