@@ -101488,3 +101488,12 @@
 {"minutes_left": 1.35, "price": 0.964, "queue": 0, "shares": 26, "side": "no", "ticker": "KXBNB15M-26DEC121715-15", "track": "kc_maker_pct", "ts": "2026-12-12T22:13:39Z", "type": "kmaker_order"}
 {"minutes_left": 1.35, "price": 0.998, "queue": 786.76, "shares": 10, "side": "no", "ticker": "KXNEAR15M-26DEC121715-15", "track": "kc_maker_safe_usd_new", "ts": "2026-12-12T22:13:42Z", "type": "kmaker_order"}
 {"minutes_left": 1.35, "price": 0.998, "queue": 1647.08, "shares": 10, "side": "yes", "ticker": "KXZEC15M-26DEC121715-15", "track": "kc_maker_safe_usd_new", "ts": "2026-12-12T22:13:44Z", "type": "kmaker_order"}
+{"outcome": "FC Spartak Trnava: No", "pnl": -1.9589, "price": 0.0, "reason": "resolved", "title": "Will FC Spartak Trnava win on 2026-12-12?", "token": "1325245297071508600180815909916082359084450916855182951235133817346934702081", "track": "sharp_pinnacle", "ts": "2026-12-12T22:16:03Z", "type": "paper_close"}
+{"filled": 10.0, "pnl": 0.36, "price": 0.964, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC121715-15", "track": "kc_maker", "ts": "2026-12-12T22:17:54Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.36, "price": 0.964, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC121715-15", "track": "kc_maker_safe", "ts": "2026-12-12T22:17:54Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.36, "price": 0.964, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC121715-15", "track": "kc_maker_safe_usd", "ts": "2026-12-12T22:17:54Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.07, "price": 0.993, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC121715-15", "track": "kc_maker_safe_usd_10m_fast", "ts": "2026-12-12T22:17:54Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.51, "price": 0.949, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC121715-15", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-12T22:17:54Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.36, "price": 0.964, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC121715-15", "track": "kc_maker_mid", "ts": "2026-12-12T22:17:54Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC121715-15", "track": "kc_maker_mid_fast", "ts": "2026-12-12T22:17:54Z", "type": "kmaker_fill"}
+{"filled": 26.0, "pnl": 0.936, "price": 0.964, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC121715-15", "track": "kc_maker_pct", "ts": "2026-12-12T22:17:55Z", "type": "kmaker_fill"}
