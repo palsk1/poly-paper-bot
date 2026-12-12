@@ -98959,3 +98959,4 @@
 {"kind": "other", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXCANCPIYOY-26DEC14-T2.9", "track": "kalshi_patient", "ts": "2026-12-12T06:48:45Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.97, "shares": 10, "side": "yes", "ticker": "KXCBDECISIONRUSSIA-26DEC18-HOLD", "track": "kalshi_patient", "ts": "2026-12-12T06:48:45Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXBUNDESLIGASPREAD-26DEC12KOERBL-KOE3", "track": "kalshi_patient", "ts": "2026-12-12T06:48:45Z", "type": "kpatient_order"}
+{"pnl": -25.1686, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26DEC11DELHOO-HOO", "track": "tennis_set", "ts": "2026-12-12T06:52:17Z", "type": "econ_settle"}
