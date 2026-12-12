@@ -488,6 +488,22 @@
    "poly_outcome_for_kalshi_yes": "Yes",
    "note": "Both need the Knesset to pass a confidence vote in a new government by 31 Dec 2026 11:59 PM ET; failed votes, coalition deals, scheduling and caretaker government don't count on either side.",
    "approved": "2026-12-04"
+  },
+  {
+   "id": "KXTRUMPEISENKOTMEET-27MAY01-JAN01|will-trump-meet-with-gadi-eisenkot-by-december-31-2026",
+   "kalshi": "KXTRUMPEISENKOTMEET-27MAY01-JAN01",
+   "poly_slug": "will-trump-meet-with-gadi-eisenkot-by-december-31-2026",
+   "poly_outcome_for_kalshi_yes": "Yes",
+   "note": "Both need Trump and Eisenkot physically together and interacting in person (calls, video, letters, intermediaries excluded on Kalshi; Poly needs in-person interaction), both end Dec 31 2026 11:59 PM ET; same template as the approved Flavio and Kim meeting pairs",
+   "approved": "2026-12-12"
+  },
+  {
+   "id": "KXNEWSOMRUN-28-27JUL01|will-gavin-newsom-announce-a-presidential-run-by-june-30-2027",
+   "kalshi": "KXNEWSOMRUN-28-27JUL01",
+   "poly_slug": "will-gavin-newsom-announce-a-presidential-run-by-june-30-2027",
+   "poly_outcome_for_kalshi_yes": "Yes",
+   "note": "Same Newsom 2028 run announcement by him or his official campaign, before Jul 1 2027 ET on Kalshi = by Jun 30 11:59 PM ET on Polymarket; paperwork alone not enough on either; same as the approved Newsom Jan/Apr pairs",
+   "approved": "2026-12-12"
   }
  ],
  "rejected": [
@@ -7580,6 +7596,246 @@
    "id": "KXCHIPREVIEWLAW-26NOV-27JAN01|will-ai-chip-export-licensing-become-law-this-year",
    "reason": "Different law: Kalshi advance congressional review vs Polymarket mandatory review with a statutory blocking period",
    "date": "2026-12-11"
+  },
+  {
+   "id": "KXLUTNICKOUT-26SEP-27FEB01|howard-lutnick-out-as-secretary-of-commerce-by-january-31-2027",
+   "reason": "Kalshi needs an actual departure (vacate the role); Polymarket resolves Yes on an announced resignation and counts ceasing for any period",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXPREMIERLEAGUE-27-BRI|will-brighton-finish-in-the-top-2-of-the-2026-27-english-premier-league-season",
+   "reason": "Different outcome: Kalshi Brighton wins the league vs Polymarket top 2 finish",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXU3-26DEC-T3.9|will-the-december-2026-unemployment-rate-be-3pt9",
+   "reason": "Kalshi 'above 3.9%' vs Polymarket 'exactly 3.9%'",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXRUBIOANNOUNCEOUT-26OCT-27JUL01|marco-rubio-out-as-secretary-of-state-by-june-30-2027",
+   "reason": "Kalshi has a death clause and excludes term-end departures; Polymarket counts ceasing for any period on consensus reporting",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXRUBIOANNOUNCEOUT-26OCT-27MAR01|marco-rubio-out-as-secretary-of-state-by-february-28-2027",
+   "reason": "Kalshi has a death clause and excludes term-end departures; Polymarket counts ceasing for any period on consensus reporting",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXLUTNICKOUT-26SEP-27MAR01|howard-lutnick-out-as-secretary-of-commerce-by-february-28-2027",
+   "reason": "Kalshi needs an actual departure (vacate the role); Polymarket resolves Yes on an announced resignation and counts ceasing for any period",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXBABELMANDEBWEEKLY-26DEC13-T200|will-200-ships-transit-the-bab-el-mandeb-strait-week-of-december-7",
+   "reason": "Kalshi 'more than 200' vs Polymarket 'at least 200' (exactly 200 splits them)",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXCHOANNOUNCEOUT-26DEC-27JAN01|taiwanese-premier-cho-jung-tai-out-by-december-31-2026",
+   "reason": "Kalshi excludes term-end departures; Polymarket adds detained / effectively removed / prevented from duties",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXCPICORE-26DEC-T0.1|will-december-2026-core-cpi-mom-be-0pt1",
+   "reason": "Kalshi 'above 0.1%' vs Polymarket 'exactly 0.1%'",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXAAAGASM-26DEC31-3.400|will-xrp-reach-3pt40-by-december-31-2026",
+   "reason": "Different market: Kalshi AAA gas price vs Polymarket XRP price",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXGOPIMPEACHTRUMP-28-27JUL01|will-any-republican-rep-vote-to-impeach-trump-by-june-30-2027",
+   "reason": "Party definitions differ (Polymarket fixes party at taking office) and Kalshi needs a Source Agency; Kalshi rule text cut short",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXU3-26DEC-T3.8|will-the-december-2026-unemployment-rate-be-3pt8",
+   "reason": "Complements only if both settle the same way; delay clauses differ (Kalshi extends, Polymarket falls back), like the rejected CPI 3.2 pair",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXPCECORE-26NOV-T0.1|will-core-pce-mom-be-0pt1-in-november",
+   "reason": "Kalshi 'above 0.1%' vs Polymarket 'exactly 0.1%'",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXRUBIOANNOUNCEOUT-26OCT-27FEB01|marco-rubio-out-as-secretary-of-state-by-january-31-2027",
+   "reason": "Kalshi has a death clause and excludes term-end departures; Polymarket counts ceasing for any period on consensus reporting",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXCBDSWISS-27MAR18-C25|will-the-swiss-national-bank-decrease-the-snb-policy-rate-by-25-bps-at-the-march-2027-meeting",
+   "reason": "Kalshi 'cut 1-25bps' vs Polymarket 'decrease by 25 bps': different buckets",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXMEASLES-26-9500|will-there-be-at-least-9500-measles-cases-in-the-uptspt-in-2026",
+   "reason": "Kalshi 'above 9500' vs Polymarket 'at least 9500'; Kalshi names no source",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXCBDECISIONAUSTRALIA-27FEB08-H25|will-the-reserve-bank-of-australia-increase-the-cash-rate-target-by-25-bps-at-the-february-2027-meeting",
+   "reason": "Kalshi 'hike 1-25bps' vs Polymarket 'increase by 25 bps': different buckets",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXCPICORE-26DEC-T0.4|will-december-2026-core-cpi-mom-be-0pt4",
+   "reason": "Kalshi 'above 0.4%' vs Polymarket 'exactly 0.4%'",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXCBDECISIONAUSTRALIA-27FEB08-C25|will-the-reserve-bank-of-australia-decrease-the-cash-rate-target-by-25-bps-at-the-february-2027-meeting",
+   "reason": "Kalshi 'cut 1-25bps' vs Polymarket 'decrease by 25 bps': different buckets",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXSBSETLISTS-27-HAR|will-hard-knock-life-ghetto-anthem-be-played-at-the-2027-big-game-halftime-show",
+   "reason": "Kalshi rule text has no definitions or cancellation clause; Polymarket resolves No if delayed past Mar 31",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXCS2MAP-26DEC120700NAVIG2-1-NAVI|will-natus-vincere-win-the-pgl-major-singapore-2026-1793811600000",
+   "reason": "Different event: Kalshi NAVI wins map 1 vs Polymarket NAVI wins the Major",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXNCAAFMATCHUP-27NC-UGATENN|will-tennessee-make-the-2027-college-football-playoff-national-championship-game-20260803190747163",
+   "reason": "Different outcome: Kalshi exact Georgia vs Tennessee final vs Polymarket Tennessee reaches the final",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXPERFORMSUPERBOWL-27B-SAB|will-sabrina-carpenter-appear-at-the-2027-big-game-halftime-show",
+   "reason": "Kalshi needs a musical contribution; Polymarket only needs an appearance on the field-level broadcast",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXPAYROLLS-26DEC-T0|will-the-us-lose-jobs-in-december-20270108",
+   "reason": "Exactly 0 jobs makes both No; delay clauses differ",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXPANAMAWEEKLY-26DEC13-T185|will-185-ships-transit-the-panama-canal-week-of-december-7",
+   "reason": "Kalshi 'more than 185' vs Polymarket 'at least 185'",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXHORMUZMAX-26DEC13-DEC07|will-7-ships-transit-the-strait-of-hormuz-on-any-day-week-of-december-7",
+   "reason": "Different outcome: Kalshi busiest day vs Polymarket 7+ ships on any day",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXHORMUZMAX-26DEC13-DEC08|will-12-ships-transit-the-strait-of-hormuz-week-of-december-7",
+   "reason": "Different outcome: Kalshi busiest day vs Polymarket weekly total of 12+",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXU3EOY-27JAN08-T4.0|will-the-december-2026-unemployment-rate-be-4pt0",
+   "reason": "Kalshi 'above 4.0%' vs Polymarket 'exactly 4.0%'",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXCPIYOY-26DEC-T3.6|will-december-2026-cpi-yoy-be-3pt6",
+   "reason": "Kalshi 'above 3.6%' vs Polymarket 'exactly 3.6%'",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXCPICOREYOY-26DEC-T3.2|will-december-2026-core-cpi-yoy-be-3pt2",
+   "reason": "Kalshi 'above 3.2%' vs Polymarket 'exactly 3.2%'",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXCPICOREYOY-26DEC-T3.1|will-december-2026-core-cpi-yoy-be-3pt1",
+   "reason": "Kalshi 'above 3.1%' vs Polymarket 'exactly 3.1%'",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXCPICORE-26DEC-T0.0|will-december-2026-core-cpi-mom-be-0pt0-or-lower",
+   "reason": "Complements only if both settle the same way; delay clauses differ (Kalshi extends, Polymarket falls back)",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KX5YRDIRHM-26DEC31H-T5.00|will-the-2-year-treasury-yield-hit-5pt00-before-2027",
+   "reason": "Different bond: Kalshi 5-year in December vs Polymarket 2-year since market creation",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXCISAED-26OCT-27APR01|cisa-emergency-directive-issued-by-march-31-2027",
+   "reason": "Start dates may differ (Kalshi after Oct issuance vs Polymarket market creation) and Kalshi needs its own ED number on CISA's page; gap negative anyway",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXFISALENGTH-26MAY-FISA90D|will-fisa-section-702-reauthorization-become-law-this-year",
+   "reason": "Polymarket needs a two-year Title VII reauthorization; Kalshi counts any 90+ day extension",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXCLAUDE-OPUS56-26DEC16|will-the-next-claude-opus-model-5pt6-be-released-on-december-16-2026",
+   "reason": "Different outcome: Kalshi released before Dec 16 vs Polymarket released on Dec 16",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXRFKOUT-26SEP-27JUL01|will-the-house-impeach-robert-f-kennedy-jr-by-june-30-2027",
+   "reason": "Different event: Kalshi RFK Jr. leaves vs Polymarket House impeaches him",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXAIPARETO-26DEC31-GOOG|will-google-have-the-best-ai-model-at-the-end-of-december-2026",
+   "reason": "Different measure: Kalshi Pareto frontier on Artificial Analysis vs Polymarket top of LMArena",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXDEEPSHARE-26DEC14-32.5|will-deepseek-have-the-highest-openrouter-market-share-the-week-of-december-7",
+   "reason": "Different outcome: Kalshi DeepSeek share above 32.5% vs Polymarket DeepSeek has the highest share",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXECONSTATCPICORE-27JAN13-E0.2|will-december-2026-core-cpi-mom-be-0pt2",
+   "reason": "Delay clauses differ (Polymarket falls back to the previous month, Kalshi extends), like the rejected CPI 3.5 exact pair",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXECONSTATCORECPIYOY-27JAN13-E2.8|will-december-2026-core-cpi-yoy-be-2pt8",
+   "reason": "Delay clauses differ (Polymarket falls back to the previous month, Kalshi extends), like the rejected CPI 3.5 exact pair",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXECONSTATCORECPIYOY-27JAN13-E2.6|will-december-2026-core-cpi-yoy-be-2pt6",
+   "reason": "Delay clauses differ (Polymarket falls back to the previous month, Kalshi extends), like the rejected CPI 3.5 exact pair",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXECONSTATCPICORE-27JAN13-E0.3|will-december-2026-core-cpi-mom-be-0pt3",
+   "reason": "Delay clauses differ (Polymarket falls back to the previous month, Kalshi extends), like the rejected CPI 3.5 exact pair",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXECONSTATCORECPIYOY-27JAN13-E3.0|will-december-2026-core-cpi-yoy-be-3pt0",
+   "reason": "Delay clauses differ (Polymarket falls back to the previous month, Kalshi extends), like the rejected CPI 3.5 exact pair",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXECONSTATCPIYOY-27JAN13-E3.4|will-december-2026-cpi-yoy-be-3pt4",
+   "reason": "Delay clauses differ (Polymarket falls back to the previous month, Kalshi extends), like the rejected CPI 3.5 exact pair",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXECONSTATCORECPIYOY-27JAN13-E2.9|will-december-2026-core-cpi-yoy-be-2pt9",
+   "reason": "Delay clauses differ (Polymarket falls back to the previous month, Kalshi extends), like the rejected CPI 3.5 exact pair",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXECONSTATCPIYOY-27JAN13-E3.3|will-december-2026-cpi-yoy-be-3pt3",
+   "reason": "Delay clauses differ (Polymarket falls back to the previous month, Kalshi extends), like the rejected CPI 3.5 exact pair",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "KXECONSTATCORECPIYOY-27JAN13-E2.7|will-december-2026-core-cpi-yoy-be-2pt7",
+   "reason": "Delay clauses differ (Polymarket falls back to the previous month, Kalshi extends), like the rejected CPI 3.5 exact pair",
+   "date": "2026-12-12"
   }
  ],
  "rejected_events": [
