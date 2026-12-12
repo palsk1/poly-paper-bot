@@ -3254,6 +3254,13 @@ def kmaker_place(tracks, names):
                                                                "bid": bid, "ask": ask, "placed": False}
                     continue
                 price, front = got
+                # Jan, 12 Dec ("Sure"): the real bot's 98-99c bids were about even since 23 Nov while every other price
+                # band was ahead (403 bids, 4 lost, -$1.41; found by looking). Rule key skip_prices: [[lo, hi], ...],
+                # no bid at lo <= price < hi (kc_maker_real_no98).
+                if any(lo - EPS <= price < hi - EPS for lo, hi in r.get("skip_prices", [])):
+                    tr.setdefault("last_check", {})[series] = {"ts": iso(), "left": round(left, 1), "side": side,
+                                                               "bid": bid, "ask": ask, "placed": False, "skipped_price": price}
+                    continue
                 z = None
                 if r.get("min_spot_z") is not None:
                     z = kmaker_z(series, fnum(m.get("floor_strike"), None), left, side)
@@ -3506,7 +3513,9 @@ KMAKER_FAST = {"kc_maker_fxmetal": os.path.join(STATE, "kfx_fast", "pending.json
                "kc_maker_temp_slow": os.path.join(STATE, "kfx_fast", "pending_temp_slow.json"),
                # 8 Dec, Jan: a 90c, 10-minute card that looks fast = kc_maker_safe_usd_10m at the real bot's speed
                "kc_maker_safe_usd_10m_fast": os.path.join(STATE, "kfx_fast", "pending_10m.json"),
-               "kc_maker_mid_10m_fast": os.path.join(STATE, "kfx_fast", "pending_mid10m.json")}   # 8 Dec, Jan: mid_fast at 90c, 10 min
+               "kc_maker_mid_10m_fast": os.path.join(STATE, "kfx_fast", "pending_mid10m.json"),   # 8 Dec, Jan: mid_fast at 90c, 10 min
+               # 12 Dec, Jan: "Sure" = the real Kalshi bot's exact rule and speed, without its 98-99c bids
+               "kc_maker_real_no98": os.path.join(STATE, "kfx_fast", "pending_no98.json")}
 KMAKER_FAST_ALIVE_MIN = 20
 
 

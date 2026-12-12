@@ -933,7 +933,8 @@ def safety_bar(tc):
     lvl = round(float(r.get("level", 0.95)) * 100)
     verb = "Buys now" if r.get("kind") == "take" else "Bids"
     when = f" with {hi:g} to {lo:g} min left" if lo is not None and hi is not None else ""
-    return f"{bar} {verb} at {lvl}c+{when}."
+    skip = "".join(f" Never bids at {round(lo * 100):d}c to under {round(hi * 100):d}c." for lo, hi in r.get("skip_prices", []))
+    return f"{bar} {verb} at {lvl}c+{when}.{skip}"
 
 
 def plain_words(rows):

@@ -75,6 +75,14 @@
       "rules": "kc_maker_fxmetal_core",
       "fast_only": true
     },
+    "kc_maker_real_no98": {
+      "label": "The real Kalshi crypto bot's exact rule and looking speed (every 15 s), but it never bids at 98c to under 99c (12 Dec, Jan: 'Sure'). Since 23 Nov the real bot's 98-99c bids were about even (403 bids, 4 lost, -$1.41) while every other price made money. Found by looking, so this card is the test: compare with the real bot for 1-2 weeks before any change there. Bids come only from the fast loop (kfxfast.py). $100 paper",
+      "start_cash": 100,
+      "refill": true,
+      "source": "kmaker",
+      "rules": "kc_maker_real_no98",
+      "fast_only": true
+    },
     "kc_take_natgas": {
       "label": "Natural gas, buy now (7 Dec, Jan: 'All three'): Kalshi's 15-minute natural gas rounds. From 6 minutes to 1 minute before the end, when the winning side's best bid is 85c or more and Kalshi's own number is 1.5+ usual moves past the start price, it BUYS about $10 from the sellers really in the book (at most 99c, at most 1c above the cheapest seller) and pays Kalshi's fee. No waiting in line, so every bet is filled. Looks every 15 seconds (fast loop only). History: 2,617 bets, 78 lost, +$2.88 a day at $10; on the fresh half +$2.10 a day, 'Ahead, but could be luck', found by looking through 840 settings (backtest/kstocks.md). $100 paper",
       "start_cash": 100,
@@ -1433,6 +1441,12 @@
         "KXGOLD15M",
         "KXSILVER15M"
       ]
+    },
+    "kc_maker_real_no98": {
+      "inherit": "kc_maker_safe",
+      "why": "12 Dec, Jan: 'Sure'. The real Kalshi bot's exact rule (Binance 2.0, and 2.3 after moving Binance onto Kalshi's price, 95c+, 0.75-5.5 min left) without bids at 98c to under 99c: since 23 Nov the real bot's 403 bids there were about even (4 lost, -$1.41) while every other price band was ahead. Found by looking. Paper only. Claude's track, rule changes reported.",
+      "min_usd_z": 2.3,
+      "skip_prices": [[0.98, 0.99]]
     },
     "kc_take_natgas": {
       "inherit": "kc_maker_fxmetal",
