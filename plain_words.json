@@ -262,6 +262,13 @@
       "loses": "The price swings back to or across the start price before the close. One loss eats about 50 wins.",
       "group": "kcmaker"
     },
+    "kc_maker_real_no98": {
+      "say": "The real Kalshi crypto bot's exact bet, looking just as fast (every 15 seconds), but it never bids at 98c to under 99c. Since 23 Nov the real bot's 98-99c bids came out about even while every other price made money. This card tests whether leaving them out really helps.",
+      "example": "Ethereum started the 15 minutes at $3,100. With 3 minutes left it is $25 clear, far enough. The best bid is 98.2c: the real bot offers 98.3c, this card sits it out. At 99.4c both bid.",
+      "wins": "The coin stays on the winning side to the end, which it almost always does when it is that far clear.",
+      "loses": "The coin swings back across the start price before the close. One loss eats about 50-100 wins.",
+      "group": "kcmaker"
+    },
     "kc_maker_fxmetal_core": {
       "say": "The same currency and metal bet as kc_maker_fxmetal with both weak spots cut out: no copper, platinum or palladium, and no bids in the last minute and a half. Those two groups lost money on their own; this card tests whether the rest does better without them.",
       "example": "Gold started the 15 minutes at $2,650.00. With 3 minutes left it is at $2,652.40, far clear for gold. We offer 98c for Yes. Gold stays above: the $0.98 pays $1.00. The same setup on palladium, or gold with 1 minute left: this card sits it out.",

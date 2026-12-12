@@ -1,5 +1,5 @@
 name: kfxfast
-# Fast looks for the paper tracks kc_maker_fxmetal (Jan, 2 Dec) and kc_maker_mid_fast (Jan, 3 Dec) and kc_maker_fxmetal_nolast (3 Dec) and kc_maker_oil, kc_maker_fxmetal_nosmall, kc_take_natgas, kc_maker_oil_26 (7 Dec) and kc_maker_temp, kc_maker_temp_slow (7 Dec, hourly temperature) and kc_maker_safe_usd_10m_fast, kc_maker_mid_10m_fast (8 Dec) and kc_maker_fxmetal_core (11 Dec), kfxfast.py. Never trades. Each run looks every
+# Fast looks for the paper tracks kc_maker_fxmetal (Jan, 2 Dec) and kc_maker_mid_fast (Jan, 3 Dec) and kc_maker_fxmetal_nolast (3 Dec) and kc_maker_oil, kc_maker_fxmetal_nosmall, kc_take_natgas, kc_maker_oil_26 (7 Dec) and kc_maker_temp, kc_maker_temp_slow (7 Dec, hourly temperature) and kc_maker_safe_usd_10m_fast, kc_maker_mid_10m_fast (8 Dec) and kc_maker_fxmetal_core (11 Dec) and kc_maker_real_no98 (12 Dec), kfxfast.py. Never trades. Each run looks every
 # 15 s in the last 5.5 minutes of every 15-minute window for ~5h40m and pushes state/kfx_fast/ once a window; the
 # watch run books those bids into the card. The cron fires every 20 min; with the concurrency group one run always
 # waits in line, so the next one starts when one ends (same pattern as kfastlive.yml). GitHub skips most of those
