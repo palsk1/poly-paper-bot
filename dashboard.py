@@ -767,6 +767,13 @@ def acct_days(rows):
     return {**out, **clean}
 
 
+def acct_reads(rows, days=15):
+    """[[time, whole-account dollars, own bids out], ...] of a real bot's balance readings in the last `days` UTC days."""
+    since = time.strftime("%Y-%m-%d", time.gmtime(time.time() - days * 86400))
+    return [[str(r["t"])[:16], r2(float(r["balance"])), r2(float(r.get("in_bids") or 0))]
+            for r in rows if r.get("balance") is not None and str(r.get("t") or "") >= since]
+
+
 def live_rows(tracks):
     """Jan, 22 Nov: "will the dashboard show the live bots ... it's important they pertain all vital information,
     %earned, amount it's betting". One block per real bot: mode, money, P&L, per $1, open bets, today, last bets, and
@@ -884,6 +891,10 @@ def live_rows(tracks):
             # Jan, 11 Dec: "day by day should show total in account also". The whole Kalshi account (all parts) at the
             # last reading of each UTC day, taken with none of this bot's bids out where possible: {day: [time, $]}.
             "acct_days": acct_days(rows),
+            # Jan, 12 Dec: both Kalshi bots share one account, so a reading with none of THIS bot's bids out can still
+            # have the other bot's bids out (11 Dec showed $85.56 instead of $95.48). livepage.daily picks a moment
+            # when no bot had bids out from these: [time, whole-account dollars, this bot's bids out], last 15 days.
+            "acct_reads": acct_reads(rows),
             "open_n": len(opn), "open_cost": r2(sum(float(o.get("cost") or 0) for o in opn.values())),
             "open_list": live_open(opn),
             "recent": recent,
