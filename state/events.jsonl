@@ -100999,3 +100999,5 @@
 {"filled": 24.0, "pnl": 0.072, "price": 0.997, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC121400-00", "track": "kc_maker_pct", "ts": "2026-12-12T19:03:08Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC121400-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-12T19:03:08Z", "type": "kmaker_fill"}
 {"pnl": 0.5, "price": 0.95, "shares": 10.0, "side": "no", "ticker": "KXEFLCHAMPIONSHIPTOTAL-26DEC12BLADER-6", "track": "kalshi_patient", "ts": "2026-12-12T19:03:09Z", "type": "kpatient_result"}
+{"fee": 0.0119, "outcome": "Yes", "price": 0.95, "shares": 5, "title": "AI lab announces Riemann Hypothesis solution next?", "token": "86049549412527110401342651601582558086024426696929817872551303258295908746274", "track": "w_groth", "ts": "2026-12-12T19:05:40Z", "type": "paper_buy"}
+{"fee": 0.0119, "outcome": "Yes", "price": 0.95, "shares": 5, "title": "AI lab announces Riemann Hypothesis solution next?", "token": "86049549412527110401342651601582558086024426696929817872551303258295908746274", "track": "wb_groth", "ts": "2026-12-12T19:05:40Z", "type": "paper_buy"}
