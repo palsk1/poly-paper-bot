@@ -103461,3 +103461,16 @@
 {"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC130345-45", "track": "kc_maker_mid_fast", "ts": "2026-12-13T08:47:31Z", "type": "kmaker_fill"}
 {"filled": 29.0, "pnl": 0.29, "price": 0.99, "side": "yes", "through": true, "ticker": "KXDOGE15M-26DEC130345-45", "track": "kc_maker_pct", "ts": "2026-12-13T08:47:31Z", "type": "kmaker_fill"}
 {"filled": 28.0, "pnl": 0.224, "price": 0.992, "side": "no", "through": true, "ticker": "KXXRP15M-26DEC130345-45", "track": "kc_maker_pct", "ts": "2026-12-13T08:47:31Z", "type": "kmaker_fill"}
+{"outcome": "Yes", "pnl": -1.542, "price": 0.0, "reason": "resolved", "title": "Will no Millennium Prize Problem be solved by AI by December 31, 2027?", "token": "30500546747312370672108002034406431538511288799914390408472695258565878727559", "track": "wb_groth", "ts": "2026-12-13T08:50:47Z", "type": "paper_close"}
+{"minutes_left": 2.5, "price": 0.985, "queue": 1328.33, "shares": 10, "side": "no", "ticker": "KXBTC15M-26DEC130400-00", "track": "kc_maker", "ts": "2026-12-13T08:57:30Z", "type": "kmaker_order"}
+{"minutes_left": 2.5, "price": 0.985, "queue": 1328.33, "shares": 10, "side": "no", "ticker": "KXBTC15M-26DEC130400-00", "track": "kc_maker_mid", "ts": "2026-12-13T08:57:31Z", "type": "kmaker_order"}
+{"minutes_left": 2.5, "price": 0.985, "queue": 1328.33, "shares": 29, "side": "no", "ticker": "KXBTC15M-26DEC130400-00", "track": "kc_maker_pct", "ts": "2026-12-13T08:57:31Z", "type": "kmaker_order"}
+{"kind": "sports", "price": 0.94, "shares": 10, "side": "yes", "ticker": "KXITFWMATCH-26DEC13SHAVYA-SHA", "track": "kalshi_patient", "ts": "2026-12-13T08:58:36Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXNFLRECYDSPROT-26DEC13CHIMIA-CHIZTHOMAS13-60", "track": "kalshi_patient", "ts": "2026-12-13T08:58:36Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXNFLPASSTDS-26DEC13HOUWAS-HOUCSTROUD7-4", "track": "kalshi_patient", "ts": "2026-12-13T08:58:36Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXNATGASD-26DEC1417-T3.830", "track": "kalshi_patient", "ts": "2026-12-13T08:58:36Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXSERIEASCORE-26DEC13LAZROM-LAZ1ROM3", "track": "kalshi_patient", "ts": "2026-12-13T08:58:36Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXNFLRSHYDS-26DEC13CHIMIA-CHIDSWIFT4-100", "track": "kalshi_patient", "ts": "2026-12-13T08:58:36Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXETH-26DEC1317-B1430", "track": "kalshi_patient", "ts": "2026-12-13T08:58:36Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXNFLRECYDS-26DEC13TBBAL-TBBIRVING7-60", "track": "kalshi_patient", "ts": "2026-12-13T08:58:36Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXOPENSOURCESHAREOR-26DEC14-67.6", "track": "kalshi_patient", "ts": "2026-12-13T08:58:36Z", "type": "kpatient_order"}
