@@ -102080,3 +102080,4 @@
 {"kind": "sports", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXNFLPASSYDS-26DEC13ATLCLE-CLESSANDERS2-275", "track": "kalshi_patient", "ts": "2026-12-13T02:09:15Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXNFLTDPROT-26DEC13NOCAR-NOBLANCE18-1", "track": "kalshi_patient", "ts": "2026-12-13T02:09:15Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXNATGASD-26DEC1417-T3.755", "track": "kalshi_patient", "ts": "2026-12-13T02:09:15Z", "type": "kpatient_order"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXTEMPNYCHS-26DEC1221-T36.99", "track": "kc_maker_temp", "ts": "2026-12-13T02:16:31Z", "type": "kmaker_fill"}
