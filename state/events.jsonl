@@ -105102,3 +105102,4 @@
 {"filled": 29.0, "pnl": 0.116, "price": 0.996, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC131315-15", "track": "kc_maker_pct", "ts": "2026-12-13T18:17:12Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC131315-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-13T18:17:12Z", "type": "kmaker_fill"}
 {"pnl": 16.5, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26DEC13CUNPER-PER", "track": "tennis_set", "ts": "2026-12-13T18:17:12Z", "type": "econ_settle"}
+{"player": "Santiago Lora", "price": 0.72, "set1": "6-0", "set2_games": 0, "shares": 34, "ticker": "KXATPCHALLENGERMATCH-26DEC13LORLIB-LOR", "track": "tennis_set", "ts": "2026-12-13T18:22:44Z", "type": "ktennis_buy"}
