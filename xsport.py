@@ -300,7 +300,7 @@ def match(kg, pm):
                     if min(sc) >= 1 and max(sc) >= 3 and (best is None or tot > best[0]):
                         best = (tot, p["cid"], flip)
         if best:
-            k = max(ms, key=lambda m: m["vol"])        # the busier of the two Kalshi team markets
+            k = min(ms, key=lambda m: m["t"])          # first ticker A-Z: NOT the busier one (busier = more in-play trading = the loser, a look-ahead trap)
             i = ms.index(k)
             out[ev] = {"cid": best[1], "kt": k["t"], "pi": (i + best[2]) % 2, "score": best[0]}
     # one Polymarket game for one Kalshi game
@@ -392,7 +392,7 @@ def fetch(days=60, only=None):
     leagues = [only] if only else list(LEAGUES)
     for lg in leagues:
         ks, ps = LEAGUES[lg]
-        gpath = os.path.join(CACHE, f"games_{lg}.json.gz")
+        gpath = os.path.join(CACHE, f"games2_{lg}.json.gz")
         games = rj(gpath, {}) or {}
         km = k_markets(ks, since)
         kg = collections.defaultdict(list)
@@ -433,6 +433,350 @@ def fetch(days=60, only=None):
         wj(gpath, games)
         print(f"{lg}: {len(games)} games saved ({time.time() - T0:.0f}s)", flush=True)
 
+# ================================================================ analysis (offline)
+SPLIT = int(dt.datetime(2026, 11, 20, tzinfo=dt.timezone.utc).timestamp())   # pick on games before, check on games from here
+STAKE = 10.0
+TRIES = collections.Counter()
+
+
+def load(leagues=None):
+    out = []
+    for lg in leagues or LEAGUES:
+        g = rj(os.path.join(CACHE, f"games2_{lg}.json.gz"), {}) or {}
+        for ev, x in g.items():
+            x["ev"] = ev
+            out.append(x)
+    out.sort(key=lambda x: x["start"])
+    return out
+
+
+def series(g):
+    """Minute rows (Kalshi candle ending at T and Polymarket trades of the same minute), only while the Kalshi market is live
+    and both sides of its book are there. Row: dict."""
+    pb = {b[0] + 60: b for b in g["pb"]}          # Poly bar starting m0 covers the minute ending m0 + 60
+    rows, last_p, last_t = [], None, None
+    for c in g["kc"]:
+        T, kb, ka, kbl, kah, kv, ktl, kth, ktc = c
+        b = pb.get(T)
+        if b:
+            last_p, last_t = b[3] * 100, T
+        if T > g["close"] - 60 or kb is None or ka is None or kb <= 0 or ka >= 100 or ka - kb > 6:
+            rows.append(None)
+            continue
+        rows.append({"T": T, "kb": kb, "ka": ka, "kbl": kbl if kbl is not None else kb, "kah": kah if kah is not None else ka, "kv": kv,
+                     "ktl": ktl, "kth": kth, "p": last_p, "page": (T - last_t) if last_t else None,
+                     "pl": b[1] * 100 if b else None, "ph": b[2] * 100 if b else None, "pv": b[4] if b else 0.0, "pf": b[5] if b else 0.0,
+                     "live": T >= g["start"]})
+    return rows
+
+
+def kfee_pc(p):        # Kalshi taker fee, cents per contract (p in cents)
+    return 7.0 * (p / 100) * (1 - p / 100)
+
+
+def pfee_pc(p, rate=0.05):
+    return rate * 100 * (p / 100) * (1 - p / 100)
+
+
+def bet(g, T, price_c, won, fee_c=0.0, side="yes"):
+    """$STAKE on one side at price_c (cents, fee extra). won: 1 if that side paid $1."""
+    price_c = min(99.0, max(1.0, price_c))
+    n = STAKE / ((price_c + fee_c) / 100)
+    cost = STAKE
+    return {"ev": g["ev"], "t": T, "cost": cost, "pay": n * won, "lg": g["lg"], "px": price_c, "side": side, "day": T // DAY}
+
+
+def p100(bets):
+    c = sum(b["cost"] for b in bets)
+    return 100 * (sum(b["pay"] for b in bets) - c) / c if c else 0.0
+
+
+def gband(bets, z=1.645, B=400, seed=3):
+    """per-$100 and a luck range from resampling whole games (bets inside a game move together)."""
+    import random
+    by = collections.defaultdict(lambda: [0.0, 0.0])
+    for b in bets:
+        by[b["ev"]][0] += b["cost"]
+        by[b["ev"]][1] += b["pay"]
+    gs = list(by.values())
+    if len(gs) < 5:
+        return p100(bets), None, None, len(gs)
+    rnd = random.Random(seed)
+    vals = []
+    for _ in range(B):
+        c = p = 0.0
+        for _ in range(len(gs)):
+            x = gs[rnd.randrange(len(gs))]
+            c += x[0]
+            p += x[1]
+        vals.append(100 * (p - c) / c)
+    vals.sort()
+    return p100(bets), vals[int(0.05 * B)], vals[int(0.95 * B)], len(gs)
+
+
+def line(name, bets):
+    a = [b for b in bets if b["t"] < SPLIT]
+    c = [b for b in bets if b["t"] >= SPLIT]
+    def f(x):
+        if not x:
+            return "-"
+        v, lo, hi, n = gband(x)
+        return f"{v:+.2f} ({n} games, {len(x)} bets" + (f", {lo:+.1f} to {hi:+.1f})" if lo is not None else ")")
+    return f"| {name} | {f(a)} | {f(c)} |"
+
+
+def strat_taker_k(games, X=3, hold=None, phase="live", every=10, follow=True, maxage=120):
+    """Buy on Kalshi at the worst ask of the next minute when Polymarket's last price is X+ cents past Kalshi's ask (bid).
+    follow=False: the other way round (bet that Polymarket is wrong). hold=None: to the result, else sell at the bid h minutes later."""
+    out = []
+    for g in games:
+        R = series(g)
+        nxt = 0
+        for i in range(len(R) - 1):
+            r, n = R[i], R[i + 1]
+            if r is None or n is None or r["p"] is None or r["page"] is None or r["page"] > maxage or i < nxt:
+                continue
+            if (phase == "live") != r["live"]:
+                continue
+            up = r["p"] - r["ka"] >= X
+            dn = r["kb"] - r["p"] >= X
+            if not (up or dn):
+                continue
+            yes = up if follow else dn
+            if yes:
+                px = n["kah"]
+                fee = kfee_pc(px)
+                if hold is None:
+                    out.append(bet(g, r["T"], px, g["res"], fee))
+                else:
+                    j = min(i + 1 + hold, len(R) - 1)
+                    ex = R[j]["kb"] if R[j] else None
+                    if ex is None:
+                        continue
+                    sell = ex - kfee_pc(ex)
+                    out.append({"ev": g["ev"], "t": r["T"], "cost": STAKE, "pay": STAKE * sell / (px + fee), "lg": g["lg"], "px": px, "side": "yes", "day": r["T"] // DAY})
+            else:
+                px = 100 - n["kbl"]
+                fee = kfee_pc(px)
+                if hold is None:
+                    out.append(bet(g, r["T"], px, 1 - g["res"], fee, "no"))
+                else:
+                    j = min(i + 1 + hold, len(R) - 1)
+                    ex = (100 - R[j]["ka"]) if R[j] else None
+                    if ex is None:
+                        continue
+                    sell = ex - kfee_pc(ex)
+                    out.append({"ev": g["ev"], "t": r["T"], "cost": STAKE, "pay": STAKE * sell / (px + fee), "lg": g["lg"], "px": px, "side": "no", "day": r["T"] // DAY})
+            nxt = i + every
+    return out
+
+
+def strat_maker_k(games, d=2, phase="live", every=10, maxage=120, strict=True):
+    """Wait on Kalshi with a bid d cents under Polymarket's last price (both sides: Yes bid and No bid), for one minute.
+    Filled only if a Kalshi trade in that minute went through our price (strict) or touched it. No fee (maker). Hold to the result."""
+    out = []
+    for g in games:
+        R = series(g)
+        nxt = 0
+        for i in range(len(R) - 1):
+            r, n = R[i], R[i + 1]
+            if r is None or n is None or r["p"] is None or r["page"] is None or r["page"] > maxage or i < nxt or n["ktl"] is None:
+                continue
+            if (phase == "live") != r["live"]:
+                continue
+            by = math.floor(r["p"] - d)            # yes bid
+            bn = math.floor((100 - r["p"]) - d)    # no bid = sell yes at 100 - bn
+            hit = False
+            if 1 <= by < r["ka"] and (n["ktl"] < by if strict else n["ktl"] <= by):
+                out.append(bet(g, r["T"], by, g["res"], 0.0))
+                hit = True
+            if 1 <= bn < 100 - r["kb"] and (n["kth"] > 100 - bn if strict else n["kth"] >= 100 - bn):
+                out.append(bet(g, r["T"], bn, 1 - g["res"], 0.0, "no"))
+                hit = True
+            if hit:
+                nxt = i + every
+    return out
+
+
+def strat_maker_p(games, d=2, phase="live", every=10, strict=True):
+    """Wait on Polymarket with a bid d cents under Kalshi's middle price, for one minute; filled if a Polymarket trade went
+    through it. No fee (maker; Polymarket's maker rebate left out). Hold to the result."""
+    out = []
+    for g in games:
+        R = series(g)
+        nxt = 0
+        for i in range(len(R) - 1):
+            r, n = R[i], R[i + 1]
+            if r is None or n is None or i < nxt or n["pl"] is None:
+                continue
+            if (phase == "live") != r["live"]:
+                continue
+            mid = (r["kb"] + r["ka"]) / 2
+            by = math.floor(mid - d)
+            bn = math.floor(100 - mid - d)
+            hit = False
+            if 1 <= by and (n["pl"] < by if strict else n["pl"] <= by):
+                out.append(bet(g, r["T"], by, g["res"]))
+                hit = True
+            if 1 <= bn and (n["ph"] > 100 - bn if strict else n["ph"] >= 100 - bn):
+                out.append(bet(g, r["T"], bn, 1 - g["res"], 0.0, "no"))
+                hit = True
+            if hit:
+                nxt = i + every
+    return out
+
+
+def strat_taker_p(games, X=3, phase="live", every=10, follow=True):
+    """Buy on Polymarket when Kalshi's bid is X+ cents above Polymarket's price (or ask X+ below), at the highest
+    Polymarket trade of the next minute + 0.5c + Polymarket's fee. Hold to the result."""
+    out = []
+    for g in games:
+        R = series(g)
+        nxt = 0
+        rate = g.get("pfee") if g.get("pfee") is not None else 0.05
+        for i in range(len(R) - 1):
+            r, n = R[i], R[i + 1]
+            if r is None or n is None or r["p"] is None or r["page"] is None or r["page"] > 60 or i < nxt or n["pl"] is None:
+                continue
+            if (phase == "live") != r["live"]:
+                continue
+            up = r["kb"] - r["p"] >= X
+            dn = r["p"] - r["ka"] >= X
+            if not (up or dn):
+                continue
+            if up == follow:
+                px = n["ph"] + 0.5
+                out.append(bet(g, r["T"], px, g["res"], pfee_pc(px, rate)))
+            else:
+                px = 100 - n["pl"] + 0.5
+                out.append(bet(g, r["T"], px, 1 - g["res"], pfee_pc(px, rate), "no"))
+            nxt = i + every
+    return out
+
+
+def leadlag(games, hs=(1, 3, 5, 10)):
+    """When the two sites disagree by 2c+, which one moves toward the other over the next h minutes? (middle prices)"""
+    acc = {h: [0, 0.0, 0.0] for h in hs}
+    for g in games:
+        R = series(g)
+        for i, r in enumerate(R):
+            if r is None or r["p"] is None or r["page"] is None or r["page"] > 60 or not r["live"]:
+                continue
+            km = (r["kb"] + r["ka"]) / 2
+            gap = r["p"] - km
+            if abs(gap) < 2:
+                continue
+            for h in hs:
+                if i + h >= len(R) or R[i + h] is None or R[i + h]["p"] is None:
+                    continue
+                s = 1 if gap > 0 else -1
+                kmove = ((R[i + h]["kb"] + R[i + h]["ka"]) / 2 - km) * s
+                pmove = (R[i + h]["p"] - r["p"]) * -s
+                acc[h][0] += 1
+                acc[h][1] += kmove
+                acc[h][2] += pmove
+    return {h: (a[0], a[1] / a[0] if a[0] else 0, a[2] / a[0] if a[0] else 0) for h, a in acc.items()}
+
+
+def report(leagues=None):
+    games = load(leagues)
+    if not games:
+        print("no games; run fetch first")
+        return
+    by = collections.Counter(g["lg"] for g in games)
+    print(f"games: {len(games)} {dict(by)}; pick before {time.strftime('%Y-%m-%d', time.gmtime(SPLIT))}: "
+          f"{sum(1 for g in games if g['start'] < SPLIT)}, check from then: {sum(1 for g in games if g['start'] >= SPLIT)}")
+    print("\nWho moves toward whom when they disagree by 2c+ in play (cents, + = toward the other site):")
+    for h, (n, k, p) in leadlag(games).items():
+        print(f"  {h:2d} min later: {n} looks, Kalshi moved {k:+.2f}c, Polymarket moved {p:+.2f}c")
+    print("\n| Rule | Pick games | Check games |\n|---|---|---|")
+    for ph in ("pre", "live"):
+        for X in (2, 3, 5, 8):
+            print(line(f"{ph}: Kalshi taker, follow Poly, gap {X}c, hold", strat_taker_k(games, X, phase=ph)))
+            print(line(f"{ph}: Kalshi taker, follow Poly, gap {X}c, sell 5 min later", strat_taker_k(games, X, hold=5, phase=ph)))
+            print(line(f"{ph}: Poly taker, follow Kalshi, gap {X}c, hold", strat_taker_p(games, X, phase=ph)))
+        for d in (1, 2, 3, 5):
+            print(line(f"{ph}: Kalshi maker {d}c under Poly, hold", strat_maker_k(games, d, phase=ph)))
+            print(line(f"{ph}: Poly maker {d}c under Kalshi mid, hold", strat_maker_p(games, d, phase=ph)))
+
+
+def kmaker(games, anchor="poly", d=1, phase="pre", every=10, maxage=120, lg=None, min_pre=0, max_pre=3 * 3600):
+    """Kalshi waiting bid, one minute, filled if a Kalshi trade in the next minute went below it. Returns fills with
+    markouts: Kalshi middle price h minutes later (cents per contract, + = good for us) and the result.
+    anchor: poly = Polymarket last price - d; join = Kalshi best bid; step = best bid + 1 (if under the ask)."""
+    out = []
+    for g in games:
+        if lg and g["lg"] not in lg:
+            continue
+        R = series(g)
+        nxt = 0
+        for i in range(len(R) - 1):
+            r, n = R[i], R[i + 1]
+            if r is None or n is None or i < nxt or n["ktl"] is None or (phase == "live") != r["live"]:
+                continue
+            if phase == "pre" and not (min_pre <= g["start"] - r["T"] <= max_pre):
+                continue
+            if anchor == "poly":
+                if r["p"] is None or r["page"] is None or r["page"] > maxage:
+                    continue
+                by, bn = math.floor(r["p"] - d), math.floor(100 - r["p"] - d)
+            elif anchor == "join":
+                by, bn = r["kb"], 100 - r["ka"]
+            else:
+                by, bn = r["kb"] + 1, 100 - r["ka"] + 1
+            hit = []
+            if 1 <= by < r["ka"] and n["ktl"] < by:
+                hit.append(("yes", by))
+            if 1 <= bn < 100 - r["kb"] and n["kth"] > 100 - bn:
+                hit.append(("no", bn))
+            for side, px in hit:
+                mk = {}
+                for h in (5, 30, 60):
+                    j = i + 1 + h
+                    while j > i + 1 and (j >= len(R) or R[j] is None):
+                        j -= 1
+                    m = (R[j]["kb"] + R[j]["ka"]) / 2 if R[j] else None
+                    if m is None:
+                        continue
+                    mk[h] = (m - px) if side == "yes" else ((100 - m) - px)
+                won = g["res"] if side == "yes" else 1 - g["res"]
+                b = bet(g, r["T"], px, won, 0.0, side)
+                b["mk"] = mk
+                b["gap"] = (r["p"] - (r["kb"] + r["ka"]) / 2) if r["p"] is not None else None
+                out.append(b)
+            if hit:
+                nxt = i + every
+    return out
+
+
+def mkline(name, bets):
+    def f(x):
+        if not x:
+            return "-"
+        v, lo, hi, n = gband(x)
+        m30 = [b["mk"].get(30) for b in x if b["mk"].get(30) is not None]
+        m60 = [b["mk"].get(60) for b in x if b["mk"].get(60) is not None]
+        px = sum(b["px"] for b in x) / len(x)
+        a30 = 100 * sum(m30) / len(m30) / px if m30 else 0
+        a60 = 100 * sum(m60) / len(m60) / px if m60 else 0
+        return f"{len(x)} bets / {n} games, avg {px:.0f}c; 30 min {a30:+.2f}, 60 min {a60:+.2f}; result {v:+.2f}" + (f" ({lo:+.1f} to {hi:+.1f})" if lo is not None else "")
+    a = [b for b in bets if b["t"] < SPLIT]
+    c = [b for b in bets if b["t"] >= SPLIT]
+    return f"| {name} | {f(a)} | {f(c)} |"
+
+
+def report2(leagues=None):
+    games = load(leagues)
+    print("Kalshi waiting bids, per $100: marked at Kalshi's middle price 30 / 60 min later, and held to the result\n")
+    print("| Rule | Pick games | Check games |\n|---|---|---|")
+    for ph in ("pre", "live"):
+        for an, d in (("join", 0), ("step", 0), ("poly", 0), ("poly", 1), ("poly", 2), ("poly", 3)):
+            print(mkline(f"{ph}: {an} {d}", kmaker(games, an, d, ph)))
+    print()
+    for lg in LEAGUES:
+        for an, d in (("join", 0), ("poly", 1)):
+            print(mkline(f"pre {lg}: {an} {d}", kmaker(games, an, d, "pre", lg=[lg])))
+
 
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else "report"
@@ -442,6 +786,8 @@ def main():
         peek2()
     elif cmd == "fetch":
         fetch(int(sys.argv[2]) if len(sys.argv) > 2 else 60, sys.argv[3] if len(sys.argv) > 3 else None)
+    elif cmd == "report2":
+        report2()
     elif cmd == "report":
         report()
     else:
