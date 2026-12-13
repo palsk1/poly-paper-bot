@@ -105766,3 +105766,8 @@
 {"pnl": 0.9, "price": 0.91, "shares": 10.0, "side": "no", "ticker": "KXEPLSCORE-26DEC13CRYMUN-CRY1MUN2", "track": "kalshi_patient", "ts": "2026-12-13T22:05:02Z", "type": "kpatient_result"}
 {"pnl": 0.7, "price": 0.93, "shares": 10.0, "side": "no", "ticker": "KXETH-26DEC1317-B1430", "track": "kalshi_patient", "ts": "2026-12-13T22:05:02Z", "type": "kpatient_result"}
 {"filled": 7.81, "price": 0.95, "side": "yes", "through": true, "ticker": "KXTEMPLAXHS-26DEC1317-T67.99", "track": "kalshi_patient", "ts": "2026-12-13T22:05:03Z", "type": "kpatient_fill"}
+{"outcome": "Draw", "pnl": -1.5015, "price": 0.0, "reason": "resolved", "title": "Will Hercules de Alicante CF vs. UD Ibiza end in a draw?", "token": "1187319585429500088833071107497244350262446261133016008549638995945250095360", "track": "soccer_draw", "ts": "2026-12-13T22:06:06Z", "type": "paper_close"}
+{"outcome": "Draw", "pnl": -1.4504, "price": 0.0, "reason": "resolved", "title": "Will Olympique Lyonnais vs. Olympique de Marseille end in a draw?", "token": "1197858048534252821453347469147067546299352137225455972798818652401732419840", "track": "soccer_draw", "ts": "2026-12-13T22:06:06Z", "type": "paper_close"}
+{"pnl": 0.8, "price": 0.92, "shares": 10.0, "side": "no", "ticker": "KXNFLTDPROT-26DEC13CHIMIA-CHIRODUNZE15-2", "track": "kalshi_patient", "ts": "2026-12-13T22:07:36Z", "type": "kpatient_result"}
+{"pnl": 0.7, "price": 0.93, "shares": 10.0, "side": "no", "ticker": "KXNFLTDPROT-26DEC13DENNYJ-DENMMIMS19-1", "track": "kalshi_patient", "ts": "2026-12-13T22:07:36Z", "type": "kpatient_result"}
+{"pnl": 0.3748, "price": 0.96, "shares": 9.37, "side": "no", "ticker": "KXNFLTDPROT-26DEC13KCCIN-KCTKELCE87-2", "track": "kalshi_patient", "ts": "2026-12-13T22:07:36Z", "type": "kpatient_result"}
