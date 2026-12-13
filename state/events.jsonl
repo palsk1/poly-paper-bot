@@ -105677,3 +105677,16 @@
 {"pnl": 0.49, "price": 0.95, "shares": 10.0, "side": "no", "ticker": "KXNFLSPREAD-26DEC13CHIMIA-CHI36", "track": "kalshi_patient", "ts": "2026-12-13T21:36:42Z", "type": "kpatient_result"}
 {"pnl": 0.68, "price": 0.93, "shares": 10.0, "side": "no", "ticker": "KXNFLSPREAD-26DEC13DENNYJ-DEN21", "track": "kalshi_patient", "ts": "2026-12-13T21:36:42Z", "type": "kpatient_result"}
 {"pnl": 0.8, "price": 0.92, "shares": 10.0, "side": "no", "ticker": "KXNFLTD-26DEC13KCCIN-CINCYOUNG86-1", "track": "kalshi_patient", "ts": "2026-12-13T21:36:42Z", "type": "kpatient_result"}
+{"outcome": "CSD Independiente del Valle: Yes", "pnl": -3.3561, "price": 0.0, "reason": "resolved", "title": "Will CSD Independiente del Valle win on 2026-12-13?", "token": "945642221937990083523131606712939870541075279854103370643087070271404769280", "track": "sharp_pinnacle", "ts": "2026-12-13T21:40:56Z", "type": "paper_close"}
+{"fee": 0.0137, "outcome": "No", "price": 0.942, "shares": 5, "title": "Cloudflare warning revealed as an RSA weakness by March 31?", "token": "689001234651586257871567132792853754134470044645597656811384255357640507393", "track": "boring_no", "ts": "2026-12-13T21:43:03Z", "type": "paper_buy"}
+{"minutes_left": 1.95, "price": 0.963, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXBNB15M-26DEC131645-45", "track": "kc_maker", "ts": "2026-12-13T21:43:03Z", "type": "kmaker_order"}
+{"minutes_left": 1.95, "price": 0.963, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXBNB15M-26DEC131645-45", "track": "kc_maker_safe", "ts": "2026-12-13T21:43:03Z", "type": "kmaker_order"}
+{"minutes_left": 1.95, "price": 0.963, "queue": 0, "shares": 31, "side": "yes", "ticker": "KXBNB15M-26DEC131645-45", "track": "kc_maker_pct", "ts": "2026-12-13T21:43:03Z", "type": "kmaker_order"}
+{"minutes_left": 1.95, "price": 0.971, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC131645-45", "track": "kc_maker", "ts": "2026-12-13T21:43:05Z", "type": "kmaker_order"}
+{"minutes_left": 1.95, "price": 0.971, "queue": 0, "shares": 30, "side": "yes", "ticker": "KXHYPE15M-26DEC131645-45", "track": "kc_maker_pct", "ts": "2026-12-13T21:43:06Z", "type": "kmaker_order"}
+{"minutes_left": 1.95, "price": 0.998, "queue": 960.07, "shares": 10, "side": "no", "ticker": "KXNEAR15M-26DEC131645-45", "track": "kc_maker_safe_usd_new", "ts": "2026-12-13T21:43:07Z", "type": "kmaker_order"}
+{"minutes_left": 1.95, "price": 0.958, "queue": 0, "shares": 10, "side": "no", "ticker": "KXSOL15M-26DEC131645-45", "track": "kc_maker", "ts": "2026-12-13T21:43:07Z", "type": "kmaker_order"}
+{"minutes_left": 1.95, "price": 0.958, "queue": 0, "shares": 31, "side": "no", "ticker": "KXSOL15M-26DEC131645-45", "track": "kc_maker_pct", "ts": "2026-12-13T21:43:08Z", "type": "kmaker_order"}
+{"filled": 10.0, "price": 0.97, "side": "no", "through": true, "ticker": "KXLIGAMXSPREAD-26DEC13CDGCRA-CRA3", "track": "kalshi_patient", "ts": "2026-12-13T21:43:11Z", "type": "kpatient_fill"}
+{"filled": 8.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXLOWTSATX-26DEC13-B50.5", "track": "kalshi_patient", "ts": "2026-12-13T21:43:11Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.92, "side": "no", "through": true, "ticker": "KXNBA3PT-26DEC13LACSAS-LACBLOPEZ11-4", "track": "kalshi_patient", "ts": "2026-12-13T21:43:12Z", "type": "kpatient_fill"}
