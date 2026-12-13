@@ -180,6 +180,260 @@ def peek2():
         print(tk, [(m["ticker"], m.get("yes_sub_title")) for m in r.get("markets") or []])
 
 
+# ================================================================ fetch
+LEAGUES = {  # our name: (Kalshi series, Polymarket series id)
+    "nba": ("KXNBAGAME", "10345"), "nfl": ("KXNFLGAME", "12185"), "nhl": ("KXNHLGAME", "10346"),
+    "cfb": ("KXNCAAFGAME", "12756"), "cbb": ("KXNCAAMBGAME", "10470"),
+    "atp": ("KXATPMATCH", "10365"), "wta": ("KXWTAMATCH", "10366"),
+}
+PRE = 3 * 3600          # keep prices from 3 h before the start
+K_MIN_VOL = 50000       # contracts (about dollars) traded on the Kalshi market
+P_MIN_VOL = 20000       # dollars traded on the Polymarket market
+
+
+def norm(x):
+    x = str(x or "").lower().replace("&", " and ").replace("'", "").replace(".", " ")
+    x = re.sub(r"[^a-z0-9 ]", " ", x)
+    w = [{"st": "state", "u": "university"}.get(t, t) for t in x.split()]
+    return " ".join(w)
+
+
+def k_markets(series, since):
+    rows, cur = [], None
+    for path in ("/markets", "/historical/markets"):
+        cur = None
+        for _ in range(200):
+            p = {"series_ticker": series, "limit": 1000, "min_close_ts": since}
+            if path == "/markets":
+                p["status"] = "settled"
+            if cur:
+                p["cursor"] = cur
+            try:
+                r = kget(path, p)
+            except Exception as e:
+                print(f"  {series} {path}: {str(e)[:100]}", flush=True)
+                break
+            got = r.get("markets") or []
+            rows += got
+            cur = r.get("cursor")
+            if not cur or not got:
+                break
+    out = {}
+    for m in rows:
+        tk = str(m.get("ticker") or "")
+        if tk.endswith("-TIE") or tk in out or m.get("result") not in ("yes", "no"):
+            continue
+        occ = its(m.get("occurrence_datetime")) or its(m.get("expected_expiration_time"))
+        if its(m.get("close_time")) < since:
+            continue
+        out[tk] = {"t": tk, "ev": m.get("event_ticker"), "code": tk.rsplit("-", 1)[-1], "name": m.get("yes_sub_title"),
+                   "res": m.get("result"), "open": its(m.get("open_time")), "close": its(m.get("close_time")), "occ": occ,
+                   "vol": bot.fnum(m.get("volume_fp") or m.get("volume"), 0)}
+    return out
+
+
+def pm_events(series, since):
+    out = {}
+    now = int(time.time())
+    for w0 in range(int(since), now + 2 * DAY, 3 * DAY):
+        for off in range(0, 3000, 100):
+            try:
+                page = bot.http_json(f"{G}/events", {"series_id": series, "closed": "true", "limit": 100, "offset": off,
+                                                    "end_date_min": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(w0)),
+                                                    "end_date_max": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(w0 + 3 * DAY))})
+            except Exception as e:
+                print(f"  gamma {series} {time.strftime('%m-%d', time.gmtime(w0))} off {off}: {str(e)[:90]}", flush=True)
+                break
+            page = page if isinstance(page, list) else []
+            for ev in page:
+                for m in ev.get("markets") or []:
+                    if m.get("sportsMarketType") != "moneyline":
+                        continue
+                    tk, outs = jl(m.get("clobTokenIds")), jl(m.get("outcomes"))
+                    vol = bot.fnum(m.get("volumeNum") or m.get("volume"), 0)
+                    st = its(str(m.get("gameStartTime") or "").replace(" ", "T").replace("+00", "Z")) or its(ev.get("startTime"))
+                    if len(outs) != 2 or not tk or vol < P_MIN_VOL or not st:
+                        continue
+                    codes = str(m.get("slug") or ev.get("slug") or "").split("-")[1:3]
+                    out[m["conditionId"]] = {"cid": m["conditionId"], "slug": m.get("slug") or ev.get("slug"), "outs": outs, "codes": codes,
+                                             "start": st, "vol": vol, "pr": [bot.fnum(x, 0) for x in jl(m.get("outcomePrices"))],
+                                             "fee": (m.get("feeSchedule") or {}).get("rate")}
+            if len(page) < 100:
+                break
+    return out
+
+
+def team_score(kcode, kname, pcode, pname):
+    a, b = norm(kname), norm(pname)
+    s = 0
+    if kcode.lower() == str(pcode).lower():
+        s += 3
+    elif str(pcode).lower().startswith(kcode.lower()[:3]) or kcode.lower().startswith(str(pcode).lower()[:3]):
+        s += 1
+    if a and b and (b.startswith(a) or a.startswith(b) or a == b):
+        s += 3
+    elif a and b and a.split()[-1] == b.split()[-1] and len(a.split()[-1]) > 3:
+        s += 2
+    elif a and b and a.split()[0] == b.split()[0] and len(a.split()[0]) > 3:
+        s += 1
+    return s
+
+
+def match(kg, pm):
+    """kg: event -> [two Kalshi team markets]; pm: cid -> Polymarket game. Returns event -> (cid, Kalshi ticker, Poly index of that team)."""
+    byday = collections.defaultdict(list)
+    for p in pm.values():
+        byday[p["start"] // DAY].append(p)
+    out = {}
+    for ev, ms in kg.items():
+        if len(ms) != 2:
+            continue
+        occ = max(m["occ"] for m in ms)
+        best = None
+        for d in (occ // DAY - 1, occ // DAY, occ // DAY + 1):
+            for p in byday.get(d, []):
+                if not -8 * 3600 <= occ - p["start"] <= 8 * 3600:   # Kalshi "occurrence" is a few hours after the start
+                    continue
+                for flip in (0, 1):
+                    sc = [team_score(ms[i]["code"], ms[i]["name"], p["codes"][(i + flip) % 2] if len(p["codes"]) == 2 else "", p["outs"][(i + flip) % 2]) for i in (0, 1)]
+                    tot = min(sc) * 10 + sum(sc)
+                    if min(sc) >= 1 and max(sc) >= 3 and (best is None or tot > best[0]):
+                        best = (tot, p["cid"], flip)
+        if best:
+            k = max(ms, key=lambda m: m["vol"])        # the busier of the two Kalshi team markets
+            i = ms.index(k)
+            out[ev] = {"cid": best[1], "kt": k["t"], "pi": (i + best[2]) % 2, "score": best[0]}
+    # one Polymarket game for one Kalshi game
+    seen = collections.Counter(v["cid"] for v in out.values())
+    return {e: v for e, v in out.items() if seen[v["cid"]] == 1}
+
+
+def kcand_row(c):
+    def px(b, k):
+        d = c.get(b) or {}
+        v = d.get(k + "_dollars")
+        return None if v in (None, "") else round(float(v) * 100, 2)
+    pr = c.get("price") or {}
+    def pp(k):
+        v = pr.get(k + "_dollars")
+        return None if v in (None, "") else round(float(v) * 100, 2)
+    # ts, bid close, ask close, bid low, ask high, volume, trade low, trade high, trade close
+    return [int(c.get("end_period_ts") or 0), px("yes_bid", "close"), px("yes_ask", "close"), px("yes_bid", "low"), px("yes_ask", "high"),
+            round(bot.fnum(c.get("volume_fp") or c.get("volume"), 0)), pp("low"), pp("high"), pp("close")]
+
+
+def k_candles(m, start):
+    a, b = start - PRE, m["close"] + 120
+    ser = m["ev"].split("-")[0]
+    for path in (f"/series/{ser}/markets/{m['t']}/candlesticks", f"/historical/markets/{m['t']}/candlesticks"):
+        rows = []
+        try:
+            t = a
+            while t < b:                                    # at most ~5,000 minutes a call
+                r = kget(path, {"start_ts": t, "end_ts": min(b, t + 4000 * 60), "period_interval": 1})
+                rows += [kcand_row(c) for c in r.get("candlesticks") or []]
+                t += 4000 * 60
+        except Exception:
+            continue
+        if rows:
+            return rows
+    return []
+
+
+def pm_bars(p, start, end, pi):
+    """Minute bars of the Polymarket game in terms of outcome pi (the Kalshi Yes team): ts, low, high, last, $ traded, signed $ (+ = money betting on that team)."""
+    import informed
+    bars, cur, n = {}, None, 0
+    for _ in range(400):
+        prm = {"condition_id": p["cid"], "limit": 500}
+        if cur:
+            prm["cursor"] = cur
+        try:
+            rows, cur, _ = informed.trades_page(prm)
+        except Exception:
+            time.sleep(2)
+            try:
+                rows, cur, _ = informed.trades_page(prm)
+            except Exception:
+                return None
+        old = False
+        for r in rows:
+            ts = bot.fnum(bot.pick(r, "timestamp", "time"))
+            ts = int(ts / 1000 if ts and ts > 1e11 else ts)
+            if ts < start - PRE:
+                old = True
+                continue
+            if ts > end + 300:
+                continue
+            px, sh = bot.fnum(r.get("price")), bot.fnum(r.get("size"))
+            oi = r.get("outcome_index")
+            if oi not in (0, 1) or not 0 < px < 1 or not sh:
+                continue
+            q = px if oi == pi else 1 - px
+            side = 1 if str(r.get("side") or "").upper().startswith("B") else -1
+            sgn = side if oi == pi else -side
+            m0 = ts // 60 * 60
+            b = bars.get(m0)
+            if b is None:
+                b = bars[m0] = [m0, q, q, q, 0.0, 0.0, ts]
+            b[1], b[2] = min(b[1], q), max(b[2], q)
+            if ts >= b[6]:
+                b[3], b[6] = q, ts
+            b[4] += px * sh
+            b[5] += sgn * px * sh
+            n += 1
+        if old or not cur or not rows:
+            break
+    return [[b[0], round(b[1], 4), round(b[2], 4), round(b[3], 4), round(b[4], 1), round(b[5], 1)] for _, b in sorted(bars.items())]
+
+
+def fetch(days=60, only=None):
+    since = int(time.time()) - days * DAY
+    leagues = [only] if only else list(LEAGUES)
+    for lg in leagues:
+        ks, ps = LEAGUES[lg]
+        gpath = os.path.join(CACHE, f"games_{lg}.json.gz")
+        games = rj(gpath, {}) or {}
+        km = k_markets(ks, since)
+        kg = collections.defaultdict(list)
+        for m in km.values():
+            kg[m["ev"]].append(m)
+        pm = pm_events(ps, since - 2 * DAY)
+        mt = match(kg, pm)
+        print(f"{lg}: Kalshi {len(kg)} games, Polymarket {len(pm)} games ($20k+), matched {len(mt)} ({time.time() - T0:.0f}s)", flush=True)
+        for ev, v in list(mt.items())[:4]:
+            p = pm[v["cid"]]
+            print("   e.g.", ev, [(m["code"], m["name"]) for m in kg[ev]], "<->", p["slug"], p["outs"], "Kalshi yes team = Poly", p["outs"][v["pi"]], flush=True)
+        todo = []
+        for ev, v in mt.items():
+            k = km[v["kt"]]
+            if k["vol"] < K_MIN_VOL or ev in games:
+                continue
+            p = pm[v["cid"]]
+            todo.append((ev, v, k, p))
+
+        def one(x):
+            ev, v, k, p = x
+            start = p["start"]
+            kc = k_candles(k, start)
+            pb = pm_bars(p, start, k["close"], v["pi"])
+            return ev, {"lg": lg, "kt": k["t"], "team": k["name"], "res": 1 if k["res"] == "yes" else 0, "kvol": k["vol"], "close": k["close"],
+                        "start": start, "cid": p["cid"], "slug": p["slug"], "pvol": p["vol"], "pfee": p["fee"], "pi": v["pi"],
+                        "pfinal": p["pr"][v["pi"]] if len(p["pr"]) == 2 else None, "kc": kc, "pb": pb}
+        print(f"{lg}: {len(todo)} games to fetch (Kalshi volume {K_MIN_VOL:,}+), {len(games)} already here", flush=True)
+        with ThreadPoolExecutor(6) as ex:
+            for i, (ev, g) in enumerate(ex.map(one, todo)):
+                if g["kc"] and g["pb"] is not None:
+                    games[ev] = g
+                if i and i % 50 == 0:
+                    wj(gpath, games)
+                    print(f"   {lg} {i}/{len(todo)} ({time.time() - T0:.0f}s)", flush=True)
+                if time.time() - T0 > 270 * 60:
+                    break
+        wj(gpath, games)
+        print(f"{lg}: {len(games)} games saved ({time.time() - T0:.0f}s)", flush=True)
+
+
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else "report"
     if cmd == "peek":
@@ -187,7 +441,7 @@ def main():
     elif cmd == "peek2":
         peek2()
     elif cmd == "fetch":
-        fetch(int(sys.argv[2]) if len(sys.argv) > 2 else 75)
+        fetch(int(sys.argv[2]) if len(sys.argv) > 2 else 60, sys.argv[3] if len(sys.argv) > 3 else None)
     elif cmd == "report":
         report()
     else:
