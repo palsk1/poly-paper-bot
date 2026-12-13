@@ -102948,3 +102948,5 @@
 {"filled": 28.0, "pnl": 0.14, "price": 0.995, "side": "yes", "through": true, "ticker": "KXDOGE15M-26DEC130115-15", "track": "kc_maker_pct", "ts": "2026-12-13T06:19:25Z", "type": "kmaker_fill"}
 {"filled": 28.0, "pnl": 0.448, "price": 0.984, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC130115-15", "track": "kc_maker_pct", "ts": "2026-12-13T06:19:25Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "yes", "through": true, "ticker": "KXDOGE15M-26DEC130115-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-13T06:19:25Z", "type": "kmaker_fill"}
+{"outcome": "Draw", "pnl": -1.2969, "price": 0.0, "reason": "resolved", "title": "Will Yokohama F\u00b7Marinos vs. V-Varen Nagasaki end in a draw?", "token": "909387000323238473093147253443300404000956788528889682134651167738565755136", "track": "soccer_draw", "ts": "2026-12-13T06:20:53Z", "type": "paper_close"}
+{"pnl": 0.5, "price": 0.95, "shares": 10.0, "side": "no", "ticker": "KXUFCVICROUND-26DEC12OLILOP-LOP3", "track": "kalshi_patient", "ts": "2026-12-13T06:22:21Z", "type": "kpatient_result"}
