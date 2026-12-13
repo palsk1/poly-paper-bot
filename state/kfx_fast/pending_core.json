@@ -1,6 +1,28 @@
 {
- "last_look": "2026-12-13T22:59:04Z",
- "last_window": "2026-12-13T23:00:00Z",
- "looks": 9696,
- "orders": {}
+ "last_look": "2026-12-13T23:14:02Z",
+ "last_window": "2026-12-13T23:15:00Z",
+ "looks": 9730,
+ "orders": {
+  "KXAUDUSD15M-26DEC131815-30": {
+   "ask": 0.99,
+   "bid": 0.97,
+   "close": "2026-12-13T23:15:00Z",
+   "cost": 9.8,
+   "fast": true,
+   "front": true,
+   "kalshi_z": 2.42,
+   "minutes_left": 3.98,
+   "outcome": "yes",
+   "placed": "2026-12-13T23:11:03Z",
+   "price": 0.98,
+   "queue": 0,
+   "series": "KXAUDUSD15M",
+   "shares": 10,
+   "side": "yes",
+   "spot_z": null,
+   "strike": 0.65184,
+   "ticker": "KXAUDUSD15M-26DEC131815-30",
+   "title": "AUD/USD price up in next 15 mins? (Target price: 0.65184)"
+  }
+ }
 }
