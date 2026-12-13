@@ -105701,3 +105701,5 @@
 {"filled": 31.0, "pnl": 1.147, "price": 0.963, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC131645-45", "track": "kc_maker_pct", "ts": "2026-12-13T21:47:03Z", "type": "kmaker_fill"}
 {"filled": 14.35, "pnl": 0.4162, "price": 0.971, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC131645-45", "track": "kc_maker_pct", "ts": "2026-12-13T21:47:03Z", "type": "kmaker_fill"}
 {"filled": 31.0, "pnl": 1.302, "price": 0.958, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC131645-45", "track": "kc_maker_pct", "ts": "2026-12-13T21:47:03Z", "type": "kmaker_fill"}
+{"fee": 0.0125, "outcome": "Yes", "price": 0.49, "shares": 5, "title": "Will the price of Bitcoin be above $48,000 on December 19?", "token": "731131017656249663103839284741887088980935251386393884758274575218660868096", "track": "w_tokor", "ts": "2026-12-13T21:50:52Z", "type": "paper_buy"}
+{"fee": 0.0125, "outcome": "Yes", "price": 0.49, "shares": 5, "title": "Will the price of Bitcoin be above $48,000 on December 19?", "token": "731131017656249663103839284741887088980935251386393884758274575218660868096", "track": "wb_tokor", "ts": "2026-12-13T21:50:53Z", "type": "paper_buy"}
