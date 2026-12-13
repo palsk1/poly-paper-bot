@@ -105143,3 +105143,4 @@
 {"kind": "sports", "price": 0.92, "shares": 10, "side": "yes", "ticker": "KXITFMATCH-26DEC13LEEHAD-LEE", "track": "kalshi_patient", "ts": "2026-12-13T18:34:33Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXNCAAMB1HSPREAD-26DEC13UCLAWASH-WASH10", "track": "kalshi_patient", "ts": "2026-12-13T18:34:33Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXSERIEASPREAD-26DEC20TORCAG-TOR3", "track": "kalshi_patient", "ts": "2026-12-13T18:34:33Z", "type": "kpatient_order"}
+{"pnl": 0.6, "price": 0.94, "shares": 10.0, "side": "yes", "ticker": "KXTEMPLAXHS-26DEC1313-T61.99", "track": "kalshi_patient", "ts": "2026-12-13T18:39:11Z", "type": "kpatient_result"}
