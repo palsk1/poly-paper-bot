@@ -154,10 +154,38 @@ def peek():
         print("pm peek failed", e)
 
 
+def peek2():
+    sp = bot.http_json(f"{G}/sports")
+    want = {}
+    for x in sp:
+        code = str(x.get("sport") or "")
+        if code in ("nba", "nfl", "nhl", "cfb", "cbb", "ncaab", "epl", "ucl", "lal", "laliga", "sea", "bun", "fl1", "atp", "wta", "mlb", "uel"):
+            want[code] = x
+            print("sport", code, short(x, 400))
+    for code, x in want.items():
+        try:
+            page = bot.http_json(f"{G}/events", {"series_id": x.get("series"), "closed": "true", "limit": 3, "order": "endDate", "ascending": "false"})
+        except Exception as e:
+            print(code, "events failed", e)
+            continue
+        for ev in page[:2]:
+            ms = ev.get("markets") or []
+            ml = [m for m in ms if m.get("sportsMarketType") == "moneyline"]
+            print(f"\n{code} event", ev.get("slug"), "|", ev.get("title"), "| start", ev.get("startTime"), "| markets", len(ms), "moneyline", len(ml),
+                  "types", sorted(set(str(m.get("sportsMarketType")) for m in ms)))
+            for m in ml[:3]:
+                print("    ", short({k: m.get(k) for k in ("question", "slug", "outcomes", "outcomePrices", "gameStartTime", "volumeNum", "feeSchedule", "groupItemTitle")}, 600))
+    for tk in ("KXNBAGAME", "KXNFLGAME", "KXNHLGAME", "KXNCAAFGAME", "KXNCAAMBGAME", "KXEPLGAME", "KXUCLGAME", "KXLALIGAGAME", "KXWTAMATCH"):
+        r = kget("/markets", {"series_ticker": tk, "status": "settled", "limit": 6})
+        print(tk, [(m["ticker"], m.get("yes_sub_title")) for m in r.get("markets") or []])
+
+
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else "report"
     if cmd == "peek":
         peek()
+    elif cmd == "peek2":
+        peek2()
     elif cmd == "fetch":
         fetch(int(sys.argv[2]) if len(sys.argv) > 2 else 75)
     elif cmd == "report":
