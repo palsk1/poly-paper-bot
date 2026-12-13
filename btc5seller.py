@@ -163,6 +163,43 @@ def paper(max_days=4):
         shutil.rmtree(work, ignore_errors=True)
 
 
+def coins(coin, first, last, keep=None):
+    """Research (13 Dec): the frozen rule, unchanged, on another coin's 5-minute windows (eth / sol) or on any days,
+    from the speed box's recordings. Prints a line a day; saves the per-window rows to bt_cache/seller5/<coin>.json."""
+    import maker5m as M
+    os.environ["MAKER5M_COIN"] = coin
+    out_p = os.path.join(HERE, "bt_cache", "seller5", f"{coin}.json")
+    os.makedirs(os.path.dirname(out_p), exist_ok=True)
+    try:
+        with open(out_p) as fh:
+            done = json.load(fh)
+    except (OSError, ValueError):
+        done = {}
+    al = assets()
+    work = keep or tempfile.mkdtemp(prefix="seller5_")
+    M.CACHE = work
+    for day in sorted(al):
+        if not first <= day <= last or day in done:
+            continue
+        raw = os.path.join(work, al[day]["name"])
+        if not os.path.exists(raw) and not download(al[day], raw):
+            continue
+        M.prep([raw])
+        pk = os.path.join(work, f"{day}.pkl.gz")
+        with gzip.open(pk, "rb") as fh:
+            d = pickle.load(fh)
+        os.remove(pk)
+        res = score_day(d, day)
+        done[day] = res
+        with open(out_p, "w") as fh:
+            json.dump(done, fh)
+        c = sum(r[1] for r in res["rows"])
+        p = sum(r[2] for r in res["rows"])
+        print(f"{coin} {day}: {res['windows']} windows, ${p:+.2f} on ${c:.0f} ({100 * p / c if c else 0:+.2f} per $100), "
+              f"0.25 s copy ${res['slow']['pnl']:+.2f}", flush=True)
+    return done
+
+
 def bets(st=None):
     """Finished bets for the card: one per window that really traded, [(end time s, cost, pnl)], oldest first."""
     st = st or load()
@@ -246,6 +283,8 @@ if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "show"
     if cmd == "paper":
         paper()
+    elif cmd == "coins":       # research: python3 btc5seller.py coins eth 20261125 20261212 [folder with the raw files]
+        coins(sys.argv[2], sys.argv[3], sys.argv[4], sys.argv[5] if len(sys.argv) > 5 else None)
     elif cmd == "selftest":
         sys.exit(0 if selftest() else 1)
     else:
