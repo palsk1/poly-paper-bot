@@ -7836,6 +7836,181 @@
    "id": "KXECONSTATCORECPIYOY-27JAN13-E2.7|will-december-2026-core-cpi-yoy-be-2pt7",
    "reason": "Delay clauses differ (Polymarket falls back to the previous month, Kalshi extends), like the rejected CPI 3.5 exact pair",
    "date": "2026-12-12"
+  },
+  {
+   "id": "KXU3-26DEC-T4.2|will-the-december-2026-unemployment-rate-be-4pt2",
+   "reason": "Kalshi 'above 4.2%' vs Polymarket '4.2% or more': a print of exactly 4.2 splits them.",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "KXCPICOREYOY-26DEC-T3.0|will-december-2026-core-cpi-yoy-be-3pt0",
+   "reason": "Kalshi 'above 3.0%' vs Polymarket exactly 3.0%.",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "KXCPICOREYOY-26DEC-T2.7|will-december-2026-core-cpi-yoy-be-2pt7",
+   "reason": "Kalshi 'above 2.7%' vs Polymarket exactly 2.7%.",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "KXVIETNAMDEAL-27JUL01-27JAN01|us-agrees-to-a-new-trade-deal-with-vietnam-before-2027",
+   "reason": "Kalshi counts an agreed/announced deal; Polymarket needs a deal that becomes US law.",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "KXNETFLIXRANKSHOWRUNNERUP-26DEC14-TYS|will-tyson-fury-vs-anthony-joshua-be-the-top-us-netflix-show-this-week-20261215",
+   "reason": "Different rank: Kalshi #2 US show, Polymarket #1.",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "KXNETFLIXRANKMOVIE-26DEC14-DRS|will-dr-seuss-the-grinch-be-the-top-us-netflix-movie-this-week-20261215",
+   "reason": "Same #1 US movie, but Polymarket breaks ties alphabetically and resolves 'Other' if the chart is late; Kalshi has neither (as earlier Netflix rejects).",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "KXNETFLIXRANKSHOWGLOBAL-26DEC14-PRI|will-pride-and-prejudice-limited-series-be-the-2-us-netflix-show-this-week-20261215",
+   "reason": "Different chart and place: Kalshi #1 global show, Polymarket #2 US show.",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "KXNETFLIXRANKSHOW-26DEC14-TRI|will-trinity-season-1-be-the-top-us-netflix-show-this-week-20261215",
+   "reason": "Same #1 US show, but Polymarket tie-break and late-chart 'Other' rule; Kalshi has neither (as earlier Netflix rejects).",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "KXNETFLIXRANKMOVIE-26DEC14-BAD|will-bad-day-be-the-top-us-netflix-movie-this-week-20261215",
+   "reason": "Same #1 US movie, but Polymarket tie-break and late-chart 'Other' rule; Kalshi has neither (as earlier Netflix rejects).",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "KXNETFLIXRANKSHOW-26DEC14-MUR|will-the-murder-of-jonbenet-ramsey-limited-series-be-the-top-us-netflix-show-this-week-20261215",
+   "reason": "Same #1 US show, but Polymarket tie-break and late-chart 'Other' rule; Kalshi has neither; title wording differs.",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "KX5YRDIRHM-26DEC31H-T5.00|will-the-5-year-treasury-yield-hit-5pt00-before-2027-readd",
+   "reason": "Kalshi 'above 5.00%' from 1 Dec vs Polymarket 'reaches 5.00% or more' from market creation.",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "KXSNAPELECTIONBEL-27JAN02|belgium-snap-election-called-by-december-31",
+   "reason": "Kalshi counts an official announcement with a 90-day-early test; Polymarket needs formal dissolution or scheduling.",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "KXBBSINGLE-26DEC26ALL-1T2|will-all-i-want-for-christmas-is-you-mariah-carey-be-the-billboard-hot-100-2-song-for-the-week-of-december-26",
+   "reason": "Different outcome: Kalshi No. 1 or 2, Polymarket exactly No. 2.",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "KX10YRDIRLM-26DEC31L-T4.81|will-the-10-year-treasury-yield-dip-below-4pt8-before-2027",
+   "reason": "Different level: Kalshi below 4.81%, Polymarket below 4.8%.",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "KXCPI-26DEC-T-0.2|will-december-2026-cpi-mom-be-0pt2",
+   "reason": "Kalshi 'more than -0.2%' vs Polymarket exactly 0.2%.",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "KXGDP-27JAN28-T0.0|will-eurozone-gdp-growth-in-q4-2026-be-less-than-0pt0",
+   "reason": "Different economy: Kalshi US GDP, Polymarket Eurozone GDP.",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "KXPCEHEAD-26DEC23-T0.1|will-core-pce-mom-be-0pt1-in-november",
+   "reason": "Kalshi headline PCE above 0.1% vs Polymarket core PCE exactly 0.1%.",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "KXCPIYOY-26DEC-T3.7|will-december-2026-cpi-yoy-be-3pt7",
+   "reason": "Kalshi 'above 3.7%' vs Polymarket exactly 3.7%.",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "KXFISALENGTH-26MAY-FISA2Y|will-fisa-section-702-reauthorization-become-law-this-year",
+   "reason": "Kalshi 'first reauthorization of at least 2 years' vs Polymarket 'for two years' with its own qualifying-law list.",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "KXHUANGCHARGE-27JUL01-27JAN01|alice-huang-federally-charged-by-december-31-2026",
+   "reason": "Kalshi counts any charge in the US or Singapore; Polymarket only US federal charges.",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "KXRINERDROPOUT-27-0101|teddy-riner-drops-out-of-french-presidential-election-by-december-31",
+   "reason": "Drop-out definitions differ (Polymarket also counts missing from the official list).",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "KXCBDECISIONCANADA-27JAN27-HOLD|will-the-central-bank-of-chile-increase-the-monetary-policy-rate-by-50-bps-at-the-january-2027-meeting",
+   "reason": "Different banks: Bank of Canada vs Central Bank of Chile.",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "KXTRUMPADMINLEAVE-27JUL01-MRUB|marco-rubio-out-as-secretary-of-state-by-june-30-2027",
+   "reason": "Kalshi: leaves the administration; Polymarket: out as Secretary of State (a move inside the cabinet splits them).",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "KXTRUMPVISITCAPITOL-26OCT01-JAN01|will-donald-trump-visit-russia-in-2026",
+   "reason": "Different questions: US Capitol visit vs Russia visit.",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "KXEPLTEAMPOINTS-27-NEW45|will-newcastle-united-finish-in-the-top-6-of-the-2026-27-english-premier-league-season",
+   "reason": "Different questions: 45+ points vs top-6 finish.",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "KXECONSTATCPIYOY-27JAN13-E3.2|will-december-2026-cpi-yoy-be-3pt2-or-lower",
+   "reason": "Kalshi exactly 3.2% vs Polymarket 3.2% or lower.",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "KXGPT-SOL63-26DEC31|will-there-be-no-next-gpt-sol-model-6pt3-release-by-december-31-2026",
+   "reason": "Kalshi deadline before Dec 31 (closes 30 Dec ET) vs Polymarket by Dec 31; Polymarket asks the opposite side.",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "KXALBUMRELEASE-26-NF|will-drake-release-a-new-album-by-december-31",
+   "reason": "Different artists: NF vs Drake.",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "KXARTISTCOLLABTHUGANDGUNNA-30-2027|will-trump-pardon-young-thug-before-2027",
+   "reason": "Different questions: a song together vs a pardon.",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "KXCPIYOY-26DEC-T3.1|will-december-2026-core-cpi-yoy-be-3pt1",
+   "reason": "Kalshi headline CPI above 3.1% vs Polymarket core CPI exactly 3.1%.",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "KXTOUR-27-TAY|will-taylor-swift-release-an-album-in-2026",
+   "reason": "Different questions: tour announced vs album released.",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "KXNHLHART-27-MCELEBRINI71|will-dylan-strome-win-the-2026-27-hart-memorial-trophy",
+   "reason": "Different players: Celebrini vs Strome.",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "KXCHENGLIWUNOUT-26NOV-27JAN01|cheng-li-wun-announced-resignation-or-removal-by-december-31-2026",
+   "reason": "Kalshi 'leaves or announces she will leave' (any reason) vs Polymarket resignation or removal announced; close but not the same, when in doubt reject.",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "KXSPAINVOXMIN-27APR01-FAM|will-vox-hold-the-family-ministry-in-the-next-spanish-government",
+   "reason": "Ministry naming may differ (a 'Family' ministry under another name); Kalshi deadline Apr 1, Polymarket no fixed rule shown. When in doubt reject.",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "KXVETOCOUNT-27JAN-1|will-trump-issue-a-veto-in-2026-20260624151248095",
+   "reason": "Kalshi counts vetoes after issuance only; Polymarket all of 2026 and has its own pocket-veto ambiguity rule.",
+   "date": "2026-12-13"
   }
  ],
  "rejected_events": [
