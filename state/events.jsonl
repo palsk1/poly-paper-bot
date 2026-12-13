@@ -103981,3 +103981,4 @@
 {"filled": 10.0, "pnl": 0.24, "price": 0.976, "side": "no", "through": true, "ticker": "KXETH15M-26DEC130715-15", "track": "kc_maker_mid_fast", "ts": "2026-12-13T12:19:58Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.35, "price": 0.965, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC130715-15", "track": "kc_maker_mid_fast", "ts": "2026-12-13T12:19:58Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC130715-15", "track": "kc_maker_mid_fast", "ts": "2026-12-13T12:19:58Z", "type": "kmaker_fill"}
+{"outcome": "No", "pnl": 0.0526, "price": 0.981, "reason": "take profit (now 99c), book", "title": "Will the price of Solana be between $60 and $70 on December 13?", "token": "1352122419512171997263309506052457988800154177439563930298906002010360775937", "track": "endgame_sell98", "ts": "2026-12-13T12:20:55Z", "type": "paper_close"}
