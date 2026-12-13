@@ -103233,3 +103233,4 @@
 {"filled": 28.0, "pnl": 0.084, "price": 0.997, "side": "yes", "through": false, "ticker": "KXETH15M-26DEC130215-15", "track": "kc_maker_pct", "ts": "2026-12-13T07:18:11Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "yes", "through": false, "ticker": "KXBTC15M-26DEC130215-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-13T07:18:11Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "yes", "through": false, "ticker": "KXETH15M-26DEC130215-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-13T07:18:11Z", "type": "kmaker_fill"}
+{"outcome": "Draw", "pnl": -1.3481, "price": 0.0, "reason": "resolved", "title": "Will Sanfrecce Hiroshima vs. Kashima Antlers end in a draw?", "token": "1085026833431670178363350147737108672950565667018835839512253241791868829952", "track": "soccer_draw", "ts": "2026-12-13T07:20:47Z", "type": "paper_close"}
