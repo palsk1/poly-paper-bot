@@ -105515,3 +105515,6 @@
 {"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXCANCPIYOY-26DEC14-T3.0", "track": "kalshi_patient", "ts": "2026-12-13T20:33:12Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXIDNSLGAME-26DEC14PBASLE-SLE", "track": "kalshi_patient", "ts": "2026-12-13T20:33:12Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXLIGAMXSPREAD-26DEC13CDGCRA-CRA3", "track": "kalshi_patient", "ts": "2026-12-13T20:33:12Z", "type": "kpatient_order"}
+{"fee": 0.0125, "outcome": "Yes", "price": 0.5, "shares": 5, "title": "Will the price of Bitcoin be above $48,000 on December 15?", "token": "876669664315780244980828852398776119651161708848001306966152129052133031936", "track": "w_tokor", "ts": "2026-12-13T20:35:48Z", "type": "paper_buy"}
+{"fee": 0.0125, "outcome": "Yes", "price": 0.5, "shares": 5, "title": "Will the price of Bitcoin be above $48,000 on December 15?", "token": "876669664315780244980828852398776119651161708848001306966152129052133031936", "track": "wb_tokor", "ts": "2026-12-13T20:35:48Z", "type": "paper_buy"}
+{"pnl": 9.04, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26DEC13LORLIB-LOR", "track": "tennis_set", "ts": "2026-12-13T20:37:38Z", "type": "econ_settle"}
