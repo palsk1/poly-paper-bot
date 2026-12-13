@@ -105669,3 +105669,11 @@
 {"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXNCAAMBSPREAD-26DEC13UCLAWASH-UCLA30", "track": "kalshi_patient", "ts": "2026-12-13T21:33:35Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXSEAHOME-30NOV26-GT890000", "track": "kalshi_patient", "ts": "2026-12-13T21:33:35Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXNATGASD-26DEC1417-T3.705", "track": "kalshi_patient", "ts": "2026-12-13T21:33:35Z", "type": "kpatient_order"}
+{"pnl": -9.1, "price": 0.91, "shares": 10.0, "side": "no", "ticker": "KXNFLEQBTTS-26DEC13NOCAR-Y", "track": "kalshi_patient", "ts": "2026-12-13T21:36:41Z", "type": "kpatient_result"}
+{"pnl": 0.9, "price": 0.91, "shares": 10.0, "side": "no", "ticker": "KXNFLPASSYDS-26DEC13ATLCLE-CLESSANDERS2-275", "track": "kalshi_patient", "ts": "2026-12-13T21:36:41Z", "type": "kpatient_result"}
+{"pnl": 0.8, "price": 0.92, "shares": 10.0, "side": "no", "ticker": "KXNFLRECYDS-26DEC13ATLCLE-CLEKCONCEPCION1-80", "track": "kalshi_patient", "ts": "2026-12-13T21:36:41Z", "type": "kpatient_result"}
+{"pnl": 0.6, "price": 0.94, "shares": 10.0, "side": "no", "ticker": "KXNFLRSHYDS-26DEC13KCCIN-KCEJOHNSON10-60", "track": "kalshi_patient", "ts": "2026-12-13T21:36:41Z", "type": "kpatient_result"}
+{"pnl": -1.1997, "price": 0.93, "shares": 1.29, "side": "no", "ticker": "KXNFLRSHYDS-26DEC13NOCAR-CARCHUBBARD30-150", "track": "kalshi_patient", "ts": "2026-12-13T21:36:41Z", "type": "kpatient_result"}
+{"pnl": 0.49, "price": 0.95, "shares": 10.0, "side": "no", "ticker": "KXNFLSPREAD-26DEC13CHIMIA-CHI36", "track": "kalshi_patient", "ts": "2026-12-13T21:36:42Z", "type": "kpatient_result"}
+{"pnl": 0.68, "price": 0.93, "shares": 10.0, "side": "no", "ticker": "KXNFLSPREAD-26DEC13DENNYJ-DEN21", "track": "kalshi_patient", "ts": "2026-12-13T21:36:42Z", "type": "kpatient_result"}
+{"pnl": 0.8, "price": 0.92, "shares": 10.0, "side": "no", "ticker": "KXNFLTD-26DEC13KCCIN-CINCYOUNG86-1", "track": "kalshi_patient", "ts": "2026-12-13T21:36:42Z", "type": "kpatient_result"}
