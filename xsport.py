@@ -236,9 +236,9 @@ def pm_events(series, since):
     out = {}
     now = int(time.time())
     for w0 in range(int(since), now + 2 * DAY, 3 * DAY):
-        for off in range(0, 3000, 100):
+        for off in range(0, 3000, 50):
             try:
-                page = bot.http_json(f"{G}/events", {"series_id": series, "closed": "true", "limit": 100, "offset": off,
+                page = bot.http_json(f"{G}/events", {"series_id": series, "closed": "true", "limit": 50, "offset": off,
                                                     "end_date_min": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(w0)),
                                                     "end_date_max": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(w0 + 3 * DAY))})
             except Exception as e:
@@ -258,7 +258,7 @@ def pm_events(series, since):
                     out[m["conditionId"]] = {"cid": m["conditionId"], "slug": m.get("slug") or ev.get("slug"), "outs": outs, "codes": codes,
                                              "start": st, "vol": vol, "pr": [bot.fnum(x, 0) for x in jl(m.get("outcomePrices"))],
                                              "fee": (m.get("feeSchedule") or {}).get("rate")}
-            if len(page) < 100:
+            if len(page) < 50:
                 break
     return out
 
