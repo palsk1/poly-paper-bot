@@ -5192,6 +5192,19 @@
    "verdict": "Ahead, but could be luck",
    "status": "lead",
    "src": "xsport.py"
+  },
+  {
+   "id": "combo_house_legs_3_6_with_last_look_5_s",
+   "date": "2026-12-14",
+   "what": "Combo house legs 3-6 with last look (5 s)",
+   "tries": 14,
+   "bets": 8826,
+   "groups": 11,
+   "per100": 1.34,
+   "floor100": -36.5,
+   "verdict": "Ahead, but could be luck",
+   "status": "open: needs last look (about $2,500 of combo sales first)",
+   "src": "combolosses.py cancel"
   }
  ]
 }
