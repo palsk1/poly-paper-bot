@@ -1,29 +1,8 @@
 {
- "last_look": "2026-12-14T12:29:08Z",
- "last_window": "2026-12-14T12:30:00Z",
- "looks": 27685,
+ "last_look": "2026-12-14T12:44:02Z",
+ "last_window": "2026-12-14T12:45:00Z",
+ "looks": 27718,
  "orders": {
-  "KXCOPPER15M-26DEC140445-45": {
-   "ask": 0.99,
-   "bid": 0.98,
-   "close": "2026-12-14T09:45:00Z",
-   "cost": 9.8,
-   "fast": true,
-   "front": false,
-   "kalshi_z": 2.46,
-   "minutes_left": 1.72,
-   "outcome": "no",
-   "placed": "2026-12-14T09:43:21Z",
-   "price": 0.98,
-   "queue": 6627.25,
-   "series": "KXCOPPER15M",
-   "shares": 10,
-   "side": "no",
-   "spot_z": null,
-   "strike": 5.3965,
-   "ticker": "KXCOPPER15M-26DEC140445-45",
-   "title": "Copper price up in next 15 mins? (Target Price: $5.39650)"
-  },
   "KXCOPPER15M-26DEC140545-45": {
    "ask": 0.99,
    "bid": 0.98,
