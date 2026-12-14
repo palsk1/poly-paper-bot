@@ -110407,3 +110407,5 @@
 {"filled": 18.0, "pnl": 0.324, "price": 0.982, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC141415-15", "track": "kc_maker_pct", "ts": "2026-12-14T19:17:27Z", "type": "kmaker_fill"}
 {"filled": 18.0, "pnl": 0.594, "price": 0.967, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC141415-15", "track": "kc_maker_pct", "ts": "2026-12-14T19:17:27Z", "type": "kmaker_fill"}
 {"filled": 18.0, "pnl": 0.36, "price": 0.98, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC141415-15", "track": "kc_maker_pct", "ts": "2026-12-14T19:17:27Z", "type": "kmaker_fill"}
+{"minutes_left": 7.41, "price": 0.992, "queue": 5.0, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC141430-30", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-14T19:22:37Z", "type": "kmaker_order"}
+{"pnl": 22.2, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26DEC14HERBRO-BRO", "track": "tennis_set", "ts": "2026-12-14T19:22:39Z", "type": "econ_settle"}
