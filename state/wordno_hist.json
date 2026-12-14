@@ -1,8 +1,8 @@
 {
  "delta": {
   "G": [
-   183,
-   438
+   188,
+   446
   ],
   "S:andy burnham": [
    8,
@@ -27,6 +27,10 @@
   "S:coreweave": [
    8,
    16
+  ],
+  "S:dario amodei": [
+   5,
+   8
   ],
   "S:deere": [
    4,
@@ -393,6 +397,38 @@
    1
   ],
   "ST:coreweave|trump": [
+   0,
+   1
+  ],
+  "ST:dario amodei|ation/atory)/regul(ate#2+": [
+   1,
+   1
+  ],
+  "ST:dario amodei|china": [
+   1,
+   1
+  ],
+  "ST:dario amodei|defense/military": [
+   1,
+   1
+  ],
+  "ST:dario amodei|huang/jensen/nvidia": [
+   1,
+   1
+  ],
+  "ST:dario amodei|models)/open (source/weight": [
+   0,
+   1
+  ],
+  "ST:dario amodei|national security agency/nist/nsa": [
+   1,
+   1
+  ],
+  "ST:dario amodei|trump": [
+   0,
+   1
+  ],
+  "ST:dario amodei|zuckerberg": [
    0,
    1
   ],
@@ -1736,6 +1772,10 @@
    0,
    2
   ],
+  "T:ation/atory)/regul(ate#2+": [
+   1,
+   1
+  ],
   "T:auction": [
    1,
    1
@@ -1897,8 +1937,8 @@
    1
   ],
   "T:china": [
-   1,
-   2
+   2,
+   3
   ],
   "T:china (3+ times)/xi": [
    0,
@@ -2005,6 +2045,10 @@
    2
   ],
   "T:defense": [
+   1,
+   1
+  ],
+  "T:defense/military": [
    1,
    1
   ],
@@ -2321,8 +2365,8 @@
    3
   ],
   "T:huang/jensen/nvidia": [
-   0,
-   1
+   1,
+   2
   ],
   "T:huge": [
    0,
@@ -2520,6 +2564,10 @@
    1,
    1
   ],
+  "T:models)/open (source/weight": [
+   0,
+   1
+  ],
   "T:moon": [
    1,
    1
@@ -2543,6 +2591,10 @@
   "T:national security": [
    2,
    2
+  ],
+  "T:national security agency/nist/nsa": [
+   1,
+   1
   ],
   "T:nato": [
    0,
@@ -2942,7 +2994,7 @@
   ],
   "T:trump": [
    1,
-   8
+   9
   ],
   "T:trump (5+ times)": [
    0,
@@ -3012,6 +3064,10 @@
    0,
    1
   ],
+  "T:zuckerberg": [
+   0,
+   1
+  ],
   "W:earnings-call-mentions": [
    67,
    115
@@ -3055,6 +3111,10 @@
   "W:warsh-mentions": [
    8,
    11
+  ],
+  "W:what will dario amodei say minutes extended interview": [
+   5,
+   8
   ],
   "W:what will jensen huang say gtc washington d c keynote": [
    0,
@@ -4152,6 +4212,38 @@
    1,
    1
   ],
+  "WT:what will dario amodei say minutes extended interview|ation/atory)/regul(ate#2+": [
+   1,
+   1
+  ],
+  "WT:what will dario amodei say minutes extended interview|china": [
+   1,
+   1
+  ],
+  "WT:what will dario amodei say minutes extended interview|defense/military": [
+   1,
+   1
+  ],
+  "WT:what will dario amodei say minutes extended interview|huang/jensen/nvidia": [
+   1,
+   1
+  ],
+  "WT:what will dario amodei say minutes extended interview|models)/open (source/weight": [
+   0,
+   1
+  ],
+  "WT:what will dario amodei say minutes extended interview|national security agency/nist/nsa": [
+   1,
+   1
+  ],
+  "WT:what will dario amodei say minutes extended interview|trump": [
+   0,
+   1
+  ],
+  "WT:what will dario amodei say minutes extended interview|zuckerberg": [
+   0,
+   1
+  ],
   "WT:what will jensen huang say gtc washington d c keynote|401k/stock market": [
    0,
    1
@@ -5155,7 +5247,15 @@
   "7660564": 1796844900,
   "7660565": 1796844900,
   "7660566": 1796844900,
-  "7692578": 1796844900
+  "7692578": 1796844900,
+  "7755642": 1797206400,
+  "7755643": 1797206400,
+  "7755644": 1797206400,
+  "7755645": 1797206400,
+  "7755646": 1797206400,
+  "7755647": 1797206400,
+  "7755648": 1797206400,
+  "7755649": 1797206400
  },
- "synced": 1797234621
+ "synced": 1797236544
 }
