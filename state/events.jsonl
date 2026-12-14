@@ -111089,3 +111089,4 @@
 {"kind": "other", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXRT-DUNE-82", "track": "kalshi_patient", "ts": "2026-12-14T22:49:31Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXFIRSTSNOWNYC-2026-17DEC26", "track": "kalshi_patient", "ts": "2026-12-14T22:49:31Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXNBASPREAD-26DEC14NOPLAL-LAL33", "track": "kalshi_patient", "ts": "2026-12-14T22:49:31Z", "type": "kpatient_order"}
+{"outcome": "Draw", "pnl": -0.9885, "price": 0.0, "reason": "resolved", "title": "Will Sport Lisboa e Benfica vs. SC Braga end in a draw?", "token": "1159109041325163350701530860990483480241663669646857416296472701403482030336", "track": "soccer_draw", "ts": "2026-12-14T22:50:54Z", "type": "paper_close"}
