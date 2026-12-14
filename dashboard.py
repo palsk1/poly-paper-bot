@@ -637,6 +637,42 @@ def btc5_rows():
                     bets, BTC5_POT, extra=extra, notes=notes, recent=recent)]
 
 
+# ---------------------------------------------------------------- pre-game sports bid (Jan, 14 Dec: "Go")
+def sportbid_rows():
+    """Paper card sport_bid (state/sport_bid.json, written once a day by `sportbid.py paper` from both sites' public
+    price history). One bet = one game (its bids win and lose together). Listen only, nothing is sent anywhere."""
+    try:
+        import sportbid as sb
+        st = sb.load()
+    except Exception as e:
+        print(f"dashboard: sports bid card not read ({e})")
+        return []
+    if not st.get("games"):
+        return []
+    t = sb.totals(st)
+    real = sb.bets(st)
+    recent = []
+    for g in sorted(st["games"].values(), key=lambda g: -g["start"]):
+        for b in g["bets"]:
+            if len(recent) >= 12:
+                break
+            name = g["team"] if b["side"] == "yes" else f"against {g['team']}"
+            recent.append({"t": f"{g['lg'].upper()}: {name}", "o": "", "e": None, "x": None, "pnl": r2(b["pnl"]), "c": r2(b["cost"]),
+                           "n": None, "why": f"bid {b['px']}c, {b['below']:.0f} of our {b['ours']:.0f} shares traded under it, held to the end",
+                           "at": iso_s(b["t"])[:16]})
+    extra = [[f"{t['games']:,}", "games watched on both sites"], [f"{t['bids']:,}", "bids that someone traded through"],
+             [f"{t['full']:,}", "of those, enough shares traded to fill our whole $10"],
+             [f"${t['pnl_best']:+.2f}", f"best case, if every bid had been filled whole (${t['per100_best']:+.2f} per $100)"]]
+    notes = ["Scored the day after, from both sites' public price history. A bid only counts for the part that real "
+             "sellers traded under our price in that minute, so this is fairer than the history test, but it still "
+             "can't know if other bids stood in front of ours.",
+             "History 4 Oct-13 Dec: +$8.70 per $100 on 676 games, \"Ahead, but could be luck\". First real look about 4 Jan."]
+    return [ext_row("sport_bid", "Pre-game sports bid (practice, listens only, no account): before NBA, NHL, NFL, college "
+                    "and tennis games, it waits on Polymarket with a buy offer 1c under Kalshi's price, on either team, "
+                    "$10 a bid, held to the end. Fixed rule, not to be changed.",
+                    real, sb.POT, extra=extra, notes=notes, recent=recent)]
+
+
 # ---------------------------------------------------------------- the two REAL-MONEY bots (live/, Jan's server)
 LIVE_BOTS = [
     {"bot": "kalshi", "label": "Kalshi: crypto 15-minute bids", "twin": "kc_maker_safe_usd",
@@ -1014,7 +1050,7 @@ def build(offline=False):
             quoter = {k: v for k, v in json.load(fh).items() if k != "leg_results"}
     except (OSError, ValueError):
         quoter = None
-    ext = [r for r in [combo_row(quoter), combo_legs_row(quoter), combo_pulled_row(quoter), combo_pot_row(quoter), combo_pre_row(quoter)] + kfast_rows() + kraken_rows() + btc5_rows() if r]
+    ext = [r for r in [combo_row(quoter), combo_legs_row(quoter), combo_pulled_row(quoter), combo_pot_row(quoter), combo_pre_row(quoter)] + kfast_rows() + kraken_rows() + btc5_rows() + sportbid_rows() if r]
     order = bot.ranked(stats)
     rows += ext
     plain_words(rows)

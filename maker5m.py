@@ -70,20 +70,24 @@ def prep(paths):
     os.makedirs(CACHE, exist_ok=True)
     for p in sorted(paths):
         day = os.path.basename(p).split("-")[1][:8]
+        coin = os.environ.get("MAKER5M_COIN", "btc")    # btc (Binance "bn" feed) or eth / sol (the box's "ax" feed, s = ETH / SOL)
         bn, wins, res = [], collections.defaultdict(lambda: {"bk": [], "tr": []}), {}
         op = gzip.open if p.endswith(".gz") else open
         with op(p, "rt") as fh:
             for line in fh:
-                if line.startswith(('{"k":"c', '{"k":"a', '{"k":"k', '{"k":"b', '{"k":"p')) and not line.startswith(('{"k":"bn"', '{"k":"bk"')):
+                keep = ('{"k":"bn"', '{"k":"bk"') if coin == "btc" else ('{"k":"ax"', '{"k":"bk"')
+                if line.startswith(('{"k":"c', '{"k":"a', '{"k":"k', '{"k":"b', '{"k":"p')) and not line.startswith(keep):
                     continue
                 try:
                     o = json.loads(line)
                 except ValueError:
                     continue
                 k = o.get("k")
-                if k == "bn":
+                if k == "bn" and coin == "btc" or k == "ax" and coin != "btc" and str(o.get("s", "")).lower() == coin:
                     bn.append((o["r"], o["p"]))
-                elif k in ("bk", "tr", "res") and o.get("c", "btc") != "btc":
+                elif k in ("bn", "ax"):
+                    continue
+                elif k in ("bk", "tr", "res") and o.get("c", "btc") != coin:
                     continue
                 elif k == "bk" and o.get("o") == "Up":
                     wins[o["w"]]["bk"].append((o["r"], o.get("bb"), o.get("bs") or 0.0, o.get("ba"), o.get("as") or 0.0))

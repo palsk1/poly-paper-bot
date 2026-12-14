@@ -288,6 +288,17 @@ the release `speed-data` and replays the rule on it with `maker5m.py` (fills onl
 shares in line ahead of us). It is a day behind, our offer is not really in the line, and the seller reward is
 shown apart and not counted. A 0.25 s copy is scored as a warning light. State `state/btc5_seller.json`.
 
+## Pre-game sports bid (added 2026-12-14, `sportbid.py`, UNTESTED live)
+
+`sport_bid`: before NBA, NFL, NHL, college football and basketball, ATP and WTA games listed on both Kalshi and
+Polymarket, wait on Polymarket with a $10 buy offer 1c under Kalshi's middle price, on either team, for one minute
+at a time, in the 3 hours before the start; 10 minutes of rest in a game after a fill; hold to the result. Kalshi
+leads and Polymarket follows within the minute, so Polymarket dips under Kalshi tend to come back
+(`backtest/scalable_1214.md`, history +$8.70 per $100 on 676 games, "Ahead, but could be luck"). Listen only, no
+account. Once a day `daily.yml` replays every game finished since 14 Dec from both sites' public history; a bid
+counts only for the shares that really traded under our price in that minute (the "filled whole" best case is shown
+beside it). It still can't see other offers standing in front of ours. State `state/sport_bid.json`.
+
 ## Maker: get paid to quote (added 2026-11-08)
 
 **Stopped 12 Nov 2026 (Jan: "Dump them").** All five maker tracks lost $416 of $1,000 in 3-4 days and earned $7.39 in rewards: a bot that looks every 5 minutes only gets filled by people with fresher news. A track with `"retired"` in config closes its open markets once (pairs merged, the rest sold at the real bid) and then stays frozen on the scoreboard (`bot.maker_retire`).

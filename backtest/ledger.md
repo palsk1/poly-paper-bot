@@ -2,9 +2,9 @@
 
 Kept by `exam.py`. One line per idea. A new line is added every time an idea sits the exam (`exam.score`). Rebuild this page with `python3 exam.py ledger`.
 
-**395 ideas examined, in about 195,466 versions.** 300 dropped, 95 still being tested or waiting. **Looks real: 19.**
+**404 ideas examined, in about 195,597 versions.** 303 dropped, 101 still being tested or waiting. **Looks real: 21.**
 
-Why count: if you test 395 ideas that are all worthless, the luckiest one still looks good. With 395 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
+Why count: if you test 404 ideas that are all worthless, the luckiest one still looks good. With 404 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
 
 | Date | Idea | Versions tried | Separate bets | Per $100 | Verdict | Now | Where |
 |---|---|---|---|---|---|---|---|
@@ -402,6 +402,15 @@ Why count: if you test 395 ideas that are all worthless, the luckiest one still 
 | 2026-12-07 | Hourly temperature: per-station feed, cushion 1.5 with drift, 90c+, 10 to 1 min, $10 | 1,224 | 1051 | +$1.21 | Looks real | lead | wxhour.py run, backtest/wxhour.md |
 | 2026-12-07 | Hourly temperature: real rule on Kalshi's number, $10 | 1,224 | 753 | +$0.97 | Promising, needs more bets | lead | wxhour.py run, backtest/wxhour.md |
 | 2026-12-07 | Hourly temperature: real rule on the per-station feed, $10 | 1,224 | 848 | +$1.21 | Looks real | lead | wxhour.py run, backtest/wxhour.md |
+| 2026-12-07 | kc_maker_fxmetal rule (15-s loop replay, cushion 2.3, $10) on Kalshi Palladium 15-minute rounds | 3 | 837 | +$0.27 | Ahead, but could be luck | dropped | k15x.py metals, backtest/smallmetals.md |
+| 2026-12-07 | kc_maker_oil rule variant on Brent + WTI (Higher bar: cushion 2.6), minute replay, $10 | 5 | 1870 | +$0.90 | Looks real | open | k15x.py oil, backtest/oilskip.md |
+| 2026-12-07 | kc_maker_oil rule variant on Brent + WTI (Higher bar: cushion 3.0), minute replay, $10 | 5 | 1531 | +$0.82 | Promising, needs more bets | open | k15x.py oil, backtest/oilskip.md |
+| 2026-12-07 | kc_maker_oil rule variant on Brent + WTI (No bid with 1 minute left), minute replay, $10 | 5 | 1535 | +$0.52 | Ahead, but could be luck | dropped | k15x.py oil, backtest/oilskip.md |
+| 2026-12-07 | kc_maker_oil rule variant on Brent + WTI (One oil bid per window), minute replay, $10 | 5 | 2157 | +$0.56 | Promising, needs more bets | open | k15x.py oil, backtest/oilskip.md |
+| 2026-12-07 | kc_maker_oil rule variant on Brent + WTI (One per window + no last minute), minute replay, $10 | 5 | 1535 | +$0.62 | Promising, needs more bets | open | k15x.py oil, backtest/oilskip.md |
 | 2026-12-07 | Real Kalshi bid rule on hourly temperature rounds (4 cities), $10 bids, tape fills | 1 | 753 | +$0.97 | Looks real | dropped | wxhour.py run, backtest/wxhour.md |
+| 2026-12-08 | BTC 5-min seller, offers 4c on the safe side of fair, 0.1 s, skip first 12 s (re-check 28 Nov-8 Dec, fixed 27 Nov) | 1 | 2918 | +$2.96 | Looks real | open | maker5m.py (re-check) |
+| 2026-12-14 | Kalshi weekly re-learner (all fast markets, best of 32 settings) | 32 | 1129 | +$6.40 | Ahead, but could be luck | dropped | kroll.py |
+| 2026-12-14 | Polymarket pre-game sports bid 1c under Kalshi's middle price (xsport) | 70 | 676 | +$8.70 | Ahead, but could be luck | lead | xsport.py |
 
 "Per $100" is the strictest number the dig reported (real or pessimistic prices). Lines from before 2026-11-10 were filled in by hand from the reports: their verdicts are the dig's own words put into the exam's five verdicts, and their version counts are estimates.

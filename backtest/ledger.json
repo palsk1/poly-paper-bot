@@ -5166,6 +5166,32 @@
    "verdict": "Looks real",
    "status": "open",
    "src": "maker5m.py (re-check)"
+  },
+  {
+   "id": "kalshi_weekly_re_learner_all_fast_markets_best_of_32_setting",
+   "date": "2026-12-14",
+   "what": "Kalshi weekly re-learner (all fast markets, best of 32 settings)",
+   "tries": 32,
+   "bets": 1433,
+   "groups": 1129,
+   "per100": 6.4,
+   "floor100": -20.67,
+   "verdict": "Ahead, but could be luck",
+   "status": "dropped",
+   "src": "kroll.py"
+  },
+  {
+   "id": "polymarket_pre_game_sports_bid_1c_under_kalshi_s_middle_pric",
+   "date": "2026-12-14",
+   "what": "Polymarket pre-game sports bid 1c under Kalshi's middle price (xsport)",
+   "tries": 70,
+   "bets": 1353,
+   "groups": 676,
+   "per100": 8.7,
+   "floor100": -10.79,
+   "verdict": "Ahead, but could be luck",
+   "status": "lead",
+   "src": "xsport.py"
   }
  ]
 }

@@ -38,6 +38,10 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: (python3 btc5seller.py selftest && timeout 12m python3 btc5seller.py paper) || echo "Bitcoin seller card not refreshed today (the bot is fine)"
+      - name: Pre-game sports bid paper card (reads both sites' public prices, no login, no orders)
+        # Jan, 14 Dec: "Go". Scores every game that finished since 14 Dec with the frozen rule (sportbid.py).
+        # Games already on the card are kept; if a site can't be read, they're picked up on the next run.
+        run: (python3 sportbid.py selftest && timeout 12m python3 sportbid.py paper) || echo "Sports bid card not refreshed today (the bot is fine)"
       - name: Refresh the live part of LEARNINGS.md
         run: python3 learnings.py > /dev/null || echo "LEARNINGS.md not refreshed (research page only, the bot is fine)"
       - name: Save state
