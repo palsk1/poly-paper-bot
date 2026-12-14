@@ -348,9 +348,10 @@ def report():
             n = 10 / ((px + kfee(px)) / 100)
             allb.append({"ev": s["ev"], "cost": 10.0, "pay": n * won, "side": key[1]})
     print(f"blind: every Yes {p100([b for b in allb if b['side'] == 'Y']):+.2f}, every No {p100([b for b in allb if b['side'] == 'N']):+.2f} per $100")
+    rows = []
     print("\n| Learner | Bets | Events | Weeks bet | Per $100 (unseen weeks) | Luck range | Weeks ahead |\n|---|---|---|---|---|---|---|")
     for level in ("cat", "all"):
-        for tw in (3, 6, 10):
+        for tw in (2, 3, 4, 6):
             for edge in (1.0, 3.0):
                 for bh in (True, False):
                     b = roll(S, tw, 25, edge, bh, level)
@@ -361,6 +362,7 @@ def report():
                     for x in b:
                         wk[x["wk"]].append(x)
                     ahead = sum(1 for v in wk.values() if p100(v) > 0)
+                    rows.append((level, tw, edge, bh, b))
                     print(f"| {level}, last {tw} wk, {edge:.0f}c+, {'both halves' if bh else 'any'} | {len(b)} | {len(set(x['ev'] for x in b))} | "
                           f"{len(wk)} | {p100(b):+.2f} | {lo if lo is None else round(lo, 2)} to {hi if hi is None else round(hi, 2)} | {ahead} of {len(wk)} |")
 
@@ -369,10 +371,29 @@ def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else "report"
     if cmd == "fetch":
         fetch(int(sys.argv[2]) if len(sys.argv) > 2 else 120)
+    elif cmd == "weeks":
+        weeks(sys.argv[2], int(sys.argv[3]), float(sys.argv[4]), sys.argv[5] == "1")
     elif cmd == "report":
         report()
     else:
         print(__doc__)
+
+
+def weeks(level="cat", tw=3, edge=1.0, bh=False):
+    S = snaps()
+    b = roll(S, tw, 25, edge, bh, level)
+    wk = collections.defaultdict(list)
+    for x in b:
+        wk[x["wk"]].append(x)
+    for w in sorted(wk):
+        v = wk[w]
+        print(time.strftime("%Y-%m-%d", time.gmtime(w * 7 * DAY + 4 * DAY)), len(v), f"{p100(v):+.2f}",
+              collections.Counter(x["cat"] for x in v).most_common(3), collections.Counter(x["cell"][1:3] if level == "cat" else x["cell"][:2] for x in v).most_common(4))
+    by = collections.defaultdict(list)
+    for x in b:
+        by[x["cat"]].append(x)
+    for c, v in sorted(by.items(), key=lambda kv: -len(kv[1])):
+        print(" ", c, len(v), f"{p100(v):+.2f}")
 
 
 if __name__ == "__main__":
