@@ -147,23 +147,11 @@
   },
   "2026-12-14": {
    "failed": 0,
-   "muted": 45,
-   "sent": 8
+   "muted": 47,
+   "sent": 10
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[panic_fade_4c] sold No at 92c (+$0.19)",
-   "track": "panic_fade_4c",
-   "ts": "2026-12-01T19:45:59Z"
-  },
-  {
-   "result": "sent",
-   "title": "[panic_fade_4c] sold No at 86c (+$0.30)",
-   "track": "panic_fade_4c",
-   "ts": "2026-12-01T22:46:11Z"
-  },
   {
    "result": "sent",
    "title": "[panic_fade_4c] bought 2 (practice money)",
@@ -1351,6 +1339,18 @@
    "title": "Paper top 10",
    "track": null,
    "ts": "2026-12-14T05:04:40Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_fxmetal] FLIP: a late favorite lost ($-9.86)",
+   "track": "kc_maker_fxmetal",
+   "ts": "2026-12-14T05:32:47Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_fxmetal_nolast] FLIP: a late favorite lost ($-9.85)",
+   "track": "kc_maker_fxmetal_nolast",
+   "ts": "2026-12-14T05:32:48Z"
   }
  ]
 }
