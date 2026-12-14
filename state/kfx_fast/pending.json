@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-14T11:44:18Z",
- "last_window": "2026-12-14T11:45:00Z",
- "looks": 30206,
+ "last_look": "2026-12-14T11:59:17Z",
+ "last_window": "2026-12-14T12:00:00Z",
+ "looks": 30239,
  "orders": {
   "KXAUDUSD15M-26DEC140415-30": {
    "ask": 0.99,
@@ -150,26 +150,26 @@
    "ticker": "KXEURUSD15M-26DEC140645-30",
    "title": "EUR/USD price up in next 15 mins? (Target price: 1.07571)"
   },
-  "KXGOLD15M-26DEC140400-00": {
-   "ask": 0.999,
-   "bid": 0.998,
-   "close": "2026-12-14T09:00:00Z",
-   "cost": 9.98,
+  "KXGBPUSD15M-26DEC140700-30": {
+   "ask": 0.99,
+   "bid": 0.98,
+   "close": "2026-12-14T12:00:00Z",
+   "cost": 9.8,
    "fast": true,
    "front": false,
-   "kalshi_z": 2.79,
-   "minutes_left": 2.01,
-   "outcome": "yes",
-   "placed": "2026-12-14T08:58:01Z",
-   "price": 0.998,
-   "queue": 42946.54,
-   "series": "KXGOLD15M",
+   "kalshi_z": 2.32,
+   "minutes_left": 5.16,
+   "outcome": "no",
+   "placed": "2026-12-14T11:54:57Z",
+   "price": 0.98,
+   "queue": 536.83,
+   "series": "KXGBPUSD15M",
    "shares": 10,
-   "side": "yes",
+   "side": "no",
    "spot_z": null,
-   "strike": 3689.46,
-   "ticker": "KXGOLD15M-26DEC140400-00",
-   "title": "Gold price up in next 15 mins? (Target Price: $3,689.46)"
+   "strike": 1.28776,
+   "ticker": "KXGBPUSD15M-26DEC140700-30",
+   "title": "GBP/USD price up in next 15 mins? (Target price: 1.28776)"
   },
   "KXGOLD15M-26DEC140500-00": {
    "ask": 0.985,
@@ -233,6 +233,27 @@
    "strike": 3684.58,
    "ticker": "KXGOLD15M-26DEC140600-00",
    "title": "Gold price up in next 15 mins? (Target Price: $3,684.58)"
+  },
+  "KXGOLD15M-26DEC140700-00": {
+   "ask": 0.994,
+   "bid": 0.993,
+   "close": "2026-12-14T12:00:00Z",
+   "cost": 9.93,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.37,
+   "minutes_left": 2.84,
+   "outcome": "yes",
+   "placed": "2026-12-14T11:57:22Z",
+   "price": 0.993,
+   "queue": 870.19,
+   "series": "KXGOLD15M",
+   "shares": 10,
+   "side": "yes",
+   "spot_z": null,
+   "strike": 3686.83,
+   "ticker": "KXGOLD15M-26DEC140700-00",
+   "title": "Gold price up in next 15 mins? (Target Price: $3,686.83)"
   },
   "KXPALLADIUM15M-26DEC140545-45": {
    "ask": 0.99,
