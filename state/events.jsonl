@@ -107941,3 +107941,5 @@
 {"filled": 10.0, "price": 0.91, "side": "yes", "through": true, "ticker": "KXCOPADELREYGAME-26DEC15ZARBAR-BAR", "track": "kalshi_patient", "ts": "2026-12-14T06:31:57Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXNFL1HTD-26DEC14PITJAC-PITMPITTMAN11-1", "track": "kalshi_patient", "ts": "2026-12-14T06:31:57Z", "type": "kpatient_fill"}
 {"fee": 0.0083, "outcome": "No", "price": 0.79, "shares": 5, "title": "Will the price of Bitcoin be above $50,000 on December 18?", "token": "607438105882038287690036997000347059590011667699516462977654304928576831489", "track": "crypto_no", "ts": "2026-12-14T06:44:52Z", "type": "paper_buy"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXPALLADIUM15M-26DEC140145-45", "track": "kc_maker_fxmetal_nolast", "ts": "2026-12-14T06:47:55Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.18, "price": 0.98, "side": "no", "through": false, "ticker": "KXNATGAS15M-26DEC140145-45", "track": "kc_take_natgas", "ts": "2026-12-14T06:47:55Z", "type": "kmaker_fill"}
