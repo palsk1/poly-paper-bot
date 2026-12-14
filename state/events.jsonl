@@ -111246,3 +111246,11 @@
 {"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC141830-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-14T23:32:08Z", "type": "kmaker_fill"}
 {"outcome": "No", "pnl": -0.3, "price": 0.0, "reason": "resolved", "title": "Will Trump speak to Recep Tayyip Erdo\u011fan by December 31?", "token": "4544853093643568374373174625689818630785246717417082084842491632881641332633", "track": "w_anoin123", "ts": "2026-12-14T23:35:41Z", "type": "paper_close"}
 {"pnl": 0.3, "price": 0.97, "shares": 10.0, "side": "no", "ticker": "KXTEMPMIAH-26DEC1418-T80.99", "track": "kalshi_patient", "ts": "2026-12-14T23:36:57Z", "type": "kpatient_result"}
+{"minutes_left": 2.46, "price": 0.985, "queue": 8.0, "shares": 10, "side": "yes", "ticker": "KXDOGE15M-26DEC141845-45", "track": "kc_maker", "ts": "2026-12-14T23:42:33Z", "type": "kmaker_order"}
+{"minutes_left": 2.46, "price": 0.985, "queue": 8.0, "shares": 17, "side": "yes", "ticker": "KXDOGE15M-26DEC141845-45", "track": "kc_maker_pct", "ts": "2026-12-14T23:42:33Z", "type": "kmaker_order"}
+{"minutes_left": 2.46, "price": 0.996, "queue": 2084.81, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC141845-45", "track": "kc_maker", "ts": "2026-12-14T23:42:35Z", "type": "kmaker_order"}
+{"minutes_left": 2.46, "price": 0.996, "queue": 2084.81, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC141845-45", "track": "kc_maker_mid", "ts": "2026-12-14T23:42:35Z", "type": "kmaker_order"}
+{"minutes_left": 2.46, "price": 0.996, "queue": 2084.81, "shares": 17, "side": "no", "ticker": "KXHYPE15M-26DEC141845-45", "track": "kc_maker_pct", "ts": "2026-12-14T23:42:35Z", "type": "kmaker_order"}
+{"minutes_left": 2.46, "price": 0.996, "queue": 2084.81, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC141845-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-14T23:42:35Z", "type": "kmaker_order"}
+{"minutes_left": 2.46, "price": 0.975, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC141845-45", "track": "kc_maker", "ts": "2026-12-14T23:42:36Z", "type": "kmaker_order"}
+{"minutes_left": 2.46, "price": 0.975, "queue": 0, "shares": 17, "side": "yes", "ticker": "KXSOL15M-26DEC141845-45", "track": "kc_maker_pct", "ts": "2026-12-14T23:42:37Z", "type": "kmaker_order"}
