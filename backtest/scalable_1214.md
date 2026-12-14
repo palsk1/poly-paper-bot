@@ -70,5 +70,4 @@ Rough guesses, not proven:
 - **What would stop it:** Polymarket matching Kalshi faster (bots already do this in play, where it loses), or the
   fills being the bad kind (filled only when the price drops further).
 
-Next step if Jan says go: a listen-only paper card that records the pre-game bids and the real Polymarket trades
-through them, for 2-3 weeks. Nothing built.
+14 Dec, Jan: "Go". Paper card `sport_bid` (`sportbid.py`, daily, listen only) replays every finished game from 14 Dec and counts only the shares really traded under our price.
