@@ -107365,3 +107365,12 @@
 {"filled": 10.0, "price": 0.92, "side": "no", "through": true, "ticker": "KXNFLRECYDS-26DEC14PITJAC-JACTHUNTER12-50", "track": "kalshi_patient", "ts": "2026-12-14T04:36:56Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.94, "side": "no", "through": true, "ticker": "KXXRPD-26DEC1417-T0.8399", "track": "kalshi_patient", "ts": "2026-12-14T04:36:58Z", "type": "kpatient_fill"}
 {"fee": 0.0319, "outcome": "No", "price": 0.85, "shares": 5, "title": "Will Denver Broncos win the 2027 NFL AFC Championship?", "token": "35220865713617486633079103984766096948825151695126289884910836189775443548485", "track": "panic_fade_4c", "ts": "2026-12-14T04:39:01Z", "type": "paper_buy"}
+{"minutes_left": 2.74, "price": 0.976, "queue": 68.95, "shares": 10, "side": "no", "ticker": "KXBNB15M-26DEC132345-45", "track": "kc_maker", "ts": "2026-12-14T04:42:15Z", "type": "kmaker_order"}
+{"minutes_left": 2.74, "price": 0.976, "queue": 68.95, "shares": 10, "side": "no", "ticker": "KXBNB15M-26DEC132345-45", "track": "kc_maker_mid", "ts": "2026-12-14T04:42:16Z", "type": "kmaker_order"}
+{"minutes_left": 2.74, "price": 0.976, "queue": 68.95, "shares": 34, "side": "no", "ticker": "KXBNB15M-26DEC132345-45", "track": "kc_maker_pct", "ts": "2026-12-14T04:42:16Z", "type": "kmaker_order"}
+{"minutes_left": 2.74, "price": 0.976, "queue": 1898.02, "shares": 10, "side": "no", "ticker": "KXBTC15M-26DEC132345-45", "track": "kc_maker", "ts": "2026-12-14T04:42:16Z", "type": "kmaker_order"}
+{"minutes_left": 2.74, "price": 0.976, "queue": 1898.02, "shares": 10, "side": "no", "ticker": "KXBTC15M-26DEC132345-45", "track": "kc_maker_mid", "ts": "2026-12-14T04:42:17Z", "type": "kmaker_order"}
+{"minutes_left": 2.74, "price": 0.976, "queue": 1898.02, "shares": 34, "side": "no", "ticker": "KXBTC15M-26DEC132345-45", "track": "kc_maker_pct", "ts": "2026-12-14T04:42:17Z", "type": "kmaker_order"}
+{"minutes_left": 2.74, "price": 0.977, "queue": 3046.0, "shares": 10, "side": "no", "ticker": "KXETH15M-26DEC132345-45", "track": "kc_maker", "ts": "2026-12-14T04:42:17Z", "type": "kmaker_order"}
+{"minutes_left": 2.74, "price": 0.977, "queue": 3046.0, "shares": 10, "side": "no", "ticker": "KXETH15M-26DEC132345-45", "track": "kc_maker_mid", "ts": "2026-12-14T04:42:17Z", "type": "kmaker_order"}
+{"minutes_left": 2.74, "price": 0.977, "queue": 3046.0, "shares": 34, "side": "no", "ticker": "KXETH15M-26DEC132345-45", "track": "kc_maker_pct", "ts": "2026-12-14T04:42:17Z", "type": "kmaker_order"}
