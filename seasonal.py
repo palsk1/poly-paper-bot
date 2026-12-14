@@ -3,7 +3,7 @@
 psychology").
 
 fetch  (Actions, probe nfx_seasonal_fetch): Binance 1-minute closes since 2018 for BTC ETH SOL XRP DOGE BNB from
-       data.binance.vision (monthly zips + this month's daily zips), saved one .npz a coin in bt_cache/nf/seas/
+       data.binance.vision (monthly zips + this month's daily zips), saved one .bin.gz a coin in bt_cache/nf/seas/
        (minute number, close). Resumable: months already saved are skipped.
 report (local, after `python3 store.py pull bt_cache/nf/seas`): made-up 15-minute windows on the quarter hour
        (strike = the close just before the window, like Kalshi's start price), the real bot's cushion
@@ -14,7 +14,12 @@ report (local, after `python3 store.py pull bt_cache/nf/seas`): made-up 15-minut
        tables to backtest/seasonal.md below the <!-- tables --> line.
 """
 import io, os, sys, zipfile, math, datetime as dt, urllib.request
-import numpy as np
+from array import array
+import gzip
+try:
+    import numpy as np
+except ImportError:          # the fetch step on Actions has no numpy
+    np = None
 
 DIR = "bt_cache/nf/seas"
 COINS = ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT", "BNBUSDT"]
@@ -54,11 +59,11 @@ def fetch():
     os.makedirs(DIR, exist_ok=True)
     today = dt.datetime.utcnow().date()
     for coin in COINS:
-        path = f"{DIR}/{coin}.npz"
+        path = f"{DIR}/{coin}.bin.gz"
         have = {}
         if os.path.exists(path):
-            d = np.load(path)
-            have = dict(zip(d["m"].tolist(), d["c"].tolist()))
+            ms, cs = _read(path)
+            have = dict(zip(ms, cs))
         done_months = {(dt.datetime.utcfromtimestamp(m * 60).year, dt.datetime.utcfromtimestamp(m * 60).month)
                        for m in list(have)[::5000]} if have else set()
         y, mo = START
@@ -81,18 +86,28 @@ def fetch():
                 for m, c in _parse(raw):
                     have[m] = c
             d0 += dt.timedelta(days=1)
-        ms = np.array(sorted(have), dtype=np.int64)
-        cs = np.array([have[m] for m in ms.tolist()], dtype=np.float64)
-        np.savez_compressed(path, m=ms, c=cs)
+        ms = sorted(have)
+        cs = [have[m] for m in ms]
+        with gzip.open(path, "wb") as f:
+            f.write(array("q", [len(ms)]).tobytes() + array("q", ms).tobytes() + array("d", cs).tobytes())
         print(coin, "months added", added, "rows", len(ms),
               dt.datetime.utcfromtimestamp(ms[0] * 60), "->", dt.datetime.utcfromtimestamp(ms[-1] * 60), flush=True)
+
+
+def _read(path):
+    """(minutes, closes) lists from a coin file: 8-byte count, int64 minute numbers, float64 closes."""
+    raw = gzip.open(path).read()
+    n = array("q", raw[:8])[0]
+    ms, cs = array("q"), array("d")
+    ms.frombytes(raw[8:8 + 8 * n]); cs.frombytes(raw[8 + 8 * n:8 + 16 * n])
+    return ms.tolist(), cs.tolist()
 
 
 # ---------------------------------------------------------------- report
 
 def load(coin):
-    d = np.load(f"{DIR}/{coin}.npz")
-    m, c = d["m"], d["c"]
+    ms, cs = _read(f"{DIR}/{coin}.bin.gz")
+    m, c = np.array(ms, dtype=np.int64), np.array(cs)
     # put on a full minute grid (forward-fill short gaps; long gaps stay NaN)
     full = np.full(m[-1] - m[0] + 1, np.nan)
     full[m - m[0]] = c
@@ -159,7 +174,7 @@ def report():
     per = collections.defaultdict(lambda: [0, 0, 0, 0, 0.0, 0])   # key -> sig510, flip510, sig14, flip14, rms sum, n
     cache = {}
     for coin in COINS:
-        if not os.path.exists(f"{DIR}/{coin}.npz"):
+        if not os.path.exists(f"{DIR}/{coin}.bin.gz"):
             continue
         rows = windows(coin)
         cache[coin] = rows
