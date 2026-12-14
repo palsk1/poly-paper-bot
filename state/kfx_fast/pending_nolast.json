@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-14T00:59:14Z",
- "last_window": "2026-12-14T01:00:00Z",
- "looks": 26137,
+ "last_look": "2026-12-14T01:14:10Z",
+ "last_window": "2026-12-14T01:15:00Z",
+ "looks": 26171,
  "orders": {
   "KXAUDUSD15M-26DEC131815-30": {
    "ask": 0.99,
@@ -65,6 +65,27 @@
    "strike": 5.48975,
    "ticker": "KXCOPPER15M-26DEC131915-15",
    "title": "Copper price up in next 15 mins? (Target Price: $5.48975)"
+  },
+  "KXCOPPER15M-26DEC132015-15": {
+   "ask": 0.99,
+   "bid": 0.98,
+   "close": "2026-12-14T01:15:00Z",
+   "cost": 9.8,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 4.31,
+   "minutes_left": 2.36,
+   "outcome": "no",
+   "placed": "2026-12-14T01:12:44Z",
+   "price": 0.98,
+   "queue": 375.42,
+   "series": "KXCOPPER15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 5.49237,
+   "ticker": "KXCOPPER15M-26DEC132015-15",
+   "title": "Copper price up in next 15 mins? (Target Price: $5.49237)"
   },
   "KXEURUSD15M-26DEC131915-30": {
    "ask": 0.96,
@@ -275,6 +296,27 @@
    "strike": 43.949,
    "ticker": "KXSILVER15M-26DEC131915-15",
    "title": "Silver price up in next 15 mins? (Target Price: $43.949)"
+  },
+  "KXSILVER15M-26DEC132015-15": {
+   "ask": 0.972,
+   "bid": 0.971,
+   "close": "2026-12-14T01:15:00Z",
+   "cost": 9.71,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.71,
+   "minutes_left": 2.64,
+   "outcome": "no",
+   "placed": "2026-12-14T01:12:38Z",
+   "price": 0.971,
+   "queue": 1.21,
+   "series": "KXSILVER15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 43.991,
+   "ticker": "KXSILVER15M-26DEC132015-15",
+   "title": "Silver price up in next 15 mins? (Target Price: $43.991)"
   },
   "KXUSDCAD15M-26DEC131915-30": {
    "ask": 0.97,
