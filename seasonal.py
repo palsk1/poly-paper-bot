@@ -244,6 +244,28 @@ def report():
                    f"{q(0.8):.2f}, worst tenth above {q(0.9):.2f}.\n")
         recent = sorted(((k, 1000 * (r[1] + r[3]) / (r[0] + r[2]), r[0] + r[2]) for k, r in wy), key=lambda x: x[0])[-8:]
         out.append("Last weeks in the data: " + ", ".join(f"{y}-w{w} {v:.2f} ({n:,})" for (y, w), v, n in recent))
+    # do rough weeks come in runs? each week against the 13 weeks before it, then the week after
+    wk = collections.defaultdict(lambda: [0, 0])
+    for coin, rows in cache.items():
+        for mstart, a, b, rms in rows:
+            k = (dt.datetime.utcfromtimestamp(mstart * 60).date() - dt.date(2018, 1, 1)).days // 7
+            for sgn in (a, b):
+                if sgn:
+                    wk[k][0] += 1; wk[k][1] += sgn[1]
+    rate = {k: 1000 * v[1] / v[0] for k, v in wk.items() if v[0] >= 300}
+    pr = []
+    for k in sorted(rate):
+        prev = [rate[j] for j in range(k - 13, k) if j in rate]
+        if len(prev) >= 10 and k + 1 in rate:
+            base = sum(prev) / len(prev)
+            pr.append((rate[k] / base, rate[k + 1] / base))
+    out.append("\n\n## Do rough weeks come in runs?\n\nEach week (all coins) against its own last 13 weeks, and the "
+               "week after it against the same yardstick.\n\n| this week vs usual | weeks | next week vs usual |\n|---|---|---|")
+    for lo, hi, nm in ((0, 0.7, "under 0.7x (calm)"), (0.7, 1.3, "0.7-1.3x (normal)"), (1.3, 1.6, "1.3-1.6x"),
+                       (1.6, 99, "1.6x or more (rough)")):
+        ys = [b for a, b in pr if lo <= a < hi]
+        if ys:
+            out.append(f"| {nm} | {len(ys)} | {sum(ys)/len(ys):.2f}x |")
     text = "\n".join(out) + "\n"
     path = "backtest/seasonal.md"
     head = open(path).read().split("<!-- tables -->")[0] if os.path.exists(path) else "# Seasonal check\n\n"
