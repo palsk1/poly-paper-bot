@@ -109686,3 +109686,5 @@
 {"filled": 10.0, "pnl": 0.16, "price": 0.984, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC141100-00", "track": "kc_maker_mid_fast", "ts": "2026-12-14T16:03:05Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.08, "price": 0.992, "side": "no", "through": true, "ticker": "KXXRP15M-26DEC141100-00", "track": "kc_maker_mid_fast", "ts": "2026-12-14T16:03:05Z", "type": "kmaker_fill"}
 {"filled": 10.0, "price": 0.92, "side": "no", "through": true, "ticker": "KXBTC-26DEC1411-B46650", "track": "kalshi_patient", "ts": "2026-12-14T16:03:07Z", "type": "kpatient_fill"}
+{"fee": 0.0021, "outcome": "No", "price": 0.957, "shares": 5, "title": "Will Elon Musk post 90-114 tweets from December 12 to December 14, 2026?", "token": "1031712632235676624268770554026703452203936097277206825552577347868281537281", "track": "endgame_sell98", "ts": "2026-12-14T16:06:48Z", "type": "paper_buy"}
+{"pnl": 0.8, "price": 0.92, "shares": 10.0, "side": "no", "ticker": "KXBTC-26DEC1411-B46650", "track": "kalshi_patient", "ts": "2026-12-14T16:07:00Z", "type": "kpatient_result"}
