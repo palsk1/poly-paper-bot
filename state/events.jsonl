@@ -108529,3 +108529,4 @@
 {"filled": 36.0, "pnl": 0.216, "price": 0.994, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC140445-45", "track": "kc_maker_pct", "ts": "2026-12-14T09:47:55Z", "type": "kmaker_fill"}
 {"filled": 37.0, "pnl": 1.702, "price": 0.954, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC140445-45", "track": "kc_maker_pct", "ts": "2026-12-14T09:47:55Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.06, "price": 0.994, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC140445-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-14T09:47:55Z", "type": "kmaker_fill"}
+{"fee": 0.0015, "outcome": "Yes", "price": 0.97, "shares": 5, "title": "Will the price of XRP be between $0.70 and $0.80 on December 14?", "token": "988265584317638110134585063260628049772002761384744358111640594444942574848", "track": "endgame_sell98", "ts": "2026-12-14T09:56:34Z", "type": "paper_buy"}
