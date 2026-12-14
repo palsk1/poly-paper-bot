@@ -43,8 +43,8 @@ A full read of the repo, the real bots' logs and the shared folder, one month be
    parlays, which lose (-$3.84 per $100 on 5,404, in both periods; the same 2-leg combo sold again: -$16.48). In 6
    of 100 sales a leg moved 5%+ against us in the buyer's 10 seconds: those 377 sales lost $105, all the others
    made $58. Filters written down first and scored on the unseen week: no 2-leg parlays +$0.58, 3-6 legs +$1.38,
-   3 legs at +3% +$1.90 (plain rule -$1.24), all "Ahead, but could be luck". Polymarket lets any quoter cancel a
-   quote before the buyer accepts, so a real house could pull stale quotes. Nothing changed live.
+   3 legs at +3% +$1.90 (plain rule -$1.24), all "Ahead, but could be luck". (Cancelling a quote while the buyer
+   decides is probably not allowed, see 14 Dec below.) Nothing changed live.
    **Pull test (7 Dec, `combolosses.py pull`, Jan: "why aren't we testing this?"):** on 3-6 Dec (the listener's
    leg price paths, legs read about every 3 s), a house that pulls its quote once the legs reach its price, 1.5 s
    before the sale: 2-4 legs (`main`) **+$0.55 -> +$1.86 per $100** (3,239 sales), 2 legs alone -$1.65 -> +$1.37,
@@ -66,6 +66,16 @@ A full read of the repo, the real bots' logs and the shared folder, one month be
    21 Dec on unseen days (`backtest/combolosses_prereg.md`). Real-money view: about 750 parlays open at once, so
    about $750 to take every sale at $1 a parlay; $300 takes about half, roughly $5-12 a day (rough guess); needs
    quote-sending code that isn't built. Paper until about 21 Dec.
+   **Can we cancel in time? (14 Dec, `combolosses.py cancel`, `backtest/combocancel.md`, Jan: "Could we cancel?
+   Explore deeply"):** probably not the way we hoped. Polymarket's docs allow a cancel only "before it is selected"
+   (example error "competition window closed"), so only inside the 400 ms quote race, where it changes nothing. The
+   3 and 7 Dec lines above ("any quoter may cancel before the buyer accepts") read the docs too hopefully. The real
+   tool is **last look** (1 s to decline after the buyer's yes, for makers with about $2,500 of combo sales and a
+   contact at Polymarket; over 15 declines in 100 an hour = paused). Replayed on 3-13 Dec with the buyer's yes 3-8 s
+   before the trade time we hear: 3-6 legs **+$0.78 -> about +$1.34 per $100** (about $10.75 a day at $1 a parlay
+   taking every sale, both halves ahead, half of it from one day), main only -$0.82 -> +$0.19. Declined sales really
+   are the bad ones (buyer won 27 in 100 against 10). Exam: "Ahead, but could be luck". No-permission lever: no
+   quotes once a game is playing, 3-6 legs +$1.92 per $100 on a third of the sales (found by looking).
 4. **The 1 Jan checklist has a hole.** Check 1 says "passed its locked test", but the rule Jan would really fund
    (`kc_maker_safe_usd`, the real bot) has no locked test: only its cousin `kc_maker_safe` has one (2,480 of 2,500
    bets, +$0.47 per $100, bar +$0.22, due about 1 Dec). And nothing is written down for the real bot itself.
