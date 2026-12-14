@@ -340,8 +340,9 @@ def k_candles(m, start):
     return []
 
 
-def pm_bars(p, start, end, pi):
-    """Minute bars of the Polymarket game in terms of outcome pi (the Kalshi Yes team): ts, low, high, last, $ traded, signed $ (+ = money betting on that team)."""
+def pm_bars(p, start, end, pi, raw=None):
+    """raw: a list to collect every trade as [ts, price in Kalshi-Yes-team terms, shares] (sportbid.py's fill check).
+    Minute bars of the Polymarket game in terms of outcome pi (the Kalshi Yes team): ts, low, high, last, $ traded, signed $ (+ = money betting on that team)."""
     import informed
     bars, cur, n = {}, None, 0
     for _ in range(400):
@@ -382,6 +383,8 @@ def pm_bars(p, start, end, pi):
             b[4] += px * sh
             b[5] += sgn * px * sh
             n += 1
+            if raw is not None:
+                raw.append([ts, q, sh])
         if old or not cur or not rows:
             break
     return [[b[0], round(b[1], 4), round(b[2], 4), round(b[3], 4), round(b[4], 1), round(b[5], 1)] for _, b in sorted(bars.items())]
