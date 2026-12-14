@@ -504,6 +504,14 @@
    "poly_outcome_for_kalshi_yes": "Yes",
    "note": "Same Newsom 2028 run announcement by him or his official campaign, before Jul 1 2027 ET on Kalshi = by Jun 30 11:59 PM ET on Polymarket; paperwork alone not enough on either; same as the approved Newsom Jan/Apr pairs",
    "approved": "2026-12-12"
+  },
+  {
+   "id": "KXTRUMPHUANGMEET-27JAN01-JAN01|will-trump-meet-with-jensen-huang-by-december-31-2026",
+   "kalshi": "KXTRUMPHUANGMEET-27JAN01-JAN01",
+   "poly_slug": "will-trump-meet-with-jensen-huang-by-december-31-2026",
+   "poly_outcome_for_kalshi_yes": "Yes",
+   "note": "Both need Trump and Jensen Huang to meet and interact in person by 31 Dec 2026 (ET); calls/letters don't count on either; same template as the approved Eisenkot pair.",
+   "approved": "2026-12-14"
   }
  ],
  "rejected": [
@@ -8011,6 +8019,241 @@
    "id": "KXVETOCOUNT-27JAN-1|will-trump-issue-a-veto-in-2026-20260624151248095",
    "reason": "Kalshi counts vetoes after issuance only; Polymarket all of 2026 and has its own pocket-veto ambiguity rule.",
    "date": "2026-12-13"
+  },
+  {
+   "id": "KXPREMIERLEAGUE-27-MCI|will-manchester-city-finish-in-the-top-2-of-the-2026-27-english-premier-league-season",
+   "reason": "Kalshi: wins the league; Polymarket: finishes top 2.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXRT-ANG-60|will-the-angry-birds-movie-3-score-at-least-75-on-the-rotten-tomatoes-tomatometer-20261228",
+   "reason": "Kalshi needs a score strictly above the strike; Polymarket needs at least the strike (and strikes don't line up).",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXMUSKNW-26DEC31-T900|will-elon-musks-net-worth-be-between-900b-and-1pt00t-on-december-31-2026",
+   "reason": "Kalshi uses Forbes real-time at 5 PM ET with 'above' strikes; Polymarket uses Bloomberg's index in brackets.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXGTA6UNITS-01JAN27-T45000000|how-many-gta-vi-units-sold-reported-before-2027-45m-to-48m",
+   "reason": "Kalshi asks 'at least N million'; Polymarket markets are 3-million brackets.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXGTA6UNITS-01JAN27-T33000000|how-many-gta-vi-units-sold-reported-before-2027-33m-to-36m",
+   "reason": "Kalshi asks 'at least N million'; Polymarket markets are 3-million brackets.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXGTA6UNITS-01JAN27-T36000000|how-many-gta-vi-units-sold-reported-before-2027-36m-to-39m",
+   "reason": "Kalshi asks 'at least N million'; Polymarket markets are 3-million brackets.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXGTA6UNITS-01JAN27-T42000000|how-many-gta-vi-units-sold-reported-before-2027-39m-to-42m",
+   "reason": "Kalshi asks 'at least N million'; Polymarket markets are 3-million brackets.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXCPICORE-26DEC-T0.3|will-december-2026-core-cpi-mom-be-0pt3",
+   "reason": "Kalshi: core CPI above 0.3%; Polymarket: exactly 0.3%.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXTRUTHSOCIAL-26DEC19-B69|donald-trump-of-truth-social-posts-december-11-december-18-2026-60-79",
+   "reason": "Kalshi counts 13-19 Dec (ET midnights, Roll Call); Polymarket windows run noon to noon ET on other days and count via its own tracker.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXCBDCHILE-26DEC15-H25|will-the-central-bank-of-colombia-decrease-the-monetary-policy-interest-rate-by-25-bps-at-the-december-2026-meeting",
+   "reason": "Different central banks: Chile vs Colombia.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXTRUTHSOCIAL-26DEC19-B149|donald-trump-of-truth-social-posts-december-11-december-18-2026-140-159",
+   "reason": "Kalshi counts 13-19 Dec (ET midnights, Roll Call); Polymarket windows run noon to noon ET on other days and count via its own tracker.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXTRUTHSOCIAL-26DEC19-B129|donald-trump-of-truth-social-posts-december-11-december-18-2026-120-139",
+   "reason": "Kalshi counts 13-19 Dec (ET midnights, Roll Call); Polymarket windows run noon to noon ET on other days and count via its own tracker.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXCHINAAI-26DEC31-ALIB|will-alibaba-be-the-third-best-chinese-ai-company-at-the-end-of-december-2026",
+   "reason": "Kalshi: top Chinese AI company; Polymarket: third-best.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXTRUTHSOCIAL-26DEC19-B109|donald-trump-of-truth-social-posts-december-11-december-18-2026-100-119",
+   "reason": "Kalshi counts 13-19 Dec (ET midnights, Roll Call); Polymarket windows run noon to noon ET on other days and count via its own tracker.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXTRUTHSOCIAL-26DEC19-T160|donald-trump-of-truth-social-posts-december-11-december-18-2026-160-179",
+   "reason": "Kalshi counts 13-19 Dec (ET midnights, Roll Call); Polymarket windows run noon to noon ET on other days and count via its own tracker.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXSERIEATOP-27TOP4-LAZ|will-roma-finish-in-the-top-4-of-the-2026-27-serie-a-season",
+   "reason": "Different clubs: Lazio vs Roma.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXRT-ANG-65|will-the-angry-birds-movie-3-score-at-least-65-on-the-rotten-tomatoes-tomatometer-20261228",
+   "reason": "Kalshi needs a score strictly above the strike; Polymarket needs at least the strike (and strikes don't line up).",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXWHRTOP5-27MAR20-SWE|will-sweden-be-top-5-in-the-world-happiness-report-2027",
+   "reason": "Kalshi pays tied ranks $1/number tied and closes 3 Apr; Polymarket has its own tie rule and ends 1 Apr.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXWHRTOP5-27MAR20-NLD|will-netherlands-be-top-5-in-the-world-happiness-report-2027",
+   "reason": "Kalshi pays tied ranks $1/number tied and closes 3 Apr; Polymarket has its own tie rule and ends 1 Apr.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXRT-JUM-60|will-jumanji-open-world-score-at-least-60-on-the-rotten-tomatoes-tomatometer-20261228",
+   "reason": "Kalshi 'above 60' vs Polymarket 'at least 60': a score of exactly 60 would split.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXRT-ANG-70|will-the-angry-birds-movie-3-score-at-least-70-on-the-rotten-tomatoes-tomatometer-20261228",
+   "reason": "Kalshi needs a score strictly above the strike; Polymarket needs at least the strike (and strikes don't line up).",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXGOFMANANNOUNCEOUT-26DEC-27APR01|roman-gofman-out-as-director-of-mossad-by-march-31-2027",
+   "reason": "Kalshi excludes term-end departures and has a death clause; Polymarket needs a departure within 18 months and counts a new Director being appointed.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXMUSKNW-26DEC31-T800|will-elon-musks-net-worth-be-between-700b-and-800b-on-december-31-2026",
+   "reason": "Kalshi uses Forbes real-time at 5 PM ET with 'above' strikes; Polymarket uses Bloomberg's index in brackets.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXRT-WER-90|will-werwulf-score-at-least-90-on-the-rotten-tomatoes-tomatometer-20261228",
+   "reason": "Kalshi 'above 90' vs Polymarket 'at least 90': a score of exactly 90 would split.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXCBDECISIONNZ-27FEB09-H25|will-the-reserve-bank-of-new-zealand-increase-the-official-cash-rate-by-25-bps-at-the-february-2027-meeting",
+   "reason": "Kalshi bucket is 1-25bps and a delayed meeting means 'maintain'; Polymarket rounds (26-37bps would split) and follows a postponed meeting.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXTRUTHSOCIAL-26DEC19-B89|donald-trump-of-truth-social-posts-december-11-december-18-2026-80-99",
+   "reason": "Kalshi counts 13-19 Dec (ET midnights, Roll Call); Polymarket windows run noon to noon ET on other days and count via its own tracker.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXTRUTHSOCIAL-26DEC19-T60|donald-trump-of-truth-social-posts-december-15-december-22-2026-60-79",
+   "reason": "Kalshi counts 13-19 Dec (ET midnights, Roll Call); Polymarket windows run noon to noon ET on other days and count via its own tracker.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXCPI-26DEC-T0.1|will-december-2026-cpi-mom-be-0pt1",
+   "reason": "Kalshi: CPI above 0.1%; Polymarket: exactly 0.1%.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KX30YRDIRLM-26DEC31L-T5.10|will-the-2-year-treasury-yield-hit-5pt10-before-2027",
+   "reason": "Different bonds: 30-year below 5.10% vs 2-year at or above 5.10%.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXECONSTATCPIYOY-27JAN13-E3.6|will-december-2026-cpi-yoy-be-3pt6",
+   "reason": "Kalshi gives no source, revision or delayed-release rules; Polymarket fixes BLS release and its own fallbacks.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXBUNDESLIGA-27-LEV|will-bayer-leverkusen-finish-in-the-top-4-of-the-2026-27-bundesliga-season",
+   "reason": "Kalshi: wins the Bundesliga; Polymarket: top 4.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXECONSTATU3-27JAN08-E4.2|will-the-december-2026-unemployment-rate-be-4pt2",
+   "reason": "Kalshi: exactly 4.2%; Polymarket: 4.2% or higher.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXECONSTATU3-27JAN08-E4.0|will-the-december-2026-unemployment-rate-be-4pt0",
+   "reason": "Kalshi gives no delayed-release rule matching Polymarket's fallback to the last available month (same as earlier U-3 rejects).",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXCPICORE-26DEC-T0.2|will-december-2026-cpi-mom-be-0pt2",
+   "reason": "Kalshi: core CPI above 0.2%; Polymarket: headline CPI exactly 0.2%.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXNHLHART-27-MCELEBRINI71|will-connor-mcdavid-win-the-2026-27-hart-memorial-trophy",
+   "reason": "Different players: Celebrini vs McDavid.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXVOTEFARMBILLS-DEC26-JTHU|will-john-thune-announce-a-presidential-run-before-2027",
+   "reason": "Different questions: farm bill vote vs presidential run.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXCPIYOY-26DEC-T3.5|will-december-2026-cpi-yoy-be-3pt5",
+   "reason": "Kalshi: above 3.5%; Polymarket: exactly 3.5%.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXCBDCHILE-26DEC15-HOLD|will-the-central-bank-of-colombia-increase-the-monetary-policy-interest-rate-by-50-bps-at-the-december-2026-meeting",
+   "reason": "Different central banks and outcomes: Chile hold vs Colombia +50bps.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXRT-DUNE-82|will-dune-part-three-be-delayed-20260720163825706",
+   "reason": "Different questions: Rotten Tomatoes score vs release delay.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXNEWTAYLOR-TS-27|will-taylor-swift-release-an-album-in-2026",
+   "reason": "Different questions: Taylor's Version announced vs any new album released.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXAAAGASMAXM-26DEC31-3.70|will-gas-hit-3pt70-high-by-december-31-2026",
+   "reason": "Kalshi needs AAA above the price; Polymarket counts equal to or above: an exact hit would split.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXECONSTATCPIYOY-27JAN13-E3.1|will-december-2026-core-cpi-yoy-be-3pt1",
+   "reason": "Kalshi: headline CPI YoY; Polymarket: core CPI YoY.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXCPI-26DEC-T-0.3|will-december-2026-cpi-mom-be-0pt3-or-higher",
+   "reason": "Kalshi: above -0.3%; Polymarket: 0.3% or higher.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXAAAGASMAXM-26DEC31-3.75|will-gas-hit-3pt75-high-by-december-31-2026",
+   "reason": "Kalshi needs AAA above the price; Polymarket counts equal to or above: an exact hit would split.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXAAAGASMAXM-26DEC31-3.65|will-gas-hit-3pt65-high-by-december-31-2026",
+   "reason": "Kalshi needs AAA above the price; Polymarket counts equal to or above: an exact hit would split.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXALBUMRELEASE-26-MIG|will-drake-release-a-new-album-by-december-31",
+   "reason": "Different artists: Migos vs Drake.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "KXEPLTEAMPOINTS-27-LEE50|will-leeds-united-finish-in-the-top-10-of-the-2026-27-english-premier-league-season",
+   "reason": "Kalshi: 50+ points; Polymarket: top-10 finish.",
+   "date": "2026-12-14"
   }
  ],
  "rejected_events": [
@@ -8213,6 +8456,41 @@
    "event": "KXECONSTATCORECPIYOY-26NOV",
    "reason": "Kalshi gives no source, rounding or delayed-release rules (every bucket).",
    "date": "2026-11-29"
+  },
+  {
+   "event": "KXTRUTHSOCIAL-26DEC19",
+   "reason": "Kalshi counts 13-19 Dec (ET midnights, Roll Call); Polymarket windows run noon to noon ET on other days and count via its own tracker.",
+   "date": "2026-12-14"
+  },
+  {
+   "event": "KXMUSKNW-26DEC31",
+   "reason": "Kalshi uses Forbes real-time at 5 PM ET with 'above' strikes; Polymarket uses Bloomberg's index in brackets.",
+   "date": "2026-12-14"
+  },
+  {
+   "event": "KXGTA6UNITS-01JAN27",
+   "reason": "Kalshi asks 'at least N million'; Polymarket markets are 3-million brackets.",
+   "date": "2026-12-14"
+  },
+  {
+   "event": "KXRT-ANG",
+   "reason": "Kalshi needs a score strictly above the strike; Polymarket needs at least the strike (and strikes don't line up).",
+   "date": "2026-12-14"
+  },
+  {
+   "event": "KXRT-JUM",
+   "reason": "Kalshi 'above 60' vs Polymarket 'at least 60': a score of exactly 60 would split.",
+   "date": "2026-12-14"
+  },
+  {
+   "event": "KXRT-WER",
+   "reason": "Kalshi 'above 90' vs Polymarket 'at least 90': a score of exactly 90 would split.",
+   "date": "2026-12-14"
+  },
+  {
+   "event": "KXAAAGASMAXM-26DEC31",
+   "reason": "Kalshi needs AAA above the price; Polymarket counts equal to or above: an exact hit would split.",
+   "date": "2026-12-14"
   }
  ]
 }
