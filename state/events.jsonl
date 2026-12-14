@@ -107622,3 +107622,9 @@
 {"kind": "sports", "price": 0.91, "shares": 10, "side": "yes", "ticker": "KXUCLWGAME-26DEC16OHLCFC-CFC", "track": "kalshi_patient", "ts": "2026-12-14T05:22:45Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXEFLL1SPREAD-26DEC15DROXU-OXU3", "track": "kalshi_patient", "ts": "2026-12-14T05:22:45Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.94, "shares": 10, "side": "yes", "ticker": "KXITFMATCH-26DEC14DUNVAI-DUN", "track": "kalshi_patient", "ts": "2026-12-14T05:22:45Z", "type": "kpatient_order"}
+{"outcome": "No", "pnl": 0.1981, "price": 1.0, "reason": "resolved", "title": "Will Ethereum reach $1,800 December 7-13?", "token": "901289199228773020967987688632255335729574350423357612219355769541012488193", "track": "w_tokor", "ts": "2026-12-14T05:25:37Z", "type": "paper_close"}
+{"outcome": "No", "pnl": 0.1981, "price": 1.0, "reason": "resolved", "title": "Will Ethereum reach $1,800 December 7-13?", "token": "901289199228773020967987688632255335729574350423357612219355769541012488193", "track": "wb_tokor", "ts": "2026-12-14T05:25:37Z", "type": "paper_close"}
+{"minutes_left": 3.34, "price": 0.965, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXDOGE15M-26DEC140030-30", "track": "kc_maker", "ts": "2026-12-14T05:26:39Z", "type": "kmaker_order"}
+{"minutes_left": 3.34, "price": 0.965, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXDOGE15M-26DEC140030-30", "track": "kc_maker_mid", "ts": "2026-12-14T05:26:40Z", "type": "kmaker_order"}
+{"minutes_left": 3.34, "price": 0.965, "queue": 0, "shares": 35, "side": "yes", "ticker": "KXDOGE15M-26DEC140030-30", "track": "kc_maker_pct", "ts": "2026-12-14T05:26:40Z", "type": "kmaker_order"}
+{"pnl": 0.7, "price": 0.93, "shares": 10.0, "side": "no", "ticker": "KXBIGGESTQUAKE-13DEC26-5.8", "track": "kalshi_patient", "ts": "2026-12-14T05:26:43Z", "type": "kpatient_result"}
