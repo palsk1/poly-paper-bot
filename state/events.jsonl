@@ -109166,3 +109166,12 @@
 {"pnl": 0.7, "price": 0.93, "shares": 10.0, "side": "no", "ticker": "KXLOWTNYC-26DEC13-B36.5", "track": "kalshi_patient", "ts": "2026-12-14T13:25:04Z", "type": "kpatient_result"}
 {"pnl": 0.32, "price": 0.96, "shares": 8.0, "side": "no", "ticker": "KXLOWTSATX-26DEC13-B50.5", "track": "kalshi_patient", "ts": "2026-12-14T13:25:04Z", "type": "kpatient_result"}
 {"pnl": 0.3, "price": 0.97, "shares": 10.0, "side": "no", "ticker": "KXRAINWKND-26DEC12-DTW", "track": "kalshi_patient", "ts": "2026-12-14T13:25:09Z", "type": "kpatient_result"}
+{"fee": 0.0067, "outcome": "No", "price": 0.16, "shares": 5, "title": "Will the Bank of Korea make no change to the base rate at the January meeting?", "token": "51199274275952007591919642066354870437441526378574453745160353072477519496116", "track": "wb_cigarettes", "ts": "2026-12-14T13:27:49Z", "type": "paper_buy"}
+{"minutes_left": 1.11, "price": 0.998, "queue": 4117.88, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC140830-30", "track": "kc_maker", "ts": "2026-12-14T13:28:54Z", "type": "kmaker_order"}
+{"minutes_left": 1.11, "price": 0.998, "queue": 4117.88, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC140830-30", "track": "kc_maker_safe", "ts": "2026-12-14T13:28:55Z", "type": "kmaker_order"}
+{"minutes_left": 1.11, "price": 0.998, "queue": 4117.88, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC140830-30", "track": "kc_maker_safe_usd", "ts": "2026-12-14T13:28:55Z", "type": "kmaker_order"}
+{"minutes_left": 1.11, "price": 0.998, "queue": 4117.88, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC140830-30", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-14T13:28:55Z", "type": "kmaker_order"}
+{"minutes_left": 1.11, "price": 0.998, "queue": 4117.88, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC140830-30", "track": "kc_maker_mid", "ts": "2026-12-14T13:28:55Z", "type": "kmaker_order"}
+{"minutes_left": 1.11, "price": 0.998, "queue": 4117.88, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC140830-30", "track": "kc_maker_safe_usd_nobtc", "ts": "2026-12-14T13:28:55Z", "type": "kmaker_order"}
+{"minutes_left": 1.11, "price": 0.998, "queue": 4117.88, "shares": 27, "side": "yes", "ticker": "KXETH15M-26DEC140830-30", "track": "kc_maker_pct", "ts": "2026-12-14T13:28:55Z", "type": "kmaker_order"}
+{"minutes_left": 1.11, "price": 0.998, "queue": 4117.88, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC140830-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-14T13:28:55Z", "type": "kmaker_order"}
