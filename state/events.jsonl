@@ -115231,3 +115231,4 @@
 {"filled": 10.0, "pnl": 0.24, "price": 0.976, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC151530-30", "track": "kc_maker_mid_fast", "ts": "2026-12-15T20:33:21Z", "type": "kmaker_fill"}
 {"pnl": 17.32, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26DEC15SCHCOU-SCH", "track": "tennis_set", "ts": "2026-12-15T20:33:21Z", "type": "econ_settle"}
 {"filled": 10.0, "price": 0.95, "side": "yes", "through": true, "ticker": "KXRTCOMPARE-DUNVSAVE26DEC21-DUN", "track": "kalshi_patient", "ts": "2026-12-15T20:33:27Z", "type": "kpatient_fill"}
+{"outcome": "Draw", "pnl": 3.3456, "price": 1.0, "reason": "resolved", "title": "Will Wadi Degla SC vs. Ceramica Cleopatra Club end in a draw?", "token": "975062861222988570279826661523576544208825477794765967274872379557927715072", "track": "soccer_draw", "ts": "2026-12-15T20:36:45Z", "type": "paper_close"}
