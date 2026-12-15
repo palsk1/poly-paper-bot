@@ -112308,3 +112308,5 @@
 {"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXARMOMINF-26DEC15-T2.2", "track": "kalshi_patient", "ts": "2026-12-15T05:49:43Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXGOLDW-26DEC1817-T3834.99", "track": "kalshi_patient", "ts": "2026-12-15T05:49:43Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXEPLTOTAL-26DEC19LEEFUL-6", "track": "kalshi_patient", "ts": "2026-12-15T05:49:43Z", "type": "kpatient_order"}
+{"outcome": "No", "pnl": 0.1375, "price": 0.988, "reason": "take profit (now 99c), book", "title": "Will the price of Solana be between $60 and $70 on December 15?", "token": "1199427972449817373843214228370618364996912747958368789330812162676455638529", "track": "endgame_sell98", "ts": "2026-12-15T05:50:53Z", "type": "paper_close"}
+{"fee": 0.0014, "outcome": "No", "price": 0.971, "shares": 5, "title": "Will Ethereum dip to $1,200 on December 15?", "token": "752611164407686669728587637465743349071367650478528790053725592254253367297", "track": "endgame_sell98", "ts": "2026-12-15T05:52:12Z", "type": "paper_buy"}
