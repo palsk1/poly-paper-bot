@@ -113527,3 +113527,4 @@
 {"filled": 10.0, "pnl": 0.47, "price": 0.953, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC150545-45", "track": "kc_maker_mid_fast", "ts": "2026-12-15T10:47:35Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.1, "price": 0.99, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC150545-45", "track": "kc_maker_mid_fast", "ts": "2026-12-15T10:47:35Z", "type": "kmaker_fill"}
 {"filled": 10.0, "price": 0.92, "side": "no", "through": false, "ticker": "KXATPCHALLENGERMATCH-26DEC15CHOALVA-CHO", "track": "kalshi_patient", "ts": "2026-12-15T10:47:37Z", "type": "kpatient_fill"}
+{"pnl": 6.65, "side": "yes", "ticker": "KXWTACHALLENGERMATCH-26DEC15RISIAT-RIS", "track": "tennis_set", "ts": "2026-12-15T10:52:23Z", "type": "econ_settle"}
