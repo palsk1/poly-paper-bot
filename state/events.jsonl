@@ -115426,3 +115426,5 @@
 {"filled": 24.0, "pnl": 1.152, "price": 0.952, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC151630-30", "track": "kc_maker_pct", "ts": "2026-12-15T21:32:10Z", "type": "kmaker_fill"}
 {"filled": 23.0, "pnl": 0.092, "price": 0.996, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC151630-30", "track": "kc_maker_pct", "ts": "2026-12-15T21:32:10Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC151630-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-15T21:32:10Z", "type": "kmaker_fill"}
+{"fee": 0.0613, "outcome": "Ravens", "price": 0.43, "shares": 5, "title": "Ravens vs. Steelers", "token": "900847879095194294362100873866992590332044347818722343031180932709944918016", "track": "w_rabbitfoot1", "ts": "2026-12-15T21:35:34Z", "type": "paper_buy"}
+{"fee": 0.0613, "outcome": "Ravens", "price": 0.43, "shares": 5, "title": "Ravens vs. Steelers", "token": "900847879095194294362100873866992590332044347818722343031180932709944918016", "track": "wb_rabbitfoot1", "ts": "2026-12-15T21:35:34Z", "type": "paper_buy"}
