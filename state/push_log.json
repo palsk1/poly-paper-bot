@@ -147,23 +147,11 @@
   },
   "2026-12-15": {
    "failed": 0,
-   "muted": 24,
-   "sent": 3
+   "muted": 25,
+   "sent": 5
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[kc_maker_mid_fast] FLIP: a late favorite lost ($-9.90)",
-   "track": "kc_maker_mid_fast",
-   "ts": "2026-12-04T16:03:51Z"
-  },
-  {
-   "result": "sent",
-   "title": "[endgame_sell98] FLIP: a 'sure thing' lost ($-4.90)",
-   "track": null,
-   "ts": "2026-12-04T23:23:27Z"
-  },
   {
    "result": "sent",
    "title": "[endgame_sell98] FLIP: a 'sure thing' lost ($-4.80)",
@@ -1351,6 +1339,18 @@
    "title": "[kc_maker_fxmetal_nolast] FLIP: a late favorite lost ($-9.80)",
    "track": "kc_maker_fxmetal_nolast",
    "ts": "2026-12-15T04:31:59Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_fxmetal] FLIP: a late favorite lost ($-9.70)",
+   "track": "kc_maker_fxmetal",
+   "ts": "2026-12-15T05:16:41Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_fxmetal_nolast] FLIP: a late favorite lost ($-9.70)",
+   "track": "kc_maker_fxmetal_nolast",
+   "ts": "2026-12-15T05:16:41Z"
   }
  ]
 }
