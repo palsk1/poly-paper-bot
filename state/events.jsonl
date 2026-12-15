@@ -114864,3 +114864,7 @@
 {"fee": 0.0225, "outcome": "No", "price": 0.9, "shares": 5, "title": "Will Tesla (TSLA) close above $370 on December 15?", "token": "460676839678460056273026412908621027045406967835442205996720349033076359169", "track": "stock_no", "ts": "2026-12-15T18:57:34Z", "type": "paper_buy"}
 {"minutes_left": 2.4, "price": 0.969, "queue": 3.0, "shares": 10, "side": "no", "ticker": "KXDOGE15M-26DEC151400-00", "track": "kc_maker", "ts": "2026-12-15T18:57:37Z", "type": "kmaker_order"}
 {"minutes_left": 2.4, "price": 0.969, "queue": 3.0, "shares": 23, "side": "no", "ticker": "KXDOGE15M-26DEC151400-00", "track": "kc_maker_pct", "ts": "2026-12-15T18:57:37Z", "type": "kmaker_order"}
+{"filled": 10.0, "pnl": 0.37, "price": 0.96, "side": "yes", "through": false, "ticker": "KXNATGAS15M-26DEC151400-00", "track": "kc_take_natgas", "ts": "2026-12-15T19:02:29Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.31, "price": 0.969, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC151400-00", "track": "kc_maker", "ts": "2026-12-15T19:02:38Z", "type": "kmaker_fill"}
+{"filled": 23.0, "pnl": 0.713, "price": 0.969, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC151400-00", "track": "kc_maker_pct", "ts": "2026-12-15T19:02:38Z", "type": "kmaker_fill"}
+{"filled": 10.0, "price": 0.91, "side": "yes", "through": true, "ticker": "KXINXU-26DEC15H1400-T6924.9999", "track": "kalshi_patient", "ts": "2026-12-15T19:02:40Z", "type": "kpatient_fill"}
