@@ -111899,3 +111899,6 @@
 {"kind": "other", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXSTEAMTOPSELLER-26DEC15-STE", "track": "kalshi_patient", "ts": "2026-12-15T03:43:29Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.97, "shares": 10, "side": "yes", "ticker": "KXAPTROT-26DEC1708-T1750", "track": "kalshi_patient", "ts": "2026-12-15T03:43:29Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXLOWTDC-26DEC15-B42.5", "track": "kalshi_patient", "ts": "2026-12-15T03:43:29Z", "type": "kpatient_order"}
+{"outcome": "No", "pnl": 0.1073, "price": 0.983, "reason": "take profit (now 99c), book", "title": "Will Kyle Davis win The Voice: Season 30?", "token": "31458739671184843826695441475764826730866595814055122442029717505625511342442", "track": "endgame_sell98", "ts": "2026-12-15T03:44:12Z", "type": "paper_close"}
+{"outcome": "No", "pnl": 0.0974, "price": 0.983, "reason": "take profit (now 99c), book", "title": "Will Bitcoin dip to $44,000 on December 14?", "token": "726691015271250799979503710443353665729947895332305225445105484602605043713", "track": "endgame_sell98", "ts": "2026-12-15T03:44:13Z", "type": "paper_close"}
+{"filled": 10.0, "price": 0.95, "side": "no", "through": true, "ticker": "KXDIESELD-26DEC15-T5.220", "track": "kalshi_patient", "ts": "2026-12-15T03:44:53Z", "type": "kpatient_fill"}
