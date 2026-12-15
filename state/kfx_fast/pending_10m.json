@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-15T02:59:22Z",
- "last_window": "2026-12-15T03:00:00Z",
- "looks": 20156,
+ "last_look": "2026-12-15T03:14:16Z",
+ "last_window": "2026-12-15T03:15:00Z",
+ "looks": 20190,
  "orders": {
   "KXBNB15M-26DEC142130-30": {
    "ask": 0.96,
@@ -66,6 +66,27 @@
    "ticker": "KXBTC15M-26DEC142145-45",
    "title": "BTC price up in next 15 mins? (Target Price: $45,615.56)"
   },
+  "KXBTC15M-26DEC142215-15": {
+   "ask": 0.992,
+   "bid": 0.991,
+   "close": "2026-12-15T03:15:00Z",
+   "cost": 9.91,
+   "fast": true,
+   "front": false,
+   "minutes_left": 3.0,
+   "outcome": "yes",
+   "placed": "2026-12-15T03:12:08Z",
+   "price": 0.991,
+   "queue": 2003.82,
+   "series": "KXBTC15M",
+   "shares": 10,
+   "side": "yes",
+   "spot_z": 3.24,
+   "spot_z_usd": 2.35,
+   "strike": 45221.08,
+   "ticker": "KXBTC15M-26DEC142215-15",
+   "title": "BTC price up in next 15 mins? (Target Price: $45,221.08)"
+  },
   "KXDOGE15M-26DEC142045-45": {
    "ask": 0.999,
    "bid": 0.998,
@@ -108,26 +129,26 @@
    "ticker": "KXDOGE15M-26DEC142100-00",
    "title": "DOGE price up in next 15 mins? (Target Price: $0.0456277)"
   },
-  "KXETH15M-26DEC141915-15": {
-   "ask": 0.997,
-   "bid": 0.996,
-   "close": "2026-12-15T00:15:00Z",
-   "cost": 9.96,
+  "KXDOGE15M-26DEC142215-15": {
+   "ask": 0.999,
+   "bid": 0.998,
+   "close": "2026-12-15T03:15:00Z",
+   "cost": 9.98,
    "fast": true,
    "front": false,
-   "minutes_left": 1.85,
+   "minutes_left": 2.36,
    "outcome": "yes",
-   "placed": "2026-12-15T00:13:14Z",
-   "price": 0.996,
-   "queue": 5620.51,
-   "series": "KXETH15M",
+   "placed": "2026-12-15T03:12:44Z",
+   "price": 0.998,
+   "queue": 934.08,
+   "series": "KXDOGE15M",
    "shares": 10,
    "side": "yes",
-   "spot_z": 3.03,
-   "spot_z_usd": 2.32,
-   "strike": 1383.2,
-   "ticker": "KXETH15M-26DEC141915-15",
-   "title": "ETH price up in next 15 mins? (Target Price: $1,383.20)"
+   "spot_z": 3.01,
+   "spot_z_usd": 2.58,
+   "strike": 0.045525,
+   "ticker": "KXDOGE15M-26DEC142215-15",
+   "title": "DOGE price up in next 15 mins? (Target Price: $0.0455250)"
   },
   "KXETH15M-26DEC141945-45": {
    "ask": 0.999,
