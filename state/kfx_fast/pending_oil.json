@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-15T18:59:12Z",
- "last_window": "2026-12-15T19:00:00Z",
- "looks": 25687,
+ "last_look": "2026-12-15T19:14:05Z",
+ "last_window": "2026-12-15T19:15:00Z",
+ "looks": 25721,
  "orders": {
   "KXBRENT15M-26DEC151130-30": {
    "ask": 0.99,
@@ -129,26 +129,26 @@
    "ticker": "KXBRENT15M-26DEC151345-45",
    "title": "Brent Crude Oil price up in next 15 mins? (Target Price: $81.74)"
   },
-  "KXINX15M-26DEC151115-15": {
+  "KXBRENT15M-26DEC151415-15": {
    "ask": 0.99,
    "bid": 0.98,
-   "close": "2026-12-15T16:15:00Z",
+   "close": "2026-12-15T19:15:00Z",
    "cost": 9.8,
    "fast": true,
    "front": false,
-   "kalshi_z": 2.69,
-   "minutes_left": 5.49,
+   "kalshi_z": 2.38,
+   "minutes_left": 4.56,
    "outcome": "yes",
-   "placed": "2026-12-15T16:09:35Z",
+   "placed": "2026-12-15T19:10:26Z",
    "price": 0.98,
-   "queue": 3019.0,
-   "series": "KXINX15M",
+   "queue": 1175.32,
+   "series": "KXBRENT15M",
    "shares": 10,
    "side": "yes",
    "spot_z": null,
-   "strike": 6943.48,
-   "ticker": "KXINX15M-26DEC151115-15",
-   "title": "S&P 500 price up in the next 15 mins? (Target price: $6,943.48)"
+   "strike": 81.61,
+   "ticker": "KXBRENT15M-26DEC151415-15",
+   "title": "Brent Crude Oil price up in next 15 mins? (Target Price: $81.61)"
   },
   "KXWTI15M-26DEC151130-30": {
    "ask": 0.989,
@@ -296,6 +296,27 @@
    "strike": 75.27,
    "ticker": "KXWTI15M-26DEC151400-00",
    "title": "WTI Oil price up in next 15 mins? (Target Price: $75.27)"
+  },
+  "KXWTI15M-26DEC151415-15": {
+   "ask": 0.992,
+   "bid": 0.99,
+   "close": "2026-12-15T19:15:00Z",
+   "cost": 9.9,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.33,
+   "minutes_left": 3.36,
+   "outcome": "yes",
+   "placed": "2026-12-15T19:11:43Z",
+   "price": 0.99,
+   "queue": 215.15,
+   "series": "KXWTI15M",
+   "shares": 10,
+   "side": "yes",
+   "spot_z": null,
+   "strike": 75.47,
+   "ticker": "KXWTI15M-26DEC151415-15",
+   "title": "WTI Oil price up in next 15 mins? (Target Price: $75.47)"
   }
  }
 }
