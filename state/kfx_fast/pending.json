@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-15T22:44:22Z",
- "last_window": "2026-12-15T22:45:00Z",
- "looks": 34939,
+ "last_look": "2026-12-15T22:59:17Z",
+ "last_window": "2026-12-15T23:00:00Z",
+ "looks": 34972,
  "orders": {
   "KXAUDUSD15M-26DEC151730-30": {
    "ask": 0.96,
@@ -569,27 +569,6 @@
    "strike": 1.44114,
    "ticker": "KXUSDCAD15M-26DEC151730-30",
    "title": "USD/CAD price up in next 15 mins? (Target price: 1.44114)"
-  },
-  "KXUSDJPY15M-26DEC151500-30": {
-   "ask": 0.99,
-   "bid": 0.97,
-   "close": "2026-12-15T20:00:00Z",
-   "cost": 9.8,
-   "fast": true,
-   "front": true,
-   "kalshi_z": 2.52,
-   "minutes_left": 1.46,
-   "outcome": "no",
-   "placed": "2026-12-15T19:58:51Z",
-   "price": 0.98,
-   "queue": 0,
-   "series": "KXUSDJPY15M",
-   "shares": 10,
-   "side": "no",
-   "spot_z": null,
-   "strike": 161.79,
-   "ticker": "KXUSDJPY15M-26DEC151500-30",
-   "title": "USD/JPY price up in next 15 mins? (Target price: 161.790)"
   },
   "KXUSDJPY15M-26DEC151515-30": {
    "ask": 0.98,
