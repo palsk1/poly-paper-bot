@@ -112672,3 +112672,5 @@
 {"minutes_left": 2.39, "price": 0.971, "queue": 0, "shares": 19, "side": "no", "ticker": "KXXRP15M-26DEC150200-00", "track": "kc_maker_pct", "ts": "2026-12-15T06:57:44Z", "type": "kmaker_order"}
 {"filled": 1.38, "price": 0.95, "side": "no", "through": true, "ticker": "KXBTC-26DEC1517-B45375", "track": "kalshi_patient", "ts": "2026-12-15T06:57:50Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.97, "side": "no", "through": true, "ticker": "KXLLM1-26DEC21-OPEN", "track": "kalshi_patient", "ts": "2026-12-15T06:57:52Z", "type": "kpatient_fill"}
+{"outcome": "No", "pnl": -1.6611, "price": 0.0, "reason": "resolved", "title": "Will Bitcoin dip to $44,000 on December 15?", "token": "588258372829014988085736476975734409487217551952007520370828197048862375937", "track": "w_tokor", "ts": "2026-12-15T06:58:33Z", "type": "paper_close"}
+{"outcome": "No", "pnl": -1.6611, "price": 0.0, "reason": "resolved", "title": "Will Bitcoin dip to $44,000 on December 15?", "token": "588258372829014988085736476975734409487217551952007520370828197048862375937", "track": "wb_tokor", "ts": "2026-12-15T06:58:33Z", "type": "paper_close"}
