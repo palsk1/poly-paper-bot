@@ -114412,3 +114412,4 @@
 {"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXCOPPER15M-26DEC151115-15", "track": "kc_maker_fxmetal_nolast", "ts": "2026-12-15T16:16:43Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.56, "price": 0.94, "side": "no", "through": false, "ticker": "KXNATGAS15M-26DEC151115-15", "track": "kc_take_natgas", "ts": "2026-12-15T16:16:43Z", "type": "kmaker_fill"}
 {"player": "Federico Iannaccone", "price": 0.64, "set1": "6-3", "set2_games": 0, "shares": 39, "ticker": "KXATPCHALLENGERMATCH-26DEC15GREIAN-IAN", "track": "tennis_set", "ts": "2026-12-15T16:16:44Z", "type": "ktennis_buy"}
+{"player": "Alex Hernandez", "price": 0.64, "set1": "7-6", "set2_games": 0, "shares": 39, "ticker": "KXATPCHALLENGERMATCH-26DEC15AGAHER-HER", "track": "tennis_set", "ts": "2026-12-15T16:22:06Z", "type": "ktennis_buy"}
