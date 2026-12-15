@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-15T00:44:14Z",
- "last_window": "2026-12-15T00:45:00Z",
- "looks": 23218,
+ "last_look": "2026-12-15T00:59:12Z",
+ "last_window": "2026-12-15T01:00:00Z",
+ "looks": 23250,
  "orders": {
   "KXBRENT15M-26DEC141800-00": {
    "ask": 0.97,
@@ -66,26 +66,26 @@
    "ticker": "KXBRENT15M-26DEC141915-15",
    "title": "Brent Crude Oil price up in next 15 mins? (Target Price: $83.02)"
   },
-  "KXWTI15M-26DEC141700-00": {
+  "KXBRENT15M-26DEC142000-00": {
    "ask": 0.99,
-   "bid": 0.989,
-   "close": "2026-12-14T22:00:00Z",
-   "cost": 9.89,
+   "bid": 0.98,
+   "close": "2026-12-15T01:00:00Z",
+   "cost": 9.8,
    "fast": true,
    "front": false,
-   "kalshi_z": 3.27,
-   "minutes_left": 5.4,
+   "kalshi_z": 2.37,
+   "minutes_left": 3.93,
    "outcome": "no",
-   "placed": "2026-12-14T21:54:52Z",
-   "price": 0.989,
-   "queue": 3956.62,
-   "series": "KXWTI15M",
+   "placed": "2026-12-15T00:56:07Z",
+   "price": 0.98,
+   "queue": 4.0,
+   "series": "KXBRENT15M",
    "shares": 10,
    "side": "no",
    "spot_z": null,
-   "strike": 76.81,
-   "ticker": "KXWTI15M-26DEC141700-00",
-   "title": "WTI Oil price up in next 15 mins? (Target Price: $76.81)"
+   "strike": 83.13,
+   "ticker": "KXBRENT15M-26DEC142000-00",
+   "title": "Brent Crude Oil price up in next 15 mins? (Target Price: $83.13)"
   },
   "KXWTI15M-26DEC141915-15": {
    "ask": 0.997,
@@ -128,6 +128,27 @@
    "strike": 76.65,
    "ticker": "KXWTI15M-26DEC141930-30",
    "title": "WTI Oil price up in next 15 mins? (Target Price: $76.65)"
+  },
+  "KXWTI15M-26DEC142000-00": {
+   "ask": 0.984,
+   "bid": 0.983,
+   "close": "2026-12-15T01:00:00Z",
+   "cost": 9.83,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.36,
+   "minutes_left": 4.67,
+   "outcome": "no",
+   "placed": "2026-12-15T00:55:37Z",
+   "price": 0.983,
+   "queue": 2481.7,
+   "series": "KXWTI15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 76.72,
+   "ticker": "KXWTI15M-26DEC142000-00",
+   "title": "WTI Oil price up in next 15 mins? (Target Price: $76.72)"
   }
  }
 }
