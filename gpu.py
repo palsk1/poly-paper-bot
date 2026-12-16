@@ -241,6 +241,280 @@ def fetch(arg=None):
             break
 
 
+# ---------------------------------------------------------------- the test (offline)
+CHIP = {"KXH100": "H100 SXM", "KXH200": "H200", "KXB200": "B200", "KXA100": "A100 SXM4", "KXRTX5090": "RTX 5090"}
+KINDS = {"WS": "weekly rungs", "W": "weekly (old)", "MON": "month-end value", "MS": "monthly average", "Q": "hit by quarter end",
+         "MAX": "hit by year end"}
+DAY = 86400
+LOOK_H = (14 * 24, 7 * 24, 3 * 24, 24, 6)      # looks: hours before the close
+
+
+def chip_kind(series):
+    for pre, c in CHIP.items():
+        if series.startswith(pre):
+            return c, series[len(pre):]
+    return None, None
+
+
+def k_fee(p):
+    return math.ceil(7 * p * (1 - p) * 100 - 1e-9) / 10000 if 0 < p < 1 else 0.0   # per contract, at 100 contracts
+
+
+def index_all():
+    """{chip: {day: value}}: gpurent's free window + web copies, plus the window saved by gpu.py fetch."""
+    import gpurent
+    idx = gpurent.index_days()
+    od = rj(ORNN, {}) or {}
+    for c, v in od.items():
+        for r in ((v.get("data") or {}).get("data") or []):
+            idx[c][r["timestamp"][:10]] = float(r["index_value"])
+    lv = rj(os.path.join(CACHE, "klive.json.gz"), {}) or {}
+    kl = collections.defaultdict(dict)
+    for e, d in lv.items():
+        det = ((d or {}).get("live_data") or {}).get("details") or {}
+        c, _ = chip_kind(e.split("-")[0])
+        if not c or det.get("interval") != "1d":
+            continue
+        for x in det.get("timeseries") or []:
+            day = str(dt.datetime.fromtimestamp(x["t"] / 1000, dt.timezone.utc).date())
+            kl[c][day] = float(x["v"])
+    for c, dd in kl.items():
+        for day, v in dd.items():
+            idx[c].setdefault(day, v)        # Ornn's own file wins; Kalshi's copy fills older days
+    return idx
+
+
+def load_k():
+    have = rj(MK, {}) or {}
+    tp = rj(os.path.join(CACHE, "ktapes.json.gz"), {}) or {}
+    ms = {}
+    for t, m in (have.get("markets") or {}).items():
+        c, k = chip_kind(m["s"])
+        if c and k in KINDS:
+            m["chip"], m["kind"] = c, k
+            ms[t] = m
+    # quotes 100 times too small (seen on other Kalshi series): repair as aim.k_load does
+    for tk, v in tp.items():
+        vals = [x for c in v["c"] for x in c[1:3] if x is not None]
+        if vals and max(vals) <= 0.0101 and v["tr"] and max(t[1] for t in v["tr"]) > 20:
+            for c in v["c"]:
+                c[1] = None if c[1] is None else round(c[1] * 100, 4)
+                c[2] = None if c[2] is None else round(c[2] * 100, 4)
+    return ms, tp
+
+
+def quote_at(v, t):
+    """Newest hourly candle ending at or before t with both sides quoted -> (bid, ask) or None."""
+    best = None
+    for c in v.get("c") or []:
+        if c[0] <= t and c[1] is not None and c[2] is not None and 0 < c[2] <= 1:
+            best = c
+    return (best[1], best[2]) if best and t - best[0] <= 6 * 3600 else None
+
+
+def traded(v, t, w=DAY):
+    return sum(r[2] for r in v.get("tr") or [] if t - w <= r[0] <= t + w)
+
+
+def walk_known(idx, chip, t):
+    """Last daily value public at t (a day's value counted from the next day 06:00 UTC, like gpurent)."""
+    import gpurent
+    kn = gpurent.known(idx.get(chip, {}), t)
+    return kn[-1] if kn else None
+
+
+def moves(idx, t, h):
+    """Log changes over h days of every chip's daily index, only days public before t."""
+    import gpurent
+    out = []
+    for c, s in idx.items():
+        kn = gpurent.known(s, t)
+        v = [math.log(x) for _, x in kn]
+        out += [v[i + h] - v[i] for i in range(len(v) - h)]
+    return out
+
+
+def chance(idx, m, t):
+    if m["kind"] not in ("WS", "W", "MON") or m.get("fl") is None:
+        return None
+    lk = walk_known(idx, m["chip"], t)
+    if not lk:
+        return None
+    h = max(1, round((m["close"] - t) / DAY))
+    mv = moves(idx, t, h)
+    if len(mv) < 30:
+        return None
+    x = lk[1]
+    return sum(1 for d in mv if x * math.exp(d) > m["fl"] + 1e-9) / len(mv)
+
+
+def looks(ms, tp, idx):
+    rows = []
+    for tk, m in ms.items():
+        v = tp.get(tk)
+        if not v:
+            continue
+        for hrs in LOOK_H:
+            t = m["close"] - hrs * 3600
+            if t < m["open"] + 3600:
+                continue
+            q = quote_at(v, t)
+            if not q:
+                continue
+            bid, ask = q
+            rows.append({"t": t, "tk": tk, "m": m, "h": hrs, "bid": bid, "ask": ask, "mid": (bid + ask) / 2,
+                         "gap": ask - bid, "vol": traded(v, t), "ch": chance(idx, m, t), "y": 1 if m["res"] == "yes" else 0})
+    return rows
+
+
+def bet(r, yes, extra=0.01, usd=10.0):
+    p = (r["ask"] if yes else 1 - r["bid"]) + extra
+    if not 0.02 <= p <= 0.98:
+        return None
+    p += k_fee(p)
+    sh = usd / p
+    win = r["y"] == 1 if yes else r["y"] == 0
+    return {"ev": r["m"]["ev"], "t": r["t"], "cost": usd, "pay": sh if win else 0.0, "tk": r["tk"], "p": p, "yes": yes}
+
+
+def show(name, bs, tries=1, log=False):
+    import exam
+    bs = [b for b in bs if b]
+    if not bs:
+        P(f"| {name} | 0 | | | | |")
+        return None
+    pnl = sum(b["pay"] - b["cost"] for b in bs)
+    card = exam.score(bs, f"Kalshi GPU bets: {name}", tries=tries, log=log, quiet=True, src="gpu.py, backtest/gpu.md")
+    won = sum(1 for b in bs if b["pay"] > 0)
+    P(f"| {name} | {len(bs)} | {won} | {len({b['ev'] for b in bs})} | ${pnl:+.2f} | ${pnl / sum(b['cost'] for b in bs) * 100:+.2f} | {card.get('verdict')} |")
+    return card
+
+
+def run(arg=None):
+    log = arg == "log"
+    ms, tp = load_k()
+    idx = index_all()
+    P(f"# Kalshi GPU bets: {len(ms)} settled markets with a yes/no result, tapes for {sum(1 for t in ms if t in tp)}")
+    by = collections.defaultdict(lambda: [0, 0, set(), 0.0, None, None])
+    for m in ms.values():
+        b = by[(m["chip"], m["kind"])]
+        b[0] += 1
+        b[1] += m["res"] == "yes"
+        b[2].add(m["ev"])
+        b[3] += m["vol"]
+        b[4] = min(b[4] or 9e9, m["close"])
+        b[5] = max(b[5] or 0, m["close"])
+    P("\n| chip | kind | markets | yes | events | contracts | first close | last close |\n|---|---|---|---|---|---|---|---|")
+    for (c, k), b in sorted(by.items()):
+        P(f"| {c} | {KINDS[k]} ({k}) | {b[0]} | {b[1]} | {len(b[2])} | {b[3]:,.0f} | {bot.iso(dt.datetime.fromtimestamp(b[4], dt.timezone.utc))[:10]} | {bot.iso(dt.datetime.fromtimestamp(b[5], dt.timezone.utc))[:10]} |")
+    tot = sum(m["vol"] for m in ms.values())
+    P(f"\ncontracts traded in all: {tot:,.0f}")
+    # does our index reproduce the settle value? (weekly / month-end, value known on the close day)
+    chk = []
+    for m in ms.values():
+        if m["kind"] in ("WS", "W", "MON") and m.get("ev_val") not in (None, ""):
+            d = dt.datetime.fromtimestamp(m["close"], dt.timezone.utc).date()
+            try:
+                ev_v = float(re.sub(r"[^0-9.]", "", str(m["ev_val"])))
+            except ValueError:
+                continue
+            for dd in (d, d + dt.timedelta(1)):
+                v = idx.get(m["chip"], {}).get(str(dd))
+                if v:
+                    chk.append((m["ev"], ev_v, v, str(dd) == str(d)))
+                    break
+    seen = {}
+    for e, a, b, same in chk:
+        seen[e] = (a, b)
+    if seen:
+        diffs = sorted(abs(a - b) for a, b in seen.values())
+        P(f"\nsettle value vs Ornn's free DAILY number on that date: {len(seen)} events, gap median ${diffs[len(diffs) // 2]:.2f}, "
+          f"within 5c: {sum(d <= 0.05 for d in diffs)}, over 20c: {sum(d > 0.2 for d in diffs)}")
+    rows = looks(ms, tp, idx)
+    P(f"\nlooks with a two-sided quote: {len(rows)}; gap (ask - bid) median {sorted(r['gap'] for r in rows)[len(rows) // 2] if rows else 0:.2f}; "
+      f"with zero contracts traded in the day around: {sum(r['vol'] == 0 for r in rows)}")
+    gaps = collections.Counter(min(5, int(r["gap"] * 100 // 5)) for r in rows)
+    P("gap sizes: " + ", ".join(f"{k * 5}-{k * 5 + 4}c: {v}" for k, v in sorted(gaps.items())) + " (last = 25c+)")
+    # forecast score
+    sc = [r for r in rows if r["ch"] is not None]
+    P(f"\n## Index guess vs price ({len(sc)} looks at weekly / month-end rungs)\n\n| hours left | price score | guess score | looks |\n|---|---|---|---|")
+    for h in LOOK_H:
+        rr = [r for r in sc if r["h"] == h]
+        if rr:
+            t_ = [r for r in rr if r["gap"] <= 0.10]
+            if t_:
+                P(f"| {h} (gap 10c or less) | {sum((r['mid'] - r['y']) ** 2 for r in t_) / len(t_):.3f} | {sum((r['ch'] - r['y']) ** 2 for r in t_) / len(t_):.3f} | {len(t_)} |")
+            P(f"| {h} | {sum((r['mid'] - r['y']) ** 2 for r in rr) / len(rr):.3f} | {sum((r['ch'] - r['y']) ** 2 for r in rr) / len(rr):.3f} | {len(rr)} |")
+    P("\n## Rules ($10 a bet, taker price + 1c + Kalshi fee, one bet per market at its first look that fits)\n")
+    P("| rule | bets | won | events | P&L | per $100 | exam |\n|---|---|---|---|---|---|---|")
+
+    def first(sel, yes_fn):
+        out, done = [], set()
+        for r in sorted(rows, key=lambda r: r["t"]):
+            if r["tk"] in done or not sel(r):
+                continue
+            y = yes_fn(r)
+            if y is None:
+                continue
+            done.add(r["tk"])
+            out.append(bet(r, y))
+        return out
+    tries = 0
+    rules = [
+        ("guess 10c+ above the ask: buy Yes", lambda r: r["ch"] is not None and r["ch"] - r["ask"] >= 0.10, lambda r: True),
+        ("same, gap 10c or less", lambda r: r["ch"] is not None and r["gap"] <= 0.10 and r["ch"] - r["ask"] >= 0.10, lambda r: True),
+        ("same, gap 10c or less, traded that day", lambda r: r["ch"] is not None and r["gap"] <= 0.10 and r["vol"] > 0 and r["ch"] - r["ask"] >= 0.10, lambda r: True),
+        ("same, weekly rungs only", lambda r: r["ch"] is not None and r["gap"] <= 0.10 and r["vol"] > 0 and r["m"]["kind"] == "WS" and r["ch"] - r["ask"] >= 0.10, lambda r: True),
+        ("same, month-end only", lambda r: r["ch"] is not None and r["gap"] <= 0.10 and r["vol"] > 0 and r["m"]["kind"] == "MON" and r["ch"] - r["ask"] >= 0.10, lambda r: True),
+        ("same, 3+ days out", lambda r: r["ch"] is not None and r["gap"] <= 0.10 and r["vol"] > 0 and r["h"] >= 72 and r["ch"] - r["ask"] >= 0.10, lambda r: True),
+        ("same, under 3 days", lambda r: r["ch"] is not None and r["gap"] <= 0.10 and r["vol"] > 0 and r["h"] < 72 and r["ch"] - r["ask"] >= 0.10, lambda r: True),
+        ("guess 10c+ below the bid: buy No, gap 10c or less, traded", lambda r: r["ch"] is not None and r["gap"] <= 0.10 and r["vol"] > 0 and r["bid"] - r["ch"] >= 0.10, lambda r: False),
+        ("guess 10c+ below the bid: buy No", lambda r: r["ch"] is not None and r["bid"] - r["ch"] >= 0.10, lambda r: False),
+        ("guess 20c+ off, either side", lambda r: r["ch"] is not None and (r["ch"] - r["ask"] >= 0.2 or r["bid"] - r["ch"] >= 0.2), lambda r: r["ch"] > r["mid"]),
+        ("guess 10c+ off, last 24 h only", lambda r: r["ch"] is not None and r["h"] <= 24 and (r["ch"] - r["ask"] >= 0.1 or r["bid"] - r["ch"] >= 0.1), lambda r: r["ch"] > r["mid"]),
+        ("always Yes (first look)", lambda r: True, lambda r: True),
+        ("always No (first look)", lambda r: True, lambda r: False),
+    ]
+    for lo, hi in ((0.02, 0.15), (0.15, 0.40), (0.40, 0.60), (0.60, 0.85), (0.85, 0.98)):
+        rules.append((f"Yes at {lo * 100:.0f}-{hi * 100:.0f}c, 3 days out", lambda r, lo=lo, hi=hi: r["h"] == 72 and lo <= r["ask"] < hi, lambda r: True))
+        rules.append((f"No where Yes is {lo * 100:.0f}-{hi * 100:.0f}c, 3 days out", lambda r, lo=lo, hi=hi: r["h"] == 72 and lo <= r["bid"] < hi, lambda r: False))
+    for k in ("WS", "MON", "MS"):
+        rules.append((f"always No, {KINDS[k]}, 3 days out", lambda r, k=k: r["h"] == 72 and r["m"]["kind"] == k, lambda r: False))
+    tries = len(rules)
+    keep = {}
+    for name, sel, yf in rules:
+        bs = first(sel, yf)
+        keep[name] = bs
+        show(name, bs, tries=tries, log=log and name in ("same, gap 10c or less, traded that day", "guess 10c+ below the bid: buy No, gap 10c or less, traded"))
+    main = [b for b in keep["same, gap 10c or less, traded that day"] if b]
+    P("\n## The lead (guess 10c+ above the ask, gap 10c or less, traded that day) split up\n")
+    for lab, f in (("by chip", lambda b: ms[b["tk"]]["chip"]), ("by settle month", lambda b: dt.datetime.fromtimestamp(ms[b["tk"]]["close"], dt.timezone.utc).strftime("%Y-%m")),
+                   ("by price paid", lambda b: f"{int(b['p'] * 10) * 10}-{int(b['p'] * 10) * 10 + 9}c")):
+        g = collections.defaultdict(list)
+        for b in main:
+            g[f(b)].append(b)
+        P(f"{lab}: " + "; ".join(f"{k} {len(v)} bets ${sum(x['pay'] - x['cost'] for x in v):+.0f}" for k, v in sorted(g.items())))
+    ev = collections.defaultdict(float)
+    for b in main:
+        ev[b["ev"]] += b["pay"] - b["cost"]
+    top = sorted(ev.items(), key=lambda x: -x[1])
+    P("best events: " + ", ".join(f"{e} ${v:+.0f}" for e, v in top[:8]))
+    P("worst events: " + ", ".join(f"{e} ${v:+.0f}" for e, v in top[-5:]))
+    tot = sum(ev.values())
+    P(f"total ${tot:+.0f}; without the best 5 events ${tot - sum(v for _, v in top[:5]):+.0f}")
+    half = sorted(main, key=lambda b: b["t"])
+    mid = half[len(half) // 2]["t"] if half else 0
+    for lab, hh in (("first half", [b for b in main if b["t"] < mid]), ("second half", [b for b in main if b["t"] >= mid])):
+        if hh:
+            P(f"{lab}: {len(hh)} bets ${sum(b['pay'] - b['cost'] for b in hh):+.0f} (${sum(b['pay'] - b['cost'] for b in hh) / sum(b['cost'] for b in hh) * 100:+.2f} per $100)")
+    # biggest moves of the index week to week: how jumpy is it?
+    P("\n## How jumpy the daily index is (all chips, free history)\n")
+    for h in (1, 3, 7):
+        mv = sorted(abs(x) for x in moves(idx, 2 ** 40, h))
+        if mv:
+            P(f"- {h} day(s): middle move {(math.exp(mv[len(mv) // 2]) - 1) * 100:.1f} in 100, 1 in 10 moves bigger than {(math.exp(mv[int(len(mv) * .9)]) - 1) * 100:.1f} in 100 ({len(mv)} moves)")
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "look"
-    {"look": look, "fetch": fetch}.get(cmd, look)(" ".join(sys.argv[2:]) or None)
+    {"look": look, "fetch": fetch, "run": run}.get(cmd, look)(" ".join(sys.argv[2:]) or None)
