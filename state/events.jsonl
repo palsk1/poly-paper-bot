@@ -118737,3 +118737,11 @@
 {"minutes_left": 2.8, "price": 0.952, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC160945-45", "track": "kc_maker_safe", "ts": "2026-12-16T14:42:17Z", "type": "kmaker_order"}
 {"minutes_left": 2.8, "price": 0.952, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC160945-45", "track": "kc_maker_mid", "ts": "2026-12-16T14:42:17Z", "type": "kmaker_order"}
 {"minutes_left": 2.8, "price": 0.952, "queue": 0, "shares": 24, "side": "yes", "ticker": "KXXRP15M-26DEC160945-45", "track": "kc_maker_pct", "ts": "2026-12-16T14:42:17Z", "type": "kmaker_order"}
+{"outcome": "Yes", "pnl": 0.7436, "price": 1.0, "reason": "resolved", "title": "Will Ethereum dip to $1,350 on December 16?", "token": "601778176483602602543896275469626178992730216834235030836511889082984431616", "track": "w_tokor", "ts": "2026-12-16T14:43:12Z", "type": "paper_close"}
+{"minutes_left": 1.04, "price": 0.983, "queue": 3709.26, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC160945-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-16T14:43:58Z", "type": "kmaker_order"}
+{"minutes_left": 1.04, "price": 0.953, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXDOGE15M-26DEC160945-45", "track": "kc_maker", "ts": "2026-12-16T14:43:58Z", "type": "kmaker_order"}
+{"minutes_left": 1.04, "price": 0.953, "queue": 0, "shares": 24, "side": "yes", "ticker": "KXDOGE15M-26DEC160945-45", "track": "kc_maker_pct", "ts": "2026-12-16T14:43:58Z", "type": "kmaker_order"}
+{"minutes_left": 1.04, "price": 0.997, "queue": 1178.5, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC160945-45", "track": "kc_maker", "ts": "2026-12-16T14:43:58Z", "type": "kmaker_order"}
+{"minutes_left": 1.04, "price": 0.997, "queue": 1178.5, "shares": 22, "side": "yes", "ticker": "KXETH15M-26DEC160945-45", "track": "kc_maker_pct", "ts": "2026-12-16T14:43:59Z", "type": "kmaker_order"}
+{"minutes_left": 1.04, "price": 0.991, "queue": 96.49, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC160945-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-16T14:44:01Z", "type": "kmaker_order"}
+{"minutes_left": 1.04, "price": 0.993, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC160945-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-16T14:44:01Z", "type": "kmaker_order"}
