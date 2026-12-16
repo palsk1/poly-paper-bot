@@ -116181,3 +116181,5 @@
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC152000-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-16T01:05:06Z", "type": "kmaker_fill"}
 {"pnl": 0.68, "price": 0.93, "shares": 10.0, "side": "yes", "ticker": "KXNCAAMBTOTAL-26DEC15SIEMONM-146", "track": "kalshi_patient", "ts": "2026-12-16T01:05:15Z", "type": "kpatient_result"}
 {"outcome": "No", "pnl": -0.6557, "price": 0.0, "reason": "resolved", "title": "Will Trump say \"Iran\" during his G20 press conference?", "token": "570219790520464040154784537477705578237484918516666433934877089409517223937", "track": "word_no", "ts": "2026-12-16T01:06:00Z", "type": "paper_close"}
+{"filled": 10.0, "pnl": 0.1, "price": 0.99, "side": "yes", "through": true, "ticker": "KXTEMPLAXHS-26DEC1520-T66.99", "track": "kc_maker_temp", "ts": "2026-12-16T01:11:32Z", "type": "kmaker_fill"}
+{"minutes_left": 3.35, "price": 0.998, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXNEAR15M-26DEC152015-15", "track": "kc_maker_safe_usd_new", "ts": "2026-12-16T01:11:42Z", "type": "kmaker_order"}
