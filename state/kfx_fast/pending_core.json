@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-16T08:14:08Z",
- "last_window": "2026-12-16T08:15:00Z",
- "looks": 17420,
+ "last_look": "2026-12-16T08:29:07Z",
+ "last_window": "2026-12-16T08:30:00Z",
+ "looks": 17454,
  "orders": {
   "KXAUDUSD15M-26DEC160100-30": {
    "ask": 0.99,
@@ -87,27 +87,6 @@
    "ticker": "KXEURUSD15M-26DEC160315-30",
    "title": "EUR/USD price up in next 15 mins? (Target price: 1.07379)"
   },
-  "KXGBPUSD15M-26DEC160030-30": {
-   "ask": 0.98,
-   "bid": 0.95,
-   "close": "2026-12-16T05:30:00Z",
-   "cost": 9.6,
-   "fast": true,
-   "front": true,
-   "kalshi_z": 2.31,
-   "minutes_left": 3.9,
-   "outcome": "no",
-   "placed": "2026-12-16T05:26:09Z",
-   "price": 0.96,
-   "queue": 0,
-   "series": "KXGBPUSD15M",
-   "shares": 10,
-   "side": "no",
-   "spot_z": null,
-   "strike": 1.28166,
-   "ticker": "KXGBPUSD15M-26DEC160030-30",
-   "title": "GBP/USD price up in next 15 mins? (Target price: 1.28166)"
-  },
   "KXGBPUSD15M-26DEC160100-30": {
    "ask": 0.99,
    "bid": 0.98,
@@ -150,26 +129,26 @@
    "ticker": "KXGBPUSD15M-26DEC160115-30",
    "title": "GBP/USD price up in next 15 mins? (Target price: 1.28135)"
   },
-  "KXGOLD15M-26DEC160030-30": {
-   "ask": 0.992,
-   "bid": 0.991,
-   "close": "2026-12-16T05:30:00Z",
-   "cost": 9.91,
+  "KXGBPUSD15M-26DEC160330-30": {
+   "ask": 0.99,
+   "bid": 0.98,
+   "close": "2026-12-16T08:30:00Z",
+   "cost": 9.8,
    "fast": true,
    "front": false,
-   "kalshi_z": 2.58,
-   "minutes_left": 2.93,
-   "outcome": "no",
-   "placed": "2026-12-16T05:27:13Z",
-   "price": 0.991,
-   "queue": 9087.22,
-   "series": "KXGOLD15M",
+   "kalshi_z": 2.35,
+   "minutes_left": 2.99,
+   "outcome": "yes",
+   "placed": "2026-12-16T08:27:15Z",
+   "price": 0.98,
+   "queue": 939.14,
+   "series": "KXGBPUSD15M",
    "shares": 10,
-   "side": "no",
+   "side": "yes",
    "spot_z": null,
-   "strike": 3693.17,
-   "ticker": "KXGOLD15M-26DEC160030-30",
-   "title": "Gold price up in next 15 mins? (Target Price: $3,693.17)"
+   "strike": 1.27698,
+   "ticker": "KXGBPUSD15M-26DEC160330-30",
+   "title": "GBP/USD price up in next 15 mins? (Target price: 1.27698)"
   },
   "KXGOLD15M-26DEC160215-15": {
    "ask": 0.993,
