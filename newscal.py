@@ -3,10 +3,23 @@
 our warning system"). PAPER ONLY, reads public pages.
 
     python3 newscal.py try            # probe nfx_newscal_try: which free calendar sources answer from Actions
+    python3 newscal.py fetch          # probe nfx_newscal_fetch: FXStreet's calendar (high + medium impact, with
+                                      # actual / forecast), 1 Jan 2025 to tomorrow -> bt_cache/nf/news/fxstreet.json.gz
+
+Sources checked from Actions 16 Dec: FXStreet's calendar API answers (needs a fxstreet.com Referer), faireconomy only
+has this week, ForexFactory / Investing / Myfxbook / DailyFX / BLS answer 403, TradingEconomics' guest key is gone.
 """
+import datetime as dt
+import gzip
 import json
+import os
 import sys
+import time
 import urllib.request
+
+OUT = "bt_cache/nf/news/fxstreet.json.gz"
+FXS = "https://calendar-api.fxstreet.com/en/api/v1/eventDates/{a}/{b}?volatilities={v}"
+FXH = {"Referer": "https://www.fxstreet.com/", "Origin": "https://www.fxstreet.com"}
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 
@@ -47,5 +60,36 @@ def tryall():
             print(f"{name}: FAIL {type(e).__name__} {str(e)[:150]}", flush=True)
 
 
+def fetch():
+    os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    rows = {}
+    if os.path.exists(OUT):
+        rows = {r["id"]: r for r in json.load(gzip.open(OUT, "rt"))}
+    d = dt.datetime(2025, 1, 1, tzinfo=dt.timezone.utc)
+    end = dt.datetime.now(dt.timezone.utc) + dt.timedelta(days=2)
+    while d < end:
+        e = d + dt.timedelta(days=7)
+        for v in ("HIGH", "MEDIUM"):
+            url = FXS.format(a=d.strftime("%Y-%m-%dT%H:%M:%SZ"), b=e.strftime("%Y-%m-%dT%H:%M:%SZ"), v=v)
+            for i in range(4):
+                try:
+                    st, raw = get(url, FXH)
+                    for r in json.loads(raw):
+                        r["vol"] = v
+                        rows[r["id"]] = r
+                    break
+                except Exception as ex:
+                    print("retry", d.date(), v, ex, flush=True)
+                    time.sleep(3 + 5 * i)
+            time.sleep(0.4)
+        print(d.date(), len(rows), flush=True)
+        d = e
+    out = sorted(rows.values(), key=lambda r: r.get("dateUtc") or "")
+    json.dump(out, gzip.open(OUT, "wt"))
+    print("saved", len(out), "events; keys:", sorted(out[0].keys()) if out else None)
+    for r in out[-5:]:
+        print(json.dumps(r)[:400])
+
+
 if __name__ == "__main__":
-    {"try": tryall}[sys.argv[1] if len(sys.argv) > 1 else "try"]()
+    {"try": tryall, "fetch": fetch}[sys.argv[1] if len(sys.argv) > 1 else "try"]()
