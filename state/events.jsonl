@@ -118992,3 +118992,5 @@
 {"kind": "sports", "price": 0.94, "shares": 10, "side": "yes", "ticker": "KXNCAAMB1HTOTAL-26DEC16MEMTEX-60", "track": "kalshi_patient", "ts": "2026-12-16T15:48:51Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXEFLCHAMPIONSHIPTOTAL-26DEC19NORWOL-6", "track": "kalshi_patient", "ts": "2026-12-16T15:48:51Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXNFLRECYDSPROT-26DEC17SFLAC-LACQJOHNSTON1-100", "track": "kalshi_patient", "ts": "2026-12-16T15:48:51Z", "type": "kpatient_order"}
+{"fee": 0.0623, "outcome": "Over", "price": 0.53, "shares": 5, "title": "Helmond Sport vs. Jong AZ Alkmaar: O/U 3.5", "token": "819070481060187082811136704847581046902990832831580224642245473536741212160", "track": "w_rabbitfoot1", "ts": "2026-12-16T15:50:48Z", "type": "paper_buy"}
+{"fee": 0.0623, "outcome": "Over", "price": 0.53, "shares": 5, "title": "Helmond Sport vs. Jong AZ Alkmaar: O/U 3.5", "token": "819070481060187082811136704847581046902990832831580224642245473536741212160", "track": "wb_rabbitfoot1", "ts": "2026-12-16T15:50:48Z", "type": "paper_buy"}
