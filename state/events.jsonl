@@ -119829,3 +119829,5 @@
 {"minutes_left": 3.22, "price": 0.973, "queue": 21.0, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC161515-15", "track": "kc_maker_safe", "ts": "2026-12-16T20:11:50Z", "type": "kmaker_order"}
 {"minutes_left": 3.22, "price": 0.973, "queue": 21.0, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC161515-15", "track": "kc_maker_mid", "ts": "2026-12-16T20:11:50Z", "type": "kmaker_order"}
 {"minutes_left": 3.22, "price": 0.973, "queue": 21.0, "shares": 23, "side": "yes", "ticker": "KXSOL15M-26DEC161515-15", "track": "kc_maker_pct", "ts": "2026-12-16T20:11:50Z", "type": "kmaker_order"}
+{"fee": 0.0625, "outcome": "Under", "price": 0.51, "shares": 5, "title": "South Alabama vs. Fresno State: O/U 55.5", "token": "778559947737276510988008065732221765702379176189523166982080447848481030145", "track": "w_0x448861", "ts": "2026-12-16T20:12:42Z", "type": "paper_buy"}
+{"fee": 0.0625, "outcome": "Under", "price": 0.51, "shares": 5, "title": "South Alabama vs. Fresno State: O/U 55.5", "token": "778559947737276510988008065732221765702379176189523166982080447848481030145", "track": "wb_0x448861", "ts": "2026-12-16T20:12:42Z", "type": "paper_buy"}
