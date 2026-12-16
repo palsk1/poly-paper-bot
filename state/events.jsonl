@@ -116907,3 +116907,4 @@
 {"filled": 10.0, "pnl": 0.09, "price": 0.991, "side": "yes", "through": false, "ticker": "KXXRP15M-26DEC160000-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-16T05:01:54Z", "type": "kmaker_fill"}
 {"pnl": 0.6, "price": 0.94, "shares": 10.0, "side": "no", "ticker": "KXBIGGESTQUAKE-15DEC26-7.0", "track": "kalshi_patient", "ts": "2026-12-16T05:01:56Z", "type": "kpatient_result"}
 {"pnl": 0.4, "price": 0.96, "shares": 10.0, "side": "yes", "ticker": "KXOHSENSWORNIN-26", "track": "kalshi_patient", "ts": "2026-12-16T05:01:57Z", "type": "kpatient_result"}
+{"pnl": 7.27, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26DEC15TRODEM-TRO", "track": "tennis_set", "ts": "2026-12-16T05:07:22Z", "type": "econ_settle"}
