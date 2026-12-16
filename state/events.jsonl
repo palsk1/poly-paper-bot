@@ -120160,3 +120160,12 @@
 {"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXNBA3PT-26DEC16GSWIND-GSWGSANTOS15-4", "track": "kalshi_patient", "ts": "2026-12-16T21:42:43Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXNBA3PTPROT-26DEC16CLEORL-ORLABLACK0-4", "track": "kalshi_patient", "ts": "2026-12-16T21:42:43Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.93, "shares": 10, "side": "yes", "ticker": "KXTGAW-26DEC21-T850", "track": "kalshi_patient", "ts": "2026-12-16T21:42:43Z", "type": "kpatient_order"}
+{"fee": 0.0595, "outcome": "Fresno State", "price": 0.61, "shares": 5, "title": "South Alabama vs. Fresno State", "token": "890386583658579221274822786539006388927472788387001006198331992021133164545", "track": "w_0x448861", "ts": "2026-12-16T21:45:38Z", "type": "paper_buy"}
+{"fee": 0.0595, "outcome": "Fresno State", "price": 0.61, "shares": 5, "title": "South Alabama vs. Fresno State", "token": "890386583658579221274822786539006388927472788387001006198331992021133164545", "track": "wb_0x448861", "ts": "2026-12-16T21:45:38Z", "type": "paper_buy"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXBRENT15M-26DEC161645-45", "track": "kc_maker_oil", "ts": "2026-12-16T21:46:44Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXBRENT15M-26DEC161645-45", "track": "kc_maker_oil_26", "ts": "2026-12-16T21:46:44Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.11, "price": 0.989, "side": "no", "through": true, "ticker": "KXWTI15M-26DEC161645-45", "track": "kc_maker_oil_26", "ts": "2026-12-16T21:46:44Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.27, "price": 0.97, "side": "yes", "through": false, "ticker": "KXNATGAS15M-26DEC161645-45", "track": "kc_take_natgas", "ts": "2026-12-16T21:46:44Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.33, "price": 0.967, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC161645-45", "track": "kc_maker", "ts": "2026-12-16T21:46:44Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC161645-45", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-16T21:46:44Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC161645-45", "track": "kc_maker_mid_fast", "ts": "2026-12-16T21:46:44Z", "type": "kmaker_fill"}
