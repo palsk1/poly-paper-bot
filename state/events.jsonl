@@ -118821,3 +118821,20 @@
 {"kind": "other", "price": 0.91, "shares": 10, "side": "yes", "ticker": "KXSPEECHAI-26DEC18-ALIB", "track": "kalshi_patient", "ts": "2026-12-16T14:53:23Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXVHAPRPOTUS-26DEC18-B37.0", "track": "kalshi_patient", "ts": "2026-12-16T14:53:23Z", "type": "kpatient_order"}
 {"fee": 0.0, "outcome": "No", "price": 0.86, "shares": 5, "title": "Next Russia-Ukraine senior diplomatic meeting by December 31, 2026?", "token": "59474591514363473106906618272670408137892599272308865115732202538465271725997", "track": "panic_fade_4c", "ts": "2026-12-16T15:00:40Z", "type": "paper_buy"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXEURUSD15M-26DEC161000-30", "track": "kc_maker_fxmetal", "ts": "2026-12-16T15:03:18Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXGBPUSD15M-26DEC161000-30", "track": "kc_maker_fxmetal", "ts": "2026-12-16T15:03:19Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXUSDJPY15M-26DEC161000-30", "track": "kc_maker_fxmetal", "ts": "2026-12-16T15:03:19Z", "type": "kmaker_fill"}
+{"filled": 1.56, "pnl": 0.0312, "price": 0.98, "side": "yes", "through": true, "ticker": "KXEURUSD15M-26DEC161000-30", "track": "kc_maker_fxmetal_nolast", "ts": "2026-12-16T15:03:20Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXGBPUSD15M-26DEC161000-30", "track": "kc_maker_fxmetal_nolast", "ts": "2026-12-16T15:03:20Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXUSDJPY15M-26DEC161000-30", "track": "kc_maker_fxmetal_nolast", "ts": "2026-12-16T15:03:20Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXBRENT15M-26DEC161000-00", "track": "kc_maker_oil", "ts": "2026-12-16T15:03:20Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.06, "price": 0.994, "side": "no", "through": false, "ticker": "KXWTI15M-26DEC161000-00", "track": "kc_maker_oil_26", "ts": "2026-12-16T15:03:20Z", "type": "kmaker_fill"}
+{"filled": 1.56, "pnl": 0.0312, "price": 0.98, "side": "yes", "through": true, "ticker": "KXEURUSD15M-26DEC161000-30", "track": "kc_maker_fxmetal_nosmall", "ts": "2026-12-16T15:03:20Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXGBPUSD15M-26DEC161000-30", "track": "kc_maker_fxmetal_nosmall", "ts": "2026-12-16T15:03:20Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXUSDJPY15M-26DEC161000-30", "track": "kc_maker_fxmetal_nosmall", "ts": "2026-12-16T15:03:20Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.06, "price": 0.994, "side": "yes", "through": false, "ticker": "KXGOLD15M-26DEC161000-00", "track": "kc_maker_fxmetal_nosmall", "ts": "2026-12-16T15:03:20Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXGBPUSD15M-26DEC161000-30", "track": "kc_maker_fxmetal_core", "ts": "2026-12-16T15:03:20Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXUSDJPY15M-26DEC161000-30", "track": "kc_maker_fxmetal_core", "ts": "2026-12-16T15:03:20Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "no", "through": true, "ticker": "KXETH15M-26DEC161000-00", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-16T15:03:27Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "no", "through": true, "ticker": "KXETH15M-26DEC161000-00", "track": "kc_maker_mid_fast", "ts": "2026-12-16T15:03:27Z", "type": "kmaker_fill"}
+{"filled": 10.0, "price": 0.92, "side": "yes", "through": true, "ticker": "KXINXU-26DEC16H1600-T6819.9999", "track": "kalshi_patient", "ts": "2026-12-16T15:03:27Z", "type": "kpatient_fill"}
