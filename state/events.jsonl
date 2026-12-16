@@ -120519,3 +120519,7 @@
 {"filled": 23.0, "pnl": 0.115, "price": 0.995, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC161845-45", "track": "kc_maker_pct", "ts": "2026-12-16T23:47:30Z", "type": "kmaker_fill"}
 {"filled": 23.0, "pnl": 0.184, "price": 0.992, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC161845-45", "track": "kc_maker_pct", "ts": "2026-12-16T23:47:30Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.08, "price": 0.992, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC161845-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-16T23:47:30Z", "type": "kmaker_fill"}
+{"fee": 0.0613, "outcome": "Raptors", "price": 0.43, "shares": 5, "title": "Spurs vs. Raptors", "token": "68378570667256832543413870366848617854039258854322532583959558444793942475877", "track": "sharp_pinnacle", "ts": "2026-12-16T23:51:50Z", "type": "paper_buy"}
+{"filled": 10.0, "price": 0.93, "side": "no", "through": true, "ticker": "KXBOXINGMOV-26DEC19HANEYPARO-PARO-DEC", "track": "kalshi_patient", "ts": "2026-12-16T23:51:53Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.97, "side": "no", "through": true, "ticker": "KXNBA3DPROT-26DEC16GSWIND-GSWYLENDEBORG1", "track": "kalshi_patient", "ts": "2026-12-16T23:51:53Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXNHLFIRSTGOAL-26DEC16VANANA-ANAMGRANLUND64", "track": "kalshi_patient", "ts": "2026-12-16T23:51:56Z", "type": "kpatient_fill"}
