@@ -8,7 +8,7 @@ daily settle value for free (data.ornn.com public API, no key, last ~3 months); 
     python3 gpu.py look     # probe nfx_gpu_look: every compute series, rules, settled / open markets, volume,
                             # order books, a sample event, and what Ornn's free API gives
     python3 gpu.py fetch    # probe nfx_gpu_fetch: every settled market + hourly bid / ask + every trade,
-                            # Ornn daily history of every chip -> bt_cache/nf/gpu/
+                            # Ornn daily history of every chip -> bt_cache/nf/gpu/k*.json.gz (gpurent.py owns the other files there)
     python3 gpu.py run      # offline: the tables in backtest/gpu.md
 """
 import collections
@@ -28,8 +28,8 @@ import yesno
 
 kget = yesno.kget
 CACHE = os.path.join("bt_cache", "nf", "gpu")
-MK = os.path.join(CACHE, "markets.json.gz")
-ORNN = os.path.join(CACHE, "ornn.json.gz")
+MK = os.path.join(CACHE, "kmarkets.json.gz")
+ORNN = os.path.join(CACHE, "kornn.json.gz")
 WORDS = re.compile(r"GPU|H100|H200|B200|B300|A100|5090|RTX|COMPUTE|ORNN|BLACKWELL|HOPPER", re.I)
 ORNN_API = "https://data.ornn.com/api/public-index/gpu/{}/index-history"
 CHIPS = ["H100 SXM", "H100", "H200", "H200 SXM", "B200", "B300", "A100 SXM4", "A100", "RTX 5090", "RTX PRO 6000", "5090"]
@@ -212,7 +212,7 @@ def fetch(arg=None):
         have["markets"].update(ok)
         P(f"{tk}: {len(ok)} settled, {sum(m['vol'] for m in ok.values()):.0f} contracts")
     wj(MK, have)
-    lpath = os.path.join(CACHE, "live.json.gz")
+    lpath = os.path.join(CACHE, "klive.json.gz")
     lv = rj(lpath, {}) or {}
     evs = sorted({m["ev"] for m in have["markets"].values()} - set(lv))
     def one_ev(e):
@@ -226,7 +226,7 @@ def fetch(arg=None):
     wj(lpath, lv)
     ok_ev = [e for e, d in lv.items() if "err" not in d]
     P(f"live_data: {len(ok_ev)} of {len(lv)} events answered; sample: {cut(lv[ok_ev[-1]], 1500) if ok_ev else '-'}")
-    path = os.path.join(CACHE, "tapes.json.gz")
+    path = os.path.join(CACHE, "ktapes.json.gz")
     got = rj(path, {}) or {}
     todo = [m for t, m in sorted(have["markets"].items()) if t not in got and m["vol"] > 0]
     t0 = time.time()
