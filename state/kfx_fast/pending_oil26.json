@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-16T15:29:15Z",
- "last_window": "2026-12-16T15:30:00Z",
- "looks": 26525,
+ "last_look": "2026-12-16T15:44:09Z",
+ "last_window": "2026-12-16T15:45:00Z",
+ "looks": 26559,
  "orders": {
   "KXBRENT15M-26DEC161000-00": {
    "ask": 0.99,
@@ -44,27 +44,6 @@
    "strike": 6901.05,
    "ticker": "KXINX15M-26DEC161015-15",
    "title": "S&P 500 price up in the next 15 mins? (Target price: $6,901.05)"
-  },
-  "KXWTI15M-26DEC160745-45": {
-   "ask": 0.99,
-   "bid": 0.989,
-   "close": "2026-12-16T12:45:00Z",
-   "cost": 9.89,
-   "fast": true,
-   "front": false,
-   "kalshi_z": 2.66,
-   "minutes_left": 1.98,
-   "outcome": "yes",
-   "placed": "2026-12-16T12:43:16Z",
-   "price": 0.989,
-   "queue": 1018.19,
-   "series": "KXWTI15M",
-   "shares": 10,
-   "side": "yes",
-   "spot_z": null,
-   "strike": 76.82,
-   "ticker": "KXWTI15M-26DEC160745-45",
-   "title": "WTI Oil price up in next 15 mins? (Target Price: $76.82)"
   },
   "KXWTI15M-26DEC160815-15": {
    "ask": 0.996,
@@ -149,6 +128,27 @@
    "strike": 77.63,
    "ticker": "KXWTI15M-26DEC161000-00",
    "title": "WTI Oil price up in next 15 mins? (Target Price: $77.63)"
+  },
+  "KXWTI15M-26DEC161045-45": {
+   "ask": 0.996,
+   "bid": 0.995,
+   "close": "2026-12-16T15:45:00Z",
+   "cost": 9.95,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.95,
+   "minutes_left": 2.68,
+   "outcome": "yes",
+   "placed": "2026-12-16T15:42:25Z",
+   "price": 0.995,
+   "queue": 284.04,
+   "series": "KXWTI15M",
+   "shares": 10,
+   "side": "yes",
+   "spot_z": null,
+   "strike": 77.34,
+   "ticker": "KXWTI15M-26DEC161045-45",
+   "title": "WTI Oil price up in next 15 mins? (Target Price: $77.34)"
   }
  }
 }
