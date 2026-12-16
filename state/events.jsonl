@@ -118880,3 +118880,4 @@
 {"filled": 24.0, "pnl": 0.888, "price": 0.963, "side": "no", "through": true, "ticker": "KXXRP15M-26DEC161015-15", "track": "kc_maker_pct", "ts": "2026-12-16T15:16:29Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.11, "price": 0.989, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC161015-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-16T15:16:29Z", "type": "kmaker_fill"}
 {"pnl": 0.7, "price": 0.93, "shares": 10.0, "side": "no", "ticker": "KXHIGHLAX-26DEC15-B76.5", "track": "kalshi_patient", "ts": "2026-12-16T15:16:32Z", "type": "kpatient_result"}
+{"outcome": "Down", "pnl": 2.0509, "price": 1.0, "reason": "resolved", "title": "Ethereum Up or Down - December 16, 9:00AM-10:00AM ET", "token": "840331293896142049399436737495424083699825258562388723851297307510303621121", "track": "crypto_late", "ts": "2026-12-16T15:20:57Z", "type": "paper_close"}
