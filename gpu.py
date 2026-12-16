@@ -212,6 +212,20 @@ def fetch(arg=None):
         have["markets"].update(ok)
         P(f"{tk}: {len(ok)} settled, {sum(m['vol'] for m in ok.values()):.0f} contracts")
     wj(MK, have)
+    lpath = os.path.join(CACHE, "live.json.gz")
+    lv = rj(lpath, {}) or {}
+    evs = sorted({m["ev"] for m in have["markets"].values()} - set(lv))
+    def one_ev(e):
+        try:
+            return e, kget(f"/live_data/events/{e}")
+        except Exception as ex:
+            return e, {"err": str(ex)[:120]}
+    with ThreadPoolExecutor(4) as ex:
+        for e, d in ex.map(one_ev, evs):
+            lv[e] = d
+    wj(lpath, lv)
+    ok_ev = [e for e, d in lv.items() if "err" not in d]
+    P(f"live_data: {len(ok_ev)} of {len(lv)} events answered; sample: {cut(lv[ok_ev[-1]], 1500) if ok_ev else '-'}")
     path = os.path.join(CACHE, "tapes.json.gz")
     got = rj(path, {}) or {}
     todo = [m for t, m in sorted(have["markets"].items()) if t not in got and m["vol"] > 0]
