@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-16T16:44:21Z",
- "last_window": "2026-12-16T16:45:00Z",
- "looks": 28616,
+ "last_look": "2026-12-16T16:59:10Z",
+ "last_window": "2026-12-16T17:00:00Z",
+ "looks": 28648,
  "orders": {
   "KXEURUSD15M-26DEC161000-30": {
    "ask": 0.99,
@@ -86,27 +86,6 @@
    "strike": 1.27644,
    "ticker": "KXGBPUSD15M-26DEC161000-30",
    "title": "GBP/USD price up in next 15 mins? (Target price: 1.27644)"
-  },
-  "KXGOLD15M-26DEC160900-00": {
-   "ask": 0.999,
-   "bid": 0.998,
-   "close": "2026-12-16T14:00:00Z",
-   "cost": 9.98,
-   "fast": true,
-   "front": false,
-   "kalshi_z": 2.57,
-   "minutes_left": 2.02,
-   "outcome": "yes",
-   "placed": "2026-12-16T13:58:05Z",
-   "price": 0.998,
-   "queue": 39444.49,
-   "series": "KXGOLD15M",
-   "shares": 10,
-   "side": "yes",
-   "spot_z": null,
-   "strike": 3634.96,
-   "ticker": "KXGOLD15M-26DEC160900-00",
-   "title": "Gold price up in next 15 mins? (Target Price: $3,634.96)"
   },
   "KXGOLD15M-26DEC160945-45": {
    "ask": 0.997,
@@ -234,26 +213,26 @@
    "ticker": "KXGOLD15M-26DEC161130-30",
    "title": "Gold price up in next 15 mins? (Target Price: $3,629.19)"
   },
-  "KXSILVER15M-26DEC160900-00": {
+  "KXGOLD15M-26DEC161200-00": {
    "ask": 0.999,
    "bid": 0.998,
-   "close": "2026-12-16T14:00:00Z",
+   "close": "2026-12-16T17:00:00Z",
    "cost": 9.98,
    "fast": true,
    "front": false,
-   "kalshi_z": 2.32,
-   "minutes_left": 2.02,
+   "kalshi_z": 2.56,
+   "minutes_left": 3.0,
    "outcome": "yes",
-   "placed": "2026-12-16T13:58:07Z",
+   "placed": "2026-12-16T16:57:18Z",
    "price": 0.998,
-   "queue": 1232.83,
-   "series": "KXSILVER15M",
+   "queue": 49835.7,
+   "series": "KXGOLD15M",
    "shares": 10,
    "side": "yes",
    "spot_z": null,
-   "strike": 42.03,
-   "ticker": "KXSILVER15M-26DEC160900-00",
-   "title": "Silver price up in next 15 mins? (Target Price: $42.030)"
+   "strike": 3618.88,
+   "ticker": "KXGOLD15M-26DEC161200-00",
+   "title": "Gold price up in next 15 mins? (Target Price: $3,618.88)"
   },
   "KXSILVER15M-26DEC160945-45": {
    "ask": 0.989,
