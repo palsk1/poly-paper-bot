@@ -1,8 +1,8 @@
 {
  "delta": {
   "G": [
-   188,
-   446
+   195,
+   456
   ],
   "S:andy burnham": [
    8,
@@ -85,8 +85,8 @@
    8
   ],
   "S:trump": [
-   56,
-   127
+   63,
+   137
   ],
   "S:trump or melania": [
    7,
@@ -1224,6 +1224,10 @@
    0,
    1
   ],
+  "ST:trump|canada": [
+   1,
+   1
+  ],
   "ST:trump|child": [
    1,
    1
@@ -1250,6 +1254,10 @@
   ],
   "ST:trump|china/russia (15+ times)": [
    0,
+   1
+  ],
+  "ST:trump|china/xi (5+ times)": [
+   1,
    1
   ],
   "ST:trump|clown": [
@@ -1280,6 +1288,10 @@
    0,
    1
   ],
+  "ST:trump|drone": [
+   0,
+   1
+  ],
   "ST:trump|duterte": [
    0,
    1
@@ -1292,7 +1304,15 @@
    0,
    1
   ],
+  "ST:trump|european union": [
+   1,
+   1
+  ],
   "ST:trump|fake news": [
+   0,
+   1
+  ],
+  "ST:trump|farm/farmer": [
    0,
    1
   ],
@@ -1369,8 +1389,8 @@
    1
   ],
   "ST:trump|iran": [
-   1,
-   2
+   2,
+   3
   ],
   "ST:trump|iran (5+ times)": [
    1,
@@ -1386,10 +1406,14 @@
   ],
   "ST:trump|israel": [
    0,
-   2
+   3
   ],
   "ST:trump|japan": [
    0,
+   1
+  ],
+  "ST:trump|japan/korea": [
+   1,
    1
   ],
   "ST:trump|job (3+ times)": [
@@ -1410,6 +1434,10 @@
   ],
   "ST:trump|manufacture": [
    0,
+   1
+  ],
+  "ST:trump|manufacturing": [
+   1,
    1
   ],
   "ST:trump|moon": [
@@ -1547,6 +1575,10 @@
   "ST:trump|tariff": [
    1,
    2
+  ],
+  "ST:trump|tariff (3+ times)": [
+   1,
+   1
   ],
   "ST:trump|tariff (5+ times)": [
    1,
@@ -1904,6 +1936,10 @@
    1,
    1
   ],
+  "T:canada": [
+   1,
+   1
+  ],
   "T:capital": [
    1,
    1
@@ -1962,6 +1998,10 @@
   ],
   "T:china/xi": [
    0,
+   1
+  ],
+  "T:china/xi (5+ times)": [
+   1,
    1
   ],
   "T:christmas": [
@@ -2114,7 +2154,7 @@
   ],
   "T:drone": [
    0,
-   1
+   2
   ],
   "T:drone/helipad": [
    1,
@@ -2152,6 +2192,10 @@
    1,
    1
   ],
+  "T:european union": [
+   1,
+   1
+  ],
   "T:exactshot": [
    0,
    1
@@ -2177,6 +2221,10 @@
    1
   ],
   "T:fantastic": [
+   0,
+   1
+  ],
+  "T:farm/farmer": [
    0,
    1
   ],
@@ -2441,8 +2489,8 @@
    1
   ],
   "T:iran": [
-   2,
-   4
+   3,
+   5
   ],
   "T:iran (5+ times)": [
    1,
@@ -2466,7 +2514,7 @@
   ],
   "T:israel": [
    0,
-   3
+   4
   ],
   "T:israel/israeli": [
    1,
@@ -2478,6 +2526,10 @@
   ],
   "T:japan/japanese/yen": [
    0,
+   1
+  ],
+  "T:japan/korea": [
+   1,
    1
   ],
   "T:jewish": [
@@ -2542,6 +2594,10 @@
   ],
   "T:manufacture": [
    0,
+   1
+  ],
+  "T:manufacturing": [
+   1,
    1
   ],
   "T:market": [
@@ -2944,6 +3000,10 @@
    3,
    5
   ],
+  "T:tariff (3+ times)": [
+   1,
+   1
+  ],
   "T:tariff (5+ times)": [
    1,
    1
@@ -3134,6 +3194,10 @@
   ],
   "W:what will trump say china": [
    5,
+   10
+  ],
+  "W:what will trump say g press conference": [
+   7,
    10
   ],
   "W:what will trump say national christmas tree lighting": [
@@ -4476,6 +4540,46 @@
    1,
    1
   ],
+  "WT:what will trump say g press conference|canada": [
+   1,
+   1
+  ],
+  "WT:what will trump say g press conference|china/xi (5+ times)": [
+   1,
+   1
+  ],
+  "WT:what will trump say g press conference|drone": [
+   0,
+   1
+  ],
+  "WT:what will trump say g press conference|european union": [
+   1,
+   1
+  ],
+  "WT:what will trump say g press conference|farm/farmer": [
+   0,
+   1
+  ],
+  "WT:what will trump say g press conference|iran": [
+   1,
+   1
+  ],
+  "WT:what will trump say g press conference|israel": [
+   0,
+   1
+  ],
+  "WT:what will trump say g press conference|japan/korea": [
+   1,
+   1
+  ],
+  "WT:what will trump say g press conference|manufacturing": [
+   1,
+   1
+  ],
+  "WT:what will trump say g press conference|tariff (3+ times)": [
+   1,
+   1
+  ],
   "WT:what will trump say national christmas tree lighting|ballroom": [
    0,
    1
@@ -5255,7 +5359,17 @@
   "7755646": 1797206400,
   "7755647": 1797206400,
   "7755648": 1797206400,
-  "7755649": 1797206400
+  "7755649": 1797206400,
+  "7777239": 1797397140,
+  "7777240": 1797397140,
+  "7777241": 1797397140,
+  "7777242": 1797397140,
+  "7777243": 1797397140,
+  "7777244": 1797397140,
+  "7777245": 1797397140,
+  "7777246": 1797397140,
+  "7777247": 1797397140,
+  "7777248": 1797397140
  },
- "synced": 1797382049
+ "synced": 1797384223
 }
