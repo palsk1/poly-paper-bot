@@ -120179,3 +120179,19 @@
 {"minutes_left": 3.11, "price": 0.98, "queue": 226.0, "shares": 23, "side": "yes", "ticker": "KXBNB15M-26DEC161700-00", "track": "kc_maker_pct", "ts": "2026-12-16T21:56:54Z", "type": "kmaker_order"}
 {"minutes_left": 1.5, "price": 0.959, "queue": 1100.29, "shares": 10, "side": "no", "ticker": "KXBTC15M-26DEC161700-00", "track": "kc_maker", "ts": "2026-12-16T21:58:31Z", "type": "kmaker_order"}
 {"minutes_left": 1.5, "price": 0.959, "queue": 1100.29, "shares": 24, "side": "no", "ticker": "KXBTC15M-26DEC161700-00", "track": "kc_maker_pct", "ts": "2026-12-16T21:58:31Z", "type": "kmaker_order"}
+{"outcome": "Draw", "pnl": -1.4504, "price": 0.0, "reason": "resolved", "title": "Will Crystal Palace FC vs. Sunderland AFC end in a draw?", "token": "913424148845003469435754388673677288635980626660537056950513349621429829888", "track": "soccer_draw", "ts": "2026-12-16T22:01:07Z", "type": "paper_close"}
+{"filled": 10.0, "pnl": 0.3, "price": 0.97, "side": "no", "through": true, "ticker": "KXEURUSD15M-26DEC161700-30", "track": "kc_maker_fxmetal", "ts": "2026-12-16T22:03:09Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.4, "price": 0.96, "side": "yes", "through": true, "ticker": "KXPALLADIUM15M-26DEC161700-00", "track": "kc_maker_fxmetal", "ts": "2026-12-16T22:03:10Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.3, "price": 0.97, "side": "no", "through": true, "ticker": "KXEURUSD15M-26DEC161700-30", "track": "kc_maker_fxmetal_nolast", "ts": "2026-12-16T22:03:10Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.3, "price": 0.97, "side": "no", "through": true, "ticker": "KXEURUSD15M-26DEC161700-30", "track": "kc_maker_fxmetal_nosmall", "ts": "2026-12-16T22:03:10Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": false, "ticker": "KXUSDJPY15M-26DEC161700-30", "track": "kc_maker_fxmetal_nosmall", "ts": "2026-12-16T22:03:10Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.3, "price": 0.97, "side": "no", "through": true, "ticker": "KXEURUSD15M-26DEC161700-30", "track": "kc_maker_fxmetal_core", "ts": "2026-12-16T22:03:10Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC161700-00", "track": "kc_maker", "ts": "2026-12-16T22:03:19Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.41, "price": 0.959, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC161700-00", "track": "kc_maker", "ts": "2026-12-16T22:03:23Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC161700-00", "track": "kc_maker_safe", "ts": "2026-12-16T22:03:23Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC161700-00", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-16T22:03:23Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC161700-00", "track": "kc_maker_mid_fast", "ts": "2026-12-16T22:03:23Z", "type": "kmaker_fill"}
+{"filled": 23.0, "pnl": 0.46, "price": 0.98, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC161700-00", "track": "kc_maker_pct", "ts": "2026-12-16T22:03:23Z", "type": "kmaker_fill"}
+{"filled": 24.0, "pnl": 0.984, "price": 0.959, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC161700-00", "track": "kc_maker_pct", "ts": "2026-12-16T22:03:23Z", "type": "kmaker_fill"}
+{"pnl": 0.4, "price": 0.96, "shares": 10.0, "side": "no", "ticker": "KXBTC-26DEC1617-B46125", "track": "kalshi_patient", "ts": "2026-12-16T22:03:24Z", "type": "kpatient_result"}
+{"pnl": 0.4, "price": 0.96, "shares": 10.0, "side": "yes", "ticker": "KXXRPD-26DEC1617-T0.6999", "track": "kalshi_patient", "ts": "2026-12-16T22:03:25Z", "type": "kpatient_result"}
