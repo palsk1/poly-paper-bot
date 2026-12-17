@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-17T21:29:06Z",
- "last_window": "2026-12-17T21:30:00Z",
- "looks": 32496,
+ "last_look": "2026-12-17T21:44:07Z",
+ "last_window": "2026-12-17T21:45:00Z",
+ "looks": 32530,
  "orders": {
   "KXBRENT15M-26DEC171400-00": {
    "ask": 0.99,
@@ -87,26 +87,26 @@
    "ticker": "KXBRENT15M-26DEC171615-15",
    "title": "Brent Crude Oil price up in next 15 mins? (Target Price: $87.45)"
   },
-  "KXINX15M-26DEC171345-45": {
-   "ask": 0.98,
-   "bid": 0.97,
-   "close": "2026-12-17T18:45:00Z",
+  "KXBRENT15M-26DEC171645-45": {
+   "ask": 0.99,
+   "bid": 0.96,
+   "close": "2026-12-17T21:45:00Z",
    "cost": 9.7,
    "fast": true,
-   "front": false,
+   "front": true,
    "kalshi_z": 2.56,
-   "minutes_left": 3.66,
+   "minutes_left": 2.41,
    "outcome": "no",
-   "placed": "2026-12-17T18:41:29Z",
+   "placed": "2026-12-17T21:42:42Z",
    "price": 0.97,
-   "queue": 2980.83,
-   "series": "KXINX15M",
+   "queue": 0,
+   "series": "KXBRENT15M",
    "shares": 10,
    "side": "no",
    "spot_z": null,
-   "strike": 7185.05,
-   "ticker": "KXINX15M-26DEC171345-45",
-   "title": "S&P 500 price up in the next 15 mins? (Target price: $7,185.05)"
+   "strike": 87.52,
+   "ticker": "KXBRENT15M-26DEC171645-45",
+   "title": "Brent Crude Oil price up in next 15 mins? (Target Price: $87.52)"
   },
   "KXINX15M-26DEC171400-00": {
    "ask": 0.98,
@@ -317,6 +317,27 @@
    "strike": 80.65,
    "ticker": "KXWTI15M-26DEC171630-30",
    "title": "WTI Oil price up in next 15 mins? (Target Price: $80.65)"
+  },
+  "KXWTI15M-26DEC171645-45": {
+   "ask": 0.99,
+   "bid": 0.988,
+   "close": "2026-12-17T21:45:00Z",
+   "cost": 9.88,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.61,
+   "minutes_left": 1.56,
+   "outcome": "no",
+   "placed": "2026-12-17T21:43:35Z",
+   "price": 0.988,
+   "queue": 37.66,
+   "series": "KXWTI15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 80.64,
+   "ticker": "KXWTI15M-26DEC171645-45",
+   "title": "WTI Oil price up in next 15 mins? (Target Price: $80.64)"
   }
  }
 }
