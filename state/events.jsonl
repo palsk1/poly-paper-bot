@@ -124442,3 +124442,5 @@
 {"filled": 10.0, "price": 0.93, "side": "no", "through": true, "ticker": "KXNFLRSHYDSPROT-26DEC17SFLAC-SFDSAMUEL19-40", "track": "kalshi_patient", "ts": "2026-12-17T20:53:39Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.95, "side": "no", "through": true, "ticker": "KXNHLFIRSTGOAL-26DEC17CARUTA-CARJBLAKE53", "track": "kalshi_patient", "ts": "2026-12-17T20:53:40Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.95, "side": "no", "through": true, "ticker": "KXRAIN-26DEC17-TPA", "track": "kalshi_patient", "ts": "2026-12-17T20:53:40Z", "type": "kpatient_fill"}
+{"minutes_left": 2.74, "price": 0.995, "queue": 25.0, "shares": 10, "side": "yes", "ticker": "KXZEC15M-26DEC171600-00", "track": "kc_maker_safe_usd_new", "ts": "2026-12-17T20:57:19Z", "type": "kmaker_order"}
+{"fee": 0.0336, "outcome": "No", "price": 0.84, "shares": 5, "title": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31?", "token": "16693576880267933712050388318561397344007811001763329960902802186048073148639", "track": "panic_fade", "ts": "2026-12-17T20:58:14Z", "type": "paper_buy"}
