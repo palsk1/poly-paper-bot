@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-17T19:14:15Z",
- "last_window": "2026-12-17T19:15:00Z",
- "looks": 32195,
+ "last_look": "2026-12-17T19:29:12Z",
+ "last_window": "2026-12-17T19:30:00Z",
+ "looks": 32228,
  "orders": {
   "KXBRENT15M-26DEC171330-30": {
    "ask": 0.99,
@@ -66,26 +66,26 @@
    "ticker": "KXBRENT15M-26DEC171415-15",
    "title": "Brent Crude Oil price up in next 15 mins? (Target Price: $87.24)"
   },
-  "KXINX15M-26DEC171130-30": {
-   "ask": 0.99,
-   "bid": 0.98,
-   "close": "2026-12-17T16:30:00Z",
-   "cost": 9.8,
+  "KXBRENT15M-26DEC171430-30": {
+   "ask": 0.98,
+   "bid": 0.97,
+   "close": "2026-12-17T19:30:00Z",
+   "cost": 9.7,
    "fast": true,
    "front": false,
-   "kalshi_z": 2.46,
-   "minutes_left": 2.25,
+   "kalshi_z": 2.49,
+   "minutes_left": 3.88,
    "outcome": "yes",
-   "placed": "2026-12-17T16:27:52Z",
-   "price": 0.98,
-   "queue": 1274.03,
-   "series": "KXINX15M",
+   "placed": "2026-12-17T19:26:07Z",
+   "price": 0.97,
+   "queue": 1430.88,
+   "series": "KXBRENT15M",
    "shares": 10,
    "side": "yes",
    "spot_z": null,
-   "strike": 7146.19,
-   "ticker": "KXINX15M-26DEC171130-30",
-   "title": "S&P 500 price up in the next 15 mins? (Target price: $7,146.19)"
+   "strike": 87.43,
+   "ticker": "KXBRENT15M-26DEC171430-30",
+   "title": "Brent Crude Oil price up in next 15 mins? (Target Price: $87.43)"
   },
   "KXINX15M-26DEC171145-45": {
    "ask": 0.98,
@@ -212,6 +212,27 @@
    "strike": 7179.25,
    "ticker": "KXINX15M-26DEC171415-15",
    "title": "S&P 500 price up in the next 15 mins? (Target price: $7,179.25)"
+  },
+  "KXINX15M-26DEC171430-30": {
+   "ask": 0.97,
+   "bid": 0.96,
+   "close": "2026-12-17T19:30:00Z",
+   "cost": 9.6,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.42,
+   "minutes_left": 1.64,
+   "outcome": "no",
+   "placed": "2026-12-17T19:28:25Z",
+   "price": 0.96,
+   "queue": 2967.0,
+   "series": "KXINX15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 7174.99,
+   "ticker": "KXINX15M-26DEC171430-30",
+   "title": "S&P 500 price up in the next 15 mins? (Target price: $7,174.99)"
   },
   "KXWTI15M-26DEC171145-45": {
    "ask": 0.995,
