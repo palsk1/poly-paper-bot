@@ -121835,3 +121835,5 @@
 {"kind": "other", "price": 0.93, "shares": 10, "side": "yes", "ticker": "KXGOLDH-26DEC1701-T3665.99", "track": "kalshi_patient", "ts": "2026-12-17T05:32:21Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXNFL1H-26DEC19CHIBUF-TIE", "track": "kalshi_patient", "ts": "2026-12-17T05:32:21Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXMLS1HTOTAL-26DEC18VANNE-4", "track": "kalshi_patient", "ts": "2026-12-17T05:32:21Z", "type": "kpatient_order"}
+{"outcome": "Timberwolves", "pnl": -3.0105, "price": 0.0, "reason": "resolved", "title": "Lakers vs. Timberwolves", "token": "44185899925397390810452286189313428292938877853445167729654555665914890514917", "track": "w_0x448861", "ts": "2026-12-17T05:35:33Z", "type": "paper_close"}
+{"outcome": "Timberwolves", "pnl": -3.0105, "price": 0.0, "reason": "resolved", "title": "Lakers vs. Timberwolves", "token": "44185899925397390810452286189313428292938877853445167729654555665914890514917", "track": "wb_0x448861", "ts": "2026-12-17T05:35:33Z", "type": "paper_close"}
