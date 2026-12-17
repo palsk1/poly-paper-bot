@@ -8452,6 +8452,141 @@
    "id": "KXMARALAGO-27-VZEL|will-trump-meet-with-volodymyr-zelenskyy-by-december-31-2026",
    "reason": "Kalshi: Zelenskyy visits Mar-a-Lago (reported); Polymarket: Trump meets him anywhere. Different.",
    "date": "2026-12-16"
+  },
+  {
+   "id": "KXPCECORE-26NOV-T0.2|will-core-pce-mom-be-0pt2-in-november",
+   "reason": "Kalshi is above 0.2%, Polymarket is exactly 0.2%.",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "KXWHRTOP5-27MAR20-SWE|will-israel-be-top-5-in-the-world-happiness-report-2027",
+   "reason": "Different countries: Kalshi Sweden, Polymarket Israel.",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "KXSPACEXSTARSHIP-16-27JAN01|will-the-spacex-starship-launch-from-florida-by-december-31-2026-20260617154758584",
+   "reason": "Kalshi: Starship flight 16 from anywhere; Polymarket: a Starship launch from Florida. Different.",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "KXVENEZUELALEADER-26DEC31-NMAD|will-nicols-maduro-be-the-de-facto-leader-of-venezuela-at-the-end-of-2026",
+   "reason": "Kalshi: official head of state at 10 AM ET; Polymarket: de facto leader at noon ET. Can split.",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "KXCBDCHILE-27JAN26-C25|will-the-central-bank-of-chile-decrease-the-monetary-policy-rate-by-25-bps-at-the-january-2027-meeting",
+   "reason": "Kalshi counts any cut of 1-25 bps; Polymarket needs exactly 25 bps.",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "KXCBDCHILE-27JAN26-H25|will-the-central-bank-of-chile-increase-the-monetary-policy-rate-by-25-bps-at-the-january-2027-meeting",
+   "reason": "Kalshi counts any hike of 1-25 bps; Polymarket needs exactly 25 bps.",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "KXRT-AVE-46|will-avengers-doomsday-score-at-least-46-on-the-rotten-tomatoes-tomatometer",
+   "reason": "Kalshi is above 46, Polymarket is at least 46: a score of exactly 46 splits them.",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "KXLUTNICKOUT-26SEP-27JUL01|howard-lutnick-out-as-secretary-of-commerce-by-june-30-2027",
+   "reason": "Kalshi needs him to leave; Polymarket also pays Yes on an announcement alone.",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "KX10YRDIRLM-26DEC31L-T4.71|will-the-10-year-treasury-yield-dip-below-4pt7-before-2027",
+   "reason": "Kalshi: below 4.71% (4.70 counts), Dec 1-31 par yield; Polymarket: below 4.7%. Different line.",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "KXRT-AVE-45|dune-vs-doomsday-higher-rotten-tomatoes-score",
+   "reason": "Kalshi: Doomsday above 45; Polymarket: Dune vs Doomsday head to head. Different.",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "KXAIPARETO-26DEC31-TENC|will-tencent-have-the-best-chinese-ai-model-at-the-end-of-december-2026",
+   "reason": "Kalshi: Pareto frontier on Artificial Analysis; Polymarket: best Chinese model on Arena. Different.",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "KX2YRDIRLM-26DEC31L-T4.51|will-the-10-year-treasury-yield-dip-below-4pt5-before-2027",
+   "reason": "Kalshi is the 2-year yield, Polymarket the 10-year.",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "KXEPLTEAMPOINTS-27-AVL60|will-aston-villa-finish-in-the-top-6-of-the-2026-27-english-premier-league-season",
+   "reason": "Kalshi: 60+ points; Polymarket: top 6 finish. Different.",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "KXALBUMRELEASE-26-MEG|megan-thee-stallion-and-klay-thompson-engaged-in-2026",
+   "reason": "Kalshi: new album; Polymarket: engagement. Different.",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "KXECONSTATCPICORE-27JAN13-E0.1|will-december-2026-core-cpi-mom-be-0pt1",
+   "reason": "Same number, but delay rules differ: Polymarket falls back to the previous month, Kalshi has no such fallback (same as earlier CPI rejections).",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "KXCLAUDE-OPUS56-26DEC22|next-claude-opus-released-by-december-22-2026",
+   "reason": "Kalshi: before Dec 22 (ends Dec 21 ET); Polymarket counts Dec 22 too.",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "KXLEAVETISCH-27JAN01|will-jessica-tisch-be-out-as-new-york-city-police-commissioner-by-december-31-20260729145757933",
+   "reason": "Kalshi: announced intention or left; Polymarket: a definitive announcement. Wording can split.",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "KXCPI-26DEC-T-0.3|will-december-2026-core-cpi-mom-be-0pt3",
+   "reason": "Kalshi: headline CPI above -0.3%; Polymarket: core CPI exactly 0.3%. Different.",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "KXBUNDESLIGATOP-27TOP4-VFB|will-schalke-04-finish-in-the-top-4-of-the-2026-27-bundesliga-season",
+   "reason": "Different clubs: Kalshi Stuttgart, Polymarket Schalke.",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "KXGPT-ASTRA64-27FEB01|next-astra-model-6pt4-released-by-january-31-2027",
+   "reason": "Model-name and release rules differ (Polymarket excludes modes and labels Kalshi doesn't mention), like the earlier Astra rejections.",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "KXTRUMPPARDON-27JAN01-KGUI|kimberly-guilfoyle-federally-charged-by-december-31-2026",
+   "reason": "Kalshi: pardon; Polymarket: federal charges. Different.",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "KXEPLLAST-27-MUN|will-brighton-finish-in-last-place-in-the-2026-27-english-premier-league-season",
+   "reason": "Different clubs: Kalshi Man United, Polymarket Brighton.",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "KXMODELHIGH-27-1550-CLAU|will-anthropic-be-the-first-company-to-have-an-ai-model-hit-1550-on-chatbot-arena-in-2026",
+   "reason": "Kalshi doesn't say which Arena view; Polymarket uses style control off. Can split.",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "KXHORMUZWEEKLY-26DEC20-T18|will-18-ships-transit-the-strait-of-hormuz-week-of-december-14",
+   "reason": "Kalshi is above 18, Polymarket is at least 18: exactly 18 splits them.",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "KXPREMIERLEAGUE-27-ARS|will-liverpool-finish-in-the-top-5-of-the-2026-27-english-premier-league-season",
+   "reason": "Kalshi: Arsenal win the league; Polymarket: Liverpool top 5. Different.",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "KXCLAUDE-SONNET56-27JAN01|will-there-be-no-next-claude-sonnet-model-5pt6-release-by-december-31-2026",
+   "reason": "Polymarket is 'no release' (date market wording); Kalshi Yes is a release. Outcome mapping and rules unclear.",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "KXUNSGRECOMMEND-27-27JAN01|un-security-council-formally-recommends-a-secretary-general-by-december-31",
+   "reason": "Kalshi also needs a news agency report confirming it before the deadline; Polymarket goes by the UN. Timing can split.",
+   "date": "2026-12-17"
   }
  ],
  "rejected_events": [
