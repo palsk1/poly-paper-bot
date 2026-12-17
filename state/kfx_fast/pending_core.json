@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-17T12:14:08Z",
- "last_window": "2026-12-17T12:15:00Z",
- "looks": 21205,
+ "last_look": "2026-12-17T12:29:06Z",
+ "last_window": "2026-12-17T12:30:00Z",
+ "looks": 21239,
  "orders": {
   "KXEURUSD15M-26DEC170600-30": {
    "ask": 0.99,
@@ -129,6 +129,27 @@
    "ticker": "KXGOLD15M-26DEC170645-45",
    "title": "Gold price up in next 15 mins? (Target Price: $3,673.73)"
   },
+  "KXGOLD15M-26DEC170730-30": {
+   "ask": 0.987,
+   "bid": 0.986,
+   "close": "2026-12-17T12:30:00Z",
+   "cost": 9.86,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.37,
+   "minutes_left": 4.49,
+   "outcome": "yes",
+   "placed": "2026-12-17T12:25:38Z",
+   "price": 0.986,
+   "queue": 226.13,
+   "series": "KXGOLD15M",
+   "shares": 10,
+   "side": "yes",
+   "spot_z": null,
+   "strike": 3678.25,
+   "ticker": "KXGOLD15M-26DEC170730-30",
+   "title": "Gold price up in next 15 mins? (Target Price: $3,678.25)"
+  },
   "KXSILVER15M-26DEC170530-30": {
    "ask": 0.999,
    "bid": 0.998,
@@ -212,6 +233,48 @@
    "strike": 43.087,
    "ticker": "KXSILVER15M-26DEC170645-45",
    "title": "Silver price up in next 15 mins? (Target Price: $43.087)"
+  },
+  "KXSILVER15M-26DEC170730-30": {
+   "ask": 0.986,
+   "bid": 0.985,
+   "close": "2026-12-17T12:30:00Z",
+   "cost": 9.85,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.48,
+   "minutes_left": 5.18,
+   "outcome": "yes",
+   "placed": "2026-12-17T12:24:58Z",
+   "price": 0.985,
+   "queue": 59.44,
+   "series": "KXSILVER15M",
+   "shares": 10,
+   "side": "yes",
+   "spot_z": null,
+   "strike": 43.25,
+   "ticker": "KXSILVER15M-26DEC170730-30",
+   "title": "Silver price up in next 15 mins? (Target Price: $43.250)"
+  },
+  "KXUSDJPY15M-26DEC170730-30": {
+   "ask": 0.99,
+   "bid": 0.97,
+   "close": "2026-12-17T12:30:00Z",
+   "cost": 9.8,
+   "fast": true,
+   "front": true,
+   "kalshi_z": 2.81,
+   "minutes_left": 5.49,
+   "outcome": "no",
+   "placed": "2026-12-17T12:24:42Z",
+   "price": 0.98,
+   "queue": 0,
+   "series": "KXUSDJPY15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 161.91,
+   "ticker": "KXUSDJPY15M-26DEC170730-30",
+   "title": "USD/JPY price up in next 15 mins? (Target price: 161.910)"
   }
  }
 }
