@@ -2,7 +2,7 @@
  "delta": {
   "G": [
    195,
-   456
+   474
   ],
   "S:andy burnham": [
    8,
@@ -56,6 +56,10 @@
    13,
    36
   ],
+  "S:melania": [
+   0,
+   8
+  ],
   "S:mrbeast": [
    7,
    25
@@ -86,7 +90,7 @@
   ],
   "S:trump": [
    63,
-   137
+   147
   ],
   "S:trump or melania": [
    7,
@@ -764,6 +768,38 @@
    1,
    1
   ],
+  "ST:melania|be best": [
+   0,
+   1
+  ],
+  "ST:melania|beautiful": [
+   0,
+   1
+  ],
+  "ST:melania|donald": [
+   0,
+   1
+  ],
+  "ST:melania|foster/fostering (5+ times)": [
+   0,
+   1
+  ],
+  "ST:melania|future (5+ times)": [
+   0,
+   1
+  ],
+  "ST:melania|invest/investing": [
+   0,
+   1
+  ],
+  "ST:melania|trump account": [
+   0,
+   1
+  ],
+  "ST:melania|ukraine": [
+   0,
+   1
+  ],
   "ST:mrbeast|africa": [
    0,
    1
@@ -1216,6 +1252,10 @@
    1,
    1
   ],
+  "ST:trump|billion/million/trillion (10+ times)": [
+   0,
+   1
+  ],
   "ST:trump|billion/million/trillion (15+ times)": [
    1,
    1
@@ -1258,6 +1298,10 @@
   ],
   "ST:trump|china/xi (5+ times)": [
    1,
+   1
+  ],
+  "ST:trump|chip/data center": [
+   0,
    1
   ],
   "ST:trump|clown": [
@@ -1314,7 +1358,7 @@
   ],
   "ST:trump|farm/farmer": [
    0,
-   1
+   2
   ],
   "ST:trump|fire and fury": [
    0,
@@ -1326,6 +1370,10 @@
   ],
   "ST:trump|friend": [
    1,
+   1
+  ],
+  "ST:trump|friend of mine": [
+   0,
    1
   ],
   "ST:trump|front row joe": [
@@ -1378,7 +1426,7 @@
   ],
   "ST:trump|huang/jensen": [
    1,
-   3
+   4
   ],
   "ST:trump|illegal alien": [
    1,
@@ -1414,7 +1462,7 @@
   ],
   "ST:trump|japan/korea": [
    1,
-   1
+   2
   ],
   "ST:trump|job (3+ times)": [
    0,
@@ -1466,7 +1514,7 @@
   ],
   "ST:trump|nuclear": [
    1,
-   1
+   2
   ],
   "ST:trump|nuclear/nuke": [
    2,
@@ -1477,6 +1525,10 @@
    2
   ],
   "ST:trump|palestine": [
+   0,
+   1
+  ],
+  "ST:trump|peace": [
    0,
    1
   ],
@@ -1493,6 +1545,10 @@
    1
   ],
   "ST:trump|putin/russia (5+ times)": [
+   0,
+   1
+  ],
+  "ST:trump|putin/russia/russian": [
    0,
    1
   ],
@@ -1613,6 +1669,10 @@
    1
   ],
   "ST:trump|world war": [
+   0,
+   1
+  ],
+  "ST:trump|xi (5+ times)": [
    0,
    1
   ],
@@ -1836,11 +1896,19 @@
    1,
    1
   ],
+  "T:be best": [
+   0,
+   1
+  ],
   "T:bean": [
    0,
    1
   ],
   "T:bean/soybean": [
+   0,
+   1
+  ],
+  "T:beautiful": [
    0,
    1
   ],
@@ -1874,6 +1942,10 @@
   ],
   "T:billion (10+ times)/million": [
    1,
+   1
+  ],
+  "T:billion/million/trillion (10+ times)": [
+   0,
    1
   ],
   "T:billion/million/trillion (15+ times)": [
@@ -2004,6 +2076,10 @@
    1,
    1
   ],
+  "T:chip/data center": [
+   0,
+   1
+  ],
   "T:christmas": [
    0,
    1
@@ -2132,6 +2208,10 @@
    0,
    1
   ],
+  "T:donald": [
+   0,
+   1
+  ],
   "T:doom/doomsday#5+": [
    0,
    1
@@ -2226,7 +2306,7 @@
   ],
   "T:farm/farmer": [
    0,
-   1
+   2
   ],
   "T:feastable/feastables": [
    1,
@@ -2272,8 +2352,16 @@
    1,
    1
   ],
+  "T:foster/fostering (5+ times)": [
+   0,
+   1
+  ],
   "T:friend": [
    1,
+   1
+  ],
+  "T:friend of mine": [
+   0,
    1
   ],
   "T:front row joe": [
@@ -2286,6 +2374,10 @@
   ],
   "T:fuck/fucking#10+": [
    1,
+   1
+  ],
+  "T:future (5+ times)": [
+   0,
    1
   ],
   "T:galactus/thanos": [
@@ -2410,7 +2502,7 @@
   ],
   "T:huang/jensen": [
    1,
-   3
+   4
   ],
   "T:huang/jensen/nvidia": [
    1,
@@ -2480,6 +2572,10 @@
    0,
    1
   ],
+  "T:invest/investing": [
+   0,
+   1
+  ],
   "T:investigation": [
    1,
    1
@@ -2530,7 +2626,7 @@
   ],
   "T:japan/korea": [
    1,
-   1
+   2
   ],
   "T:jewish": [
    0,
@@ -2678,7 +2774,7 @@
   ],
   "T:nuclear": [
    1,
-   1
+   2
   ],
   "T:nuclear#20+": [
    1,
@@ -2714,7 +2810,7 @@
   ],
   "T:peace": [
    0,
-   1
+   2
   ],
   "T:peace in the middle east": [
    1,
@@ -2781,6 +2877,10 @@
    2
   ],
   "T:putin/russia (5+ times)": [
+   0,
+   1
+  ],
+  "T:putin/russia/russian": [
    0,
    1
   ],
@@ -3060,13 +3160,17 @@
    0,
    1
   ],
+  "T:trump account": [
+   0,
+   1
+  ],
   "T:tsmc": [
    0,
    1
   ],
   "T:ukraine": [
    3,
-   3
+   4
   ],
   "T:united nations": [
    0,
@@ -3113,6 +3217,10 @@
    1
   ],
   "T:world war": [
+   0,
+   1
+  ],
+  "T:xi (5+ times)": [
    0,
    1
   ],
@@ -3184,6 +3292,10 @@
    6,
    14
   ],
+  "W:what will melania say g fostering future together": [
+   0,
+   8
+  ],
   "W:what will obama say democracy forum keynote": [
    0,
    10
@@ -3191,6 +3303,10 @@
   "W:what will trump or melania say thanksgiving turkey pardon": [
    7,
    12
+  ],
+  "W:what will trump say bilateral meeting with xi jinping": [
+   0,
+   10
   ],
   "W:what will trump say china": [
    5,
@@ -4412,6 +4528,38 @@
    0,
    1
   ],
+  "WT:what will melania say g fostering future together|be best": [
+   0,
+   1
+  ],
+  "WT:what will melania say g fostering future together|beautiful": [
+   0,
+   1
+  ],
+  "WT:what will melania say g fostering future together|donald": [
+   0,
+   1
+  ],
+  "WT:what will melania say g fostering future together|foster/fostering (5+ times)": [
+   0,
+   1
+  ],
+  "WT:what will melania say g fostering future together|future (5+ times)": [
+   0,
+   1
+  ],
+  "WT:what will melania say g fostering future together|invest/investing": [
+   0,
+   1
+  ],
+  "WT:what will melania say g fostering future together|trump account": [
+   0,
+   1
+  ],
+  "WT:what will melania say g fostering future together|ukraine": [
+   0,
+   1
+  ],
   "WT:what will obama say democracy forum keynote|affordability": [
    0,
    1
@@ -4498,6 +4646,46 @@
   ],
   "WT:what will trump or melania say thanksgiving turkey pardon|west virginia": [
    1,
+   1
+  ],
+  "WT:what will trump say bilateral meeting with xi jinping|billion/million/trillion (10+ times)": [
+   0,
+   1
+  ],
+  "WT:what will trump say bilateral meeting with xi jinping|chip/data center": [
+   0,
+   1
+  ],
+  "WT:what will trump say bilateral meeting with xi jinping|farm/farmer": [
+   0,
+   1
+  ],
+  "WT:what will trump say bilateral meeting with xi jinping|friend of mine": [
+   0,
+   1
+  ],
+  "WT:what will trump say bilateral meeting with xi jinping|huang/jensen": [
+   0,
+   1
+  ],
+  "WT:what will trump say bilateral meeting with xi jinping|japan/korea": [
+   0,
+   1
+  ],
+  "WT:what will trump say bilateral meeting with xi jinping|nuclear": [
+   0,
+   1
+  ],
+  "WT:what will trump say bilateral meeting with xi jinping|peace": [
+   0,
+   1
+  ],
+  "WT:what will trump say bilateral meeting with xi jinping|putin/russia/russian": [
+   0,
+   1
+  ],
+  "WT:what will trump say bilateral meeting with xi jinping|xi (5+ times)": [
+   0,
    1
   ],
   "WT:what will trump say china|artificial": [
@@ -5352,6 +5540,24 @@
   "7660565": 1796844900,
   "7660566": 1796844900,
   "7692578": 1796844900,
+  "7726257": 1797397140,
+  "7726258": 1797397140,
+  "7726259": 1797397140,
+  "7726260": 1797397140,
+  "7726261": 1797397140,
+  "7726262": 1797397140,
+  "7726263": 1797397140,
+  "7726264": 1797397140,
+  "7754081": 1797397140,
+  "7754082": 1797397140,
+  "7754083": 1797397140,
+  "7754084": 1797397140,
+  "7754085": 1797397140,
+  "7754086": 1797397140,
+  "7754087": 1797397140,
+  "7754088": 1797397140,
+  "7754089": 1797397140,
+  "7754090": 1797397140,
   "7755642": 1797206400,
   "7755643": 1797206400,
   "7755644": 1797206400,
@@ -5371,5 +5577,5 @@
   "7777247": 1797397140,
   "7777248": 1797397140
  },
- "synced": 1797490587
+ "synced": 1797492616
 }
