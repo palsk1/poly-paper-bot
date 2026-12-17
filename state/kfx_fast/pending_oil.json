@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-17T20:59:13Z",
- "last_window": "2026-12-17T21:00:00Z",
- "looks": 32428,
+ "last_look": "2026-12-17T21:14:08Z",
+ "last_window": "2026-12-17T21:15:00Z",
+ "looks": 32462,
  "orders": {
   "KXBRENT15M-26DEC171330-30": {
    "ask": 0.99,
@@ -87,26 +87,26 @@
    "ticker": "KXBRENT15M-26DEC171430-30",
    "title": "Brent Crude Oil price up in next 15 mins? (Target Price: $87.43)"
   },
-  "KXINX15M-26DEC171315-15": {
+  "KXBRENT15M-26DEC171615-15": {
    "ask": 0.98,
    "bid": 0.97,
-   "close": "2026-12-17T18:15:00Z",
+   "close": "2026-12-17T21:15:00Z",
    "cost": 9.7,
    "fast": true,
    "front": false,
-   "kalshi_z": 2.36,
-   "minutes_left": 1.62,
+   "kalshi_z": 2.33,
+   "minutes_left": 4.86,
    "outcome": "yes",
-   "placed": "2026-12-17T18:13:27Z",
+   "placed": "2026-12-17T21:10:10Z",
    "price": 0.97,
-   "queue": 2743.0,
-   "series": "KXINX15M",
+   "queue": 79.79,
+   "series": "KXBRENT15M",
    "shares": 10,
    "side": "yes",
    "spot_z": null,
-   "strike": 7174.98,
-   "ticker": "KXINX15M-26DEC171315-15",
-   "title": "S&P 500 price up in the next 15 mins? (Target price: $7,174.98)"
+   "strike": 87.45,
+   "ticker": "KXBRENT15M-26DEC171615-15",
+   "title": "Brent Crude Oil price up in next 15 mins? (Target Price: $87.45)"
   },
   "KXINX15M-26DEC171345-45": {
    "ask": 0.98,
@@ -296,6 +296,27 @@
    "strike": 80.92,
    "ticker": "KXWTI15M-26DEC171445-45",
    "title": "WTI Oil price up in next 15 mins? (Target Price: $80.92)"
+  },
+  "KXWTI15M-26DEC171615-15": {
+   "ask": 0.971,
+   "bid": 0.97,
+   "close": "2026-12-17T21:15:00Z",
+   "cost": 9.7,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.35,
+   "minutes_left": 5.46,
+   "outcome": "yes",
+   "placed": "2026-12-17T21:09:37Z",
+   "price": 0.97,
+   "queue": 380.51,
+   "series": "KXWTI15M",
+   "shares": 10,
+   "side": "yes",
+   "spot_z": null,
+   "strike": 80.6,
+   "ticker": "KXWTI15M-26DEC171615-15",
+   "title": "WTI Oil price up in next 15 mins? (Target Price: $80.60)"
   }
  }
 }
