@@ -122407,3 +122407,4 @@
 {"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXNCAAFOT-26DEC19BSUTEX-1", "track": "kalshi_patient", "ts": "2026-12-17T08:29:24Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.96, "shares": 10, "side": "yes", "ticker": "KXNCAAWBGAME-26DEC17SCUWASH-WASH", "track": "kalshi_patient", "ts": "2026-12-17T08:29:24Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXLOWTAUS-26DEC17-B39.5", "track": "kalshi_patient", "ts": "2026-12-17T08:29:24Z", "type": "kpatient_order"}
+{"outcome": "No", "pnl": 0.112, "price": 0.98, "reason": "take profit (now 98c), book", "title": "Will the highest temperature in Miami be between 78-79\u00b0F on December 17?", "token": "1132864982992458797170755573999231244535007927962250480281610417970853447425", "track": "endgame_sell98", "ts": "2026-12-17T08:30:28Z", "type": "paper_close"}
