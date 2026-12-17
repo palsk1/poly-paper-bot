@@ -124043,3 +124043,12 @@
 {"kind": "other", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXERCOTHOUW-11DEC26-T30", "track": "kalshi_patient", "ts": "2026-12-17T18:52:50Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXNFLSPREAD-26DEC21NEKC-NE11", "track": "kalshi_patient", "ts": "2026-12-17T18:52:50Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.93, "shares": 10, "side": "yes", "ticker": "KXALBUMSTREAMS-ETE26DEC17-14.0M", "track": "kalshi_patient", "ts": "2026-12-17T18:52:50Z", "type": "kpatient_order"}
+{"minutes_left": 2.23, "price": 0.985, "queue": 1550.82, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC171400-00", "track": "kc_maker", "ts": "2026-12-17T18:57:46Z", "type": "kmaker_order"}
+{"minutes_left": 2.23, "price": 0.985, "queue": 1550.82, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC171400-00", "track": "kc_maker_safe", "ts": "2026-12-17T18:57:47Z", "type": "kmaker_order"}
+{"minutes_left": 2.23, "price": 0.985, "queue": 1550.82, "shares": 8, "side": "yes", "ticker": "KXBTC15M-26DEC171400-00", "track": "kc_maker_pct", "ts": "2026-12-17T18:57:47Z", "type": "kmaker_order"}
+{"minutes_left": 2.23, "price": 0.983, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXDOGE15M-26DEC171400-00", "track": "kc_maker", "ts": "2026-12-17T18:57:47Z", "type": "kmaker_order"}
+{"minutes_left": 2.23, "price": 0.983, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXDOGE15M-26DEC171400-00", "track": "kc_maker_safe", "ts": "2026-12-17T18:57:48Z", "type": "kmaker_order"}
+{"minutes_left": 2.23, "price": 0.983, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXDOGE15M-26DEC171400-00", "track": "kc_maker_mid", "ts": "2026-12-17T18:57:48Z", "type": "kmaker_order"}
+{"minutes_left": 2.23, "price": 0.983, "queue": 0, "shares": 9, "side": "yes", "ticker": "KXDOGE15M-26DEC171400-00", "track": "kc_maker_pct", "ts": "2026-12-17T18:57:48Z", "type": "kmaker_order"}
+{"minutes_left": 2.23, "price": 0.983, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXDOGE15M-26DEC171400-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-17T18:57:48Z", "type": "kmaker_order"}
+{"fee": 0.0118, "outcome": "No", "price": 0.616, "shares": 5, "title": "Will Avengers: Doomsday have the 2nd best domestic opening weekend in 2026?", "token": "91347612786802644190925791289262433398369982302977284584087325347999217860500", "track": "panic_fade_10c", "ts": "2026-12-17T18:58:52Z", "type": "paper_buy"}
