@@ -123567,3 +123567,14 @@
 {"minutes_left": 0.91, "price": 0.996, "queue": 144.91, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC171130-30", "track": "kc_maker", "ts": "2026-12-17T16:29:10Z", "type": "kmaker_order"}
 {"minutes_left": 0.91, "price": 0.996, "queue": 144.91, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC171130-30", "track": "kc_maker_safe", "ts": "2026-12-17T16:29:11Z", "type": "kmaker_order"}
 {"minutes_left": 0.91, "price": 0.996, "queue": 144.91, "shares": 8, "side": "yes", "ticker": "KXSOL15M-26DEC171130-30", "track": "kc_maker_pct", "ts": "2026-12-17T16:29:11Z", "type": "kmaker_order"}
+{"outcome": "Draw", "pnl": 3.4985, "price": 1.0, "reason": "resolved", "title": "Will Bengaluru FC vs. East Bengal FC end in a draw?", "token": "1169943138537652287739888668303335590495711910612591129516353898255484977408", "track": "soccer_draw", "ts": "2026-12-17T16:30:59Z", "type": "paper_close"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "no", "through": false, "ticker": "KXSILVER15M-26DEC171130-30", "track": "kc_maker_fxmetal_nosmall", "ts": "2026-12-17T16:31:56Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.09, "price": 0.99, "side": "no", "through": false, "ticker": "KXNATGAS15M-26DEC171130-30", "track": "kc_take_natgas", "ts": "2026-12-17T16:31:56Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.34, "price": 0.966, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC171130-30", "track": "kc_maker", "ts": "2026-12-17T16:31:56Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC171130-30", "track": "kc_maker", "ts": "2026-12-17T16:31:59Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.24, "price": 0.976, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC171130-30", "track": "kc_maker", "ts": "2026-12-17T16:31:59Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC171130-30", "track": "kc_maker", "ts": "2026-12-17T16:31:59Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.12, "price": 0.988, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC171130-30", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-17T16:31:59Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.12, "price": 0.988, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC171130-30", "track": "kc_maker_mid_fast", "ts": "2026-12-17T16:32:00Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.14, "price": 0.986, "side": "no", "through": true, "ticker": "KXXRP15M-26DEC171130-30", "track": "kc_maker_mid_fast", "ts": "2026-12-17T16:32:00Z", "type": "kmaker_fill"}
+{"filled": 5.96, "pnl": 0.2026, "price": 0.966, "side": "yes", "through": false, "ticker": "KXBNB15M-26DEC171130-30", "track": "kc_maker_pct", "ts": "2026-12-17T16:32:00Z", "type": "kmaker_fill"}
