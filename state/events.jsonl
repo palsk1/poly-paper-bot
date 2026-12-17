@@ -121427,3 +121427,6 @@
 {"filled": 10.0, "pnl": 0.26, "price": 0.974, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC162245-45", "track": "kc_maker_mid_fast", "ts": "2026-12-17T03:47:27Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.38, "price": 0.962, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC162245-45", "track": "kc_maker_mid_fast", "ts": "2026-12-17T03:47:27Z", "type": "kmaker_fill"}
 {"outcome": "Draw", "pnl": -1.6035, "price": 0.0, "reason": "resolved", "title": "Will CA Bucaramanga vs. Independiente Santa Fe end in a draw?", "token": "1181365145749038113481326610161551936123346067805939300668289171216664625408", "track": "soccer_draw", "ts": "2026-12-17T03:50:44Z", "type": "paper_close"}
+{"minutes_left": 3.56, "price": 0.974, "queue": 179.0, "shares": 10, "side": "no", "ticker": "KXSOL15M-26DEC162300-00", "track": "kc_maker", "ts": "2026-12-17T03:56:27Z", "type": "kmaker_order"}
+{"minutes_left": 3.56, "price": 0.974, "queue": 179.0, "shares": 10, "side": "no", "ticker": "KXSOL15M-26DEC162300-00", "track": "kc_maker_mid", "ts": "2026-12-17T03:56:28Z", "type": "kmaker_order"}
+{"minutes_left": 3.56, "price": 0.974, "queue": 179.0, "shares": 9, "side": "no", "ticker": "KXSOL15M-26DEC162300-00", "track": "kc_maker_pct", "ts": "2026-12-17T03:56:28Z", "type": "kmaker_order"}
