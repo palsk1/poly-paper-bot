@@ -125370,3 +125370,7 @@
 {"kind": "sports", "price": 0.95, "shares": 10, "side": "yes", "ticker": "KXNFLTEAMTOTAL-26DEC20BALPIT-BAL4", "track": "kalshi_patient", "ts": "2026-12-18T01:33:56Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXNFLTDPROT-26DEC20DALLAR-DALCBROWN80-1", "track": "kalshi_patient", "ts": "2026-12-18T01:33:56Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXNFL1HSPREAD-26DEC20NYJARI-ARI11", "track": "kalshi_patient", "ts": "2026-12-18T01:33:56Z", "type": "kpatient_order"}
+{"minutes_left": 3.18, "price": 0.969, "queue": 70.0, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC172045-45", "track": "kc_maker", "ts": "2026-12-18T01:41:49Z", "type": "kmaker_order"}
+{"minutes_left": 3.18, "price": 0.969, "queue": 70.0, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC172045-45", "track": "kc_maker_safe", "ts": "2026-12-18T01:41:50Z", "type": "kmaker_order"}
+{"minutes_left": 3.18, "price": 0.969, "queue": 70.0, "shares": 9, "side": "yes", "ticker": "KXETH15M-26DEC172045-45", "track": "kc_maker_pct", "ts": "2026-12-18T01:41:50Z", "type": "kmaker_order"}
+{"filled": 5.22, "price": 0.91, "side": "no", "through": false, "ticker": "KXNBAREB-26DEC17ATLDEN-ATLDDANIELS5-14", "track": "kalshi_patient", "ts": "2026-12-18T01:41:52Z", "type": "kpatient_fill"}
