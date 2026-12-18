@@ -125869,3 +125869,13 @@
 {"minutes_left": 2.31, "price": 0.986, "queue": 226.1, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC172315-15", "track": "kc_maker", "ts": "2026-12-18T04:12:43Z", "type": "kmaker_order"}
 {"minutes_left": 2.31, "price": 0.986, "queue": 226.1, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC172315-15", "track": "kc_maker_safe", "ts": "2026-12-18T04:12:44Z", "type": "kmaker_order"}
 {"minutes_left": 2.31, "price": 0.986, "queue": 226.1, "shares": 9, "side": "yes", "ticker": "KXSOL15M-26DEC172315-15", "track": "kc_maker_pct", "ts": "2026-12-18T04:12:44Z", "type": "kmaker_order"}
+{"fee": 0.002, "outcome": "No", "price": 0.959, "shares": 5, "title": "Will the price of XRP be between $0.80 and $0.90 on December 18?", "token": "1075307889110169528285988991751195991287654967196105162463720542890469885441", "track": "endgame_sell98", "ts": "2026-12-18T04:16:30Z", "type": "paper_buy"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXAUDUSD15M-26DEC172315-30", "track": "kc_maker_fxmetal", "ts": "2026-12-18T04:16:55Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.08, "price": 0.992, "side": "no", "through": true, "ticker": "KXGOLD15M-26DEC172315-15", "track": "kc_maker_fxmetal", "ts": "2026-12-18T04:16:56Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXAUDUSD15M-26DEC172315-30", "track": "kc_maker_fxmetal_nolast", "ts": "2026-12-18T04:16:56Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXAUDUSD15M-26DEC172315-30", "track": "kc_maker_fxmetal_core", "ts": "2026-12-18T04:16:56Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.27, "price": 0.97, "side": "no", "through": false, "ticker": "KXNATGAS15M-26DEC172315-15", "track": "kc_take_natgas", "ts": "2026-12-18T04:16:56Z", "type": "kmaker_fill"}
+{"pnl": 0.7, "price": 0.93, "shares": 10.0, "side": "no", "ticker": "KXNFL1H-26DEC17SFLAC-TIE", "track": "kalshi_patient", "ts": "2026-12-18T04:16:57Z", "type": "kpatient_result"}
+{"pnl": 0.156, "price": 0.95, "shares": 3.12, "side": "no", "ticker": "KXNFL1HFT-26DEC17SFLAC-TIESF", "track": "kalshi_patient", "ts": "2026-12-18T04:16:57Z", "type": "kpatient_result"}
+{"pnl": -2.4012, "price": 0.92, "shares": 2.61, "side": "no", "ticker": "KXNFLTD-26DEC17SFLAC-SFKJUSZCZYK44-1", "track": "kalshi_patient", "ts": "2026-12-18T04:16:58Z", "type": "kpatient_result"}
+{"pnl": 0.6, "price": 0.94, "shares": 10.0, "side": "no", "ticker": "KXNFLTEAMFIRSTTD-26DEC17SFLAC-SF-KBLACK26", "track": "kalshi_patient", "ts": "2026-12-18T04:16:58Z", "type": "kpatient_result"}
