@@ -126397,3 +126397,4 @@
 {"filled": 10.0, "price": 0.93, "side": "no", "through": true, "ticker": "KXPJMAEPDAYW-11DEC26-T45", "track": "kalshi_patient", "ts": "2026-12-18T06:33:13Z", "type": "kpatient_fill"}
 {"pnl": 0.8, "price": 0.92, "shares": 10.0, "side": "no", "ticker": "KXTRUTHSOCIALD-26DEC17-B27", "track": "kalshi_patient", "ts": "2026-12-18T06:37:36Z", "type": "kpatient_result"}
 {"pnl": 0.7, "price": 0.93, "shares": 10.0, "side": "no", "ticker": "KXWODIMATCH-26DEC171700BANNZL-BAN", "track": "kalshi_patient", "ts": "2026-12-18T06:37:36Z", "type": "kpatient_result"}
+{"fee": 0.0544, "outcome": "Draw", "price": 0.32, "shares": 5, "title": "Will Avispa Fukuoka vs. Shimizu S-Pulse end in a draw?", "token": "1259829578469790368404431127408141920937210022545423160709457683336522629376", "track": "soccer_draw", "ts": "2026-12-18T06:46:18Z", "type": "paper_buy"}
