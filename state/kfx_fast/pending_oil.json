@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-18T20:44:13Z",
- "last_window": "2026-12-18T20:45:00Z",
- "looks": 35628,
+ "last_look": "2026-12-18T20:59:17Z",
+ "last_window": "2026-12-18T21:00:00Z",
+ "looks": 35661,
  "orders": {
   "KXBRENT15M-26DEC181330-30": {
    "ask": 0.99,
@@ -87,26 +87,26 @@
    "ticker": "KXBRENT15M-26DEC181530-30",
    "title": "Brent Crude Oil price up in next 15 mins? (Target Price: $87.96)"
   },
-  "KXINX15M-26DEC181300-00": {
-   "ask": 0.97,
+  "KXBRENT15M-26DEC181600-00": {
+   "ask": 0.99,
    "bid": 0.95,
-   "close": "2026-12-18T18:00:00Z",
+   "close": "2026-12-18T21:00:00Z",
    "cost": 9.6,
    "fast": true,
    "front": true,
-   "kalshi_z": 2.4,
-   "minutes_left": 5.09,
+   "kalshi_z": 2.38,
+   "minutes_left": 0.87,
    "outcome": "no",
-   "placed": "2026-12-18T17:54:55Z",
+   "placed": "2026-12-18T20:59:15Z",
    "price": 0.96,
    "queue": 0,
-   "series": "KXINX15M",
+   "series": "KXBRENT15M",
    "shares": 10,
    "side": "no",
    "spot_z": null,
-   "strike": 7299.41,
-   "ticker": "KXINX15M-26DEC181300-00",
-   "title": "S&P 500 price up in the next 15 mins? (Target price: $7,299.41)"
+   "strike": 88.13,
+   "ticker": "KXBRENT15M-26DEC181600-00",
+   "title": "Brent Crude Oil price up in next 15 mins? (Target Price: $88.13)"
   },
   "KXINX15M-26DEC181415-15": {
    "ask": 0.99,
@@ -170,27 +170,6 @@
    "strike": 7298.31,
    "ticker": "KXINX15M-26DEC181545-45",
    "title": "S&P 500 price up in the next 15 mins? (Target price: $7,298.31)"
-  },
-  "KXWTI15M-26DEC181300-00": {
-   "ask": 0.994,
-   "bid": 0.993,
-   "close": "2026-12-18T18:00:00Z",
-   "cost": 9.93,
-   "fast": true,
-   "front": false,
-   "kalshi_z": 2.71,
-   "minutes_left": 3.65,
-   "outcome": "no",
-   "placed": "2026-12-18T17:56:25Z",
-   "price": 0.993,
-   "queue": 2327.3,
-   "series": "KXWTI15M",
-   "shares": 10,
-   "side": "no",
-   "spot_z": null,
-   "strike": 81.19,
-   "ticker": "KXWTI15M-26DEC181300-00",
-   "title": "WTI Oil price up in next 15 mins? (Target Price: $81.19)"
   },
   "KXWTI15M-26DEC181330-30": {
    "ask": 0.986,
