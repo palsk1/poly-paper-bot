@@ -127790,3 +127790,12 @@
 {"filled": 10.0, "pnl": 0.23, "price": 0.977, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC180900-00", "track": "kc_maker_mid_fast", "ts": "2026-12-18T14:03:03Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC180900-00", "track": "kc_maker_mid_fast", "ts": "2026-12-18T14:03:03Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC180900-00", "track": "kc_maker_pct", "ts": "2026-12-18T14:03:03Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.3, "price": 0.97, "side": "no", "through": false, "ticker": "KXTEMPMIAH-26DEC1809-T72.99", "track": "kc_maker_temp", "ts": "2026-12-18T14:12:01Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.3, "price": 0.97, "side": "no", "through": false, "ticker": "KXTEMPMIAH-26DEC1809-T72.99", "track": "kc_maker_temp_slow", "ts": "2026-12-18T14:12:07Z", "type": "kmaker_fill"}
+{"minutes_left": 2.88, "price": 0.956, "queue": 127.0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC180915-15", "track": "kc_maker", "ts": "2026-12-18T14:12:08Z", "type": "kmaker_order"}
+{"minutes_left": 2.88, "price": 0.956, "queue": 127.0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC180915-15", "track": "kc_maker_pct", "ts": "2026-12-18T14:12:09Z", "type": "kmaker_order"}
+{"minutes_left": 2.88, "price": 0.998, "queue": 2278.35, "shares": 10, "side": "no", "ticker": "KXNEAR15M-26DEC180915-15", "track": "kc_maker_safe_usd_new", "ts": "2026-12-18T14:12:10Z", "type": "kmaker_order"}
+{"minutes_left": 2.88, "price": 0.993, "queue": 247.26, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC180915-15", "track": "kc_maker", "ts": "2026-12-18T14:12:10Z", "type": "kmaker_order"}
+{"minutes_left": 2.88, "price": 0.993, "queue": 247.26, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC180915-15", "track": "kc_maker_mid", "ts": "2026-12-18T14:12:11Z", "type": "kmaker_order"}
+{"minutes_left": 2.88, "price": 0.993, "queue": 247.26, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC180915-15", "track": "kc_maker_pct", "ts": "2026-12-18T14:12:11Z", "type": "kmaker_order"}
+{"filled": 10.0, "price": 0.93, "side": "yes", "through": true, "ticker": "KXDIESELW-26DEC21-T5.02", "track": "kalshi_patient", "ts": "2026-12-18T14:12:13Z", "type": "kpatient_fill"}
