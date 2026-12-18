@@ -129614,3 +129614,10 @@
 {"filled": 8.0, "pnl": 0.128, "price": 0.984, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC181845-45", "track": "kc_maker_pct", "ts": "2026-12-18T23:47:03Z", "type": "kmaker_fill"}
 {"filled": 8.0, "pnl": 0.128, "price": 0.984, "side": "yes", "through": true, "ticker": "KXDOGE15M-26DEC181845-45", "track": "kc_maker_pct", "ts": "2026-12-18T23:47:03Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.16, "price": 0.984, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC181845-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-18T23:47:03Z", "type": "kmaker_fill"}
+{"fee": 0.0616, "outcome": "Raptors", "price": 0.44, "shares": 5, "title": "Warriors vs. Raptors", "token": "901461461635005021221415892124966921457029894602193461293057916165433589761", "track": "w_sbel", "ts": "2026-12-18T23:50:43Z", "type": "paper_buy"}
+{"fee": 0.0616, "outcome": "Raptors", "price": 0.44, "shares": 5, "title": "Warriors vs. Raptors", "token": "901461461635005021221415892124966921457029894602193461293057916165433589761", "track": "wb_sbel", "ts": "2026-12-18T23:50:43Z", "type": "paper_buy"}
+{"filled": 10.0, "price": 0.95, "side": "yes", "through": true, "ticker": "KXCOUPEDEFRANCEADVANCE-26DEC19LAN7C63MAN-MAN", "track": "kalshi_patient", "ts": "2026-12-18T23:52:45Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.97, "side": "no", "through": true, "ticker": "KXNBA3D-26DEC18CLEDET-DETATHOMPSON9", "track": "kalshi_patient", "ts": "2026-12-18T23:52:45Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.942, "side": "no", "through": true, "ticker": "KXNBAESCALATORPTS-26DEC18CHISAS-SASSCASTLE5", "track": "kalshi_patient", "ts": "2026-12-18T23:52:45Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.96, "side": "yes", "through": true, "ticker": "KXNCAAMBGAME-26DEC20ILLMIZZ-ILL", "track": "kalshi_patient", "ts": "2026-12-18T23:52:45Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.91, "side": "no", "through": true, "ticker": "KXNFLFIRSTTD-26DEC20ATLWAS-WASSDIGGS3", "track": "kalshi_patient", "ts": "2026-12-18T23:52:48Z", "type": "kpatient_fill"}
