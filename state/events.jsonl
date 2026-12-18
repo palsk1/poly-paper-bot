@@ -128312,3 +128312,8 @@
 {"minutes_left": 5.35, "price": 0.957, "queue": 8108.53, "shares": 10, "side": "no", "ticker": "KXBTC15M-26DEC181145-45", "track": "kc_maker_pct", "ts": "2026-12-18T16:39:40Z", "type": "kmaker_order"}
 {"minutes_left": 5.35, "price": 0.952, "queue": 1.0, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC181145-45", "track": "kc_maker", "ts": "2026-12-18T16:39:42Z", "type": "kmaker_order"}
 {"minutes_left": 5.35, "price": 0.952, "queue": 1.0, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC181145-45", "track": "kc_maker_pct", "ts": "2026-12-18T16:39:42Z", "type": "kmaker_order"}
+{"fee": 0.0013, "outcome": "Yes", "price": 0.974, "shares": 5, "title": "Will the price of Bitcoin be between $44,000 and $46,000 on December 18?", "token": "957416516533834876769232258553855419952508071420629542092024681740590121984", "track": "endgame_sell98", "ts": "2026-12-18T16:41:48Z", "type": "paper_buy"}
+{"minutes_left": 3.11, "price": 0.974, "queue": 539.0, "shares": 10, "side": "no", "ticker": "KXETH15M-26DEC181145-45", "track": "kc_maker", "ts": "2026-12-18T16:41:54Z", "type": "kmaker_order"}
+{"minutes_left": 3.11, "price": 0.974, "queue": 539.0, "shares": 10, "side": "no", "ticker": "KXETH15M-26DEC181145-45", "track": "kc_maker_pct", "ts": "2026-12-18T16:41:55Z", "type": "kmaker_order"}
+{"minutes_left": 3.11, "price": 0.994, "queue": 0, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC181145-45", "track": "kc_maker_mid", "ts": "2026-12-18T16:41:56Z", "type": "kmaker_order"}
+{"minutes_left": 3.11, "price": 0.994, "queue": 0, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC181145-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-18T16:41:57Z", "type": "kmaker_order"}
