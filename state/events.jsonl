@@ -126294,3 +126294,4 @@
 {"filled": 10.0, "pnl": 0.08, "price": 0.992, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC180100-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-18T06:03:08Z", "type": "kmaker_fill"}
 {"pnl": 12.69, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26DEC17MATMOR-MOR", "track": "tennis_set", "ts": "2026-12-18T06:03:08Z", "type": "econ_settle"}
 {"filled": 10.0, "price": 0.95, "side": "yes", "through": true, "ticker": "KXGOLDH-26DEC1801-T3667.99", "track": "kalshi_patient", "ts": "2026-12-18T06:03:10Z", "type": "kpatient_fill"}
+{"pnl": 0.5, "price": 0.95, "shares": 10.0, "side": "yes", "ticker": "KXGOLDH-26DEC1801-T3667.99", "track": "kalshi_patient", "ts": "2026-12-18T06:06:49Z", "type": "kpatient_result"}
