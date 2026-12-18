@@ -1,8 +1,8 @@
 # Fast Kalshi paper bot (last 45 seconds)
 
-Live paper test, `kfastlive.py`. 17186 coin-windows from 2026-11-10T10:30 to 2026-12-18T19:45 UTC (2176 closes watched). Paper only, nothing is really bought.
+Live paper test, `kfastlive.py`. 17123 coin-windows from 2026-11-10T10:30 to 2026-12-18T21:00 UTC (2169 closes watched). Paper only, nothing is really bought.
 
-Binance guessed Kalshi's result wrong on **245 of 17186** windows. Reading the Kalshi book takes about 144 ms (slowest 1 in 10: 224 ms).
+Binance guessed Kalshi's result wrong on **244 of 17123** windows. Reading the Kalshi book takes about 144 ms (slowest 1 in 10: 224 ms).
 
 P&L is after Kalshi's fee. "Full" = how often the whole order got filled. The proof line uses the repo's rule: one loss costs about a dollar a contract, so losses have to be rarer than what one bet earns, with 90% confidence.
 
@@ -10,23 +10,23 @@ P&L is after Kalshi's fee. "Full" = how often the whole order got filled. The pr
 
 | Test | Chances | Bought | Full | Lost | Avg price | P&L | P&L per $100 | Proof |
 |---|---|---|---|---|---|---|---|---|
-| Buy now, 45 s left, Binance very sure (z 4+) (main) | 11931 | 784 | 760 | 4 | 99.68c | $-23.77 | $-0.31 | needs ~2967 more bets with no loss |
-| Buy now, 45 s left, Binance extremely sure (z 6+) (main) | 9616 | 137 | 134 | 0 | 99.80c | $+1.34 | $+0.10 | needs ~2163 more bets with no loss |
-| Wait at 99.5c, 45 s left (z 4+) (main) | 11931 | 394 | 384 | 5 | 99.26c | $-22.36 | $-0.58 | needs ~907 more bets with no loss |
-| Wait at 99.8c, 45 s left (z 2+) (main) | 14512 | 2998 | 2964 | 30 | 98.88c | $+0.52 | $+0.00 | needs ~787 more bets with no loss |
-| Buy now, 60 s left (z 4+) | 9449 | 1049 | 1025 | 3 | 99.71c | $-11.69 | $-0.11 | needs ~2696 more bets with no loss |
-| Buy now, 30 s left (z 4+) | 14267 | 600 | 588 | 4 | 99.13c | $+4.28 | $+0.07 | needs ~465 more bets with no loss |
-| Control: buy the favourite at 45 s, no Binance | 5662 | 5632 | 5595 | 407 | 92.66c | $-208.47 | $-0.40 | needs ~650 more bets with no loss |
+| Buy now, 45 s left, Binance very sure (z 4+) (main) | 11889 | 784 | 760 | 4 | 99.68c | $-23.77 | $-0.31 | needs ~2967 more bets with no loss |
+| Buy now, 45 s left, Binance extremely sure (z 6+) (main) | 9576 | 137 | 134 | 0 | 99.80c | $+1.34 | $+0.10 | needs ~2163 more bets with no loss |
+| Wait at 99.5c, 45 s left (z 4+) (main) | 11889 | 394 | 384 | 5 | 99.26c | $-22.36 | $-0.58 | needs ~907 more bets with no loss |
+| Wait at 99.8c, 45 s left (z 2+) (main) | 14461 | 2991 | 2957 | 30 | 98.87c | $+0.70 | $+0.00 | needs ~783 more bets with no loss |
+| Buy now, 60 s left (z 4+) | 9414 | 1046 | 1022 | 3 | 99.71c | $-11.69 | $-0.11 | needs ~2688 more bets with no loss |
+| Buy now, 30 s left (z 4+) | 14215 | 596 | 584 | 4 | 99.12c | $+4.39 | $+0.08 | needs ~459 more bets with no loss |
+| Control: buy the favourite at 45 s, no Binance | 5644 | 5614 | 5577 | 407 | 92.64c | $-212.29 | $-0.41 | needs ~654 more bets with no loss |
 
 ## Orders of 100 contracts
 
 | Test | Chances | Bought | Full | Lost | Avg price | P&L | P&L per $100 | Proof |
 |---|---|---|---|---|---|---|---|---|
-| Buy now, 45 s left, Binance very sure (z 4+) (main) | 11931 | 784 | 737 | 4 | 99.69c | $-183.83 | $-0.25 | needs ~1981 more bets with no loss |
-| Buy now, 45 s left, Binance extremely sure (z 6+) (main) | 9616 | 137 | 130 | 0 | 99.80c | $+23.39 | $+0.18 | needs ~1153 more bets with no loss |
-| Wait at 99.5c, 45 s left (z 4+) (main) | 11931 | 394 | 348 | 5 | 99.25c | $-236.13 | $-0.65 | needs ~882 more bets with no loss |
-| Wait at 99.8c, 45 s left (z 2+) (main) | 14512 | 2998 | 2879 | 30 | 98.91c | $-8.02 | $-0.00 | needs ~741 more bets with no loss |
-| Buy now, 60 s left (z 4+) | 9449 | 1049 | 992 | 3 | 99.72c | $-41.92 | $-0.04 | needs ~1561 more bets with no loss |
-| Buy now, 30 s left (z 4+) | 14267 | 600 | 571 | 4 | 99.14c | $+72.59 | $+0.13 | needs ~382 more bets with no loss |
-| Control: buy the favourite at 45 s, no Binance | 5662 | 5632 | 5546 | 407 | 92.80c | $-2686.18 | $-0.52 | needs ~720 more bets with no loss |
+| Buy now, 45 s left, Binance very sure (z 4+) (main) | 11889 | 784 | 736 | 4 | 99.69c | $-183.87 | $-0.25 | needs ~1980 more bets with no loss |
+| Buy now, 45 s left, Binance extremely sure (z 6+) (main) | 9576 | 137 | 130 | 0 | 99.80c | $+23.39 | $+0.18 | needs ~1153 more bets with no loss |
+| Wait at 99.5c, 45 s left (z 4+) (main) | 11889 | 394 | 349 | 5 | 99.25c | $-235.78 | $-0.65 | needs ~883 more bets with no loss |
+| Wait at 99.8c, 45 s left (z 2+) (main) | 14461 | 2991 | 2871 | 30 | 98.90c | $-6.38 | $-0.00 | needs ~736 more bets with no loss |
+| Buy now, 60 s left (z 4+) | 9414 | 1046 | 989 | 3 | 99.72c | $-42.19 | $-0.04 | needs ~1559 more bets with no loss |
+| Buy now, 30 s left (z 4+) | 14215 | 596 | 567 | 4 | 99.14c | $+73.22 | $+0.13 | needs ~378 more bets with no loss |
+| Control: buy the favourite at 45 s, no Binance | 5644 | 5614 | 5527 | 407 | 92.78c | $-2723.63 | $-0.53 | needs ~723 more bets with no loss |
 
