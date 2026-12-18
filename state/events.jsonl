@@ -125505,3 +125505,18 @@
 {"minutes_left": 4.26, "price": 0.992, "queue": 0, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC172130-30", "track": "kc_maker_safe_usd_nobtc", "ts": "2026-12-18T02:25:53Z", "type": "kmaker_order"}
 {"minutes_left": 4.26, "price": 0.992, "queue": 0, "shares": 9, "side": "no", "ticker": "KXXRP15M-26DEC172130-30", "track": "kc_maker_pct", "ts": "2026-12-18T02:25:53Z", "type": "kmaker_order"}
 {"minutes_left": 4.26, "price": 0.992, "queue": 0, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC172130-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-18T02:25:53Z", "type": "kmaker_order"}
+{"outcome": "No", "pnl": 0.1222, "price": 0.983, "reason": "take profit (now 98c), book", "title": "Will the price of Bitcoin be between $48,000 and $50,000 on December 18?", "token": "957416516533834876769232258553855419952508071420629542092024681740590122497", "track": "endgame_sell98", "ts": "2026-12-18T02:27:04Z", "type": "paper_close"}
+{"fee": 0.0018, "outcome": "No", "price": 0.962, "shares": 5, "title": "Will the price of Bitcoin be between $40,000 and $42,000 on December 18?", "token": "957416516533834876769232258553855419952508071420629542092024681740590121473", "track": "endgame_sell98", "ts": "2026-12-18T02:27:49Z", "type": "paper_buy"}
+{"kind": "other", "price": 0.95, "shares": 10, "side": "yes", "ticker": "KXMISOINDW-11DEC26-T30", "track": "kalshi_patient", "ts": "2026-12-18T02:28:47Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.97, "shares": 10, "side": "yes", "ticker": "KXAUDUSDAW-26DEC18-0.6350", "track": "kalshi_patient", "ts": "2026-12-18T02:28:47Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.93, "shares": 10, "side": "yes", "ticker": "KXCFNAI-26DEC21-T-0.30", "track": "kalshi_patient", "ts": "2026-12-18T02:28:47Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.96, "shares": 10, "side": "yes", "ticker": "KXINXU-26DEC18H1600-T6949.9999", "track": "kalshi_patient", "ts": "2026-12-18T02:28:47Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXNFLOT-26DEC21NEKC-Y", "track": "kalshi_patient", "ts": "2026-12-18T02:28:47Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXACBGAME-26DEC200630ANDBVG-AND", "track": "kalshi_patient", "ts": "2026-12-18T02:28:47Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXLOWTMIN-26DEC17-T24", "track": "kalshi_patient", "ts": "2026-12-18T02:28:47Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXHORMUZPEAK-26DEC20-T10", "track": "kalshi_patient", "ts": "2026-12-18T02:28:47Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXRAINWKND-26DEC19-DAL", "track": "kalshi_patient", "ts": "2026-12-18T02:28:47Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.91, "shares": 10, "side": "yes", "ticker": "KXBOXING-26DEC19RAMOSHOGAN-RAMOS", "track": "kalshi_patient", "ts": "2026-12-18T02:28:47Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXNFLTD-26DEC20CINCAR-CARBYOUNG9-1", "track": "kalshi_patient", "ts": "2026-12-18T02:28:47Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXNFLTD-26DEC19SEAPHI-SEATHORTON15-1", "track": "kalshi_patient", "ts": "2026-12-18T02:28:47Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXSUPERLIGTOTAL-26DEC18AMSGOZ-6", "track": "kalshi_patient", "ts": "2026-12-18T02:28:47Z", "type": "kpatient_order"}
