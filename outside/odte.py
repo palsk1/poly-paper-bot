@@ -130,6 +130,52 @@ def peek(month="2026-03"):
             print(k, "ERR", str(e)[:300])
 
 
+def months(a="2023-01", b="2026-03"):
+    y, m = map(int, a.split("-"))
+    out = []
+    while "%04d-%02d" % (y, m) <= b:
+        out.append("%04d-%02d" % (y, m))
+        m += 1
+        if m == 13:
+            y, m = y + 1, 1
+    return out
+
+
+def fetch(a="2023-01", b="2026-03"):
+    """Minute bars of our 6 tickers, regular session only, one gz csv per month -> bt_cache/out_odte/min_<month>.csv.gz.
+    Also CBOE VIX / VXN daily history."""
+    import pyarrow.parquet as pq
+    import pyarrow.compute as pc
+    os.makedirs(OUT, exist_ok=True)
+    for x in ["VIX", "VXN"]:
+        try:
+            _, _, d = get("https://cdn.cboe.com/api/global/us_indices/daily_prices/%s_History.csv" % x)
+            open(os.path.join(OUT, "%s.csv" % x.lower()), "wb").write(d)
+        except Exception as e:
+            print(x, "ERR", e)
+    for mo in months(a, b):
+        fn = os.path.join(OUT, "min_%s.csv.gz" % mo)
+        if os.path.exists(fn):
+            continue
+        for tr in range(3):
+            try:
+                t0 = time.time()
+                _, _, d = get(HF["mito"] % mo, timeout=900)
+                t = pq.read_table(io.BytesIO(d))
+                t = t.filter(pc.is_in(t["ticker"], value_set=__import__("pyarrow").array(TICKERS)))
+                df = t.to_pandas()
+                ts = df.timestamp.dt.tz_convert("America/New_York")
+                hm = ts.dt.hour * 60 + ts.dt.minute
+                df = df[(hm >= 570) & (hm < 960)].copy()
+                df["timestamp"] = ts[df.index].dt.strftime("%Y-%m-%d %H:%M")
+                df.to_csv(fn, index=False, compression="gzip")
+                print(mo, len(df), "rows", df.ticker.value_counts().to_dict(), round(time.time() - t0), "s", flush=True)
+                break
+            except Exception as e:
+                print(mo, "try", tr, "ERR", str(e)[:200], flush=True)
+                time.sleep(10)
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "src"
-    {"src": src, "peek": peek}[cmd](*sys.argv[2:])
+    {"src": src, "peek": peek, "fetch": fetch}[cmd](*sys.argv[2:])
