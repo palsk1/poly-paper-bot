@@ -99,6 +99,37 @@ def src():
             print(x, "ERR", str(e)[:150])
 
 
+HF = {"mito": "https://huggingface.co/datasets/mito0o852/OHLCV-1m/resolve/main/data/ohlcv_%s.parquet",
+      "pwb": "https://huggingface.co/datasets/paperswithbacktest/Stocks-1Min-Price/resolve/main/data/train-%s.parquet"}
+TICKERS = ["SPY", "QQQ", "NVDA", "AMD", "MU", "TSLA"]
+
+
+def peek(month="2026-03"):
+    import pyarrow.parquet as pq
+    for k, u in HF.items():
+        url = u % month
+        try:
+            t0 = time.time()
+            st, hd, b = get(url, timeout=900)
+            print(k, month, len(b) / 1e6, "MB in", round(time.time() - t0), "s")
+            f = pq.ParquetFile(io.BytesIO(b))
+            print(f.schema_arrow)
+            print("row groups", f.num_row_groups)
+            df = f.read().to_pandas()
+            tcol = [c for c in df.columns if c.lower() in ("ticker", "symbol")][0]
+            tk = sorted(df[tcol].unique())
+            print(len(df), "rows", len(tk), "tickers; ours:", [x for x in TICKERS if x in tk])
+            print(df.head(3).to_string())
+            for x in ["NVDA", "SPY"]:
+                s_ = df[df[tcol] == x]
+                if len(s_):
+                    tc = [c for c in df.columns if "time" in c.lower() or "date" in c.lower()][0]
+                    print(x, s_[tc].min(), s_[tc].max(), len(s_), "rows")
+                    print(s_.sort_values(tc).head(3).to_string())
+        except Exception as e:
+            print(k, "ERR", str(e)[:300])
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "src"
-    {"src": src}[cmd]()
+    {"src": src, "peek": peek}[cmd](*sys.argv[2:])
