@@ -35,6 +35,43 @@ URL = os.environ.get("PMA_URL", "https://s3.jbecker.dev/data.tar.zst")
 OUT = "bt_cache/out_pmadata"
 
 
+class Resumable(io.RawIOBase):
+    """The download as one long read; when the connection breaks (the first run died at ~17 min with an
+    HTTP/2 error) it reconnects with a Range request from the byte it had reached."""
+
+    def __init__(self, url):
+        self.url, self.pos, self.resp, self.fails = url, 0, None, 0
+
+    def readable(self):
+        return True
+
+    def _open(self):
+        import urllib.request
+        req = urllib.request.Request(self.url, headers={"User-Agent": "Mozilla/5.0", "Range": f"bytes={self.pos}-"})
+        self.resp = urllib.request.urlopen(req, timeout=60)
+        if self.pos and self.resp.status != 206:
+            raise SystemExit(f"server ignored the Range request (status {self.resp.status}); can't resume")
+
+    def readinto(self, b):
+        import time
+        while True:
+            try:
+                if self.resp is None:
+                    self._open()
+                n = self.resp.readinto(b)
+                if n == 0 and self.resp.length not in (None, 0):
+                    raise IOError("short read")
+                self.pos += n
+                return n
+            except Exception as e:
+                self.fails += 1
+                print(f"download: reconnect at {self.pos / 1e9:.2f} GB after {str(e)[:80]} (#{self.fails})", flush=True)
+                if self.fails > 200:
+                    raise
+                self.resp = None
+                time.sleep(min(60, 3 * self.fails))
+
+
 def series_of(ticker):
     return (ticker or "").split("-")[0]
 
@@ -58,9 +95,12 @@ def mx(a, b):
 
 def scan():
     os.makedirs(OUT, exist_ok=True)
-    proc = subprocess.Popen(f"curl -sSL --retry 5 --retry-delay 10 '{URL}' | {os.environ.get('PMA_DEC', 'zstd -dc')}", shell=True,
-                            stdout=subprocess.PIPE, bufsize=1 << 20)
-    tf = tarfile.open(fileobj=proc.stdout, mode="r|")
+    if os.environ.get("PMA_DEC") == "cat":                 # offline self-test: plain tar
+        src = open(URL.replace("file://", ""), "rb")
+    else:
+        import zstandard
+        src = zstandard.ZstdDecompressor().stream_reader(Resumable(URL), read_size=1 << 20)
+    tf = tarfile.open(fileobj=src, mode="r|")
     folders = defaultdict(lambda: [0, 0])          # folder -> [files, bytes]
     kmk = {}                                       # series -> {n, open_min, close_max, fetched_max, finalized}
     ktr = {}                                       # series -> {trades, contracts, first, last, tickers}
@@ -74,7 +114,7 @@ def scan():
     names_sample = defaultdict(list)
     n = 0
     for m in tf:
-        if not m.isfile():
+        if not m.isfile() or m.name.split('/')[-1].startswith('._'):   # skip macOS '._' shadow files
             continue
         n += 1
         parts = m.name.split("/")
@@ -175,7 +215,6 @@ def scan():
                     blocks.append((int(b[-1]), str(ts[-1])))
     for w in writers.values():
         w.close()
-    proc.wait()
     if kmk_ours:
         pq.write_table(pa.Table.from_pylist(kmk_ours), f"{OUT}/kmk_ours.parquet", compression="zstd")
     blocks.sort()
