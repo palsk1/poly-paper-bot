@@ -128518,3 +128518,5 @@
 {"kind": "other", "price": 0.92, "shares": 10, "side": "yes", "ticker": "KXALBUMEQUIV-GTA626DEC17-40K", "track": "kalshi_patient", "ts": "2026-12-18T17:51:45Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.91, "shares": 10, "side": "yes", "ticker": "KXHIGHCHI-26DEC18-B34.5", "track": "kalshi_patient", "ts": "2026-12-18T17:51:45Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXTOKENUSE-26DEC21-T417", "track": "kalshi_patient", "ts": "2026-12-18T17:51:45Z", "type": "kpatient_order"}
+{"fee": 0.0625, "outcome": "Over", "price": 0.51, "shares": 5, "title": "Georgia State Panthers vs. Pittsburgh Panthers: O/U 147.5", "token": "850406628290281519691714701119649317321178415102264183370873798734198603776", "track": "w_rabbitfoot1", "ts": "2026-12-18T17:52:28Z", "type": "paper_buy"}
+{"fee": 0.0625, "outcome": "Over", "price": 0.51, "shares": 5, "title": "Georgia State Panthers vs. Pittsburgh Panthers: O/U 147.5", "token": "850406628290281519691714701119649317321178415102264183370873798734198603776", "track": "wb_rabbitfoot1", "ts": "2026-12-18T17:52:29Z", "type": "paper_buy"}
