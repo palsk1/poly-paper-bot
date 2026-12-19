@@ -1180,5 +1180,26 @@
   "title": "Will 6+ ships transit the Strait of Hormuz on any day week of December 7?",
   "token": "507206144224000967562399550563332149750616796925999561896528028814347862016",
   "ts": "2026-12-15T19:40:33Z"
+ },
+ {
+  "days_held": 18.6,
+  "days_left": 12.4,
+  "early": true,
+  "end": "2027-01-01",
+  "event_slug": "b200-average-rental-price-in-december-2026",
+  "exit_price": 0.9713,
+  "first_seen": "2026-11-30T22:15:38Z",
+  "his_avg": 0.91,
+  "kind": "sold",
+  "left_on_table_per_share": 0.0287,
+  "outcome": "Yes",
+  "price_source": "his trades",
+  "profit_per_share": 0.0613,
+  "profit_usd": 36.05,
+  "shares": 588.18,
+  "slug": "b200-average-rental-price-in-december-2026-above-8pt00",
+  "title": "Will the average Ornn B200 rental price in December 2026 be above $8.00?",
+  "token": "11811984771971514673463891421879099148744997229478591759513145474152683626233",
+  "ts": "2026-12-19T13:20:38Z"
  }
 ]
