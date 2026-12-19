@@ -130575,3 +130575,4 @@
 {"fee": 0.0624, "outcome": "Over", "price": 0.52, "shares": 5, "title": "Texas Tech vs. Miami (FL): O/U 62.5", "token": "787862959756134397839785167161814916648795096440400450661093596954441547776", "track": "w_0x448861", "ts": "2026-12-19T05:51:42Z", "type": "paper_buy"}
 {"fee": 0.0624, "outcome": "Over", "price": 0.52, "shares": 5, "title": "Texas Tech vs. Miami (FL): O/U 62.5", "token": "787862959756134397839785167161814916648795096440400450661093596954441547776", "track": "wb_0x448861", "ts": "2026-12-19T05:51:42Z", "type": "paper_buy"}
 {"minutes_left": 6.21, "price": 0.993, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXDOGE15M-26DEC190100-00", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-19T05:53:49Z", "type": "kmaker_order"}
+{"filled": 10.0, "pnl": 0.07, "price": 0.993, "side": "yes", "through": true, "ticker": "KXDOGE15M-26DEC190100-00", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-19T06:03:22Z", "type": "kmaker_fill"}
