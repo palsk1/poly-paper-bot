@@ -131911,3 +131911,4 @@
 {"pnl": 0.9, "price": 0.91, "shares": 10.0, "side": "yes", "ticker": "KXHIGHCHI-26DEC18-B34.5", "track": "kalshi_patient", "ts": "2026-12-19T13:04:02Z", "type": "kpatient_result"}
 {"pnl": 0.6, "price": 0.94, "shares": 10.0, "side": "no", "ticker": "KXHIGHMIA-26DEC18-B77.5", "track": "kalshi_patient", "ts": "2026-12-19T13:04:02Z", "type": "kpatient_result"}
 {"pnl": 0.5, "price": 0.95, "shares": 10.0, "side": "no", "ticker": "KXLOWTNYC-26DEC18-B34.5", "track": "kalshi_patient", "ts": "2026-12-19T13:04:03Z", "type": "kpatient_result"}
+{"minutes_left": 7.9, "price": 0.986, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXDOGE15M-26DEC190815-15", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-19T13:07:08Z", "type": "kmaker_order"}
