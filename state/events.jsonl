@@ -132920,3 +132920,11 @@
 {"filled": 8.0, "pnl": 0.024, "price": 0.997, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC191315-15", "track": "kc_maker_pct", "ts": "2026-12-19T18:17:53Z", "type": "kmaker_fill"}
 {"fee": 0.0245, "outcome": "Packers", "price": 0.89, "shares": 5, "title": "Dolphins vs. Packers", "token": "471303924021427642235622837531964974413040134549954729334250001454820491265", "track": "w_0x448861", "ts": "2026-12-19T18:20:45Z", "type": "paper_buy"}
 {"fee": 0.0245, "outcome": "Packers", "price": 0.89, "shares": 5, "title": "Dolphins vs. Packers", "token": "471303924021427642235622837531964974413040134549954729334250001454820491265", "track": "wb_0x448861", "ts": "2026-12-19T18:20:45Z", "type": "paper_buy"}
+{"minutes_left": 1.69, "price": 0.995, "queue": 904.68, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC191330-30", "track": "kc_maker", "ts": "2026-12-19T18:28:20Z", "type": "kmaker_order"}
+{"minutes_left": 1.69, "price": 0.995, "queue": 904.68, "shares": 8, "side": "yes", "ticker": "KXETH15M-26DEC191330-30", "track": "kc_maker_pct", "ts": "2026-12-19T18:28:21Z", "type": "kmaker_order"}
+{"minutes_left": 1.69, "price": 0.991, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC191330-30", "track": "kc_maker", "ts": "2026-12-19T18:28:23Z", "type": "kmaker_order"}
+{"minutes_left": 1.69, "price": 0.991, "queue": 0, "shares": 8, "side": "yes", "ticker": "KXSOL15M-26DEC191330-30", "track": "kc_maker_pct", "ts": "2026-12-19T18:28:23Z", "type": "kmaker_order"}
+{"minutes_left": 1.69, "price": 0.997, "queue": 44.13, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC191330-30", "track": "kc_maker", "ts": "2026-12-19T18:28:24Z", "type": "kmaker_order"}
+{"minutes_left": 1.69, "price": 0.997, "queue": 44.13, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC191330-30", "track": "kc_maker_safe", "ts": "2026-12-19T18:28:24Z", "type": "kmaker_order"}
+{"minutes_left": 1.69, "price": 0.997, "queue": 44.13, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC191330-30", "track": "kc_maker_mid", "ts": "2026-12-19T18:28:24Z", "type": "kmaker_order"}
+{"minutes_left": 1.69, "price": 0.997, "queue": 44.13, "shares": 8, "side": "yes", "ticker": "KXXRP15M-26DEC191330-30", "track": "kc_maker_pct", "ts": "2026-12-19T18:28:24Z", "type": "kmaker_order"}
