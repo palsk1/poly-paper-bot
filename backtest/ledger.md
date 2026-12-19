@@ -413,6 +413,6 @@ Why count: if you test 406 ideas that are all worthless, the luckiest one still 
 | 2026-12-14 | Combo house legs 3-6 with last look (5 s) | 14 | 11 | +$1.34 | Ahead, but could be luck | open: needs last look (about $2,500 of combo sales first) | combolosses.py cancel |
 | 2026-12-14 | Kalshi weekly re-learner (all fast markets, best of 32 settings) | 32 | 1129 | +$6.40 | Ahead, but could be luck | dropped | kroll.py |
 | 2026-12-14 | Polymarket pre-game sports bid 1c under Kalshi's middle price (xsport) | 70 | 676 | +$8.70 | Ahead, but could be luck | lead | xsport.py |
-| 2026-12-19 | fxea: TokyoFix USDJPY robot, unseen 2010-2021 | 13 | 370 | +$6.07 | Ahead, but could be luck | dropped | fxea.py |
+| 2026-12-19 | fxea: TokyoFix USDJPY robot, unseen 2010-2021 | 13 | 497 | +$7.20 | Ahead, but could be luck | dropped | fxea.py |
 
 "Per $100" is the strictest number the dig reported (real or pessimistic prices). Lines from before 2026-11-10 were filled in by hand from the reports: their verdicts are the dig's own words put into the exam's five verdicts, and their version counts are estimates.

@@ -232,9 +232,15 @@ def report(arg=None):
         P(f"| {y} | {len(g)} / {sum(g):+.0f} ({sum(g) / max(1, len(g)):+.2f} a trade) | {len(c)} / {sum(c) / max(1, len(c)):+.2f} |")
     P("")
     P("### Is it the day, or just the hour? Same sale on every non-robot weekday\n")
+    P("Both rows of each pair at the same cost (Dukascopy's own gap, no commission).\n")
     P(head)
+    P(line("2010-2021 robot days", [x for x in R if not seen(x[0])]))
     P(line("2010-2021 other weekdays", [x for x in C if not seen(x[0])]))
+    P(line("2022-2026 robot days", [x for x in R if seen(x[0])]))
     P(line("2022-2026 other weekdays", [x for x in C if seen(x[0])]))
+    yb = sum(1 for y in sorted({d.year for d in days})
+             if avg([r for d, r in R if d.year == y]) > avg([r for d, r in C if d.year == y]))
+    P(f"\nRobot days beat the other weekdays in {yb} of {len({d.year for d in days})} years.")
     P("")
 
     # the gotobi move itself: middle price from 00:00 to 00:55 and 00:55 to 02:00, in pips
