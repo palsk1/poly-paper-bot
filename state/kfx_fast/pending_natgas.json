@@ -1,49 +1,8 @@
 {
- "last_look": "2026-12-19T00:44:00Z",
- "last_window": "2026-12-19T00:45:00Z",
- "looks": 36182,
+ "last_look": "2026-12-19T00:58:59Z",
+ "last_window": "2026-12-19T01:00:00Z",
+ "looks": 36215,
  "orders": {
-  "KXNATGAS15M-26DEC181700-00": {
-   "ask": 0.89,
-   "bid": 0.88,
-   "close": "2026-12-18T22:00:00Z",
-   "cost": 9.87,
-   "fast": true,
-   "fee": 0.08,
-   "front": true,
-   "kalshi_z": 1.78,
-   "minutes_left": 6.0,
-   "outcome": "no",
-   "placed": "2026-12-18T21:54:00Z",
-   "price": 0.89,
-   "queue": 0.0,
-   "rs_take": {
-    "10": [
-     11,
-     9.79
-    ],
-    "100": [
-     69,
-     61.92
-    ],
-    "25": [
-     27,
-     24.12
-    ],
-    "50": [
-     55,
-     49.32
-    ]
-   },
-   "series": "KXNATGAS15M",
-   "shares": 11,
-   "side": "no",
-   "spot_z": null,
-   "strike": 3.12588,
-   "taken": true,
-   "ticker": "KXNATGAS15M-26DEC181700-00",
-   "title": "Natural Gas price up in next 15 mins? (Target Price: $3.12588)"
-  },
   "KXNATGAS15M-26DEC181845-45": {
    "ask": 0.89,
    "bid": 0.88,
@@ -207,6 +166,47 @@
    "taken": true,
    "ticker": "KXNATGAS15M-26DEC181945-45",
    "title": "Natural Gas price up in next 15 mins? (Target Price: $3.11939)"
+  },
+  "KXNATGAS15M-26DEC182000-00": {
+   "ask": 0.9,
+   "bid": 0.89,
+   "close": "2026-12-19T01:00:00Z",
+   "cost": 9.97,
+   "fast": true,
+   "fee": 0.07,
+   "front": true,
+   "kalshi_z": 1.55,
+   "minutes_left": 1.34,
+   "outcome": "yes",
+   "placed": "2026-12-19T00:58:42Z",
+   "price": 0.9,
+   "queue": 0.0,
+   "rs_take": {
+    "10": [
+     11,
+     9.9
+    ],
+    "100": [
+     110,
+     99.52
+    ],
+    "25": [
+     27,
+     24.3
+    ],
+    "50": [
+     55,
+     49.5
+    ]
+   },
+   "series": "KXNATGAS15M",
+   "shares": 11,
+   "side": "yes",
+   "spot_z": null,
+   "strike": 3.11636,
+   "taken": true,
+   "ticker": "KXNATGAS15M-26DEC182000-00",
+   "title": "Natural Gas price up in next 15 mins? (Target Price: $3.11636)"
   }
  }
 }
