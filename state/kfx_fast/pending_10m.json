@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-19T12:29:11Z",
- "last_window": "2026-12-19T12:30:00Z",
- "looks": 34456,
+ "last_look": "2026-12-19T12:44:09Z",
+ "last_window": "2026-12-19T12:45:00Z",
+ "looks": 34491,
  "orders": {
   "KXBNB15M-26DEC190515-15": {
    "ask": 0.999,
@@ -339,26 +339,26 @@
    "ticker": "KXETH15M-26DEC190600-00",
    "title": "ETH price up in next 15 mins? (Target Price: $1,564.06)"
   },
-  "KXHYPE15M-26DEC190445-45": {
-   "ask": 0.995,
-   "bid": 0.994,
-   "close": "2026-12-19T09:45:00Z",
-   "cost": 9.94,
+  "KXETH15M-26DEC190745-45": {
+   "ask": 0.992,
+   "bid": 0.991,
+   "close": "2026-12-19T12:45:00Z",
+   "cost": 9.91,
    "fast": true,
    "front": false,
-   "minutes_left": 4.08,
-   "outcome": "yes",
-   "placed": "2026-12-19T09:41:02Z",
-   "price": 0.994,
-   "queue": 1.0,
-   "series": "KXHYPE15M",
+   "minutes_left": 3.48,
+   "outcome": "no",
+   "placed": "2026-12-19T12:41:33Z",
+   "price": 0.991,
+   "queue": 113.0,
+   "series": "KXETH15M",
    "shares": 10,
-   "side": "yes",
-   "spot_z": 2.9,
-   "spot_z_usd": 2.51,
-   "strike": 66.012,
-   "ticker": "KXHYPE15M-26DEC190445-45",
-   "title": "HYPE price up in next 15 mins? (Target Price: $66.0120)"
+   "side": "no",
+   "spot_z": 2.59,
+   "spot_z_usd": 3.22,
+   "strike": 1560.45,
+   "ticker": "KXETH15M-26DEC190745-45",
+   "title": "ETH price up in next 15 mins? (Target Price: $1,560.45)"
   },
   "KXHYPE15M-26DEC190600-00": {
    "ask": 0.993,
@@ -443,6 +443,27 @@
    "strike": 66.2424,
    "ticker": "KXHYPE15M-26DEC190730-30",
    "title": "HYPE price up in next 15 mins? (Target Price: $66.2424)"
+  },
+  "KXHYPE15M-26DEC190745-45": {
+   "ask": 0.979,
+   "bid": 0.978,
+   "close": "2026-12-19T12:45:00Z",
+   "cost": 9.78,
+   "fast": true,
+   "front": false,
+   "minutes_left": 7.25,
+   "outcome": "no",
+   "placed": "2026-12-19T12:37:46Z",
+   "price": 0.978,
+   "queue": 182.0,
+   "series": "KXHYPE15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": 2.66,
+   "spot_z_usd": 2.63,
+   "strike": 65.9789,
+   "ticker": "KXHYPE15M-26DEC190745-45",
+   "title": "HYPE price up in next 15 mins? (Target Price: $65.9789)"
   },
   "KXSOL15M-26DEC190530-30": {
    "ask": 0.997,
