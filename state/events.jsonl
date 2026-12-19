@@ -130034,3 +130034,4 @@
 {"filled": 10.0, "price": 0.95, "side": "no", "through": true, "ticker": "KXLOWTNYC-26DEC18-B34.5", "track": "kalshi_patient", "ts": "2026-12-19T02:49:03Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.94, "side": "no", "through": true, "ticker": "KXNFLRECYDS-26DEC19SEAPHI-SEAJSMITHNJIGBA11-190", "track": "kalshi_patient", "ts": "2026-12-19T02:49:04Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.95, "side": "no", "through": true, "ticker": "KXNHLFIRSTGOAL-26DEC18NYIVGK-VGKMMARNER93", "track": "kalshi_patient", "ts": "2026-12-19T02:49:04Z", "type": "kpatient_fill"}
+{"minutes_left": 6.55, "price": 0.992, "queue": 0, "shares": 10, "side": "no", "ticker": "KXETH15M-26DEC182200-00", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-19T02:53:30Z", "type": "kmaker_order"}
