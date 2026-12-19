@@ -8722,6 +8722,201 @@
    "id": "KXTRUMPADMINLEAVE-27JUL01-HLUT|howard-lutnick-out-as-secretary-of-commerce-by-june-30-2027",
    "reason": "Kalshi: leaves the administration; Polymarket: out as Commerce Secretary. A move to another post splits them.",
    "date": "2026-12-18"
+  },
+  {
+   "id": "KXRT-ART-92|will-artificial-score-at-least-92-on-the-rotten-tomatoes-tomatometer-20270111",
+   "reason": "Kalshi 'above 92' vs Polymarket 'at least 92' (a score of exactly 92 splits them); Polymarket also has its own late-data clause.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXRT-ART-86|will-artificial-score-at-least-86-on-the-rotten-tomatoes-tomatometer-20270111",
+   "reason": "Kalshi 'above 86' vs Polymarket 'at least 86' (exactly 86 splits them); different late-data rules.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXCBDCHILE-27JAN26-H25P|will-the-central-bank-of-chile-decrease-the-monetary-policy-rate-by-25-bps-at-the-january-2027-meeting",
+   "reason": "Different outcome: Kalshi is a hike of more than 25bps, Polymarket is a 25bp cut.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXRT-ART-90|will-artificial-score-at-least-90-on-the-rotten-tomatoes-tomatometer-20270111",
+   "reason": "Kalshi 'above 90' vs Polymarket 'at least 90' (exactly 90 splits them); different late-data rules.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXCBDECISIONRUSSIA-27FEB12-H25P|will-the-bank-of-russia-increase-the-key-rate-by-25-bps-at-the-february-2027-meeting",
+   "reason": "Different outcome: Kalshi is a hike of more than 25bps, Polymarket a 25bp hike.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXNETFLIXRANKMOVIERUNNERUP-26DEC21-RAY|will-ray-gunn-be-the-2-global-netflix-movie-this-week-20261222",
+   "reason": "Kalshi is the US chart, Polymarket the global chart.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXBABELMANDEBWEEKLY-26DEC20-T195|will-195-ships-transit-the-bab-el-mandeb-strait-week-of-december-14",
+   "reason": "Kalshi 'more than 195' vs Polymarket '195 or more'; Polymarket also has its own data-revision clause.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXLASTEXAM-26DEC31-T70|will-the-highest-score-achieved-by-an-openai-model-on-humanitys-last-exam-in-2026-be-70-or-higher-20260723225144067",
+   "reason": "Kalshi counts any AI model, Polymarket only OpenAI models.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXBABELMANDEBWEEKLY-26DEC20-T200|will-200-ships-transit-the-bab-el-mandeb-strait-week-of-december-14",
+   "reason": "Kalshi 'more than 200' vs Polymarket '200 or more'; different data-revision rules.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXNETFLIXRANKMOVIERUNNERUP-26DEC21-ADE|will-a-deadly-affair-the-pamela-smart-story-be-the-2-us-netflix-movie-this-week-20261222",
+   "reason": "Kalshi has no tie rule and closes before the chart is out; Polymarket breaks ties by title and resolves 'Other' if Netflix publishes late.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXBUNDESLIGATOP-27TOP4-RBL|will-rb-leipzig-finish-in-the-top-4-of-the-2026-27-bundesliga-season",
+   "reason": "Polymarket resolves No if the season is cancelled or runs past Jun 5 2027; Kalshi has no such clause and no tie rule.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXCBDECISIONRUSSIA-27FEB12-C25|will-the-bank-of-russia-decrease-the-key-rate-by-25-bps-at-the-february-2027-meeting",
+   "reason": "Kalshi bucket is a 1-25bp cut; Polymarket rounds odd-sized changes to 25bp steps, so a 30bp cut can split them.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXNETFLIXRANKMOVIE-26DEC21-RAY|will-ray-gunn-be-the-top-global-netflix-movie-this-week-20261222",
+   "reason": "Kalshi is the US chart, Polymarket the global chart.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXMEASLES-26-11000|will-there-be-at-least-11000-measles-cases-in-the-uptspt-in-2026",
+   "reason": "Kalshi 'above 11000' vs Polymarket '11000 or more'; Polymarket names the CDC counter, Kalshi no source.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXCBDECISIONINDIA-27FEB04-H25|will-the-reserve-bank-of-india-increase-the-policy-repo-rate-by-25-bps-at-the-february-2027-meeting",
+   "reason": "Kalshi bucket is a 1-25bp hike; Polymarket rounds odd-sized changes, so they can split.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXLUTNICKOUT-26SEP-27OCT01|howard-lutnick-out-as-secretary-of-commerce-by-september-30-2027",
+   "reason": "Kalshi needs a real departure; Polymarket pays Yes on an announcement alone.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXCBDCHILE-27JAN26-HOLD|will-the-central-bank-of-chile-make-no-change-to-the-monetary-policy-rate-at-the-january-2027-meeting",
+   "reason": "Kalshi pays 'maintain' Yes if the meeting is postponed; Polymarket has no such clause.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXCBDECISIONENGLAND-27FEB04-H25|will-the-bank-of-england-increase-the-bank-rate-by-25-bps-at-the-february-2027-meeting",
+   "reason": "Kalshi bucket is a 1-25bp hike; Polymarket rounds odd-sized changes, so they can split.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXBABELMANDEBWEEKLY-26DEC20-T205|will-205-ships-transit-the-bab-el-mandeb-strait-week-of-december-14",
+   "reason": "Kalshi 'more than 205' vs Polymarket '205 or more'; different data-revision rules.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXJOINTRUMPADMIN-27JUL01-HSTE|haley-stevens-joins-trump-administration-by-june-30-2027",
+   "reason": "Different definitions of 'joins' (Kalshi counts more kinds of roles and confirmations; Polymarket needs a formal nomination or appointment).",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXCBDECISIONENGLAND-27FEB04-H25P|will-the-bank-of-england-decrease-the-bank-rate-by-25-bps-at-the-february-2027-meeting",
+   "reason": "Different outcome: Kalshi is a hike of more than 25bps, Polymarket a 25bp cut.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXNCAAFMATCHUP-27NC-UGAIOWA|will-iowa-make-the-2027-college-football-playoff-national-championship-game-20260803190747174",
+   "reason": "Kalshi is one exact matchup (Georgia vs Iowa), Polymarket is Iowa reaching the final against anyone.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXPRESRUN-27JAN01-JMCE|will-john-thune-announce-a-presidential-run-before-2028-20260803143241663",
+   "reason": "Different people: John McEntee vs John Thune, and different deadlines.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXBRAZILINF-25DEC-T5.00|will-brazils-annual-inflation-in-2026-be-between-5pt00-and-5pt49",
+   "reason": "Kalshi 'above 5.00%' vs Polymarket 'between 5.00% and 5.49%'.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXLIGUE1TOP-27TOP4-PAR|will-marseille-finish-in-the-top-4-of-the-2026-27-ligue-1-season",
+   "reason": "Different clubs: Paris FC vs Marseille.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXTOKENLAUNCH-27JAN01-FELI|will-openai-launch-a-token-before-2027",
+   "reason": "Different projects: Felix vs OpenAI.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXBUNDESLIGATOP-27TOP4-VFB|will-sc-paderborn-finish-in-the-top-4-of-the-2026-27-bundesliga-season",
+   "reason": "Different clubs: Stuttgart vs SC Paderborn.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXSPAINVOXMIN-27APR01-ENV|will-vox-hold-the-environment-ministry-in-the-next-spanish-government",
+   "reason": "Polymarket counts a minister nominated by Vox even if not a member; Kalshi needs a Vox member; no-government-by-deadline handling differs.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXALBUMRELEASE-26-SOM|will-drake-release-a-new-album-by-december-31",
+   "reason": "Different artists: sombr vs Drake.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXRT-AVE-36|dune-vs-doomsday-higher-rotten-tomatoes-score",
+   "reason": "Kalshi is Doomsday above 36; Polymarket is Dune vs Doomsday head to head.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXMOCTRUMP25-26-JAN01|trump-removed-via-25th-amendment-before-2027",
+   "reason": "Kalshi: a Republican calls for removal; Polymarket: actual removal.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXNCAAFMATCHUP-27NC-BYUND|will-byu-make-the-2027-college-football-playoff-national-championship-game-20260803190747161",
+   "reason": "Kalshi is one exact matchup (BYU vs Notre Dame), Polymarket is BYU reaching the final against anyone.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXGROK-GROK48-27JAN01|next-grok-model-4pt8-released-by-december-31-2026",
+   "reason": "Polymarket has detailed naming rules for which models count; Kalshi's one-line rule could count a different release. When in doubt, reject.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXNETFLIXRANKMOVIEGLOBAL-26DEC21-BAD|will-steps-be-the-top-global-netflix-movie-this-week-20261222",
+   "reason": "Different films: Bad Day vs Steps.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXNEWROLEX-27JAN-ELON|will-elon-musk-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026",
+   "reason": "Different events: next CEO of X vs Elon at a US-Iran meeting.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXTRUMPADMINLEAVE-27JUL01-PHEG|pete-hegseth-out-as-secretary-of-defense-by-june-30-2027",
+   "reason": "Kalshi: leaves the whole administration; Polymarket: out as Defense Secretary (a move to another job splits them).",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXMODELHIGH-27-1550-GEMI|will-anthropic-be-the-first-company-to-have-an-ai-model-hit-1550-on-chatbot-arena-in-2026",
+   "reason": "Different companies: Google vs Anthropic; Polymarket also fixes the style-control setting.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXNETFLIXRANKMOVIEGLOBAL2-26DEC21-BAD|will-steps-be-the-2-global-netflix-movie-this-week-20261222",
+   "reason": "Different films: Bad Day vs Steps.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "KXHORMUZWEEKLY-26DEC20-T22|will-22-ships-transit-the-strait-of-hormuz-week-of-december-14",
+   "reason": "Kalshi 'more than 22' vs Polymarket '22 or more'; different data-revision rules.",
+   "date": "2026-12-19"
   }
  ],
  "rejected_events": [
