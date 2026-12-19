@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-19T02:44:18Z",
- "last_window": "2026-12-19T02:45:00Z",
- "looks": 34539,
+ "last_look": "2026-12-19T02:59:13Z",
+ "last_window": "2026-12-19T03:00:00Z",
+ "looks": 34573,
  "orders": {
   "KXBRENT15M-26DEC181930-30": {
    "ask": 0.97,
@@ -108,26 +108,26 @@
    "ticker": "KXBRENT15M-26DEC182145-45",
    "title": "Brent Crude Oil price up in next 15 mins? (Target Price: $88.03)"
   },
-  "KXWTI15M-26DEC181900-00": {
+  "KXBRENT15M-26DEC182200-00": {
    "ask": 0.97,
-   "bid": 0.968,
-   "close": "2026-12-19T00:00:00Z",
-   "cost": 9.68,
+   "bid": 0.96,
+   "close": "2026-12-19T03:00:00Z",
+   "cost": 9.6,
    "fast": true,
    "front": false,
-   "kalshi_z": 3.95,
-   "minutes_left": 2.5,
+   "kalshi_z": 2.92,
+   "minutes_left": 3.6,
    "outcome": "yes",
-   "placed": "2026-12-18T23:57:45Z",
-   "price": 0.968,
-   "queue": 2699.31,
-   "series": "KXWTI15M",
+   "placed": "2026-12-19T02:56:24Z",
+   "price": 0.96,
+   "queue": 20.7,
+   "series": "KXBRENT15M",
    "shares": 10,
    "side": "yes",
    "spot_z": null,
-   "strike": 80.9,
-   "ticker": "KXWTI15M-26DEC181900-00",
-   "title": "WTI Oil price up in next 15 mins? (Target Price: $80.90)"
+   "strike": 88.0,
+   "ticker": "KXBRENT15M-26DEC182200-00",
+   "title": "Brent Crude Oil price up in next 15 mins? (Target Price: $88.00)"
   },
   "KXWTI15M-26DEC182045-45": {
    "ask": 0.979,
@@ -191,6 +191,27 @@
    "strike": 80.9,
    "ticker": "KXWTI15M-26DEC182130-30",
    "title": "WTI Oil price up in next 15 mins? (Target Price: $80.90)"
+  },
+  "KXWTI15M-26DEC182200-00": {
+   "ask": 0.97,
+   "bid": 0.969,
+   "close": "2026-12-19T03:00:00Z",
+   "cost": 9.69,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 3.17,
+   "minutes_left": 3.6,
+   "outcome": "yes",
+   "placed": "2026-12-19T02:56:39Z",
+   "price": 0.969,
+   "queue": 2587.71,
+   "series": "KXWTI15M",
+   "shares": 10,
+   "side": "yes",
+   "spot_z": null,
+   "strike": 80.94,
+   "ticker": "KXWTI15M-26DEC182200-00",
+   "title": "WTI Oil price up in next 15 mins? (Target Price: $80.94)"
   }
  }
 }
