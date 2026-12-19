@@ -1,28 +1,6 @@
 {
- "last_look": "2026-12-19T00:59:10Z",
- "last_window": "2026-12-19T01:00:00Z",
- "looks": 44955,
- "orders": {
-  "KXUSDJPY15M-26DEC181700-30": {
-   "ask": 0.99,
-   "bid": 0.97,
-   "close": "2026-12-18T22:00:00Z",
-   "cost": 9.8,
-   "fast": true,
-   "front": true,
-   "kalshi_z": 2.62,
-   "minutes_left": 0.94,
-   "outcome": "no",
-   "placed": "2026-12-18T21:59:20Z",
-   "price": 0.98,
-   "queue": 0,
-   "series": "KXUSDJPY15M",
-   "shares": 10,
-   "side": "no",
-   "spot_z": null,
-   "strike": 161.814,
-   "ticker": "KXUSDJPY15M-26DEC181700-30",
-   "title": "USD/JPY price up in next 15 mins? (Target price: 161.814)"
-  }
- }
+ "last_look": "2026-12-19T01:14:13Z",
+ "last_window": "2026-12-19T01:15:00Z",
+ "looks": 44990,
+ "orders": {}
 }
