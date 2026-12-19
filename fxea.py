@@ -304,6 +304,7 @@ def report(arg=None):
         P(f"| {st // 60:02d}:{st % 60:02d}-{(st + 15) // 60:02d}:{(st + 15) % 60:02d} | {dn(gotobi)} | {dn(lambda d: not gotobi(d))} | "
           f"{dn(lambda d: gotobi(d) and seen(d))} |")
     P("")
+    kalshi_check(P)
     out = os.path.join(ROOT, "backtest", "fxea.md")
     keep = ""
     if os.path.exists(out):
@@ -312,6 +313,47 @@ def report(arg=None):
             keep = txt.split("<!-- tables -->")[0]
     open(out, "w").write((keep or "# Open-source forex robot (TokyoFix USD/JPY), re-tested\n\n") + "<!-- tables -->\n\n" + "\n".join(L) + "\n")
     print(f"wrote {out}")
+
+
+def kalshi_check(P):
+    """Kalshi's real USD/JPY 15-minute rounds (k15x store, Sep-Nov 2026): buy No ("ends lower") at the first minute's
+    real price + fee, rounds starting 00:45-01:45 UTC on weekdays. Does Kalshi already price the Tokyo-morning dip?"""
+    import calendar as cal
+    pm = os.path.join(ROOT, "bt_cache", "nf", "k15x", "markets_KXUSDJPY15M.json.gz")
+    pc = os.path.join(ROOT, "bt_cache", "nf", "k15x", "candles_KXUSDJPY15M.json.gz")
+    if not (os.path.exists(pm) and os.path.exists(pc)):
+        P("(Kalshi check skipped: python3 store.py pull bt_cache/nf/k15x)")
+        return
+    ms = json.load(gzip.open(pm, "rt"))
+    cs = json.load(gzip.open(pc, "rt"))
+    fee = lambda p: math.ceil(0.07 * 100 * p * (1 - p)) / 100
+    days = sorted({dt.datetime.fromtimestamp(m["open"], UTC).date() for m in ms})
+    P(f"Kalshi's real USD/JPY rounds, {days[0]} to {days[-1]}: buy No (\"ends lower\") in the round's first minute at the real "
+      f"price + fee (books with a gap over 10c skipped).\n")
+    P("| Round (UTC) | Days | Rounds | No won, per 100 | Average No price | P&L per $100 | Robot days: rounds / No won / P&L per $100 |\n|---|---|---|---|---|---|---|")
+    for hm in ((0, 45), (1, 0), (1, 15), (1, 30), (1, 45)):
+        res = {"all": [], "g": []}
+        for m in ms:
+            o = dt.datetime.fromtimestamp(m["open"], UTC)
+            if (o.hour, o.minute) != hm or o.weekday() > 4 or m.get("res") not in ("yes", "no"):
+                continue
+            c = cs.get(m["t"])
+            if not c or c[0][1] is None or c[0][2] is None or c[0][2] - c[0][1] > 0.1:
+                continue
+            p = 1 - c[0][1]
+            x = (m["res"] == "no", p, p + fee(p))
+            res["all"].append(x)
+            if gotobi(o.date()):
+                res["g"].append(x)
+
+        def s(v):
+            return sum(w for w, _, _ in v), sum(w - c for w, _, c in v) / max(1e-9, sum(c for _, _, c in v)) * 100
+        a, g = res["all"], res["g"]
+        wa, pa = s(a)
+        wg, pg = s(g)
+        P(f"| {hm[0]:02d}:{hm[1]:02d} | all weekdays | {len(a)} | {wa / max(1, len(a)) * 100:.0f} | {sum(p for _, p, _ in a) / max(1, len(a)) * 100:.0f}c | "
+          f"{pa:+.1f} | {len(g)} / {wg} / {pg:+.1f} |")
+    P("")
 
 
 def avg(v):

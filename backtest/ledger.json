@@ -5205,6 +5205,19 @@
    "verdict": "Ahead, but could be luck",
    "status": "open: needs last look (about $2,500 of combo sales first)",
    "src": "combolosses.py cancel"
+  },
+  {
+   "id": "fxea_tokyofix_usdjpy_robot_unseen_2010_2021",
+   "date": "2026-12-19",
+   "what": "fxea: TokyoFix USDJPY robot, unseen 2010-2021",
+   "tries": 13,
+   "bets": 370,
+   "groups": 370,
+   "per100": 6.07,
+   "floor100": -7.19,
+   "verdict": "Ahead, but could be luck",
+   "status": "dropped",
+   "src": "fxea.py"
   }
  ]
 }
