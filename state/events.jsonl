@@ -129804,3 +129804,9 @@
 {"outcome": "No", "pnl": -3.4109, "price": 0.0, "reason": "resolved", "title": "Will Ethereum reach $1,550 on December 18?", "token": "728615671977486918178934932041154019338129701737743473258306603453966712833", "track": "w_tokor", "ts": "2026-12-19T00:50:44Z", "type": "paper_close"}
 {"outcome": "No", "pnl": -3.3212, "price": 0.0, "reason": "resolved", "title": "Will Ethereum reach $1,550 on December 18?", "token": "728615671977486918178934932041154019338129701737743473258306603453966712833", "track": "wb_tokor", "ts": "2026-12-19T00:50:44Z", "type": "paper_close"}
 {"filled": 10.0, "price": 0.95, "side": "no", "through": true, "ticker": "KXLALIGASCORE-26DEC19BARRSO-BAR5RSO1", "track": "kalshi_patient", "ts": "2026-12-19T00:52:48Z", "type": "kpatient_fill"}
+{"minutes_left": 2.22, "price": 0.961, "queue": 112.98, "shares": 10, "side": "no", "ticker": "KXETH15M-26DEC182000-00", "track": "kc_maker", "ts": "2026-12-19T00:57:47Z", "type": "kmaker_order"}
+{"minutes_left": 2.22, "price": 0.961, "queue": 112.98, "shares": 8, "side": "no", "ticker": "KXETH15M-26DEC182000-00", "track": "kc_maker_pct", "ts": "2026-12-19T00:57:48Z", "type": "kmaker_order"}
+{"minutes_left": 2.22, "price": 0.952, "queue": 157.0, "shares": 10, "side": "no", "ticker": "KXSOL15M-26DEC182000-00", "track": "kc_maker", "ts": "2026-12-19T00:57:49Z", "type": "kmaker_order"}
+{"minutes_left": 2.22, "price": 0.952, "queue": 157.0, "shares": 8, "side": "no", "ticker": "KXSOL15M-26DEC182000-00", "track": "kc_maker_pct", "ts": "2026-12-19T00:57:50Z", "type": "kmaker_order"}
+{"minutes_left": 2.22, "price": 0.983, "queue": 0, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC182000-00", "track": "kc_maker", "ts": "2026-12-19T00:57:50Z", "type": "kmaker_order"}
+{"minutes_left": 2.22, "price": 0.983, "queue": 0, "shares": 8, "side": "no", "ticker": "KXXRP15M-26DEC182000-00", "track": "kc_maker_pct", "ts": "2026-12-19T00:57:51Z", "type": "kmaker_order"}
