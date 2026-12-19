@@ -132975,3 +132975,5 @@
 {"filled": 8.0, "pnl": 0.344, "price": 0.957, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC191345-45", "track": "kc_maker_pct", "ts": "2026-12-19T18:48:16Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.06, "price": 0.994, "side": "yes", "through": true, "ticker": "KXDOGE15M-26DEC191345-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-19T18:48:16Z", "type": "kmaker_fill"}
 {"player": "Alvaro Guillen Meza", "price": 0.65, "set1": "7-6", "set2_games": 0, "shares": 38, "ticker": "KXATPCHALLENGERMATCH-26DEC19ROCGUI-GUI", "track": "tennis_set", "ts": "2026-12-19T18:48:17Z", "type": "ktennis_buy"}
+{"fee": 0.0621, "outcome": "Over", "price": 0.54, "shares": 5, "title": "Texas Tech vs. Miami (FL): O/U 60.5", "token": "867263612197157478922492469174320602719880063947497086306100095344955097088", "track": "w_0x448861", "ts": "2026-12-19T18:50:46Z", "type": "paper_buy"}
+{"fee": 0.0621, "outcome": "Over", "price": 0.54, "shares": 5, "title": "Texas Tech vs. Miami (FL): O/U 60.5", "token": "867263612197157478922492469174320602719880063947497086306100095344955097088", "track": "wb_0x448861", "ts": "2026-12-19T18:50:47Z", "type": "paper_buy"}
