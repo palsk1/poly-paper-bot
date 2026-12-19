@@ -132977,3 +132977,14 @@
 {"player": "Alvaro Guillen Meza", "price": 0.65, "set1": "7-6", "set2_games": 0, "shares": 38, "ticker": "KXATPCHALLENGERMATCH-26DEC19ROCGUI-GUI", "track": "tennis_set", "ts": "2026-12-19T18:48:17Z", "type": "ktennis_buy"}
 {"fee": 0.0621, "outcome": "Over", "price": 0.54, "shares": 5, "title": "Texas Tech vs. Miami (FL): O/U 60.5", "token": "867263612197157478922492469174320602719880063947497086306100095344955097088", "track": "w_0x448861", "ts": "2026-12-19T18:50:46Z", "type": "paper_buy"}
 {"fee": 0.0621, "outcome": "Over", "price": 0.54, "shares": 5, "title": "Texas Tech vs. Miami (FL): O/U 60.5", "token": "867263612197157478922492469174320602719880063947497086306100095344955097088", "track": "wb_0x448861", "ts": "2026-12-19T18:50:47Z", "type": "paper_buy"}
+{"pnl": 0.6, "price": 0.94, "shares": 10.0, "side": "no", "ticker": "KXEFLCHAMPIONSHIPTOTAL-26DEC19NORWOL-6", "track": "kalshi_patient", "ts": "2026-12-19T19:02:20Z", "type": "kpatient_result"}
+{"kind": "other", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXBTC-26DEC1915-B47250", "track": "kalshi_patient", "ts": "2026-12-19T19:03:21Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXNFLLADDERREC-26DEC19SEAPHI-PHISBARKLEY26", "track": "kalshi_patient", "ts": "2026-12-19T19:03:21Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXNBASPREAD-26DEC19LALDEN-LAL21", "track": "kalshi_patient", "ts": "2026-12-19T19:03:21Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.95, "shares": 10, "side": "yes", "ticker": "KXNCAAWBGAME-26DEC20UCDHARV-HARV", "track": "kalshi_patient", "ts": "2026-12-19T19:03:21Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXNFLTD-26DEC20BALPIT-PITPFREIERMUTH88-2", "track": "kalshi_patient", "ts": "2026-12-19T19:03:21Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXNFLTDPROT-26DEC20DALLAR-DALCBROWN80-1", "track": "kalshi_patient", "ts": "2026-12-19T19:03:21Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXHORMUZZERO-28JAN01-B261215", "track": "kalshi_patient", "ts": "2026-12-19T19:03:21Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXHIGHTSATX-26DEC20-T62", "track": "kalshi_patient", "ts": "2026-12-19T19:03:21Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXHKCPIYOY-26DEC21-T2.5", "track": "kalshi_patient", "ts": "2026-12-19T19:03:21Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXNBA3PT-26DEC19ORLATL-ATLOOKONGWU17-5", "track": "kalshi_patient", "ts": "2026-12-19T19:03:21Z", "type": "kpatient_order"}
