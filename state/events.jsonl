@@ -130691,3 +130691,15 @@
 {"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "no", "through": true, "ticker": "KXETH15M-26DEC190200-00", "track": "kc_maker_mid_fast", "ts": "2026-12-19T07:07:21Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.11, "price": 0.989, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC190200-00", "track": "kc_maker_mid_fast", "ts": "2026-12-19T07:07:21Z", "type": "kmaker_fill"}
 {"filled": 7.0, "pnl": 0.105, "price": 0.985, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC190200-00", "track": "kc_maker_pct", "ts": "2026-12-19T07:07:21Z", "type": "kmaker_fill"}
+{"outcome": "No", "pnl": 0.1904, "price": 1.0, "reason": "resolved", "title": "Manchester City punishment announced by December 18?", "token": "52578048397730844873222499312226334434528450756568562066599693095915629335982", "track": "boring_no", "ts": "2026-12-19T07:09:27Z", "type": "paper_close"}
+{"filled": 10.0, "pnl": 0.1, "price": 0.99, "side": "yes", "through": true, "ticker": "KXTEMPCHIHS-26DEC1902-T18.99", "track": "kc_maker_temp", "ts": "2026-12-19T07:11:19Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.1, "price": 0.99, "side": "yes", "through": true, "ticker": "KXTEMPCHIHS-26DEC1902-T18.99", "track": "kc_maker_temp_slow", "ts": "2026-12-19T07:11:28Z", "type": "kmaker_fill"}
+{"filled": 6.55, "pnl": 0.0655, "price": 0.99, "side": "no", "through": true, "ticker": "KXTEMPMIAH-26DEC1902-T70.99", "track": "kc_maker_temp_slow", "ts": "2026-12-19T07:11:28Z", "type": "kmaker_fill"}
+{"minutes_left": 3.53, "price": 0.997, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC190215-15", "track": "kc_maker", "ts": "2026-12-19T07:11:30Z", "type": "kmaker_order"}
+{"minutes_left": 3.53, "price": 0.997, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC190215-15", "track": "kc_maker_safe", "ts": "2026-12-19T07:11:30Z", "type": "kmaker_order"}
+{"minutes_left": 3.53, "price": 0.997, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC190215-15", "track": "kc_maker_safe_usd", "ts": "2026-12-19T07:11:30Z", "type": "kmaker_order"}
+{"minutes_left": 3.53, "price": 0.997, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC190215-15", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-19T07:11:30Z", "type": "kmaker_order"}
+{"minutes_left": 3.53, "price": 0.997, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC190215-15", "track": "kc_maker_mid", "ts": "2026-12-19T07:11:30Z", "type": "kmaker_order"}
+{"minutes_left": 3.53, "price": 0.997, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC190215-15", "track": "kc_maker_safe_usd_nobtc", "ts": "2026-12-19T07:11:30Z", "type": "kmaker_order"}
+{"minutes_left": 3.53, "price": 0.997, "queue": 0, "shares": 7, "side": "yes", "ticker": "KXHYPE15M-26DEC190215-15", "track": "kc_maker_pct", "ts": "2026-12-19T07:11:30Z", "type": "kmaker_order"}
+{"minutes_left": 3.53, "price": 0.997, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC190215-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-19T07:11:31Z", "type": "kmaker_order"}
