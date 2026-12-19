@@ -132262,3 +132262,4 @@
 {"filled": 10.0, "pnl": 0.22, "price": 0.978, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC190945-45", "track": "kc_maker_mid_fast", "ts": "2026-12-19T14:50:05Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.37, "price": 0.963, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC190945-45", "track": "kc_maker_mid_fast", "ts": "2026-12-19T14:50:05Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.12, "price": 0.988, "side": "yes", "through": false, "ticker": "KXBTC15M-26DEC190945-45", "track": "kc_maker_mid_fast", "ts": "2026-12-19T14:50:05Z", "type": "kmaker_fill"}
+{"outcome": "Draw", "pnl": -1.3481, "price": 0.0, "reason": "resolved", "title": "Will Brentford FC vs. Newcastle United FC end in a draw?", "token": "1261598035577076975012139428924923862639482987563564074588890050021973557504", "track": "soccer_draw", "ts": "2026-12-19T14:50:51Z", "type": "paper_close"}
