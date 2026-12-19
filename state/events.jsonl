@@ -130120,3 +130120,5 @@
 {"filled": 10.0, "pnl": 0.06, "price": 0.994, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC182215-15", "track": "kc_maker_mid_fast", "ts": "2026-12-19T03:17:23Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.21, "price": 0.979, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC182215-15", "track": "kc_maker_mid_fast", "ts": "2026-12-19T03:17:23Z", "type": "kmaker_fill"}
 {"filled": 8.0, "pnl": 0.352, "price": 0.956, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC182215-15", "track": "kc_maker_pct", "ts": "2026-12-19T03:17:23Z", "type": "kmaker_fill"}
+{"outcome": "Raptors", "pnl": 2.7384, "price": 1.0, "reason": "resolved", "title": "Warriors vs. Raptors", "token": "901461461635005021221415892124966921457029894602193461293057916165433589761", "track": "w_sbel", "ts": "2026-12-19T03:20:42Z", "type": "paper_close"}
+{"outcome": "Raptors", "pnl": 2.7384, "price": 1.0, "reason": "resolved", "title": "Warriors vs. Raptors", "token": "901461461635005021221415892124966921457029894602193461293057916165433589761", "track": "wb_sbel", "ts": "2026-12-19T03:20:42Z", "type": "paper_close"}
