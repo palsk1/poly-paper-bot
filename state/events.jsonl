@@ -132408,3 +132408,17 @@
 {"filled": 10.0, "pnl": 0.16, "price": 0.984, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC191030-30", "track": "kc_maker_mid_fast", "ts": "2026-12-19T15:32:59Z", "type": "kmaker_fill"}
 {"filled": 8.0, "pnl": 0.216, "price": 0.973, "side": "yes", "through": false, "ticker": "KXDOGE15M-26DEC191030-30", "track": "kc_maker_pct", "ts": "2026-12-19T15:32:59Z", "type": "kmaker_fill"}
 {"fee": 0.0353, "outcome": "Draw", "price": 0.17, "shares": 5, "title": "Will Arsenal FC vs. Manchester United FC end in a draw?", "token": "1278685767996035909267155121657126208052433482612169254470823295784339898624", "track": "soccer_draw", "ts": "2026-12-19T15:45:31Z", "type": "paper_buy"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC191045-45", "track": "kc_maker_safe_usd_10m_fast", "ts": "2026-12-19T15:51:32Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "no", "through": false, "ticker": "KXSOL15M-26DEC191045-45", "track": "kc_maker_safe_usd_10m_fast", "ts": "2026-12-19T15:51:33Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.71, "price": 0.929, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC191045-45", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-19T15:51:34Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.45, "price": 0.955, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC191045-45", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-19T15:51:34Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.27, "price": 0.973, "side": "no", "through": true, "ticker": "KXXRP15M-26DEC191045-45", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-19T15:51:34Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.8, "price": 0.92, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC191045-45", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-19T15:51:34Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.25, "price": 0.975, "side": "no", "through": true, "ticker": "KXETH15M-26DEC191045-45", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-19T15:51:35Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC191045-45", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-19T15:51:38Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.29, "price": 0.971, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC191045-45", "track": "kc_maker_mid_fast", "ts": "2026-12-19T15:51:38Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.28, "price": 0.972, "side": "no", "through": true, "ticker": "KXXRP15M-26DEC191045-45", "track": "kc_maker_mid_fast", "ts": "2026-12-19T15:51:38Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.14, "price": 0.986, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC191045-45", "track": "kc_maker_mid_fast", "ts": "2026-12-19T15:51:39Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.24, "price": 0.976, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC191045-45", "track": "kc_maker_mid_fast", "ts": "2026-12-19T15:51:39Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.41, "price": 0.959, "side": "no", "through": true, "ticker": "KXETH15M-26DEC191045-45", "track": "kc_maker_mid_fast", "ts": "2026-12-19T15:51:39Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC191045-45", "track": "kc_maker_mid_fast", "ts": "2026-12-19T15:51:39Z", "type": "kmaker_fill"}
