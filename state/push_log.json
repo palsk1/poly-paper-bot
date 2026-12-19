@@ -147,23 +147,11 @@
   },
   "2026-12-19": {
    "failed": 0,
-   "muted": 9,
-   "sent": 3
+   "muted": 19,
+   "sent": 5
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[arb] locked in 3.2c a share",
-   "track": null,
-   "ts": "2026-12-10T09:15:55Z"
-  },
-  {
-   "result": "sent",
-   "title": "[arb] locked in 8.9c a share",
-   "track": null,
-   "ts": "2026-12-10T09:31:16Z"
-  },
   {
    "result": "sent",
    "title": "[kc_maker_mid_fast] FLIP: a late favorite lost ($-9.67)",
@@ -1351,6 +1339,18 @@
    "title": "[kc_maker_safe] FLIP: a late favorite lost ($-9.86)",
    "track": "kc_maker_safe",
    "ts": "2026-12-19T04:47:25Z"
+  },
+  {
+   "result": "sent",
+   "title": "[endgame_sell98] FLIP: a 'sure thing' lost ($-4.89)",
+   "track": null,
+   "ts": "2026-12-19T04:59:30Z"
+  },
+  {
+   "result": "sent",
+   "title": "Paper top 10",
+   "track": null,
+   "ts": "2026-12-19T05:06:37Z"
   }
  ]
 }
