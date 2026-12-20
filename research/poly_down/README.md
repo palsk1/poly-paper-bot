@@ -14,6 +14,8 @@ The headline follows ten Down shares per attempt, starting with 300 simulated do
 
 ## Monitoring
 
+The depth comparison on the card skips attempts with fewer than 100 shares visible at the first decision. It does not search for a later entry. The main account and the comparison both buy ten shares, with at least 20 on arrival. The comparison uses a separate simulated $300 for each scenario, including the independent Up control. The threshold was selected after historical tests on 17 November–20 December. Only the scheduled 21 December–19 January dates are forward observations. All comparisons use the existing paper records and leave the main rule untouched.
+
 Recheck the same orders at seven and ten seconds, at full price limit, and with a retrospective trade-volume check. The latter requires ten shares bought at or below the simulated paid price in each second immediately before and after the hypothetical arrival, using trade event timestamps. Later trades never determine the primary account. The price may have disappeared even if other buyers traded there. Fees, delays and missed orders matter. The apparent historical Down advantage was concentrated on a few days and was sensitive to the fill model.
 
 Daily replay stores only completed UTC days in state/poly_down.json. One-sided signals, missed orders, pending settlements and cash skips are separate. A missing outcome can be recovered from the public Gamma market endpoint. Retry days with fewer than 260 observed rounds, fewer than 256 rounds with at least one usable input second, or pending outcomes through 26 January. The eligibility count does not imply full tick coverage. Do not treat missing days as zero profit. Never promote a rule to live automatically.
