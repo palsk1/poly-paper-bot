@@ -136909,3 +136909,7 @@
 {"kind": "other", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXHKCPIYOY-26DEC21-T2.5", "track": "kalshi_patient", "ts": "2026-12-20T18:20:31Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.96, "shares": 10, "side": "yes", "ticker": "KXCBDTHAILAND-26DEC23-HOLD", "track": "kalshi_patient", "ts": "2026-12-20T18:20:31Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXNFLTOTAL-26DEC20DETMIN-68", "track": "kalshi_patient", "ts": "2026-12-20T18:20:31Z", "type": "kpatient_order"}
+{"minutes_left": 4.69, "price": 0.951, "queue": 0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC201330-30", "track": "kc_maker", "ts": "2026-12-20T18:25:19Z", "type": "kmaker_order"}
+{"minutes_left": 4.69, "price": 0.951, "queue": 0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC201330-30", "track": "kc_maker_mid", "ts": "2026-12-20T18:25:20Z", "type": "kmaker_order"}
+{"minutes_left": 4.69, "price": 0.951, "queue": 0, "shares": 8, "side": "no", "ticker": "KXHYPE15M-26DEC201330-30", "track": "kc_maker_pct", "ts": "2026-12-20T18:25:20Z", "type": "kmaker_order"}
+{"pnl": -24.96, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26DEC20ALVFIC-ALV", "track": "tennis_set", "ts": "2026-12-20T18:25:20Z", "type": "econ_settle"}
