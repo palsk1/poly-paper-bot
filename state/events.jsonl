@@ -137644,3 +137644,9 @@
 {"kind": "other", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXSNOWXMASEVE-24DEC26-PHL", "track": "kalshi_patient", "ts": "2026-12-20T22:07:45Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXNFLSFTY-26DEC20DETMIN-Y", "track": "kalshi_patient", "ts": "2026-12-20T22:07:45Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXNFLTEAMFIRSTTD-26DEC21NEKC-KC-PMAHOMES15", "track": "kalshi_patient", "ts": "2026-12-20T22:07:45Z", "type": "kpatient_order"}
+{"outcome": "Ravens", "pnl": 0.2887, "price": 0.5, "reason": "resolved", "title": "Ravens vs. Steelers", "token": "900847879095194294362100873866992590332044347818722343031180932709944918016", "track": "w_rabbitfoot1", "ts": "2026-12-20T22:08:35Z", "type": "paper_close"}
+{"outcome": "Ravens", "pnl": 0.2887, "price": 0.5, "reason": "resolved", "title": "Ravens vs. Steelers", "token": "900847879095194294362100873866992590332044347818722343031180932709944918016", "track": "wb_rabbitfoot1", "ts": "2026-12-20T22:08:35Z", "type": "paper_close"}
+{"minutes_left": 4.61, "price": 0.965, "queue": 579.58, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC201715-15", "track": "kc_maker", "ts": "2026-12-20T22:10:24Z", "type": "kmaker_order"}
+{"minutes_left": 4.61, "price": 0.965, "queue": 579.58, "shares": 8, "side": "no", "ticker": "KXHYPE15M-26DEC201715-15", "track": "kc_maker_pct", "ts": "2026-12-20T22:10:25Z", "type": "kmaker_order"}
+{"pnl": 0.1872, "price": 0.96, "shares": 4.68, "side": "no", "ticker": "KXNFLTDPROT-26DEC20INDTEN-TENCWARD1-2", "track": "kalshi_patient", "ts": "2026-12-20T22:10:27Z", "type": "kpatient_result"}
+{"pnl": 0.7, "price": 0.93, "shares": 10.0, "side": "no", "ticker": "KXNFLTDPROT-26DEC20NOTB-NOAKAMARA41-1", "track": "kalshi_patient", "ts": "2026-12-20T22:10:27Z", "type": "kpatient_result"}
