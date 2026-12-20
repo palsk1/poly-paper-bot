@@ -137153,3 +137153,5 @@
 {"filled": 8.0, "pnl": 0.16, "price": 0.98, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC201500-00", "track": "kc_maker_pct", "ts": "2026-12-20T20:02:36Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.09, "price": 0.991, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC201500-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-20T20:02:36Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC201500-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-20T20:02:36Z", "type": "kmaker_fill"}
+{"outcome": "Racing Besan\u00e7on: No", "pnl": -2.9609, "price": 0.0, "reason": "resolved", "title": "Will Racing Besan\u00e7on win on 2026-12-20?", "token": "1259540969899024102426582833342496838578022663892224225406514987464625488385", "track": "sharp_pinnacle", "ts": "2026-12-20T20:07:15Z", "type": "paper_close"}
+{"minutes_left": 5.77, "price": 0.995, "queue": 463.03, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC201515-15", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-20T20:09:16Z", "type": "kmaker_order"}
