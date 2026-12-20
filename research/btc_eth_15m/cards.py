@@ -53,8 +53,13 @@ def card(days, model, name, explanation, complete):
     daily = [row["cases"]["2"] for row in results.values()]
     settled = complete and not any(r["pending_any"] for r in results.values())
     interval = uncertainty(daily) if settled and fills else "Insufficient data"
-    headline = money(net) + " USD net" if fills else "No settled buys yet"
     misses = sum(r["signals"] - r["pending"] - len(r["fills"]) for r in results.values())
+    headline = (money(net) + " USD net" if fills else
+                "Waiting for first daily score" if not days else "No settled buys yet")
+    activity = (f'{sum(r["signals"] for r in results.values())} signals · {len(fills)} settled · {misses} missed · {sum(r["pending"] for r in results.values())} pending'
+                if days else 'See the <a href="#intraday-paper">intraday preview</a> above. Updated after each full UTC day.')
+    if days:
+        activity += f' · {len(fills)/len(days):.1f} buys/day · ${(volume+fees)/len(days):.2f} spent/day · {net/len(days):+.2f} USD net/day'
     without_best = net-max(daily,default=0)
     passed = (len(fills)>=100 and without_best>0 and all(total(k)>0 for k in ("1","2","3","limit")))
     verdict = ("Meets the paper checks" if passed else "Did not meet the paper checks") if len(days)==30 and settled else "Awaiting 30 complete days"
@@ -67,7 +72,7 @@ def card(days, model, name, explanation, complete):
     return f"""<article class="card" id="btc-eth-{model.lower()}">
       <div class="name">{name}</div><p class="sub">{explanation}</p>
       <div class="pot big">{headline}</div>
-      <div class="meta">{sum(r["signals"] for r in results.values())} signals · {len(fills)} settled · {misses} missed · {sum(r["pending"] for r in results.values())} pending</div>
+      <div class="meta">{activity}</div>
       <div class="kv"><div>Volume before fees</div><div>${volume:.2f}</div>
       <div>Trading fees</div><div>${fees:.2f}</div>
       <div>Biggest fall</div><div>${drawdown:.2f}</div>

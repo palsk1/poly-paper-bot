@@ -59,12 +59,19 @@ def render(today=None, path=STATE):
                  all(net(buys(l,c))>max(0,max(net(trades(r,l,c)) for r in days.values()))
                      for l,c in ((2,False),(5,False),(5,True))))
         verdict = "Meets the paper checks" if check else "Did not meet the paper checks"
+    headline = (money(total)+' USD net' if primary else
+                "Waiting for first daily score" if not days else "No settled buys yet")
+    activity = (f'2s · {len(orders)} signals · {len(primary)} settled · {len(orders)-pending-len(primary)} missed · {pending} pending'
+                if days else 'See the <a href="#intraday-paper">intraday preview</a> above.')
+    if days:
+        cost = sum(10*t["price"]+t["fee"] for t in primary)
+        activity += f' · {len(primary)/len(days):.1f} buys/day · ${cost/len(days):.2f} spent/day · {total/len(days):+.2f} USD net/day'
     return f"""<article class="card" id="btc60">
     <div class="name">BTC · Last minute <span class="tag">PAPER ONLY</span></div>
     <p class="sub">Kalshi · 15 minutes · With one minute left, compare a median BTC dollar price with the market target.
     Ten contracts per attempt. Separate account.</p>
-    <div class="pot big">{money(total)+' USD net' if primary else 'No settled buys yet'}</div>
-    <div class="meta">2s · {len(orders)} signals · {len(primary)} settled · {len(orders)-pending-len(primary)} missed · {pending} pending</div>
+    <div class="pot big">{headline}</div>
+    <div class="meta">{activity}</div>
     <p class="sub">{tag}</p>
     <div class="kv"><div>5s at displayed price</div><div>{stat(five)}</div>
     <div>5s displayed price + trades ±250ms</div><div>{flow(250,False)}</div>
