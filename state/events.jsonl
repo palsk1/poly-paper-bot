@@ -137631,3 +137631,16 @@
 {"filled": 10.0, "pnl": 0.07, "price": 0.993, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC201700-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-20T22:03:10Z", "type": "kmaker_fill"}
 {"pnl": 0.7, "price": 0.93, "shares": 10.0, "side": "no", "ticker": "KXSOLD-26DEC2017-T61.9999", "track": "kalshi_patient", "ts": "2026-12-20T22:03:11Z", "type": "kpatient_result"}
 {"pnl": 0.6, "price": 0.94, "shares": 10.0, "side": "no", "ticker": "KXXRPD-26DEC2017-T0.7999", "track": "kalshi_patient", "ts": "2026-12-20T22:03:11Z", "type": "kpatient_result"}
+{"outcome": "Draw", "pnl": 3.7031, "price": 1.0, "reason": "resolved", "title": "Will Atalanta BC vs. SSC Napoli end in a draw?", "token": "941032606854595164623617757007244949109049006569395695116056899358163992832", "track": "soccer_draw", "ts": "2026-12-20T22:05:10Z", "type": "paper_close"}
+{"fee": 0.0022, "outcome": "No", "price": 0.954, "shares": 5, "title": "Will the highest temperature in Los Angeles be between 72\u00b0F and 73\u00b0F on December 20?", "token": "1030545968388085825982500452597365078759047990072814294912653571552834487553", "track": "endgame_sell98", "ts": "2026-12-20T22:06:44Z", "type": "paper_buy"}
+{"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXCFNAI-26DEC21-T0.00", "track": "kalshi_patient", "ts": "2026-12-20T22:07:45Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.94, "shares": 10, "side": "yes", "ticker": "KXNBA1QTOTAL-26DEC20DETBOS-43", "track": "kalshi_patient", "ts": "2026-12-20T22:07:45Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXNFLRSHYDS-26DEC20DETMIN-MINKCOUSINS8-20", "track": "kalshi_patient", "ts": "2026-12-20T22:07:45Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXSCFI-26DEC25-B2249.995", "track": "kalshi_patient", "ts": "2026-12-20T22:07:45Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXBIGGESTQUAKE-20DEC26-6.0", "track": "kalshi_patient", "ts": "2026-12-20T22:07:45Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.91, "shares": 10, "side": "yes", "ticker": "KXUSDCADEVENT-23DEC261100-T14325", "track": "kalshi_patient", "ts": "2026-12-20T22:07:45Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXIDNSLTOTAL-26DEC21ADBMAK-6", "track": "kalshi_patient", "ts": "2026-12-20T22:07:45Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXNBAPTS-26DEC20OKCATL-OKCBSTIRTZ14-20", "track": "kalshi_patient", "ts": "2026-12-20T22:07:45Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXSNOWXMASEVE-24DEC26-PHL", "track": "kalshi_patient", "ts": "2026-12-20T22:07:45Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXNFLSFTY-26DEC20DETMIN-Y", "track": "kalshi_patient", "ts": "2026-12-20T22:07:45Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXNFLTEAMFIRSTTD-26DEC21NEKC-KC-PMAHOMES15", "track": "kalshi_patient", "ts": "2026-12-20T22:07:45Z", "type": "kpatient_order"}
