@@ -137673,3 +137673,8 @@
 {"minutes_left": 2.26, "price": 0.98, "queue": 452.51, "shares": 8, "side": "no", "ticker": "KXETH15M-26DEC201730-30", "track": "kc_maker_pct", "ts": "2026-12-20T22:27:46Z", "type": "kmaker_order"}
 {"minutes_left": 2.26, "price": 0.994, "queue": 0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC201730-30", "track": "kc_maker", "ts": "2026-12-20T22:27:46Z", "type": "kmaker_order"}
 {"minutes_left": 2.26, "price": 0.994, "queue": 0, "shares": 8, "side": "no", "ticker": "KXHYPE15M-26DEC201730-30", "track": "kc_maker_pct", "ts": "2026-12-20T22:27:47Z", "type": "kmaker_order"}
+{"outcome": "Draw", "pnl": -1.04, "price": 0.0, "reason": "resolved", "title": "Will CD Castell\u00f3n vs. Granada CF end in a draw?", "token": "1106665418305436782412711270087908868168999319804823265801540554451333415168", "track": "soccer_draw", "ts": "2026-12-20T22:31:02Z", "type": "paper_close"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXETH15M-26DEC201730-30", "track": "kc_maker", "ts": "2026-12-20T22:31:50Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.06, "price": 0.994, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC201730-30", "track": "kc_maker", "ts": "2026-12-20T22:31:50Z", "type": "kmaker_fill"}
+{"filled": 8.0, "pnl": 0.16, "price": 0.98, "side": "no", "through": true, "ticker": "KXETH15M-26DEC201730-30", "track": "kc_maker_pct", "ts": "2026-12-20T22:31:50Z", "type": "kmaker_fill"}
+{"filled": 8.0, "pnl": 0.048, "price": 0.994, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC201730-30", "track": "kc_maker_pct", "ts": "2026-12-20T22:31:50Z", "type": "kmaker_fill"}
