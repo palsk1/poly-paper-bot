@@ -80,6 +80,35 @@ def card(key, name, desc, s, base, days):
     </article>"""
 
 
+def checks(track):
+    """One public snapshot per coin. Some symbols can have older timestamps."""
+    data = track.get("last_check", {})
+    if not data:
+        return ""
+    rows = ""
+    for symbol, row in sorted(data.items(), key=lambda p:p[1]["ts"], reverse=True):
+        bid = float(row["bid"])
+        if row.get("placed"):
+            reason = "Paper bid placed"
+        elif bid < .95:
+            reason = "Below the 95¢ starting price"
+        elif "z_usd" in row:
+            reason = ("Dollar price unavailable" if row["z_usd"] is None
+                      else "Move too small after dollar adjustment")
+        elif "z" in row:
+            reason = "Spot price unavailable" if row["z"] is None else "Spot move too small"
+        else:
+            reason = "No bid"
+        rows += (f'<tr><td>{escape(symbol[2:-3])} · {escape(row["side"].upper())}<br>'
+                 f'<span class="sub">{moment(stamp(row["ts"]))}</span></td>'
+                 f'<td class="r">{100*bid:.1f}¢</td><td>{reason}</td></tr>')
+    return ('<details><summary>Why a bid was placed or skipped · latest checks</summary>'
+            '<div class="scroll"><table><thead><tr><th>Market · UTC</th><th class="r">Bid</th><th>Base decision</th>'
+            '</tr></thead><tbody>'+rows+'</tbody></table></div>'
+            '<p class="sub">Last saved check per coin. Times may differ. The price is the best bid on the book. '
+            'Both tests apply their own rule only after the base places a paper bid.</p></details>')
+
+
 def render(track, path, now=None):
     now = now or dt.datetime.now(UTC)
     track = track or dict(closed=[],orders={},unfilled=0)
@@ -100,7 +129,7 @@ def render(track, path, now=None):
              'Results include the partial first day. Pending bids count only after settlement.</p>'
              f'<div class="card"><div class="name">Unfiltered paper · {money(base["net"]) if base["buys"] else "No settled buys"}'
              f'</div><div class="sub">{len(raw)} bids · {len(base["buys"])} buys · {len(base["pending"])} pending'
-             f' · ${base["cost"]:.2f} spent</div></div>')
+             f' · ${base["cost"]:.2f} spent</div>'+checks(track)+'</div>')
     ca = card("98","A · 98¢ or higher","Skip any bid below 98¢. All coins and both sides qualify.",a,base,days)
     cb = card("two","B · Two bids per direction","Keep the first two YES bids and the first two NO bids across all coins per 15-minute round. An unfilled bid still uses a slot. No 98¢ filter.",b,base,days)
     table = ""

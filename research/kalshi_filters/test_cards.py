@@ -46,6 +46,14 @@ class Cards(unittest.TestCase):
             with self.assertRaises(ValueError):
                 orders(events,self.track)
 
+    def test_idle_reason_is_separate_from_purchases(self):
+        items = {"KXETH15M":dict(ts="2026-12-20T18:43:49Z",side="yes",bid=.991,z_usd=2.01,placed=False),
+                 "KXBTC15M":dict(ts="2026-12-20T18:43:48Z",side="no",bid=.74,placed=False)}
+        s = render(dict(closed=[],orders={},unfilled=0,last_check=items),None)
+        self.assertIn("Move too small after dollar adjustment",s)
+        self.assertIn("Below the 95¢ starting price",s)
+        self.assertEqual(s.count("Waiting for a first buy"),2)
+
     def test_rebuild_is_idempotent(self):
         with tempfile.TemporaryDirectory() as folder:
             f = Path(folder)/"events.jsonl"
