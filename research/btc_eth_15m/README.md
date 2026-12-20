@@ -18,6 +18,8 @@ Buy only at 10–90 cents with at least two cents of model edge per contract aft
 
 ## Run from this directory
 
+The existing daily job runs collect.py with no trading credentials. It adds results to state/btc_eth_15m.json and can catch up three missing days at a time. Only completed days from the frozen period appear in the [dashboard](https://palsk1.github.io/poly-paper-bot/#btc-eth). Each card shows gross volume, fees, settled net profit, drawdown by settlement window and sensitivity to delay. Pending outcomes are retried. Days below 171 of 190 usable observations are flagged. Missing or thin days suppress the uncertainty range. The bootstrap resamples adjacent pairs of days, wrapping at the end. Seven days is the display minimum, not a significance threshold. The separate manual workflow exports CSV diagnostics only.
+
 Requires Python 3.11+, Node 22+ and curl. The only network step downloads public history. Use completed dates only. Local outputs are ignored by Git.
 
 ```sh

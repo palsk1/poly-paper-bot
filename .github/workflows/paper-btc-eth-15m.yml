@@ -1,8 +1,6 @@
 name: BTC ETH pricing · paper only
 on:
-  schedule:
-    - cron: '37 7 22-31 12 *'
-    - cron: '37 7 1-20 1 *'
+  # Manual CSV diagnostics. The existing daily job persists the dashboard results.
   workflow_dispatch:
 permissions:
   contents: read

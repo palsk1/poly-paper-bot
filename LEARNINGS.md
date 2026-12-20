@@ -1,5 +1,7 @@
 # What we've learned (the main page)
 
+**20 Dec 2026 · BTC and ETH pricing** · Two [frozen paper models](research/btc_eth_15m/README.md) on the dashboard for 21 Dec–19 Jan UTC. The logistic adjustment and the normal model were positive at two seconds on 10–19 Dec, but the logistic model lost at zero and five seconds and both lost on the first part of 20 Dec. Keep historical and forward scores separate. No real orders.
+
 The one page to read first. Started 2026-11-10. **Every finished dig updates this page in the same PR**: add or
 move its line, and change the candidate table if it changed. The "Live numbers" part is rewritten by
 `learnings.py` every morning (after the daily run), so don't edit between the AUTO markers.
