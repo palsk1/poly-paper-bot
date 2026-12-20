@@ -137100,3 +137100,18 @@
 {"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC201430-30", "track": "kc_maker_mid_fast", "ts": "2026-12-20T19:32:47Z", "type": "kmaker_fill"}
 {"filled": 8.0, "pnl": 0.192, "price": 0.976, "side": "no", "through": false, "ticker": "KXXRP15M-26DEC201430-30", "track": "kc_maker_pct", "ts": "2026-12-20T19:32:47Z", "type": "kmaker_fill"}
 {"outcome": "CE Europa: No", "pnl": 2.3875, "price": 1.0, "reason": "resolved", "title": "Will CE Europa win on 2026-12-20?", "token": "1315414253861695550847747626294777975443017449334047137694820778045278781441", "track": "sharp_pinnacle", "ts": "2026-12-20T19:37:44Z", "type": "paper_close"}
+{"fee": 0.001, "outcome": "No", "price": 0.979, "shares": 5, "title": "Will Solana reach $65 on December 20?", "token": "477499554203044074471949510124754505829059682120793630398095939462995378177", "track": "endgame_sell98", "ts": "2026-12-20T19:43:07Z", "type": "paper_buy"}
+{"minutes_left": 1.64, "price": 0.951, "queue": 6111.58, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC201445-45", "track": "kc_maker", "ts": "2026-12-20T19:43:21Z", "type": "kmaker_order"}
+{"minutes_left": 1.64, "price": 0.951, "queue": 6111.58, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC201445-45", "track": "kc_maker_safe", "ts": "2026-12-20T19:43:22Z", "type": "kmaker_order"}
+{"minutes_left": 1.64, "price": 0.951, "queue": 6111.58, "shares": 8, "side": "yes", "ticker": "KXBTC15M-26DEC201445-45", "track": "kc_maker_pct", "ts": "2026-12-20T19:43:22Z", "type": "kmaker_order"}
+{"minutes_left": 1.64, "price": 0.982, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXDOGE15M-26DEC201445-45", "track": "kc_maker", "ts": "2026-12-20T19:43:22Z", "type": "kmaker_order"}
+{"minutes_left": 1.64, "price": 0.982, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXDOGE15M-26DEC201445-45", "track": "kc_maker_mid", "ts": "2026-12-20T19:43:23Z", "type": "kmaker_order"}
+{"minutes_left": 1.64, "price": 0.982, "queue": 0, "shares": 8, "side": "yes", "ticker": "KXDOGE15M-26DEC201445-45", "track": "kc_maker_pct", "ts": "2026-12-20T19:43:23Z", "type": "kmaker_order"}
+{"minutes_left": 1.64, "price": 0.98, "queue": 53.76, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC201445-45", "track": "kc_maker", "ts": "2026-12-20T19:43:23Z", "type": "kmaker_order"}
+{"minutes_left": 1.64, "price": 0.98, "queue": 53.76, "shares": 8, "side": "yes", "ticker": "KXETH15M-26DEC201445-45", "track": "kc_maker_pct", "ts": "2026-12-20T19:43:23Z", "type": "kmaker_order"}
+{"minutes_left": 1.64, "price": 0.974, "queue": 383.0, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC201445-45", "track": "kc_maker", "ts": "2026-12-20T19:43:24Z", "type": "kmaker_order"}
+{"minutes_left": 1.64, "price": 0.974, "queue": 383.0, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC201445-45", "track": "kc_maker_safe", "ts": "2026-12-20T19:43:24Z", "type": "kmaker_order"}
+{"minutes_left": 1.64, "price": 0.974, "queue": 383.0, "shares": 8, "side": "yes", "ticker": "KXSOL15M-26DEC201445-45", "track": "kc_maker_pct", "ts": "2026-12-20T19:43:24Z", "type": "kmaker_order"}
+{"minutes_left": 1.64, "price": 0.99, "queue": 3094.0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC201445-45", "track": "kc_maker", "ts": "2026-12-20T19:43:24Z", "type": "kmaker_order"}
+{"minutes_left": 1.64, "price": 0.99, "queue": 3094.0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC201445-45", "track": "kc_maker_safe", "ts": "2026-12-20T19:43:25Z", "type": "kmaker_order"}
+{"minutes_left": 1.64, "price": 0.99, "queue": 3094.0, "shares": 8, "side": "yes", "ticker": "KXXRP15M-26DEC201445-45", "track": "kc_maker_pct", "ts": "2026-12-20T19:43:25Z", "type": "kmaker_order"}
