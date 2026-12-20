@@ -13,6 +13,12 @@ def stamp(seconds):
     return dt.datetime.fromtimestamp(seconds,dt.timezone.utc).strftime("%d %b %H.%M UTC")
 
 
+def deep_quotes(days):
+    """Keep the original first attempt. Only depth already seen at decision counts."""
+    return {d: dict(row, orders=[o for o in row["orders"] if o.get("depth", 0) >= 100])
+            for d, row in days.items()}
+
+
 def preview(path=PREVIEW):
     if not path.exists():
         return '<p class="note">Intraday update pending. See the completed days below.</p>'
@@ -45,6 +51,8 @@ def render(today=None, path=STATE):
     volume=account(days,mode="volume")
     line=account(days,mode="limit")
     mirror=account(days,up=True)
+    deep=deep_quotes(days)
+    trial=account(deep,bank=300)
     status=f"{len(days)}/30 complete UTC dates recorded · 21 Dec 2026 – 19 Jan 2027"
     if gaps or bad:
         status+=f" · Provisional · {gaps} missing days · {bad} need a retry"
@@ -79,6 +87,19 @@ def render(today=None, path=STATE):
     {actual["blocked"]} cash skips · {actual["pending"]} pending</div>
     <p class="sub">{status}</p>
     {report}
+    <details><summary>Would waiting for a deeper offer help?</summary>
+    <p class="sub">Separate $300 simulation. Keep the same ten shares and skip a signal if fewer than
+    100 shares are visible at the first decision. Arrival still needs 20. No second attempt.
+    This test overlaps the main account. Each row starts fresh. Do not add them together.</p>
+    <div class="kv"><div>Eligible Down signals</div><div>{trial["signals"]}</div>
+    <div>5s · Down</div><div>{net(trial)}</div>
+    <div>5s · Up control</div><div>{net(account(deep,up=True,bank=300))}</div>
+    <div>5s · Down, full limit</div><div>{net(account(deep,mode="limit",bank=300))}</div>
+    <div>5s · Down, trade support ±1s</div><div>{net(account(deep,mode="volume",bank=300))}</div>
+    <div>7s / 10s · Down</div><div>{net(account(deep,delay=7,bank=300))} / {net(account(deep,delay=10,bank=300))}</div>
+    <div>5s · Down, biggest fall</div><div>${trial["dd"]:.2f}</div></div>
+    <p class="sub">Exploratory. The threshold was selected on past data. Trade support is only known afterwards.</p>
+    </details>
     <details><summary>Test the price, volume and opposite direction</summary>
     <p class="sub">The small account starts with $30. Other comparisons use all signals with no cash cap. The Up rule is a control.
     A trade that cleared elsewhere does not guarantee a fill for us.</p>

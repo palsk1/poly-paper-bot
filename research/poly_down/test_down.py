@@ -17,6 +17,20 @@ def day(*orders):
 
 
 class Down(unittest.TestCase):
+    def test_depth_control_only_filters_at_decision(self):
+        x,y,z=order(),order(300),order(600,up=True)
+        x.update(depth=99)
+        y.update(depth=100)
+        z.update(depth=120)
+        x["fills"]["5"]["depth"]=150
+        y["fills"]["5"]["depth"]=20
+        d={"a":day(x,y,z)}
+        deep=card.deep_quotes(d)
+        self.assertEqual([o["w"] for o in deep["a"]["orders"]],[300,600])
+        self.assertEqual(a.account(deep,bank=300)["buys"],1)
+        self.assertEqual(a.account(deep,up=True,bank=300)["buys"],1)
+        self.assertEqual(a.account(d,bank=300)["buys"],2)
+
     def test_account(self):
         x=day(order(),order(300,False),order(600,True,True))
         y=a.account({"a":x},bank=30)
