@@ -134728,3 +134728,22 @@
 {"filled": 10.0, "price": 0.95, "side": "no", "through": true, "ticker": "KXNFLFIRSTTD-26DEC20MIAGB-GBSWILLIAMS83", "track": "kalshi_patient", "ts": "2026-12-20T04:48:55Z", "type": "kpatient_fill"}
 {"filled": 3.52, "price": 0.93, "side": "no", "through": true, "ticker": "KXNFLTD-26DEC20CINCAR-CINCYOUNG86-1", "track": "kalshi_patient", "ts": "2026-12-20T04:48:55Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.91, "side": "no", "through": true, "ticker": "KXSCFI-26EOY-T4000", "track": "kalshi_patient", "ts": "2026-12-20T04:48:55Z", "type": "kpatient_fill"}
+{"minutes_left": 2.14, "price": 0.964, "queue": 0, "shares": 10, "side": "no", "ticker": "KXBNB15M-26DEC200000-00", "track": "kc_maker", "ts": "2026-12-20T04:57:51Z", "type": "kmaker_order"}
+{"minutes_left": 2.14, "price": 0.964, "queue": 0, "shares": 8, "side": "no", "ticker": "KXBNB15M-26DEC200000-00", "track": "kc_maker_pct", "ts": "2026-12-20T04:57:52Z", "type": "kmaker_order"}
+{"minutes_left": 2.14, "price": 0.984, "queue": 14.0, "shares": 10, "side": "yes", "ticker": "KXDOGE15M-26DEC200000-00", "track": "kc_maker", "ts": "2026-12-20T04:57:53Z", "type": "kmaker_order"}
+{"minutes_left": 2.14, "price": 0.984, "queue": 14.0, "shares": 10, "side": "yes", "ticker": "KXDOGE15M-26DEC200000-00", "track": "kc_maker_safe", "ts": "2026-12-20T04:57:53Z", "type": "kmaker_order"}
+{"minutes_left": 2.14, "price": 0.984, "queue": 14.0, "shares": 10, "side": "yes", "ticker": "KXDOGE15M-26DEC200000-00", "track": "kc_maker_safe_usd", "ts": "2026-12-20T04:57:53Z", "type": "kmaker_order"}
+{"minutes_left": 2.14, "price": 0.984, "queue": 14.0, "shares": 10, "side": "yes", "ticker": "KXDOGE15M-26DEC200000-00", "track": "kc_maker_mid", "ts": "2026-12-20T04:57:53Z", "type": "kmaker_order"}
+{"minutes_left": 2.14, "price": 0.984, "queue": 14.0, "shares": 8, "side": "yes", "ticker": "KXDOGE15M-26DEC200000-00", "track": "kc_maker_pct", "ts": "2026-12-20T04:57:53Z", "type": "kmaker_order"}
+{"minutes_left": 2.14, "price": 0.992, "queue": 60.96, "shares": 10, "side": "no", "ticker": "KXETH15M-26DEC200000-00", "track": "kc_maker", "ts": "2026-12-20T04:57:54Z", "type": "kmaker_order"}
+{"minutes_left": 2.14, "price": 0.992, "queue": 60.96, "shares": 10, "side": "no", "ticker": "KXETH15M-26DEC200000-00", "track": "kc_maker_mid", "ts": "2026-12-20T04:57:54Z", "type": "kmaker_order"}
+{"minutes_left": 2.14, "price": 0.992, "queue": 60.96, "shares": 8, "side": "no", "ticker": "KXETH15M-26DEC200000-00", "track": "kc_maker_pct", "ts": "2026-12-20T04:57:54Z", "type": "kmaker_order"}
+{"minutes_left": 2.14, "price": 0.992, "queue": 60.96, "shares": 10, "side": "no", "ticker": "KXETH15M-26DEC200000-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-20T04:57:54Z", "type": "kmaker_order"}
+{"minutes_left": 2.14, "price": 0.994, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC200000-00", "track": "kc_maker", "ts": "2026-12-20T04:57:55Z", "type": "kmaker_order"}
+{"minutes_left": 2.14, "price": 0.994, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC200000-00", "track": "kc_maker_safe", "ts": "2026-12-20T04:57:55Z", "type": "kmaker_order"}
+{"minutes_left": 2.14, "price": 0.994, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC200000-00", "track": "kc_maker_mid", "ts": "2026-12-20T04:57:55Z", "type": "kmaker_order"}
+{"minutes_left": 2.14, "price": 0.994, "queue": 0, "shares": 8, "side": "yes", "ticker": "KXHYPE15M-26DEC200000-00", "track": "kc_maker_pct", "ts": "2026-12-20T04:57:55Z", "type": "kmaker_order"}
+{"pnl": 0.6, "price": 0.94, "shares": 10.0, "side": "no", "ticker": "KXNFLRECYDS-26DEC19CHIBUF-CHIKRAYMOND14-80", "track": "kalshi_patient", "ts": "2026-12-20T04:57:58Z", "type": "kpatient_result"}
+{"pnl": 0.6, "price": 0.94, "shares": 10.0, "side": "no", "ticker": "KXNFLWINMARGIN-26DEC19CHIBUF-CHI15PLUS", "track": "kalshi_patient", "ts": "2026-12-20T04:57:58Z", "type": "kpatient_result"}
+{"fee": 0.0249, "outcome": "No", "price": 0.888, "shares": 5, "title": "AI labs announce 3 Millennium solutions in 2026?", "token": "55682226748875317689729404038551062229499659537334580603721628924666969327774", "track": "panic_fade_4c", "ts": "2026-12-20T04:58:33Z", "type": "paper_buy"}
+{"fee": 0.0249, "outcome": "No", "price": 0.888, "shares": 5, "title": "AI labs announce 3 Millennium solutions in 2026?", "token": "55682226748875317689729404038551062229499659537334580603721628924666969327774", "track": "panic_fade_10c", "ts": "2026-12-20T04:58:33Z", "type": "paper_buy"}
