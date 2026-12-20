@@ -1075,6 +1075,13 @@ def build(offline=False):
         print(f"dashboard: BTC/ETH paper data unavailable ({exc})")
         pricing = '<p class="note">Paper results unavailable. Check the latest daily run.</p>'
     page = page.replace("<!--PRICING-->", pricing)
+    try:
+        from research.btc60.card import render as last_minute
+        btc60 = last_minute()
+    except Exception as exc:
+        print(f"dashboard: BTC last-minute paper data unavailable ({exc})")
+        btc60 = '<p class="note">BTC last-minute paper data unavailable. Check the daily run.</p>'
+    page = page.replace("<!--LAST_MINUTE-->", btc60)
     blob = json.dumps(data, separators=(",", ":")).replace("</", "<\\/")
     os.makedirs(OUT, exist_ok=True)
     with open(os.path.join(OUT, "index.html"), "w") as fh:
