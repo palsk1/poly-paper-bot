@@ -8917,6 +8917,141 @@
    "id": "KXHORMUZWEEKLY-26DEC20-T22|will-22-ships-transit-the-strait-of-hormuz-week-of-december-14",
    "reason": "Kalshi 'more than 22' vs Polymarket '22 or more'; different data-revision rules.",
    "date": "2026-12-19"
+  },
+  {
+   "id": "KXRT-AVE-40|will-avengers-doomsday-score-at-least-40-on-the-rotten-tomatoes-tomatometer",
+   "reason": "Kalshi needs a score above 40, Polymarket at least 40: they split at exactly 40.",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "KXCBDECISIONCANADA-27JAN27-H25|will-the-central-bank-of-chile-decrease-the-monetary-policy-rate-by-25-bps-at-the-january-2027-meeting",
+   "reason": "Different banks: Bank of Canada vs Central Bank of Chile.",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "KXNETFLIXRANKMOVIE-26DEC21-GIV|will-give-me-some-sugah-be-the-top-us-netflix-movie-this-week-20261222",
+   "reason": "Same #1 US movie, but Polymarket breaks ties alphabetically and has a late-chart rule; Kalshi has neither (as earlier Netflix rejects).",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "KXNETFLIXRANKMOVIE-26DEC21-DRS|will-dr-seuss-the-grinch-be-the-top-us-netflix-movie-this-week-20261222",
+   "reason": "Same #1 US movie, but Polymarket breaks ties alphabetically and has a late-chart rule; Kalshi has neither (as earlier Netflix rejects).",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "KXNETFLIXRANKSHOWRUNNERUP-26DEC21-THEH|will-the-hunting-wives-season-2-be-the-top-us-netflix-show-this-week-20261222",
+   "reason": "Different place: Kalshi #2 US show vs Polymarket #1 US show.",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "KXGOVFORMNZ-27MAR-27FEB01|next-new-zealand-government-formed-by-january-31-2027",
+   "reason": "Definitions differ: Kalshi needs the government to start exercising executive functions and has its own reappointed-PM clause; Polymarket counts a swearing-in after the 2026 election.",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "KXNETFLIXRANKMOVIEGLOBAL2-26DEC21-DRS|will-dr-seuss-the-grinch-be-the-2-us-netflix-movie-this-week-20261222",
+   "reason": "Different charts: Kalshi #2 global movie vs Polymarket #2 US movie.",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "KXFTACOUNTRIES-27-EU|us-agrees-to-a-new-trade-deal-with-european-union-before-2027-711",
+   "reason": "Polymarket title says 'agrees to a trade deal' while the text needs a law, judged by reporting; Kalshi counts only after issuance (as the India reject).",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "KXUCLLEADER-27GOAL-EHAALA9|will-erling-haaland-man-city-be-the-top-goalscorer-of-the-2026-27-premier-league-season",
+   "reason": "Different competitions: Champions League vs Premier League top scorer.",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "KXNCAAFQF-27-TTU|will-texas-tech-make-college-football-playoff-semifinals-20260803204732774",
+   "reason": "Different round: Kalshi quarterfinals vs Polymarket semifinals.",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "KXCBDECISIONJAPAN-27JAN21-H25|will-the-bank-of-japan-increase-the-uncollateralized-overnight-call-rate-by-25-bps-at-the-january-2027-meeting",
+   "reason": "Kalshi 'hike 1-25bps' bucket vs Polymarket exactly 25 bps with rounding; meeting-delay rules differ.",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "KXSERIEATOP-27TOP4-ACM|will-roma-finish-in-the-top-4-of-the-2026-27-serie-a-season",
+   "reason": "Different clubs: Milan vs Roma.",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "KXCONGRESSTESTIFY-27JUL-EMUS|will-elon-musk-testify-to-congress-about-epstein-20261217",
+   "reason": "Kalshi: any sworn testimony; Polymarket: testimony about Epstein only, incl. interviews.",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "KXLIGUE1TOP-27TOP4-PAR|will-rennes-finish-in-the-top-4-of-the-2026-27-ligue-1-season",
+   "reason": "Different clubs: Paris FC vs Rennes.",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "KXGDP-27JAN28-T0.5|will-us-gdp-growth-in-2026-be-less-than-0pt5",
+   "reason": "Different numbers: Kalshi Q4 annualized growth vs Polymarket full-year 2026 growth.",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "KXCBDECISIONMEXICO-27FEB11-H25|will-the-bank-of-russia-increase-the-key-rate-by-25-bps-at-the-february-2027-meeting",
+   "reason": "Different banks: Mexico vs Russia.",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "KXRT-AVE-41|dune-vs-doomsday-higher-rotten-tomatoes-score",
+   "reason": "Different questions: Doomsday above 41 vs Dune vs Doomsday head to head.",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "KXTRUMPMEETM-27JAN01-BNET|will-trump-meet-with-netanyahu-by-december-31-2026-20260917",
+   "reason": "Kalshi counts phone calls in December only; Polymarket needs an in-person meeting since market creation.",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "KXAIPARETO-26DEC31-ANTH|will-anthropic-have-the-1-ai-model-at-the-end-of-december-2026",
+   "reason": "Different questions: Pareto frontier on Artificial Analysis vs #1 on Text Arena.",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "KXPREMIERLEAGUE-27-CFC|will-arsenal-finish-in-the-top-2-of-the-2026-27-english-premier-league-season",
+   "reason": "Different questions: Chelsea wins the league vs Arsenal top 2.",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "KXSBSETLISTS-27-EMP|will-empire-state-of-mind-be-played-at-the-2027-big-game-halftime-show",
+   "reason": "Polymarket resolves No if the show is delayed past Mar 31 2027; Kalshi has no delay or cancellation rule (as earlier setlist rejects).",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "KXALBUMRELEASE-26-CLA|will-drake-release-a-new-album-by-december-31",
+   "reason": "Different artists: Clairo vs Drake.",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "KXCBDECISIONMEXICO-27FEB11-C25|will-the-bank-of-russia-decrease-the-key-rate-by-25-bps-at-the-february-2027-meeting",
+   "reason": "Different banks: Mexico vs Russia.",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "KXKIMI-KIMI32-27JAN01|next-kimi-k-model-3pt2-released-by-december-31-2026",
+   "reason": "Model-name rules differ: Polymarket needs 'Kimi' + 'K' + 3.2+ in the name, Kalshi just 'Kimi 3.2 or higher' (like the Astra rejects).",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "KXMODELHIGH-27-1550-CHAT|will-anthropic-be-the-first-company-to-have-an-ai-model-hit-1550-on-chatbot-arena-in-2026",
+   "reason": "Different companies: OpenAI vs Anthropic; also different leaderboard settings.",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "KXEPLTEAMPOINTS-27-NEW45|will-newcastle-united-finish-in-the-top-4-of-the-2026-27-english-premier-league-season",
+   "reason": "Different questions: 45+ points vs top 4 finish.",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "KXGPT-ASTRA64-27MAR01|next-astra-model-6pt4-released-by-february-28-2027",
+   "reason": "Model-name and release rules differ, like the earlier Astra rejects.",
+   "date": "2026-12-20"
   }
  ],
  "rejected_events": [
