@@ -1069,6 +1069,13 @@ def build(offline=False):
     with open(os.path.join(bot.ROOT, "dashboard.html")) as fh:
         page = fh.read()
     try:
+        from research.kalshi_filters.cards import render as filter_cards
+        comparison = filter_cards(tracks.get("kc_filter_reference"), os.path.join(bot.STATE, "events.jsonl"))
+    except Exception as exc:
+        print(f"dashboard: paper filter comparison unavailable ({type(exc).__name__})")
+        comparison = '<p class="note">Paper comparison pending a complete order log. No results counted.</p>'
+    page = page.replace("<!--KALSHI_FILTERS-->", comparison)
+    try:
         from research.btc_eth_15m.cards import render
         pricing = render()
     except Exception as exc:

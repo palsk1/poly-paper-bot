@@ -1375,9 +1375,23 @@
       "address": "0x7ea7bcd658a253bfa78618a8e127cc73b54879ac",
       "rules": "wallet_copy",
       "backfill": true
+    },
+    "kc_filter_reference": {
+      "label": "Common paper orders for the 98 cent and two-per-side comparisons. Six dollars per bid, no top-ups.",
+      "source": "kmaker",
+      "rules": "kc_filter_reference",
+      "start_cash": 300,
+      "refill": false,
+      "comparison_only": true,
+      "hidden": true
     }
   },
   "rules": {
+    "kc_filter_reference": {
+      "inherit": "kc_maker_safe_usd",
+      "min_usd_z": 2.3,
+      "usd_per_order": 6
+    },
     "kc_maker_fxmetal": {
       "inherit": "kc_maker",
       "why": "28 Nov, Jan: 'go and merge' on the k15x lead (backtest/k15x.md). Paper twin first: compare 1-2 weeks with the history before any real-money talk. Claude's track, rule changes reported.",

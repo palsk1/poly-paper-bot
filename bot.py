@@ -270,6 +270,8 @@ def is_lab(name):
 def push_allowed(track):
     """Trade pushes only for strategies in the current top 10 (state/top.json, rewritten by the daily scoreboard).
     Alerts (FLIP, SHORT, MISMATCH) and the scoreboard pass track=None and always go out."""
+    if isinstance(track, str) and CFG["tracks"].get(track, {}).get("comparison_only"):
+        return False
     if track is None or not CFG["push"].get("top_only"):
         return True
     names = track if isinstance(track, (list, tuple)) else [track]
@@ -6704,6 +6706,8 @@ def mark(pos, tok):
 
 
 def write_summary(tracks):
+    # Paper reference bids are scored separately. Keep the ranking family and daily leaders unchanged.
+    tracks = {n: t for n, t in tracks.items() if not CFG["tracks"].get(n, {}).get("comparison_only")}
     today = now().strftime("%Y-%m-%d")
     stats, md, detail = {}, [], []
     md.append(f"# Paper bot summary - {iso()}\n")
