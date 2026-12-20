@@ -136913,3 +136913,6 @@
 {"minutes_left": 4.69, "price": 0.951, "queue": 0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC201330-30", "track": "kc_maker_mid", "ts": "2026-12-20T18:25:20Z", "type": "kmaker_order"}
 {"minutes_left": 4.69, "price": 0.951, "queue": 0, "shares": 8, "side": "no", "ticker": "KXHYPE15M-26DEC201330-30", "track": "kc_maker_pct", "ts": "2026-12-20T18:25:20Z", "type": "kmaker_order"}
 {"pnl": -24.96, "side": "yes", "ticker": "KXATPCHALLENGERMATCH-26DEC20ALVFIC-ALV", "track": "tennis_set", "ts": "2026-12-20T18:25:20Z", "type": "econ_settle"}
+{"outcome": "Yes", "pnl": -0.9721, "price": 0.632, "reason": "stop loss (now 67c), book", "title": "AI labs announce 2 Millennium solutions in 2026?", "token": "47153420974767136243491895650693013798791234482060794545849748912833396684499", "track": "momentum_week", "ts": "2026-12-20T18:31:22Z", "type": "paper_close"}
+{"fee": 0.0019, "outcome": "No", "price": 0.96, "shares": 5, "title": "Will Elon Musk post 40-64 tweets from December 19 to December 21, 2026?", "token": "1312708046720920341871413078871138475554385834683750540494455534222540013825", "track": "endgame_sell98", "ts": "2026-12-20T18:33:02Z", "type": "paper_buy"}
+{"filled": 9.0, "price": 0.91, "side": "no", "through": true, "ticker": "KXHIGHTNOLA-26DEC21-B72.5", "track": "kalshi_patient", "ts": "2026-12-20T18:35:11Z", "type": "kpatient_fill"}
