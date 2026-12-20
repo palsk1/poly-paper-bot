@@ -22,13 +22,16 @@ class Cards(unittest.TestCase):
             p=Path(td)/'test.json'
             self.assertIn('First results',render(START,p))
             today=START+dt.timedelta(days=2)
-            with patch('collect.subprocess.run'), patch('collect.score',return_value=dict(usable=188,ML=sample,gaussian=sample)):
+            with patch('collect.subprocess.run'), patch('collect.score',return_value=dict(usable=170,expected=174,ML=sample,gaussian=sample)):
                 collect.refresh(today,p)
                 collect.refresh(today,p)
             self.assertEqual(len(json.loads(p.read_text())['days']),2)
             html=render(today,p)
             self.assertEqual(html.count('2 signals'),0)
             self.assertEqual(html.count('4 signals'),2)
+            self.assertEqual(html.count('2 missed'),2)
+            self.assertIn('170/174',html)
+            self.assertNotIn('below 90%',html)
             self.assertIn('$0.20',html)
             self.assertIn('1 missing days',render(today+dt.timedelta(days=1),p))
             self.assertNotIn('4 signals',render(START,p))

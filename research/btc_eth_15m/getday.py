@@ -19,11 +19,15 @@ if not raw.is_file() or 'sha256:'+hashlib.sha256(raw.read_bytes()).hexdigest()!=
     if 'sha256:'+hashlib.sha256(tmp.read_bytes()).hexdigest()!=asset['digest']:raise ValueError('checksum')
     tmp.replace(raw)
 subprocess.run(['node',str(root/'extract.js'),str(raw)],check=True)
-out={}
+out={}; eligible=set()
 for coin in ('BTC','ETH'):
     end=int(day.timestamp())+86400
     data=fetch(f'https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KX{coin}15M&status=settled&limit=200&max_close_ts={end}')
     for m in data['markets']:
-        if m['result'] in ('yes','no'):out[m['ticker']]=m['result']
+        if m['result'] in ('yes','no'):
+            out[m['ticker']]=m['result']
+            close=dt.datetime.fromisoformat(m['close_time']).timestamp()
+            if day.timestamp()+900<close<=end:eligible.add(m['ticker'])
 (folder/(date+'-labels.json')).write_text(json.dumps(out))
+(folder/(date+'-eligible.json')).write_text(json.dumps(sorted(eligible)))
 

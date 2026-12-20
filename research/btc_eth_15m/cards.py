@@ -54,7 +54,11 @@ def card(days, model, name, explanation, complete):
     settled = complete and not any(r["pending_any"] for r in results.values())
     interval = uncertainty(daily) if settled and fills else "Insufficient data"
     headline = money(net) + " USD net" if fills else "No settled buys yet"
-    rows = "".join(f'<tr><td>{escape(d)}</td><td>{days[d]["usable"]}/190</td>'
+    misses = sum(r["signals"] - r["pending"] - len(r["fills"]) for r in results.values())
+    without_best = net-max(daily,default=0)
+    passed = (len(fills)>=100 and without_best>0 and all(total(k)>0 for k in ("1","2","3","limit")))
+    verdict = ("Meets the paper checks" if passed else "Did not meet the paper checks") if len(days)==30 and settled else "Awaiting 30 complete days"
+    rows = "".join(f'<tr><td>{escape(d)}</td><td>{days[d]["usable"]}/{days[d].get("expected",190)}</td>'
                    f'<td>{len(r["fills"])}</td><td>{money(r["cases"]["2"])}</td></tr>'
                    for d,r in reversed(list(results.items())))
     table = ('<div class="scroll"><table><thead><tr><th>UTC day</th><th>Books</th><th>Buys</th>'
@@ -63,12 +67,17 @@ def card(days, model, name, explanation, complete):
     return f"""<article class="card" id="btc-eth-{model.lower()}">
       <div class="name">{name}</div><p class="sub">{explanation}</p>
       <div class="pot big">{headline}</div>
-      <div class="meta">{sum(r["signals"] for r in results.values())} signals · {len(fills)} settled · {sum(r["pending"] for r in results.values())} pending</div>
+      <div class="meta">{sum(r["signals"] for r in results.values())} signals · {len(fills)} settled · {misses} missed · {sum(r["pending"] for r in results.values())} pending</div>
       <div class="kv"><div>Volume before fees</div><div>${volume:.2f}</div>
       <div>Trading fees</div><div>${fees:.2f}</div>
       <div>Biggest fall</div><div>${drawdown:.2f}</div>
       <div>95% range, USD</div><div>{interval}</div></div>
       <details><summary>Daily results and timing</summary>
+      <div class="kv"><div>Gross profit</div><div>{money(net+fees)} USD</div>
+      <div>Cost with fees</div><div>${volume+fees:.2f}</div>
+      <div>Worst day</div><div>{money(min(daily)) if daily else "—"}</div>
+      <div>Net without best day</div><div>{money(without_best) if daily else "—"}</div></div>
+      <p class="sub">{verdict}. For further paper testing only.</p>
       <p class="sub">Net USD by delay · {tests}<br>Paying the full price limit at 2s · {money(total("limit"))}</p>
       {table}</details></article>"""
 
@@ -81,7 +90,7 @@ def render(today=None, state=STATE):
         raise ValueError("Wrong paper version")
     days = {d: db["days"][d] for d in due if d in db["days"]}
     gaps = len(due)-len(days)
-    thin = sum(row["usable"] < 171 for row in days.values())
+    thin = sum(row["usable"] < .9*row.get("expected",190) for row in days.values())
     msg = f'{len(days)}/30 days scored · 21 Dec 2026 – 19 Jan 2027 UTC'
     if today <= START:
         msg += " · First results due 22 Dec"
@@ -94,5 +103,5 @@ def render(today=None, state=STATE):
     out += card(days,"gaussian","Normal model","Estimates the chance of finishing above the opening level from distance, recent swings and time left.",not(gaps or thin))
     return out + ('<p class="note">Daily replay. No historical profits included. The two models can buy the same contract. '
                   'The 95% range resamples two-day blocks after seven days and measures uncertainty in the observed total. '
-                  'Coverage counts usable observations out of 190 possible per day. '
+                  'Coverage counts usable observations against listed rounds eligible after the opening reference window. '
                   '<a href="https://github.com/palsk1/poly-paper-bot/tree/main/research/btc_eth_15m">Rules and limits</a></p>')
