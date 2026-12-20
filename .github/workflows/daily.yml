@@ -42,6 +42,10 @@ jobs:
         # Jan, 14 Dec: "Go". Scores every game that finished since 14 Dec with the frozen rule (sportbid.py).
         # Games already on the card are kept; if a site can't be read, they're picked up on the next run.
         run: (python3 sportbid.py selftest && timeout 12m python3 sportbid.py paper) || echo "Sports bid card not refreshed today (the bot is fine)"
+      - name: Two BTC and ETH paper cards (completed public data only)
+        continue-on-error: true
+        timeout-minutes: 4
+        run: python3 research/btc_eth_15m/test_paper.py && python3 research/btc_eth_15m/collect.py
       - name: Refresh the live part of LEARNINGS.md
         run: python3 learnings.py > /dev/null || echo "LEARNINGS.md not refreshed (research page only, the bot is fine)"
       - name: Save state

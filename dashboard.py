@@ -1068,6 +1068,13 @@ def build(offline=False):
             "repo": "https://github.com/palsk1/poly-paper-bot"}
     with open(os.path.join(bot.ROOT, "dashboard.html")) as fh:
         page = fh.read()
+    try:
+        from research.btc_eth_15m.cards import render
+        pricing = render()
+    except Exception as exc:
+        print(f"dashboard: BTC/ETH paper data unavailable ({exc})")
+        pricing = '<p class="note">Paper results unavailable. Check the latest daily run.</p>'
+    page = page.replace("<!--PRICING-->", pricing)
     blob = json.dumps(data, separators=(",", ":")).replace("</", "<\\/")
     os.makedirs(OUT, exist_ok=True)
     with open(os.path.join(OUT, "index.html"), "w") as fh:

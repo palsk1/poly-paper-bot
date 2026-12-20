@@ -1,0 +1,28 @@
+name: BTC ETH pricing · paper only
+on:
+  # Manual CSV diagnostics. The existing daily job persists the dashboard results.
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: research/btc_eth_15m
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python research/btc_eth_15m/daily.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: btc-eth-paper
+          path: research/btc_eth_15m/*.csv
+          if-no-files-found: ignore
+          retention-days: 60
