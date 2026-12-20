@@ -137887,3 +137887,10 @@
 {"filled": 1.0, "price": 0.95, "side": "no", "through": false, "ticker": "KXNFLRSHYDS-26DEC20DETMIN-MINKCOUSINS8-20", "track": "kalshi_patient", "ts": "2026-12-20T23:16:59Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.93, "side": "no", "through": true, "ticker": "KXNFLSFTY-26DEC20DETMIN-Y", "track": "kalshi_patient", "ts": "2026-12-20T23:16:59Z", "type": "kpatient_fill"}
 {"filled": 9.37, "price": 0.96, "side": "no", "through": true, "ticker": "KXNFLTEAMFIRSTTD-26DEC21NEKC-KC-PMAHOMES15", "track": "kalshi_patient", "ts": "2026-12-20T23:16:59Z", "type": "kpatient_fill"}
+{"fee": 0.0625, "outcome": "Hawks", "price": 0.5, "shares": 5, "title": "Thunder vs. Hawks", "token": "851567107396363422184131077322311591357789506737413256765140986995977224193", "track": "w_0x448861", "ts": "2026-12-20T23:25:40Z", "type": "paper_buy"}
+{"fee": 0.0625, "outcome": "Hawks", "price": 0.5, "shares": 5, "title": "Thunder vs. Hawks", "token": "851567107396363422184131077322311591357789506737413256765140986995977224193", "track": "wb_0x448861", "ts": "2026-12-20T23:25:40Z", "type": "paper_buy"}
+{"minutes_left": 2.7, "price": 0.962, "queue": 5055.83, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC201830-30", "track": "kc_maker", "ts": "2026-12-20T23:27:19Z", "type": "kmaker_order"}
+{"minutes_left": 2.7, "price": 0.962, "queue": 5055.83, "shares": 9, "side": "yes", "ticker": "KXBTC15M-26DEC201830-30", "track": "kc_maker_pct", "ts": "2026-12-20T23:27:19Z", "type": "kmaker_order"}
+{"minutes_left": 2.7, "price": 0.991, "queue": 455.0, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC201830-30", "track": "kc_maker", "ts": "2026-12-20T23:27:21Z", "type": "kmaker_order"}
+{"minutes_left": 2.7, "price": 0.991, "queue": 455.0, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC201830-30", "track": "kc_maker_mid", "ts": "2026-12-20T23:27:21Z", "type": "kmaker_order"}
+{"minutes_left": 2.7, "price": 0.991, "queue": 455.0, "shares": 8, "side": "yes", "ticker": "KXHYPE15M-26DEC201830-30", "track": "kc_maker_pct", "ts": "2026-12-20T23:27:21Z", "type": "kmaker_order"}
