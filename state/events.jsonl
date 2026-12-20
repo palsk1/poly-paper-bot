@@ -137071,3 +137071,6 @@
 {"kind": "sports", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXNFLTDPROT-26DEC20DENLV-DENATRAUTMAN82-1", "track": "kalshi_patient", "ts": "2026-12-20T19:16:08Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.9695, "shares": 10, "side": "no", "ticker": "KXNFLESCALATORRECYDS-26DEC21NEKC-KCTKELCE87", "track": "kalshi_patient", "ts": "2026-12-20T19:16:08Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXNFLTDPROT-26DEC20NYJARI-ARITALLGEIER22-2", "track": "kalshi_patient", "ts": "2026-12-20T19:16:08Z", "type": "kpatient_order"}
+{"outcome": "Draw", "pnl": -1.6544, "price": 0.0, "reason": "resolved", "title": "Will Genoa CFC vs. Udinese Calcio end in a draw?", "token": "946151945950450632105560820274442684091947540814446795848958755404704121088", "track": "soccer_draw", "ts": "2026-12-20T19:16:59Z", "type": "paper_close"}
+{"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC201415-15", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-20T19:20:42Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.13, "price": 0.987, "side": "no", "through": true, "ticker": "KXXRP15M-26DEC201415-15", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-20T19:20:43Z", "type": "kmaker_fill"}
