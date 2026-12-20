@@ -82,3 +82,30 @@ Rough ceiling (from `backtest/bigbets.md` and the 6 Dec `kpart.md`): about $15 a
 - Real bot: no change now. Keep the 2.3 cushion and the 2-lost-bids pause.
 - kc_maker_mid_fast: keep running. Re-judge at the fresh-week replay (about 10-12 Dec) and again on about 20 Dec.
 - If Jan wants to move sooner, the cheapest test is a paper card with the real bot's exact rule plus the 10-minute window (`kc_maker_safe_usd_10m` with 15-s looks), not a lower cushion.
+
+## Re-check, 20 Dec (Jan asked for it on 7 Dec)
+
+Fresh days only: 7-19 Dec (13 days), same method. It was a rough two weeks for every crypto card: the same moves hit them all at once (on 14 Dec 14:46 Bitcoin, ETH and SOL flipped together).
+
+| Card | Bids | Lost bids | Total | Avg a day | Worst day | Per $100 bet | With the 2-lost-bids pause | Exam |
+|---|---|---|---|---|---|---|---|---|
+| **Real bot** (bids about $5-9) | 1,928 | 12 | **+$18.66** | +$1.44 | -$18.21 (14 Dec, 4 lost) | +$0.15 | (it has the pause) | (real money) |
+| kc_maker_safe_usd (paper twin) | 950 | 4 | +$11.51 | +$0.89 | -$24.71 | +$0.12 | +$10.17 | Ahead, but could be luck |
+| kc_maker_safe_usd_new (NEAR, Zcash) | 264 | 0 | +$10.21 | +$0.79 | +$0.41 | +$0.39 | +$10.21 | Ahead, but could be luck |
+| **kc_maker_safe_usd_10m** | 813 | 6 | **-$3.93** | -$0.30 | -$43.43 | -$0.05 | +$13.65 | Behind, but could be bad luck |
+| **kc_maker_mid_fast** | 4,764 | 96 | **-$3.53** | -$0.27 | -$48.71 | -$0.01 | +$42.35 | Behind, but could be bad luck |
+| kc_maker_safe | 1,316 | 12 | -$3.00 | -$0.23 | -$38.03 | -$0.02 | +$12.61 | Behind, but could be bad luck |
+| kc_maker_safe_usd_nobtc | 610 | 3 | -$3.10 | -$0.24 | -$17.40 | -$0.05 | -$3.79 | Behind, but could be bad luck |
+| kc_maker_safe_kprice | 1,199 | 9 | -$7.82 | -$0.60 | -$42.69 | -$0.07 | -$14.56 | Behind, but could be bad luck |
+| kc_maker | 2,717 | 42 | -$12.05 | -$0.93 | -$59.89 | -$0.05 | -$42.66 | Behind, but could be bad luck |
+| kc_maker_mid | 1,927 | 27 | -$68.86 | -$5.30 | -$47.87 | -$0.36 | -$51.75 | Behind, but could be bad luck |
+| kc_maker_pct ($250 pot) | 2,653 | 42 | -$136.29 | -$10.48 | -$141.09 | -$0.27 | -$118.62 | Behind, but could be bad luck |
+
+Whole life so far: kc_maker_safe_usd_10m +$42.20 in 25 days (6 lost of 1,492, +29c per $100, "Ahead, but could be luck"); kc_maker_mid_fast +$64.73 in 17 days (119 lost of 6,238, +11c per $100, "Ahead, but could be luck"), all of it from its first 4 days.
+
+What it means:
+- **The 10-minute card is no longer a candidate.** Its 0 lost bids in 679 was luck, as feared: 6 lost in the next 813, and it gave back its lead. No reason to ask Jan for this change.
+- **mid_fast's +$68 was the lucky start.** Over the fresh 13 days it made nothing on 4,764 bids with 96 lost. Its pause number (+$42) looks better, but only because its bad days come in bunches; it is still 17 days of a card that was flat once the lucky start ended.
+- **The real bot came out on top of the group** in a bad stretch: +$18.66, while most paper cards lost. All 12 of its lost bids had a cushion of 2.3 or more, so no bigger cushion in this family would have dodged them cheaply.
+
+**Recommendation: still no change to the real bot.** Nothing in the kc_maker family is better than what it runs. Next natural look is the 1 Jan decision.
