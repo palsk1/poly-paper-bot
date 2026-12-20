@@ -135145,3 +135145,5 @@
 {"filled": 8.0, "pnl": 0.296, "price": 0.963, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC200200-00", "track": "kc_maker_pct", "ts": "2026-12-20T07:02:46Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC200200-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-20T07:02:46Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "no", "through": true, "ticker": "KXETH15M-26DEC200200-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-20T07:02:46Z", "type": "kmaker_fill"}
+{"fee": 0.0073, "outcome": "Shiga Lakestars", "price": 0.97, "shares": 5, "title": "Altiri Chiba vs. Shiga Lakestars", "token": "794730509006635688319059612260977584480458462530175017209567249059719151617", "track": "w_cigarettes", "ts": "2026-12-20T07:05:49Z", "type": "paper_buy"}
+{"fee": 0.0073, "outcome": "Shiga Lakestars", "price": 0.97, "shares": 5, "title": "Altiri Chiba vs. Shiga Lakestars", "token": "794730509006635688319059612260977584480458462530175017209567249059719151617", "track": "wb_cigarettes", "ts": "2026-12-20T07:05:49Z", "type": "paper_buy"}
