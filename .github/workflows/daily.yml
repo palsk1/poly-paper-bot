@@ -46,6 +46,10 @@ jobs:
         continue-on-error: true
         timeout-minutes: 4
         run: python3 research/btc_eth_15m/test_paper.py && python3 research/btc_eth_15m/collect.py
+      - name: BTC last minute (separate paper account, public data only)
+        continue-on-error: true
+        timeout-minutes: 4
+        run: python3 -m unittest research.btc60.test_btc60 && python3 -m research.btc60.collect
       - name: Refresh the live part of LEARNINGS.md
         run: python3 learnings.py > /dev/null || echo "LEARNINGS.md not refreshed (research page only, the bot is fine)"
       - name: Save state
