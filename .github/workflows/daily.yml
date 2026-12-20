@@ -50,6 +50,10 @@ jobs:
         continue-on-error: true
         timeout-minutes: 4
         run: python3 -m unittest research.btc60.test_btc60 && python3 -m research.btc60.collect
+      - name: Polymarket Down momentum (paper only, public data)
+        continue-on-error: true
+        timeout-minutes: 5
+        run: python3 -m unittest research.poly_down.test_down && python3 -m research.poly_down.collect
       - name: Refresh the live part of LEARNINGS.md
         run: python3 learnings.py > /dev/null || echo "LEARNINGS.md not refreshed (research page only, the bot is fine)"
       - name: Save state

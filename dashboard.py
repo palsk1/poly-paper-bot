@@ -1082,6 +1082,14 @@ def build(offline=False):
         print(f"dashboard: BTC last-minute paper data unavailable ({exc})")
         btc60 = '<p class="note">BTC last-minute paper data unavailable. Check the daily run.</p>'
     page = page.replace("<!--LAST_MINUTE-->", btc60)
+    for key, method in [("PAPER_SNAPSHOT", "preview"), ("POLY_DOWN", "render")]:
+        try:
+            from research.poly_down import card as down_card
+            content = getattr(down_card, method)()
+        except Exception as exc:
+            print(f"dashboard: paper panel {key} unavailable ({exc})")
+            content = '<p class="note">Paper data unavailable. Check the latest run.</p>'
+        page = page.replace("<!--"+key+"-->", content)
     blob = json.dumps(data, separators=(",", ":")).replace("</", "<\\/")
     os.makedirs(OUT, exist_ok=True)
     with open(os.path.join(OUT, "index.html"), "w") as fh:

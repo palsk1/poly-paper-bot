@@ -1,0 +1,35 @@
+{
+ "day": "2026-12-20",
+ "digest": "sha256:e26186d086fad1b784f98506cfc27bc520ebaebaa0e1bd5372239bbc6444c92b",
+ "latest": 1797784274791,
+ "rows": {
+  "ML": {
+   "buys": 5,
+   "cost": 32.1842,
+   "net": -12.1842,
+   "pending": 0,
+   "signals": 7
+  },
+  "btc60": {
+   "buys": 2,
+   "cost": 7.31,
+   "net": -7.31,
+   "pending": 0,
+   "signals": 4
+  },
+  "down": {
+   "buys": 10,
+   "cost": 66.0693,
+   "net": -26.0693,
+   "pending": 0,
+   "signals": 17
+  },
+  "gaussian": {
+   "buys": 9,
+   "cost": 29.6654,
+   "net": -19.6654,
+   "pending": 0,
+   "signals": 20
+  }
+ }
+}
