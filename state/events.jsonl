@@ -139191,3 +139191,5 @@
 {"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "no", "through": true, "ticker": "KXZEC15M-26DEC210115-15", "track": "kc_maker_safe_usd_new", "ts": "2026-12-21T06:20:26Z", "type": "kmaker_fill"}
 {"filled": 6.0, "pnl": 0.102, "price": 0.983, "side": "no", "through": true, "ticker": "KXETH15M-26DEC210115-15", "track": "kc_maker_pct", "ts": "2026-12-21T06:20:27Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.17, "price": 0.983, "side": "no", "through": true, "ticker": "KXETH15M-26DEC210115-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-21T06:20:27Z", "type": "kmaker_fill"}
+{"fee": 0.0613, "outcome": "Shanxi Loongs", "price": 0.43, "shares": 5, "title": "Zhejiang Golden Bulls vs. Shanxi Loongs", "token": "691376293472951018566608570035117116083488121953207608557494225335482318849", "track": "w_cigarettes", "ts": "2026-12-21T06:21:14Z", "type": "paper_buy"}
+{"minutes_left": 7.94, "price": 0.983, "queue": 1571.97, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC210130-30", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-21T06:22:06Z", "type": "kmaker_order"}
