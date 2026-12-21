@@ -5205,6 +5205,32 @@
    "verdict": "Ahead, but could be luck",
    "status": "open: needs last look (about $2,500 of combo sales first)",
    "src": "combolosses.py cancel"
+  },
+  {
+   "id": "kalshi_gpu_bets_same_gap_10c_or_less_traded_that_day",
+   "date": "2026-12-16",
+   "what": "Kalshi GPU bets: same, gap 10c or less, traded that day",
+   "tries": 26,
+   "bets": 179,
+   "groups": 87,
+   "per100": 49.1,
+   "floor100": -31.09,
+   "verdict": "Ahead, but could be luck",
+   "status": "dropped",
+   "src": "gpu.py, backtest/gpu.md"
+  },
+  {
+   "id": "kalshi_gpu_bets_guess_10c_below_the_bid_buy_no_gap_10c_or_le",
+   "date": "2026-12-16",
+   "what": "Kalshi GPU bets: guess 10c+ below the bid: buy No, gap 10c or less, traded",
+   "tries": 26,
+   "bets": 115,
+   "groups": 74,
+   "per100": -26.43,
+   "floor100": -87.91,
+   "verdict": "Behind, but could be bad luck",
+   "status": "dropped",
+   "src": "gpu.py, backtest/gpu.md"
   }
  ]
 }
