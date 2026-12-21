@@ -1092,6 +1092,10 @@ if __name__ == "__main__":
     if cmd.startswith("btideasdrill_"):  # idea machine drill-down (ideas.py)
         __import__("ideas").drill(cmd[len("btideasdrill_"):])
         sys.exit(0)
+    if cmd.startswith("btho_"):  # the 21 Dec holdout in two clean steps: fetch/check, then score once (holdout21.py)
+        __import__("holdout21").__dict__[{"events": "fetch_events", "sports": "fetch_sports", "cs2": "fetch_cs2",
+                                          "tapes": "fetch_tapes", "check": "check", "score": "score"}[cmd[5:]]]()
+        sys.exit(0)
     if cmd.startswith("btcheck") or cmd == "btholdout":  # sanity checks of this backtester (btcheck.py)
         sys.argv[1] = {"btcheck": "run", "btcheckself": "selftest", "btholdout": "holdout"}.get(cmd, cmd)
         import runpy
