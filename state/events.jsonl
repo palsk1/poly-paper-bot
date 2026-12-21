@@ -141322,3 +141322,6 @@
 {"filled": 10.0, "pnl": 0.17, "price": 0.983, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC211300-00", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-21T18:07:49Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.17, "price": 0.983, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC211300-00", "track": "kc_maker_mid_fast", "ts": "2026-12-21T18:07:49Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.12, "price": 0.988, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC211300-00", "track": "kc_maker_mid_fast", "ts": "2026-12-21T18:07:50Z", "type": "kmaker_fill"}
+{"outcome": "No", "pnl": -2.6552, "price": 0.012, "reason": "wallet switched sides (book)", "title": "Next Claude Opus (5.6+) released by December 24, 2026?", "token": "42388848369802840584856844962284116700712561249657933751539481632094448755289", "track": "w_cigarettes", "ts": "2026-12-21T18:08:51Z", "type": "paper_close"}
+{"minutes_left": 4.72, "price": 0.963, "queue": 0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC211315-15", "track": "kc_maker", "ts": "2026-12-21T18:10:19Z", "type": "kmaker_order"}
+{"minutes_left": 4.72, "price": 0.963, "queue": 0, "shares": 4, "side": "no", "ticker": "KXHYPE15M-26DEC211315-15", "track": "kc_maker_pct", "ts": "2026-12-21T18:10:19Z", "type": "kmaker_order"}
