@@ -138706,3 +138706,6 @@
 {"kind": "other", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXHIGHTSATX-26DEC21-B72.5", "track": "kalshi_patient", "ts": "2026-12-21T03:58:44Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXSILVERD-26DEC2117-T44.25", "track": "kalshi_patient", "ts": "2026-12-21T03:58:44Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXPCEHEAD-26DEC23-T0.1", "track": "kalshi_patient", "ts": "2026-12-21T03:58:44Z", "type": "kpatient_order"}
+{"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": true, "ticker": "KXWTI15M-26DEC202300-00", "track": "kc_maker_oil", "ts": "2026-12-21T04:02:10Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "no", "through": false, "ticker": "KXSOL15M-26DEC202300-00", "track": "kc_maker_mid_fast", "ts": "2026-12-21T04:02:16Z", "type": "kmaker_fill"}
+{"pnl": 0.3372, "price": 0.94, "shares": 5.62, "side": "no", "ticker": "KXNBA2D-26DEC20DETBOS-BOSPGEORGE13", "track": "kalshi_patient", "ts": "2026-12-21T04:02:16Z", "type": "kpatient_result"}
