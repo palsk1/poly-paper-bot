@@ -147,41 +147,11 @@
   },
   "2026-12-21": {
    "failed": 0,
-   "muted": 100,
-   "sent": 21
+   "muted": 101,
+   "sent": 26
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[kc_maker_safe] FLIP: a late favorite lost ($-9.67)",
-   "track": "kc_maker_safe",
-   "ts": "2026-12-13T09:18:15Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker_pct] FLIP: a late favorite lost ($-28.04)",
-   "track": "kc_maker_pct",
-   "ts": "2026-12-13T09:18:19Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker_mid_fast] FLIP: a late favorite lost ($-9.70)",
-   "track": "kc_maker_mid_fast",
-   "ts": "2026-12-13T14:33:21Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker_mid_fast] FLIP: a late favorite lost ($-9.81)",
-   "track": "kc_maker_mid_fast",
-   "ts": "2026-12-13T19:32:49Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker_fxmetal] FLIP: a late favorite lost ($-9.80)",
-   "track": "kc_maker_fxmetal",
-   "ts": "2026-12-14T01:02:49Z"
-  },
   {
    "result": "sent",
    "title": "[kc_maker_fxmetal] FLIP: a late favorite lost ($-9.80)",
@@ -1351,6 +1321,36 @@
    "title": "[kc_maker_safe_kprice] FLIP: a late favorite lost ($-9.95)",
    "track": "kc_maker_safe_kprice",
    "ts": "2026-12-21T11:38:29Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.67)",
+   "track": "kc_maker",
+   "ts": "2026-12-21T17:01:18Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.87)",
+   "track": "kc_maker",
+   "ts": "2026-12-21T17:01:27Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.55)",
+   "track": "kc_maker",
+   "ts": "2026-12-21T17:01:28Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_mid_fast] FLIP: a late favorite lost ($-9.97)",
+   "track": "kc_maker_mid_fast",
+   "ts": "2026-12-21T17:01:34Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_mid_fast] FLIP: a late favorite lost ($-9.88)",
+   "track": "kc_maker_mid_fast",
+   "ts": "2026-12-21T17:01:34Z"
   }
  ]
 }
