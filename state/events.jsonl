@@ -140010,3 +140010,9 @@
 {"minutes_left": 2.7, "price": 0.994, "queue": 1738.0, "shares": 10, "side": "no", "ticker": "KXBNB15M-26DEC210600-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-21T10:57:19Z", "type": "kmaker_order"}
 {"minutes_left": 2.7, "price": 0.954, "queue": 260.28, "shares": 10, "side": "no", "ticker": "KXBTC15M-26DEC210600-00", "track": "kc_maker", "ts": "2026-12-21T10:57:19Z", "type": "kmaker_order"}
 {"minutes_left": 2.7, "price": 0.954, "queue": 260.28, "shares": 7, "side": "no", "ticker": "KXBTC15M-26DEC210600-00", "track": "kc_maker_pct", "ts": "2026-12-21T10:57:20Z", "type": "kmaker_order"}
+{"fee": 0.0015, "outcome": "No", "price": 0.97, "shares": 5, "title": "Will the price of Solana be between $60 and $70 on December 21?", "token": "1263422213715439309445616159847113493563454365612923165580874981083736704513", "track": "endgame_sell98", "ts": "2026-12-21T11:02:35Z", "type": "paper_buy"}
+{"filled": 10.0, "pnl": 0.27, "price": 0.97, "side": "no", "through": false, "ticker": "KXNATGAS15M-26DEC210600-00", "track": "kc_take_natgas", "ts": "2026-12-21T11:03:01Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.46, "price": 0.954, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC210600-00", "track": "kc_maker", "ts": "2026-12-21T11:03:08Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC210600-00", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-21T11:03:09Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.07, "price": 0.993, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC210600-00", "track": "kc_maker_mid_fast", "ts": "2026-12-21T11:03:09Z", "type": "kmaker_fill"}
+{"filled": 7.0, "pnl": 0.322, "price": 0.954, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC210600-00", "track": "kc_maker_pct", "ts": "2026-12-21T11:03:09Z", "type": "kmaker_fill"}
