@@ -137975,3 +137975,8 @@
 {"filled": 10.0, "price": 0.93, "side": "no", "through": true, "ticker": "KXBRENTD-26DEC2117-T90.50", "track": "kalshi_patient", "ts": "2026-12-21T00:21:45Z", "type": "kpatient_fill"}
 {"filled": 5.62, "price": 0.94, "side": "no", "through": true, "ticker": "KXNBA2D-26DEC20DETBOS-BOSPGEORGE13", "track": "kalshi_patient", "ts": "2026-12-21T00:21:45Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.94, "side": "no", "through": true, "ticker": "KXNFLWINMARGIN-26DEC20DETMIN-DET15PLUS", "track": "kalshi_patient", "ts": "2026-12-21T00:21:46Z", "type": "kpatient_fill"}
+{"pnl": 0.152, "price": 0.92, "shares": 1.9, "side": "no", "ticker": "KXNFL1H-26DEC20DALLAR-TIE", "track": "kalshi_patient", "ts": "2026-12-21T00:26:37Z", "type": "kpatient_result"}
+{"pnl": 0.49, "price": 0.95, "shares": 10.0, "side": "no", "ticker": "KXNFLFIRSTTD-26DEC20DENLV-DENDENDST", "track": "kalshi_patient", "ts": "2026-12-21T00:26:37Z", "type": "kpatient_result"}
+{"pnl": 0.8, "price": 0.92, "shares": 10.0, "side": "no", "ticker": "KXNFLREC-26DEC20DALLAR-LARKWILLIAMS23-6", "track": "kalshi_patient", "ts": "2026-12-21T00:26:37Z", "type": "kpatient_result"}
+{"pnl": 0.8, "price": 0.92, "shares": 10.0, "side": "no", "ticker": "KXNFLTD-26DEC20DALLAR-DALGPICKENS3-2", "track": "kalshi_patient", "ts": "2026-12-21T00:26:37Z", "type": "kpatient_result"}
+{"pnl": 0.402, "price": 0.94, "shares": 6.7, "side": "no", "ticker": "KXNFLTEAMTOTAL-26DEC20DALLAR-DAL39", "track": "kalshi_patient", "ts": "2026-12-21T00:26:37Z", "type": "kpatient_result"}
