@@ -5205,6 +5205,19 @@
    "verdict": "Ahead, but could be luck",
    "status": "open: needs last look (about $2,500 of combo sales first)",
    "src": "combolosses.py cancel"
+  },
+  {
+   "id": "0dte_options_momentum_best_of_40_0dte_all_morning_atm_stall",
+   "date": "2026-12-18",
+   "what": "0DTE options momentum (best of 40, 0DTE all morning atm stall)",
+   "tries": 40,
+   "bets": 3471,
+   "groups": 808,
+   "per100": -3.75,
+   "floor100": -5.83,
+   "verdict": "Losing",
+   "status": "dropped",
+   "src": "outside/odte.py"
   }
  ]
 }
