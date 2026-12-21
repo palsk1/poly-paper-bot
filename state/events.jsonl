@@ -140319,3 +140319,18 @@
 {"filled": 10.0, "pnl": 0.14, "price": 0.986, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC210730-30", "track": "kc_maker_mid_fast", "ts": "2026-12-21T12:33:00Z", "type": "kmaker_fill"}
 {"filled": 5.0, "pnl": 0.155, "price": 0.969, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC210730-30", "track": "kc_maker_pct", "ts": "2026-12-21T12:33:00Z", "type": "kmaker_fill"}
 {"filled": 5.0, "pnl": 0.125, "price": 0.975, "side": "yes", "through": true, "ticker": "KXXRP15M-26DEC210730-30", "track": "kc_maker_pct", "ts": "2026-12-21T12:33:00Z", "type": "kmaker_fill"}
+{"fee": 0.0019, "outcome": "Yes", "price": 0.96, "shares": 5, "title": "Will 16+ ships transit the Strait of Hormuz week of December 14?", "token": "624530995825440778354934095725487185763338716067944809236633633517631176704", "track": "endgame_sell98", "ts": "2026-12-21T12:35:10Z", "type": "paper_buy"}
+{"fee": 0.0019, "outcome": "No", "price": 0.961, "shares": 5, "title": "Will \"Avengers: Doomsday\" score at least 41 on the Rotten Tomatoes Tomatometer?", "token": "24820972234274712310926164025774740690520427877004604605213687085835991609227", "track": "endgame_sell98", "ts": "2026-12-21T12:35:11Z", "type": "paper_buy"}
+{"kind": "other", "price": 0.97, "shares": 10, "side": "yes", "ticker": "KXTRUMPACT-26DEC20-T1", "track": "kalshi_patient", "ts": "2026-12-21T12:35:58Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXNBASPREAD-26DEC21PORBKN-BKN20", "track": "kalshi_patient", "ts": "2026-12-21T12:35:58Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.96, "shares": 10, "side": "yes", "ticker": "KXNCAAWBGAME-26DEC22AAMUMARQ-MARQ", "track": "kalshi_patient", "ts": "2026-12-21T12:35:58Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXNCAAMBGAME-26DEC22UNDCOLO-UND", "track": "kalshi_patient", "ts": "2026-12-21T12:35:58Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.94, "shares": 10, "side": "yes", "ticker": "KXINXU-26DEC21H1600-T7244.9999", "track": "kalshi_patient", "ts": "2026-12-21T12:35:58Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXLOWTMIN-26DEC21-B25.5", "track": "kalshi_patient", "ts": "2026-12-21T12:35:58Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXEPLSCORE-26DEC21CFCAVL-CFC1AVL3", "track": "kalshi_patient", "ts": "2026-12-21T12:35:58Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXNBA3PTPROT-26DEC21PHICHA-PHILJAMES23-4", "track": "kalshi_patient", "ts": "2026-12-21T12:35:58Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXNFLTEAMTOTAL-26DEC24HOUPHI-PHI29", "track": "kalshi_patient", "ts": "2026-12-21T12:35:58Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXLOWTDAL-26DEC21-B54.5", "track": "kalshi_patient", "ts": "2026-12-21T12:35:58Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXNCAAMBSPREAD-26DEC21VMIVT-VT48", "track": "kalshi_patient", "ts": "2026-12-21T12:35:58Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXEPLTOTAL-26DEC26IPSBRE-6", "track": "kalshi_patient", "ts": "2026-12-21T12:35:58Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXNBA1Q-26DEC21NYKCLE-TIE", "track": "kalshi_patient", "ts": "2026-12-21T12:35:58Z", "type": "kpatient_order"}
