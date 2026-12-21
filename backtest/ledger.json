@@ -5205,6 +5205,19 @@
    "verdict": "Ahead, but could be luck",
    "status": "open: needs last look (about $2,500 of combo sales first)",
    "src": "combolosses.py cancel"
+  },
+  {
+   "id": "kraken_day_trading_on_price_levels_51_rules_yesterday_asia_u",
+   "date": "2026-12-21",
+   "what": "Kraken day trading on price levels (51 rules: yesterday / Asia / US-open / day high-low, bounce or break, quick profit + runner; best of the batch on 2026)",
+   "tries": 51,
+   "bets": 403,
+   "groups": 403,
+   "per100": -0.08,
+   "floor100": -1.2,
+   "verdict": "Losing",
+   "status": "dropped (21 Dec)",
+   "src": "backtest/kdaytrade.md"
   }
  ]
 }
