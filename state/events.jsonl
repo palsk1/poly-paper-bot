@@ -140992,3 +140992,8 @@
 {"pnl": -9.1, "price": 0.91, "shares": 10.0, "side": "yes", "ticker": "KXRT-AVE-55", "track": "kalshi_patient", "ts": "2026-12-21T15:32:46Z", "type": "kpatient_result"}
 {"pnl": 0.8, "price": 0.92, "shares": 10.0, "side": "no", "ticker": "KXRT-DUNE-82", "track": "kalshi_patient", "ts": "2026-12-21T15:32:47Z", "type": "kpatient_result"}
 {"pnl": 0.5, "price": 0.95, "shares": 10.0, "side": "yes", "ticker": "KXRTCOMPARE-DUNVSAVE26DEC21-DUN", "track": "kalshi_patient", "ts": "2026-12-21T15:32:47Z", "type": "kpatient_result"}
+{"fee": 0.0, "outcome": "No", "price": 0.18, "shares": 5, "title": "Israel x Iran ceasefire continues through January 31, 2027?", "token": "754374424392616270594892668883244087444001169638084084792576752757770289153", "track": "w_dropper", "ts": "2026-12-21T15:35:56Z", "type": "paper_buy"}
+{"fee": 0.0, "outcome": "No", "price": 0.18, "shares": 5, "title": "Israel x Iran ceasefire continues through January 31, 2027?", "token": "754374424392616270594892668883244087444001169638084084792576752757770289153", "track": "wb_dropper", "ts": "2026-12-21T15:35:56Z", "type": "paper_buy"}
+{"filled": 10.0, "price": 0.97, "side": "yes", "through": true, "ticker": "KXINXU-26DEC21H1600-T7259.9999", "track": "kalshi_patient", "ts": "2026-12-21T15:37:50Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.93, "side": "no", "through": true, "ticker": "KXTRUMPAPPROVE-26DEC21-E37.7", "track": "kalshi_patient", "ts": "2026-12-21T15:37:51Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.97, "side": "no", "through": false, "ticker": "KXXRPD-26DEC2117-T0.7999", "track": "kalshi_patient", "ts": "2026-12-21T15:37:52Z", "type": "kpatient_fill"}
