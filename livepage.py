@@ -164,6 +164,30 @@ def state(b):
     return "betting now" if b.get("live") else "practice run (no real orders)"
 
 
+def whole_account(bots):
+    """{UTC day: [time, $]}: the whole Kalshi account at the last reading of each day when NO bot had bids out. Both bots
+    share the account and each one logs only its own bids, so a reading counts as clean only when every bot's newest
+    reading (within 20 minutes) shows none of its bids out (Jan, 12 Dec: 11 Dec showed $85.56, the crypto bot had $10
+    out at that moment; clean it was $95.48). Falls back to each bot's own acct_days when there are no readings."""
+    reads = sorted((r[0], b["bot"], r[1], r[2]) for b in bots for r in (b.get("acct_reads") or []))
+    if not reads:
+        out = {}
+        for b in bots:
+            for d, a in (b.get("acct_days") or {}).items():
+                if a and (d not in out or a[0] > out[d][0]):
+                    out[d] = a
+        return out
+    def mins(t):
+        return dt.datetime.fromisoformat(t[:16]).timestamp() / 60
+    newest, out, clean = {}, {}, {}
+    for t, bot, bal, bids in reads:
+        newest[bot] = (t, bids)
+        out[t[:10]] = [t, bal]
+        if all(not x or mins(t) - mins(tt) > 20 for tt, x in newest.values()):
+            clean[t[:10]] = [t, bal]
+    return {**out, **clean}
+
+
 def daily(bots, days=14):
     """Jan, 11 Dec: "a daily one that summarizes them both". One line per day (newest first): each bot's P&L that
     day and both together. A bot still in practice mode is shown but not added into "Both"."""
@@ -180,6 +204,7 @@ def daily(bots, days=14):
            "\"Whole account\" is all of your Kalshi money (every part) at the last reading that day.", "",
            "| Day | " + " | ".join(names) + " | Both | Whole account |", "|---|" + "---|" * (len(bots) + 2)]
     tot = {"pnl": 0.0, "n": 0}
+    accts = whole_account(bots)
     for d in allday[:days]:
         xs = [(b.get("daily") or {}).get(d) for b in bots]
         both = sum(x["pnl"] for b, x in zip(bots, xs) if x and b.get("live"))
@@ -187,8 +212,7 @@ def daily(bots, days=14):
         tot["pnl"] += both
         tot["n"] += n
         day = dt.date.fromisoformat(d).strftime("%a %-d %b")
-        acct = max([(b.get("acct_days") or {}).get(d) for b in bots if (b.get("acct_days") or {}).get(d)] or [None],
-                   key=lambda a: a[0] if a else "")
+        acct = accts.get(d)
         out.append(f"| {day} | " + " | ".join(cell(x) for x in xs) + f" | **{cmoney(both)}** | "
                    + (money(acct[1], False) if acct else "-") + " |")
     shown = min(len(allday), days)
@@ -208,10 +232,16 @@ def page(bots):
     out = ["# Real money bots (private)", "",
            "Only you can see this page: the Kalshi crypto bot and the Kalshi FX metals bot, from the bots' own "
            "notebooks.", "",
-           "```diff", diffline("Both real bots, since the start", sum(b.get("pnl") or 0 for b in real)),
-           diffline("Both real bots, today", sum(b.get("today") or 0 for b in real))]
-    out += [diffline(f"{b['label']}, since the start", b.get("pnl") or 0) for b in real]
-    out += ["```", ""]
+           "```diff", diffline("Both real bots, since the start", sum(b.get("pnl") or 0 for b in real))]
+    out += [diffline(f"{PAGE_BOTS.get(b['bot'], b['label'])} bot, since the start", b.get("pnl") or 0) for b in real]
+    # Jan, 12 Dec ("Both real bots show 0.21 although it's the profit of crypto only?"): at 01:59 the FX bot had no
+    # finished bet yet in the new day, which starts at 1 am Stockholm (midnight UTC). Each bot's today now has its own
+    # line with its bet count, and the box says when the day starts.
+    out += [diffline("Both real bots, today (since 1 am)", sum(b.get("today") or 0 for b in real))]
+    out += [diffline(f"{PAGE_BOTS.get(b['bot'], b['label'])} bot, today", b.get("today") or 0)
+            + f" ({b.get('today_n') or 0} bet{'' if (b.get('today_n') or 0) == 1 else 's'})" for b in real]
+    out += ["```", "Green lines are money won, red lines money lost (it's GitHub's colour box, nothing was deleted). "
+            "\"Today\" starts at 1 am Stockholm time.", ""]
     if practice:
         out += ["Not shown, still in practice mode (no real money): "
                 + ", ".join(PAGE_BOTS.get(b["bot"], b["label"]) for b in practice) + ".", ""]
