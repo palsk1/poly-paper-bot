@@ -22,6 +22,40 @@ stopped by their loss caps); the combo "house" listener runs on paper on its own
 - A strategy only gets the money if we're about 90% sure it really makes money (Jan's line).
 - "Keep your money" is a fine answer. Losing $300 on a lucky-looking fake is not.
 
+## Mistakes we made, and what to try next (22 Dec, Jan: "missar vi gjort eller strategier vi borde testa?")
+
+Real bots' notebooks, `state/tracks.json` of 21 Dec evening, and a web search. Nothing here changes a rule.
+
+**Mistakes**
+1. **We trusted history too much.** Most leads shrink once they are live. The Kalshi crypto bid: history +$0.52 per $100, real money
+   +$0.23. Oil: +$0.90, live -$0.12. Temperature: +$1.21, live +$0.47. `kalshi_patient`: +$0.61, live -$0.47.
+   Rule of thumb from now on: count on half of what history says, and drop a lead whose half isn't worth the work.
+2. **We ran on servers that cost more than they earn.** All four real bots together: about **+$20** (crypto +$57.68, fx -$3.99,
+   draws -$18.70, speed -$15.04). The three AWS boxes use about $48 of credit a month. Since 6 Dec the crypto bot earned
+   about 42 cents a day, and its own $12 box costs 40.
+3. **The AWS account may close with the real bots on it.** AWS's own page: on the free plan the account closes by itself
+   when the credit is used up. Rough guess, not read from the bill: $40-50 of the $100 left, so about 3-4 weeks. The $24 combo
+   box has done its job (the re-check failed); without it the credit lasts about twice as long. Jan's step.
+4. **Too many coats on one idea.** Most cards that look good are the same Kalshi bid, so a bad week hits all of them.
+5. **We looked past two paper cards that do what history promised**, also in the 22 Dec review below:
+   - `tennis_set`: **+$2.10 per $100** on 259 bets since the 23 Nov price limit (history +$2.45 on 6,469), +$135.57 at $25 a
+     bet, at real sell offers, no server needed. Not proof: luck range -$5 to +$9, and 30 women's second-tier bets made +$162
+     while the men's 241 made about +$30 (both counted from the first bet). The women's main tour, the best part of history, starts again in January.
+   - `postcount_no`: **+$4.17 per $100** on 140 bets (history +$4.16), but only $21 so far, and could be luck.
+
+**New to try: a forecasting bot in Metaculus' bot tournaments.** Never looked at before. No money at risk: an AI bot answers
+questions about the future and the best ones share prizes. $50,000 a season, three seasons a year, plus $1,000 every
+two weeks (MiniBench, about 60 questions). Free to enter, Sweden is not on the closed list, one bot per person, the bot must run
+without human help. Sponsors give some bots free AI credit (about $100, not guaranteed). It fits GitHub Actions: a
+question is open about 3 hours. Honest side: in summer 2026 there were 201 outside bots, most win little or nothing; the
+winner was one hobbyist spending $3-5 a question, and the best ready-made Claude bot came 24th of 282. Ceiling: a few
+hundred dollars a season for a good bot, $0 is the most likely start. Money needed: $0 with free credit. Bad day: only the AI cost.
+Sources: metaculus.com/futureeval/participate, metaculus.com/notebooks/28751, lesswrong.com "FutureEval Summer 2026 Results".
+
+**Looked at and not worth it:** Kalshi's rewards for waiting orders (US members only, ends 1 Jan) and its volume rewards
+(ended 13 Oct). A December paper on 766 million Polymarket trades (arXiv 2612.15568): every buy-now rule loses after costs; waiting orders were
+ahead only at about $10 a bet and lost from $20 up, and our five maker tracks already lost.
+
 ## Fresh-eyes review, ten days before the decision (22 Dec)
 
 Second full read, after the one of 30 Nov (next section). Numbers from the real bots' notebooks and `state/`, 21 Dec evening.
@@ -37,8 +71,8 @@ Second full read, after the one of 30 Nov (next section). Numbers from the real 
    - Combo house, `kalshi_patient`: failing (below). Everything else has no locked test or too few bets.
    - Advice: keep the real bots small, put no new money in on 1 Jan, look again after about 2,000 more real bids.
 2. **The crypto bot's total stop can't fire.** It stops at -$20 counted from the start, but it stands at +$57.68 with
-   $50.26 in its part of the account: it would have to lose $77.68. Proposed to Jan: stop when it is $20 below today's level.
-3. **The pause alert was never merged** (poly-live-logs PR 4, 12 Dec). Jan asked "no buys?" again on 20 Dec for that reason.
+   $50.26 in its part of the account: it would have to lose $77.68. **Fixed 22 Dec (Jan: "Ja, alla tre"):** it also stops for good after losing $20 since 22 Dec (poly-live-logs PR 9).
+3. **The pause alert was never merged** (poly-live-logs PR 4, 12 Dec; merged 22 Dec). Jan asked "no buys?" again on 20 Dec for that reason.
 4. **`state/tracks.json` was 77 MB and grew about 2.8 MB a day; GitHub refuses 100 MB**, so the paper bot would have
    stopped saving around New Year. Fixed in this PR: saved without blank space, 52 MB, nothing removed. That lasts to
    about mid-January; old finished bets must move to an archive file before then.
