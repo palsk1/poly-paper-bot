@@ -141045,3 +141045,10 @@
 {"filled": 10.0, "pnl": 0.12, "price": 0.988, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC211100-00", "track": "kc_maker_mid_fast", "ts": "2026-12-21T16:03:41Z", "type": "kmaker_fill"}
 {"pnl": -9.71, "price": 0.97, "shares": 10.0, "side": "no", "ticker": "KXLLM1-26DEC21-OPEN", "track": "kalshi_patient", "ts": "2026-12-21T16:03:42Z", "type": "kpatient_result"}
 {"pnl": 0.4, "price": 0.96, "shares": 10.0, "side": "no", "ticker": "KXNASDAQ100U-26DEC21H1100-T27899.99", "track": "kalshi_patient", "ts": "2026-12-21T16:03:42Z", "type": "kpatient_result"}
+{"fee": 0.0012, "outcome": "No", "price": 0.975, "shares": 5, "title": "Will the price of Ethereum be above $1,500 on December 21?", "token": "578304965905204217878686120948590121611092038592390300855552505906269782017", "track": "endgame_sell98", "ts": "2026-12-21T16:12:12Z", "type": "paper_buy"}
+{"filled": 10.0, "pnl": 0.1, "price": 0.99, "side": "no", "through": true, "ticker": "KXTEMPLAXHS-26DEC2111-T60.99", "track": "kc_maker_temp", "ts": "2026-12-21T16:12:31Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.1, "price": 0.99, "side": "no", "through": true, "ticker": "KXTEMPLAXHS-26DEC2111-T60.99", "track": "kc_maker_temp_slow", "ts": "2026-12-21T16:12:35Z", "type": "kmaker_fill"}
+{"minutes_left": 2.41, "price": 0.992, "queue": 71.0, "shares": 10, "side": "no", "ticker": "KXETH15M-26DEC211115-15", "track": "kc_maker", "ts": "2026-12-21T16:12:38Z", "type": "kmaker_order"}
+{"minutes_left": 2.41, "price": 0.992, "queue": 71.0, "shares": 5, "side": "no", "ticker": "KXETH15M-26DEC211115-15", "track": "kc_maker_pct", "ts": "2026-12-21T16:12:38Z", "type": "kmaker_order"}
+{"minutes_left": 2.41, "price": 0.962, "queue": 293.35, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC211115-15", "track": "kc_maker", "ts": "2026-12-21T16:12:39Z", "type": "kmaker_order"}
+{"minutes_left": 2.41, "price": 0.962, "queue": 293.35, "shares": 6, "side": "yes", "ticker": "KXXRP15M-26DEC211115-15", "track": "kc_maker_pct", "ts": "2026-12-21T16:12:40Z", "type": "kmaker_order"}
