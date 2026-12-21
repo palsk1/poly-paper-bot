@@ -139146,3 +139146,5 @@
 {"filled": 5.63, "price": 0.93, "side": "no", "through": false, "ticker": "KXLOWTMIN-26DEC20-B26.5", "track": "kalshi_patient", "ts": "2026-12-21T06:02:02Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXLOWTNYC-26DEC21-B36.5", "track": "kalshi_patient", "ts": "2026-12-21T06:03:46Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.97, "side": "no", "through": true, "ticker": "KXNCAAMBGAME-26DEC22PFWWIS-PFW", "track": "kalshi_patient", "ts": "2026-12-21T06:03:47Z", "type": "kpatient_fill"}
+{"fee": 0.0336, "outcome": "Canada", "price": 0.84, "shares": 5, "title": "ICC Cricket World Cup Qualifiers Playoff: Canada vs Uganda", "token": "619055039080526444452831627942233473273092066115195077617938696590000652288", "track": "w_cigarettes", "ts": "2026-12-21T06:05:48Z", "type": "paper_buy"}
+{"fee": 0.0336, "outcome": "Canada", "price": 0.84, "shares": 5, "title": "ICC Cricket World Cup Qualifiers Playoff: Canada vs Uganda", "token": "619055039080526444452831627942233473273092066115195077617938696590000652288", "track": "wb_cigarettes", "ts": "2026-12-21T06:05:49Z", "type": "paper_buy"}
