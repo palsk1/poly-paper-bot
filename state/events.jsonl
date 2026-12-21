@@ -140510,3 +140510,8 @@
 {"kind": "sports", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXNHLTOTAL-26DEC21WSHTOR-10", "track": "kalshi_patient", "ts": "2026-12-21T13:33:44Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXNBASPREAD-26DEC21INDLAL-LAL30", "track": "kalshi_patient", "ts": "2026-12-21T13:33:44Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXAAAGASD-26DEC22-3.3400", "track": "kalshi_patient", "ts": "2026-12-21T13:33:44Z", "type": "kpatient_order"}
+{"fee": 0.0015, "outcome": "No", "price": 0.97, "shares": 5, "title": "Will the highest temperature in Dallas be between 68\u00b0F and 69\u00b0F on December 22?", "token": "1336764265334425650376933166062323152440218150783203065978094877336081007361", "track": "endgame_sell98", "ts": "2026-12-21T13:46:12Z", "type": "paper_buy"}
+{"fee": 0.0504, "outcome": "Draw", "price": 0.28, "shares": 5, "title": "Will Rayong FC vs. Sisaket United FC end in a draw?", "token": "1312903917353314350028229547886330561374532032391627435112787423179925618944", "track": "soccer_draw", "ts": "2026-12-21T13:48:39Z", "type": "paper_buy"}
+{"filled": 10.0, "price": 0.97, "side": "no", "through": true, "ticker": "KXEPLSCORE-26DEC21CFCAVL-CFC1AVL3", "track": "kalshi_patient", "ts": "2026-12-21T13:48:52Z", "type": "kpatient_fill"}
+{"pnl": 0.3941, "price": 0.93, "shares": 5.63, "side": "no", "ticker": "KXLOWTMIN-26DEC20-B26.5", "track": "kalshi_patient", "ts": "2026-12-21T13:48:53Z", "type": "kpatient_result"}
+{"filled": 10.0, "price": 0.97, "side": "no", "through": true, "ticker": "KXNBASPREAD-26DEC21PORBKN-BKN20", "track": "kalshi_patient", "ts": "2026-12-21T13:48:53Z", "type": "kpatient_fill"}
