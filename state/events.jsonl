@@ -141950,3 +141950,12 @@
 {"filled": 6.0, "pnl": 0.012, "price": 0.998, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC211600-00", "track": "kc_filter_reference", "ts": "2026-12-21T21:03:09Z", "type": "kmaker_fill"}
 {"pnl": 0.4, "price": 0.96, "shares": 10.0, "side": "yes", "ticker": "KXNCAAWBGAME-26DEC21UWGAGT-GT", "track": "kalshi_patient", "ts": "2026-12-21T21:03:10Z", "type": "kpatient_result"}
 {"outcome": "Draw", "pnl": 3.7031, "price": 1.0, "reason": "resolved", "title": "Will Al Ittihad Saudi Club vs. Al Shabab Saudi Club end in a draw?", "token": "54028076933839607853937990886830216324520944616738198482460306810985672284126", "track": "soccer_draw", "ts": "2026-12-21T21:06:17Z", "type": "paper_close"}
+{"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXEPLTOTAL-26DEC26AVLLEE-6", "track": "kalshi_patient", "ts": "2026-12-21T21:20:01Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.92, "shares": 10, "side": "yes", "ticker": "KXTOKENUSEM-26DEC28-T925", "track": "kalshi_patient", "ts": "2026-12-21T21:20:01Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXNCAAMBSPREAD-26DEC21CITUNC-UNC45", "track": "kalshi_patient", "ts": "2026-12-21T21:20:01Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXBBSINGLE-27JAN02FEL-3T4", "track": "kalshi_patient", "ts": "2026-12-21T21:20:01Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXNFLTOTAL-26DEC24HOUPHI-63", "track": "kalshi_patient", "ts": "2026-12-21T21:20:01Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXNCAAMBGAME-26DEC22WMUUSC-WMU", "track": "kalshi_patient", "ts": "2026-12-21T21:20:01Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXNFLRECPROT-26DEC21NEKC-KCJDOWNS2-9", "track": "kalshi_patient", "ts": "2026-12-21T21:20:01Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXNFLTOTAL-26DEC27CLEBAL-62", "track": "kalshi_patient", "ts": "2026-12-21T21:20:01Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.92, "shares": 10, "side": "yes", "ticker": "KXRAINXMASEVE-24DEC26-PHL", "track": "kalshi_patient", "ts": "2026-12-21T21:20:01Z", "type": "kpatient_order"}
