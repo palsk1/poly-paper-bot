@@ -159,3 +159,38 @@ metals all fell. That is one lucky month of direction, not a rule. Nothing else 
 - Funding of exactly 0 is common (tiny gaps are rounded to zero), so "average funding" hides long flat stretches.
 - XRP's hourly prices hold one wild print (a $62 "day" on $150); check single prints before trusting a worst day.
 - The top leverage changes without notice (gold showed 13.7x to 15.2x on different days).
+
+## Second look: the currency pairs only (10 Dec, `python3 outside/kperps.py fx`, Jan's screenshot of the Currencies tab)
+
+One week of data (3-10 Dec): EUR/USD, USD/JPY, USD/CAD, GBP/USD, AUD/USD (EUR/CHF is listed but has no prices yet).
+Top leverage 26x (USD/JPY) to 43x (EUR/USD buys). EUR/USD trades about $9.6 million a day, the rest $0.5-2 million.
+The real price is Pyth's FX feed. Trading Sunday 6 PM to Friday 5 PM New York, funding once a day at 11 AM New York.
+
+**Short answer for Jan: still nothing.** The pairs move too little for the fee, the funding is tiny, and the leverage
+mostly just gets you closed out faster.
+
+| Pair | Gap buy/sell per $100 | Normal 1-hour move | Normal 1-day move | Funding, average per $100 a day | Top leverage: closed out within 3 days (buy / short) |
+|---|---|---|---|---|---|
+| EUR/USD | 1.8c | 4.6c | 12.9c | 0.15c (longs pay) | 14 of 83 / 22 of 83 |
+| USD/JPY | 0.6c | 4.3c | 21.2c | -0.63c (one day of -4.4c) | 37 of 66 / 0 of 66 |
+| USD/CAD | 0.7c | 4.9c | 23.9c | 0.16c | 22 of 41 / 10 of 41 |
+| GBP/USD | 2.3c | 4.6c | 15.4c | -0.05c (6 of 7 days zero) | 0 / 0 |
+| AUD/USD | 1.5c | 7.5c | 19.8c | 0.03c (6 of 7 days zero) | 11 of 26 / 0 of 26 |
+
+What was tested:
+1. **Fee against moves.** Taking a price in and out costs 24c per $100 of the whole bet plus the gap. A normal hour moves
+   4-8c, a normal day 13-24c. So the price has to move more than a whole normal day your way just to pay the fee.
+2. **Fade or follow a quick move** (15-min move of 10c/20c/40c+, hold 1 hour, real fees): 12 of 15 versions lose 4-77c per $100;
+   the 3 "winners" are 1-2 bets each. Nothing.
+3. **Perp against the real price, by the second, last 24 hours:** 99 in 100 seconds within 6c per $100, never once 24c+
+   in 86,400 seconds per pair. Nothing to grab.
+4. **Collect the funding (the "carry").** Kalshi's own filing says the funding should settle near the interest-rate gap
+   between the two currencies. Measured: 0.15c per $100 a day on EUR/USD. On $300 at 10x ($3,000 bet) that is about 4-5c
+   a day, and the fee to get in and out ($7.20) takes about 5 months to earn back, while a normal day swings the bet by
+   about $4. Hedging it elsewhere pays the same interest gap back, so a safe version earns about zero.
+5. **Weekend reopen:** real currencies are closed too, the Sunday open jumped 0-3c per $100. Nothing.
+6. **Patient orders:** 5c per $100 each way to wait, the gap you would earn is 0.6-2.3c. Loses by arithmetic, as on 3 Dec.
+
+Four lines (rough guess, best idea = carry on EUR/USD at 10x): most it makes about 4-5c a day on $300; money needed $300;
+no size where it stops, it is just small; a bad day about -$10 to -$15 (a 40-50c move per $100 on $3,000), and a 2-3
+point move closes the whole $300.
