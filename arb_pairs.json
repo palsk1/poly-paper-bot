@@ -9052,6 +9052,91 @@
    "id": "KXGPT-ASTRA64-27MAR01|next-astra-model-6pt4-released-by-february-28-2027",
    "reason": "Model-name and release rules differ, like the earlier Astra rejects.",
    "date": "2026-12-20"
+  },
+  {
+   "id": "KXTRUTHSOCIAL-26DEC26-B69|donald-trump-of-truth-social-posts-december-22-december-29-2026-60-79",
+   "reason": "different weeks (Kalshi Dec 20-26 ET, Polymarket Dec 22 noon-Dec 29 noon) and reply rules differ",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "KXDJTATTACKWARSH-26DEC-27JAN01|trump-publicly-insults-warsh-by-december-31",
+   "reason": "'criticize' (Kalshi) vs 'insult' (Polymarket): criticism without an insult settles differently",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "KXGOVFORMNZ-27MAR-27JAN01|next-new-zealand-government-formed-by-december-31-2026",
+   "reason": "Kalshi: any new government formed; Polymarket: only one from the 2026 or later election, sworn in, caretakers excluded",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "KXZINIANNOUNCEOUT-26DEC-27JUL01|david-zini-out-as-head-of-shin-bet-by-june-30-2027",
+   "reason": "Kalshi counts leaving or announcing; Polymarket needs an official announcement by named parties: wording differs",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "KXTRUMPMEETM-27JAN01-BNET|will-trump-meet-with-benjamin-netanyahu-by-december-31-2026",
+   "reason": "Kalshi counts phone calls and only December; Polymarket needs an in-person meeting from market creation",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "KXCBDECISIONBRAZIL-27JAN27-H25|will-the-central-bank-of-chile-decrease-the-monetary-policy-rate-by-25-bps-at-the-january-2027-meeting",
+   "reason": "different central banks (Brazil hike vs Chile cut)",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "KXNHLPACIFIC-27-EDM|will-the-edmonton-oilers-record-100-points",
+   "reason": "different questions (win Pacific Division vs 100+ points)",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "KXFEAR-26DEC31-GREE|will-the-fear-greed-index-be-76-100-on-january-8-2027",
+   "reason": "different dates (Dec 31 vs Jan 8) and bands (Greed vs 76+)",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "KXHORMUZWEEKLY-26DEC27-T18|will-18-ships-transit-the-strait-of-hormuz-week-of-december-21",
+   "reason": "different threshold: Kalshi 'above 18' (19+) vs Polymarket '18+'",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "KXUSACOMPANYSTAKE-27JAN01-ANDU|will-the-us-federal-government-take-a-stake-in-openai",
+   "reason": "different companies (Anduril vs OpenAI)",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "KXCLAUDE-OPUS56-27JAN08|next-claude-opus-released-by-january-8-2027",
+   "reason": "Kalshi: Opus 5.6 exactly; Polymarket: any Opus 5.6 or higher, public release; date cut-offs differ by a day",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "KXHORMUZPEAK-26DEC27-T5|will-5-ships-transit-the-strait-of-hormuz-on-any-day-week-of-december-21",
+   "reason": "different threshold: Kalshi 'above 5' (6+) vs Polymarket '5+'",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "KXRT-MRI-85|will-werwulf-score-at-least-85-on-the-rotten-tomatoes-tomatometer-20261228",
+   "reason": "different films (Mr. Irrelevant vs Werwulf) and 'above 85' vs 'at least 85'",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "KXNFLCOACHOUT-27MAR01-JBRA|will-joe-brady-win-the-2026-nfl-coach-of-the-year-award-for-the-2026-27-nfl-season-20260716005217092",
+   "reason": "different questions (coach out vs Coach of the Year)",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "KXCBDECISIONMEXICO-27FEB11-H25|will-the-bank-of-mexico-increase-the-target-for-the-overnight-interbank-interest-rate-by-25-bps-at-the-february-2027-meeting",
+   "reason": "Kalshi 'hike 1-25bps' bucket vs Polymarket rounding (e.g. 30 bps counts as 25 there); postponed-meeting rules differ",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "KXCBDECISIONMEXICO-27FEB11-C25|will-the-bank-of-mexico-decrease-the-target-for-the-overnight-interbank-interest-rate-by-25-bps-at-the-february-2027-meeting",
+   "reason": "Kalshi 'cut 1-25bps' bucket vs Polymarket rounding (e.g. 30 bps counts as 25 there); postponed-meeting rules differ",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "KXBUNDESLIGATOP-27TOP4-RBL|will-sc-freiburg-finish-in-the-top-4-of-the-2026-27-bundesliga-season",
+   "reason": "different clubs (Leipzig vs Freiburg)",
+   "date": "2026-12-21"
   }
  ],
  "rejected_events": [
