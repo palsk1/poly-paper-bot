@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-21T20:44:15Z",
- "last_window": "2026-12-21T20:45:00Z",
- "looks": 50816,
+ "last_look": "2026-12-21T20:59:08Z",
+ "last_window": "2026-12-21T21:00:00Z",
+ "looks": 50842,
  "orders": {
   "KXAUDUSD15M-26DEC211415-30": {
    "ask": 0.99,
@@ -128,6 +128,27 @@
    "strike": 5.483,
    "ticker": "KXCOPPER15M-26DEC211530-30",
    "title": "Copper price up in next 15 mins? (Target Price: $5.48300)"
+  },
+  "KXCOPPER15M-26DEC211600-00": {
+   "ask": 0.99,
+   "bid": 0.98,
+   "close": "2026-12-21T21:00:00Z",
+   "cost": 9.8,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.94,
+   "minutes_left": 3.23,
+   "outcome": "yes",
+   "placed": "2026-12-21T20:57:01Z",
+   "price": 0.98,
+   "queue": 7029.63,
+   "series": "KXCOPPER15M",
+   "shares": 10,
+   "side": "yes",
+   "spot_z": null,
+   "strike": 5.488,
+   "ticker": "KXCOPPER15M-26DEC211600-00",
+   "title": "Copper price up in next 15 mins? (Target Price: $5.48800)"
   },
   "KXEURUSD15M-26DEC211415-30": {
    "ask": 0.99,
@@ -465,27 +486,6 @@
    "ticker": "KXGOLD15M-26DEC211545-45",
    "title": "Gold price up in next 15 mins? (Target Price: $3,615.33)"
   },
-  "KXPALLADIUM15M-26DEC211300-00": {
-   "ask": 0.98,
-   "bid": 0.97,
-   "close": "2026-12-21T18:00:00Z",
-   "cost": 9.7,
-   "fast": true,
-   "front": false,
-   "kalshi_z": 3.1,
-   "minutes_left": 4.48,
-   "outcome": "no",
-   "placed": "2026-12-21T17:55:56Z",
-   "price": 0.97,
-   "queue": 585.0,
-   "series": "KXPALLADIUM15M",
-   "shares": 10,
-   "side": "no",
-   "spot_z": null,
-   "strike": 920.211,
-   "ticker": "KXPALLADIUM15M-26DEC211300-00",
-   "title": "Palladium price up in next 15 mins? (Target Price: $920.211)"
-  },
   "KXPALLADIUM15M-26DEC211330-30": {
    "ask": 0.99,
    "bid": 0.98,
@@ -758,6 +758,27 @@
    "strike": 1.43791,
    "ticker": "KXUSDCAD15M-26DEC211545-30",
    "title": "USD/CAD price up in next 15 mins? (Target price: 1.43791)"
+  },
+  "KXUSDCAD15M-26DEC211600-30": {
+   "ask": 0.99,
+   "bid": 0.98,
+   "close": "2026-12-21T21:00:00Z",
+   "cost": 9.8,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.48,
+   "minutes_left": 3.82,
+   "outcome": "no",
+   "placed": "2026-12-21T20:56:23Z",
+   "price": 0.98,
+   "queue": 253.65,
+   "series": "KXUSDCAD15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 1.4377,
+   "ticker": "KXUSDCAD15M-26DEC211600-30",
+   "title": "USD/CAD price up in next 15 mins? (Target price: 1.43770)"
   },
   "KXUSDJPY15M-26DEC211315-30": {
    "ask": 0.98,
