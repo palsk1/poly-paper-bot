@@ -148,8 +148,11 @@ def save(name, obj):
     os.makedirs(STATE, exist_ok=True)
     p = os.path.join(STATE, name)
     tmp = p + ".tmp"
+    # tracks.json has no spaces or line breaks (22 Dec 2026): GitHub refuses files over 100 MB and it was at 77 MB,
+    # a third of it blank space. Same content, so every reader (json.load) works as before.
+    style = {"separators": (",", ":")} if name == "tracks.json" else {"indent": 1}
     with open(tmp, "w") as fh:
-        json.dump(obj, fh, indent=1, sort_keys=True)
+        json.dump(obj, fh, sort_keys=True, **style)
         fh.write("\n")
     os.replace(tmp, p)
 
