@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-21T17:29:13Z",
- "last_window": "2026-12-21T17:30:00Z",
- "looks": 34303,
+ "last_look": "2026-12-21T17:44:10Z",
+ "last_window": "2026-12-21T17:45:00Z",
+ "looks": 34330,
  "orders": {
   "KXAUDUSD15M-26DEC211000-30": {
    "ask": 0.99,
@@ -192,26 +192,26 @@
    "ticker": "KXGOLD15M-26DEC211215-15",
    "title": "Gold price up in next 15 mins? (Target Price: $3,627.13)"
   },
-  "KXSILVER15M-26DEC210945-45": {
-   "ask": 0.999,
-   "bid": 0.998,
-   "close": "2026-12-21T14:45:00Z",
-   "cost": 9.98,
+  "KXGOLD15M-26DEC211245-45": {
+   "ask": 0.996,
+   "bid": 0.995,
+   "close": "2026-12-21T17:45:00Z",
+   "cost": 9.95,
    "fast": true,
    "front": false,
-   "kalshi_z": 2.48,
-   "minutes_left": 2.28,
-   "outcome": "no",
-   "placed": "2026-12-21T14:43:04Z",
-   "price": 0.998,
-   "queue": 1717.0,
-   "series": "KXSILVER15M",
+   "kalshi_z": 2.76,
+   "minutes_left": 3.91,
+   "outcome": "yes",
+   "placed": "2026-12-21T17:41:24Z",
+   "price": 0.995,
+   "queue": 87367.4,
+   "series": "KXGOLD15M",
    "shares": 10,
-   "side": "no",
+   "side": "yes",
    "spot_z": null,
-   "strike": 42.319,
-   "ticker": "KXSILVER15M-26DEC210945-45",
-   "title": "Silver price up in next 15 mins? (Target Price: $42.319)"
+   "strike": 3620.16,
+   "ticker": "KXGOLD15M-26DEC211245-45",
+   "title": "Gold price up in next 15 mins? (Target Price: $3,620.16)"
   },
   "KXSILVER15M-26DEC211045-45": {
    "ask": 0.999,
@@ -254,6 +254,27 @@
    "strike": 42.13,
    "ticker": "KXSILVER15M-26DEC211215-15",
    "title": "Silver price up in next 15 mins? (Target Price: $42.130)"
+  },
+  "KXSILVER15M-26DEC211245-45": {
+   "ask": 0.997,
+   "bid": 0.996,
+   "close": "2026-12-21T17:45:00Z",
+   "cost": 9.96,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.55,
+   "minutes_left": 5.02,
+   "outcome": "yes",
+   "placed": "2026-12-21T17:40:23Z",
+   "price": 0.996,
+   "queue": 1690.37,
+   "series": "KXSILVER15M",
+   "shares": 10,
+   "side": "yes",
+   "spot_z": null,
+   "strike": 42.032,
+   "ticker": "KXSILVER15M-26DEC211245-45",
+   "title": "Silver price up in next 15 mins? (Target Price: $42.032)"
   },
   "KXUSDCAD15M-26DEC211015-30": {
    "ask": 0.99,
