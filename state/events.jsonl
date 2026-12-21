@@ -141851,3 +141851,16 @@
 {"minutes_left": 2.11, "price": 0.982, "queue": 0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC211545-45", "track": "kc_maker", "ts": "2026-12-21T20:42:55Z", "type": "kmaker_order"}
 {"minutes_left": 2.11, "price": 0.982, "queue": 0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC211545-45", "track": "kc_maker_mid", "ts": "2026-12-21T20:42:55Z", "type": "kmaker_order"}
 {"minutes_left": 2.11, "price": 0.982, "queue": 0, "shares": 4, "side": "no", "ticker": "KXHYPE15M-26DEC211545-45", "track": "kc_maker_pct", "ts": "2026-12-21T20:42:55Z", "type": "kmaker_order"}
+{"fee": 0.0016, "outcome": "No", "price": 0.966, "shares": 5, "title": "Will the highest temperature in Seattle be between 36\u00b0F and 37\u00b0F on December 21?", "token": "1067683657463150906864166844818182751732463425864911263721194303859466437633", "track": "endgame_sell98", "ts": "2026-12-21T20:46:57Z", "type": "paper_buy"}
+{"filled": 10.0, "pnl": 0.11, "price": 0.989, "side": "yes", "through": true, "ticker": "KXGOLD15M-26DEC211545-45", "track": "kc_maker_fxmetal", "ts": "2026-12-21T20:47:17Z", "type": "kmaker_fill"}
+{"filled": 2.0, "pnl": 0.06, "price": 0.97, "side": "yes", "through": true, "ticker": "KXAUDUSD15M-26DEC211545-30", "track": "kc_maker_fxmetal_nolast", "ts": "2026-12-21T20:47:17Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.12, "price": 0.988, "side": "yes", "through": true, "ticker": "KXGOLD15M-26DEC211545-45", "track": "kc_maker_fxmetal_nolast", "ts": "2026-12-21T20:47:17Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": -9.7, "price": 0.97, "side": "yes", "through": true, "ticker": "KXBRENT15M-26DEC211545-45", "track": "kc_maker_oil", "ts": "2026-12-21T20:47:18Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXWTI15M-26DEC211545-45", "track": "kc_maker_oil", "ts": "2026-12-21T20:47:19Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": -9.8, "price": 0.98, "side": "yes", "through": true, "ticker": "KXBRENT15M-26DEC211545-45", "track": "kc_maker_oil_26", "ts": "2026-12-21T20:47:19Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.09, "price": 0.991, "side": "yes", "through": true, "ticker": "KXWTI15M-26DEC211545-45", "track": "kc_maker_oil_26", "ts": "2026-12-21T20:47:19Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.11, "price": 0.989, "side": "yes", "through": true, "ticker": "KXGOLD15M-26DEC211545-45", "track": "kc_maker_fxmetal_nosmall", "ts": "2026-12-21T20:47:19Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.12, "price": 0.988, "side": "yes", "through": true, "ticker": "KXGOLD15M-26DEC211545-45", "track": "kc_maker_fxmetal_core", "ts": "2026-12-21T20:47:19Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.37, "price": 0.96, "side": "yes", "through": false, "ticker": "KXNATGAS15M-26DEC211545-45", "track": "kc_take_natgas", "ts": "2026-12-21T20:47:19Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.07, "price": 0.993, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC211545-45", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-21T20:47:19Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.06, "price": 0.994, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC211545-45", "track": "kc_maker_mid_fast", "ts": "2026-12-21T20:47:19Z", "type": "kmaker_fill"}
