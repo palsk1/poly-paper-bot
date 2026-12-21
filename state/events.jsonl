@@ -141949,3 +141949,4 @@
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC211600-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-21T21:03:09Z", "type": "kmaker_fill"}
 {"filled": 6.0, "pnl": 0.012, "price": 0.998, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC211600-00", "track": "kc_filter_reference", "ts": "2026-12-21T21:03:09Z", "type": "kmaker_fill"}
 {"pnl": 0.4, "price": 0.96, "shares": 10.0, "side": "yes", "ticker": "KXNCAAWBGAME-26DEC21UWGAGT-GT", "track": "kalshi_patient", "ts": "2026-12-21T21:03:10Z", "type": "kpatient_result"}
+{"outcome": "Draw", "pnl": 3.7031, "price": 1.0, "reason": "resolved", "title": "Will Al Ittihad Saudi Club vs. Al Shabab Saudi Club end in a draw?", "token": "54028076933839607853937990886830216324520944616738198482460306810985672284126", "track": "soccer_draw", "ts": "2026-12-21T21:06:17Z", "type": "paper_close"}
