@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-21T10:14:30Z",
- "last_window": "2026-12-21T10:15:00Z",
- "looks": 52332,
+ "last_look": "2026-12-21T10:29:26Z",
+ "last_window": "2026-12-21T10:30:00Z",
+ "looks": 52358,
  "orders": {
   "KXAUDUSD15M-26DEC210315-30": {
    "ask": 0.98,
@@ -86,27 +86,6 @@
    "strike": 0.64796,
    "ticker": "KXAUDUSD15M-26DEC210500-30",
    "title": "AUD/USD price up in next 15 mins? (Target price: 0.64796)"
-  },
-  "KXCOPPER15M-26DEC210230-30": {
-   "ask": 0.99,
-   "bid": 0.98,
-   "close": "2026-12-21T07:30:00Z",
-   "cost": 9.8,
-   "fast": true,
-   "front": false,
-   "kalshi_z": 2.52,
-   "minutes_left": 3.31,
-   "outcome": "yes",
-   "placed": "2026-12-21T07:26:42Z",
-   "price": 0.98,
-   "queue": 6596.73,
-   "series": "KXCOPPER15M",
-   "shares": 10,
-   "side": "yes",
-   "spot_z": null,
-   "strike": 5.502,
-   "ticker": "KXCOPPER15M-26DEC210230-30",
-   "title": "Copper price up in next 15 mins? (Target Price: $5.50200)"
   },
   "KXCOPPER15M-26DEC210315-15": {
    "ask": 0.99,
@@ -254,6 +233,27 @@
    "strike": 3649.66,
    "ticker": "KXGOLD15M-26DEC210515-15",
    "title": "Gold price up in next 15 mins? (Target Price: $3,649.66)"
+  },
+  "KXGOLD15M-26DEC210530-30": {
+   "ask": 0.997,
+   "bid": 0.996,
+   "close": "2026-12-21T10:30:00Z",
+   "cost": 9.96,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.65,
+   "minutes_left": 2.21,
+   "outcome": "yes",
+   "placed": "2026-12-21T10:28:14Z",
+   "price": 0.996,
+   "queue": 2029.7,
+   "series": "KXGOLD15M",
+   "shares": 10,
+   "side": "yes",
+   "spot_z": null,
+   "strike": 3644.29,
+   "ticker": "KXGOLD15M-26DEC210530-30",
+   "title": "Gold price up in next 15 mins? (Target Price: $3,644.29)"
   },
   "KXSILVER15M-26DEC210300-00": {
    "ask": 0.998,
