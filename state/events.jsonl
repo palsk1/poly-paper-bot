@@ -144023,3 +144023,10 @@
 {"filled": 4.0, "pnl": 0.044, "price": 0.989, "side": "no", "through": false, "ticker": "KXDOGE15M-26DEC220100-00", "track": "kc_maker_pct", "ts": "2026-12-22T06:06:45Z", "type": "kmaker_fill"}
 {"pnl": 0.6, "price": 0.94, "shares": 10.0, "side": "no", "ticker": "KXNHLFIRSTGOAL-26DEC21CARVGK-CARSAHO20", "track": "kalshi_patient", "ts": "2026-12-22T06:06:57Z", "type": "kpatient_result"}
 {"pnl": 0.4, "price": 0.96, "shares": 10.0, "side": "no", "ticker": "KXNHLGOAL-26DEC21CARVGK-VGKMSTONE61-2", "track": "kalshi_patient", "ts": "2026-12-22T06:06:57Z", "type": "kpatient_result"}
+{"filled": 8.0, "price": 0.95, "side": "no", "through": false, "ticker": "KXHIGHTHOU-26DEC22-B73.5", "track": "kalshi_patient", "ts": "2026-12-22T06:08:50Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXITASUPERCUPSCORE-26DEC22INTLAZ-INT3LAZ2", "track": "kalshi_patient", "ts": "2026-12-22T06:08:50Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.93, "side": "no", "through": true, "ticker": "KXLOWTLAX-26DEC21-T54", "track": "kalshi_patient", "ts": "2026-12-22T06:08:51Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXNCAAMBGAME-26DEC22BRYGMU-BRY", "track": "kalshi_patient", "ts": "2026-12-22T06:08:51Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.94, "side": "no", "through": true, "ticker": "KXNFL1HFT-26DEC24HOUPHI-HOUPHI", "track": "kalshi_patient", "ts": "2026-12-22T06:08:51Z", "type": "kpatient_fill"}
+{"filled": 4.0, "price": 0.91, "side": "no", "through": false, "ticker": "KXNFLTD-26DEC25GBCHI-CHIKMONANGAI25-2", "track": "kalshi_patient", "ts": "2026-12-22T06:08:52Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.94, "side": "no", "through": true, "ticker": "KXSNOWXMASEVE-24DEC26-SEA", "track": "kalshi_patient", "ts": "2026-12-22T06:08:52Z", "type": "kpatient_fill"}
