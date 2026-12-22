@@ -147270,3 +147270,4 @@
 {"filled": 10.0, "price": 0.95, "side": "yes", "through": true, "ticker": "KXBTCD-26DEC2317-T45999.99", "track": "kalshi_patient", "ts": "2026-12-22T23:31:40Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXNBA3DPROT-26DEC22DETOKC-DETATHOMPSON9", "track": "kalshi_patient", "ts": "2026-12-22T23:31:40Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.91, "side": "no", "through": true, "ticker": "KXNBAPTSPROT-26DEC22DETOKC-OKCNCLIFFORD10-15", "track": "kalshi_patient", "ts": "2026-12-22T23:31:40Z", "type": "kpatient_fill"}
+{"fee": 0.0019, "outcome": "No", "price": 0.96, "shares": 5, "title": "Will the highest temperature in Houston be between 74\u00b0F and 75\u00b0F on December 23?", "token": "1123919228901960059130311236625805674401194222690479352405369058933421901569", "track": "endgame_sell98", "ts": "2026-12-22T23:39:13Z", "type": "paper_buy"}
