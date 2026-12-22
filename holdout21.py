@@ -430,6 +430,7 @@ def score():
 
 CMDS = {"events": fetch_events, "sports": fetch_sports, "cs2": fetch_cs2, "tapes": fetch_tapes, "check": check, "hprobe": hprobe,
      "a": lambda: (bt.fetch(), fetch_events(), fetch_cs2(), fetch_tapes()), "b": lambda: (fetch_sports(), check()),
+     "c": lambda: (fetch_events(), fetch_tapes(), fetch_sports(), check()),
      "score": score}
 
 
