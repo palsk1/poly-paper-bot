@@ -146836,3 +146836,4 @@
 {"minutes_left": 3.22, "price": 0.996, "queue": 146.03, "shares": 4, "side": "yes", "ticker": "KXXRP15M-26DEC221700-00", "track": "kc_maker_pct", "ts": "2026-12-22T21:56:53Z", "type": "kmaker_order"}
 {"minutes_left": 3.22, "price": 0.996, "queue": 146.03, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC221700-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-22T21:56:54Z", "type": "kmaker_order"}
 {"minutes_left": 3.22, "price": 0.996, "queue": 146.03, "shares": 6, "side": "yes", "ticker": "KXXRP15M-26DEC221700-00", "track": "kc_filter_reference", "ts": "2026-12-22T21:56:54Z", "type": "kmaker_order"}
+{"fee": 0.0623, "outcome": "Ittihad Kalba FC: Yes", "price": 0.47, "shares": 5, "title": "Will Ittihad Kalba FC win on 2026-12-23?", "token": "965359187791091018657388601440441304771056095552219202484461872172167593984", "track": "sharp_pinnacle", "ts": "2026-12-22T21:58:44Z", "type": "paper_buy"}
