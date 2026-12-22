@@ -402,6 +402,33 @@ def score_dry():
         print(f"DRY {k}: {c['bets']} bets, per $100 {c.get('per100')}, bar {'PASS' if exam.bar_protocol(c) else 'FAIL'}")
 
 
+def diag():
+    """After the score: is the history list of games (Gamma, final volume $3,000+) kinder than what the live paper
+    soccer_draw track really met? Joins the live paper bets (state/tracks.json) to the sports cache. Live data only."""
+    import census
+    import json
+    d0 = os.path.join(bt.CACHE, census.SP_DIR)
+    ms = (bt.rjson(os.path.join(d0, "markets.json.gz"), {}) or {}).get("markets", {})
+    by_slug = {m.get("slug"): m for m in ms.values() if m.get("slug")}
+    tr = json.load(open(os.path.join(bt.ROOT, "state", "tracks.json")))["soccer_draw"]["closed"]
+    g = collections.defaultdict(lambda: [0, 0.0, 0.0, 0.0])      # bets, won, due (sum of prices), profit per $1 staked
+    for c in tr:
+        if (c.get("opened") or "") < "2026-11-09" or c.get("reason") != "resolved":
+            continue
+        m = by_slug.get(c.get("slug"))
+        key = "not in the history list (final volume under $3,000 or missing)" if not m else \
+            f"in the history list, final volume {'$3k-10k' if (m.get('vol') or 0) < 1e4 else '$10k-50k' if (m.get('vol') or 0) < 5e4 else '$50k+'}"
+        e, won = c["entry"], 1.0 if (c.get("exit") or 0) > 0.5 else 0.0
+        x = g[key]
+        x[0] += 1
+        x[1] += won
+        x[2] += e
+        x[3] += won - e - (c.get("entry_fee") or 0) / max(1e-9, c.get("shares") or 1)
+    print("Live paper soccer_draw bets since 10 Nov, split by whether the history test's game list has them:")
+    for k, (n, w, due, pr) in sorted(g.items()):
+        print(f"  {k}: {n} bets, draws {int(w)} vs {due:.1f} the prices said, {100 * pr / due:+.2f} per $100")
+
+
 def score():
     import btcheck
     import exam
@@ -456,7 +483,7 @@ def score():
 CMDS = {"events": fetch_events, "sports": fetch_sports, "cs2": fetch_cs2, "tapes": fetch_tapes, "check": check, "hprobe": hprobe,
      "a": lambda: (bt.fetch(), fetch_events(), fetch_cs2(), fetch_tapes()), "b": lambda: (fetch_sports(), check()),
      "c": lambda: (fetch_events(), fetch_tapes(), fetch_sports(), check()),
-     "score": score, "dry": lambda: (os.environ.__setitem__("HO_DRY", "1"), globals().__setitem__("DRY", True), score_dry())}
+     "score": score, "diag": diag, "dry": lambda: (os.environ.__setitem__("HO_DRY", "1"), globals().__setitem__("DRY", True), score_dry())}
 
 
 if __name__ == "__main__":
