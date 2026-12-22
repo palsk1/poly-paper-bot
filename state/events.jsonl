@@ -147127,3 +147127,6 @@
 {"filled": 10.0, "pnl": 0.1, "price": 0.99, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC221745-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-22T22:48:02Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "no", "through": true, "ticker": "KXETH15M-26DEC221745-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-22T22:48:02Z", "type": "kmaker_fill"}
 {"filled": 6.0, "pnl": 0.06, "price": 0.99, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC221745-45", "track": "kc_filter_reference", "ts": "2026-12-22T22:48:02Z", "type": "kmaker_fill"}
+{"fee": 0.0011, "outcome": "No", "price": 0.978, "shares": 5, "title": "Will the price of Ethereum be between $1,700 and $1,800 on December 23?", "token": "1084040593278939181392550452411685620675080495818663685048594740755417794817", "track": "endgame_sell98", "ts": "2026-12-22T22:58:39Z", "type": "paper_buy"}
+{"cost": 4.3854, "title": "Will the price of Ethereum be above $1,700 on December 28?", "token": "527299856096182590054136938041579301641292556369479242403205755997733781505", "track": "crypto_no", "ts": "2026-12-22T23:01:01Z", "type": "skip_no_cash"}
+{"pnl": 0.4, "price": 0.96, "shares": 10.0, "side": "no", "ticker": "KXITASUPERCUPSCORE-26DEC22INTLAZ-INT3LAZ2", "track": "kalshi_patient", "ts": "2026-12-22T23:01:07Z", "type": "kpatient_result"}
