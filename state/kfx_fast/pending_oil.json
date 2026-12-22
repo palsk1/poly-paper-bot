@@ -1,29 +1,8 @@
 {
- "last_look": "2026-12-22T22:44:11Z",
- "last_window": "2026-12-22T22:45:00Z",
- "looks": 47444,
+ "last_look": "2026-12-22T22:59:19Z",
+ "last_window": "2026-12-22T23:00:00Z",
+ "looks": 47470,
  "orders": {
-  "KXINX15M-26DEC221500-00": {
-   "ask": 0.99,
-   "bid": 0.98,
-   "close": "2026-12-22T20:00:00Z",
-   "cost": 9.8,
-   "fast": true,
-   "front": false,
-   "kalshi_z": 2.46,
-   "minutes_left": 3.31,
-   "outcome": "no",
-   "placed": "2026-12-22T19:56:51Z",
-   "price": 0.98,
-   "queue": 2043.13,
-   "series": "KXINX15M",
-   "shares": 10,
-   "side": "no",
-   "spot_z": null,
-   "strike": 7308.33,
-   "ticker": "KXINX15M-26DEC221500-00",
-   "title": "S&P 500 price up in the next 15 mins? (Target price: $7,308.33)"
-  },
   "KXINX15M-26DEC221545-45": {
    "ask": 0.97,
    "bid": 0.96,
