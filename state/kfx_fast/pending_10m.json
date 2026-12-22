@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-22T15:14:22Z",
- "last_window": "2026-12-22T15:15:00Z",
- "looks": 43292,
+ "last_look": "2026-12-22T15:29:18Z",
+ "last_window": "2026-12-22T15:30:00Z",
+ "looks": 43318,
  "orders": {
   "KXBNB15M-26DEC220915-15": {
    "ask": 0.979,
@@ -128,6 +128,27 @@
    "strike": 65.2838,
    "ticker": "KXHYPE15M-26DEC220915-15",
    "title": "HYPE price up in next 15 mins? (Target Price: $65.2838)"
+  },
+  "KXHYPE15M-26DEC221030-30": {
+   "ask": 0.994,
+   "bid": 0.993,
+   "close": "2026-12-22T15:30:00Z",
+   "cost": 9.93,
+   "fast": true,
+   "front": false,
+   "minutes_left": 3.31,
+   "outcome": "no",
+   "placed": "2026-12-22T15:26:49Z",
+   "price": 0.993,
+   "queue": 3748.65,
+   "series": "KXHYPE15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": 2.38,
+   "spot_z_usd": 2.55,
+   "strike": 65.4833,
+   "ticker": "KXHYPE15M-26DEC221030-30",
+   "title": "HYPE price up in next 15 mins? (Target Price: $65.4833)"
   },
   "KXSOL15M-26DEC220830-30": {
    "ask": 0.999,
