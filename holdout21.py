@@ -293,12 +293,17 @@ def check():
 
 
 # ================================================================ the one-time score
+DRY = bool(os.environ.get("HO_DRY"))     # plumbing test on IN-SAMPLE games / markets (10 Oct - 9 Nov), never the holdout
+
+
 def _draw_rows():
     """census.sports_rows, unchanged, but on games from 2026-11-10 on instead of the in-sample ones."""
     import census
     import ideas
     keep = ideas.in_sample
-    ideas.in_sample = lambda ms: {k: m for k, m in ms.items() if (m.get("end") or 0) >= CUT and (m.get("gst") or 0) >= CUT}
+    lo, hi = (CUT - 30 * 86400, CUT) if DRY else (CUT, 9e12)
+    ideas.in_sample = lambda ms: {k: m for k, m in ms.items() if lo <= (m.get("gst") or 0) < hi
+                                  and ((m.get("end") or 0) < CUT if DRY else (m.get("end") or 0) >= CUT)}
     try:
         return census.sports_rows()
     finally:
@@ -352,6 +357,9 @@ def score_tapes(P):
     import exam
     import winners
     tp = bt.rjson(TAPES_HO, {}) or {}
+    if DRY:
+        import informed
+        tp = bt.rjson(informed.TAPES, {}) or {}
     P(f"boring/crypto: {len(tp.get('m') or {}):,} trade lists of markets ending 2026-11-10 or later")
     out = {}
     for key, pre in (("crypto_no", winners.PRESETS[0]), ("boring_no", winners.PRESETS[2])):
@@ -364,7 +372,8 @@ def score_tapes(P):
 def score_cs2(P):
     import cs2
     import exam
-    os.environ["CS2_HOLDOUT"] = "1"
+    if not DRY:
+        os.environ["CS2_HOLDOUT"] = "1"
     rows = cs2.build()
     P(f"cs2: {len(rows):,} finished CS2 match-winner markets with games from 2026-11-10 on")
     out = {}
@@ -382,9 +391,22 @@ def score_cs2(P):
     return out
 
 
+def score_dry():
+    """Run every new scorer on in-sample data only, to catch crashes before the one real run."""
+    assert DRY, "set HO_DRY=1"
+    import exam
+    cards = {}
+    for f in (score_draws, score_tapes, score_cs2):
+        cards.update(f(print))
+    for k, c in cards.items():
+        print(f"DRY {k}: {c['bets']} bets, per $100 {c.get('per100')}, bar {'PASS' if exam.bar_protocol(c) else 'FAIL'}")
+
+
 def score():
     import btcheck
     import exam
+    if DRY:
+        return score_dry()
     if os.path.exists(LOCK):
         print("backtest/holdout.md exists: the holdout has been used. Not looking again.")
         return
@@ -434,7 +456,7 @@ def score():
 CMDS = {"events": fetch_events, "sports": fetch_sports, "cs2": fetch_cs2, "tapes": fetch_tapes, "check": check, "hprobe": hprobe,
      "a": lambda: (bt.fetch(), fetch_events(), fetch_cs2(), fetch_tapes()), "b": lambda: (fetch_sports(), check()),
      "c": lambda: (fetch_events(), fetch_tapes(), fetch_sports(), check()),
-     "score": score}
+     "score": score, "dry": lambda: (os.environ.__setitem__("HO_DRY", "1"), globals().__setitem__("DRY", True), score_dry())}
 
 
 if __name__ == "__main__":
