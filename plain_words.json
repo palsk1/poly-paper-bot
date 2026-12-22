@@ -158,6 +158,13 @@
       "loses": "He doesn't say it and the bet is lost. Cheap words lose more often than they win, so expect dry spells.",
       "status": "New since 16 Nov. The history looked good on two sites, but it hasn't been tested live yet. About 20 bets a month."
     },
+    "openrouter_week": {
+      "say": "Bets on which AI company gets used most on OpenRouter (a big site that sells access to AI models) that week, on Kalshi. On the first day of each week it buys $10 of Yes on every 'Anthropic / OpenAI / Google ... above X%' rung that costs between 15c and 85c.",
+      "example": "'OpenAI above 18% this week?' sells at 25c on Monday. The bot buys 40 shares for $10. If OpenAI ends the week above 18%, it gets $40.00: about $30 won. If not, the $10 is gone.",
+      "wins": "Labs end the week a bit higher than the price guessed. A few cheap wins pay for many losses.",
+      "loses": "The shares end lower than hoped. All rungs of one company win or lose together, so a whole week can go bad at once.",
+      "status": "New since 22 Dec. Made money in 8 of 11 old weeks and 3 of 4 fresh ones, but one more fresh week lost $157, so it could be luck. About 20 bets a week; results come up to a week after the market closes."
+    },
     "tennis_set_w": {
       "say": "Women's pro tennis on Kalshi. Right after a player wins the first set, if she still costs between 50c and 80c, it buys $25 of her to win the match.",
       "example": "A player wins set 1 by 6-4 and someone sells her at 63c. The bot buys 39 shares for about $25. If she wins the match it gets $39.00: about $14 won. If she loses, the $25 is gone.",
