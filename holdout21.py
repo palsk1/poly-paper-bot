@@ -245,7 +245,10 @@ def check():
     stale = [m for m in ho.values() if hist.get(m["id"]) and hist[m["id"]][0] and m.get("closed")
              and hist[m["id"]][0][-1] < min(m["end"], m.get("closed_t") or m["end"]) - 3 * 86400]
     print(f"history stops 3+ days before the end or close: {len(stale):,}")
-    men = [m for m in ho.values() if calib.topic(m.get("q") or "") == "mention"]
+    import btcheck
+    main = (bt.rjson(os.path.join(bt.CACHE, "markets.json.gz"), {}) or {}).get("markets") or {}
+    men = [m for m in main.values() if (m.get("end") or 0) >= CUT and btcheck.MENTION_RE.search(m["q"])
+           and not any(w in m["q"].lower() for w in btcheck.MENTION_SKIP)]
     print(f"mention markets (mention_no): {len(men):,} in {len({m.get('ev') or m['id'] for m in men}):,} events")
     print(f"whole events known: {'yes' if complete is not None else 'NO'}")
     # sports
