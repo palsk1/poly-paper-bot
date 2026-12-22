@@ -182,6 +182,49 @@ def fetch_tapes():
           f"{len(todo) - done} not read")
 
 
+def hprobe():
+    """Which price-history address still answers (CLOB /prices-history gave HTTP 410 on 21-22 Dec)."""
+    import json
+    import urllib.error
+    import urllib.parse
+    import urllib.request
+    ms = (bt.rjson(os.path.join(bt.CACHE, "markets.json.gz"), {}) or {}).get("markets") or {}
+    now = time.time()
+    pick = {}
+    for m in ms.values():
+        e = m.get("end") or 0
+        lab = ("old" if e < CUT - 30 * 86400 else "holdout" if CUT <= e < now - 3 * 86400 else "open" if e > now + 86400 else None)
+        if lab and lab not in pick and m.get("closed", lab != "open") and (m.get("vol") or 0) > 50000:
+            pick[lab] = m
+    for lab, m in pick.items():
+        tok, e = m["toks"][0], int(m["end"])
+        print(f"\n== {lab}: {m['q'][:70]} end {bot.iso(dt.datetime.fromtimestamp(e, dt.timezone.utc))}")
+        for base, prm in ((bt.C + "/prices-history", {"market": tok, "interval": "max", "fidelity": 720}),
+                          (bt.C + "/prices-history", {"market": tok, "startTs": e - 2 * 86400, "endTs": e, "fidelity": 60}),
+                          (bt.C + "/prices-history", {"market": tok, "interval": "1w", "fidelity": 60}),
+                          (bot.DATA + "/v2/prices-history", {"token_id": tok, "interval": "max", "fidelity": 720}),
+                          (bot.DATA + "/v2/prices-history", {"token_id": tok, "startTs": e - 2 * 86400, "endTs": e, "fidelity": 60}),
+                          (bot.DATA + "/v2/prices-history", {"market": tok, "interval": "max"}),
+                          (bot.DATA + "/prices-history", {"market": tok, "interval": "max", "fidelity": 720}),
+                          ("https://clob.polymarket.com/v2/prices-history", {"market": tok, "interval": "max", "fidelity": 720})):
+            url = base + "?" + urllib.parse.urlencode(prm)
+            try:
+                with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": bot.UA}), timeout=25) as r:
+                    body = r.read().decode("utf-8", "replace")
+                    st = r.status
+            except urllib.error.HTTPError as ex:
+                st, body = ex.code, ex.read().decode("utf-8", "replace")
+            except Exception as ex:
+                st, body = "ERR", str(ex)
+            n = None
+            try:
+                j = json.loads(body)
+                n = len(bot.envelope_rows(j, "history", "data", "points"))
+            except Exception:
+                pass
+            print(f"  {st} n={n} {base.split('.com')[1]} {list(prm)[:3]} :: {body[:300]}")
+
+
 # ================================================================ data check (no results)
 def check():
     import calib
@@ -387,5 +430,5 @@ def score():
 
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "check"
-    {"events": fetch_events, "sports": fetch_sports, "cs2": fetch_cs2, "tapes": fetch_tapes, "check": check,
+    {"events": fetch_events, "sports": fetch_sports, "cs2": fetch_cs2, "tapes": fetch_tapes, "check": check, "hprobe": hprobe,
      "score": score}[cmd]()
