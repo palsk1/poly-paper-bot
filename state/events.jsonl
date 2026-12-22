@@ -144936,3 +144936,4 @@
 {"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXUSHOME-26DEC23-T415000", "track": "kalshi_patient", "ts": "2026-12-22T11:47:28Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXNCAAFOT-26DEC22ASUWASH-1", "track": "kalshi_patient", "ts": "2026-12-22T11:47:28Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXSOLD-26DEC2517-T67.9999", "track": "kalshi_patient", "ts": "2026-12-22T11:47:28Z", "type": "kpatient_order"}
+{"outcome": "No", "pnl": 0.0529, "price": 0.984, "reason": "take profit (now 98c), book", "title": "Will the price of Bitcoin be above $48,000 on December 22?", "token": "759750860791303253409109583809813156748132482307850391387977595801250562049", "track": "endgame_sell98", "ts": "2026-12-22T11:50:50Z", "type": "paper_close"}
