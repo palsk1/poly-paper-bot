@@ -4393,12 +4393,17 @@ def kshare_place(tracks, names, force=False):
         line = str(m.get("yes_sub_title") or m.get("subtitle") or "")
         if not tk or not c_t or not bid or not ask or not re.search(r"bove", line):
             continue                                        # only the "above X%" ladders were tested
-        h_left = (c_t.timestamp() - ts) / 3600
+        o_t = parse_iso(m.get("open_time"))
         bk = None
         for n in due:
             r, tr = rules_for(n), tracks[n]
             if m["_series"] not in r.get("series", []) or tk in tr["orders"] or tk in tr.get("done", []):
                 continue
+            # In the history test these markets closed about 156 h after they opened (Mon ~17:00 UTC to the next
+            # Mon ~05:00). Live markets now list a close_time about a week later, so hours are counted to the
+            # earlier of the two: 144 h left still means the first ~12 hours of the week, as tested.
+            ref = c_t.timestamp() if not o_t else min(c_t.timestamp(), o_t.timestamp() + r.get("week_hours", 156) * 3600)
+            h_left = (ref - ts) / 3600
             if h_left < r.get("min_hours_left", 144):
                 continue                                    # past the first day of the week
             lo, hi = r.get("ask_band", [0.15, 0.85])
