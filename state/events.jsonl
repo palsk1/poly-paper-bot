@@ -145847,3 +145847,5 @@
 {"filled": 10.0, "pnl": 0.24, "price": 0.976, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC221145-45", "track": "kc_maker_mid_fast", "ts": "2026-12-22T16:46:47Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.14, "price": 0.986, "side": "yes", "through": true, "ticker": "KXDOGE15M-26DEC221145-45", "track": "kc_maker_mid_fast", "ts": "2026-12-22T16:46:47Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.16, "price": 0.984, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC221145-45", "track": "kc_maker_mid_fast", "ts": "2026-12-22T16:46:47Z", "type": "kmaker_fill"}
+{"filled": 10.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXNFLFIRSTTD-26DEC25BUFDEN-BUFKCOLEMAN0", "track": "kalshi_patient", "ts": "2026-12-22T16:49:03Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.97, "side": "yes", "through": true, "ticker": "KXRAIN-26DEC22-NOLA", "track": "kalshi_patient", "ts": "2026-12-22T16:49:04Z", "type": "kpatient_fill"}
