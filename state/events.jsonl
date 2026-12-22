@@ -147071,3 +147071,6 @@
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC221730-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-22T22:32:44Z", "type": "kmaker_fill"}
 {"filled": 6.0, "pnl": 0.018, "price": 0.997, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC221730-30", "track": "kc_filter_reference", "ts": "2026-12-22T22:32:44Z", "type": "kmaker_fill"}
 {"filled": 6.0, "pnl": 0.012, "price": 0.998, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC221730-30", "track": "kc_filter_reference", "ts": "2026-12-22T22:32:44Z", "type": "kmaker_fill"}
+{"outcome": "No", "pnl": 0.0821, "price": 0.978, "reason": "take profit (now 99c), book", "title": "Will the price of Ethereum be between $1,300 and $1,400 on December 23?", "token": "1084040593278939181392550452411685620675080495818663685048594740755417793793", "track": "endgame_sell98", "ts": "2026-12-22T22:35:46Z", "type": "paper_close"}
+{"pnl": 0.7, "price": 0.93, "shares": 10.0, "side": "yes", "ticker": "KXGOLDTHRESHOLD-22DEC26-BELOW", "track": "kalshi_patient", "ts": "2026-12-22T22:37:03Z", "type": "kpatient_result"}
+{"filled": 10.0, "price": 0.94, "side": "no", "through": true, "ticker": "KXNBA3PTPROT-26DEC22DETOKC-DETJCOLLINS20-5", "track": "kalshi_patient", "ts": "2026-12-22T22:37:04Z", "type": "kpatient_fill"}
