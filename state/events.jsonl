@@ -144759,3 +144759,4 @@
 {"filled": 0.56, "price": 0.92, "side": "no", "through": false, "ticker": "KXBTC-26DEC2217-B45125", "track": "kalshi_patient", "ts": "2026-12-22T10:02:17Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.92, "side": "no", "through": true, "ticker": "KXNBAAST-26DEC22DETOKC-DETJCOLLINS20-4", "track": "kalshi_patient", "ts": "2026-12-22T10:02:19Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.91, "side": "no", "through": true, "ticker": "KXTRUMPAPPROVE-26DEC22-E37.5", "track": "kalshi_patient", "ts": "2026-12-22T10:02:22Z", "type": "kpatient_fill"}
+{"filled": 10.0, "pnl": 0.4, "price": 0.96, "side": "yes", "through": true, "ticker": "KXTEMPLAXHS-26DEC2205-T52.99", "track": "kc_maker_temp", "ts": "2026-12-22T10:11:32Z", "type": "kmaker_fill"}
