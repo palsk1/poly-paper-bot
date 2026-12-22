@@ -144339,3 +144339,5 @@
 {"filled": 10.0, "pnl": 0.23, "price": 0.977, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC220300-00", "track": "kc_maker_mid_fast", "ts": "2026-12-22T08:01:51Z", "type": "kmaker_fill"}
 {"filled": 4.0, "pnl": 0.052, "price": 0.987, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC220300-00", "track": "kc_maker_pct", "ts": "2026-12-22T08:01:51Z", "type": "kmaker_fill"}
 {"filled": 4.0, "pnl": 0.048, "price": 0.988, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC220300-00", "track": "kc_maker_pct", "ts": "2026-12-22T08:01:51Z", "type": "kmaker_fill"}
+{"fee": 0.015, "outcome": "Ella Seidel", "price": 0.936, "shares": 5, "title": "W35 Pune: Ella Seidel vs Polina Kuharenko", "token": "895396658070845911504538040039741502669614763334301367442463617122744401920", "track": "w_cigarettes", "ts": "2026-12-22T08:05:41Z", "type": "paper_buy"}
+{"fee": 0.015, "outcome": "Ella Seidel", "price": 0.936, "shares": 5, "title": "W35 Pune: Ella Seidel vs Polina Kuharenko", "token": "895396658070845911504538040039741502669614763334301367442463617122744401920", "track": "wb_cigarettes", "ts": "2026-12-22T08:05:41Z", "type": "paper_buy"}
