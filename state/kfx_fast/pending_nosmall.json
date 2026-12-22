@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-22T01:59:20Z",
- "last_window": "2026-12-22T02:00:00Z",
- "looks": 45254,
+ "last_look": "2026-12-22T02:14:18Z",
+ "last_window": "2026-12-22T02:15:00Z",
+ "looks": 45280,
  "orders": {
   "KXAUDUSD15M-26DEC211915-30": {
    "ask": 0.99,
@@ -45,26 +45,26 @@
    "ticker": "KXAUDUSD15M-26DEC211930-30",
    "title": "AUD/USD price up in next 15 mins? (Target price: 0.64901)"
   },
-  "KXEURUSD15M-26DEC211815-30": {
+  "KXAUDUSD15M-26DEC212115-30": {
    "ask": 0.99,
-   "bid": 0.97,
-   "close": "2026-12-21T23:15:00Z",
+   "bid": 0.98,
+   "close": "2026-12-22T02:15:00Z",
    "cost": 9.8,
    "fast": true,
-   "front": true,
-   "kalshi_z": 2.88,
-   "minutes_left": 1.25,
+   "front": false,
+   "kalshi_z": 2.36,
+   "minutes_left": 3.88,
    "outcome": "yes",
-   "placed": "2026-12-21T23:13:48Z",
+   "placed": "2026-12-22T02:11:09Z",
    "price": 0.98,
-   "queue": 0,
-   "series": "KXEURUSD15M",
+   "queue": 3.0,
+   "series": "KXAUDUSD15M",
    "shares": 10,
    "side": "yes",
    "spot_z": null,
-   "strike": 1.07023,
-   "ticker": "KXEURUSD15M-26DEC211815-30",
-   "title": "EUR/USD price up in next 15 mins? (Target price: 1.07023)"
+   "strike": 0.64834,
+   "ticker": "KXAUDUSD15M-26DEC212115-30",
+   "title": "AUD/USD price up in next 15 mins? (Target price: 0.64834)"
   },
   "KXEURUSD15M-26DEC211915-30": {
    "ask": 0.99,
@@ -506,27 +506,6 @@
    "strike": 41.918,
    "ticker": "KXSILVER15M-26DEC212045-45",
    "title": "Silver price up in next 15 mins? (Target Price: $41.918)"
-  },
-  "KXUSDCAD15M-26DEC211815-30": {
-   "ask": 0.99,
-   "bid": 0.98,
-   "close": "2026-12-21T23:15:00Z",
-   "cost": 9.8,
-   "fast": true,
-   "front": false,
-   "kalshi_z": 2.44,
-   "minutes_left": 2.75,
-   "outcome": "yes",
-   "placed": "2026-12-21T23:12:41Z",
-   "price": 0.98,
-   "queue": 251.16,
-   "series": "KXUSDCAD15M",
-   "shares": 10,
-   "side": "yes",
-   "spot_z": null,
-   "strike": 1.43679,
-   "ticker": "KXUSDCAD15M-26DEC211815-30",
-   "title": "USD/CAD price up in next 15 mins? (Target price: 1.43679)"
   },
   "KXUSDCAD15M-26DEC211900-30": {
    "ask": 0.99,
