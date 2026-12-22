@@ -314,6 +314,12 @@
       "source": "ktrump",
       "rules": "trump_week_k"
     },
+    "openrouter_week": {
+      "label": "UNTESTED (added 2026-12-22, Jan: 'Yes, paper card'). Which AI lab gets used most on OpenRouter, on Kalshi: Kalshi's weekly 'Anthropic / OpenAI / Google / DeepSeek ... market share this week? Above X%' ladders. On the first day of the week (144+ hours before the close), every rung whose real Yes offer is 15-85c with at most 15c between buy and sell: buys about $10 of Yes and holds to the result. History +$40.36 per $100 on 239 bets (11 weeks, found by looking); written-down re-check on 4 fresh weeks +$167.59 on 89 bets, 3 of 4 weeks ahead, but about $0 counting one more unseen week (backtest/aim_use.md). Real order-book fills. $500 paper, no refills",
+      "start_cash": 500,
+      "source": "kshare",
+      "rules": "openrouter_week"
+    },
     "tennis_set_w": {
       "label": "UNTESTED (added 2026-11-23). Tennis, women's main tour, on Kalshi: when a player has just won the first set and still costs 50c to under 80c, buys up to $25 of her and holds to the end of the match. Looks once per match, right after set 1. History: +$6.96 per $100 on 1,402 bets, about 7 in 10 win; found by looking, and it only works at the price shown, not 2c higher (backtest/tennis.md). Real order-book fills. $300 paper, no refills",
       "start_cash": 300,
@@ -2296,6 +2302,30 @@
       "usd_per_bet": 25,
       "min_usd": 5,
       "min_usd_note": "Skip when less than $5 is on offer at a price that fits.",
+      "scan_minutes": 55
+    },
+    "openrouter_week": {
+      "why": "2026-12-22 (Research AI, tech and app bets thread, Jan picked 'Yes, paper card'). aim.py use (backtest/aim_use.md): Yes at 15-85c on the first day of the week on Kalshi's OpenRouter lab-share ladders made +$40.36 per $100 on 239 bets in 11 weeks (found by looking, one week made half). Rule written down 22 Nov, scored once 22 Dec on the 4 weeks ending 30 Nov-21 Dec: +$167.59 on 89 bets at $10, 3 of 4 weeks ahead (passed); the week ending 23 Nov, also unseen, lost $157. Answers inside a week are linked: count weeks, not bets. Results come up to a week after the close. Claude's track, rule frozen (changing it resets the test).",
+      "series": [
+        "KXANTHSHARE",
+        "KXOPENSHARE",
+        "KXGOOGSHARE",
+        "KXDEEPSHARE",
+        "KXBABASHARE",
+        "KXTENCENTSHARE",
+        "KXZAISHARE",
+        "KXXIAOMISHARE",
+        "KXSTEALTHSHARE",
+        "KXMISTRALSHARE",
+        "KXMETASHARE"
+      ],
+      "min_hours_left": 144,
+      "ask_band": [
+        0.15,
+        0.85
+      ],
+      "max_spread": 0.15,
+      "usd_per_bet": 10,
       "scan_minutes": 55
     },
     "tennis_set_w": {
