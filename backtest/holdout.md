@@ -163,3 +163,22 @@ PROTOCOL 5 bar (ahead, luck-range low end above -$5 per $100): FAIL
 - cs2_fav_day_b: 28 bets, 28 separate, per $100 11.68, luck range -0.92 to 24.29, verdict Ahead, but could be luck, bar PASS
 - combo_moving: 282 bets, 223 separate, per $100 -5.02, luck range -20.94 to 10.9, verdict Behind, but could be bad luck, bar FAIL
 
+
+## Notes written after the score (22 Dec), nothing above was changed
+
+- **Data:** Polymarket retired the CLOB price-history address on about 21 Dec (HTTP 410, "CLOB price history has been
+  retired"). Every history here comes from the new data-api `/v2/prices-history` (`backtest.v2_history`): 12-hour
+  steps over a market's life, hourly near the end, the same shape as before. Gamma's event lists now refuse 100 a
+  page, so `ideas.fetch_events` reads 50. The data check (`holdout21.py check`, counts only) found every sports end day
+  read, every draw and CS2 market with a history, 3,447 trade lists for boring / crypto No, none cut short.
+- **A plumbing test on in-sample data first** (`HO_DRY=1`, probe `btho_dry`): the new scorers gave crypto No +$6.95 on
+  115 bets and boring No +$5.45 on 101, the history numbers exactly.
+- **mention_no and panic_fade_10c are too thin to read:** `btholdout` uses the main cache (final volume $20k+),
+  which held 3 mention events and 4 panic trades in six weeks.
+- **soccer_draw's pass is flattered by its game list.** The census sports list only has games whose draw traded
+  $3,000+ in total, counted after the game. A level game's draw trades a lot while it is played, so a high final volume
+  partly tells you the result. Our live paper soccer_draw bets since 10 Nov (`holdout21.py diag`, probe `btho_diag`),
+  split by that final volume: not in the list (under $3,000) 254 bets, 48 draws where the prices said 67, -$32.19 per
+  $100; $3k-10k 313 bets, -$16.82; $10k-50k 358 bets, +$25.28; $50k+ 204 bets, 75 draws where the prices said 50,
+  +$45.96. All live bets together: +$3.11 per $100. The same list sat behind the first +$5.60, so that number was
+  flattered too. `cs2_fav_day` uses the same list, so its small pass may be flattered as well.

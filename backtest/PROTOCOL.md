@@ -37,6 +37,7 @@ strategy doesn't beat those twins, the "edge" is in the band or the exits, not t
    **2026-12-21** the `btholdout` probe scores the pre-registered tests below, once (it refreshes the
    cache first). Its log is committed as `backtest/holdout.md`; once that file exists, `btholdout` refuses to run again. No rule changes between now and then for these tests, and don't rerun `calib.py` or `backtest.py` slices about
    mention markets or panic fades on data past 2026-11-10 before then (those tools don't hold the holdout back).
+   **Used 2026-12-22 02:18 UTC** (`holdout21.py score`, all seven rules once): result and notes in `backtest/holdout.md`.
 
 ## 5. Pre-registered holdout tests (fixed now)
 
