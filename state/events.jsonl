@@ -143635,3 +143635,4 @@
 {"pnl": 0.8, "price": 0.92, "shares": 10.0, "side": "no", "ticker": "KXNFL1QTOTAL-26DEC21NEKC-15", "track": "kalshi_patient", "ts": "2026-12-22T04:16:43Z", "type": "kpatient_result"}
 {"pnl": 0.3748, "price": 0.96, "shares": 9.37, "side": "no", "ticker": "KXNFLTEAMFIRSTTD-26DEC21NEKC-KC-PMAHOMES15", "track": "kalshi_patient", "ts": "2026-12-22T04:16:43Z", "type": "kpatient_result"}
 {"pnl": 0.4, "price": 0.96, "shares": 10.0, "side": "no", "ticker": "KXNFLTEAMFIRSTTD-26DEC21NEKC-NE-CKINER9", "track": "kalshi_patient", "ts": "2026-12-22T04:16:43Z", "type": "kpatient_result"}
+{"filled": 10.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXLOWTDEN-26DEC21-B34.5", "track": "kalshi_patient", "ts": "2026-12-22T04:22:29Z", "type": "kpatient_fill"}
