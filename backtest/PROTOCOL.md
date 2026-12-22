@@ -76,6 +76,10 @@ Written before the result, from `backtest/kcdepth.md` (probe `btkcdepth`, run 42
   so at scoring time **every** closed bet is re-scored on its real trade tape with the fixed rule (probe
   `big_kalshi`, the "$10" row), and that number is the one compared with +$0.22. Pass bar unchanged.
 
+- **Result (written down 2026-12-22): PASS.** The 2,500th closed bet came in on 1 Dec 02:17 UTC: 14 lost, +$118.02,
+  **+$0.48 per $100**. The official tape re-score was not run, but it can't change the pass: only 119 bets closed before
+  the fill fix, and with all their wins counted as $0 it is still +$0.43. Bets 2,501-4,648 (to 21 Dec): 19 lost, -$1.72.
+
 ## 5c. Pre-registered live test: paper combo quoter (fixed 2026-11-11, Jan's OK)
 
 Written before the first live request (`quoter/`, `backtest/combos.md`). Rules are in `quoter/quoter.py` RULES; a

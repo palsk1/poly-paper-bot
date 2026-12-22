@@ -24,6 +24,43 @@ stopped by their loss caps); the combo "house" listener runs on paper on its own
 - A strategy only gets the money if we're about 90% sure it really makes money (Jan's line).
 - "Keep your money" is a fine answer. Losing $300 on a lucky-looking fake is not.
 
+## Fresh-eyes review, ten days before the decision (22 Dec)
+
+Second full read, after the one of 30 Nov (next section). Numbers from the real bots' notebooks and `state/`, 21 Dec evening.
+
+1. **Nothing is ready for the $300-500 on 1 Jan.** Against the locked checklist:
+   - `kc_maker_safe` **passed its locked test** (check 1), which nobody had written down: the first 2,500 bets, done
+     1 Dec, made +$0.48 per $100 (bar +$0.22). Even if all 118 winners from before the 10 Nov fill fix count as $0 it is
+     +$0.43, so the official re-score can't change the pass. But the next 2,148 bets made **-$1.72 in total**, and its
+     worst case is below $0 (check 4 fails).
+   - The real crypto bot: 4,458 bets, 21 lost, **+$57.68** (+$0.23 per $100, luck range +$0.01 to +$0.42). To 5 Dec:
+     5 lost of 2,112, +$50.90. Since 6 Dec: 16 lost of 2,346, **+$6.79**. It breaks even at
+     about 1 loss in 139 and had 1 in 147. So it has earned about nothing for two weeks. Bad patch or faded lead: can't tell yet.
+   - Combo house, `kalshi_patient`: failing (below). Everything else has no locked test or too few bets.
+   - Advice: keep the real bots small, put no new money in on 1 Jan, look again after about 2,000 more real bids.
+2. **The crypto bot's total stop can't fire.** It stops at -$20 counted from the start, but it stands at +$57.68 with
+   $50.26 in its part of the account: it would have to lose $77.68. Proposed to Jan: stop when it is $20 below today's level.
+3. **The pause alert was never merged** (poly-live-logs PR 4, 12 Dec). Jan asked "no buys?" again on 20 Dec for that reason.
+4. **`state/tracks.json` was 77 MB and grew about 2.8 MB a day; GitHub refuses 100 MB**, so the paper bot would have
+   stopped saving around New Year. Fixed in this PR: saved without blank space, 52 MB, nothing removed. That lasts to
+   about mid-January; old finished bets must move to an archive file before then.
+5. **The 21 Dec holdout had no owner.** Seven rules get their one fresh look (Calendar). Data first, then score once. **Done 22 Dec** (see the top line and `backtest/holdout.md`).
+6. **Combo house: the 21 Dec re-check failed, no real money.** The 3-6 leg card was +$0.79 per $100 on 3-13 Dec and
+   **-$3.77** on 14-21 Dec (4,777 parlays); its $300 pot is down $165.58. Rule set on 14 Dec: above +$1.00 and the last
+   week ahead, else drop it from the money talk. The main rule is -$1.84 per $100 on 30,106, "Losing".
+7. **Bitcoin 5-minute seller: about $0 on 12 fresh days.** +$10.85 on $17,446; without 17 Dec (+$118.87) it is -$108.
+   The slower copy lost. `sport_bid`: -$109.66 on 90 bids, too early but a bad start.
+8. **Cards due 21 Dec (since 7 Dec, $10 bids):** temperature +$20.19 (460 bets, 7 lost) and its slow twin +$13.09 are the
+   only ones that also gained in the bad week from 14 Dec, so they may spread the risk. Could still be luck (range -$0.56
+   to +$1.32 per $100), and the paper pot had up to $445 out at once. Oil -$6.64, oil at 2.6 +$3.80, gas +$16.47 but
+   -$54.52 since 14 Dec: nothing to act on.
+9. **Real fx bot: -$3.99 on 505 bets, 9 lost.** Currencies -$6.57, gold and silver +$2.58. Too few to judge.
+10. **Loose ends.** 27 research PRs are open here, so their lessons are missing from this page. PR 314 (paper card without
+    98-99c bids, Jan: "Sure") is among them, so the 26 Dec comparison has nothing to compare. The 08:14 morning report
+    can't see the real bots, because their logs moved to the private repo. No record of a test withdrawal from Kalshi
+    (proposed 30 Nov). For check 5: a list dated 16 Nov doesn't name Sweden among Kalshi's closed countries, but the EU
+    regulator ESMA said in September that Kalshi lacks EU permission and asked why not all EU countries are blocked.
+
 ## Fresh-eyes review of the whole project (30 Nov)
 
 A full read of the repo, the real bots' logs and the shared folder, one month before the decision. Ranked by how much it matters.
@@ -273,7 +310,7 @@ A strategy gets real money only if **every** answer is yes:
 | 23 Nov | Gas-price recorder scored (who reads AAA first). **Scored 27 Nov: dead** (market 3-5 times sharper, `backtest/gasrec.md`) |
 | late Nov | Fast Kalshi bot first look |
 | from 22 Nov | **Real-money bots** (`live/`): Kalshi kc_maker_safe_usd $4 bids, Polymarket soccer_draw half the signals, each compared with its paper twin |
-| about 1 Dec | **kc_maker_safe locked test** (2,500 bets). Order book shapes recheck |
+| about 1 Dec (**passed**, +$0.48 per $100, written down 22 Dec; about $0 since) | **kc_maker_safe locked test** (2,500 bets). Order book shapes recheck |
 | 21 Dec | **Holdout, scored once** (done 22 Dec, `backtest/holdout.md`): crypto No, boring No, the model and mention_no failed; panic fade (4 trades) and CS2 passed thinly; draws passed but the game list leaks the result |
 | about 23 Dec | **Bitcoin 5-minute seller paper card `btc5_seller`** (since 9 Dec, Jan: "Yes to bitcoin"): first look after 2 weeks of days nobody picked; still ahead, and not only on 2-3 big days? Then Jan decides on a tiny real test |
 | 21 Dec | **OpenRouter share ladders, first-day Yes**: free re-check on 4 fresh weeks (`backtest/aim_use.md`, run probe `aim_kall-use`, then `python3 aim.py use`) |
@@ -281,6 +318,7 @@ A strategy gets real money only if **every** answer is yes:
 | next Starship flights (Flight 16 not before about 10 Dec) | **Starship date ladders**: free re-check of "No where Yes is 2-50c" (`backtest/dates.md`, probe `dl_fetch`, then `python3 dates.py report`) |
 | Saturdays 28 Nov-26 Dec | **Kalshi album ladders, Yes at 10-90c 36 h before close**: free re-check on about 8-10 new albums (`backtest/music.md`, `python3 music.py run`); if still ahead, ask Jan about a small paper track |
 | 1 Jan 2027 | arb pays out. `kalshi_patient` and combo house locked tests (combo house earlier if it reaches 1,000 bets). **Money decision** |
+| before about 15 Jan | **Move old finished bets out of `state/tracks.json`** into an archive file (GitHub refuses files over 100 MB) |
 | late Jan | Next GDP release (GDPNow vs Kalshi, only 19 past releases, too few to judge) |
 
 ## Big lessons so far
