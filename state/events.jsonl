@@ -146780,3 +146780,7 @@
 {"fee": 0.0014, "outcome": "No", "price": 0.971, "shares": 5, "title": "Will the price of Solana be above $65 on December 23?", "token": "550005160554667005944439908905632149666527163142153786806080522935032872961", "track": "endgame_sell98", "ts": "2026-12-22T21:37:23Z", "type": "paper_buy"}
 {"filled": 10.0, "price": 0.93, "side": "no", "through": true, "ticker": "KXNHLAST-26DEC22VGKANA-VGKIBARBASHEV49-2", "track": "kalshi_patient", "ts": "2026-12-22T21:37:31Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.97, "side": "no", "through": true, "ticker": "KXNHLFIRSTGOAL-26DEC22LAMIN-MINMSHABANOV49", "track": "kalshi_patient", "ts": "2026-12-22T21:37:31Z", "type": "kpatient_fill"}
+{"minutes_left": 2.98, "price": 0.989, "queue": 1579.0, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC221645-45", "track": "kc_maker", "ts": "2026-12-22T21:42:02Z", "type": "kmaker_order"}
+{"minutes_left": 2.98, "price": 0.989, "queue": 1579.0, "shares": 4, "side": "yes", "ticker": "KXETH15M-26DEC221645-45", "track": "kc_maker_pct", "ts": "2026-12-22T21:42:02Z", "type": "kmaker_order"}
+{"minutes_left": 2.98, "price": 0.997, "queue": 1507.46, "shares": 10, "side": "yes", "ticker": "KXNEAR15M-26DEC221645-45", "track": "kc_maker_safe_usd_new", "ts": "2026-12-22T21:42:03Z", "type": "kmaker_order"}
+{"minutes_left": 2.98, "price": 0.995, "queue": 155.28, "shares": 10, "side": "yes", "ticker": "KXZEC15M-26DEC221645-45", "track": "kc_maker_safe_usd_new", "ts": "2026-12-22T21:42:04Z", "type": "kmaker_order"}
