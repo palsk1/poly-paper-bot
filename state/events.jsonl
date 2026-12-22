@@ -142638,3 +142638,15 @@
 {"filled": 10.0, "price": 0.94, "side": "no", "through": true, "ticker": "KXNFLPASSTDSPROT-26DEC21NEKC-KCPMAHOMES15-4", "track": "kalshi_patient", "ts": "2026-12-22T00:32:07Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXNFLTEAMFIRSTTD-26DEC21NEKC-NE-CKINER9", "track": "kalshi_patient", "ts": "2026-12-22T00:32:07Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.97, "side": "no", "through": true, "ticker": "KXNHLGOAL-26DEC21UTAVAN-VANLSCHENN2-1", "track": "kalshi_patient", "ts": "2026-12-22T00:32:07Z", "type": "kpatient_fill"}
+{"outcome": "No", "pnl": 0.8926, "price": 1.0, "reason": "resolved", "title": "Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026?", "token": "1346345577809079142993411305141053857513640961275533987856291984449388675841", "track": "postcount_no", "ts": "2026-12-22T00:41:26Z", "type": "paper_close"}
+{"minutes_left": 2.17, "price": 0.982, "queue": 93.0, "shares": 10, "side": "no", "ticker": "KXBNB15M-26DEC211945-45", "track": "kc_maker", "ts": "2026-12-22T00:42:49Z", "type": "kmaker_order"}
+{"minutes_left": 2.17, "price": 0.982, "queue": 93.0, "shares": 4, "side": "no", "ticker": "KXBNB15M-26DEC211945-45", "track": "kc_maker_pct", "ts": "2026-12-22T00:42:50Z", "type": "kmaker_order"}
+{"minutes_left": 2.17, "price": 0.982, "queue": 93.0, "shares": 10, "side": "no", "ticker": "KXBNB15M-26DEC211945-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-22T00:42:50Z", "type": "kmaker_order"}
+{"minutes_left": 2.17, "price": 0.997, "queue": 0, "shares": 10, "side": "no", "ticker": "KXDOGE15M-26DEC211945-45", "track": "kc_maker", "ts": "2026-12-22T00:42:51Z", "type": "kmaker_order"}
+{"minutes_left": 2.17, "price": 0.997, "queue": 0, "shares": 10, "side": "no", "ticker": "KXDOGE15M-26DEC211945-45", "track": "kc_maker_mid", "ts": "2026-12-22T00:42:51Z", "type": "kmaker_order"}
+{"minutes_left": 2.17, "price": 0.997, "queue": 0, "shares": 4, "side": "no", "ticker": "KXDOGE15M-26DEC211945-45", "track": "kc_maker_pct", "ts": "2026-12-22T00:42:51Z", "type": "kmaker_order"}
+{"minutes_left": 2.17, "price": 0.997, "queue": 0, "shares": 10, "side": "no", "ticker": "KXDOGE15M-26DEC211945-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-22T00:42:52Z", "type": "kmaker_order"}
+{"minutes_left": 2.17, "price": 0.982, "queue": 0, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC211945-45", "track": "kc_maker", "ts": "2026-12-22T00:42:53Z", "type": "kmaker_order"}
+{"minutes_left": 2.17, "price": 0.982, "queue": 0, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC211945-45", "track": "kc_maker_mid", "ts": "2026-12-22T00:42:54Z", "type": "kmaker_order"}
+{"minutes_left": 2.17, "price": 0.982, "queue": 0, "shares": 4, "side": "no", "ticker": "KXXRP15M-26DEC211945-45", "track": "kc_maker_pct", "ts": "2026-12-22T00:42:54Z", "type": "kmaker_order"}
+{"minutes_left": 2.17, "price": 0.982, "queue": 0, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC211945-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-22T00:42:54Z", "type": "kmaker_order"}
