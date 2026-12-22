@@ -428,7 +428,10 @@ def score():
     print("\n===== FULL holdout.md =====\n" + open(LOCK).read())
 
 
+CMDS = {"events": fetch_events, "sports": fetch_sports, "cs2": fetch_cs2, "tapes": fetch_tapes, "check": check, "hprobe": hprobe,
+     "a": lambda: (bt.fetch(), fetch_events(), fetch_cs2(), fetch_tapes()), "b": lambda: (fetch_sports(), check()),
+     "score": score}
+
+
 if __name__ == "__main__":
-    cmd = sys.argv[1] if len(sys.argv) > 1 else "check"
-    {"events": fetch_events, "sports": fetch_sports, "cs2": fetch_cs2, "tapes": fetch_tapes, "check": check, "hprobe": hprobe,
-     "score": score}[cmd]()
+    CMDS[sys.argv[1] if len(sys.argv) > 1 else "check"]()

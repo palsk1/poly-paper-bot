@@ -182,20 +182,38 @@ def hist_points(res):
     return out
 
 
+def v2_history(tok, **prm):
+    """Data API /v2/prices-history (CLOB /prices-history answers HTTP 410 since about 21 Dec 2026: "CLOB price history
+    has been retired"). One outcome token, every page. Same (t, p) points as hist_points."""
+    out, cur = [], None
+    for _ in range(50):
+        q = dict(prm, token_id=tok)
+        if cur:
+            q["cursor"] = cur
+        res = bot.http_json(f"{bot.DATA}/v2/prices-history", q)
+        out += hist_points(res)
+        pg = (res.get("pagination") or {}) if isinstance(res, dict) else {}
+        cur = pg.get("next_cursor") if pg.get("has_more") else None
+        if not cur:
+            break
+    return out
+
+
 def fetch_history(mk):
     """Price of outcome 0: twice a day over its life, hourly from 2 days before the end date to 12 days after."""
     tok = mk["toks"][0]
     floor_t = ts(dt.datetime.fromisoformat(START).replace(tzinfo=UTC)) - 10 * 86400
     pts = []
     try:
-        pts += hist_points(bot.http_json(f"{C}/prices-history", {"market": tok, "interval": "max", "fidelity": 720}))
+        pts += v2_history(tok, interval="max", bucket_seconds=43200)
     except Exception as e:
         print(f"  12h history failed {mk['id']}: {e}")
     s = mk["end"] - 2 * 86400
     e = min(mk["closed_t"] or ts(bot.now()), mk["end"] + 12 * 86400, ts(bot.now()))
     if e > s:
         try:
-            pts += hist_points(bot.http_json(f"{C}/prices-history", {"market": tok, "startTs": s, "endTs": e, "fidelity": 60}))
+            h = v2_history(tok, start=int(s), end=int(e), bucket_seconds=3600)
+            pts += h or v2_history(tok, start=int(s), end=int(e))      # empty = no hourly grid kept: take the densest one
         except Exception as ex:
             print(f"  hourly history failed {mk['id']}: {ex}")
     return mk["id"], squeeze(pts, floor_t)
@@ -1093,8 +1111,7 @@ if __name__ == "__main__":
         __import__("ideas").drill(cmd[len("btideasdrill_"):])
         sys.exit(0)
     if cmd.startswith("btho_"):  # the 21 Dec holdout in two clean steps: fetch/check, then score once (holdout21.py)
-        __import__("holdout21").__dict__[{"events": "fetch_events", "sports": "fetch_sports", "cs2": "fetch_cs2",
-                                          "tapes": "fetch_tapes", "check": "check", "score": "score", "hprobe": "hprobe"}[cmd[5:]]]()
+        __import__("holdout21").CMDS[cmd[5:]]()
         sys.exit(0)
     if cmd.startswith("btcheck") or cmd == "btholdout":  # sanity checks of this backtester (btcheck.py)
         sys.argv[1] = {"btcheck": "run", "btcheckself": "selftest", "btholdout": "holdout"}.get(cmd, cmd)
