@@ -147845,3 +147845,6 @@
 {"filled": 10.0, "pnl": 0.06, "price": 0.994, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC222200-00", "track": "kc_maker_mid_fast", "ts": "2026-12-23T03:03:34Z", "type": "kmaker_fill"}
 {"filled": 10.0, "price": 0.93, "side": "yes", "through": true, "ticker": "KXGOLDH-26DEC2222-T3597.99", "track": "kalshi_patient", "ts": "2026-12-23T03:03:35Z", "type": "kpatient_fill"}
 {"pnl": 0.39, "price": 0.96, "shares": 10.0, "side": "no", "ticker": "KXNCAAMBGAME-26DEC22BRYGMU-BRY", "track": "kalshi_patient", "ts": "2026-12-23T03:03:35Z", "type": "kpatient_result"}
+{"outcome": "Raptors", "pnl": -2.5625, "price": 0.0, "reason": "resolved", "title": "Raptors vs. Wizards", "token": "672061393911508492384418364414428279009443591377680532154373852291231907840", "track": "w_0x448861", "ts": "2026-12-23T03:05:54Z", "type": "paper_close"}
+{"outcome": "Raptors", "pnl": -2.5625, "price": 0.0, "reason": "resolved", "title": "Raptors vs. Wizards", "token": "672061393911508492384418364414428279009443591377680532154373852291231907840", "track": "wb_0x448861", "ts": "2026-12-23T03:05:54Z", "type": "paper_close"}
+{"pnl": 0.7, "price": 0.93, "shares": 10.0, "side": "yes", "ticker": "KXGOLDH-26DEC2222-T3597.99", "track": "kalshi_patient", "ts": "2026-12-23T03:07:44Z", "type": "kpatient_result"}
