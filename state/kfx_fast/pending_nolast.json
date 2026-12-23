@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-23T03:29:13Z",
- "last_window": "2026-12-23T03:30:00Z",
- "looks": 54065,
+ "last_look": "2026-12-23T03:44:07Z",
+ "last_window": "2026-12-23T03:45:00Z",
+ "looks": 54092,
  "orders": {
   "KXAUDUSD15M-26DEC222030-30": {
    "ask": 0.99,
@@ -66,26 +66,26 @@
    "ticker": "KXAUDUSD15M-26DEC222230-30",
    "title": "AUD/USD price up in next 15 mins? (Target price: 0.64983)"
   },
-  "KXGBPUSD15M-26DEC221945-30": {
+  "KXAUDUSD15M-26DEC222245-30": {
    "ask": 0.99,
-   "bid": 0.98,
-   "close": "2026-12-23T00:45:00Z",
+   "bid": 0.97,
+   "close": "2026-12-23T03:45:00Z",
    "cost": 9.8,
    "fast": true,
-   "front": false,
-   "kalshi_z": 2.32,
-   "minutes_left": 5.06,
+   "front": true,
+   "kalshi_z": 2.31,
+   "minutes_left": 2.43,
    "outcome": "no",
-   "placed": "2026-12-23T00:40:21Z",
+   "placed": "2026-12-23T03:42:34Z",
    "price": 0.98,
-   "queue": 244.3,
-   "series": "KXGBPUSD15M",
+   "queue": 0,
+   "series": "KXAUDUSD15M",
    "shares": 10,
    "side": "no",
    "spot_z": null,
-   "strike": 1.27918,
-   "ticker": "KXGBPUSD15M-26DEC221945-30",
-   "title": "GBP/USD price up in next 15 mins? (Target price: 1.27918)"
+   "strike": 0.64958,
+   "ticker": "KXAUDUSD15M-26DEC222245-30",
+   "title": "AUD/USD price up in next 15 mins? (Target price: 0.64958)"
   },
   "KXGOLD15M-26DEC222015-15": {
    "ask": 0.985,
@@ -254,6 +254,27 @@
    "strike": 1321.677,
    "ticker": "KXPLATINUM15M-26DEC222115-15",
    "title": "Platinum price up in next 15 mins? (Target Price: $1,321.677)"
+  },
+  "KXPLATINUM15M-26DEC222245-45": {
+   "ask": 0.99,
+   "bid": 0.98,
+   "close": "2026-12-23T03:45:00Z",
+   "cost": 9.8,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.56,
+   "minutes_left": 3.51,
+   "outcome": "no",
+   "placed": "2026-12-23T03:41:41Z",
+   "price": 0.98,
+   "queue": 4500.33,
+   "series": "KXPLATINUM15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 1317.046,
+   "ticker": "KXPLATINUM15M-26DEC222245-45",
+   "title": "Platinum price up in next 15 mins? (Target Price: $1,317.046)"
   },
   "KXSILVER15M-26DEC222015-15": {
    "ask": 0.976,
