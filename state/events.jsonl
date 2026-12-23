@@ -148923,3 +148923,5 @@
 {"filled": 10.0, "pnl": 0.32, "price": 0.968, "side": "no", "through": true, "ticker": "KXETH15M-26DEC230345-45", "track": "kc_maker_mid_fast", "ts": "2026-12-23T08:46:39Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.3, "price": 0.97, "side": "yes", "through": true, "ticker": "KXDOGE15M-26DEC230345-45", "track": "kc_maker_mid_fast", "ts": "2026-12-23T08:46:39Z", "type": "kmaker_fill"}
 {"filled": 3.0, "pnl": 0.078, "price": 0.974, "side": "yes", "through": true, "ticker": "KXDOGE15M-26DEC230345-45", "track": "kc_maker_pct", "ts": "2026-12-23T08:46:39Z", "type": "kmaker_fill"}
+{"fee": 0.005, "outcome": "No", "price": 0.888, "shares": 5, "title": "Will Bitcoin reach $55,000 by December 31, 2026?", "token": "94586320697265937650127528050007810529599879638787434137846003326158065021786", "track": "w_tokor", "ts": "2026-12-23T08:50:43Z", "type": "paper_buy"}
+{"fee": 0.005, "outcome": "No", "price": 0.888, "shares": 5, "title": "Will Bitcoin reach $55,000 by December 31, 2026?", "token": "94586320697265937650127528050007810529599879638787434137846003326158065021786", "track": "wb_tokor", "ts": "2026-12-23T08:50:44Z", "type": "paper_buy"}
