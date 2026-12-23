@@ -1,29 +1,8 @@
 {
- "last_look": "2026-12-23T05:59:01Z",
- "last_window": "2026-12-23T06:00:00Z",
- "looks": 38162,
+ "last_look": "2026-12-23T06:14:10Z",
+ "last_window": "2026-12-23T06:15:00Z",
+ "looks": 38189,
  "orders": {
-  "KXAUDUSD15M-26DEC222215-30": {
-   "ask": 0.98,
-   "bid": 0.96,
-   "close": "2026-12-23T03:15:00Z",
-   "cost": 9.7,
-   "fast": true,
-   "front": true,
-   "kalshi_z": 2.32,
-   "minutes_left": 3.44,
-   "outcome": "no",
-   "placed": "2026-12-23T03:11:35Z",
-   "price": 0.97,
-   "queue": 0,
-   "series": "KXAUDUSD15M",
-   "shares": 10,
-   "side": "no",
-   "spot_z": null,
-   "strike": 0.65012,
-   "ticker": "KXAUDUSD15M-26DEC222215-30",
-   "title": "AUD/USD price up in next 15 mins? (Target price: 0.65012)"
-  },
   "KXAUDUSD15M-26DEC222230-30": {
    "ask": 0.99,
    "bid": 0.98,
@@ -128,27 +107,6 @@
    "strike": 1.27617,
    "ticker": "KXGBPUSD15M-26DEC230015-30",
    "title": "GBP/USD price up in next 15 mins? (Target price: 1.27617)"
-  },
-  "KXGOLD15M-26DEC222215-15": {
-   "ask": 0.998,
-   "bid": 0.997,
-   "close": "2026-12-23T03:15:00Z",
-   "cost": 9.97,
-   "fast": true,
-   "front": false,
-   "kalshi_z": 2.44,
-   "minutes_left": 1.88,
-   "outcome": "no",
-   "placed": "2026-12-23T03:13:19Z",
-   "price": 0.997,
-   "queue": 1834.86,
-   "series": "KXGOLD15M",
-   "shares": 10,
-   "side": "no",
-   "spot_z": null,
-   "strike": 3607.1,
-   "ticker": "KXGOLD15M-26DEC222215-15",
-   "title": "Gold price up in next 15 mins? (Target Price: $3,607.10)"
   },
   "KXGOLD15M-26DEC222300-00": {
    "ask": 0.998,
@@ -297,26 +255,26 @@
    "ticker": "KXGOLD15M-26DEC230100-00",
    "title": "Gold price up in next 15 mins? (Target Price: $3,590.91)"
   },
-  "KXSILVER15M-26DEC222215-15": {
+  "KXGOLD15M-26DEC230115-15": {
    "ask": 0.998,
    "bid": 0.997,
-   "close": "2026-12-23T03:15:00Z",
+   "close": "2026-12-23T06:15:00Z",
    "cost": 9.97,
    "fast": true,
    "front": false,
-   "kalshi_z": 2.45,
-   "minutes_left": 1.88,
+   "kalshi_z": 2.46,
+   "minutes_left": 2.34,
    "outcome": "no",
-   "placed": "2026-12-23T03:13:21Z",
+   "placed": "2026-12-23T06:12:59Z",
    "price": 0.997,
-   "queue": 99.07,
-   "series": "KXSILVER15M",
+   "queue": 4470.79,
+   "series": "KXGOLD15M",
    "shares": 10,
    "side": "no",
    "spot_z": null,
-   "strike": 41.581,
-   "ticker": "KXSILVER15M-26DEC222215-15",
-   "title": "Silver price up in next 15 mins? (Target Price: $41.581)"
+   "strike": 3596.38,
+   "ticker": "KXGOLD15M-26DEC230115-15",
+   "title": "Gold price up in next 15 mins? (Target Price: $3,596.38)"
   },
   "KXSILVER15M-26DEC222230-30": {
    "ask": 0.998,
@@ -422,6 +380,27 @@
    "strike": 40.988,
    "ticker": "KXSILVER15M-26DEC230100-00",
    "title": "Silver price up in next 15 mins? (Target Price: $40.988)"
+  },
+  "KXSILVER15M-26DEC230115-15": {
+   "ask": 0.997,
+   "bid": 0.995,
+   "close": "2026-12-23T06:15:00Z",
+   "cost": 9.95,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.51,
+   "minutes_left": 3.4,
+   "outcome": "no",
+   "placed": "2026-12-23T06:11:52Z",
+   "price": 0.995,
+   "queue": 4219.26,
+   "series": "KXSILVER15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 41.148,
+   "ticker": "KXSILVER15M-26DEC230115-15",
+   "title": "Silver price up in next 15 mins? (Target Price: $41.148)"
   },
   "KXUSDCAD15M-26DEC222245-30": {
    "ask": 0.99,
@@ -569,6 +548,27 @@
    "strike": 161.684,
    "ticker": "KXUSDJPY15M-26DEC230100-30",
    "title": "USD/JPY price up in next 15 mins? (Target price: 161.684)"
+  },
+  "KXUSDJPY15M-26DEC230115-30": {
+   "ask": 0.99,
+   "bid": 0.98,
+   "close": "2026-12-23T06:15:00Z",
+   "cost": 9.8,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.54,
+   "minutes_left": 2.88,
+   "outcome": "no",
+   "placed": "2026-12-23T06:12:36Z",
+   "price": 0.98,
+   "queue": 198.37,
+   "series": "KXUSDJPY15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 161.718,
+   "ticker": "KXUSDJPY15M-26DEC230115-30",
+   "title": "USD/JPY price up in next 15 mins? (Target price: 161.718)"
   }
  }
 }
