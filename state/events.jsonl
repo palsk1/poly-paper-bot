@@ -149103,3 +149103,5 @@
 {"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC230430-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-23T09:31:47Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "no", "through": false, "ticker": "KXETH15M-26DEC230430-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-23T09:31:47Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC230430-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-23T09:31:47Z", "type": "kmaker_fill"}
+{"cost": 4.1074, "title": "Will the price of Ethereum be above $1,600 on December 27?", "token": "853805980626765622697753156904700256764203706925931302074542854933995061249", "track": "crypto_no", "ts": "2026-12-23T09:40:29Z", "type": "skip_no_cash"}
+{"fee": 0.0415, "outcome": "Draw", "price": 0.21, "shares": 5, "title": "Will Al-Nasr Dubai CSC vs. Khor Fakkan Club end in a draw?", "token": "1034633955852700674825827041116893035500736841931220986391617142397150953728", "track": "soccer_draw", "ts": "2026-12-23T09:40:34Z", "type": "paper_buy"}
