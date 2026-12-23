@@ -1,6 +1,6 @@
 {
  "alerted": {},
- "checked": "2026-12-23T00:27:40Z",
+ "checked": "2026-12-23T00:33:37Z",
  "deep_checked": "2026-12-22T05:07:10Z",
  "deep_problems": [],
  "problems": [
@@ -17,7 +17,7 @@
   {
    "key": "too_good",
    "track": "kc_maker_safe_usd_new",
-   "what": "527 finished trades and not one loss: check the fills before trusting it"
+   "what": "528 finished trades and not one loss: check the fills before trusting it"
   }
  ]
 }
