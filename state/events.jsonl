@@ -150370,3 +150370,4 @@
 {"minutes_left": 3.41, "price": 0.99, "queue": 728.87, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC231230-30", "track": "kc_maker_mid", "ts": "2026-12-23T17:26:39Z", "type": "kmaker_order"}
 {"minutes_left": 3.41, "price": 0.99, "queue": 728.87, "shares": 3, "side": "yes", "ticker": "KXSOL15M-26DEC231230-30", "track": "kc_maker_pct", "ts": "2026-12-23T17:26:39Z", "type": "kmaker_order"}
 {"minutes_left": 3.41, "price": 0.99, "queue": 728.87, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC231230-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-23T17:26:39Z", "type": "kmaker_order"}
+{"outcome": "Draw", "pnl": -1.5525, "price": 0.0, "reason": "resolved", "title": "Will OFI vs. AGS Ast\u00e9ras Tr\u00edpolis end in a draw?", "token": "1333175719332272922743853351063141323093764111940825776344155297920397082880", "track": "soccer_draw", "ts": "2026-12-23T17:29:56Z", "type": "paper_close"}
