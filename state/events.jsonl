@@ -149234,3 +149234,5 @@
 {"filled": 3.0, "pnl": 0.123, "price": 0.959, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC230530-30", "track": "kc_maker_pct", "ts": "2026-12-23T10:31:46Z", "type": "kmaker_fill"}
 {"filled": 3.0, "pnl": 0.039, "price": 0.987, "side": "no", "through": true, "ticker": "KXETH15M-26DEC230530-30", "track": "kc_maker_pct", "ts": "2026-12-23T10:31:46Z", "type": "kmaker_fill"}
 {"filled": 3.0, "pnl": 0.141, "price": 0.953, "side": "no", "through": false, "ticker": "KXSOL15M-26DEC230530-30", "track": "kc_maker_pct", "ts": "2026-12-23T10:31:46Z", "type": "kmaker_fill"}
+{"fee": 0.0053, "outcome": "No", "price": 0.88, "shares": 5, "title": "Will Bitcoin dip to $45,000 on December 23?", "token": "633744258346315121010545062559743712052228187601707908032864108612392321025", "track": "w_tokor", "ts": "2026-12-23T10:35:54Z", "type": "paper_buy"}
+{"fee": 0.0053, "outcome": "No", "price": 0.88, "shares": 5, "title": "Will Bitcoin dip to $45,000 on December 23?", "token": "633744258346315121010545062559743712052228187601707908032864108612392321025", "track": "wb_tokor", "ts": "2026-12-23T10:35:54Z", "type": "paper_buy"}
