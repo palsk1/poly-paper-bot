@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-23T08:28:58Z",
- "last_window": "2026-12-23T08:30:00Z",
- "looks": 45116,
+ "last_look": "2026-12-23T08:44:31Z",
+ "last_window": "2026-12-23T08:45:00Z",
+ "looks": 45143,
  "orders": {
   "KXBNB15M-26DEC230130-30": {
    "ask": 0.995,
@@ -171,26 +171,26 @@
    "ticker": "KXDOGE15M-26DEC230330-30",
    "title": "DOGE price up in next 15 mins? (Target Price: $0.0494648)"
   },
-  "KXETH15M-26DEC230045-45": {
-   "ask": 0.996,
-   "bid": 0.995,
-   "close": "2026-12-23T05:45:00Z",
-   "cost": 9.95,
+  "KXDOGE15M-26DEC230345-45": {
+   "ask": 0.998,
+   "bid": 0.997,
+   "close": "2026-12-23T08:45:00Z",
+   "cost": 9.97,
    "fast": true,
    "front": false,
-   "minutes_left": 2.88,
+   "minutes_left": 1.85,
    "outcome": "yes",
-   "placed": "2026-12-23T05:42:12Z",
-   "price": 0.995,
-   "queue": 1851.06,
-   "series": "KXETH15M",
+   "placed": "2026-12-23T08:43:28Z",
+   "price": 0.997,
+   "queue": 242.0,
+   "series": "KXDOGE15M",
    "shares": 10,
    "side": "yes",
-   "spot_z": 3.76,
-   "spot_z_usd": 2.57,
-   "strike": 1516.31,
-   "ticker": "KXETH15M-26DEC230045-45",
-   "title": "ETH price up in next 15 mins? (Target Price: $1,516.31)"
+   "spot_z": 3.96,
+   "spot_z_usd": 2.68,
+   "strike": 0.049553,
+   "ticker": "KXDOGE15M-26DEC230345-45",
+   "title": "DOGE price up in next 15 mins? (Target Price: $0.0495537)"
   },
   "KXETH15M-26DEC230130-30": {
    "ask": 0.994,
@@ -233,27 +233,6 @@
    "strike": 1524.33,
    "ticker": "KXETH15M-26DEC230145-45",
    "title": "ETH price up in next 15 mins? (Target Price: $1,524.33)"
-  },
-  "KXHYPE15M-26DEC230045-45": {
-   "ask": 0.996,
-   "bid": 0.995,
-   "close": "2026-12-23T05:45:00Z",
-   "cost": 9.95,
-   "fast": true,
-   "front": false,
-   "minutes_left": 3.91,
-   "outcome": "yes",
-   "placed": "2026-12-23T05:41:33Z",
-   "price": 0.995,
-   "queue": 344.06,
-   "series": "KXHYPE15M",
-   "shares": 10,
-   "side": "yes",
-   "spot_z": 3.26,
-   "spot_z_usd": 2.77,
-   "strike": 65.4794,
-   "ticker": "KXHYPE15M-26DEC230045-45",
-   "title": "HYPE price up in next 15 mins? (Target Price: $65.4794)"
   },
   "KXHYPE15M-26DEC230130-30": {
    "ask": 0.993,
