@@ -148450,3 +148450,4 @@
 {"kind": "other", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXSOLD-26DEC2317-T61.9999", "track": "kalshi_patient", "ts": "2026-12-23T06:07:09Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.94, "shares": 10, "side": "yes", "ticker": "KXNBATOTAL-26DEC23SASBKN-191", "track": "kalshi_patient", "ts": "2026-12-23T06:07:09Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.95, "shares": 10, "side": "yes", "ticker": "KXSHIBA-26DEC2317-B0.0000032", "track": "kalshi_patient", "ts": "2026-12-23T06:07:09Z", "type": "kpatient_order"}
+{"outcome": "No", "pnl": 0.8926, "price": 1.0, "reason": "resolved", "title": "Will Donald Trump post 60-79 Truth Social posts from December 18 to December 25, 2026?", "token": "914756202548700290418290781750771274552205414534799491757620010436916151041", "track": "postcount_no", "ts": "2026-12-23T06:11:07Z", "type": "paper_close"}
