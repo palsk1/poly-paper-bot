@@ -2,9 +2,9 @@
 
 Kept by `exam.py`. One line per idea. A new line is added every time an idea sits the exam (`exam.score`). Rebuild this page with `python3 exam.py ledger`.
 
-**406 ideas examined, in about 195,612 versions.** 303 dropped, 103 still being tested or waiting. **Looks real: 21.**
+**409 ideas examined, in about 195,677 versions.** 303 dropped, 106 still being tested or waiting. **Looks real: 24.**
 
-Why count: if you test 406 ideas that are all worthless, the luckiest one still looks good. With 406 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
+Why count: if you test 409 ideas that are all worthless, the luckiest one still looks good. With 409 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
 
 | Date | Idea | Versions tried | Separate bets | Per $100 | Verdict | Now | Where |
 |---|---|---|---|---|---|---|---|
@@ -414,5 +414,8 @@ Why count: if you test 406 ideas that are all worthless, the luckiest one still 
 | 2026-12-14 | Kalshi weekly re-learner (all fast markets, best of 32 settings) | 32 | 1129 | +$6.40 | Ahead, but could be luck | dropped | kroll.py |
 | 2026-12-14 | Polymarket pre-game sports bid 1c under Kalshi's middle price (xsport) | 70 | 676 | +$8.70 | Ahead, but could be luck | lead | xsport.py |
 | 2026-12-22 | Re-check 21 Dec, written down 22 Nov: OpenRouter lab share (Kalshi), Yes at 15-85c on the first day, weeks ending 30 Nov-21 Dec | 1 | 4 | +$18.83 | Too early to tell | re-check | aim.py, backtest/aim.md |
+| 2026-12-23 | real Kalshi crypto rule with a jumpiest-stretch cushion (10 min or 1 h, bar 1.8) | 60 | 10648 | +$0.50 | Looks real | open | kjump.py |
+| 2026-12-23 | real Kalshi rule on NEAR + Zcash, all days (23 Dec re-check, $25 bids) | 4 | 3205 | +$0.40 | Looks real | open | kjump.py |
+| 2026-12-23 | real Kalshi rule on NEAR + Zcash, only the days after the idea (23 Dec re-check, $25 bids) | 1 | 879 | +$0.41 | Looks real | open | kjump.py |
 
 "Per $100" is the strictest number the dig reported (real or pessimistic prices). Lines from before 2026-11-10 were filled in by hand from the reports: their verdicts are the dig's own words put into the exam's five verdicts, and their version counts are estimates.
