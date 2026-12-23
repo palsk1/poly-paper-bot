@@ -149594,3 +149594,10 @@
 {"minutes_left": 3.19, "price": 0.974, "queue": 173.28, "shares": 3, "side": "no", "ticker": "KXDOGE15M-26DEC230830-30", "track": "kc_maker_pct", "ts": "2026-12-23T13:26:50Z", "type": "kmaker_order"}
 {"minutes_left": 3.19, "price": 0.978, "queue": 673.51, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC230830-30", "track": "kc_maker", "ts": "2026-12-23T13:26:52Z", "type": "kmaker_order"}
 {"minutes_left": 3.19, "price": 0.978, "queue": 673.51, "shares": 3, "side": "no", "ticker": "KXXRP15M-26DEC230830-30", "track": "kc_maker_pct", "ts": "2026-12-23T13:26:53Z", "type": "kmaker_order"}
+{"minutes_left": 1.2, "price": 0.994, "queue": 2.0, "shares": 10, "side": "no", "ticker": "KXDOGE15M-26DEC230830-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-23T13:28:49Z", "type": "kmaker_order"}
+{"minutes_left": 1.2, "price": 0.995, "queue": 696.0, "shares": 10, "side": "no", "ticker": "KXETH15M-26DEC230830-30", "track": "kc_maker", "ts": "2026-12-23T13:28:49Z", "type": "kmaker_order"}
+{"minutes_left": 1.2, "price": 0.995, "queue": 696.0, "shares": 3, "side": "no", "ticker": "KXETH15M-26DEC230830-30", "track": "kc_maker_pct", "ts": "2026-12-23T13:28:50Z", "type": "kmaker_order"}
+{"minutes_left": 1.2, "price": 0.995, "queue": 696.0, "shares": 10, "side": "no", "ticker": "KXETH15M-26DEC230830-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-23T13:28:50Z", "type": "kmaker_order"}
+{"minutes_left": 1.2, "price": 0.998, "queue": 712.93, "shares": 10, "side": "yes", "ticker": "KXNEAR15M-26DEC230830-30", "track": "kc_maker_safe_usd_new", "ts": "2026-12-23T13:28:51Z", "type": "kmaker_order"}
+{"minutes_left": 1.2, "price": 0.998, "queue": 740.17, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC230830-30", "track": "kc_maker_mid", "ts": "2026-12-23T13:28:51Z", "type": "kmaker_order"}
+{"minutes_left": 1.2, "price": 0.998, "queue": 740.17, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC230830-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-23T13:28:52Z", "type": "kmaker_order"}
