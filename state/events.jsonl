@@ -148829,3 +148829,5 @@
 {"kind": "other", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXDIESELW-26DEC28-T4.98", "track": "kalshi_patient", "ts": "2026-12-23T08:05:18Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.92, "shares": 10, "side": "yes", "ticker": "KXHORMUZWEEKLY-26DEC27-T12", "track": "kalshi_patient", "ts": "2026-12-23T08:05:18Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXNCAAF1H-26DEC29ECUSCAR-TIE", "track": "kalshi_patient", "ts": "2026-12-23T08:05:18Z", "type": "kpatient_order"}
+{"outcome": "Yes", "pnl": 0.063, "price": 0.986, "reason": "take profit (now 99c), book", "title": "Will the price of Solana be above $55 on December 23?", "token": "573905645966601866283447912323086992237902539687493040257335811088045834240", "track": "endgame_sell98", "ts": "2026-12-23T08:13:09Z", "type": "paper_close"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXTEMPMIAH-26DEC2303-T74.99", "track": "kc_maker_temp", "ts": "2026-12-23T08:14:56Z", "type": "kmaker_fill"}
