@@ -149454,3 +149454,6 @@
 {"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXNBAWINMARGIN-26DEC23DETATL-DET21PLUS", "track": "kalshi_patient", "ts": "2026-12-23T12:02:18Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXNFLTD-26DEC27ARINO-ARIHWALLACE30-2", "track": "kalshi_patient", "ts": "2026-12-23T12:02:18Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXUSHOME-26DEC23-T415000", "track": "kalshi_patient", "ts": "2026-12-23T12:02:18Z", "type": "kpatient_order"}
+{"fee": 0.0015, "outcome": "No", "price": 0.97, "shares": 5, "title": "Will the highest temperature in Miami be between 82\u00b0F and 83\u00b0F on December 24?", "token": "1029377128453813451760336021758769498150435713069527334368676604493432882177", "track": "endgame_sell98", "ts": "2026-12-23T12:09:15Z", "type": "paper_buy"}
+{"filled": 10.0, "price": 0.92, "side": "no", "through": true, "ticker": "KXHIGHPHIL-26DEC23-B63.5", "track": "kalshi_patient", "ts": "2026-12-23T12:09:36Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.93, "side": "no", "through": true, "ticker": "KXLOWTMIA-26DEC23-B72.5", "track": "kalshi_patient", "ts": "2026-12-23T12:09:36Z", "type": "kpatient_fill"}
