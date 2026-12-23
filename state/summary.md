@@ -1,4 +1,4 @@
-# Paper bot summary - 2026-12-23T19:57:10Z
+# Paper bot summary - 2026-12-23T21:04:40Z
 
 Following **sabsabinxz** (`0xd3ecb2aee0d65622da559ff356b00e8c2e626603`). Paper money only.
 
@@ -7,37 +7,37 @@ Main tracks below; all 158 strategies (incl. the lab) are ranked at the end.
 | Track | P&L | Open | Closed (W/L) | Cash | Notes |
 |---|---|---|---|---|---|
 | arb | +3.64 | 37 | 19 (19/0) | $125.70 | locked $177.95 (+$7.05 expected); gaps found 114; mismatches 0 |
-| boring_no | +10.84 | 100 | 24 (23/1) | $29.39 | skipped (no cash) 0 |
-| claude | +4.15 | 10 | 5 (5/0) | $5.83 | refills 0; skipped (no cash) 0 |
-| crypto_no | -3.48 | 11 | 78 (64/14) | $2.67 | skipped (no cash) 645 |
-| econ_fav | +3.64 | 0 | 8 (8/0) | $53.64 | last look 2026-12-23T19:45: 0 markets near a release |
+| boring_no | +10.91 | 100 | 24 (23/1) | $29.39 | skipped (no cash) 0 |
+| claude | +4.07 | 10 | 5 (5/0) | $5.83 | refills 0; skipped (no cash) 0 |
+| crypto_no | -3.61 | 11 | 78 (64/14) | $2.67 | skipped (no cash) 646 |
+| econ_fav | +3.64 | 0 | 8 (8/0) | $53.64 | last look 2026-12-23T20:41: 0 markets near a release |
 | endgame | +4.68 | 4 | 42 (42/0) | $84.91 | skipped (no cash) 0 |
 | every_horse | +0.08 | 2 | 1 (1/0) | $90.54 | locked $9.54 (+$0.46 expected); cheap sets found 3; short payouts 0 |
 | fade_sure | +7.22 | 0 | 76 (7/69) | $32.22 | skipped (no cash) 0 |
 | favorites | -2.21 | 4 | 2 (2/0) | $2.89 | skipped (no cash) 14 |
-| kalshi_patient | -67.46 | 85 bought, 13 waiting | 2150 (2020/130) | $71.46 | 2235 of 16034 hourly orders got sold to |
-| kc_maker | +91.56 | 4 | 9717 (9581/136) | $152.39 | 9717 of 12024 orders filled; refills 0 |
+| kalshi_patient | -67.46 | 86 bought, 6 waiting | 2150 (2020/130) | $128.06 | 2236 of 16048 hourly orders got sold to |
+| kc_maker | +93.89 | 0 | 9732 (9596/136) | $193.89 | 9732 of 12043 orders filled; refills 0 |
 | kc_maker_early | -70.36 | 0 | 355 (329/26) | $129.64 | 355 of 378 orders filled; refills 1 |
-| kc_maker_fxmetal | +144.50 | 0 | 2626 (2594/32) | $244.50 | 2626 of 4341 orders filled; refills 0 |
-| kc_maker_fxmetal_core | +2.18 | 0 | 855 (842/13) | $102.18 | 855 of 1262 orders filled; refills 0 |
-| kc_maker_fxmetal_nolast | +87.19 | 0 | 1855 (1830/25) | $187.19 | 1855 of 3023 orders filled; refills 0 |
-| kc_maker_fxmetal_nosmall | +67.75 | 0 | 1616 (1597/19) | $167.75 | 1616 of 2377 orders filled; refills 0 |
-| kc_maker_mid | -113.78 | 4 | 4082 (4029/53) | $47.05 | 4082 of 5461 orders filled; refills 1 |
-| kc_maker_mid_10m_fast | +0.94 | 0 | 5646 (5439/207) | $300.94 | 5646 of 6627 orders filled; refills 2 |
-| kc_maker_mid_fast | -0.16 | 0 | 7520 (7373/147) | $199.84 | 7520 of 8935 orders filled; refills 1 |
-| kc_maker_oil | -8.98 | 0 | 659 (646/13) | $91.02 | 659 of 1071 orders filled; refills 0 |
-| kc_maker_oil_26 | +7.87 | 0 | 464 (458/6) | $107.87 | 464 of 720 orders filled; refills 0 |
-| kc_maker_pct | -218.88 | 4 | 5566 (5474/92) | $19.37 | 5566 of 7152 orders filled; refills 0 |
-| kc_maker_safe | +88.73 | 3 | 4845 (4807/38) | $159.24 | 4845 of 6501 orders filled; refills 0 |
-| kc_maker_safe_kprice | +39.13 | 1 | 3279 (3260/19) | $129.16 | 3279 of 4562 orders filled; refills 0 |
-| kc_maker_safe_usd | +91.71 | 1 | 3026 (3019/7) | $181.74 | 3026 of 4304 orders filled; refills 0 |
-| kc_maker_safe_usd_10m | +45.67 | 0 | 1699 (1692/7) | $145.67 | 1699 of 2372 orders filled; refills 0 |
-| kc_maker_safe_usd_10m_fast | +24.08 | 0 | 2081 (2062/19) | $124.08 | 2081 of 2904 orders filled; refills 0 |
-| kc_maker_safe_usd_new | +21.29 | 0 | 535 (535/0) | $121.29 | 535 of 735 orders filled; refills 0 |
-| kc_maker_safe_usd_nobtc | +20.16 | 1 | 1200 (1197/3) | $110.19 | 1200 of 1830 orders filled; refills 0 |
-| kc_maker_temp | +18.41 | 0 | 511 (503/8) | $518.41 | 511 of 12350 orders filled; refills 4 |
-| kc_maker_temp_slow | +7.92 | 0 | 352 (347/5) | $507.92 | 352 of 11826 orders filled; refills 4 |
-| kc_take_natgas | +24.94 | 0 | 800 (773/27) | $124.94 | 800 of 800 orders filled; refills 0 |
+| kc_maker_fxmetal | +136.41 | 0 | 2639 (2606/33) | $236.41 | 2639 of 4363 orders filled; refills 0 |
+| kc_maker_fxmetal_core | -6.85 | 0 | 862 (848/14) | $93.15 | 862 of 1270 orders filled; refills 0 |
+| kc_maker_fxmetal_nolast | +89.11 | 0 | 1865 (1840/25) | $189.11 | 1865 of 3038 orders filled; refills 0 |
+| kc_maker_fxmetal_nosmall | +59.04 | 0 | 1626 (1606/20) | $159.04 | 1626 of 2390 orders filled; refills 0 |
+| kc_maker_mid | -111.45 | 0 | 4097 (4044/53) | $88.55 | 4097 of 5480 orders filled; refills 1 |
+| kc_maker_mid_10m_fast | +0.75 | 0 | 5668 (5460/208) | $300.75 | 5668 of 6653 orders filled; refills 2 |
+| kc_maker_mid_fast | +5.53 | 0 | 7541 (7394/147) | $205.53 | 7541 of 8959 orders filled; refills 1 |
+| kc_maker_oil | -8.96 | 0 | 660 (647/13) | $91.04 | 660 of 1074 orders filled; refills 0 |
+| kc_maker_oil_26 | +7.87 | 0 | 464 (458/6) | $107.87 | 464 of 721 orders filled; refills 0 |
+| kc_maker_pct | -218.18 | 0 | 5581 (5489/92) | $31.82 | 5581 of 7171 orders filled; refills 0 |
+| kc_maker_safe | +90.21 | 0 | 4855 (4817/38) | $190.21 | 4855 of 6514 orders filled; refills 0 |
+| kc_maker_safe_kprice | +40.43 | 0 | 3289 (3270/19) | $140.43 | 3289 of 4574 orders filled; refills 0 |
+| kc_maker_safe_usd | +92.42 | 0 | 3033 (3026/7) | $192.42 | 3033 of 4313 orders filled; refills 0 |
+| kc_maker_safe_usd_10m | +46.06 | 0 | 1704 (1697/7) | $146.06 | 1704 of 2378 orders filled; refills 0 |
+| kc_maker_safe_usd_10m_fast | +24.69 | 0 | 2090 (2071/19) | $124.69 | 2090 of 2919 orders filled; refills 0 |
+| kc_maker_safe_usd_new | +21.39 | 0 | 537 (537/0) | $121.39 | 537 of 738 orders filled; refills 0 |
+| kc_maker_safe_usd_nobtc | +20.44 | 0 | 1205 (1202/3) | $120.44 | 1205 of 1837 orders filled; refills 0 |
+| kc_maker_temp | +18.51 | 34 | 512 (504/8) | $181.91 | 512 of 12385 orders filled; refills 4 |
+| kc_maker_temp_slow | +8.02 | 34 | 353 (348/5) | $171.42 | 353 of 11858 orders filled; refills 4 |
+| kc_take_natgas | +25.66 | 0 | 803 (776/27) | $125.66 | 803 of 803 orders filled; refills 0 |
 | ladder | +0.00 | 0 | 0 (0/0) | $100.00 | locked $0.00 (+$0.00 at least); watching 6458 pairs; cheap pairs found 0; short payouts 0 |
 | maker | -124.56 | 0 | 13 (4/9) | $75.44 | rewards +$1.94 (capped), trading -126.50 locked +0.00 open; fills 58, sold early 0 |
 | maker_flat | -105.55 | 0 | 49 (5/44) | $94.45 | rewards +$1.53 (capped), trading -107.08 locked +0.00 open; fills 48, sold early 44 |
@@ -46,20 +46,20 @@ Main tracks below; all 158 strategies (incl. the lab) are ranked at the end.
 | maker_tpsl | -104.35 | 0 | 25 (8/17) | $95.65 | rewards +$1.46 (capped), trading -105.80 locked +0.00 open; fills 50, sold early 17 |
 | mention_no | -1.53 | 2 | 29 (18/11) | $45.32 | skipped (no cash) 0 |
 | mirror | -3.66 | 5 | 4 (2/2) | $1.88 | skipped (no cash) 19 |
-| mirror_unlimited | -8.35 | 19 | 9 (6/3) | unlimited | money needed so far $93.79; most tied up at once $87.72 |
-| openrouter_week | +0.00 | 0 | 0 (0/0) | $500.00 | last look 2026-12-23T19:22: 36 OpenRouter share markets open |
-| panic_fade | -1.05 | 7 | 65 (52/13) | $22.24 | refills 0; skipped (no cash) 0 |
-| postcount_no | +14.88 | 15 | 150 (113/37) | $59.64 | skipped (no cash) 48 |
+| mirror_unlimited | -8.14 | 19 | 9 (6/3) | unlimited | money needed so far $93.79; most tied up at once $87.72 |
+| openrouter_week | +0.00 | 0 | 0 (0/0) | $500.00 | last look 2026-12-23T20:24: 36 OpenRouter share markets open |
+| panic_fade | -1.26 | 7 | 65 (52/13) | $22.24 | refills 0; skipped (no cash) 0 |
+| postcount_no | +14.39 | 15 | 150 (113/37) | $59.64 | skipped (no cash) 48 |
 | quiet_no | -5.32 | 0 | 17 (10/7) | $44.68 | skipped (no cash) 0 |
 | screener | +3.43 | 4 | 2 (2/0) | $3.55 | skipped (no cash) 50 |
 | sharp_pinnacle | -27.91 | 0 | 118 (52/66) | $72.09 | skipped (no cash) 0 |
-| soccer_draw | +75.65 | 18 | 1160 (325/835) | $105.44 | skipped (no cash) 0 |
-| stock_no | +7.19 | 1 | 151 (136/15) | $103.34 | skipped (no cash) 0 |
-| tennis_set | +191.78 | 0 | 271 (194/77) | $491.78 | last look 2026-12-23T19:54: 0 matches being played |
-| tennis_set_w | +0.00 | 0 | 0 (0/0) | $300.00 | last look 2026-12-23T19:54: 0 matches being played |
+| soccer_draw | +81.59 | 13 | 1165 (327/838) | $115.44 | skipped (no cash) 0 |
+| stock_no | +3.34 | 1 | 151 (136/15) | $103.34 | skipped (no cash) 0 |
+| tennis_set | +191.78 | 0 | 271 (194/77) | $491.78 | last look 2026-12-23T21:04: 0 matches being played |
+| tennis_set_w | +0.00 | 0 | 0 (0/0) | $300.00 | last look 2026-12-23T21:04: 0 matches being played |
 | trump_week | +0.00 | 0 | 0 (0/0) | $100.00 | skipped (no cash) 0 |
-| trump_week_k | +0.00 | 0 | 0 (0/0) | $300.00 | last look 2026-12-23T19:45: 0 markets open this week |
-| word_no | +15.48 | 2 | 15 (8/7) | $112.03 | skipped (no cash) 0 |
+| trump_week_k | +0.00 | 0 | 0 (0/0) | $300.00 | last look 2026-12-23T20:41: 0 markets open this week |
+| word_no | +15.13 | 2 | 15 (8/7) | $112.03 | skipped (no cash) 0 |
 
 **His book right now:** 37 open positions worth $25,673. Holding all of them at the 5-share minimum would cost $125.13. Biggest single position = 18% of his book.
 
@@ -68,110 +68,110 @@ Main tracks below; all 158 strategies (incl. the lab) are ranked at the end.
 
 | Track | P&L | Open | Closed (W/L) | Cash | Notes |
 |---|---|---|---|---|---|
-| consensus_2 | +20.90 | 60 | 99 (59/40) | unlimited | money needed so far $184.65; most tied up at once $180.94 |
-| consensus_3 | +28.71 | 55 | 90 (56/34) | unlimited | money needed so far $181.04; most tied up at once $184.60 |
-| control_longshot | +9.02 | 39 | 93 (9/84) | $498.23 | skipped (no cash) 0 |
-| control_random | -35.70 | 27 | 62 (23/39) | $391.75 | skipped (no cash) 0 |
+| consensus_2 | +21.11 | 60 | 99 (59/40) | unlimited | money needed so far $184.65; most tied up at once $180.94 |
+| consensus_3 | +28.65 | 55 | 90 (56/34) | unlimited | money needed so far $181.04; most tied up at once $184.60 |
+| control_longshot | +9.08 | 39 | 93 (9/84) | $498.23 | skipped (no cash) 0 |
+| control_random | -36.69 | 27 | 62 (23/39) | $391.75 | skipped (no cash) 0 |
 | crypto_late | +11.51 | 0 | 92 (89/3) | $511.51 | skipped (no cash) 0 |
-| endgame_97 | -32.55 | 5 | 144 (136/8) | $443.91 | skipped (no cash) 0 |
+| endgame_97 | -34.97 | 5 | 144 (136/8) | $443.91 | skipped (no cash) 0 |
 | endgame_ending_soon | -53.69 | 0 | 138 (123/15) | $446.31 | skipped (no cash) 0 |
-| endgame_sell98 | -99.56 | 23 | 2172 (2046/126) | $295.67 | skipped (no cash) 0 |
+| endgame_sell98 | -99.48 | 21 | 2175 (2049/126) | $305.57 | skipped (no cash) 0 |
 | endgame_strict | +1.82 | 0 | 39 (39/0) | $501.82 | skipped (no cash) 0 |
 | fade_rally | -16.67 | 2 | 75 (41/34) | $476.90 | skipped (no cash) 0 |
-| fav_bigvol_85_95 | -11.65 | 30 | 13 (8/5) | $342.20 | skipped (no cash) 0 |
-| fav_cut_losses | -3.93 | 17 | 73 (57/16) | $418.21 | skipped (no cash) 0 |
-| fav_fee_free | -0.95 | 40 | 25 (22/3) | $305.44 | skipped (no cash) 0 |
-| fav_mid_80_90 | -7.98 | 30 | 27 (19/8) | $347.41 | skipped (no cash) 0 |
-| fav_short_90_95 | +2.75 | 22 | 105 (99/6) | $397.00 | skipped (no cash) 0 |
-| fav_short_95_98 | -7.19 | 17 | 116 (112/4) | $409.66 | skipped (no cash) 0 |
-| momentum_week | -14.06 | 5 | 82 (51/31) | $466.84 | skipped (no cash) 0 |
-| no_only_90_97 | -0.97 | 40 | 53 (49/4) | $304.06 | skipped (no cash) 0 |
-| panic_fade_10c | -5.25 | 9 | 87 (54/33) | $462.07 | skipped (no cash) 0 |
-| panic_fade_4c | -1.62 | 12 | 140 (120/20) | $450.59 | skipped (no cash) 0 |
+| fav_bigvol_85_95 | -11.70 | 30 | 13 (8/5) | $342.20 | skipped (no cash) 0 |
+| fav_cut_losses | -3.97 | 17 | 73 (57/16) | $418.21 | skipped (no cash) 0 |
+| fav_fee_free | -1.21 | 40 | 25 (22/3) | $305.44 | skipped (no cash) 0 |
+| fav_mid_80_90 | -7.96 | 30 | 27 (19/8) | $347.41 | skipped (no cash) 0 |
+| fav_short_90_95 | +2.38 | 22 | 105 (99/6) | $397.00 | skipped (no cash) 0 |
+| fav_short_95_98 | -7.23 | 17 | 116 (112/4) | $409.66 | skipped (no cash) 0 |
+| momentum_week | -13.94 | 5 | 82 (51/31) | $466.84 | skipped (no cash) 0 |
+| no_only_90_97 | -1.27 | 40 | 53 (49/4) | $304.06 | skipped (no cash) 0 |
+| panic_fade_10c | -3.87 | 9 | 87 (54/33) | $462.07 | skipped (no cash) 0 |
+| panic_fade_4c | -1.73 | 12 | 140 (120/20) | $450.59 | skipped (no cash) 0 |
 | sab_big | -3.29 | 5 | 1 (0/1) | unlimited | money needed so far $23.76; most tied up at once $23.76 |
-| sab_hold | -7.24 | 20 | 4 (3/1) | unlimited | money needed so far $91.82; most tied up at once $88.14 |
-| w_0x448861 | -19.17 | 7 | 102 (52/50) | unlimited | money needed so far $59.77; most tied up at once $36.76 |
+| sab_hold | -7.03 | 20 | 4 (3/1) | unlimited | money needed so far $91.82; most tied up at once $88.14 |
+| w_0x448861 | -19.07 | 7 | 102 (52/50) | unlimited | money needed so far $59.77; most tied up at once $36.76 |
 | w_aghy | +5.84 | 2 | 5 (2/3) | unlimited | money needed so far $8.45; most tied up at once $6.72 |
-| w_albert_1953 | +5.98 | 19 | 37 (23/14) | unlimited | money needed so far $108.35; most tied up at once $115.50 |
-| w_anoin123 | +13.27 | 80 | 103 (60/43) | unlimited | money needed so far $292.64; most tied up at once $276.83 |
-| w_balerinacapuchina | +1.27 | 1 | 9 (2/7) | unlimited | money needed so far $12.92; most tied up at once $14.57 |
+| w_albert_1953 | +6.02 | 19 | 37 (23/14) | unlimited | money needed so far $108.35; most tied up at once $115.50 |
+| w_anoin123 | +13.00 | 80 | 103 (60/43) | unlimited | money needed so far $292.64; most tied up at once $276.83 |
+| w_balerinacapuchina | +1.26 | 1 | 9 (2/7) | unlimited | money needed so far $12.92; most tied up at once $14.57 |
 | w_bertapotamous | -4.21 | 2 | 11 (7/4) | unlimited | money needed so far $17.65; most tied up at once $17.35 |
-| w_betwick | -11.52 | 4 | 22 (7/15) | unlimited | money needed so far $28.68; most tied up at once $26.23 |
-| w_bigggggggg | -24.53 | 48 | 218 (69/149) | unlimited | money needed so far $220.20; most tied up at once $198.45 |
-| w_blondbeast | -7.44 | 4 | 21 (13/8) | unlimited | money needed so far $18.85; most tied up at once $17.51 |
-| w_cigarettes | -112.13 | 80 | 332 (175/157) | unlimited | money needed so far $338.96; most tied up at once $274.68 |
-| w_debased | -1.40 | 8 | 39 (18/21) | unlimited | money needed so far $44.70; most tied up at once $42.07 |
+| w_betwick | -11.54 | 4 | 22 (7/15) | unlimited | money needed so far $28.68; most tied up at once $26.23 |
+| w_bigggggggg | -25.13 | 48 | 218 (69/149) | unlimited | money needed so far $220.20; most tied up at once $198.45 |
+| w_blondbeast | -7.49 | 4 | 21 (13/8) | unlimited | money needed so far $18.85; most tied up at once $17.51 |
+| w_cigarettes | -109.13 | 80 | 332 (175/157) | unlimited | money needed so far $338.96; most tied up at once $274.68 |
+| w_debased | -1.34 | 8 | 39 (18/21) | unlimited | money needed so far $44.70; most tied up at once $42.07 |
 | w_dominus | +11.00 | 2 | 22 (9/13) | unlimited | money needed so far $14.00; most tied up at once $13.45 |
 | w_dromedaryy | +2.62 | 3 | 13 (4/9) | unlimited | money needed so far $8.08; most tied up at once $13.18 |
-| w_dropper | -14.43 | 6 | 17 (8/9) | unlimited | money needed so far $39.29; most tied up at once $25.48 |
+| w_dropper | -14.49 | 6 | 17 (8/9) | unlimited | money needed so far $39.29; most tied up at once $25.48 |
 | w_ecash | -28.39 | 0 | 69 (38/31) | unlimited | money needed so far $149.03; most tied up at once $127.82 |
-| w_eightpenguins | -10.94 | 7 | 19 (9/10) | unlimited | money needed so far $23.57; most tied up at once $24.53 |
+| w_eightpenguins | -10.90 | 7 | 19 (9/10) | unlimited | money needed so far $23.57; most tied up at once $24.53 |
 | w_flawfence | +2.22 | 2 | 1 (1/0) | unlimited | money needed so far $4.78; most tied up at once $6.78 |
-| w_groth | -12.88 | 29 | 37 (17/20) | unlimited | money needed so far $95.58; most tied up at once $80.03 |
-| w_hauchn | +2.72 | 7 | 7 (5/2) | unlimited | money needed so far $17.08; most tied up at once $17.35 |
+| w_groth | -12.63 | 29 | 37 (17/20) | unlimited | money needed so far $95.58; most tied up at once $80.03 |
+| w_hauchn | +2.73 | 7 | 7 (5/2) | unlimited | money needed so far $17.08; most tied up at once $17.35 |
 | w_hell0pia | -0.37 | 3 | 8 (2/6) | unlimited | money needed so far $15.00; most tied up at once $13.45 |
 | w_hellyeahtrader | -53.44 | 0 | 69 (40/29) | unlimited | money needed so far $93.71; most tied up at once $51.85 |
 | w_jjo | -8.73 | 3 | 33 (16/17) | unlimited | money needed so far $45.72; most tied up at once $42.23 |
 | w_jsram | -6.76 | 2 | 3 (0/3) | unlimited | money needed so far $13.77; most tied up at once $7.19 |
-| w_lava_lava | +0.61 | 5 | 33 (15/18) | unlimited | money needed so far $30.01; most tied up at once $40.34 |
+| w_lava_lava | +0.62 | 5 | 33 (15/18) | unlimited | money needed so far $30.01; most tied up at once $40.34 |
 | w_lpgb | -23.17 | 0 | 94 (11/83) | unlimited | money needed so far $34.18; most tied up at once $22.37 |
 | w_monopoly_money | -15.49 | 1 | 5 (1/4) | unlimited | money needed so far $20.40; most tied up at once $16.95 |
-| w_new_jeans | -8.92 | 7 | 4 (0/4) | unlimited | money needed so far $28.35; most tied up at once $19.03 |
-| w_pako | +2.13 | 4 | 14 (7/7) | unlimited | money needed so far $22.99; most tied up at once $26.42 |
-| w_rabbitfoot1 | -9.54 | 3 | 78 (42/36) | unlimited | money needed so far $32.53; most tied up at once $23.29 |
+| w_new_jeans | -8.78 | 7 | 4 (0/4) | unlimited | money needed so far $28.35; most tied up at once $19.03 |
+| w_pako | +2.15 | 4 | 14 (7/7) | unlimited | money needed so far $22.99; most tied up at once $26.42 |
+| w_rabbitfoot1 | -9.64 | 3 | 78 (42/36) | unlimited | money needed so far $32.53; most tied up at once $23.29 |
 | w_railcool | +0.00 | 0 | 0 (0/0) | unlimited | money needed so far $0.00; most tied up at once $0.00 |
-| w_rememberamalek | -6.66 | 5 | 15 (5/10) | unlimited | money needed so far $15.05; most tied up at once $11.82 |
+| w_rememberamalek | -6.61 | 5 | 15 (5/10) | unlimited | money needed so far $15.05; most tied up at once $11.82 |
 | w_sbel | -46.88 | 0 | 127 (61/66) | unlimited | money needed so far $164.62; most tied up at once $134.33 |
-| w_the_joker | +3.63 | 3 | 23 (15/8) | unlimited | money needed so far $31.07; most tied up at once $29.83 |
+| w_the_joker | +3.68 | 3 | 23 (15/8) | unlimited | money needed so far $31.07; most tied up at once $29.83 |
 | w_thereturnofdarthmaul | +6.21 | 2 | 3 (3/0) | unlimited | money needed so far $14.31; most tied up at once $14.31 |
-| w_tokor | -21.70 | 39 | 344 (223/121) | unlimited | money needed so far $173.57; most tied up at once $136.13 |
-| w_tunatyler | -4.07 | 5 | 27 (11/16) | unlimited | money needed so far $29.72; most tied up at once $25.99 |
+| w_tokor | -22.54 | 39 | 344 (223/121) | unlimited | money needed so far $173.57; most tied up at once $136.13 |
+| w_tunatyler | -4.08 | 5 | 27 (11/16) | unlimited | money needed so far $29.72; most tied up at once $25.99 |
 | w_underperformingforal | -0.64 | 0 | 77 (36/41) | unlimited | money needed so far $33.69; most tied up at once $33.42 |
 | w_vilgefortz | -3.08 | 4 | 3 (2/1) | unlimited | money needed so far $22.28; most tied up at once $18.06 |
 | w_wan123 | +1.47 | 4 | 12 (4/8) | unlimited | money needed so far $17.29; most tied up at once $13.37 |
 | w_youngalphagoat | -0.51 | 0 | 1 (0/1) | unlimited | money needed so far $1.16; most tied up at once $1.16 |
-| wb_0x448861 | -17.09 | 8 | 102 (52/50) | unlimited | money needed so far $62.57; most tied up at once $39.56 |
+| wb_0x448861 | -16.98 | 8 | 102 (52/50) | unlimited | money needed so far $62.57; most tied up at once $39.56 |
 | wb_aghy | +12.60 | 2 | 10 (6/4) | unlimited | money needed so far $18.61; most tied up at once $15.69 |
-| wb_albert_1953 | +17.68 | 28 | 41 (26/15) | unlimited | money needed so far $141.27; most tied up at once $150.23 |
-| wb_anoin123 | +8.72 | 80 | 109 (65/44) | unlimited | money needed so far $303.08; most tied up at once $287.19 |
+| wb_albert_1953 | +16.63 | 28 | 41 (26/15) | unlimited | money needed so far $141.27; most tied up at once $150.23 |
+| wb_anoin123 | +8.30 | 80 | 109 (65/44) | unlimited | money needed so far $303.08; most tied up at once $287.19 |
 | wb_balerinacapuchina | +3.77 | 4 | 14 (7/7) | unlimited | money needed so far $40.35; most tied up at once $42.14 |
-| wb_bertapotamous | +0.01 | 8 | 20 (13/7) | unlimited | money needed so far $53.85; most tied up at once $53.73 |
-| wb_betwick | -10.13 | 10 | 30 (11/19) | unlimited | money needed so far $50.82; most tied up at once $52.84 |
-| wb_bigggggggg | -31.23 | 48 | 227 (71/156) | unlimited | money needed so far $226.90; most tied up at once $198.44 |
-| wb_blondbeast | -8.04 | 13 | 31 (19/12) | unlimited | money needed so far $78.78; most tied up at once $78.78 |
-| wb_cigarettes | -99.56 | 80 | 320 (169/151) | unlimited | money needed so far $316.60; most tied up at once $268.86 |
-| wb_debased | -0.30 | 14 | 47 (22/25) | unlimited | money needed so far $67.48; most tied up at once $70.23 |
-| wb_dominus | +9.44 | 4 | 26 (11/15) | unlimited | money needed so far $25.07; most tied up at once $22.97 |
-| wb_dromedaryy | +10.71 | 11 | 18 (8/10) | unlimited | money needed so far $21.97; most tied up at once $27.07 |
-| wb_dropper | -10.21 | 8 | 20 (9/11) | unlimited | money needed so far $44.92; most tied up at once $32.76 |
+| wb_bertapotamous | +0.00 | 8 | 20 (13/7) | unlimited | money needed so far $53.85; most tied up at once $53.73 |
+| wb_betwick | -10.16 | 10 | 30 (11/19) | unlimited | money needed so far $50.82; most tied up at once $52.84 |
+| wb_bigggggggg | -31.82 | 48 | 227 (71/156) | unlimited | money needed so far $226.90; most tied up at once $198.44 |
+| wb_blondbeast | -8.09 | 13 | 31 (19/12) | unlimited | money needed so far $78.78; most tied up at once $78.78 |
+| wb_cigarettes | -96.53 | 80 | 320 (169/151) | unlimited | money needed so far $316.60; most tied up at once $268.86 |
+| wb_debased | -0.24 | 14 | 47 (22/25) | unlimited | money needed so far $67.48; most tied up at once $70.23 |
+| wb_dominus | +9.46 | 4 | 26 (11/15) | unlimited | money needed so far $25.07; most tied up at once $22.97 |
+| wb_dromedaryy | +10.72 | 11 | 18 (8/10) | unlimited | money needed so far $21.97; most tied up at once $27.07 |
+| wb_dropper | -10.27 | 8 | 20 (9/11) | unlimited | money needed so far $44.92; most tied up at once $32.76 |
 | wb_ecash | -32.85 | 0 | 94 (55/39) | unlimited | money needed so far $207.11; most tied up at once $186.06 |
-| wb_eightpenguins | -11.44 | 12 | 26 (10/16) | unlimited | money needed so far $36.44; most tied up at once $41.14 |
+| wb_eightpenguins | -11.20 | 12 | 26 (10/16) | unlimited | money needed so far $36.44; most tied up at once $41.14 |
 | wb_flawfence | +1.18 | 8 | 8 (3/5) | unlimited | money needed so far $35.99; most tied up at once $35.31 |
-| wb_groth | -20.02 | 34 | 56 (24/32) | unlimited | money needed so far $126.65; most tied up at once $111.07 |
-| wb_hauchn | +1.73 | 11 | 16 (10/6) | unlimited | money needed so far $35.43; most tied up at once $35.43 |
+| wb_groth | -19.78 | 34 | 56 (24/32) | unlimited | money needed so far $126.65; most tied up at once $111.07 |
+| wb_hauchn | +1.74 | 11 | 16 (10/6) | unlimited | money needed so far $35.43; most tied up at once $35.43 |
 | wb_hell0pia | +4.76 | 3 | 15 (8/7) | unlimited | money needed so far $27.71; most tied up at once $27.71 |
 | wb_hellyeahtrader | -64.01 | 0 | 88 (52/36) | unlimited | money needed so far $106.82; most tied up at once $106.82 |
-| wb_jjo | -1.59 | 9 | 41 (20/21) | unlimited | money needed so far $90.64; most tied up at once $87.10 |
-| wb_jsram | -7.35 | 7 | 3 (0/3) | unlimited | money needed so far $21.87; most tied up at once $15.30 |
+| wb_jjo | -1.64 | 9 | 41 (20/21) | unlimited | money needed so far $90.64; most tied up at once $87.10 |
+| wb_jsram | -7.36 | 7 | 3 (0/3) | unlimited | money needed so far $21.87; most tied up at once $15.30 |
 | wb_lava_lava | +0.79 | 5 | 39 (18/21) | unlimited | money needed so far $45.19; most tied up at once $60.04 |
 | wb_lpgb | -26.63 | 0 | 99 (10/89) | unlimited | money needed so far $37.88; most tied up at once $24.77 |
-| wb_monopoly_money | -3.22 | 17 | 14 (10/4) | unlimited | money needed so far $101.94; most tied up at once $98.50 |
-| wb_new_jeans | -12.68 | 7 | 12 (3/9) | unlimited | money needed so far $35.89; most tied up at once $23.30 |
-| wb_pako | -1.10 | 5 | 20 (7/13) | unlimited | money needed so far $31.17; most tied up at once $31.11 |
-| wb_rabbitfoot1 | -11.52 | 3 | 79 (42/37) | unlimited | money needed so far $34.52; most tied up at once $23.29 |
+| wb_monopoly_money | -3.19 | 17 | 14 (10/4) | unlimited | money needed so far $101.94; most tied up at once $98.50 |
+| wb_new_jeans | -12.54 | 7 | 12 (3/9) | unlimited | money needed so far $35.89; most tied up at once $23.30 |
+| wb_pako | -1.08 | 5 | 20 (7/13) | unlimited | money needed so far $31.17; most tied up at once $31.11 |
+| wb_rabbitfoot1 | -11.62 | 3 | 79 (42/37) | unlimited | money needed so far $34.52; most tied up at once $23.29 |
 | wb_railcool | +0.00 | 0 | 0 (0/0) | unlimited | money needed so far $0.00; most tied up at once $0.00 |
-| wb_rememberamalek | -5.88 | 15 | 29 (8/21) | unlimited | money needed so far $78.30; most tied up at once $78.30 |
+| wb_rememberamalek | -5.81 | 15 | 29 (8/21) | unlimited | money needed so far $78.30; most tied up at once $78.30 |
 | wb_sbel | -55.32 | 0 | 133 (62/71) | unlimited | money needed so far $173.06; most tied up at once $134.33 |
-| wb_the_joker | -0.33 | 11 | 31 (18/13) | unlimited | money needed so far $81.21; most tied up at once $74.14 |
-| wb_thereturnofdarthmaul | +19.90 | 8 | 14 (13/1) | unlimited | money needed so far $81.77; most tied up at once $81.77 |
-| wb_tokor | -32.59 | 44 | 362 (231/131) | unlimited | money needed so far $205.94; most tied up at once $163.49 |
-| wb_tunatyler | -4.26 | 8 | 27 (11/16) | unlimited | money needed so far $32.25; most tied up at once $28.52 |
+| wb_the_joker | -0.25 | 11 | 31 (18/13) | unlimited | money needed so far $81.21; most tied up at once $74.14 |
+| wb_thereturnofdarthmaul | +19.95 | 8 | 14 (13/1) | unlimited | money needed so far $81.77; most tied up at once $81.77 |
+| wb_tokor | -33.42 | 44 | 362 (231/131) | unlimited | money needed so far $205.94; most tied up at once $163.49 |
+| wb_tunatyler | -4.27 | 8 | 27 (11/16) | unlimited | money needed so far $32.25; most tied up at once $28.52 |
 | wb_underperformingforal | -0.68 | 0 | 76 (36/40) | unlimited | money needed so far $33.73; most tied up at once $33.42 |
 | wb_vilgefortz | -3.49 | 5 | 7 (4/3) | unlimited | money needed so far $23.74; most tied up at once $20.72 |
-| wb_wan123 | +6.70 | 13 | 17 (9/8) | unlimited | money needed so far $56.03; most tied up at once $52.11 |
-| wb_youngalphagoat | -25.58 | 2 | 25 (6/19) | unlimited | money needed so far $82.67; most tied up at once $82.67 |
+| wb_wan123 | +6.89 | 13 | 17 (9/8) | unlimited | money needed so far $56.03; most tied up at once $52.11 |
+| wb_youngalphagoat | -25.68 | 2 | 25 (6/19) | unlimited | money needed so far $82.67; most tied up at once $82.67 |
 | wx_forecast | -47.59 | 0 | 177 (75/102) | $452.41 | skipped (no cash) 0 |
-| yes_fav_85_95 | -23.66 | 29 | 55 (47/8) | $348.66 | skipped (no cash) 0 |
+| yes_fav_85_95 | -23.81 | 29 | 55 (47/8) | $348.66 | skipped (no cash) 0 |
 
 ## arb
 Arbitrage: Kalshi vs Polymarket, reviewed twin markets only, both legs bought, held to the end. $300 paper
@@ -222,20 +222,20 @@ Approved twin pairs: 65, rejected: 1772, new candidates waiting for review: 23.
 
 Last check of approved pairs (best net edge per share after fees):
 - KX10YRDIRHM-26NOV30H-T5.28|will-the-10-year-treasury-yield-hit-5pt29-in-november: -2.0c (2026-11-30T20:26 UTC)
-- KX10YRDIRHM-27JAN01H-T5.39|will-the-10-year-treasury-yield-hit-5pt4-before-2027: -2.8c (2026-12-23T19:56 UTC)
-- KX10YRDIRHM-27JAN01H-T5.49|will-the-10-year-treasury-yield-hit-5pt5-before-2027-997-245: -3.0c (2026-12-23T19:56 UTC)
+- KX10YRDIRHM-27JAN01H-T5.39|will-the-10-year-treasury-yield-hit-5pt4-before-2027: -2.8c (2026-12-23T21:02 UTC)
+- KX10YRDIRHM-27JAN01H-T5.49|will-the-10-year-treasury-yield-hit-5pt5-before-2027-997-245: -1.8c (2026-12-23T21:02 UTC)
 - KX30YRDIRHM-26NOV30H-T5.52|will-the-30-year-treasury-yield-hit-5pt53-in-november: -14.5c (2026-11-30T20:26 UTC)
-- KXALIENS-27|will-the-us-confirm-that-aliens-exist-before-2027-789-924-249: -0.3c (2026-12-23T19:55 UTC)
-- KXAOCRUN-28-27APR01|will-aoc-announce-a-presidential-run-by-march-31-2027: -0.7c (2026-12-23T19:56 UTC)
-- KXAOCRUN-28-27JAN01|will-alexandria-ocasio-cortez-announce-a-presidential-run-before-2027: -2.0c (2026-12-23T19:56 UTC)
-- KXAOCRUN-28-27JUL01|will-aoc-announce-a-presidential-run-by-june-30-2027: -1.5c (2026-12-23T19:56 UTC)
-- KXBESHEARRUN-28-27JAN01|will-andy-beshear-announce-a-presidential-run-before-2027: -0.6c (2026-12-23T19:55 UTC)
-- KXBUTTIGIEGRUN-28-27JAN01|will-pete-buttigieg-announce-a-presidential-run-before-2027: -1.0c (2026-12-23T19:55 UTC)
-- KXCLAUDE-FABLE53-27JAN01|next-fable-model-5pt3-released-by-december-31-2026: -0.5c (2026-12-23T19:56 UTC)
+- KXALIENS-27|will-the-us-confirm-that-aliens-exist-before-2027-789-924-249: -0.3c (2026-12-23T21:02 UTC)
+- KXAOCRUN-28-27APR01|will-aoc-announce-a-presidential-run-by-march-31-2027: -0.7c (2026-12-23T21:02 UTC)
+- KXAOCRUN-28-27JAN01|will-alexandria-ocasio-cortez-announce-a-presidential-run-before-2027: -2.0c (2026-12-23T21:02 UTC)
+- KXAOCRUN-28-27JUL01|will-aoc-announce-a-presidential-run-by-june-30-2027: -1.5c (2026-12-23T21:02 UTC)
+- KXBESHEARRUN-28-27JAN01|will-andy-beshear-announce-a-presidential-run-before-2027: -0.3c (2026-12-23T21:02 UTC)
+- KXBUTTIGIEGRUN-28-27JAN01|will-pete-buttigieg-announce-a-presidential-run-before-2027: -1.0c (2026-12-23T21:02 UTC)
+- KXCLAUDE-FABLE53-27JAN01|next-fable-model-5pt3-released-by-december-31-2026: -0.5c (2026-12-23T21:03 UTC)
 - KXCOMMISHFDA-26AUG20-DEC01|will-heidi-overton-be-confirmed-as-fda-commissioner-by-november-30: -1.0c (2026-12-01T04:51 UTC)
-- KXCRYPTOSTRUCTURE-26JAN-27|crypto-market-structure-legislation-becomes-law-in-2026-20260727223933088: -0.3c (2026-12-23T19:56 UTC)
-- KXDESANTISRUN-28-27JAN01|will-ron-desantis-announce-a-presidential-run-before-2027: -3.2c (2026-12-23T19:55 UTC)
-- KXEMANUELRUN-28-27JAN01|will-rahm-emanuel-announce-a-presidential-run-before-2027: -1.8c (2026-12-23T19:55 UTC)
+- KXCRYPTOSTRUCTURE-26JAN-27|crypto-market-structure-legislation-becomes-law-in-2026-20260727223933088: -0.3c (2026-12-23T21:02 UTC)
+- KXDESANTISRUN-28-27JAN01|will-ron-desantis-announce-a-presidential-run-before-2027: -3.2c (2026-12-23T21:02 UTC)
+- KXEMANUELRUN-28-27JAN01|will-rahm-emanuel-announce-a-presidential-run-before-2027: -2.0c (2026-12-23T21:02 UTC)
 
 ## boring_no
 Boring No, far out: in everyday 'will this happen' markets (no crypto, weather, elections and so on) with more than 30 days left, buys NO at 90-97c. In the history 100 of 101 such bets won (backtest/winners.md), found by looking, so this is a live test. One bet per event, real order-book fills. $500 paper, because each bet is stuck for a month or more
@@ -245,7 +245,7 @@ Boring No, far out: in everyday 'will this happen' markets (no crypto, weather, 
 | Will the 30-year Treasury yield hit 5.80% before 2027? | No | 94c | 98c | +0.21 | 2026-12-31 |
 | Will Jensen Huang join SpaceX by December 31, 2026? | No | 94c | 100c | +0.25 | 2027-01-01 |
 | Will Wake Forest Demon Deacons win the 2027 CFP National Championship? | No | 95c | 94c | -0.04 | 2027-01-26 |
-| US announces end of Iranian blockade by January 31, 2027? | No | 91c | 90c | -0.05 | 2027-02-01 |
+| US announces end of Iranian blockade by January 31, 2027? | No | 91c | 89c | -0.10 | 2027-02-01 |
 | Will Gold (GC) hit (HIGH) $5,000 by end of December? | No | 97c | 100c | +0.15 | 2026-12-31 |
 | Will Liverpool win the 2026-27 UEFA Champions League Championship? | No | 96c | 96c | -0.03 | 2027-06-20 |
 | Will Manchester United be relegated from the 2026-27 Premier League? | No | 97c | 83c | -0.72 | 2027-07-01 |
@@ -267,11 +267,11 @@ Boring No, far out: in everyday 'will this happen' markets (no crypto, weather, 
 | Will Alice Huang be federally charged by December 31, 2026? | No | 94c | 98c | +0.18 | 2027-01-01 |
 | Will the 10-year Treasury yield hit 5.7% before 2027? | No | 95c | 99c | +0.17 | 2027-01-01 |
 | Will Saudi airspace be closed by December 31? | No | 92c | 97c | +0.26 | 2027-01-01 |
-| Will "Encore" be played first at the 2027 Big Game halftime show? | No | 96c | 95c | -0.07 | 2027-02-15 |
+| Will "Encore" be played first at the 2027 Big Game halftime show? | No | 96c | 96c | -0.02 | 2027-02-15 |
 | Fetterman leaves the Democrats by December 31, 2026? | No | 94c | 99c | +0.25 | 2027-01-01 |
 | Will the average Ornn B300 rental price in February 2027 be above $15. | No | 92c | 96c | +0.20 | 2027-03-01 |
 | Will Marco Rubio leave the Trump administration before 2027? | No | 92c | 99c | +0.35 | 2027-01-01 |
-| Will the Tampa Bay Lightning be named the 2026-27 NHL Stanley Cup Cham | No | 96c | 94c | -0.11 | 2027-07-01 |
+| Will the Tampa Bay Lightning be named the 2026-27 NHL Stanley Cup Cham | No | 96c | 92c | -0.21 | 2027-07-01 |
 | Will Russia capture all of Kostyantynivka by December 31, 2026? | No | 92c | 99c | +0.35 | 2027-01-01 |
 | Will Russia capture Mala Tokmachka by December 31, 2026? | No | 97c | 93c | -0.18 | 2027-01-01 |
 | Will the 10-year Treasury yield dip below 4.5% before 2027? | No | 92c | 98c | +0.28 | 2026-12-31 |
@@ -284,12 +284,12 @@ Boring No, far out: in everyday 'will this happen' markets (no crypto, weather, 
 | Will Tiger Woods play in a PGA Tournament in 2026? | No | 97c | 100c | +0.16 | 2027-01-01 |
 | Will a new country join the Abraham Accords before 2027? | No | 92c | 97c | +0.23 | 2027-01-01 |
 | Ilhan Omar denaturalization case filed by March 31, 2027? | No | 91c | 92c | +0.03 | 2027-04-01 |
-| Will 2026 be the second-hottest year on record? | No | 93c | 99c | +0.28 | 2027-03-02 |
+| Will 2026 be the second-hottest year on record? | No | 93c | 99c | +0.27 | 2027-03-02 |
 | Will Russia capture Oleksiievo-Druzhkivka by December 31, 2026? | No | 97c | 98c | +0.04 | 2027-01-01 |
 | Dutch House of Representatives dissolved in 2026? | No | 93c | 98c | +0.24 | 2027-01-01 |
 | Will Anthropic's valuation hit (HIGH) $3.0T by December 31? | No | 96c | 99c | +0.14 | 2027-01-05 |
 | Will the Minnesota Vikings win the 2027 NFL league championship? | No | 95c | 96c | +0.04 | 2027-04-01 |
-| Will Gavin Newsom announce a Presidential run by December 31, 2026? | No | 91c | 99c | +0.37 | 2027-01-01 |
+| Will Gavin Newsom announce a Presidential run by December 31, 2026? | No | 91c | 99c | +0.38 | 2027-01-01 |
 | Will Como win the 2026-27 Serie A Championship? | No | 94c | 95c | +0.01 | 2027-05-30 |
 | NYSE marketwide circuit breaker before 2027? | No | 96c | 99c | +0.13 | 2027-01-01 |
 | Strait of Hormuz traffic returns to normal by December 31? | No | 92c | 100c | +0.38 | 2027-01-01 |
@@ -307,27 +307,27 @@ Boring No, far out: in everyday 'will this happen' markets (no crypto, weather, 
 | Will Gold have the best performance in 2026? | No | 96c | 99c | +0.15 | 2027-01-01 |
 | Will Costa Rica be 2nd in the World Happiness Report 2027? | No | 93c | 92c | -0.04 | 2027-04-01 |
 | US imports Russian diesel by December 31? | No | 92c | 99c | +0.33 | 2027-01-01 |
-| Will Delcy Rodríguez be the leader of Venezuela end of 2026? | No | 94c | 100c | +0.26 | 2027-01-01 |
+| Will Delcy Rodríguez be the leader of Venezuela end of 2026? | No | 94c | 99c | +0.25 | 2027-01-01 |
 | Will stablecoins hit $500B before 2027? | No | 96c | 99c | +0.15 | 2027-01-01 |
 | Trump impeached and removed by March 31, 2027? | No | 94c | 95c | +0.07 | 2027-04-01 |
 | Will Strait of Hormuz traffic return to normal in December? | No | 98c | 100c | +0.12 | 2027-02-01 |
 | Cloudflare warning revealed as an RSA weakness by March 31? | No | 94c | 86c | -0.41 | 2027-04-01 |
 | Will Samuel Alito announce his retirement by December 31, 2026? | No | 96c | 100c | +0.15 | 2027-01-01 |
 | Will China blockade Taiwan by December 31, 2027? | No | 91c | 89c | -0.10 | 2028-01-01 |
-| Will Caleb Wilson win the 2026-27 NBA Rookie of the Year? | No | 97c | 97c | +0.02 | 2027-05-01 |
+| Will Caleb Wilson win the 2026-27 NBA Rookie of the Year? | No | 97c | 98c | +0.02 | 2027-05-01 |
 | Will the Iranian regime fall by June 30, 2027? | No | 92c | 91c | -0.05 | 2027-07-01 |
-| Will Russia capture Orikhiv by December 31, 2026? | No | 93c | 98c | +0.27 | 2027-01-01 |
+| Will Russia capture Orikhiv by December 31, 2026? | No | 93c | 98c | +0.26 | 2027-01-01 |
 | Will Hyperliquid dip to $40 by December 31, 2026? | No | 96c | 98c | +0.11 | 2027-01-01 |
 | Will Jensen Huang found a new company by December 31, 2026? | No | 94c | 99c | +0.24 | 2027-01-01 |
 | Will Iran withdraw from the NPT before 2027? | No | 92c | 98c | +0.32 | 2027-01-01 |
-| Will Daft Punk perform at Coachella 2027? | No | 97c | 98c | +0.04 | 2027-07-01 |
+| Will Daft Punk perform at Coachella 2027? | No | 97c | 98c | +0.05 | 2027-07-01 |
 | Will the average Ornn H200 rental price in January 2027 be above $7.00 | No | 91c | 94c | +0.16 | 2027-02-01 |
 | Will Indiana enact a data center moratorium by June 30, 2027? | No | 91c | 90c | -0.07 | 2027-07-01 |
 | Mojtaba Khamenei seen in public by December 31? | No | 91c | 97c | +0.31 | 2027-01-01 |
 | Will Elon Musk appear in a 2027 Big Game commercial? | No | 94c | 82c | -0.61 | 2027-02-15 |
 | Will La Bola Negra win Best Picture at the 99th Academy Awards? | No | 91c | 93c | +0.08 | 2027-03-14 |
-| Will Audrey Nuna appear at the 2026 NFL Christmas Day halftime show? | No | 95c | 76c | -0.96 | 2026-12-26 |
-| Will Kamala Harris announce a Presidential run before 2027? | No | 97c | 98c | +0.08 | 2027-01-01 |
+| Will Audrey Nuna appear at the 2026 NFL Christmas Day halftime show? | No | 95c | 79c | -0.81 | 2026-12-26 |
+| Will Kamala Harris announce a Presidential run before 2027? | No | 97c | 99c | +0.09 | 2027-01-01 |
 | Will Iran sabotage undersea internet cables by December 31? | No | 93c | 98c | +0.26 | 2027-01-01 |
 | Will Jensen Huang join a new company by December 31, 2026? | No | 91c | 100c | +0.42 | 2027-01-01 |
 | Kharg Island no longer under Iranian control by December 31? | No | 97c | 100c | +0.15 | 2027-01-01 |
@@ -351,11 +351,11 @@ Claude: my own rules, $50 paper, refilled with $50 if it busts
 | Edi Rama out as Albania PM in 2026? | No | 90c | 99c | +0.46 | 2027-01-01 |
 | Will the U.S. invade Iran before 2027? | No | 88c | 99c | +0.56 | 2027-01-01 |
 | Will Trump recognize Somaliland before 2027? | No | 96c | 98c | +0.13 | 2027-01-01 |
-| Pedro Sánchez out as PM of Spain by December 31, 2026? | No | 86c | 92c | +0.30 | 2027-01-01 |
-| China x Philippines military clash before 2027? | No | 89c | 98c | +0.47 | 2027-01-01 |
-| US strike on Cuba by December 31? | No | 89c | 92c | +0.16 | 2027-01-01 |
-| Insurrection Act invoked by December 31? | No | 97c | 97c | -0.00 | 2027-01-01 |
-| Russia x Ukraine ceasefire by December 31, 2026? | No | 90c | 95c | +0.26 | 2026-12-31 |
+| Pedro Sánchez out as PM of Spain by December 31, 2026? | No | 86c | 96c | +0.48 | 2027-01-01 |
+| China x Philippines military clash before 2027? | No | 89c | 99c | +0.48 | 2027-01-01 |
+| US strike on Cuba by December 31? | No | 89c | 87c | -0.11 | 2027-01-01 |
+| Insurrection Act invoked by December 31? | No | 97c | 97c | +0.00 | 2027-01-01 |
+| Russia x Ukraine ceasefire by December 31, 2026? | No | 90c | 95c | +0.27 | 2026-12-31 |
 | Mojtaba Khamenei seen in public by December 31? | No | 88c | 97c | +0.46 | 2027-01-01 |
 | Will another country leave OPEC in 2026? | No | 94c | 97c | +0.17 | 2026-12-31 |
 
@@ -364,15 +364,15 @@ Crypto won't get there: in 'will Bitcoin reach / dip to / be above $X' markets w
 
 | Market | Side | Entry | Now | P&L | Ends |
 |---|---|---|---|---|---|
-| Will the price of Bitcoin be between $46,000 and $48,000 on December 2 | No | 79c | 51c | -1.41 | 2026-12-25 |
-| Will Solana dip to $50 December 21-27? | No | 86c | 94c | +0.40 | 2026-12-28 |
-| Will Ethereum reach $1,700 December 21-27? | No | 88c | 91c | +0.14 | 2026-12-28 |
-| Will the price of Ethereum be above $1,600 on December 28? | No | 85c | 82c | -0.16 | 2026-12-28 |
-| Will the price of Solana be above $60 on December 25? | No | 73c | 58c | -0.76 | 2026-12-25 |
-| Will the price of Ethereum be above $1,700 on December 25? | No | 88c | 98c | +0.47 | 2026-12-25 |
-| Will the price of Bitcoin be above $50,000 on December 28? | No | 89c | 87c | -0.10 | 2026-12-28 |
-| Will the price of Bitcoin be above $50,000 on December 26? | No | 91c | 92c | +0.06 | 2026-12-26 |
-| Will Bitcoin reach $50,000 December 21-27? | No | 75c | 75c | -0.01 | 2026-12-28 |
+| Will the price of Bitcoin be between $46,000 and $48,000 on December 2 | No | 79c | 53c | -1.31 | 2026-12-25 |
+| Will Solana dip to $50 December 21-27? | No | 86c | 95c | +0.45 | 2026-12-28 |
+| Will Ethereum reach $1,700 December 21-27? | No | 88c | 90c | +0.09 | 2026-12-28 |
+| Will the price of Ethereum be above $1,600 on December 28? | No | 85c | 80c | -0.26 | 2026-12-28 |
+| Will the price of Solana be above $60 on December 25? | No | 73c | 61c | -0.61 | 2026-12-25 |
+| Will the price of Ethereum be above $1,700 on December 25? | No | 88c | 97c | +0.43 | 2026-12-25 |
+| Will the price of Bitcoin be above $50,000 on December 28? | No | 89c | 85c | -0.20 | 2026-12-28 |
+| Will the price of Bitcoin be above $50,000 on December 26? | No | 91c | 92c | +0.03 | 2026-12-26 |
+| Will Bitcoin reach $50,000 December 21-27? | No | 75c | 73c | -0.11 | 2026-12-28 |
 | Will the price of Bitcoin be above $48,000 on December 27? | No | 89c | 66c | -1.15 | 2026-12-27 |
 | Will the price of Bitcoin be between $44,000 and $46,000 on December 2 | No | 79c | 83c | +0.19 | 2026-12-24 |
 
@@ -436,7 +436,7 @@ Worst loss $-9.71; average win $+0.52.
 
 By kind: other 967 bets $-101.88; sports 1183 bets $+34.43
 
-Last look 2026-12-23T19:45 UTC: 58742 open markets, 347 fit the rule, 13 orders placed. Skipped: {'already bet or waiting': 95, 'gap too small': 1618, 'no two-sided price': 17939, 'outside 90-97c': 32272, 'skipped kind': 33, 'sports, game on or about to start': 45, 'too far off': 783, 'too little traded': 5589}
+Last look 2026-12-23T20:41 UTC: 58161 open markets, 340 fit the rule, 7 orders placed. Skipped: {'already bet or waiting': 109, 'gap too small': 1699, 'no two-sided price': 17385, 'outside 90-97c': 32135, 'skipped kind': 33, 'sports, game on or about to start': 36, 'too far off': 793, 'too little traded': 5613}
 
 ## kc_maker
 Kalshi late favorite (Reddit bot): in the last ~5 minutes of Kalshi's 15-minute BTC/ETH/SOL/XRP/DOGE/HYPE/BNB up-or-down windows, rests a buy order one tick in front of the best bid on the side that's winning (95c+), held to the result. Maker, no fee. Fills from the real trade tape after the close, behind anyone already waiting at that price. $10 an order, $100 paper
@@ -445,7 +445,7 @@ Picked-off check: filled orders won 99 in 100, unfilled ones would have won 100 
 
 Worst loss $-9.97; average win $+0.15.
 
-Last look per coin: BNB yes 59.0/60.0c 3.0m skip; BTC yes 75.0/76.0c 3.0m skip; DOGE yes 98.4/98.5c 3.0m bid; ETH no 64.0/65.0c 3.0m skip; HYPE no 99.7/99.8c 3.0m bid; SOL yes 96.8/96.9c 3.0m bid; XRP no 96.8/96.9c 3.0m bid
+Last look per coin: BNB no 74.0/75.0c 3.1m skip; BTC no 99.2/99.3c 3.1m bid; DOGE yes 61.0/63.0c 3.1m skip; ETH no 76.0/77.0c 3.1m skip; HYPE no 98.9/99.0c 3.1m bid; SOL no 99.3/99.4c 3.1m bid; XRP no 96.4/96.5c 3.1m bid
 
 ## kc_maker_early
 STOPPED 12 Nov (Jan: dump it). Kalshi favorite, earlier: one tick in front of the best bid on the winning side (90c+) with 6.5-11.5 minutes left instead of the last 5 (backtest: 7-10 minutes left did better than the last 1-3). $100 paper
@@ -496,7 +496,7 @@ Picked-off check: filled orders won 99 in 100, unfilled ones would have won 100 
 
 Worst loss $-9.97; average win $+0.10.
 
-Last look per coin: BNB yes 59.0/60.0c 3.0m skip; BTC yes 75.0/76.0c 3.0m skip; DOGE yes 98.4/98.5c 3.0m bid; ETH no 64.0/65.0c 3.0m skip; HYPE no 99.7/99.8c 3.0m bid; SOL yes 96.8/96.9c 3.0m bid; XRP no 96.8/96.9c 3.0m bid
+Last look per coin: BNB no 74.0/75.0c 3.1m skip; BTC no 99.2/99.3c 3.1m bid; DOGE yes 61.0/63.0c 3.1m skip; ETH no 76.0/77.0c 3.1m skip; HYPE no 98.9/99.0c 3.1m bid; SOL no 99.3/99.4c 3.1m bid; XRP no 96.4/96.5c 3.1m bid
 
 ## kc_maker_mid_10m_fast
 kc_maker_mid_fast with a longer window (8 Dec, Jan: 'with 90c lowest and 10 minutes out with the same safety bar'): the same lower bar (Binance, moved onto Kalshi's price, at least 1.5 'typical moves until the close' past the start price; the real bot asks 2.3), one tick in front of the best bid on the winning side, $10 bids, looks every 15 seconds, but it may bid from 10 minutes left (not 5.5) and at 90c+ (not 95c+). Not tested on history first; the riskiest kc card: expect several lost bids a day. Bids come only from the fast loop (kfxfast.py). Compare with kc_maker_mid_fast and kc_maker_safe_usd_10m_fast. $100 paper
@@ -537,7 +537,7 @@ Picked-off check: filled orders won 98 in 100, unfilled ones would have won 100 
 
 Worst loss $-35.93; average win $+0.27.
 
-Last look per coin: BNB yes 59.0/60.0c 3.0m skip; BTC yes 75.0/76.0c 3.0m skip; DOGE yes 98.4/98.5c 3.0m bid; ETH no 64.0/65.0c 3.0m skip; HYPE no 99.7/99.8c 3.0m bid; SOL yes 96.8/96.9c 3.0m bid; XRP no 96.8/96.9c 3.0m bid
+Last look per coin: BNB no 74.0/75.0c 3.1m skip; BTC no 99.2/99.3c 3.1m bid; DOGE yes 61.0/63.0c 3.1m skip; ETH no 76.0/77.0c 3.1m skip; HYPE no 98.9/99.0c 3.1m bid; SOL no 99.3/99.4c 3.1m bid; XRP no 96.4/96.5c 3.1m bid
 
 ## kc_maker_safe
 Kalshi late favorite + spot check: same as kc_maker, but only when Binance spot sits at least 2 'typical moves until the close' past the strike on the winning side (the backtest's best family: +$0.56 per $100, band +$0.41 to +$0.73). $100 paper
@@ -546,7 +546,7 @@ Picked-off check: filled orders won 99 in 100, unfilled ones would have won 100 
 
 Worst loss $-9.97; average win $+0.10.
 
-Last look per coin: BNB yes 59.0/60.0c 3.0m skip; BTC yes 75.0/76.0c 3.0m skip; DOGE yes 98.4/98.5c 3.0m bid; ETH no 64.0/65.0c 3.0m skip; HYPE no 99.7/99.8c 3.0m bid; SOL yes 96.8/96.9c 3.0m bid; XRP no 96.8/96.9c 3.0m skip
+Last look per coin: BNB no 74.0/75.0c 3.1m skip; BTC no 99.2/99.3c 3.1m skip; DOGE yes 61.0/63.0c 3.1m skip; ETH no 76.0/77.0c 3.1m skip; HYPE no 98.9/99.0c 3.1m skip; SOL no 99.3/99.4c 3.1m bid; XRP no 96.4/96.5c 3.1m skip
 
 ## kc_maker_safe_kprice
 Twin of kc_maker_safe checked on Kalshi's own price (19 Nov, Jan: make a paper twin, name it clearly): same bid (one tick in front of the best bid on the winning side, 95c+, last 0.75-5.5 minutes, $10), but the 'at least 2 typical moves past the start price' check uses Kalshi's own settle number (the CF Benchmarks 60-second average, free at /live_data/events) instead of Binance. Re-test: backtest/kprice.md. $100 paper
@@ -555,7 +555,7 @@ Picked-off check: filled orders won 99 in 100, unfilled ones would have won 100 
 
 Worst loss $-9.98; average win $+0.07.
 
-Last look per coin: BNB yes 59.0/60.0c 3.0m skip; BTC yes 75.0/76.0c 3.0m skip; DOGE yes 98.4/98.5c 3.0m skip; ETH no 64.0/65.0c 3.0m skip; HYPE no 99.7/99.8c 3.0m bid; SOL yes 96.8/96.9c 3.0m skip; XRP no 96.8/96.9c 3.0m skip
+Last look per coin: BNB no 74.0/75.0c 3.1m skip; BTC no 99.2/99.3c 3.1m bid; DOGE yes 61.0/63.0c 3.1m skip; ETH no 76.0/77.0c 3.1m skip; HYPE no 98.9/99.0c 3.1m bid; SOL no 99.3/99.4c 3.1m bid; XRP no 96.4/96.5c 3.1m bid
 
 ## kc_maker_safe_usd
 Twin of kc_maker_safe with a price-gap check (12 Nov, Jan said yes): same rule, but the 2-typical-moves check must also pass after moving Binance onto Kalshi's price (Binance quotes in USDT and runs about 0.09% higher). History: half the losses, same +$0.57 per $100, about 25 in 100 fewer bets (backtest/kcloss.md). $100 paper
@@ -564,7 +564,7 @@ Picked-off check: filled orders won 100 in 100, unfilled ones would have won 100
 
 Worst loss $-9.97; average win $+0.05.
 
-Last look per coin: BNB yes 59.0/60.0c 3.0m skip; BTC yes 75.0/76.0c 3.0m skip; DOGE yes 98.4/98.5c 3.0m skip; ETH no 64.0/65.0c 3.0m skip; HYPE no 99.7/99.8c 3.0m bid; SOL yes 96.8/96.9c 3.0m skip; XRP no 96.8/96.9c 3.0m skip
+Last look per coin: BNB no 74.0/75.0c 3.1m skip; BTC no 99.2/99.3c 3.1m skip; DOGE yes 61.0/63.0c 3.1m skip; ETH no 76.0/77.0c 3.1m skip; HYPE no 98.9/99.0c 3.1m skip; SOL no 99.3/99.4c 3.1m bid; XRP no 96.4/96.5c 3.1m skip
 
 ## kc_maker_safe_usd_10m
 Paper twin of the real Kalshi bot with a longer window (25 Nov, Jan picked 'Paper twin first'): same bid one tick in front of the best bid on the winning side, same price-gap check and the real bot's 2.3 cushion, but it may start with 10 minutes left (not 5.5) and takes 90c+ (not 95c+). History: beat today's rule on three separate stretches, +$0.85 vs +$0.59 per $100 on the fresh week 17-24 Nov with real trade sizes (backtest/kearly.md). $100 paper
@@ -573,7 +573,7 @@ Picked-off check: filled orders won 100 in 100, unfilled ones would have won 100
 
 Worst loss $-9.95; average win $+0.07.
 
-Last look per coin: BNB yes 59.0/60.0c 3.0m skip; BTC yes 75.0/76.0c 3.0m skip; DOGE yes 98.4/98.5c 3.0m skip; ETH no 64.0/65.0c 3.0m skip; HYPE no 99.7/99.8c 3.0m skip; SOL yes 96.8/96.9c 3.0m skip; XRP no 96.8/96.9c 3.0m skip
+Last look per coin: BNB no 74.0/75.0c 3.1m skip; BTC no 99.2/99.3c 3.1m skip; DOGE yes 61.0/63.0c 3.1m skip; ETH no 76.0/77.0c 3.1m skip; HYPE no 98.9/99.0c 3.1m skip; SOL no 99.3/99.4c 3.1m skip; XRP no 96.4/96.5c 3.1m skip
 
 ## kc_maker_safe_usd_10m_fast
 kc_maker_safe_usd_10m with the real bot's looking speed (8 Dec, Jan asked for a 90c, 10-minute card that looks fast): the exact rule of kc_maker_safe_usd_10m (one tick in front of the best bid on the winning side, 90c+, 0.75-10 minutes left, the price-gap check and the real bot's 2.3 cushion, $10 bids), but it looks every 15 seconds like the real bot instead of every 5 minutes. This is what the real bot would do if it switched to the 10-minute rule. Bids come only from the fast loop (kfxfast.py). Compare with kc_maker_safe_usd_10m and the real bot. $100 paper
@@ -588,7 +588,7 @@ The real Kalshi bot's rule on the two coins it skips (27 Nov, Jan: 'Paper test f
 
 Picked-off check: filled orders won 100 in 100, unfilled ones would have won 100 in 100. If filled orders win clearly less often, the fills are being picked off.
 
-Last look per coin: NEAR yes 79.0/80.0c 3.0m skip; ZEC yes 74.0/75.0c 3.0m skip
+Last look per coin: NEAR no 55.0/56.0c 3.1m skip; ZEC no 98.1/98.2c 3.1m skip
 
 ## kc_maker_safe_usd_nobtc
 The real Kalshi bot's rule without Bitcoin (27 Nov, Jan: 'Paper test first then merge'): same bid, same price-gap check, the real bot's 2.3 cushion, $10, on the bot's other 6 coins. Over 64 days of real trade lists Bitcoin made $0.00 at $4 bids with 13 lost bids while the other 6 all made money (backtest/kgrow15.md). Compare with the real bot over the same windows. $100 paper
@@ -597,7 +597,7 @@ Picked-off check: filled orders won 100 in 100, unfilled ones would have won 100
 
 Worst loss $-9.97; average win $+0.04.
 
-Last look per coin: BNB yes 59.0/60.0c 3.0m skip; DOGE yes 98.4/98.5c 3.0m skip; ETH no 64.0/65.0c 3.0m skip; HYPE no 99.7/99.8c 3.0m bid; SOL yes 96.8/96.9c 3.0m skip; XRP no 96.8/96.9c 3.0m skip
+Last look per coin: BNB no 74.0/75.0c 3.1m skip; DOGE yes 61.0/63.0c 3.1m skip; ETH no 76.0/77.0c 3.1m skip; HYPE no 98.9/99.0c 3.1m skip; SOL no 99.3/99.4c 3.1m bid; XRP no 96.4/96.5c 3.1m skip
 
 ## kc_maker_temp
 Hourly temperature, faster feed (7 Dec, Jan: 'Build both paper cards'): Kalshi's hourly temperature rounds in New York, Miami, Los Angeles and Chicago ('will New York be at 47 or above at 6 PM'). The real Kalshi bot's bid: 1c in front of the best bid on the winning side, 95c+, 5 to 1 minutes left, held to the result, $10 bids, looks every 15 seconds (fast loop only). The cushion (2.3 usual moves between the temperature and the rung) is measured on Kalshi's free per-thermometer feed, about 2.5 minutes old. History, 45 days: 1,817 bets, 8 lost, +$4.58 a day at $10 bids, 7 of 7 weeks ahead, exam 'Looks real' (backtest/wxhour.md). $100 paper
@@ -693,7 +693,7 @@ Mirror, no cash limit: does he have an edge, and how much money would copying hi
 | Will the average Ornn B200 rental price in December 2026 be above $8.2 | Yes | 90c | 90c | +0.02 | 2027-01-01 |
 | Will Strait of Hormuz traffic not return to normal in 2027? | Yes | 41c | 68c | +1.29 | 2028-01-01 |
 | Will the average Ornn B200 rental price in December 2026 be above $8.4 | Yes | 83c | 9c | -3.70 | 2027-01-01 |
-| P vs NP solved by March 31, 2027? | No | 88c | 84c | -0.23 | 2027-04-01 |
+| P vs NP solved by March 31, 2027? | No | 88c | 84c | -0.20 | 2027-04-01 |
 | Will Ethereum dip to $600 by December 31, 2026? | No | 96c | 100c | +0.17 | 2027-01-01 |
 | Will an open-source model be ranked #1 on Arena by March 31, 2027? | No | 89c | 94c | +0.23 | 2027-04-01 |
 | Will the average Ornn B300 rental price in December 2026 be above $13. | No | 92c | 99c | +0.35 | 2027-01-01 |
@@ -702,7 +702,7 @@ Mirror, no cash limit: does he have an edge, and how much money would copying hi
 | Will Ethereum dip to $700 by December 31, 2026? | No | 95c | 99c | +0.23 | 2027-01-01 |
 | Trump meets with Kim Jong Un by December 31, 2026? | No | 92c | 99c | +0.33 | 2027-01-01 |
 | Will the 7-day average ship traffic through the Bab el-Mandeb Strait b | Yes | 43c | 39c | -0.21 | 2027-01-01 |
-| Will there be at least 10000 measles cases in the U.S. in 2026? | No | 86c | 16c | -3.51 | 2027-01-01 |
+| Will there be at least 10000 measles cases in the U.S. in 2026? | No | 86c | 19c | -3.33 | 2027-01-01 |
 | Will Jon Ossoff win the 2028 Democratic presidential nomination? | Yes | 27c | 23c | -0.25 | 2028-11-08 |
 | Jensen Huang announced resignation or removal again by March 31, 2027? | No | 82c | 86c | +0.16 | 2027-04-01 |
 | Will Trump pardon Jensen Huang before 2027? | No | 96c | 99c | +0.16 | 2027-01-01 |
@@ -722,8 +722,8 @@ Panic fade (wildcard): buys the boring side right after a news scare knocks it d
 | Will Anthropic's valuation hit (HIGH) $2.25T by December 31? | No | 77c | 72c | -0.28 | 2027-01-05 |
 | Will François Hollande be on the ballot for the 2027 French presidenti | No | 74c | 75c | +0.00 | 2027-04-18 |
 | Will Bola Tinubu win the 2027 Nigerian Presidential Election? | Yes | 80c | 85c | +0.21 | 2027-01-17 |
-| US strike on Cuba by December 31? | No | 86c | 92c | +0.32 | 2027-01-01 |
-| Will any state enact a data center moratorium by December 31? | Yes | 77c | 74c | -0.13 | 2027-01-01 |
+| US strike on Cuba by December 31? | No | 86c | 87c | +0.04 | 2027-01-01 |
+| Will any state enact a data center moratorium by December 31? | Yes | 77c | 75c | -0.06 | 2027-01-01 |
 | US x Iran effective ceasefire continues through January 31, 2027? | No | 76c | 60c | -0.80 | 2027-01-31 |
 
 ## postcount_no
@@ -731,20 +731,20 @@ UNTESTED (added 2026-11-12). Post counts, buy NO: in 'how many posts will Elon M
 
 | Market | Side | Entry | Now | P&L | Ends |
 |---|---|---|---|---|---|
-| Will Elon Musk post 360-379 tweets from December 18 to December 25, 20 | No | 79c | 89c | +0.49 | 2026-12-25 |
-| Will Elon Musk post 380-399 tweets from December 18 to December 25, 20 | No | 80c | 75c | -0.26 | 2026-12-25 |
-| Will Elon Musk post 400-419 tweets from December 18 to December 25, 20 | No | 83c | 73c | -0.53 | 2026-12-25 |
-| Will Elon Musk post 420-439 tweets from December 18 to December 25, 20 | No | 82c | 80c | -0.08 | 2026-12-25 |
+| Will Elon Musk post 360-379 tweets from December 18 to December 25, 20 | No | 79c | 88c | +0.44 | 2026-12-25 |
+| Will Elon Musk post 380-399 tweets from December 18 to December 25, 20 | No | 80c | 73c | -0.36 | 2026-12-25 |
+| Will Elon Musk post 400-419 tweets from December 18 to December 25, 20 | No | 83c | 72c | -0.59 | 2026-12-25 |
+| Will Elon Musk post 420-439 tweets from December 18 to December 25, 20 | No | 82c | 81c | -0.06 | 2026-12-25 |
 | Will Donald Trump post 60-79 Truth Social posts from December 25 to Ja | No | 83c | 73c | -0.51 | 2027-01-01 |
 | Will Donald Trump post 80-99 Truth Social posts from December 25 to Ja | No | 85c | 82c | -0.16 | 2027-01-01 |
 | Will Donald Trump post 100-119 Truth Social posts from December 25 to  | No | 86c | 86c | -0.01 | 2027-01-01 |
-| Will Donald Trump post 40-59 Truth Social posts from December 22 to De | No | 82c | 97c | +0.75 | 2026-12-29 |
+| Will Donald Trump post 40-59 Truth Social posts from December 22 to De | No | 82c | 96c | +0.70 | 2026-12-29 |
 | Will Donald Trump post 60-79 Truth Social posts from December 22 to De | No | 81c | 85c | +0.19 | 2026-12-29 |
 | Will Donald Trump post 80-99 Truth Social posts from December 22 to De | No | 85c | 76c | -0.46 | 2026-12-29 |
 | Will Donald Trump post 100-119 Truth Social posts from December 22 to  | No | 82c | 76c | -0.31 | 2026-12-29 |
 | Will Donald Trump post 140-159 Truth Social posts from December 22 to  | No | 86c | 90c | +0.19 | 2026-12-29 |
 | Will Elon Musk post 1400+ tweets in December 2026? | No | 60c | 2c | -2.90 | 2027-01-01 |
-| Will Donald Trump post 80-99 Truth Social posts from December 18 to De | No | 83c | 65c | -0.91 | 2026-12-25 |
+| Will Donald Trump post 80-99 Truth Social posts from December 18 to De | No | 83c | 60c | -1.16 | 2026-12-25 |
 | Will Donald Trump post 100-119 Truth Social posts from December 18 to  | No | 82c | 55c | -1.36 | 2026-12-25 |
 
 ## quiet_no
@@ -757,7 +757,7 @@ Screener: his style by rule, without him ($20 paper)
 
 | Market | Side | Entry | Now | P&L | Ends |
 |---|---|---|---|---|---|
-| Will the U.S. invade Iran before 2027? | No | 83c | 99c | +0.82 | 2027-01-01 |
+| Will the U.S. invade Iran before 2027? | No | 83c | 99c | +0.81 | 2027-01-01 |
 | Jensen Huang announced resignation or removal again by December 31, 20 | No | 89c | 99c | +0.50 | 2027-01-01 |
 | US-Iran Final Nuclear Deal by December 31, 2026? | No | 91c | 100c | +0.42 | 2027-01-01 |
 | Strait of Hormuz traffic returns to normal by December 31? | No | 89c | 100c | +0.54 | 2027-01-01 |
@@ -772,22 +772,17 @@ Soccer draws: buys YES on 'will this game end in a draw' about 24h before kickof
 
 | Market | Side | Entry | Now | P&L | Ends |
 |---|---|---|---|---|---|
-| Will Smouha SC vs. Pyramids FC end in a draw? | Draw | 26c | 77c | +2.50 | 2026-12-23 |
-| Will Portimonense SAD vs. Lusitania FC Lourosa end in a draw? | Draw | 31c | 2c | -1.50 | 2026-12-23 |
 | Will Sharjah FC vs. Al Ain FC end in a draw? | Draw | 25c | 23c | -0.15 | 2026-12-24 |
 | Will Al-Nasr Dubai CSC vs. Khor Fakkan Club end in a draw? | Draw | 21c | 20c | -0.09 | 2026-12-24 |
 | Will Ceramica Cleopatra Club vs. El Ahly SC end in a draw? | Draw | 27c | 26c | -0.10 | 2026-12-24 |
-| Will Maghreb AS de Fès vs. Moghreb Athletic Tétouan end in a draw? | Draw | 20c | 0c | -1.04 | 2026-12-23 |
-| Will AS FAR vs. US Amal Tiznit end in a draw? | Draw | 19c | 17c | -0.14 | 2026-12-23 |
-| Will Pattani FC vs. Chonburi FC end in a draw? | Draw | 26c | 24c | -0.15 | 2026-12-24 |
+| Will AS FAR vs. US Amal Tiznit end in a draw? | Draw | 19c | 25c | +0.26 | 2026-12-23 |
+| Will Pattani FC vs. Chonburi FC end in a draw? | Draw | 26c | 23c | -0.20 | 2026-12-24 |
 | Will Montakhab Suez Petrojet vs. Modern SC end in a draw? | Draw | 33c | 32c | -0.11 | 2026-12-24 |
-| Will Zamalek SC vs. Tala'ea El Gaish SC end in a draw? | Draw | 32c | 13c | -1.00 | 2026-12-23 |
-| Will Raja Club Athletic vs. Wydad Athletic Club end in a draw? | Draw | 34c | 31c | -0.21 | 2026-12-24 |
+| Will Raja Club Athletic vs. Wydad Athletic Club end in a draw? | Draw | 34c | 32c | -0.16 | 2026-12-24 |
 | Will Borneo Samarinda vs. Arema FC end in a draw? | Draw | 22c | 22c | -0.04 | 2026-12-24 |
 | Will Barrow AFC vs. Forest Green Rovers FC end in a draw? | Draw | 27c | 21c | -0.35 | 2026-12-15 |
-| Will CD Tondela vs. SL Benfica B end in a draw? | Draw | 26c | 26c | -0.05 | 2026-12-23 |
-| Will UD Leiria vs. FC Felgueiras 1932 end in a draw? | Draw | 28c | 10c | -0.95 | 2026-12-22 |
-| Will Olympiacos Piraeus vs. AEK Athens end in a draw? | Draw | 27c | 2c | -1.30 | 2026-12-23 |
+| Will CD Tondela vs. SL Benfica B end in a draw? | Draw | 26c | 36c | +0.45 | 2026-12-23 |
+| Will UD Leiria vs. FC Felgueiras 1932 end in a draw? | Draw | 28c | 5c | -1.20 | 2026-12-22 |
 | Will Lamphun Warriors FC vs. Ratchaburi FC end in a draw? | Draw | 26c | 24c | -0.15 | 2026-12-24 |
 | Will El Ittihad SC El Iskandary vs. ZED FC end in a draw? | Draw | 35c | 34c | -0.11 | 2026-12-24 |
 
@@ -796,7 +791,7 @@ UNTESTED (added 2026-11-13). Stock long shots, buy NO: in 'will Nvidia close abo
 
 | Market | Side | Entry | Now | P&L | Ends |
 |---|---|---|---|---|---|
-| Will Microsoft (MSFT) close above $460 on December 23? | No | 94c | 77c | -0.86 | 2026-12-23 |
+| Will Microsoft (MSFT) close above $460 on December 23? | No | 94c | 0c | -4.71 | 2026-12-23 |
 
 ## tennis_set
 UNTESTED (added 2026-11-23). Tennis, all four pro tours (men, women and both second-tier tours), on Kalshi: the same bet as tennis_set_w on every match. When a player has just won the first set and still costs 50c to under 80c, buys up to $25 and holds to the end. History: +$2.45 per $100 on 6,469 bets; the men's matches alone were about $0 (backtest/tennis.md). Real order-book fills. $300 paper, no refills
@@ -821,7 +816,7 @@ UNTESTED (added 2026-11-13). Word record, buy NO: in 'will X say Y' markets, che
 | Market | Side | Entry | Now | P&L | Ends |
 |---|---|---|---|---|---|
 | Will Trump say "Space Force" during his Christmas Eve calls to service | No | 21c | 6c | -0.76 | 2026-12-25 |
-| Will Trump say "B-2" during his Christmas Eve calls to service members | No | 47c | 63c | +0.79 | 2026-12-25 |
+| Will Trump say "B-2" during his Christmas Eve calls to service members | No | 47c | 56c | +0.44 | 2026-12-25 |
 
 ## All strategies, ranked by trust
 
@@ -831,142 +826,142 @@ Since 2026-11-08 the ranking uses **real-size** numbers: what each trade would h
 
 | # | Strategy | Finished | Profit at $25 a trade (done) | Avg per $100 | Paper avg per $100 | Worst per $100 | P&L incl. open (paper) | Today | Open |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | kc_maker_safe_usd | 3026 | $+227.84 | $+0.31 | $+0.31 | $-0.03 | $+91.71 | $+3.15 | 1 |
-| 2 | kc_maker_fxmetal | 2626 | $+336.92 | $+0.60 | $+0.60 | $-0.16 | $+144.50 | $+6.99 | 0 |
-| 3 | kc_maker_safe | 4845 | $+216.01 | $+0.19 | $+0.19 | $-0.25 | $+88.73 | $-10.03 | 3 |
-| 4 | kc_maker | 9717 | $+195.58 | $+0.11 | $+0.11 | $-0.29 | $+91.56 | $-3.96 | 4 |
-| 5 | kc_maker_safe_usd_10m | 1699 | $+113.33 | $+0.27 | $+0.27 | $-0.33 | $+45.67 | $+1.56 | 0 |
-| 6 | kc_maker_safe_kprice | 3279 | $+97.37 | $+0.13 | $+0.13 | $-0.35 | $+39.13 | $+6.56 | 1 |
-| 7 | kc_maker_safe_usd_new | 535 | $+53.14 | $+0.40 | $+0.40 | $-0.39 | $+21.29 | $+0.55 | 0 |
-| 8 | kc_maker_fxmetal_nolast | 1855 | $+204.36 | $+0.51 | $+0.51 | $-0.44 | $+87.19 | $+3.39 | 0 |
-| 9 | kc_maker_safe_usd_nobtc | 1200 | $+48.82 | $+0.17 | $+0.17 | $-0.46 | $+20.16 | $+1.10 | 1 |
-| 10 | kc_maker_fxmetal_nosmall | 1616 | $+156.96 | $+0.47 | $+0.47 | $-0.50 | $+67.75 | $+3.79 | 0 |
-| 11 | kc_maker_mid_fast | 7520 | $-28.66 | $+0.01 | $+0.01 | $-0.53 | $-0.16 | $+0.57 | 0 |
-| 12 | kc_maker_safe_usd_10m_fast | 2081 | $+55.18 | $+0.12 | $+0.12 | $-0.63 | $+24.08 | $+8.58 | 0 |
-| 13 | kc_maker_pct | 5566 | $-260.35 | $-0.16 | $-0.16 | $-0.74 | $-218.88 | $-1.22 | 4 |
-| 14 | kc_maker_mid_10m_fast | 5646 | $-39.39 | $+0.03 | $+0.03 | $-0.84 | $+0.94 | $+5.37 | 0 |
-| 15 | kc_maker_mid | 4082 | $-295.64 | $-0.27 | $-0.27 | $-0.88 | $-113.78 | $+1.11 | 4 |
-| 16 | kc_maker_fxmetal_core | 855 | $-2.31 | $+0.04 | $+0.04 | $-1.51 | $+2.18 | $+0.07 | 0 |
-| 17 | kc_maker_temp | 511 | $+39.58 | $+0.29 | $+0.29 | $-1.82 | $+18.41 | $-6.90 | 0 |
+| 1 | kc_maker_safe_usd | 3033 | $+229.65 | $+0.31 | $+0.31 | $-0.03 | $+92.42 | $+3.86 | 0 |
+| 2 | kc_maker_fxmetal | 2639 | $+316.29 | $+0.57 | $+0.57 | $-0.20 | $+136.41 | $-1.10 | 0 |
+| 3 | kc_maker_safe | 4855 | $+219.79 | $+0.19 | $+0.19 | $-0.25 | $+90.21 | $-8.55 | 0 |
+| 4 | kc_maker | 9732 | $+201.54 | $+0.11 | $+0.11 | $-0.29 | $+93.89 | $-1.63 | 0 |
+| 5 | kc_maker_safe_usd_10m | 1704 | $+114.31 | $+0.27 | $+0.27 | $-0.33 | $+46.06 | $+1.95 | 0 |
+| 6 | kc_maker_safe_kprice | 3289 | $+100.69 | $+0.13 | $+0.13 | $-0.34 | $+40.43 | $+7.86 | 0 |
+| 7 | kc_maker_safe_usd_new | 537 | $+53.39 | $+0.40 | $+0.40 | $-0.39 | $+21.39 | $+0.65 | 0 |
+| 8 | kc_maker_fxmetal_nolast | 1865 | $+209.06 | $+0.52 | $+0.52 | $-0.43 | $+89.11 | $+5.31 | 0 |
+| 9 | kc_maker_safe_usd_nobtc | 1205 | $+49.52 | $+0.17 | $+0.17 | $-0.45 | $+20.44 | $+1.38 | 0 |
+| 10 | kc_maker_mid_fast | 7541 | $-14.12 | $+0.02 | $+0.02 | $-0.52 | $+5.53 | $+6.26 | 0 |
+| 11 | kc_maker_fxmetal_nosmall | 1626 | $+134.48 | $+0.41 | $+0.41 | $-0.58 | $+59.04 | $-4.92 | 0 |
+| 12 | kc_maker_safe_usd_10m_fast | 2090 | $+56.72 | $+0.12 | $+0.12 | $-0.62 | $+24.69 | $+9.19 | 0 |
+| 13 | kc_maker_pct | 5581 | $-254.39 | $-0.15 | $-0.15 | $-0.73 | $-218.18 | $-0.52 | 0 |
+| 14 | kc_maker_mid_10m_fast | 5668 | $-39.10 | $+0.03 | $+0.03 | $-0.84 | $+0.75 | $+5.18 | 0 |
+| 15 | kc_maker_mid | 4097 | $-289.68 | $-0.27 | $-0.27 | $-0.87 | $-111.45 | $+3.44 | 0 |
+| 16 | kc_maker_fxmetal_core | 862 | $-25.86 | $-0.07 | $-0.07 | $-1.65 | $-6.85 | $-8.96 | 0 |
+| 17 | kc_maker_temp | 512 | $+39.83 | $+0.29 | $+0.29 | $-1.82 | $+18.51 | $-6.80 | 34 |
 | 18 | kc_maker_oil_26 | 464 | $+18.49 | $+0.19 | $+0.19 | $-1.89 | $+7.87 | $+1.14 | 0 |
-| 19 | kalshi_patient | 2150 | $-278.04 | $-0.15 | $-0.15 | $-1.96 | $-67.46 | $+16.61 | 98 |
-| 20 | kc_take_natgas | 800 | $+67.88 | $+0.30 | $+0.29 | $-2.02 | $+24.94 | $+3.06 | 0 |
-| 21 | kc_maker_oil | 659 | $-28.03 | $-0.12 | $-0.12 | $-2.12 | $-8.98 | $-7.07 | 0 |
-| 22 | kc_maker_temp_slow | 352 | $+15.37 | $+0.31 | $+0.31 | $-2.24 | $+7.92 | $-7.98 | 0 |
-| 23 | endgame_sell98 | 2172 | $-597.83 | $-1.17 | $-0.88 | $-2.41 | $-99.56 | $+8.40 | 23 |
+| 19 | kalshi_patient | 2150 | $-278.04 | $-0.15 | $-0.15 | $-1.96 | $-67.46 | $+16.61 | 92 |
+| 20 | kc_take_natgas | 803 | $+69.72 | $+0.30 | $+0.29 | $-2.00 | $+25.66 | $+3.78 | 0 |
+| 21 | kc_maker_oil | 660 | $-28.01 | $-0.12 | $-0.12 | $-2.12 | $-8.96 | $-7.05 | 0 |
+| 22 | kc_maker_temp_slow | 353 | $+15.63 | $+0.31 | $+0.31 | $-2.23 | $+8.02 | $-7.88 | 34 |
+| 23 | endgame_sell98 | 2175 | $-596.88 | $-1.17 | $-0.88 | $-2.40 | $-99.48 | $+8.48 | 21 |
 | 24 | crypto_late | 92 | $+67.06 | $+3.27 | $+3.25 | $-5.25 | $+11.51 | $+0.00 | 0 |
 | 25 | kc_maker_early | 355 | $-180.97 | $-1.97 | $-1.97 | $-7.06 | $-70.36 | $+0.00 | 0 |
-| 26 | panic_fade_4c | 140 | $-6.42 | $-0.18 | $+0.02 | $-7.12 | $-1.62 | $+1.53 | 12 |
+| 26 | panic_fade_4c | 140 | $-6.42 | $-0.18 | $+0.02 | $-7.12 | $-1.73 | $+1.42 | 12 |
 | 27 | endgame | 42 | $+9.43 | $+2.16 | $+2.16 | $-7.90 | $+4.68 | $+0.00 | 4 |
-| 28 | fav_short_95_98 | 116 | $-29.78 | $-1.21 | $-1.19 | $-8.25 | $-7.20 | $+2.30 | 17 |
-| 29 | stock_no | 151 | $+12.74 | $+0.86 | $+1.11 | $-9.01 | $+7.19 | $-0.86 | 1 |
-| 30 | fav_short_90_95 | 105 | $-0.70 | $-0.03 | $+0.02 | $-9.27 | $+2.75 | $+0.52 | 22 |
+| 28 | fav_short_95_98 | 116 | $-29.78 | $-1.21 | $-1.19 | $-8.25 | $-7.23 | $+2.27 | 17 |
+| 29 | stock_no | 151 | $+12.74 | $+0.86 | $+1.11 | $-9.01 | $+3.34 | $-4.71 | 1 |
+| 30 | fav_short_90_95 | 105 | $-0.70 | $-0.03 | $+0.02 | $-9.27 | $+2.38 | $+0.15 | 22 |
 | 31 | endgame_strict | 39 | $+8.27 | $+0.98 | $+0.95 | $-9.69 | $+1.82 | $+0.00 | 0 |
 | 32 | w_underperformingforal | 77 | $-29.65 | $-1.43 | $-0.93 | $-10.12 | $-0.64 | $+0.00 | 0 |
 | 33 | tennis_set | 271 | $+225.39 | $+3.27 | $+3.29 | $-10.16 | $+191.78 | $+0.00 | 0 |
 | 34 | wb_underperformingforal | 76 | $-30.50 | $-1.50 | $-0.97 | $-10.28 | $-0.68 | $+0.00 | 0 |
-| 35 | soccer_draw | 1160 | $+1249.69 | $+4.61 | $+5.76 | $-11.65 | $+75.65 | $+10.73 | 18 |
-| 36 | endgame_97 | 144 | $-88.43 | $-4.43 | $-4.42 | $-11.65 | $-32.55 | $+0.43 | 5 |
-| 37 | fav_cut_losses | 73 | $-38.51 | $-2.10 | $-2.04 | $-11.91 | $-3.93 | $+0.92 | 17 |
-| 38 | panic_fade | 65 | $+14.80 | $-0.47 | $-0.30 | $-12.99 | $-1.05 | $+0.61 | 7 |
-| 39 | panic_fade_10c | 87 | $-1.02 | $-0.51 | $-0.19 | $-13.64 | $-5.25 | $-0.19 | 9 |
-| 40 | postcount_no | 150 | $+239.40 | $+5.75 | $+6.12 | $-14.15 | $+14.88 | $+2.02 | 15 |
-| 41 | momentum_week | 82 | $-101.96 | $-4.93 | $-4.56 | $-15.08 | $-14.06 | $+0.75 | 5 |
-| 42 | wb_tokor | 362 | $+36.74 | $+0.11 | $+0.61 | $-15.42 | $-32.59 | $+9.52 | 44 |
-| 43 | w_tokor | 344 | $-58.65 | $+3.43 | $+4.04 | $-17.01 | $-21.70 | $+9.34 | 39 |
-| 44 | w_bigggggggg | 218 | $-462.48 | $-9.41 | $-8.77 | $-17.63 | $-24.53 | $-0.02 | 48 |
-| 45 | no_only_90_97 | 53 | $-33.39 | $-2.40 | $-2.37 | $-17.79 | $-0.97 | $+0.15 | 40 |
+| 35 | soccer_draw | 1165 | $+1308.89 | $+4.79 | $+5.93 | $-11.45 | $+81.59 | $+16.68 | 13 |
+| 36 | endgame_97 | 144 | $-88.43 | $-4.43 | $-4.42 | $-11.65 | $-34.97 | $-1.98 | 5 |
+| 37 | fav_cut_losses | 73 | $-38.51 | $-2.10 | $-2.04 | $-11.91 | $-3.97 | $+0.89 | 17 |
+| 38 | panic_fade | 65 | $+14.80 | $-0.47 | $-0.30 | $-12.99 | $-1.26 | $+0.40 | 7 |
+| 39 | panic_fade_10c | 87 | $-1.02 | $-0.51 | $-0.19 | $-13.64 | $-3.87 | $+1.19 | 9 |
+| 40 | postcount_no | 150 | $+239.40 | $+5.75 | $+6.12 | $-14.15 | $+14.39 | $+1.53 | 15 |
+| 41 | momentum_week | 82 | $-101.96 | $-4.93 | $-4.56 | $-15.08 | $-13.94 | $+0.87 | 5 |
+| 42 | wb_tokor | 362 | $+36.74 | $+0.11 | $+0.61 | $-15.42 | $-33.42 | $+8.68 | 44 |
+| 43 | w_tokor | 344 | $-58.65 | $+3.43 | $+4.04 | $-17.01 | $-22.54 | $+8.51 | 39 |
+| 44 | w_bigggggggg | 218 | $-462.48 | $-9.41 | $-8.77 | $-17.63 | $-25.13 | $-0.62 | 48 |
+| 45 | no_only_90_97 | 53 | $-33.39 | $-2.40 | $-2.37 | $-17.79 | $-1.27 | $-0.15 | 40 |
 | 46 | endgame_ending_soon | 138 | $-210.33 | $-8.19 | $-8.13 | $-17.88 | $-53.69 | $+0.00 | 0 |
 | 47 | arb | 19 | $+19.26 | $+4.02 | $+4.01 | $-18.02 | $+3.64 | $+0.86 | 37 |
-| 48 | wb_bigggggggg | 227 | $-540.10 | $-10.40 | $-9.79 | $-18.67 | $-31.23 | $-0.02 | 48 |
-| 49 | crypto_no | 78 | $-9.55 | $-0.57 | $-0.37 | $-19.39 | $-3.48 | $+6.13 | 11 |
+| 48 | wb_bigggggggg | 227 | $-540.10 | $-10.40 | $-9.79 | $-18.67 | $-31.82 | $-0.62 | 48 |
+| 49 | crypto_no | 78 | $-9.55 | $-0.57 | $-0.37 | $-19.39 | $-3.61 | $+6.00 | 11 |
 | 50 | fade_rally | 75 | $-168.24 | $-8.81 | $-8.26 | $-20.92 | $-16.67 | $-0.48 | 2 |
 | 51 | w_lpgb | 94 | $-260.56 | $-11.71 | $-10.93 | $-20.92 | $-23.17 | $+0.00 | 0 |
 | 52 | maker_flat | 49 | $-105.55 | $-11.59 | $-11.59 | $-21.18 | $-105.55 | $+0.00 | 0 |
-| 53 | boring_no | 24 | $+6.95 | $+1.16 | $+1.20 | $-21.78 | $+10.84 | $+1.54 | 100 |
+| 53 | boring_no | 24 | $+6.95 | $+1.16 | $+1.20 | $-21.78 | $+10.91 | $+1.61 | 100 |
 | 54 | wb_lpgb | 99 | $-318.58 | $-13.40 | $-12.64 | $-22.58 | $-26.63 | $+0.00 | 0 |
-| 55 | consensus_2 | 99 | $+179.92 | $+8.80 | $+9.17 | $-25.30 | $+20.90 | $+2.48 | 60 |
+| 55 | consensus_2 | 99 | $+179.92 | $+8.80 | $+9.17 | $-25.30 | $+21.11 | $+2.69 | 60 |
 | 56 | maker_tp | 17 | $-18.53 | $-1.59 | $-1.59 | $-25.98 | $-18.53 | $+0.00 | 0 |
-| 57 | yes_fav_85_95 | 55 | $-94.77 | $-6.90 | $-6.80 | $-26.00 | $-23.66 | $+1.13 | 29 |
-| 58 | consensus_3 | 90 | $+410.34 | $+20.57 | $+21.48 | $-30.45 | $+28.71 | $+1.99 | 55 |
-| 59 | w_cigarettes | 332 | $-966.64 | $-12.89 | $-12.30 | $-31.26 | $-112.13 | $-13.69 | 80 |
-| 60 | wb_cigarettes | 320 | $-721.15 | $-10.72 | $-10.12 | $-31.63 | $-99.56 | $-8.97 | 80 |
-| 61 | wb_jjo | 41 | $-59.70 | $-5.49 | $-5.15 | $-33.96 | $-1.59 | $+0.03 | 9 |
+| 57 | yes_fav_85_95 | 55 | $-94.77 | $-6.90 | $-6.80 | $-26.00 | $-23.81 | $+0.98 | 29 |
+| 58 | consensus_3 | 90 | $+410.34 | $+20.57 | $+21.48 | $-30.45 | $+28.65 | $+1.93 | 55 |
+| 59 | w_cigarettes | 332 | $-966.64 | $-12.89 | $-12.30 | $-31.26 | $-109.13 | $-10.69 | 80 |
+| 60 | wb_cigarettes | 320 | $-721.15 | $-10.72 | $-10.12 | $-31.63 | $-96.53 | $-5.94 | 80 |
+| 61 | wb_jjo | 41 | $-59.70 | $-5.49 | $-5.15 | $-33.96 | $-1.64 | $-0.02 | 9 |
 | 62 | maker_tpsl | 25 | $-104.35 | $-14.66 | $-14.66 | $-34.13 | $-104.35 | $+0.00 | 0 |
-| 63 | fav_fee_free | 25 | $-39.43 | $-6.05 | $-6.01 | $-34.54 | $-0.95 | $+0.36 | 40 |
+| 63 | fav_fee_free | 25 | $-39.43 | $-6.05 | $-6.01 | $-34.54 | $-1.21 | $+0.10 | 40 |
 | 64 | wb_ecash | 94 | $-276.21 | $-11.68 | $-11.42 | $-36.18 | $-32.85 | $+0.32 | 0 |
-| 65 | wb_0x448861 | 102 | $-179.95 | $-6.86 | $-6.85 | $-36.39 | $-17.09 | $-8.20 | 8 |
-| 66 | w_0x448861 | 102 | $-179.95 | $-6.86 | $-6.85 | $-36.39 | $-19.17 | $-8.21 | 7 |
+| 65 | wb_0x448861 | 102 | $-179.95 | $-6.86 | $-6.85 | $-36.39 | $-16.98 | $-8.10 | 8 |
+| 66 | w_0x448861 | 102 | $-179.95 | $-6.86 | $-6.85 | $-36.39 | $-19.07 | $-8.11 | 7 |
 | 67 | w_jjo | 33 | $-88.57 | $-10.30 | $-9.95 | $-38.91 | $-8.73 | $-0.04 | 3 |
-| 68 | w_rabbitfoot1 | 78 | $-2.57 | $-2.45 | $-2.43 | $-39.36 | $-9.54 | $+2.58 | 3 |
-| 69 | wb_anoin123 | 109 | $+68.65 | $+2.72 | $+3.28 | $-39.67 | $+8.72 | $+2.48 | 80 |
-| 70 | w_anoin123 | 103 | $+298.02 | $+10.20 | $+10.86 | $-40.20 | $+13.27 | $+2.15 | 80 |
-| 71 | wb_rabbitfoot1 | 79 | $-28.03 | $-3.69 | $-3.67 | $-40.33 | $-11.52 | $+2.58 | 3 |
+| 68 | w_rabbitfoot1 | 78 | $-2.57 | $-2.45 | $-2.43 | $-39.36 | $-9.64 | $+2.48 | 3 |
+| 69 | wb_anoin123 | 109 | $+68.65 | $+2.72 | $+3.28 | $-39.67 | $+8.30 | $+2.06 | 80 |
+| 70 | w_anoin123 | 103 | $+298.02 | $+10.20 | $+10.86 | $-40.20 | $+13.00 | $+1.89 | 80 |
+| 71 | wb_rabbitfoot1 | 79 | $-28.03 | $-3.69 | $-3.67 | $-40.33 | $-11.62 | $+2.48 | 3 |
 | 72 | w_dominus | 22 | $+118.50 | $+25.22 | $+26.65 | $-40.78 | $+11.00 | $+0.10 | 2 |
 | 73 | wx_forecast | 177 | $-655.05 | $-16.54 | $-16.16 | $-41.02 | $-47.59 | $+0.00 | 0 |
 | 74 | econ_fav | 8 | $+18.96 | $+9.57 | $+10.21 | $-42.11 | $+3.64 | $+0.93 | 0 |
 | 75 | w_ecash | 69 | $-191.45 | $-11.16 | $-10.90 | $-42.73 | $-28.39 | $+0.29 | 0 |
-| 76 | wb_dominus | 26 | $+76.48 | $+15.13 | $+16.37 | $-43.40 | $+9.44 | $+0.01 | 4 |
+| 76 | wb_dominus | 26 | $+76.48 | $+15.13 | $+16.37 | $-43.40 | $+9.46 | $+0.03 | 4 |
 | 77 | sharp_pinnacle | 118 | $-313.16 | $-9.55 | $-9.38 | $-43.49 | $-27.91 | $+1.24 | 0 |
 | 78 | maker_short | 13 | $-68.21 | $-10.46 | $-10.46 | $-44.53 | $-68.21 | $+0.00 | 0 |
 | 79 | w_sbel | 127 | $-536.67 | $-18.69 | $-18.30 | $-45.18 | $-46.88 | $+0.00 | 0 |
 | 80 | wb_sbel | 133 | $-669.90 | $-21.54 | $-21.18 | $-47.19 | $-55.32 | $+0.00 | 0 |
-| 81 | wb_bertapotamous | 20 | $+8.72 | $+1.69 | $+1.99 | $-47.46 | $+0.01 | $-0.15 | 8 |
-| 82 | wb_debased | 47 | $-276.53 | $-22.80 | $-22.68 | $-50.49 | $-0.30 | $+0.12 | 14 |
+| 81 | wb_bertapotamous | 20 | $+8.72 | $+1.69 | $+1.99 | $-47.46 | $+0.00 | $-0.16 | 8 |
+| 82 | wb_debased | 47 | $-276.53 | $-22.80 | $-22.68 | $-50.49 | $-0.24 | $+0.18 | 14 |
 | 83 | wb_hellyeahtrader | 88 | $-601.79 | $-25.76 | $-25.51 | $-50.51 | $-64.01 | $+0.00 | 0 |
-| 84 | wb_tunatyler | 27 | $-75.96 | $-13.70 | $-12.16 | $-51.62 | $-4.26 | $+0.04 | 8 |
-| 85 | w_tunatyler | 27 | $-76.06 | $-13.71 | $-12.18 | $-51.64 | $-4.07 | $+0.07 | 5 |
+| 84 | wb_tunatyler | 27 | $-75.96 | $-13.70 | $-12.16 | $-51.62 | $-4.27 | $+0.03 | 8 |
+| 85 | w_tunatyler | 27 | $-76.06 | $-13.71 | $-12.18 | $-51.64 | $-4.08 | $+0.06 | 5 |
 | 86 | wb_hell0pia | 15 | $-15.33 | $-3.93 | $-3.31 | $-53.13 | $+4.76 | $+0.16 | 3 |
 | 87 | w_hellyeahtrader | 69 | $-431.96 | $-25.06 | $-24.78 | $-54.43 | $-53.44 | $+0.00 | 0 |
-| 88 | w_albert_1953 | 37 | $-123.88 | $-12.58 | $-12.43 | $-54.85 | $+5.98 | $-0.23 | 19 |
-| 89 | fav_mid_80_90 | 27 | $-125.26 | $-18.43 | $-18.40 | $-55.00 | $-7.98 | $+0.80 | 30 |
-| 90 | w_debased | 39 | $-258.88 | $-25.77 | $-25.65 | $-57.09 | $-1.40 | $+0.12 | 8 |
-| 91 | wb_the_joker | 31 | $+19.37 | $+2.26 | $+2.33 | $-57.81 | $-0.33 | $-0.87 | 11 |
-| 92 | wb_rememberamalek | 29 | $-52.53 | $-7.21 | $-6.92 | $-57.87 | $-5.88 | $-0.32 | 15 |
-| 93 | wb_groth | 56 | $-250.87 | $-18.02 | $-17.16 | $-58.35 | $-20.02 | $-0.35 | 34 |
+| 88 | w_albert_1953 | 37 | $-123.88 | $-12.58 | $-12.43 | $-54.85 | $+6.02 | $-0.19 | 19 |
+| 89 | fav_mid_80_90 | 27 | $-125.26 | $-18.43 | $-18.40 | $-55.00 | $-7.96 | $+0.82 | 30 |
+| 90 | w_debased | 39 | $-258.88 | $-25.77 | $-25.65 | $-57.09 | $-1.34 | $+0.18 | 8 |
+| 91 | wb_the_joker | 31 | $+19.37 | $+2.26 | $+2.33 | $-57.81 | $-0.25 | $-0.79 | 11 |
+| 92 | wb_rememberamalek | 29 | $-52.53 | $-7.21 | $-6.92 | $-57.87 | $-5.82 | $-0.24 | 15 |
+| 93 | wb_groth | 56 | $-250.87 | $-18.02 | $-17.16 | $-58.35 | $-19.78 | $-0.11 | 34 |
 | 94 | mention_no | 29 | $+44.22 | $+7.42 | $+7.52 | $-58.50 | $-1.53 | $-0.15 | 2 |
-| 95 | wb_blondbeast | 31 | $-94.76 | $-12.14 | $-11.86 | $-60.10 | $-8.04 | $+0.21 | 13 |
+| 95 | wb_blondbeast | 31 | $-94.76 | $-12.14 | $-11.86 | $-60.10 | $-8.09 | $+0.16 | 13 |
 | 96 | maker | 13 | $-124.56 | $-18.90 | $-18.90 | $-62.56 | $-124.56 | $+0.00 | 0 |
-| 97 | w_the_joker | 23 | $+52.20 | $+8.69 | $+8.75 | $-64.16 | $+3.63 | $+0.01 | 3 |
-| 98 | wb_albert_1953 | 41 | $+83.64 | $+7.76 | $+7.90 | $-66.34 | $+17.68 | $+0.41 | 28 |
+| 97 | w_the_joker | 23 | $+52.20 | $+8.69 | $+8.75 | $-64.16 | $+3.68 | $+0.06 | 3 |
+| 98 | wb_albert_1953 | 41 | $+83.64 | $+7.76 | $+7.90 | $-66.34 | $+16.63 | $-0.64 | 28 |
 | 99 | wb_hauchn | 16 | $+111.95 | $+23.88 | $+27.52 | $-68.79 | $+1.74 | $+0.49 | 11 |
-| 100 | wb_balerinacapuchina | 14 | $+48.83 | $+13.54 | $+13.52 | $-69.03 | $+3.77 | $+0.15 | 4 |
-| 101 | claude | 5 | $+1.17 | $+5.15 | $+5.15 | $-69.12 | $+4.15 | $-0.09 | 10 |
+| 100 | wb_balerinacapuchina | 14 | $+48.83 | $+13.54 | $+13.52 | $-69.03 | $+3.77 | $+0.14 | 4 |
+| 101 | claude | 5 | $+1.17 | $+5.15 | $+5.15 | $-69.12 | $+4.07 | $-0.17 | 10 |
 | 102 | quiet_no | 17 | $-28.62 | $-8.84 | $-8.42 | $-69.19 | $-5.32 | $+0.00 | 0 |
-| 103 | wb_monopoly_money | 14 | $-54.75 | $-15.47 | $-15.47 | $-69.54 | $-3.22 | $-0.29 | 17 |
+| 103 | wb_monopoly_money | 14 | $-54.75 | $-15.47 | $-15.47 | $-69.54 | $-3.19 | $-0.27 | 17 |
 | 104 | wb_lava_lava | 39 | $+23.46 | $-2.04 | $-1.89 | $-71.61 | $+0.79 | $+0.01 | 5 |
-| 105 | control_random | 62 | $-480.02 | $-30.12 | $-29.68 | $-73.02 | $-35.70 | $-1.39 | 27 |
-| 106 | w_groth | 37 | $-144.01 | $-16.00 | $-14.75 | $-73.41 | $-12.88 | $-0.18 | 29 |
-| 107 | wb_youngalphagoat | 25 | $-240.28 | $-37.61 | $-36.47 | $-73.54 | $-25.58 | $+0.50 | 2 |
-| 108 | w_blondbeast | 21 | $-53.84 | $-10.29 | $-10.04 | $-75.55 | $-7.44 | $+0.06 | 4 |
+| 105 | control_random | 62 | $-480.02 | $-30.12 | $-29.68 | $-73.02 | $-36.69 | $-2.38 | 27 |
+| 106 | w_groth | 37 | $-144.01 | $-16.00 | $-14.75 | $-73.41 | $-12.63 | $+0.07 | 29 |
+| 107 | wb_youngalphagoat | 25 | $-240.28 | $-37.61 | $-36.47 | $-73.54 | $-25.68 | $+0.40 | 2 |
+| 108 | w_blondbeast | 21 | $-53.84 | $-10.29 | $-10.04 | $-75.55 | $-7.49 | $+0.01 | 4 |
 | 109 | w_bertapotamous | 11 | $-24.85 | $-9.01 | $-8.45 | $-77.98 | $-4.21 | $+0.01 | 2 |
-| 110 | w_lava_lava | 33 | $+72.52 | $+2.35 | $+2.50 | $-78.91 | $+0.61 | $+0.01 | 5 |
-| 111 | mirror_unlimited | 9 | $-24.19 | $-19.39 | $-19.39 | $-78.99 | $-8.35 | $+0.60 | 19 |
+| 110 | w_lava_lava | 33 | $+72.52 | $+2.35 | $+2.50 | $-78.91 | $+0.62 | $+0.01 | 5 |
+| 111 | mirror_unlimited | 9 | $-24.19 | $-19.39 | $-19.39 | $-78.99 | $-8.14 | $+0.81 | 19 |
 | 112 | w_hell0pia | 8 | $-36.98 | $-18.32 | $-17.43 | $-82.64 | $-0.37 | $+0.16 | 3 |
-| 113 | fav_bigvol_85_95 | 13 | $-108.18 | $-33.18 | $-33.16 | $-86.05 | $-11.65 | $+0.86 | 30 |
-| 114 | w_eightpenguins | 19 | $-130.97 | $-30.31 | $-30.16 | $-86.44 | $-10.94 | $-0.49 | 7 |
-| 115 | w_hauchn | 7 | $+24.19 | $+16.68 | $+16.95 | $-88.55 | $+2.72 | $+0.12 | 7 |
-| 116 | wb_pako | 20 | $-7.61 | $-0.09 | $+0.24 | $-89.69 | $-1.10 | $+0.54 | 5 |
-| 117 | w_dropper | 17 | $-106.78 | $-25.10 | $-25.01 | $-91.95 | $-14.43 | $+0.23 | 6 |
-| 118 | wb_dropper | 20 | $-83.63 | $-17.01 | $-16.93 | $-92.16 | $-10.21 | $+0.25 | 8 |
-| 119 | w_pako | 14 | $+96.77 | $+28.06 | $+28.30 | $-92.18 | $+2.13 | $+0.49 | 4 |
+| 113 | fav_bigvol_85_95 | 13 | $-108.18 | $-33.18 | $-33.16 | $-86.05 | $-11.70 | $+0.81 | 30 |
+| 114 | w_eightpenguins | 19 | $-130.97 | $-30.31 | $-30.16 | $-86.44 | $-10.90 | $-0.45 | 7 |
+| 115 | w_hauchn | 7 | $+24.19 | $+16.68 | $+16.95 | $-88.55 | $+2.73 | $+0.12 | 7 |
+| 116 | wb_pako | 20 | $-7.61 | $-0.09 | $+0.24 | $-89.69 | $-1.08 | $+0.56 | 5 |
+| 117 | w_dropper | 17 | $-106.78 | $-25.10 | $-25.01 | $-91.95 | $-14.49 | $+0.17 | 6 |
+| 118 | wb_dropper | 20 | $-83.63 | $-17.01 | $-16.93 | $-92.16 | $-10.27 | $+0.20 | 8 |
+| 119 | w_pako | 14 | $+96.77 | $+28.06 | $+28.30 | $-92.18 | $+2.15 | $+0.52 | 4 |
 | 120 | wb_vilgefortz | 7 | $-48.99 | $-27.43 | $-27.01 | $-93.77 | $-3.49 | $+0.72 | 5 |
-| 121 | wb_new_jeans | 12 | $-137.25 | $-47.82 | $-47.23 | $-97.81 | $-12.68 | $+1.49 | 7 |
-| 122 | wb_thereturnofdarthmaul | 14 | $+352.59 | $+97.79 | $+98.39 | $-100.00 | $+19.90 | $-0.08 | 8 |
-| 123 | word_no | 15 | $+196.95 | $+111.36 | $+116.76 | $-100.00 | $+15.48 | $-0.15 | 2 |
+| 121 | wb_new_jeans | 12 | $-137.25 | $-47.82 | $-47.23 | $-97.81 | $-12.54 | $+1.63 | 7 |
+| 122 | wb_thereturnofdarthmaul | 14 | $+352.59 | $+97.79 | $+98.39 | $-100.00 | $+19.95 | $-0.03 | 8 |
+| 123 | word_no | 15 | $+196.95 | $+111.36 | $+116.76 | $-100.00 | $+15.13 | $-0.50 | 2 |
 | 124 | wb_aghy | 10 | $+207.76 | $+82.56 | $+83.60 | $-100.00 | $+12.60 | $+0.15 | 2 |
-| 125 | wb_dromedaryy | 18 | $+544.24 | $+116.19 | $+119.10 | $-100.00 | $+10.71 | $-0.07 | 11 |
-| 126 | control_longshot | 93 | $+635.02 | $+31.45 | $+33.94 | $-100.00 | $+9.02 | $-0.80 | 39 |
+| 125 | wb_dromedaryy | 18 | $+544.24 | $+116.19 | $+119.10 | $-100.00 | $+10.72 | $-0.07 | 11 |
+| 126 | control_longshot | 93 | $+635.02 | $+31.45 | $+33.94 | $-100.00 | $+9.08 | $-0.74 | 39 |
 | 127 | fade_sure | 76 | $-464.57 | $+8.88 | $+18.58 | $-100.00 | $+7.22 | $+0.00 | 0 |
-| 128 | wb_wan123 | 17 | $+179.76 | $+42.32 | $+42.52 | $-100.00 | $+6.70 | $-0.12 | 13 |
+| 128 | wb_wan123 | 17 | $+179.76 | $+42.32 | $+42.52 | $-100.00 | $+6.89 | $+0.07 | 13 |
 | 129 | w_thereturnofdarthmaul | 3 | $+229.18 | $+295.15 | $+298.02 | $-100.00 | $+6.21 | $-0.04 | 2 |
 | 130 | w_aghy | 5 | $+131.98 | $+106.16 | $+106.77 | $-100.00 | $+5.84 | $+0.15 | 2 |
 | 131 | screener | 2 | $+1.16 | $+13.78 | $+13.78 | $-100.00 | $+3.43 | $+0.04 | 4 |
-| 132 | w_dromedaryy | 13 | $-33.12 | $-10.72 | $-10.57 | $-100.00 | $+2.62 | $-0.05 | 3 |
+| 132 | w_dromedaryy | 13 | $-33.12 | $-10.72 | $-10.57 | $-100.00 | $+2.62 | $-0.04 | 3 |
 | 133 | w_flawfence | 1 | $+2.57 | $+66.84 | $+66.89 | $-100.00 | $+2.22 | $+0.05 | 2 |
 | 134 | w_wan123 | 12 | $+151.41 | $+50.56 | $+56.07 | $-100.00 | $+1.47 | $+0.01 | 4 |
-| 135 | w_balerinacapuchina | 9 | $+36.14 | $+15.45 | $+15.42 | $-100.00 | $+1.27 | $+0.09 | 1 |
-| 136 | wb_flawfence | 8 | $-51.47 | $-17.78 | $-17.46 | $-100.00 | $+1.18 | $+0.24 | 8 |
+| 135 | w_balerinacapuchina | 9 | $+36.14 | $+15.45 | $+15.42 | $-100.00 | $+1.26 | $+0.07 | 1 |
+| 136 | wb_flawfence | 8 | $-51.47 | $-17.78 | $-17.46 | $-100.00 | $+1.19 | $+0.24 | 8 |
 | 137 | every_horse | 1 | $+0.26 | $+1.62 | $+1.63 | $-100.00 | $+0.08 | $+0.00 | 2 |
 | 138 | ladder | 0 | $+0.00 | $+0.00 | $+0.00 | $-100.00 | $+0.00 | $+0.00 | 0 |
 | 139 | openrouter_week | 0 | $+0.00 | $+0.00 | $+0.00 | $-100.00 | $+0.00 | $+0.00 | 0 |
@@ -980,14 +975,14 @@ Since 2026-11-08 the ranking uses **real-size** numbers: what each trade would h
 | 147 | w_vilgefortz | 3 | $-22.06 | $-29.36 | $-29.36 | $-100.00 | $-3.08 | $+0.72 | 4 |
 | 148 | sab_big | 1 | $-3.74 | $-14.49 | $-14.46 | $-100.00 | $-3.29 | $+0.47 | 5 |
 | 149 | mirror | 4 | $-5.87 | $-25.53 | $-25.52 | $-100.00 | $-3.66 | $+0.55 | 5 |
-| 150 | w_rememberamalek | 15 | $-115.66 | $-30.08 | $-29.26 | $-100.00 | $-6.66 | $-0.25 | 5 |
+| 150 | w_rememberamalek | 15 | $-115.66 | $-30.08 | $-29.26 | $-100.00 | $-6.61 | $-0.20 | 5 |
 | 151 | w_jsram | 3 | $-77.15 | $-100.00 | $-100.00 | $-100.00 | $-6.76 | $-0.08 | 2 |
-| 152 | sab_hold | 4 | $-19.66 | $-19.43 | $-19.43 | $-100.00 | $-7.24 | $+0.64 | 20 |
-| 153 | wb_jsram | 3 | $-77.15 | $-100.00 | $-100.00 | $-100.00 | $-7.35 | $-0.13 | 7 |
-| 154 | w_new_jeans | 4 | $-64.33 | $-66.84 | $-66.49 | $-100.00 | $-8.92 | $+1.49 | 7 |
-| 155 | wb_betwick | 30 | $+35.68 | $+5.08 | $+4.84 | $-100.00 | $-10.13 | $-0.01 | 10 |
-| 156 | wb_eightpenguins | 26 | $+11.77 | $-1.24 | $-1.15 | $-100.00 | $-11.44 | $-1.08 | 12 |
-| 157 | w_betwick | 22 | $+51.26 | $+9.16 | $+9.46 | $-100.00 | $-11.52 | $-0.09 | 4 |
+| 152 | sab_hold | 4 | $-19.66 | $-19.43 | $-19.43 | $-100.00 | $-7.03 | $+0.84 | 20 |
+| 153 | wb_jsram | 3 | $-77.15 | $-100.00 | $-100.00 | $-100.00 | $-7.36 | $-0.14 | 7 |
+| 154 | w_new_jeans | 4 | $-64.33 | $-66.84 | $-66.49 | $-100.00 | $-8.78 | $+1.63 | 7 |
+| 155 | wb_betwick | 30 | $+35.68 | $+5.08 | $+4.84 | $-100.00 | $-10.16 | $-0.04 | 10 |
+| 156 | wb_eightpenguins | 26 | $+11.77 | $-1.24 | $-1.15 | $-100.00 | $-11.20 | $-0.84 | 12 |
+| 157 | w_betwick | 22 | $+51.26 | $+9.16 | $+9.46 | $-100.00 | $-11.54 | $-0.10 | 4 |
 | 158 | w_monopoly_money | 5 | $-97.54 | $-77.38 | $-77.38 | $-100.00 | $-15.49 | $-0.01 | 1 |
 
 ## Real money check
@@ -996,8 +991,8 @@ Every paper trade (5 shares) is also priced at bigger stakes on the same live or
 
 | Strategy | Finished (with data) | Paper | $10 | $25 | $50 | $100 | Of a $100 order, fits on avg | Fully filled at $25 |
 |---|---|---|---|---|---|---|---|---|
-| endgame_sell98 | 2167 | $-0.80 | $-0.88 | $-1.09 | $-1.39 | $-1.89 | $98 | 2154 of 2189 |
-| soccer_draw | 1160 | $+5.22 | $+4.78 | $+4.43 | $+3.62 | $+2.21 | $85 | 1033 of 1178 |
+| endgame_sell98 | 2170 | $-0.79 | $-0.87 | $-1.09 | $-1.38 | $-1.88 | $98 | 2155 of 2190 |
+| soccer_draw | 1165 | $+5.38 | $+4.96 | $+4.62 | $+3.82 | $+2.45 | $85 | 1033 of 1178 |
 | wb_tokor | 362 | $-3.15 | $+0.54 | $+0.40 | $+0.29 | $+0.06 | $98 | 399 of 406 |
 | w_tokor | 343 | $-2.57 | $-0.71 | $-0.74 | $-0.71 | $-0.71 | $97 | 375 of 382 |
 | w_cigarettes | 322 | $-6.67 | $-12.68 | $-12.13 | $-12.33 | $-12.24 | $91 | 376 of 402 |
@@ -1124,7 +1119,7 @@ Each buy is priced again on a fresh book about half a minute later, as if our or
 
 | Strategy | Buys checked | Got pricier | Gone (book empty) | Extra cost per $100 | Delay |
 |---|---|---|---|---|---|
-| endgame_sell98 | 2176 | 385 | 1 | $+0.01 | 65s |
+| endgame_sell98 | 2177 | 385 | 1 | $+0.01 | 65s |
 | soccer_draw | 1178 | 8 | 0 | $+0.02 | 44s |
 | w_cigarettes | 402 | 100 | 1 | $+0.07 | 140s |
 | wb_tokor | 380 | 80 | 0 | $-0.19 | 131s |
@@ -1246,19 +1241,19 @@ Each buy is priced again on a fresh book about half a minute later, as if our or
 
 ## Data check
 
-Sanity checks on the bot's own numbers after every run: money adds up, every fill was a real order-book fill, no track holds both sides of a market, nothing stuck unpaid, and no suspiciously perfect records. Last check 2026-12-23T19:57:07Z.
+Sanity checks on the bot's own numbers after every run: money adds up, every fill was a real order-book fill, no track holds both sides of a market, nothing stuck unpaid, and no suspiciously perfect records. Last check 2026-12-23T21:04:38Z.
 
 - **endgame** (too_good): 42 finished trades and not one loss: check the fills before trusting it
 - **endgame_strict** (too_good): 39 finished trades and not one loss: check the fills before trusting it
-- **kc_maker_safe_usd_new** (too_good): 535 finished trades and not one loss: check the fills before trusting it
+- **kc_maker_safe_usd_new** (too_good): 537 finished trades and not one loss: check the fills before trusting it
 
 ## Phone alerts
 
 What the bot sent to Jan's phone (ntfy). Muted = a trade by a strategy outside the top 10.
-- 2026-12-23: 9 sent, 0 failed, 87 muted
+- 2026-12-23: 11 sent, 0 failed, 91 muted
 - 2026-12-22: 17 sent, 0 failed, 131 muted
 - 2026-12-21: 29 sent, 1 failed, 138 muted
-- Last sent: 2026-12-23T15:47:34Z "[kc_maker] FLIP: a late favorite lost ($-9.55)"
+- Last sent: 2026-12-23T21:03:44Z "[kc_maker_fxmetal_nosmall] FLIP: a late favorite lost ($-9.70)"
 - Last failure: 2026-12-21T21:02:55Z "[kc_maker_fxmetal] FLIP: a late favorite lost ($-9.80)": failed: HTTP Error 429: Too Many Requests
 
 ## How he exits
@@ -1284,43 +1279,6 @@ Of those, 25 markets have paid out since: selling early cost him $3,369.23 vs ho
 
 ## Last 24 hours
 
-- 19:58 UTC paper_buy w_tokor No Will Ethereum reach $1,500 December 21-27? @ 0.15
-- 19:58 UTC paper_buy wb_tokor No Will Ethereum reach $1,500 December 21-27? @ 0.15
-- 20:01 UTC paper_buy endgame_sell98 No Will the price of Ethereum be between $1,300 and $1,400 on December 23 @ 0.961
-- 20:17 UTC paper_buy endgame_sell98 Yes Will the price of Solana be above $55 on December 23? @ 0.96
-- 20:17 UTC paper_buy sharp_pinnacle Warriors Mavericks vs. Warriors @ 0.49
-- 20:28 UTC paper_buy endgame_sell98 Yes Will the price of Ethereum be above $1,400 on December 23? @ 0.97
-- 20:35 UTC paper_buy w_tokor No Will Ethereum reach $1,700 December 21-27? @ 0.91
-- 20:35 UTC paper_buy wb_tokor No Will Ethereum reach $1,700 December 21-27? @ 0.91
-- 20:35 UTC paper_close endgame_sell98 No Will Bitcoin dip to $43,000 on December 22? @ 0.982 pnl +0.12 (take profit (now 98c), book)
-- 20:35 UTC paper_close endgame_sell98 No Will Solana dip to $55 on December 22? @ 0.979 pnl +0.09 (take profit (now 99c), book)
-- 20:35 UTC paper_close endgame_sell98 No Will Ethereum dip to $1,400 on December 22? @ 0.985 pnl +0.12 (take profit (now 99c), book)
-- 20:35 UTC paper_close endgame_sell98 No Will XRP dip to $0.70 on December 22? @ 0.987 pnl +0.04 (take profit (now 99c), book)
-- 20:35 UTC paper_close endgame_sell98 Yes Will the price of XRP be above $0.70 on December 23? @ 0.98 pnl +0.01 (take profit (now 99c), book)
-- 20:35 UTC paper_close soccer_draw Draw Will National Bank of Egypt Club vs. El Qanah SC end in a draw? @ 1.0 pnl +3.50 (resolved)
-- 20:36 UTC paper_buy endgame_sell98 No Will Bitcoin dip to $44,000 on December 22? @ 0.961
-- 20:36 UTC paper_buy endgame_sell98 No Will the price of XRP be above $0.80 on December 23? @ 0.973
-- 20:43 UTC paper_close w_tokor No Will Ethereum dip to $1,400 in December? @ 0.55 pnl +1.13 (wallet exit (book))
-- 20:43 UTC paper_close w_tokor Yes Will Bitcoin reach $46,000 on December 22? @ 1.0 pnl +1.24 (resolved)
-- 20:43 UTC paper_buy w_tokor Yes Will Ethereum dip to $1,400 in December? @ 0.45
-- 20:43 UTC paper_buy w_bigggggggg No Will Michael van Gerwen win the 2027 PDC World Darts Championship? @ 0.96
-- 20:43 UTC paper_buy w_bigggggggg No Will Gian van Veen win the 2027 PDC World Darts Championship? @ 0.95
-- 20:43 UTC paper_close wb_tokor No Will Ethereum dip to $1,400 in December? @ 0.55 pnl +1.13 (wallet exit (book))
-- 20:43 UTC paper_close wb_tokor Yes Will Bitcoin reach $46,000 on December 22? @ 1.0 pnl +1.24 (resolved)
-- 20:43 UTC paper_buy wb_tokor Yes Will Ethereum dip to $1,400 in December? @ 0.45
-- 20:43 UTC paper_buy wb_bigggggggg No Will Michael van Gerwen win the 2027 PDC World Darts Championship? @ 0.96
-- 20:43 UTC paper_buy wb_bigggggggg No Will Gian van Veen win the 2027 PDC World Darts Championship? @ 0.95
-- 20:43 UTC paper_close sharp_pinnacle El Mokawloon El Arab SC: No Will El Mokawloon El Arab SC win on 2026-12-22? @ 1.0 pnl +1.94 (resolved)
-- 20:43 UTC paper_close soccer_draw Draw Will Ghazl El Mahalla SC vs. El Mokawloon El Arab SC end in a draw? @ 1.0 pnl +2.99 (resolved)
-- 20:43 UTC paper_close soccer_draw Draw Will FC Porto B vs. Sporting CP B end in a draw? @ 0.0 pnl -1.35 (resolved)
-- 20:44 UTC paper_buy endgame_sell98 No Will XRP reach $0.80 on December 22? @ 0.968
-- 20:48 UTC paper_close w_tokor No Will Ethereum reach $1,500 December 21-27? @ 0.0 pnl -0.76 (resolved)
-- 20:48 UTC paper_buy w_0x448861 Washington Arizona State vs. Washington @ 0.77
-- 20:48 UTC paper_close wb_tokor No Will Ethereum reach $1,500 December 21-27? @ 0.0 pnl -0.76 (resolved)
-- 20:48 UTC paper_buy wb_0x448861 Washington Arizona State vs. Washington @ 0.77
-- 20:49 UTC paper_buy endgame_sell98 No Will Ethereum reach $1,600 on December 22? @ 0.965
-- 20:50 UTC paper_buy mention_no No Will Trump say "Country" 3+ times during his NORAD Santa calls? @ 0.49
-- 20:51 UTC skip_no_cash crypto_no Will the price of Ethereum be above $1,600 on December 27?
 - 21:05 UTC paper_close endgame_sell98 Yes US x Iran effective ceasefire continues through December 22, 2026? @ 0.984 pnl +0.09 (take profit (now 99c), book)
 - 21:05 UTC paper_close endgame_sell98 No Will Google (GOOGL) close above $290 on December 22? @ 0.999 pnl +0.19 (take profit (now 100c), book)
 - 21:05 UTC paper_close endgame_sell98 Yes Will Microsoft (MSFT) close above $450 on December 22? @ 0.999 pnl +0.11 (take profit (now 100c), book)
@@ -1705,12 +1663,22 @@ Of those, 25 markets have paid out since: selling early cost him $3,369.23 vs ho
 - 19:30 UTC skip_no_cash crypto_no Will the price of Ethereum be above $1,600 on December 27?
 - 19:44 UTC paper_close endgame_sell98 Yes Will the price of Solana be above $55 on December 24? @ 0.976 pnl +0.03 (take profit (now 98c), book)
 - 19:44 UTC paper_close momentum_week Yes Will OpenAI have the best AI model at the end of December 2026? @ 0.769 pnl +0.25 (take profit (now 78c), book)
+- 20:15 UTC paper_close endgame_sell98 No Will the highest temperature in Seoul (Incheon) be 7°C on December 24? @ 0.983 pnl +0.04 (take profit (now 99c), book)
+- 20:15 UTC paper_close endgame_sell98 No Will the price of Bitcoin be between $42,000 and $44,000 on December 2 @ 0.985 pnl +0.08 (take profit (now 99c), book)
+- 20:30 UTC paper_close soccer_draw Draw Will Portimonense SAD vs. Lusitania FC Lourosa end in a draw? @ 0.0 pnl -1.60 (resolved)
+- 20:34 UTC skip_no_cash crypto_no Will the price of Ethereum be above $1,600 on December 27?
+- 20:36 UTC paper_close soccer_draw Draw Will Maghreb AS de Fès vs. Moghreb Athletic Tétouan end in a draw? @ 0.0 pnl -1.04 (resolved)
+- 20:40 UTC paper_close soccer_draw Draw Will Smouha SC vs. Pyramids FC end in a draw? @ 1.0 pnl +3.65 (resolved)
+- 20:40 UTC paper_close soccer_draw Draw Will Zamalek SC vs. Tala'ea El Gaish SC end in a draw? @ 0.0 pnl -1.65 (resolved)
+- 20:40 UTC paper_close soccer_draw Draw Will Olympiacos Piraeus vs. AEK Athens end in a draw? @ 1.0 pnl +3.60 (resolved)
+- 20:45 UTC paper_close endgame_sell98 No Will the highest temperature in Houston be between 54°F and 55°F on De @ 0.985 pnl +0.08 (take profit (now 99c), book)
+- 20:47 UTC paper_buy endgame_sell98 Yes Will it rain in Philadelphia, PA on December 23? @ 0.974
 
 ## Fast Kalshi paper bot (last 45 seconds)
 
-Live paper test, `kfastlive.py`. 19814 coin-windows from 2026-11-10T10:30 to 2026-12-23T18:45 UTC (2468 closes watched). Paper only, nothing is really bought.
+Live paper test, `kfastlive.py`. 19859 coin-windows from 2026-11-10T10:30 to 2026-12-23T20:00 UTC (2473 closes watched). Paper only, nothing is really bought.
 
-Binance guessed Kalshi's result wrong on **277 of 19814** windows. Reading the Kalshi book takes about 144 ms (slowest 1 in 10: 221 ms).
+Binance guessed Kalshi's result wrong on **278 of 19859** windows. Reading the Kalshi book takes about 144 ms (slowest 1 in 10: 221 ms).
 
 P&L is after Kalshi's fee. "Full" = how often the whole order got filled. The proof line uses the repo's rule: one loss costs about a dollar a contract, so losses have to be rarer than what one bet earns, with 90% confidence.
 
@@ -1718,23 +1686,23 @@ P&L is after Kalshi's fee. "Full" = how often the whole order got filled. The pr
 
 | Test | Chances | Bought | Full | Lost | Avg price | P&L | P&L per $100 | Proof |
 |---|---|---|---|---|---|---|---|---|
-| Buy now, 45 s left, Binance very sure (z 4+) (main) | 13669 | 910 | 884 | 4 | 99.69c | $-22.16 | $-0.25 | needs ~3059 more bets with no loss |
-| Buy now, 45 s left, Binance extremely sure (z 6+) (main) | 10937 | 151 | 148 | 0 | 99.81c | $+1.36 | $+0.09 | needs ~2352 more bets with no loss |
-| Wait at 99.5c, 45 s left (z 4+) (main) | 13669 | 450 | 440 | 5 | 99.28c | $-19.23 | $-0.44 | needs ~887 more bets with no loss |
-| Wait at 99.8c, 45 s left (z 2+) (main) | 16702 | 3390 | 3350 | 34 | 98.90c | $-9.32 | $-0.03 | needs ~950 more bets with no loss |
-| Buy now, 60 s left (z 4+) | 10752 | 1199 | 1173 | 3 | 99.72c | $-9.10 | $-0.08 | needs ~2555 more bets with no loss |
-| Buy now, 30 s left (z 4+) | 16405 | 679 | 666 | 5 | 99.20c | $-4.86 | $-0.07 | needs ~693 more bets with no loss |
-| Control: buy the favourite at 45 s, no Binance | 6517 | 6482 | 6442 | 483 | 92.63c | $-364.35 | $-0.61 | needs ~901 more bets with no loss |
+| Buy now, 45 s left, Binance very sure (z 4+) (main) | 13689 | 910 | 884 | 4 | 99.69c | $-22.16 | $-0.25 | needs ~3059 more bets with no loss |
+| Buy now, 45 s left, Binance extremely sure (z 6+) (main) | 10954 | 151 | 148 | 0 | 99.81c | $+1.36 | $+0.09 | needs ~2352 more bets with no loss |
+| Wait at 99.5c, 45 s left (z 4+) (main) | 13689 | 450 | 440 | 5 | 99.28c | $-19.23 | $-0.44 | needs ~887 more bets with no loss |
+| Wait at 99.8c, 45 s left (z 2+) (main) | 16734 | 3399 | 3359 | 34 | 98.90c | $-7.36 | $-0.02 | needs ~927 more bets with no loss |
+| Buy now, 60 s left (z 4+) | 10771 | 1204 | 1178 | 3 | 99.72c | $-9.07 | $-0.08 | needs ~2561 more bets with no loss |
+| Buy now, 30 s left (z 4+) | 16436 | 682 | 669 | 5 | 99.21c | $-4.77 | $-0.07 | needs ~694 more bets with no loss |
+| Control: buy the favourite at 45 s, no Binance | 6540 | 6505 | 6465 | 486 | 92.62c | $-372.63 | $-0.62 | needs ~913 more bets with no loss |
 
 ### Orders of 100 contracts
 
 | Test | Chances | Bought | Full | Lost | Avg price | P&L | P&L per $100 | Proof |
 |---|---|---|---|---|---|---|---|---|
-| Buy now, 45 s left, Binance very sure (z 4+) (main) | 13669 | 910 | 855 | 4 | 99.70c | $-158.70 | $-0.18 | needs ~1968 more bets with no loss |
-| Buy now, 45 s left, Binance extremely sure (z 6+) (main) | 10937 | 151 | 143 | 0 | 99.81c | $+24.75 | $+0.17 | needs ~1191 more bets with no loss |
-| Wait at 99.5c, 45 s left (z 4+) (main) | 13669 | 450 | 403 | 5 | 99.27c | $-204.70 | $-0.49 | needs ~866 more bets with no loss |
-| Wait at 99.8c, 45 s left (z 2+) (main) | 16702 | 3390 | 3253 | 34 | 98.93c | $-99.68 | $-0.03 | needs ~887 more bets with no loss |
-| Buy now, 60 s left (z 4+) | 10752 | 1199 | 1137 | 3 | 99.72c | $-5.42 | $-0.00 | needs ~1420 more bets with no loss |
-| Buy now, 30 s left (z 4+) | 16405 | 679 | 648 | 5 | 99.22c | $-12.65 | $-0.02 | needs ~574 more bets with no loss |
-| Control: buy the favourite at 45 s, no Binance | 6517 | 6482 | 6384 | 483 | 92.76c | $-4268.63 | $-0.71 | needs ~971 more bets with no loss |
+| Buy now, 45 s left, Binance very sure (z 4+) (main) | 13689 | 910 | 855 | 4 | 99.70c | $-158.70 | $-0.18 | needs ~1968 more bets with no loss |
+| Buy now, 45 s left, Binance extremely sure (z 6+) (main) | 10954 | 151 | 143 | 0 | 99.81c | $+24.75 | $+0.17 | needs ~1191 more bets with no loss |
+| Wait at 99.5c, 45 s left (z 4+) (main) | 13689 | 450 | 403 | 5 | 99.27c | $-204.70 | $-0.49 | needs ~866 more bets with no loss |
+| Wait at 99.8c, 45 s left (z 2+) (main) | 16734 | 3399 | 3262 | 34 | 98.93c | $-79.58 | $-0.02 | needs ~864 more bets with no loss |
+| Buy now, 60 s left (z 4+) | 10771 | 1204 | 1142 | 3 | 99.72c | $-4.70 | $-0.00 | needs ~1419 more bets with no loss |
+| Buy now, 30 s left (z 4+) | 16436 | 682 | 651 | 5 | 99.22c | $-11.73 | $-0.02 | needs ~574 more bets with no loss |
+| Control: buy the favourite at 45 s, no Binance | 6540 | 6505 | 6407 | 486 | 92.75c | $-4351.09 | $-0.73 | needs ~983 more bets with no loss |
 
