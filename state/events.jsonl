@@ -150164,3 +150164,5 @@
 {"filled": 10.0, "pnl": 0.06, "price": 0.994, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC231130-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-23T16:32:09Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC231130-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-23T16:32:09Z", "type": "kmaker_fill"}
 {"filled": 6.0, "pnl": 0.03, "price": 0.995, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC231130-30", "track": "kc_filter_reference", "ts": "2026-12-23T16:32:09Z", "type": "kmaker_fill"}
+{"fee": 0.0525, "outcome": "Paul", "price": 0.7, "shares": 5, "title": "Boxing: Jake Paul vs. C\u00e9dric Doumb\u00e9", "token": "778850642613670749811392627140203573099833331751499501491304721096778973184", "track": "w_jsram", "ts": "2026-12-23T16:38:11Z", "type": "paper_buy"}
+{"fee": 0.0525, "outcome": "Paul", "price": 0.7, "shares": 5, "title": "Boxing: Jake Paul vs. C\u00e9dric Doumb\u00e9", "token": "778850642613670749811392627140203573099833331751499501491304721096778973184", "track": "wb_jsram", "ts": "2026-12-23T16:38:12Z", "type": "paper_buy"}
