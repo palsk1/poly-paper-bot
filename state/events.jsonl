@@ -149918,3 +149918,17 @@
 {"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC230945-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-23T14:47:55Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC230945-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-23T14:47:55Z", "type": "kmaker_fill"}
 {"filled": 6.0, "pnl": 0.024, "price": 0.996, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC230945-45", "track": "kc_filter_reference", "ts": "2026-12-23T14:47:55Z", "type": "kmaker_fill"}
+{"fee": 0.0054, "outcome": "No", "price": 0.978, "shares": 5, "title": "Will Google (GOOGL) close above $295 on December 23?", "token": "567538926303123013110764825694329471546323985126897214558975562408406286337", "track": "endgame_sell98", "ts": "2026-12-23T15:00:54Z", "type": "paper_buy"}
+{"fee": 0.0077, "outcome": "No", "price": 0.968, "shares": 5, "title": "Will NVIDIA (NVDA) close above $140 on December 23?", "token": "840294918178656287976984088741129548313308296893978240099745327378222546945", "track": "endgame_sell98", "ts": "2026-12-23T15:00:54Z", "type": "paper_buy"}
+{"filled": 10.0, "price": 0.92, "side": "no", "through": true, "ticker": "KXINXU-26DEC23H1000-T7344.9999", "track": "kalshi_patient", "ts": "2026-12-23T15:01:05Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.97, "side": "no", "through": true, "ticker": "KXTEMPCHIHS-26DEC2310-T51.99", "track": "kalshi_patient", "ts": "2026-12-23T15:01:05Z", "type": "kpatient_fill"}
+{"kind": "sports", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXNFLTDPROT-26DEC27SFKC-SFKJUSZCZYK44-1", "track": "kalshi_patient", "ts": "2026-12-23T15:01:37Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.95, "shares": 10, "side": "yes", "ticker": "KXINXU-26DEC23H1600-T7279.9999", "track": "kalshi_patient", "ts": "2026-12-23T15:01:37Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXRT-JUM-55", "track": "kalshi_patient", "ts": "2026-12-23T15:01:37Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.95, "shares": 10, "side": "yes", "ticker": "KXWTI-26DEC2318-T79.49", "track": "kalshi_patient", "ts": "2026-12-23T15:01:37Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXNFLFIRSTTD-26DEC25GBCHI-GBJSMITH18", "track": "kalshi_patient", "ts": "2026-12-23T15:01:37Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXNFLTOTAL-26DEC26WASMIN-65", "track": "kalshi_patient", "ts": "2026-12-23T15:01:37Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXUNSGRECOMMEND-27-26DEC26", "track": "kalshi_patient", "ts": "2026-12-23T15:01:37Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.95, "shares": 10, "side": "yes", "ticker": "KXSHIBA-26DEC2317-B0.0000032", "track": "kalshi_patient", "ts": "2026-12-23T15:01:37Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.95, "shares": 10, "side": "no", "ticker": "KX30YMORTW-26DEC24-T7.23", "track": "kalshi_patient", "ts": "2026-12-23T15:01:37Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXNFLTD-26DEC25BUFDEN-DENCSUTTON14-2", "track": "kalshi_patient", "ts": "2026-12-23T15:01:37Z", "type": "kpatient_order"}
