@@ -14,3 +14,17 @@ end), more than 24 hours are left, and the Yes price is 50c to under 75c. Looks 
 Price seen = middle of the real bid and ask in Kalshi's hourly quote, gap at most 10c (Polymarket version used the last
 trade; Kalshi has real quotes). Price paid = the real No offer (1 minus the Yes bid) plus the fee. Hold to the result.
 Everything on Kalshi is fresh for this rule, so older dates are scored first; the sealed dates only if those are ahead.
+
+Rule C was scored on the picking films (24 Dec, second helper): -$2.92 per $100 on 586 bets. Dropped, sealed films not opened for it.
+
+## Rule W (wait on the nearly sure side), written before any sealed price was read
+By the second helper. Nothing saved shows the first helper opened the sealed films (its code never returns them unless asked).
+About 130 versions looked at on the 162 picking films so far (price table 72, waiting offers about 60).
+
+Every hour, on the hour, from 24 hours to 1 hour before the planned read time, for every rung of a film or show listed 1 hour or more:
+take Kalshi's hourly bid and ask known then (at most 2 hours old, gap at most 10c). On either side (Yes or No), bid 1c in front of the best
+buy order when the gap is 2c or more, else join it, if that price is 90c to 98c. The bid stands from 1 minute after the look to the next look.
+Bought = only contracts really sold strictly BELOW our price by someone in a hurry (never first in line). Waiting is free here.
+$300 bank, all films together in time order, at most $100 a rung and $200 a film, money back 3 hours after the read. Hold to the result.
+One film = one group. Scored once on the newest third (81 films). Marks a to f as in README. No counts of reviews in this rule: it is also
+the no-cushion control for rule S, which is written below before the sealed films are opened.
