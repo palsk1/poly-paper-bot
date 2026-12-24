@@ -2,7 +2,7 @@
 """Soccer during the game (gap hunt, idea 6, 24 Dec 2026). Network parts run in GitHub Actions:
   probe gap_soccer_peek            what the free sources look like
 """
-import collections, gzip, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
+import calendar, collections, gzip, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 import bot, yesno
 
@@ -193,6 +193,160 @@ def espn(sub="", since="20250801"):
             print("    ", sh([k for k in tst[-1]], 500), flush=True)
         if have:
             wj(p, have)
+
+
+
+# ---------------------------------------------------------------- Kalshi
+def norm(x):
+    import unicodedata
+    x = unicodedata.normalize("NFKD", str(x or "")).encode("ascii", "ignore").decode().lower().replace("&", " and ")
+    return [w for w in re.split(r"[^a-z0-9]+", x) if w and w not in ("fc", "cf", "sc", "afc", "ac", "the", "club", "de", "cd", "if", "bk", "fk", "sk", "ca")]
+
+
+def nsim(k, e):
+    """How alike are a Kalshi team name and an ESPN team [long, short, code]? 0..1"""
+    best = 0.0
+    a = norm(k)
+    for nm in e[:2]:
+        b = norm(nm)
+        if not a or not b:
+            continue
+        hit = sum(max((1.0 if x == y else 0.8 if len(x) > 2 and len(y) > 2 and (x.startswith(y) or y.startswith(x)) else 0.0) for y in b) for x in a)
+        best = max(best, hit / min(len(a), len(b)) * (0.9 if len(a) != len(b) else 1.0))
+    return min(best, 1.0)
+
+
+def klist(ser):
+    """Every settled market of one Kalshi series (no volume filter), both lists."""
+    out = {}
+    for path in ("/markets", "/historical/markets"):
+        cur = None
+        for _ in range(400):
+            q = {"series_ticker": ser, "limit": 1000}
+            if path == "/markets":
+                q["status"] = "settled"
+            if cur:
+                q["cursor"] = cur
+            try:
+                r = yesno.kget(path, q)
+            except Exception as e:
+                print("  list failed", ser, path, str(e)[:100], flush=True)
+                break
+            for m in r.get("markets") or []:
+                tk = m.get("ticker") or ""
+                if tk.startswith(ser + "-"):
+                    out.setdefault(tk, {"t": tk, "ev": m.get("event_ticker"), "n": m.get("yes_sub_title"), "res": m.get("result"),
+                                        "open": its(m.get("open_time")), "close": its(m.get("close_time")), "k": m.get("floor_strike"),
+                                        "v": bot.fnum(m.get("volume_fp") or m.get("volume"), 0), "old": path[1] == "h"})
+            cur = r.get("cursor")
+            if not cur or not r.get("markets"):
+                break
+    return out
+
+
+MON = {m: i + 1 for i, m in enumerate("JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC".split())}
+
+
+def evday(ev):
+    m = re.match(r"(\d\d)([A-Z]{3})(\d\d)", ev.split("-")[1])
+    return calendar.timegm((2000 + int(m[1]), MON[m[2]], int(m[3]), 12, 0, 0)) if m and m[2] in MON else 0
+
+
+def match_k(mk, es):
+    """{kalshi game code (after the dash): (espn id, home ticker suffix, away ticker suffix, score)}"""
+    evs = collections.defaultdict(list)
+    for m in mk.values():
+        evs[m["ev"]].append(m)
+    byd = collections.defaultdict(list)
+    for gid, g in es.items():
+        t = its(g["d"])
+        if t:
+            byd[t // 86400].append((gid, g))
+    out = {}
+    for ev, ms in evs.items():
+        s = [m for m in ms if not m["t"].endswith("-TIE")]
+        if len(s) != 2 or len(ms) != 3:
+            continue
+        d, best = evday(ev), None
+        for dd in (-1, 0, 1):
+            for gid, g in byd.get(d // 86400 + dd, []):
+                for x, y in ((s[0], s[1]), (s[1], s[0])):
+                    sc = nsim(x["n"], g["h"]) + nsim(y["n"], g["a"]) - 0.02 * abs(dd)
+                    if min(nsim(x["n"], g["h"]), nsim(y["n"], g["a"])) < 0.3:
+                        sc -= 0.6
+                    if best is None or sc > best[0]:
+                        best = (sc, gid, x["t"].rsplit("-", 1)[1], y["t"].rsplit("-", 1)[1])
+        if best and best[0] >= 1.1:
+            out[ev.split("-", 1)[1]] = (best[1], best[2], best[3], round(best[0], 2))
+    n = collections.Counter(v[0] for v in out.values())
+    return {k: v for k, v in out.items() if n[v[0]] == 1}
+
+
+def crow(c):
+    def px(b, k):
+        d = c.get(b) or {}
+        v = d.get(k + "_dollars")
+        if v in (None, ""):
+            v = d.get(k)                 # /historical names them close / low / high, in dollars as text
+        return None if v in (None, "") else round(float(v) * 100, 1)
+    # end of minute, bid close/low/high, ask close/low/high, contracts, trade low/high
+    return [int(c.get("end_period_ts") or 0), px("yes_bid", "close"), px("yes_bid", "low"), px("yes_bid", "high"), px("yes_ask", "close"),
+            px("yes_ask", "low"), px("yes_ask", "high"), round(bot.fnum(c.get("volume_fp") or c.get("volume"), 0)), px("price", "low"), px("price", "high")]
+
+
+def cand(m, a, b):
+    ser = m["ev"].split("-")[0]
+    ps = [f"/historical/markets/{m['t']}/candlesticks", f"/series/{ser}/markets/{m['t']}/candlesticks"]
+    for path in ps if m["old"] else ps[::-1]:
+        try:
+            r = yesno.kget(path, {"start_ts": a, "end_ts": b, "period_interval": 1})
+        except Exception:
+            continue
+        rows = [crow(c) for c in r.get("candlesticks") or []]
+        if rows:
+            return rows
+    return None
+
+
+def kal(what="GAME", sub="all", mins="60"):
+    """1-minute Kalshi candles from 20 min before to 150 min after kick-off for every ESPN-matched game."""
+    lim = float(mins) * 60
+    for i, ser in enumerate(LG):
+        if sub in ("p0", "p1") and i % 2 != int(sub[1]) or sub not in ("all", "p0", "p1") and ser not in sub.split(","):
+            continue
+        es = {g: v for g, v in rj(f"espn_{ser}.json.gz", {}).items() if "ev" in v}      # an empty list = a goalless game: keep it
+        if not es or time.time() - T0 > lim:
+            continue
+        gm = rj(f"mk_{ser}_GAME.json.gz") or klist(f"KX{ser}GAME")
+        wj(f"mk_{ser}_GAME.json.gz", gm)
+        mt = match_k(gm, es)
+        mk = gm if what == "GAME" else rj(f"mk_{ser}_{what}.json.gz") or klist(f"KX{ser}{what}")
+        if what != "GAME":
+            wj(f"mk_{ser}_{what}.json.gz", mk)
+        nev = len({m["ev"] for m in gm.values()})
+        p = f"cd_{ser}_{what}.json.gz"
+        cs = rj(p, {})
+        jobs = []
+        for m in mk.values():
+            c = m["ev"].split("-", 1)[1]
+            if c in mt and m["t"] not in cs:
+                ko = its(es[mt[c][0]]["d"])
+                jobs.append((m, ko - 1200, ko + 9000))
+        print(f"{ser}: ESPN {len(es)}, Kalshi games {nev}, matched {len(mt)}, markets to read {len(jobs)} ({time.time() - T0:.0f}s)", flush=True)
+        bad = 0
+        with ThreadPoolExecutor(7) as ex:
+            for i in range(0, len(jobs), 300):
+                if time.time() - T0 > lim:
+                    print("  out of time, run again", flush=True)
+                    break
+                for (m, a, b), r in zip(jobs[i:i + 300], ex.map(lambda j: cand(*j), jobs[i:i + 300])):
+                    if r is None:
+                        bad += 1
+                    else:
+                        cs[m["t"]] = r
+        wj(p, cs)
+        wj(f"mt_{ser}.json.gz", mt)
+        print(f"   have {len(cs)}, empty {bad} ({time.time() - T0:.0f}s)", flush=True)
 
 
 if __name__ == "__main__":
