@@ -4,7 +4,29 @@ Built from every report in `backtest/`, `LEARNINGS.md` and a live list of every 
 (`gaps/scan.py`, 24 Dec 03:15 UTC, release `gap-store`).
 
 How to read a box: **tried** = tested and still alive or running on paper. **dropped** = tested and failed.
-**NEW** = never looked at, tested in this hunt (the number points to the list below). **-** = makes no sense there.
+**NEW** = never looked at before this hunt; the number points to the list below, and the results are right under this text. **-** = makes no sense there.
+
+## What came out (24 Dec 2026)
+
+About 1,700 versions tried over nine ideas. The rule was always written down before the unseen dates were scored, once.
+"Unseen" is the number to believe. Dollars per $100 bet.
+
+| # | Idea | Unseen dates | Answer |
+|---|---|---|---|
+| 8 | **Pump prices** (Kalshi, wait late in the evening) | **+$5.60** | **The best one.** A second helper tried to break it and could not. Paper card `pump_wait` is written, waiting for Jan |
+| 1 | Late in a basketball game, wait on the safe side | +$1.59 | Runner-up. Holds up, but 1c worse leaves +$0.62. Needs a live score test first |
+| 9 | Rotten Tomatoes, wait at 90-98c on films | +$2.83 | Small and thin: about $1 a day. Counting reviews failed |
+| 2 | Daily rain, wait on No | +$1.27 | Thin: about $1 a day |
+| 7 | "Will the coin launch by...": buy No | +$19.91 on 27 bets | Thin: without its best 5 coins it loses |
+| 2 | Daily temperature | +$0.38 | Faded |
+| 3 | Daily closes (metals, oil, gas) | +$0.89 | Faded, below zero at 1c worse |
+| 6 | Soccer during the game | -$1.70 | Failed |
+| 5 | Player bets, sell the "over" by waiting | -$5.39 | Failed, the gap has closed |
+| 4 | Crypto bets ending at the same second | (5 good hours are the whole profit) | Failed, the gaps live for seconds |
+| 8 | Ship traffic | not a clean test | A race against a robot |
+
+**A warning for a card that already runs:** `soccer_draw`. When every pre-game draw on Kalshi is counted, buying them loses $8.51 per $100
+(10,282 bets). Keep only the games that ended up busy, and the same bets show about +$28. Our draw history used such a list.
 
 | Kind of market | Waiting offers | Slow prices | Linked markets that disagree | Rules people misread | Forecast from free data | Rewards |
 |---|---|---|---|---|---|---|
@@ -44,4 +66,4 @@ back. So most of these take that same trick to places it has not been.
 | 8 | Pump prices, ship traffic, weekly counts | People who do not read the public number | $1 | months | yes |
 | 9 | Rotten Tomatoes: work out the score from the reviews in so far | Fans of the film | $2 | months, about 5 films a week | yes |
 
-The dollars are guesses made before any test. Results: `LEARNINGS.md` and `backtest/gaps/`.
+The dollars are guesses made before any test. One report per idea in `backtest/gaps/`.

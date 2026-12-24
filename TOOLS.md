@@ -177,6 +177,11 @@ and you read the result in the run log. All of it is paper only.
 |---|---|
 | `bot.py watch / daily / summary / selftest` | The paper trader. `watch.yml` every 5 min (timer: cron-job.org), `daily.yml` once a day. Writes `state/` |
 | `config.json`, `arb_pairs.json` | Every track's rules; reviewed arb pairs |
+| `gaps/` + probe `gap_<name>_<args>` (24 Dec) | The gap hunt's test code, one family per idea (late, temp, closes, linked, props, soccer, launch, counts, tomato, and `kill*` / `killg*` that try to break the winners). The probe runs `python3 gaps/<name>.py <args>` and keeps data in release `gap-store` (full) or `gap-store-<name>`. These probes end green even on failure: read `GAP RC=` in the log. Reports `backtest/gaps/`, map `backtest/gapmap.md` |
+| `gaps/scan.py` (24 Dec) | Lists every kind of market open right now on both sites, with volume: probe `gap_scan` |
+| `gaps/pump_card_test.py` (24 Dec) | Runs the bot's own `pump_wait` code over all past nights: `python3 gaps/pump_card_test.py` (needs `bt_cache/gap_counts`) |
+| `bot.py kpumptest` (24 Dec) | Live dry run of `pump_wait`: the four ladders and what it would bid now, nothing saved: probe `kpumptest` |
+| `gaps/kill_live.py`, `gaps/countship.py` (24 Dec) | Recorders: live basketball scores beside Kalshi books; ship counts beside Kalshi books: probes `gap_kill_live_<minutes>`, `gap_countship_rec_<minutes>`, then `score` |
 | `bot.integrity()` | Data check after every run, `state/integrity.json`, "Data check" in summary (PR #22) |
 | `bot.plain_verdict()` | Plain-word verdicts used by dashboard, pushes and the morning review (PR #34) |
 | `bot.bets_to_go()` | How many more finished bets until a strategy's verdict flips, if it keeps its current average and swings (-1 = never, lead too thin). Called by `bot.trust()` (keys `to_go`, `to_go_to`); the dashboard shows it with a days estimate from the last week's pace (16 Nov) |

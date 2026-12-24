@@ -34,7 +34,7 @@ about 81 bets should have lost. 28 did. Buy-now is ahead in all three stretches 
 
 - **Are sellers informed?** A little. Bids that filled whole lost 26 of 1,188. Bids that never filled lost 9 of 1,704.
 - **Does the number leak?** No sign. AAA's new number was first seen at 08:11 UTC at the earliest. Trading stops at 04:59 or earlier
-  (06:59 on some older diesel days).
+  (05:59 on some older diesel days).
 - **Lists:** all results fit "number above rung". No rung listed twice. No night missing on the daily ladders.
 - **One bet on the trend?** No. With yesterday's direction +$4.22, against it +$4.74. Two lost rungs in one night: 2 nights of 298.
 - **Calm prices matter.** Gas moving much like the day before (within 1c): about +$5.70. Changing by 1c or more: about +$1.70. Still ahead.
