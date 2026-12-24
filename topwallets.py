@@ -14,7 +14,7 @@ For every wallet, from Polymarket's public data (no key, read-only):
   - copy test: buy the same thing at the first real buy on the public trade list 5 s / 60 s / 5 min later.
 
     probe ldr_life_<shard>_<shards>     the 7-day list over each wallet's whole life (luck test, where the profit comes from)
-    probe ldr_deep_<0xaddress>_<markets>_<shard>_<shards>     one wallet, bigger copy test over its whole life (TWD lines)
+    probe ldr_deep_<0xaddress>_<markets>_<shard>_<shards>_<skip>     one wallet, bigger copy test over its whole life (TWD lines)
     probe ldr_run_<shard>_<shards>      prints one "TWJ" line per wallet and the raw events / copy bets ("TWZ", base64)
     python3 topwallets.py report <log files>     offline: tables + exam
 """
@@ -357,10 +357,10 @@ def life(shard=0, shards=4):
 DEEP = (2, 5, 15, 60, 300)
 
 
-def deep(addr, n=600, shard=0, shards=1):
+def deep(addr, n=600, shard=0, shards=1, skip=0):
     """bigger copy test for one wallet over its whole life: every separate buy ($100+, 5 minutes apart per side) of n random
     finished markets, bought at the next real buy on the public trade list 2 s ... 5 min later (list week left out)"""
-    addr, n, shard, shards = addr.lower(), int(n), int(shard), int(shards)
+    addr, n, shard, shards, skip = addr.lower(), int(n), int(shard), int(shards), int(skip)
     now = json.load(open(LIST))["read_at"]
     r = bot.envelope_rows(bot.http_json(f"{bot.DATA}/v2/activity", {"user": addr, "limit": 5, "sortDirection": "ASC"}), "data")
     t0 = min(F(x["timestamp"]) for x in r)
@@ -376,7 +376,7 @@ def deep(addr, n=600, shard=0, shards=1):
             byc[a["condition_id"]].append(a)
     cids = sorted(byc)
     random.Random(7).shuffle(cids)
-    pick = cids[:n][shard::shards]
+    pick = cids[skip:skip + n][shard::shards]
     meta([byc[c][0].get("slug") for c in pick])
     pick = [c for c in pick if (META.get(byc[c][0].get("slug")) or {}).get("px")]
     print(f"{len(act)} rows, {len(cids)} markets, {len(pick)} looked at", flush=True)
