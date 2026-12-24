@@ -139,7 +139,7 @@ def tape(m):
             cs.append([t, bid, ask])
         if cs:
             break
-    tr, done, path = khouse.trades_span(m["t"], a, b, 80)
+    tr, done, path = khouse.trades_span(m["t"], a, b, 400)
     tr.sort()
     return m["t"], {"c": cs, "tr": tr, "full": done, "p": path}
 
