@@ -136,7 +136,7 @@
       "fast_only": true
     },
     "kc_maker_jump": {
-      "label": "The real Kalshi crypto bot's bid with a safety bar that notices when the price has just started jumping (24 Dec, Jan picked 'Båda'): same 7 coins, one tick in front of the best bid on the winning side, 95c+, last 0.75-5.5 minutes, $10, 15-second looks, but a 'usual move' is the bigger of the last 10 minutes' and the last hour's (the real bot uses only the last hour) and the bar is 1.8 instead of 2.0 / 2.3. Replay Jul-Dec: about $1.36 a day more than the real rule at $6 bids and ahead of it in all four periods, but picked from about 60 versions after seeing December, so this card is the test (backtest/kjump.md). Bids come only from the fast loop (kfxfast.py). Compare with the real bot and kc_maker_safe_usd. $100 paper",
+      "label": "The real Kalshi crypto bot's bid with a safety bar that notices when the price has just started jumping (24 Dec, Jan's ok): same 7 coins, one tick in front of the best bid on the winning side, 95c+, last 0.75-5.5 minutes, $10, 15-second looks, but a 'usual move' is the bigger of the last 10 minutes' and the last hour's (the real bot uses only the last hour) and the bar is 1.8 instead of 2.0 / 2.3. Replay Jul-Dec: about $1.36 a day more than the real rule at $6 bids and ahead of it in all four periods, but picked from about 60 versions after seeing December, so this card is the test (backtest/kjump.md). Bids come only from the fast loop (kfxfast.py). Compare with the real bot and kc_maker_safe_usd. $100 paper",
       "start_cash": 100,
       "refill": true,
       "source": "kmaker",

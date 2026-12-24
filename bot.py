@@ -3003,7 +3003,7 @@ def kalshi_book_sides(ticker):
 
 KMAKER_SPOT = {"KXBTC15M": "BTCUSDT", "KXETH15M": "ETHUSDT", "KXSOL15M": "SOLUSDT", "KXXRP15M": "XRPUSDT",
                "KXDOGE15M": "DOGEUSDT", "KXHYPE15M": "HYPEUSDT", "KXBNB15M": "BNBUSDT",
-               "KXNEAR15M": "NEARUSDT", "KXZEC15M": "ZECUSDT"}   # NEAR / Zcash: 27 Nov, backtest/kgrow15.md
+               "KXNEAR15M": "NEARUSDT", "KXZEC15M": "ZECUSDT"}   # NEAR / Zcash: paper only (27 Nov, backtest/kgrow15.md)
 _kmaker_spot = {}
 KMAKER_SPOT_MAX_AGE_S = 150   # the newest 1-minute candle starts at most ~60 s ago when the feed is alive; older than
                               # this and the price is stale, so every kc_maker z check answers None (no bid)
@@ -3047,7 +3047,7 @@ def kmaker_z(series, strike, minutes_left, side, open_ts=None):
 
 
 def kmaker_jump_z(series, z, zu, minutes=10):
-    """Cushion for the paper card kc_maker_jump (24 Dec, Jan picked "Båda", backtest/kjump.md): the smaller of the two
+    """Cushion for the paper card kc_maker_jump (24 Dec, Jan's ok, backtest/kjump.md): the smaller of the two
     Binance cushions, but a usual move is the larger of the last hour's and the last `minutes` minutes', so a calm
     hour can't make a bid look safe while the price has just started jumping. Call after kmaker_z (uses its candles)."""
     got = _kmaker_spot.get(KMAKER_SPOT.get(series))
@@ -3541,7 +3541,7 @@ KMAKER_FAST = {"kc_maker_fxmetal": os.path.join(STATE, "kfx_fast", "pending.json
                # 8 Dec, Jan: a 90c, 10-minute card that looks fast = kc_maker_safe_usd_10m at the real bot's speed
                "kc_maker_safe_usd_10m_fast": os.path.join(STATE, "kfx_fast", "pending_10m.json"),
                "kc_maker_mid_10m_fast": os.path.join(STATE, "kfx_fast", "pending_mid10m.json"),   # 8 Dec, Jan: mid_fast at 90c, 10 min
-               "kc_maker_jump": os.path.join(STATE, "kfx_fast", "pending_jump.json")}   # 24 Dec, Jan: "Båda", backtest/kjump.md
+               "kc_maker_jump": os.path.join(STATE, "kfx_fast", "pending_jump.json")}   # 24 Dec, Jan's ok, backtest/kjump.md
 KMAKER_FAST_ALIVE_MIN = 20
 
 

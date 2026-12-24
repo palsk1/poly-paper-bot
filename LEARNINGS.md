@@ -24,7 +24,8 @@ in Aug-Sep. About 60 rule changes tried: none beats today's rule in every period
 Zcash** (picked 27 Nov, "Looks real" on the unseen days since: +$0.41 per $100, 1,094 bids, 3 lost; about +$1 a day at $6
 bids); **(2) a cushion on the jumpier of the last 10 minutes and the last hour, bar 1.8** (+$1.36 a day more in the
 replay, found by looking, needs a paper card). **Jan, 24 Dec: NEAR and Zcash stay on paper** (`kc_maker_safe_usd_new`
-keeps testing), the gain isn't worth the risk. The real bot is unchanged; the cushion card (2) was not started.
+keeps testing), the gain isn't worth the risk. The real bot is unchanged; the cushion runs as paper card
+`kc_maker_jump` since 24 Dec, first look about 10 Jan.
 
 ## The goal
 
