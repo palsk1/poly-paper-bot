@@ -107,6 +107,123 @@ def cmd_list():
     wj("meta.json.gz", meta)
 
 
+def look(m):
+    """Seconds before the close we need: hourly rounds 1 h, the rest 6 h."""
+    return 3600 if (m["close"] - (m["open"] or 0)) < 5 * 3600 else 6 * 3600
+
+
+def candles_live(g):
+    a, b = g[0]["close"] - look(g[0]), g[0]["close"] + 60
+    r = kget("/markets/candlesticks", {"market_tickers": ",".join(m["t"] for m in g), "start_ts": a, "end_ts": b, "period_interval": 1})
+    return {x.get("market_ticker"): [c for c in map(kc.candle_row, x.get("candlesticks") or [])] for x in r.get("markets") or []}
+
+
+def candles_hist(m):
+    a, b = m["close"] - look(m), m["close"] + 60
+    s = m["ev"].split("-")[0]
+    err = None
+    for path in (f"/historical/markets/{m['t']}/candlesticks", f"/series/{s}/markets/{m['t']}/candlesticks"):
+        try:
+            r = kget(path, {"start_ts": a, "end_ts": b, "period_interval": 1})
+        except Exception as e:
+            err = e
+            continue
+        if r.get("candlesticks"):
+            return [kc.candle_row(c) for c in r["candlesticks"]]
+    return [] if err is None else None
+
+
+def pack(cs):
+    """[minute, bid, ask] only when the quote changes, prices in tenths of a cent."""
+    out, last = [], None
+    for t, b, a, *_ in cs or []:
+        q = (None if b is None else round(b * 1000), None if a is None else round(a * 1000))
+        if q != last:
+            out.append([t, *q])
+            last = q
+    return out
+
+
+def tape(m):
+    import khouse
+    a, b = m["close"] - look(m), m["close"] + 5
+    out, cur, err = [], None, None
+    order = ("/historical/trades", "/markets/trades") if m["close"] < yesno.k_cutoff() else ("/markets/trades", "/historical/trades")
+    for path in order:
+        out, cur = [], None
+        try:
+            for _ in range(40):
+                q = {"ticker": m["t"], "min_ts": a, "max_ts": b, "limit": 1000}
+                if cur:
+                    q["cursor"] = cur
+                r = kget(path, q)
+                got = r.get("trades") or []
+                out += [x for x in map(khouse.trade_row, got) if x]
+                cur = r.get("cursor")
+                if not cur or not got:
+                    break
+        except Exception as e:
+            err = e
+            continue
+        if out:
+            return sorted(out)
+    return None if err else []
+
+
+def cmd_tapes(series, mins="60"):
+    """series: names joined with '-'. Newest events first; resumes; one file per series."""
+    t0, cut = time.time(), yesno.k_cutoff()
+    mk = {}
+    i = 0
+    while os.path.exists(os.path.join(DIR, f"markets_{i:02d}.json.gz")):
+        mk.update({k: v for k, v in rj(f"markets_{i:02d}.json.gz").items() if k in series.split("-")})
+        i += 1
+    for s in series.split("-"):
+        have = rj(f"tapes_{s}.json.gz", {}) or {}
+        ms = sorted((m for m in mk.get(s, []) if m["t"] not in have and m["close"]), key=lambda m: -m["close"])
+        print(s, len(ms), "to read,", len(have), "had", flush=True)
+        bad = n = 0
+        for j in range(0, len(ms), 240):
+            if time.time() - t0 > float(mins) * 60:
+                print("  time is up", flush=True)
+                break
+            g = ms[j:j + 240]
+            cs = {}
+            live = collections.defaultdict(list)
+            for m in g:
+                if m["close"] >= cut:
+                    live[(m["close"], look(m))].append(m)
+            groups = []
+            for (c, lk), x in live.items():
+                step = max(1, min(90, int(9500 / (lk / 60 + 2))))
+                groups += [x[k:k + step] for k in range(0, len(x), step)]
+
+            def one(x):
+                try:
+                    return candles_live(x)
+                except Exception:
+                    return {}
+            with ThreadPoolExecutor(6) as ex:
+                for r in ex.map(one, groups):
+                    cs.update(r)
+                old = [m for m in g if m["close"] < cut]
+                for m, r in zip(old, ex.map(candles_hist, old)):
+                    if r is not None:
+                        cs[m["t"]] = r
+                def tp(m):      # no contracts in any minute candle of the window: nothing to read
+                    c = cs.get(m["t"])
+                    return [] if c and not any(x[5] for x in c) else tape(m)
+                for m, tr in zip(g, ex.map(tp, g)):
+                    if tr is None or m["t"] not in cs:
+                        bad += 1
+                        continue
+                    have[m["t"]] = {"c": pack(cs[m["t"]]), "tr": tr}
+                    n += 1
+        wj(f"tapes_{s}.json.gz", have)
+        print(f"  {s}: read {n}, failed {bad}, with trades {sum(1 for v in have.values() if v['tr'])}, with quotes "
+              f"{sum(1 for v in have.values() if v['c'])}, {time.time() - t0:.0f}s", flush=True)
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
-    {"list": cmd_list}[a[0]](*a[1:])
+    {"list": cmd_list, "tapes": cmd_tapes}[a[0]](*a[1:])
