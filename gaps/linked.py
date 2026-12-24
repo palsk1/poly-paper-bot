@@ -431,7 +431,7 @@ def live(minutes="60", every="2"):
     def kbooks():
         out = {}
         for i in range(0, len(st["k"]), 100):
-            r = kget("/markets/orderbooks", {"tickers": ",".join(st["k"][i:i + 100])})
+            r = kget("/markets/orderbooks", {"tickers": st["k"][i:i + 100]})
             for b in r.get("orderbooks") or []:
                 ob = b.get("orderbook_fp") or b.get("orderbook") or {}
                 s = {}
@@ -456,7 +456,11 @@ def live(minutes="60", every="2"):
             out[st["p"].get(str(b.get("asset_id")))] = s
         return time.time(), out
 
-    ex = ThreadPoolExecutor(2)
+    def bpx():
+        r = bot.http_json("https://data-api.binance.vision/api/v3/ticker/price", {"symbols": json.dumps([c + "USDT" for c in coins], separators=(",", ":"))})
+        return time.time(), {"B" + x["symbol"][:3]: {"p": f(x["price"])} for x in r}
+
+    ex = ThreadPoolExecutor(3)
     n = 0
     while time.time() < stop:
         t = time.time()
@@ -466,8 +470,8 @@ def live(minutes="60", every="2"):
             except Exception as e:  # noqa
                 errs["refresh " + str(e)[:60]] += 1
         t = time.time()
-        fk, fp = ex.submit(kbooks), ex.submit(pbooks)
-        for nm, fu in (("K", fk), ("P", fp)):
+        fk, fp, fb = ex.submit(kbooks), ex.submit(pbooks), ex.submit(bpx)
+        for nm, fu in (("K", fk), ("P", fp), ("B", fb)):
             try:
                 t1, d = fu.result()
             except Exception as e:  # noqa
