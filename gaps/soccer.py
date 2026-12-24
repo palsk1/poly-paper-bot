@@ -48,7 +48,12 @@ def get(url, params=None):
             except ValueError:
                 return r.status, t
     except urllib.error.HTTPError as e:
-        return e.code, e.read()[:300].decode("utf-8", "replace")
+        b = e.read()
+        try:
+            b = gzip.decompress(b)
+        except Exception:
+            pass
+        return e.code, b[:300].decode("utf-8", "replace")
     except Exception as e:
         return 0, str(e)[:200]
 
@@ -116,11 +121,11 @@ def days(a, b):
 
 
 def espn_list(slug, a, b):
-    """Every finished game of a league between two unix days (month-long ranges)."""
+    """Every finished game of a league between two unix days (10-day ranges)."""
     out, t, bad = {}, a, None
     while t < b:
-        u = min(t + 27 * 86400, b)
-        st, j = get(f"{E}/{slug}/scoreboard", {"dates": time.strftime("%Y%m%d", time.gmtime(t)) + "-" + time.strftime("%Y%m%d", time.gmtime(u)), "limit": 900})
+        u = min(t + 9 * 86400, b)
+        st, j = get(f"{E}/{slug}/scoreboard", {"dates": time.strftime("%Y%m%d", time.gmtime(t)) + "-" + time.strftime("%Y%m%d", time.gmtime(u))})
         if st != 200:
             bad = f"{st} {sh(j, 80)}"
             if st in (400, 403, 404):
@@ -135,6 +140,13 @@ def espn_list(slug, a, b):
                     out[e["id"]] = {"d": e.get("date"), "h": f(x["home"]), "a": f(x["away"]), "hid": x["home"]["team"].get("id"), "st": ty.get("name")}
         t = u + 86400
     return out, bad
+
+
+def tst():
+    for q in ({"dates": "20261201-20261210"}, {"dates": "20261201-20261210", "limit": 200}, {"dates": "202611"}, {"dates": "20261205", "limit": 100}):
+        for slug in ("eng.1", "swe.1"):
+            st, j = get(f"{E}/{slug}/scoreboard", q)
+            print(slug, q, st, len(j.get("events") or []) if st == 200 else sh(j, 200))
 
 
 def espn_sum(slug, gid):
