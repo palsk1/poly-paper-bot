@@ -326,7 +326,11 @@ def rungs(sport, n=350, start=0, kinds=("SPREAD", "TOTAL")):
                 out.append({**r, "mins": m, "tr": tr})
                 if len(out) % 500 == 0:
                     print(" ", len(out), sum(1 for o in out if o["mins"]), f"{(time.time() - T0) / 60:.0f} min", flush=True)
-        wj(f"{DIR}/rungs_{sport}_{kind}{start or ''}.json.gz", out)
+        # later parts go INTO the first file (part = where they start): the shared store takes no new file names when full
+        fn = f"{DIR}/rungs_{sport}_{kind}.json.gz"
+        old = rj(fn, []) or [] if start else []
+        new = {o["t"] for o in out}
+        wj(fn, [o for o in old if o["t"] not in new] + [{**o, "part": start} for o in out])
         print(ser, "saved", len(out), "with minutes", sum(1 for o in out if o["mins"]), "unread tapes", sum(1 for o in out if o["tr"] is None), flush=True)
 
 
