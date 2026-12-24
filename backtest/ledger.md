@@ -2,9 +2,9 @@
 
 Kept by `exam.py`. One line per idea. A new line is added every time an idea sits the exam (`exam.score`). Rebuild this page with `python3 exam.py ledger`.
 
-**410 ideas examined, in about 195,678 versions.** 304 dropped, 106 still being tested or waiting. **Looks real: 25.**
+**422 ideas examined, in about 197,563 versions.** 311 dropped, 111 still being tested or waiting. **Looks real: 28.**
 
-Why count: if you test 410 ideas that are all worthless, the luckiest one still looks good. With 410 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
+Why count: if you test 422 ideas that are all worthless, the luckiest one still looks good. With 422 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
 
 | Date | Idea | Versions tried | Separate bets | Per $100 | Verdict | Now | Where |
 |---|---|---|---|---|---|---|---|
@@ -417,6 +417,18 @@ Why count: if you test 410 ideas that are all worthless, the luckiest one still 
 | 2026-12-23 | real Kalshi crypto rule with a jumpiest-stretch cushion (10 min or 1 h, bar 1.8) | 60 | 10648 | +$0.50 | Looks real | open | kjump.py |
 | 2026-12-23 | real Kalshi rule on NEAR + Zcash, all days (23 Dec re-check, $25 bids) | 4 | 3205 | +$0.40 | Looks real | open | kjump.py |
 | 2026-12-23 | real Kalshi rule on NEAR + Zcash, only the days after the idea (23 Dec re-check, $25 bids) | 1 | 879 | +$0.41 | Looks real | open | kjump.py |
+| 2026-12-24 | "will the coin launch by" markets, buy No, Polymarket (unseen events) | 40 | 22 | +$19.91 | Ahead, but could be luck | open | gaps/launch*.py |
+| 2026-12-24 | Kalshi daily closing-price ladders (metals, oil, gas), wait near the close (unseen days) | 150 |  | +$0.89 | Ahead, but could be luck | dropped (faded) | gaps/closes*.py |
+| 2026-12-24 | daily high and low temperature on Kalshi, wait on the settled side (unseen days) | 80 |  | +$0.38 | Ahead, but could be luck | dropped (faded) | gaps/temp*.py |
+| 2026-12-24 | late in a basketball game, wait on the side with a safe lead, Kalshi (rebuilt) | 370 | 2238 | +$1.65 | Looks real | open | gaps/late*.py, gaps/kill*.py |
+| 2026-12-24 | same late bid on basketball point spreads, new games | 10 |  | -$0.66 | Losing | dropped | gaps/kill_p.py |
+| 2026-12-24 | crypto bets ending at the same second priced apart (all dates, no peek) | 200 | 132 | +$22.39 | Ahead, but could be luck | dropped (gone within seconds) | gaps/linked*.py |
+| 2026-12-24 | NFL player bets on Kalshi, sell the over by waiting (unseen dates) | 130 | 60 | -$5.39 | Behind, but could be bad luck | dropped | gaps/props*.py |
+| 2026-12-24 | same evening bid on state pump prices, airport passengers, Trump posts; ship counts | 100 |  |  | Losing | dropped | backtest/gaps/counts.md |
+| 2026-12-24 | US pump price ladders on Kalshi, wait late in the evening (paper card pump_wait since 24 Dec) | 90 | 298 | +$4.57 | Looks real | open | gaps/counts*.py, gaps/killg*.py |
+| 2026-12-24 | daily rain on Kalshi, wait on No (unseen days) | 80 | 99 | +$1.27 | Ahead, but could be luck | open | gaps/temp_rain*.py |
+| 2026-12-24 | soccer during the game on Kalshi, wait on the safe side late (unseen games) | 420 | 287 | -$1.70 | Behind, but could be bad luck | dropped | gaps/soccer*.py |
+| 2026-12-24 | Rotten Tomatoes film scores, wait at 90-98c in the last 36 hours, Kalshi (unseen films +$2.83) | 215 | 204 | +$3.95 | Looks real | open | gaps/tomato*.py |
 | 2026-12-24 | The Reddit $23-an-hour Bitcoin 5-minute wallet, its own bets 22 Nov-14 Dec (not copyable) | 1 | 6031 | +$2.09 | Looks real | dropped | wallet5m.py, backtest/wallet5m_23hour.md |
 
 "Per $100" is the strictest number the dig reported (real or pessimistic prices). Lines from before 2026-11-10 were filled in by hand from the reports: their verdicts are the dig's own words put into the exam's five verdicts, and their version counts are estimates.

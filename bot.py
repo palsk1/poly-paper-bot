@@ -246,7 +246,7 @@ def load_tracks():
         if tc["source"] in ("econ", "ktrump", "ktennis", "kshare"):
             for k, v in (("orders", {}), ("done", []), ("last_check", {})):
                 tracks[name].setdefault(k, v)
-        if tc["source"] == "kpatient":
+        if tc["source"] in ("kpatient", "kpump"):
             for k, v in (("orders", {}), ("done", []), ("unfilled", 0), ("last_check", {})):
                 tracks[name].setdefault(k, v)
     return tracks
@@ -740,7 +740,7 @@ COPY_SOURCES = ("leader", "wallet", "consensus")
 def manage_exits(tracks, lab=True):
     """Take-profit / stop-loss / settlement for the rule-based tracks (not the copy tracks).
     lab=False skips the ~20 lab rule tracks (they are checked every lab_exit_minutes, not every 5 minutes)."""
-    todo = [n for n in tracks if CFG["tracks"][n]["source"] not in COPY_SOURCES + ("arb", "fullset", "ladder", "maker", "kmaker", "econ", "ktrump", "ktennis", "kshare", "kpatient")
+    todo = [n for n in tracks if CFG["tracks"][n]["source"] not in COPY_SOURCES + ("arb", "fullset", "ladder", "maker", "kmaker", "econ", "ktrump", "ktennis", "kshare", "kpatient", "kpump")
             and (lab or not is_lab(n))]
     prefetch_markets(p.get("slug") for n in todo for p in tracks[n]["positions"].values())
     for name in todo:
@@ -3851,8 +3851,9 @@ def kpatient_settle(tracks, names):
     t_now = now()
     for n in names:
         tr = tracks[n]
-        for tk in list(tr["orders"]):
-            o = tr["orders"][tk]
+        for key in list(tr["orders"]):   # the key is the ticker, or ticker@hour for pump_wait (it may bid on one rung three times a night)
+            o = tr["orders"][key]
+            tk = o["ticker"]
             if not o.get("filled"):
                 # 1) the order's hour is over: did anybody really sell to it?
                 if t_now < parse_iso(o["expires"]) + dt.timedelta(seconds=30):
@@ -3867,7 +3868,7 @@ def kpatient_settle(tracks, names):
                 filled, through = kmaker_fill(o0, win)
                 if filled <= EPS:
                     tr["cash"] = round(tr["cash"] + o["cost"], 6)
-                    del tr["orders"][tk]
+                    del tr["orders"][key]
                     tr["unfilled"] = tr.get("unfilled", 0) + 1
                     continue
                 fee = kpatient_maker_fee(o["series"], filled, o["price"])
@@ -3906,7 +3907,7 @@ def kpatient_settle(tracks, names):
                 want = float(usd_) / o["price"]
                 fee2 = fee * f2 / sh if sh else 0.0
                 rs[usd_] = [round(f2 * o["price"] + fee2, 4), round(f2 * pay - f2 * o["price"] - fee2, 4), round(f2 / want, 4)]
-            del tr["orders"][tk]
+            del tr["orders"][key]
             rec = {**o, "entry": o["price"], "exit": pay, "exit_fee": 0.0, "pnl": round(pnl, 6),
                    "price_source": "book", "reason": "resolved", "closed_at": iso(), "opened": o["placed"], "rs_pnl": rs}
             for k in ("chance", "what", "rs_fill", "check_after"):
@@ -3964,6 +3965,121 @@ def kpatient_summary(name, tr):
         lines.append(f"\nLast look {str(lc.get('ts', ''))[:16]} UTC: {lc.get('markets')} open markets, {lc.get('fit')} fit the rule, "
                      f"{lc.get('placed')} orders placed. Skipped: {lc.get('why_not')}")
     return row, stats, lines
+
+
+# ================================================================ pump_wait: waiting late in the evening on US pump price ladders (24 Dec 2026, UNTESTED live)
+#
+# Kalshi's ladders on AAA's US average pump price ("above $2.95 tomorrow?") stop trading at 23:59 New York time; AAA prints
+# the number about four hours later. Three looks a night (9, 10 and 11 pm New York), never more: extra looks lost money in
+# the test. On every rung whose likely side has its best buy order at 85c up to under 98c it leaves a free waiting order,
+# 1c in front when the gap is 2c+, else at the best buy order. The order stands until the next full hour.
+# Paper fills from the real trade list (kpatient_settle): in front, contracts sold at our price or lower; joined, only
+# contracts sold BELOW our price. Rule written before its sealed dates: backtest/gaps/counts_rule.md (rule G); results
+# backtest/gaps/counts.md; the attack on it backtest/gaps/killg.md.
+
+PUMP_NO_FRONT = 1e12      # joined a line of unknown length: nothing sold AT our price ever counts
+
+
+def kpump_names():
+    return [n for n, tc in CFG["tracks"].items() if tc["source"] == "kpump"]
+
+
+def kpump_order(m, r):
+    """(side, price, joined, best bid, best offer) for one rung, or a short reason (str)."""
+    yb, ya = kpx(m, "yes_bid"), kpx(m, "yes_ask")
+    if yb is None or ya is None or not (0 < yb < ya < 1):
+        return "no two-sided price"
+    side = "yes" if yb + ya > 1 else "no"
+    bid, ask = (yb, ya) if side == "yes" else (round(1 - ya, 4), round(1 - yb, 4))
+    if not (r["min_bid"] - EPS <= bid < r["max_bid"] - EPS):
+        return "outside 85-98c"
+    joined = ask - bid < r["min_gap"] - EPS
+    return side, bid if joined else round(bid + r["improve"], 4), joined, bid, ask
+
+
+def kpump_place(tracks, names, t_now=None, markets=None):
+    from zoneinfo import ZoneInfo
+    t_now = t_now or now()
+    ny = t_now.astimezone(ZoneInfo("America/New_York"))
+    for n in names:
+        tr, r = tracks[n], rules_for(n)
+        look = ny.strftime("%Y-%m-%d %H")
+        if ny.hour not in r["look_hours_ny"] or tr.get("last_look") == look:
+            continue
+        if ny.minute >= r["latest_minute"]:
+            continue                      # the watch run came too late: skip this look rather than bid for a few minutes
+        if any(not o.get("filled") and parse_iso(o["expires"]) <= t_now for o in tr["orders"].values()):
+            print(f"{n}: last hour's orders aren't counted yet, trying again next run")
+            continue
+        rows, bad = [], []
+        for ser in r["series"]:
+            try:
+                rows += (markets or {}).get(ser, []) if markets is not None else \
+                    kalshi_get("/markets", {"series_ticker": ser, "status": "open", "limit": 1000}).get("markets") or []
+            except Exception as e:
+                bad.append(ser)
+                print(f"{n}: {ser} list failed: {e}")
+        if bad:
+            continue                      # try the whole look again in 5 minutes
+        tr["last_look"] = look
+        top = (t_now + dt.timedelta(hours=1)).replace(minute=0, second=0, microsecond=0)
+        why, placed, tonight = Counter(), 0, 0
+        used, ladder, sides = Counter(), Counter(), {}
+        night = 0.0
+        for o in tr["orders"].values():   # money in tonight's bets and orders counts against every limit
+            used[o["ticker"]] += o["cost"]
+            ladder[o["event"]] += o["cost"]
+            sides[o["ticker"]] = o["side"]
+            night += o["cost"]
+        for m in sorted(rows, key=lambda m: (r["series"].index(str(m["event_ticker"]).split("-")[0]), str(m["ticker"]))):
+            close = parse_iso(m.get("close_time"))
+            if not close or not dt.timedelta(0) < close - t_now <= dt.timedelta(minutes=r["max_minutes_to_close"]):
+                why["does not stop tonight"] += 1
+                continue
+            tonight += 1
+            c = kpump_order(m, r)
+            if isinstance(c, str):
+                why[c] += 1
+                continue
+            side, price, joined, bid, ask = c
+            tk, ev = m["ticker"], m["event_ticker"]
+            if sides.get(tk, side) != side:
+                why["holds the other side"] += 1
+                continue
+            room = min(r["usd_per_rung"] - used[tk], r["usd_per_ladder"] - ladder[ev], r["usd_per_night"] - night, tr["cash"])
+            shares = int(room / price + 1e-9)
+            if shares < 1:
+                why["no money left for it"] += 1
+                if tr["cash"] < price:
+                    tr["skipped_no_cash"] += 1
+                continue
+            cost = round(shares * price, 6)
+            tr["cash"] = round(tr["cash"] - cost, 6)
+            used[tk] += cost
+            ladder[ev] += cost
+            night += cost
+            sides[tk] = side
+            tr["orders"][f"{tk}@{look}"] = {
+                "ticker": tk, "series": ev.split("-")[0], "event": ev,
+                "title": f"{m.get('title')} ({m.get('yes_sub_title', '')})"[:140], "outcome": side, "side": side,
+                "price": price, "front": not joined, "queue": PUMP_NO_FRONT if joined else 0.0, "shares": shares, "cost": cost,
+                "placed": iso(t_now), "expires": iso(min(top, close)), "close": iso(close), "bid": bid, "ask": ask,
+                "kind": ev.split("-")[0]}
+            placed += 1
+            log_event({"type": "kpump_order", "track": n, "ticker": tk, "side": side, "price": price, "shares": shares, "ask": ask})
+        tr["peak_open_cost"] = round(max(tr["peak_open_cost"], sum(o["cost"] for o in tr["orders"].values())), 6)
+        tr["last_check"] = {"ts": iso(t_now), "markets": tonight, "fit": placed, "placed": placed, "why_not": dict(why.most_common(8))}
+        print(f"{n}: {ny:%H:%M} New York, {tonight} pump price rungs stop tonight, placed {placed} orders. Skipped: {dict(why)}")
+
+
+def kpump_cycle(tracks):
+    names = kpump_names()
+    if not names:
+        return
+    kpatient_settle(tracks, names)
+    live = [n for n in names if not CFG["tracks"][n].get("stopped")]
+    if live:
+        kpump_place(tracks, live)
 
 
 # ================================================================ econ_fav: forecast backs the favorite (added 2026-11-09)
@@ -6522,7 +6638,7 @@ def _track_open_cost(tr, src):
         return sum(a["cost"] for a in tr.get("arbs", {}).values())
     if src in ("fullset", "ladder"):
         return sum(x["cost"] for x in tr.get("sets", {}).values())
-    if src in ("kmaker", "econ", "ktrump", "ktennis", "kshare", "kpatient"):
+    if src in ("kmaker", "econ", "ktrump", "ktennis", "kshare", "kpatient", "kpump"):
         return sum(o["cost"] for o in tr.get("orders", {}).values())
     return open_cost(tr)
 
@@ -6761,7 +6877,7 @@ def watch():
         st = load("scan_state.json", {})
         st["last_lab_exits"] = iso()
         save("scan_state.json", st)
-    for step in (arb_settle, arb_check, fullset_settle, ladder_settle, ladder_check, run_endgame, run_fast, maker_cycle, kmaker_cycle, econ_cycle, ktrump_cycle, ktennis_cycle, kshare_cycle, kpatient_cycle):
+    for step in (arb_settle, arb_check, fullset_settle, ladder_settle, ladder_check, run_endgame, run_fast, maker_cycle, kmaker_cycle, econ_cycle, ktrump_cycle, ktennis_cycle, kshare_cycle, kpatient_cycle, kpump_cycle):
         try:
             step(tracks)
         except Exception as e:
@@ -6883,10 +6999,10 @@ def write_summary(tracks):
     lab_rows = []
     for name, tr in tracks.items():
         src = CFG["tracks"].get(name, {}).get("source")
-        if src in ("arb", "fullset", "ladder", "maker", "kmaker", "econ", "ktrump", "ktennis", "kshare", "kpatient"):
+        if src in ("arb", "fullset", "ladder", "maker", "kmaker", "econ", "ktrump", "ktennis", "kshare", "kpatient", "kpump"):
             row, stats[name], lines = {"arb": arb_summary, "fullset": fullset_summary, "ladder": ladder_summary,
                                        "maker": maker_summary, "kmaker": kmaker_summary, "econ": econ_summary, "ktrump": econ_summary, "ktennis": econ_summary, "kshare": econ_summary,
-                                       "kpatient": kpatient_summary}[src](name, tr)
+                                       "kpatient": kpatient_summary, "kpump": kpatient_summary}[src](name, tr)
             md.append(row)
             detail += lines
             continue
@@ -7404,9 +7520,26 @@ def kpatienttest():
               f"a 95c {o['side'].upper()} order would have got {got:.0f}/10; maker fee {kpatient_maker_fee(o['series'], 10, 0.95)}")
 
 
+def kpumptest():
+    """Dry run of pump_wait (no state saved): the ladders as they stand now, as if it were 9 pm New York."""
+    n = kpump_names()[0]
+    tr = {"cash": 300.0, "peak_open_cost": 0, "skipped_no_cash": 0, "orders": {}, "closed": [], "realized": 0.0, "last_check": {}}
+    r = rules_for(n)
+    for ser in r["series"]:
+        s = kalshi_get(f"/series/{ser}").get("series") or {}
+        rows = kalshi_get("/markets", {"series_ticker": ser, "status": "open", "limit": 1000}).get("markets") or []
+        print(ser, "fee", s.get("fee_type"), s.get("fee_multiplier"), "| open rungs", len(rows), "| stops", sorted({str(m.get("close_time")) for m in rows})[:4])
+        for m in rows[:40]:
+            c = kpump_order(m, r)
+            if not isinstance(c, str):
+                print("  ", m["ticker"], c)
+    kpump_place({n: tr}, [n])
+    print(json.dumps(tr["last_check"]), "orders:", len(tr["orders"]))
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "watch"
     {"watch": watch, "daily": daily, "summary": lambda: write_summary(load_tracks()),
      "selftest": selftest, "arbtest": arbtest, "dryrun": dryrun, "discover": discover, "copytest": copytest,
      "depthtest": depthtest, "fasttest": fasttest, "makertest": makertest,
-     "kmakertest": kmakertest, "econtest": econtest, "kpatienttest": kpatienttest, "ktrumptest": ktrumptest, "ktennistest": ktennistest, "ksharetest": ksharetest}[cmd]()
+     "kmakertest": kmakertest, "econtest": econtest, "kpatienttest": kpatienttest, "ktrumptest": ktrumptest, "ktennistest": ktennistest, "ksharetest": ksharetest, "kpumptest": kpumptest}[cmd]()
