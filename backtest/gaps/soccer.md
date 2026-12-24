@@ -45,7 +45,25 @@ Trap: after minute 70 the drift numbers look big because finished markets lose t
 The draw price follows the clock within a cent or two at 0-0 and 1-1, minute 5 to 90.
 Buying the draw: -$7.54 per $100 before half-time at 0-0, -$0.56 from minute 75. Betting against it: -$3.62 and -$14.41.
 
-DRAWCONTROL
+## Control: draws bought the day before (the soccer_draw paper card)
+
+Every Kalshi match in 40 leagues and cups since August 2025, no volume filter: 11,042 draw markets, one look at the hourly price nearest
+24 hours before the planned kick-off, bought at the real offer plus fee, 15c to 50c.
+
+| Which games | Bets | Per $100 | Luck range |
+|---|---|---|---|
+| **All games (fair test)** | 10,282 | **-$8.51** | -$11.11 to -$5.92 |
+| All games, 1c more | 10,282 | -$11.89 | -$14.38 to -$9.40 |
+| Buy-sell gap 3c or less | 8,714 | -$6.21 | -$9.07 to -$3.35 |
+| Draw at 22 to 32c | 8,092 | -$6.33 | -$9.20 to -$3.46 |
+| Games from 10 Nov 2026 | 1,297 | -$4.33 | -$11.88 to +$3.22 |
+| Cheating: final volume 10,000+ | 8,456 | +$3.79 | +$0.81 to +$6.77 |
+| Cheating: final volume 100,000+ | 3,159 | +$28.12 | +$22.78 to +$33.46 |
+
+Draws came in 25.5 times in 100 and the middle price was 25.3c. That is a fair price, and the gap plus fee is the loss.
+Keep only markets that ended up busy and a big fake profit appears: a draw market trades a lot late exactly when the game is still level.
+So a list filtered by final volume can make soccer_draw look good with nothing behind it. This is Kalshi, not Polymarket, where the card bets.
+It shows the trap is big enough to explain the card's history, not that Polymarket draws are fair. Polymarket's full list needs the same test.
 
 ## Versions and traps
 
