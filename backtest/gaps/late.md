@@ -45,7 +45,7 @@ It fails mark (a). It looked just as good as W before the sealed dates were open
 - **Never first in line.** Counting only contracts sold below our price: +$1.63 (+$1.08 to +$2.19), sealed +$1.65, 1c more +$0.60.
   Getting only half of those: +$1.56. This is the number to believe: about $2.40 a night.
 - **Contracts really there.** Sold below our price in the bid minutes, middle game: 679. NBA about 6,000, men's 800, women's 110.
-  In one women's game in five it was under about 40, so women's games fill only small bets.
+  In three women's games in ten it was under 40, so women's games fill only small bets.
 - **Buyers get the bad ones.** 38 of the 2,139 games we bought were lost, against 9 of the 1,679 we bid on and missed. That is in the results.
 - **Older score.** 30 seconds old +$1.97, 60 seconds +$1.75, 120 seconds +$1.75. No race.
 - **Other cushions** (all dates, so only a look): 2.5 +$0.92, 2.75 +$1.15, 3.25 +$2.02, 3.5 +$1.93. A slope, not one lucky spot.
@@ -61,13 +61,13 @@ So there is no speed trick. The replay uses a 60-second-old score, far slower th
 
 ## Backward look
 
-- The 38 losses: 25 had a cushion of 3.0 to 3.3, just over the bar. 17 came in the last minute, with 3 to 7 points in hand.
+- The 38 losses: 30 had a cushion of 3.0 to 3.3, just over the bar. 18 came in the last minute, with 3 to 7 points in hand.
 - Asking for 6+ points as well: +$1.93 against +$1.75. Not added, it was found by looking.
 
 ## Other sports
 
-First look on 1-minute prices, picking dates only: NHL -$0.13 to +$0.14, NFL and college football around -$1.50 to +$2.61 on under 100 bets,
-WNBA -$1.52 (94 bets, 5 lost). Nothing there. Sealed dates not opened for these.
+First look on 1-minute prices, picking dates only: cushion 2.5+: NHL +$0.14 (494 bets), NFL -$1.48 (96), college football
+-$0.24 (109), WNBA -$1.52 (94). Cushion 3+: NHL -$0.21, NFL +$2.61 (56 bets, luck), college football -$0.35, WNBA -$1.80. Nothing there. Sealed dates not opened for these.
 
 ## Versions and traps
 

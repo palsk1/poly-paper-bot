@@ -29,3 +29,9 @@ Spread: lead becomes the lead minus the line. Total: lead becomes points now + t
 Same swing, cushion 3.0 or more. One game = one group. Series that charge waiting orders (NBA and men's): fee counted; women's: none.
 Fetched rungs: cushion between 2 and 5 on either side when 12 minutes are left (nearer rungs flip too soon to count, further ones sit at 99c+).
 Only this one version is scored, on all dates at once (no sealed part needed, nothing chosen on them).
+
+## Rule S failed (24 Dec, all: -$0.42 per $100). Added before any of the new prices below was fetched
+
+**Rule P (rule W on point spreads only).** Found by looking inside rule S: spreads +$3.5 to +$6 per $100 in each league, totals behind.
+So it is tried once on games never fetched: NBA games 351 to 1,100 and men's college games 351 to 1,200 in the same blind order. Nothing else changes.
+The new games are the sealed part, the old 350 a league (with the women's 900) the picking part. Marks a to f as before. If the runs stop early, what was saved is scored.

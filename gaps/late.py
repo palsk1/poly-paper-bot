@@ -273,7 +273,7 @@ def live(minutes):
     print("saved; games", len(pl))
 
 
-def rungs(sport, n=350):
+def rungs(sport, n=350, start=0, kinds=("SPREAD", "TOTAL")):
     """Spread and total rungs of n blindly picked games: minutes + trades of the last 12 game minutes."""
     import hashlib
     import tennis
@@ -282,8 +282,8 @@ def rungs(sport, n=350):
     if not os.path.isdir(f"bt_cache/stg/{sport}"):
         os.system(f"STORE_TAG= python3 store.py pull bt_cache/stg/{sport}")
     sig = {"nba": 2.0, "ncaamb": 1.75, "ncaawb": 1.9}[sport]
-    gs = sorted(late_look.games(sport), key=lambda g: hashlib.sha1(g["ev"].encode()).hexdigest())[:n]
-    for kind in ("SPREAD", "TOTAL"):
+    gs = sorted(late_look.games(sport), key=lambda g: hashlib.sha1(g["ev"].encode()).hexdigest())[start:start + n]
+    for kind in kinds:
         ser = f"KX{sport.upper()}{kind}"
         evs = stages.k_events(ser, 420)
         want, nog = [], 0
@@ -326,7 +326,7 @@ def rungs(sport, n=350):
                 out.append({**r, "mins": m, "tr": tr})
                 if len(out) % 500 == 0:
                     print(" ", len(out), sum(1 for o in out if o["mins"]), f"{(time.time() - T0) / 60:.0f} min", flush=True)
-        wj(f"{DIR}/rungs_{sport}_{kind}.json.gz", out)
+        wj(f"{DIR}/rungs_{sport}_{kind}{start or ''}.json.gz", out)
         print(ser, "saved", len(out), "with minutes", sum(1 for o in out if o["mins"]), "unread tapes", sum(1 for o in out if o["tr"] is None), flush=True)
 
 
@@ -341,7 +341,7 @@ if __name__ == "__main__":
         for s in a[1:]:
             trades(s)
     elif a[0] == "rungs":
-        rungs(a[1], int(a[2]) if len(a) > 2 else 350)
+        rungs(a[1], int(a[2]), int(a[3]) if len(a) > 3 else 0, tuple(a[4:]) or ("SPREAD", "TOTAL"))
     elif a[0] == "plays":
         for s in a[1:]:
             plays(s)
