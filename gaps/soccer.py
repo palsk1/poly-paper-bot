@@ -349,5 +349,86 @@ def kal(what="GAME", sub="all", mins="60"):
         print(f"   have {len(cs)}, empty {bad} ({time.time() - T0:.0f}s)", flush=True)
 
 
+
+# ---------------------------------------------------------------- Polymarket
+def jl(x):
+    return json.loads(x) if isinstance(x, str) else (x or [])
+
+
+def pmrow(e):
+    """A plain match event (home / draw / away) -> one small row, whatever its volume."""
+    ms = e.get("markets") or []
+    dr = [m for m in ms if re.search(r"draw", str(m.get("groupItemTitle") or m.get("question")), re.I)]
+    if len(ms) != 3 or len(dr) != 1 or not re.search(r"\d{4}-\d\d-\d\d$", str(e.get("slug"))):
+        return None
+    r = {"slug": e["slug"], "title": e.get("title"), "start": e.get("startTime") or e.get("endDate"), "made": e.get("createdAt"), "v": e.get("volume"), "m": []}
+    for m in ms:
+        r["m"].append({"c": m.get("conditionId"), "g": m.get("groupItemTitle"), "o": jl(m.get("outcomes")), "p": jl(m.get("outcomePrices")), "tk": jl(m.get("clobTokenIds")),
+                       "v": bot.fnum(m.get("volumeNum") or m.get("volume"), 0), "fee": (m.get("feeSchedule") or {}).get("rate"), "ct": m.get("closedTime"), "d": m is dr[0],
+                       "gs": m.get("gameStartTime"), "acc": m.get("acceptingOrdersTimestamp")})
+    return r
+
+
+def pmlist(a="202509", b="202612"):
+    """Every soccer match event on Polymarket, closed, by end date (no volume filter): pm_<yyyymm>.json.gz"""
+    wins = []
+    for mo in sorted({d[:6] for d in days(its(f"{a[:4]}-{a[4:]}-01T00:00:00Z"), its(f"{b[:4]}-{b[4:]}-28T00:00:00Z"))}):
+        t0 = its(f"{mo[:4]}-{mo[4:]}-01T00:00:00Z")
+        t1 = min(its(f"{int(mo[:4]) + (mo[4:] == '12')}-{int(mo[4:]) % 12 + 1:02d}-01T00:00:00Z"), int(time.time()) - 86400)
+        if not rj(f"pm_{mo}.json.gz"):
+            wins += [(mo, t, min(t + 86400, t1)) for t in range(t0, t1, 86400)]
+
+    def one(w):
+        out, cur, n = {}, None, 0
+        f = lambda t: time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(t))
+        for _ in range(80):
+            q = {"tag_id": 100350, "closed": "true", "limit": 50, "end_date_min": f(w[1]), "end_date_max": f(w[2])}
+            if cur:
+                q["after_cursor"] = cur
+            try:
+                r = bot.http_json(f"{G}/events/keyset", q)
+            except Exception as e:
+                print("  gamma failed", f(w[1]), str(e)[:120], flush=True)
+                return w, None, n
+            ev = bot.envelope_rows(r, "events", "data")
+            n += len(ev)
+            for e in ev:
+                x = pmrow(e)
+                if x:
+                    out[x["slug"]] = x
+            cur = r.get("next_cursor") if isinstance(r, dict) else None
+            if not ev or not cur:
+                break
+        return w, out, n
+    acc, cnt, bad = collections.defaultdict(dict), collections.Counter(), collections.Counter()
+    with ThreadPoolExecutor(6) as ex:
+        for w, o, n in ex.map(one, wins):
+            cnt[w[0]] += n
+            if o is None:
+                bad[w[0]] += 1
+            else:
+                acc[w[0]].update(o)
+    for mo, o in sorted(acc.items()):
+        print(mo, "events read", cnt[mo], "matches", len(o), "failed days", bad[mo], f"({time.time() - T0:.0f}s)", flush=True)
+        if not bad[mo]:
+            wj(f"pm_{mo}.json.gz", o)
+
+
+def pmtest():
+    r = bot.http_json(f"{G}/events/keyset", {"tag_id": 100350, "closed": "true", "limit": 50, "end_date_min": "2026-05-09T00:00:00Z", "end_date_max": "2026-05-10T00:00:00Z"})
+    ev = [x for x in map(pmrow, bot.envelope_rows(r, "events", "data")) if x]
+    print(len(ev), sh(ev[:1], 1500))
+    if not ev:
+        return
+    x = ev[0]
+    ko = its(x["start"])
+    tk = [m for m in x["m"] if m["d"]][0]["tk"][0]
+    D = "https://data-api.polymarket.com"
+    for q in ({"start_ts": ko - 90000, "end_ts": ko + 9000, "fidelity": 1}, {"startTs": ko - 90000, "endTs": ko + 9000, "fidelity": 1}, {"start": ko - 3600, "end": ko + 9000, "fidelity": 1}, {"interval": "max", "fidelity": 1}, {"interval": "max"}):
+        st, j = get(f"{D}/v2/prices-history", {"token_id": tk, **q})
+        h = bot.envelope_rows(j, "history", "data") if st == 200 else []
+        print(q, st, len(h), sh(h[:2]), sh(h[-1:]) if h else sh(j, 200))
+
+
 if __name__ == "__main__":
     globals()[sys.argv[1]](*sys.argv[2:])
