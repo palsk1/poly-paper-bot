@@ -2,7 +2,7 @@
 """Soccer during the game (gap hunt, idea 6, 24 Dec 2026). Network parts run in GitHub Actions:
   probe gap_soccer_peek            what the free sources look like
 """
-import calendar, collections, gzip, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
+import calendar, collections, gzip, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request, zlib
 from concurrent.futures import ThreadPoolExecutor
 import bot, yesno
 
@@ -428,6 +428,61 @@ def pmtest():
         st, j = get(f"{D}/v2/prices-history", {"token_id": tk, **q})
         h = bot.envelope_rows(j, "history", "data") if st == 200 else []
         print(q, st, len(h), sh(h[:2]), sh(h[-1:]) if h else sh(j, 200))
+
+
+def fees():
+    """Waiting-order fee of every winner series."""
+    for s in yesno.kget("/series", {}).get("series") or []:
+        m = re.match(r"^KX(.+)GAME$", s["ticker"])
+        if m and m[1] in LG:
+            print(m[1], s.get("fee_type"), s.get("fee_multiplier"))
+
+
+def tapes(part="p0", mins="100", n="0"):
+    """Whole trade lists from the first minute (20+ minutes into the second half) a side is at 83-98c until 2 minutes after the
+    final whistle, every game: tr_<part>_<k>.json.gz = {ticker: {a, b, tr: [[unix, yes price in 0.1c, contracts, 1 = hurried side bought Yes]]}}"""
+    os.makedirs("/tmp/soccer", exist_ok=True)
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import soccer_look as L, late as LT
+    fees()
+    L.build()
+    want = []
+    for g in L.load(sealed=True):
+        if zlib.crc32(g["code"].encode()) % 2 != int(part[1]):
+            continue
+        for s in "hda":
+            for r in g["m"][s][2]:
+                if g["s2"] + 1200 <= r[0] <= g["end"] and r[1] is not None and r[4] is not None and (83 <= r[1] < 98 or 83 <= 100 - r[4] < 98):
+                    want.append((g["m"][s][0], r[0], g["end"] + 120))
+                    break
+    want.sort()
+    if int(n):
+        want = want[::max(1, len(want) // int(n))]
+    print(part, "markets", len(want), flush=True)
+    bad = tot = 0
+    for i in range(0, len(want), 400):
+        fn = f"tr_{part}_{i // 400:03d}.json.gz" if not int(n) else "trtest.json.gz"
+        have = rj(fn, {})
+        todo = [w for w in want[i:i + 400] if w[0] not in have]
+        with ThreadPoolExecutor(7) as ex:
+            for w, tr in zip(todo, ex.map(lambda w: LT.tape(*w), todo)):
+                if tr is None:
+                    bad += 1
+                    continue
+                m = []
+                for x in tr:
+                    x = [int(x[0]), x[1], x[2], x[3]]
+                    if m and m[-1][0] == x[0] and m[-1][1] == x[1] and m[-1][3] == x[3]:
+                        m[-1][2] = round(m[-1][2] + x[2], 2)
+                    else:
+                        m.append(x)
+                have[w[0]] = {"a": w[1], "b": w[2], "tr": m}
+                tot += len(tr)
+        wj(fn, have)
+        print(f"  {i + 400} trades {tot:,} bad {bad} empty {sum(1 for v in have.values() if not v['tr'])} ({time.time() - T0:.0f}s)", flush=True)
+        if time.time() - T0 > float(mins) * 60:
+            print("  out of time, run again")
+            break
 
 
 if __name__ == "__main__":

@@ -63,7 +63,7 @@ def build():
                         "red": [(e[3], "h" if e[4] == v["hid"] else "a") for e in v["ev"] if e[0] == "red-card" and e[3]]})
     out.sort(key=lambda x: x["ko"])
     print("games", len(out), dict(skip))
-    pickle.dump(out, open("/tmp/soccer_games.pkl", "wb"))
+    pickle.dump(out, open("/tmp/soccer/games.pkl", "wb"))
 
 
 def cut(gs):
@@ -71,7 +71,7 @@ def cut(gs):
 
 
 def load(sealed=False):
-    gs = pickle.load(open("/tmp/soccer_games.pkl", "rb"))
+    gs = pickle.load(open("/tmp/soccer/games.pkl", "rb"))
     c = cut(gs)
     gs = gs if sealed else [g for g in gs if g["ko"] < c]
     for g in gs:
