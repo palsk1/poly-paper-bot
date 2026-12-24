@@ -155165,3 +155165,4 @@
 {"filled": 6.0, "pnl": 0.012, "price": 0.998, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC241730-30", "track": "kc_filter_reference", "ts": "2026-12-24T22:32:02Z", "type": "kmaker_fill"}
 {"filled": 10.0, "price": 0.94, "side": "no", "through": true, "ticker": "KXLOWTDC-26DEC24-T39", "track": "kalshi_patient", "ts": "2026-12-24T22:32:04Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.95, "side": "no", "through": true, "ticker": "KXNFLPASSINT-26DEC24HOUPHI-PHITMCKEE16-3", "track": "kalshi_patient", "ts": "2026-12-24T22:32:06Z", "type": "kpatient_fill"}
+{"pnl": 0.7, "price": 0.93, "shares": 10.0, "side": "no", "ticker": "KXUSDMXNAD-26DEC24-19.8850", "track": "kalshi_patient", "ts": "2026-12-24T22:36:52Z", "type": "kpatient_result"}
