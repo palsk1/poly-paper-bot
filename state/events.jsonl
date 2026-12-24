@@ -154412,3 +154412,18 @@
 {"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC241415-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-24T19:17:20Z", "type": "kmaker_fill"}
 {"filled": 6.0, "pnl": 0.024, "price": 0.996, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC241415-15", "track": "kc_filter_reference", "ts": "2026-12-24T19:17:20Z", "type": "kmaker_fill"}
 {"outcome": "No", "pnl": 0.102, "price": 0.979, "reason": "take profit (now 99c), book", "title": "Will Solana reach $65 on December 24?", "token": "549286961129460949492414700841446998145397271654815394687917903854096613377", "track": "endgame_sell98", "ts": "2026-12-24T19:20:51Z", "type": "paper_close"}
+{"cost": 4.5541, "title": "Will the price of Bitcoin be between $44,000 and $46,000 on December 28?", "token": "1028190741224160672357443111725137170514757420859293588389411492418098824449", "track": "crypto_no", "ts": "2026-12-24T19:30:40Z", "type": "skip_no_cash"}
+{"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXNBA3PT-26DEC25MIABOS-MIABADEBAYO13-4", "track": "kalshi_patient", "ts": "2026-12-24T19:31:24Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXTGAW-26DEC28-T900", "track": "kalshi_patient", "ts": "2026-12-24T19:31:24Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXNFLDELAY-26DEC24HOUPHI-Y", "track": "kalshi_patient", "ts": "2026-12-24T19:31:24Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXNFL1HTOTAL-26DEC26WASMIN-36", "track": "kalshi_patient", "ts": "2026-12-24T19:31:24Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXNBA1HTOTAL-26DEC25DENGSW-133", "track": "kalshi_patient", "ts": "2026-12-24T19:31:24Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXNCAAFTOTAL-26DEC26UVANW-66", "track": "kalshi_patient", "ts": "2026-12-24T19:31:24Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXLOWTCHI-26DEC24-B18.5", "track": "kalshi_patient", "ts": "2026-12-24T19:31:24Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXNBA2Q-26DEC25DENGSW-TIE", "track": "kalshi_patient", "ts": "2026-12-24T19:31:24Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXNFLREC-26DEC24HOUPHI-PHIMLEMON9-8", "track": "kalshi_patient", "ts": "2026-12-24T19:31:24Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.956, "shares": 10, "side": "no", "ticker": "KXCONGRESSTRADES-25-DROU", "track": "kalshi_patient", "ts": "2026-12-24T19:31:24Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXOPENSOURCESHARE-24DEC26-T65P0", "track": "kalshi_patient", "ts": "2026-12-24T19:31:24Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXNFLTDPROT-26DEC25BUFDEN-DENJCOLEMAN20-3", "track": "kalshi_patient", "ts": "2026-12-24T19:31:24Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXNFLTDPROT-26DEC25LARSEA-SEASDARNOLD14-1", "track": "kalshi_patient", "ts": "2026-12-24T19:31:24Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXNFLRECYDS-26DEC24HOUPHI-PHIESTOWERS87-50", "track": "kalshi_patient", "ts": "2026-12-24T19:31:24Z", "type": "kpatient_order"}
