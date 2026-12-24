@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Gap 4 (b): Polymarket's hourly "Bitcoin above X at 3 PM" ladder against Kalshi's hourly ladder that ends the same
 second, on our recorder's real books. Polymarket settles on Binance's price, Kalshi on its own 60-second average, so the
-Kalshi price is moved by the usual Binance-Kalshi gap of the last 3 hours. Conservative: the Kalshi price is the WORST
-(for us) of the read just before and the read just after the Polymarket read.
+Kalshi price is moved by the usual Binance-Kalshi gap of the last 3 hours.
+TRAP (cost us an hour): taking the worst of Kalshi's read before AND after the Polymarket read looks careful but peeks: it
+keeps the bets where the price came back. +$17 per $100 with it, -$5 with the earlier read alone. So the fair price here
+uses only Kalshi's read before, moved with Binance's second-by-second price up to LAG seconds before the Polymarket read.
   python3 gaps/linked_poly.py build <from> <to> <out.pkl>
 """
 import collections
@@ -55,6 +57,31 @@ def fair(rungs, k):
     return N.cdf(za + (zb - za) * (k - a[0]) / (b[0] - a[0]))
 
 
+LAGS = (1, 3, 10)
+_NP = {}
+
+
+def sec(c, t):
+    """Binance's price at the end of the second before t (needs bt_cache/nf/kwarn or bt_cache/gap_linked/sec)."""
+    import numpy as np
+    t = int(t) - 1
+    d = dt.datetime.fromtimestamp(t, dt.timezone.utc)
+    k = (c, d.strftime("%Y%m%d"))
+    if k not in _NP:
+        _NP[k] = None
+        for f in (f"bt_cache/nf/kwarn/spot_{c}USDT_{k[1][:6]}.npz", f"bt_cache/gap_linked/sec_{c}USDT_{k[1][:6]}.npz"):
+            try:
+                z = np.load(f)
+                if k[1] in z.files:
+                    _NP[k] = z[k[1]][0].astype(float)
+                    break
+            except FileNotFoundError:
+                pass
+    x = _NP[k]
+    v = float(x[t % 86400]) if x is not None else 0.0
+    return v if v > 0 else None
+
+
 def build(a, b, out):
     coins = ("BTC", "ETH", "SOL", "XRP", "DOGE", "BNB", "HYPE")
     spot = {c: {int(k): v for k, v in kc.rjson(f"bt_cache/kc/spot_KX{c}15M.json.gz").items()} for c in coins}
@@ -78,7 +105,7 @@ def build(a, b, out):
                 p = parse(x["tk"])
                 if p and p[1] == "D" and p[3][0] == "T":
                     kb.setdefault((p[0], p[2]), collections.defaultdict(dict))[float(p[3][1:])][x["t"]] = (
-                        x["yb"][0][0] if x["yb"] else 0.0, 1 - x["nb"][0][0] if x["nb"] else 1.0)
+                        x["yb"][0][0] if x["yb"] else 0.0, 1 - x["nb"][0][0] if x["nb"] else 1.0, x["t"] + (x.get("rt") or 0))
             elif x["k"] == "pbook":
                 p = pslug(x["s"])
                 if p:
@@ -97,20 +124,26 @@ def build(a, b, out):
             end = start[c].get(cl) if ud else spot[c].get(cl)
             if not bs or end is None:
                 continue
+            tp = t + (x.get("rt") if x.get("rt") is not None else 20)
+            if not 0 <= tp - t <= 58:
+                continue
             fs = []
-            for lo, hi in ((t - 90, t + 2), (t + 30, t + 95)):       # Kalshi's read before, and after, the Polymarket read
+            for lag in LAGS:
+                now = sec(c, tp - lag + 1)
                 rs = []
                 for s, h in kb[c, cl].items():
-                    q = [u for u in h if u <= hi and u >= lo - 120]
-                    if q:
-                        bid, ask = h[max(q)]
-                        rs.append((s, bid, ask))
+                    q = [u for u in h if u <= t + 2 and u >= t - 200 and h[u][2] < tp]
+                    if q and now:
+                        bid, ask, tk = h[max(q)]
+                        old = sec(c, tk + 1)
+                        if old:
+                            rs.append((s * now / old, bid, ask))
                 v = fair(rs, k * bs)
                 if v is not None:
                     fs.append(v)
-            if len(fs) < 2:
+            if len(fs) < len(LAGS):
                 continue
-            rows.append((c, cl, t, kind, k, min(fs), max(fs), x["b"][:3], x["a"][:3], end >= k if ud else end > k, x["s"], x.get("rt")))
+            rows.append((c, cl, t, kind, k, fs[0], fs[0], x["b"][:3], x["a"][:3], end >= k if ud else end > k, x["s"], x.get("rt"), fs))
         for key in [q for q in kb if q[1] < int(dt.datetime.strptime(f.split("rec-")[1][:11], "%Y%m%d-%H").replace(tzinfo=dt.timezone.utc).timestamp())]:
             del kb[key]
     pickle.dump(rows, open(out, "wb"))

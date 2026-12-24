@@ -258,6 +258,98 @@ def pres(what, days="47"):
     print(what, len(out), "markets;", json.dumps(out[k[len(k) // 2]]) if k else "")
 
 
+def ptape(cid, first):
+    """Every trade of a market: [time, price of Yes / Up, shares, 'b' (Yes / Up was bought by the taker) or 's']. None if not whole."""
+    rows, cur = [], None
+    for _ in range(120):
+        q = {"condition_id": cid, "limit": 500}
+        if cur:
+            q["cursor"] = cur
+        res = None
+        for i in range(4):
+            try:
+                res = bot.http_json(f"{bot.DATA}/v2/trades", q)
+                break
+            except Exception as e:  # noqa
+                if i == 3:
+                    return None
+                time.sleep(3 * 2 ** i)
+        page = bot.envelope_rows(res, "data", "trades")
+        for r in page:
+            t = f(r.get("timestamp"))
+            t = t / 1000 if t > 1e11 else t
+            p, z = f(r.get("price")), f(r.get("size"))
+            yes = str(r.get("outcome", "")).lower() == first
+            buy = str(r.get("side", "")).upper() == "BUY"
+            if 0 < p < 1 and z > 0:
+                rows.append([round(t, 1), round(p if yes else 1 - p, 4), round(z, 2), "b" if yes == buy else "s"])
+        cur = ((res.get("pagination") or {}).get("next_cursor") or res.get("next_cursor")) if isinstance(res, dict) else None
+        if not page or not cur:
+            return sorted(rows)
+    return None
+
+
+def ptr(what, maxmin="55"):
+    """Polymarket trades of the hourly rounds: ptr_ud1h (btc, eth, sol), ptr_ladder (markets that traded more than $10)."""
+    res = load(f"pres_{what}")
+    t_s = time.time()
+    jobs = [(s, m["cid"], (m["o"] or ["yes"])[0].lower()) for s, m in sorted(res.items(), key=lambda kv: str(kv[1]["end"]), reverse=True)
+            if m["vol"] > 10.01 and (what == "ladder" or s[:3] in ("btc", "eth", "sol"))]
+    by = collections.defaultdict(list)
+    for j in jobs:
+        by[str(res[j[0]]["end"])[:10]].append(j)
+    print(what, len(jobs), "markets", len(by), "days", flush=True)
+    bad = 0
+    with ThreadPoolExecutor(7) as ex:
+        for day in sorted(by, reverse=True):
+            name = f"ptr_{what}_{day.replace('-', '')}"
+            old = load(name, {}) or {}
+            todo = [j for j in by[day] if j[0] not in old]
+            for j, r in zip(todo, ex.map(lambda j: ptape(j[1], j[2]), todo)):
+                if r is None:
+                    bad += 1
+                else:
+                    old[j[0]] = r
+            if todo:
+                save(name, old)
+                print(day, len(old), "markets", sum(len(x) for x in old.values()), "trades,", bad, "failed", f"{time.time() - t_s:.0f}s", flush=True)
+            if time.time() - t_s > float(maxmin) * 60:
+                print("time up, run again")
+                break
+
+
+def secs(d0="20261201", d1="20261223"):
+    """Binance's price by the second (public daily files), as kwarn.py keeps it: sec_<SYM>_<YYYYMM>.npz."""
+    import io
+    import urllib.request
+    import zipfile
+    import numpy as np
+    for sym in ("BTCUSDT", "ETHUSDT", "SOLUSDT", "BNBUSDT"):
+        months = collections.defaultdict(dict)
+        d = dt.date(int(d0[:4]), int(d0[4:6]), int(d0[6:]))
+        while d.strftime("%Y%m%d") <= d1:
+            u = f"https://data.binance.vision/data/spot/daily/klines/{sym}/1s/{sym}-1s-{d.isoformat()}.zip"
+            try:
+                with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 (research)"}), timeout=120) as r:
+                    z = zipfile.ZipFile(io.BytesIO(r.read()))
+                px = np.zeros(86400)
+                for ln in z.read(z.namelist()[0]).decode().split("\n"):
+                    q = ln.split(",")
+                    if len(q) > 5 and q[0].isdigit():
+                        t = int(q[0]) / (1e6 if int(q[0]) > 1e14 else 1e3)
+                        px[int(t) % 86400] = float(q[4])
+                i = np.where(px > 0, np.arange(86400), 0)
+                np.maximum.accumulate(i, out=i)
+                months[d.strftime("%Y%m")][d.strftime("%Y%m%d")] = px[i][None, :]
+            except Exception as e:  # noqa
+                print(sym, d, "failed", str(e)[:80], flush=True)
+            d += dt.timedelta(days=1)
+        for m, x in months.items():
+            os.makedirs(DIR, exist_ok=True)
+            np.savez_compressed(f"{DIR}/sec_{sym}_{m}.npz", **x)
+            print(sym, m, len(x), "days", flush=True)
+
+
 def presall(days="47"):
     for w in ("ladder", "ud1h", "ud4h", "ud15m"):
         try:
@@ -398,4 +490,4 @@ def live(minutes="60", every="2"):
 
 if __name__ == "__main__":
     a = sys.argv[1:]
-    {"htape": htape, "rules": rules, "pres": pres, "presall": presall, "live": live}[a[0]](*a[1:])
+    {"htape": htape, "rules": rules, "pres": pres, "presall": presall, "live": live, "ptr": ptr, "secs": secs}[a[0]](*a[1:])
