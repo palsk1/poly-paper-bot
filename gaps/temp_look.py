@@ -28,12 +28,14 @@ def fills(tr, side, t0, t1, px, strict):
 
 def rows(tag="2025-12-27", seal=temp.SEAL, sealed=False, life=3600, cans=None):
     w = temp.wx()
-    kst, st, km = w.load("kalshi_stations"), w.load("stations"), w.load("kalshi_markets")
+    kst, st, km = w.load("kalshi_stations"), w.load("stations"), temp.load("skm")["m"] if sealed else w.load("kalshi_markets")
     out = []
     for f in sorted(os.listdir(temp.D)):
-        if not f.startswith("kt_"):
+        if not f.startswith(("sk_", "sd_") if sealed else "kt_"):
             continue
         box = temp.load(f[:-8])
+        if f.startswith("sd_"):
+            box = {k: v for b in box.values() for k, v in b.items()}
         for s in kst:
             kind = "low" if "LOW" in s else "high"
             for m in km.get(s, []):
