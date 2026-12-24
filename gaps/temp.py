@@ -171,22 +171,36 @@ def ktapes(part="0", of="3", minutes="55"):
     todo = [x for x in klist() if dt.date.fromisoformat(x[4]).toordinal() % of == part]
     days = sorted({x[4] for x in todo})
     print(len(todo), "markets", len(days), "days")
-    miss = 0
-    for d in days:
-        n = f"kt_{d}"
-        if os.path.exists(f"{D}/{n}.json.gz"):
-            continue
-        if time.time() - T0 > float(minutes) * 60:
-            print("time used, stopped before", d)
-            break
-        js = [x for x in todo if x[4] == d]
+    have = set(tapes(keys=True))
+    todo = [x for x in todo if x[0]["t"] not in have]
+    todo.sort(key=lambda x: x[4])
+    box, first, miss = {}, None, 0
+    for i in range(0, len(todo), 80):                     # few big files: the release holds 1,000 files for everybody
+        js = todo[i:i + 80]
+        first = first or js[0][4]
         with ThreadPoolExecutor(8) as ex:
             rs = list(ex.map(lambda x: tape(x[0], x[1] + kfirst_hour(x[2]) * 3600, min(x[0]["close"], x[1] + 32 * 3600)), js))
-        bad = sum(not r["ok"] or not r["tr"] for r in rs)
-        miss += bad
-        save(n, {x[0]["t"]: r for x, r in zip(js, rs)})
-        print(d, len(js), "markets,", sum(len(r["tr"]) for r in rs), "trades,", bad, "empty", f"{time.time() - T0:.0f}s", flush=True)
+        miss += sum(not r["ok"] or not r["tr"] for r in rs)
+        box.update({x[0]["t"]: r for x, r in zip(js, rs) if r["ok"] and r["done"]})
+        out = time.time() - T0 > float(minutes) * 60
+        if len(box) >= 1500 or out or i + 80 >= len(todo):
+            save(f"kt_{first}_{js[-1][4]}_{part}of{of}", box)
+            print(first, js[-1][4], len(box), "markets,", sum(len(r["tr"]) for r in box.values()), "trades", f"{time.time() - T0:.0f}s", flush=True)
+            box, first = {}, None
+        if out:
+            print("time used,", len(todo) - i - 80, "left")
+            break
     print("empty in all", miss)
+
+
+def tapes(keys=False):
+    """All tapes saved so far."""
+    out = {}
+    for f in sorted(os.listdir(D)) if os.path.isdir(D) else []:
+        if f.startswith("kt_"):
+            for k, v in load(f[:-8]).items():
+                out[k] = 1 if keys else v
+    return out
 
 
 if __name__ == "__main__":
