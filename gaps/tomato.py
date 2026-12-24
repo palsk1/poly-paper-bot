@@ -356,7 +356,7 @@ def wparse(c):
     return None
 
 
-def wiki(mins="55", days="12", step="2"):
+def wiki(mins="55", days="12", step="2", part="", parts="1"):
     """Score + review count written in each film's Wikipedia article, by the time of the edit."""
     T0 = time.time()
     d = rj("markets")
@@ -364,8 +364,11 @@ def wiki(mins="55", days="12", step="2"):
     for m in d["markets"].values():
         if m["res"] in ("yes", "no"):
             ev.setdefault(m["ev"], m)
-    got = rj("wiki", {}) or {}
-    for e in sorted(ev, key=lambda e: -ev[e]["close"]):
+    fn, old = "wiki" + part, rj("wiki", {}) or {}         # with a part: own file, films already in "wiki" are skipped
+    got = rj(fn, {}) or {}
+    for i, e in enumerate(sorted(ev, key=lambda e: -ev[e]["close"])):
+        if part and (e in old or i % int(parts) != int(part)):
+            continue
         if time.time() - T0 > float(mins) * 60:
             print("time is up")
             break
@@ -421,8 +424,8 @@ def wiki(mins="55", days="12", step="2"):
         out.sort()
         got[e] = {"title": pick, "slug": sl.group(1) if sl else None, "snaps": out, "edits": len(revs), "asked": len(want), "done": 1}
         print(e, "|", pick, "|", got[e]["slug"], "| edits", len(revs), "read", len(want), "with a score", len(out), "| last", out[-1][1:] if out else None, "settled", m["val"], f"| {time.time() - T0:.0f}s", flush=True)
-        wj("wiki", got)
-    wj("wiki", got)
+        wj(fn, got)
+    wj(fn, got)
     print("films", len(got), "with counts", sum(bool(g["snaps"]) for g in got.values()))
 
 
