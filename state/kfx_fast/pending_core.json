@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-24T15:29:04Z",
- "last_window": "2026-12-24T15:30:00Z",
- "looks": 41693,
+ "last_look": "2026-12-24T15:44:03Z",
+ "last_window": "2026-12-24T15:45:00Z",
+ "looks": 41719,
  "orders": {
   "KXAUDUSD15M-26DEC240815-30": {
    "ask": 0.99,
@@ -234,26 +234,26 @@
    "ticker": "KXGOLD15M-26DEC241015-15",
    "title": "Gold price up in next 15 mins? (Target Price: $3,640.64)"
   },
-  "KXSILVER15M-26DEC240745-45": {
+  "KXGOLD15M-26DEC241045-45": {
    "ask": 0.999,
    "bid": 0.998,
-   "close": "2026-12-24T12:45:00Z",
+   "close": "2026-12-24T15:45:00Z",
    "cost": 9.98,
    "fast": true,
    "front": false,
-   "kalshi_z": 2.35,
-   "minutes_left": 2.54,
-   "outcome": "yes",
-   "placed": "2026-12-24T12:43:01Z",
+   "kalshi_z": 2.8,
+   "minutes_left": 2.08,
+   "outcome": "no",
+   "placed": "2026-12-24T15:43:17Z",
    "price": 0.998,
-   "queue": 281.0,
-   "series": "KXSILVER15M",
+   "queue": 31791.17,
+   "series": "KXGOLD15M",
    "shares": 10,
-   "side": "yes",
+   "side": "no",
    "spot_z": null,
-   "strike": 42.402,
-   "ticker": "KXSILVER15M-26DEC240745-45",
-   "title": "Silver price up in next 15 mins? (Target Price: $42.402)"
+   "strike": 3642.81,
+   "ticker": "KXGOLD15M-26DEC241045-45",
+   "title": "Gold price up in next 15 mins? (Target Price: $3,642.81)"
   },
   "KXSILVER15M-26DEC240800-00": {
    "ask": 0.996,
@@ -359,6 +359,27 @@
    "strike": 42.817,
    "ticker": "KXSILVER15M-26DEC241030-30",
    "title": "Silver price up in next 15 mins? (Target Price: $42.817)"
+  },
+  "KXSILVER15M-26DEC241045-45": {
+   "ask": 0.999,
+   "bid": 0.998,
+   "close": "2026-12-24T15:45:00Z",
+   "cost": 9.98,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.56,
+   "minutes_left": 1.51,
+   "outcome": "no",
+   "placed": "2026-12-24T15:43:42Z",
+   "price": 0.998,
+   "queue": 60.0,
+   "series": "KXSILVER15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 42.687,
+   "ticker": "KXSILVER15M-26DEC241045-45",
+   "title": "Silver price up in next 15 mins? (Target Price: $42.687)"
   },
   "KXUSDCAD15M-26DEC241000-30": {
    "ask": 0.99,
