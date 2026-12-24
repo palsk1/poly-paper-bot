@@ -627,6 +627,9 @@ def whole(addr, days=150):
                 return out, True
     first = bot.envelope_rows(bot.http_json(f"{bot.DATA}/v2/activity", {"user": addr, "limit": 5}), "data")
     print("newest row:", json.dumps(first[:1])[:900])
+    if not first:
+        print("this wallet has never traded, nothing to save")
+        return
     end = int(bot.fnum(first[0]["timestamp"])) + 1
     chk = bot.envelope_rows(bot.http_json(f"{bot.DATA}/v2/activity", {"user": addr, "limit": 500, "start": end - 90000, "end": end - 86400}), "data")
     span = [bot.fnum(r["timestamp"]) - end for r in chk]
