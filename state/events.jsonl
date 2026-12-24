@@ -153443,3 +153443,6 @@
 {"filled": 10.0, "pnl": 0.16, "price": 0.984, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC240830-30", "track": "kc_maker_mid_fast", "ts": "2026-12-24T13:32:41Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.07, "price": 0.993, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC240830-30", "track": "kc_maker_mid_fast", "ts": "2026-12-24T13:32:41Z", "type": "kmaker_fill"}
 {"outcome": "Draw", "pnl": 3.6519, "price": 1.0, "reason": "resolved", "title": "Will Pattani FC vs. Chonburi FC end in a draw?", "token": "1211983350739410164604749092847441598305656246772223816816812024729593446656", "track": "soccer_draw", "ts": "2026-12-24T13:35:45Z", "type": "paper_close"}
+{"minutes_left": 2.87, "price": 0.998, "queue": 157.0, "shares": 10, "side": "no", "ticker": "KXNEAR15M-26DEC240845-45", "track": "kc_maker_safe_usd_new", "ts": "2026-12-24T13:42:10Z", "type": "kmaker_order"}
+{"minutes_left": 2.87, "price": 0.973, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC240845-45", "track": "kc_maker", "ts": "2026-12-24T13:42:11Z", "type": "kmaker_order"}
+{"minutes_left": 2.87, "price": 0.973, "queue": 0, "shares": 2, "side": "yes", "ticker": "KXSOL15M-26DEC240845-45", "track": "kc_maker_pct", "ts": "2026-12-24T13:42:11Z", "type": "kmaker_order"}
