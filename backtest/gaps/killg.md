@@ -12,7 +12,7 @@
 
 ## Own rebuild, from the raw lists
 
-1,267 bets, 299 nights, 28 lost, +$4.58 per $100 (luck range +$3.80 to +$5.30). Sealed nights +$5.54.
+1,267 bets, 298 nights, 28 lost, +$4.57 per $100 (luck range +$3.80 to +$5.30). Sealed nights +$5.54.
 The first report: +$4.66 and +$5.60. It counts each look as a bet (1,370). One rung and side = one bet gives 1,295 there.
 1,199 bets are the same. The rest differ because I also count waiting money against the $150 and $300 limits, and the first
 code only counts money already spent. No peeking found in the first code.
@@ -21,15 +21,15 @@ code only counts money already spent. No peeking found in the first code.
 
 | Attack | All nights | Sealed |
 |---|---|---|
-| As claimed | +$4.58 | +$5.54 |
+| As claimed | +$4.57 | +$5.54 |
 | Only sales below our price | +$4.50 | +$5.53 |
 | Nothing in the first 10 minutes | +$4.41 | +$5.33 |
 | A quarter of the contracts reach us | +$4.40 | +$5.35 |
 | All three together | +$4.11 | +$5.06 |
-| No waiting at all: buy now at the offer, fee paid | +$2.49 | |
+| No waiting at all: buy now at the offer, fee paid | +$2.49 | +$4.07 |
 | Buy now, 1c worse | +$1.91 | |
 
-**The strongest proof is the buy-now row.** It needs no place in line. These rungs are simply priced too low. At the prices paid,
+**The strongest proof is the buy-now row.** (No $150 or $300 limit in those two rows.) It needs no place in line. These rungs are simply priced too low. At the prices paid,
 about 81 bets should have lost. 28 did. Buy-now is ahead in all three stretches since March, and +$3.69 in the last 60 nights.
 
 - **Are sellers informed?** A little. Bids that filled whole lost 26 of 1,188. Bids that never filled lost 9 of 1,704.
