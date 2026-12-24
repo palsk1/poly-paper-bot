@@ -17,6 +17,7 @@ For every wallet, from Polymarket's public data (no key, read-only):
     probe ldr_deep_<0xaddress>_<markets>_<shard>_<shards>_<skip>     one wallet, bigger copy test over its whole life (TWD lines)
     probe ldr_run_<shard>_<shards>      prints one "TWJ" line per wallet and the raw events / copy bets ("TWZ", base64)
     python3 topwallets.py report <log files>     offline: tables + exam
+    python3 topwallets.py deepreport <log files> offline: the one-wallet copy test
 """
 import base64
 import collections
@@ -416,6 +417,35 @@ def deep(addr, n=600, shard=0, shards=1, skip=0):
     print("\n".join(f"TWD {addr} {shard} {i // 6000} {z[i:i + 6000]}" for i in range(0, len(z), 6000)), flush=True)
 
 
+def deepreport(*logs):
+    """offline: the bigger copy test from probe logs, per delay and price band; $25 a bet + extra a share + fee, one game = one bet"""
+    import exam
+    Z = collections.defaultdict(dict)
+    for f in logs:
+        for ln in open(f, errors="ignore"):
+            if ln.startswith("TWD "):
+                _, a, sh, i, z = ln.split()
+                Z[(a, f, sh)][int(i)] = z
+    R = collections.defaultdict(list)
+    for (a, _, _), z in Z.items():
+        R[a] += json.loads(gzip.decompress(base64.b64decode("".join(z[i] for i in sorted(z)))))
+    bands = (("all", 0, 1), ("<20c", 0, .2), ("20-40c", .2, .4), ("40-60c", .4, .6), ("60-80c", .6, .8), ("80-95c", .8, .95), ("95c+", .95, 1))
+    for a, rows in R.items():
+        print(f"\n{a}: {len(rows)} buys, {len({r[0] for r in rows})} events")
+        for name, lo, hi in bands:
+            for i, extra in [(-1, 0)] + [(i, e) for i in range(len(DEEP)) for e in (0, .01)]:
+                b = []
+                for r in rows:
+                    x = r[3] if i < 0 else r[5][i]
+                    if lo <= r[3] < hi and x and 0 < x < 1:
+                        x = min(.99, x + extra)
+                        b.append({"ev": r[0], "t": r[2], "cost": 25 + (bot.taker_fee(25 / x, x, r[9]) if i >= 0 else 0), "pay": 25 / x * r[8], "sh": 25 / x})
+                if len(b) >= 10:
+                    c = exam.score(b, "x", tries=30, log=False, quiet=True)
+                    print(f"  {name:7s} {'own price' if i < 0 else f'{DEEP[i]} s later +{extra * 100:.0f}c':16s} {c['bets']} bets {c['events']} games: {c['per100']:+.2f} per $100 "
+                          f"(luck range {c['lo100']} to {c['hi100']}), halves {c['half1']:+.2f} / {c['half2']:+.2f}, {c['verdict']}")
+
+
 def luck(rows):
     """rows [profit, stake] per separate event -> how many times bigger the profit is than its usual luck swing"""
     s2 = math.sqrt(sum(r[0] ** 2 for r in rows))
@@ -480,4 +510,4 @@ def report(*logs):
 
 
 if __name__ == "__main__":
-    {"run": run, "life": life, "deep": deep, "report": report}[sys.argv[1]](*sys.argv[2:])
+    {"run": run, "life": life, "deep": deep, "deepreport": deepreport, "report": report}[sys.argv[1]](*sys.argv[2:])
