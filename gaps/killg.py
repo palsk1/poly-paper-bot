@@ -20,11 +20,12 @@ def load():
         tp = L(f"tapes_{s}.json.gz")
         for tk, x in tp.items():
             m = li[tk]
-            if m["res"] not in ("yes", "no"): continue
+            if m["res"] not in ("yes", "no") or not m["k"]: continue
             # trap: old markets' quotes come 100 times too small
             mx = max([q for c in x["c"] for q in c[1:3] if q is not None], default=0)
-            if mx <= 0.0101: x["c"] = [[c[0]] + [None if q is None else q * 100 for q in c[1:3]] + c[3:] for c in x["c"]]
-            out.append(dict(scaled=mx <= 0.0101, path=x["p"], tk=tk, s=s, ev=m["ev"], k=m["k"], open=m["open"], close=m["close"], set=m["set"], res=m["res"], v=m["v"],
+            fix = mx <= 0.0101 and (x["p"] == "/historical/trades" or max([y[1] for y in x["tr"]], default=0) > 30)
+            if fix: x["c"] = [[c[0]] + [None if q is None else q * 100 for q in c[1:3]] + c[3:] for c in x["c"]]
+            out.append(dict(scaled=fix, path=x["p"], tk=tk, s=s, ev=m["ev"], k=m["k"], open=m["open"], close=m["close"], set=m["set"], res=m["res"], v=m["v"],
                             c=sorted(x["c"]), tr=sorted(x["tr"])))
     return out
 
