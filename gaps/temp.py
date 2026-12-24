@@ -279,6 +279,21 @@ def rain():
     save("rain", box)
 
 
+def rtapes(which="pick"):
+    """KXRAIN (22 cities, closes at local standard midnight whatever happens): 1-minute quotes and trades of the last 20 hours, every market."""
+    w = wx()
+    if which == "pick":
+        ms = load("rain")["KXRAIN"]["m"]
+    else:
+        w.FIRST_DAY, w.HOLDOUT_DAY = SEAL, "2026-12-23"
+        ms = w.kalshi_markets("KXRAIN")
+    print(len(ms), "markets")
+    with ThreadPoolExecutor(8) as ex:
+        rs = list(ex.map(lambda m: tape(m, m["close"] - 20 * 3600, m["close"]), ms))
+    print("no quotes", sum(not r["ok"] for r in rs), "cut", sum(not r["done"] for r in rs), "no trades", sum(not r["tr"] for r in rs))
+    save("rt_" + which, {m["t"]: dict(r, m=m) for m, r in zip(ms, rs)})
+
+
 # ---------- Polymarket
 def pevents(pages="2000"):
     """Every closed Polymarket daily temperature event, with condition ids. Sealed days go to their own file."""
