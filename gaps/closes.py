@@ -108,8 +108,8 @@ def cmd_list():
 
 
 def look(m):
-    """Seconds before the close we need: hourly rounds 1 h, the rest 6 h."""
-    return 3600 if (m["close"] - (m["open"] or 0)) < 5 * 3600 else 6 * 3600
+    """Seconds before the close we need: hourly rounds 2 h, the rest 6 h."""
+    return 7200 if m["ev"].split("-")[0] in ("KXINXU", "KXNASDAQ100U") or (m["close"] - (m["open"] or 0)) < 5 * 3600 else 6 * 3600
 
 
 def candles_live(g):
