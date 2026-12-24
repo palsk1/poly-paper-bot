@@ -323,5 +323,107 @@ def way(mins="55", part="0", parts="1", days="10", step="2"):
     print("films", len(got), "with counts", sum(bool(g["snaps"]) for g in got.values()))
 
 
+WAPI = "https://en.wikipedia.org/w/api.php?format=json&formatversion=2&maxlag=8&action=query&"
+
+
+def wq(p):
+    for i in range(6):
+        r = json.loads(web(WAPI + urllib.parse.urlencode(p), tries=4, timeout=60))
+        if "error" in r:
+            time.sleep(5 * (i + 1))
+            continue
+        return r.get("query") or {}, (r.get("continue") or {})
+    return {}, {}
+
+
+def wparse(c):
+    """[score, count] a film article states for Rotten Tomatoes."""
+    m = re.search(r"\{\{\s*(?:Rotten Tomatoes prose|RT prose|Rotten Tomatoes)\s*\|([^{}]*)", c, re.I)
+    if m:
+        a = [x.strip() for x in m.group(1).split("|")]
+        n = [x for x in a if re.fullmatch(r"\d+(\.\d+)?%?", x)]
+        if len(n) >= 3 and "." not in n[0]:
+            return [int(n[0].strip("%")), int(float(n[2]))]
+    for m in re.finditer(r"[Rr]otten Tomatoes(\]\])?", c):
+        x = re.sub(r"<ref[^>]*?/>|<ref.*?</ref>", " ", c[m.end():m.end() + 900], flags=re.S)[:420]
+        x = re.sub(r"<!--.*?-->", " ", x, flags=re.S)
+        s = re.search(r"(\d{1,3})\s?(?:%|percent)", x)
+        n = re.search(r"(\d{1,3})(?:\]\])? (?:[\w\[\]|']+ ){0,3}?(?:critic|review)", x)
+        if s and n and int(s.group(1)) <= 100:
+            return [int(s.group(1)), int(n.group(1))]
+    return None
+
+
+def wiki(mins="55", days="12", step="2"):
+    """Score + review count written in each film's Wikipedia article, by the time of the edit."""
+    T0 = time.time()
+    d = rj("markets")
+    ev = {}
+    for m in d["markets"].values():
+        if m["res"] in ("yes", "no"):
+            ev.setdefault(m["ev"], m)
+    got = rj("wiki", {}) or {}
+    for e in sorted(ev, key=lambda e: -ev[e]["close"]):
+        if time.time() - T0 > float(mins) * 60:
+            print("time is up")
+            break
+        if (got.get(e) or {}).get("done"):
+            continue
+        m = ev[e]
+        b, tv = m["close"], "RTTV" in d["series"][m["s"]]["terms"]
+        y = int(time.strftime("%Y", time.gmtime(b)))
+        t = re.sub(r"\s*Rotten Tomatoes score\?$", "", m["q"]).strip().replace("Disney's ", "")
+        t1 = re.sub(r"\s*\(.*?\)$", "", t)
+        sea = re.search(r"^(.*?):? Season (\d+)", t)
+        if tv:
+            x, n = (sea.group(1), sea.group(2)) if sea else (t, "1")
+            c = [f"{x} season {n}", x, f"{x} (TV series)", f"{x} ({y} TV series)", f"{x} (miniseries)"]
+        else:
+            c = [f"{t1} ({y} film)", f"{t1} ({y - 1} film)", f"{t1} (film)", t1, t]
+        q, _ = wq({"prop": "revisions", "rvprop": "content", "rvslots": "main", "titles": "|".join(c[:5]), "redirects": 1})
+        pg = {p["title"]: p["revisions"][0]["slots"]["main"].get("content") or "" for p in q.get("pages") or [] if p.get("revisions")}
+        red = {r["from"]: r["to"] for r in (q.get("redirects") or []) + (q.get("normalized") or [])}
+        pick = None
+        for x in c:
+            x = red.get(red.get(x, x), red.get(x, x))
+            if x in pg and re.search("rotten.?tomatoes", pg[x], re.I):
+                pick = x
+                break
+        if not pick:
+            got[e] = {"title": None, "snaps": [], "done": 1}
+            print(e, t, "NO ARTICLE", [*pg], flush=True)
+            continue
+        sl = re.search(r"rottentomatoes\.com/(m/[a-z0-9_-]+|tv/[a-z0-9_/-]+)", pg[pick]) or re.search(r"Rotten Tomatoes[^}]*?\|\s*(?:id\s*=\s*)?((?:m/)?[a-z0-9]+(?:_[a-z0-9]+)+)", pg[pick])
+        revs, cont = [], {}
+        while True:
+            p = {"prop": "revisions", "rvprop": "ids|timestamp", "rvlimit": 500, "titles": pick, "rvstart": st(b + 86400), "rvend": st(b - float(days) * 86400), "rvdir": "older"}
+            p.update({k: v for k, v in cont.items() if k != "continue"})
+            q, cont = wq(p)
+            for pp in q.get("pages") or []:
+                revs += [(int(yesno.iso_ts(r["timestamp"])), r["revid"]) for r in pp.get("revisions") or []]
+            if not cont or len(revs) > 6000:
+                break
+        revs.sort()
+        want, last = [], None         # the last edit of every `step`-hour block
+        for i, (t2, rid) in enumerate(revs):
+            if i + 1 == len(revs) or int(revs[i + 1][0] // (float(step) * 3600)) != int(t2 // (float(step) * 3600)):
+                want.append((t2, rid))
+        out = []
+        for i in range(0, len(want), 10):
+            q, _ = wq({"prop": "revisions", "rvprop": "ids|timestamp|content", "rvslots": "main", "revids": "|".join(str(r) for _, r in want[i:i + 10])})
+            for pp in q.get("pages") or []:
+                for r in pp.get("revisions") or []:
+                    x = wparse(r["slots"]["main"].get("content") or "")
+                    if x:
+                        out.append([int(yesno.iso_ts(r["timestamp"]))] + x)
+        out.sort()
+        got[e] = {"title": pick, "slug": sl.group(1) if sl else None, "snaps": out, "edits": len(revs), "asked": len(want), "done": 1}
+        print(e, "|", pick, "|", got[e]["slug"], "| edits", len(revs), "read", len(want), "with a score", len(out), "| last", out[-1][1:] if out else None, "settled", m["val"], f"| {time.time() - T0:.0f}s", flush=True)
+        if len(got) % 10 == 0:
+            wj("wiki", got)
+    wj("wiki", got)
+    print("films", len(got), "with counts", sum(bool(g["snaps"]) for g in got.values()))
+
+
 if __name__ == "__main__":
     globals()[sys.argv[1]](*sys.argv[2:])
