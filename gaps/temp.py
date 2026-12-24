@@ -204,6 +204,60 @@ def tapes(keys=False):
     return out
 
 
+# ---------- sealed days (15 Sep - 22 Dec 2026), fetched only after backtest/gaps/temp_rule.md was pushed
+def sobs():
+    obs("2026-09-13", "2026-12-24")
+
+
+def slist():
+    """Settled markets of the sealed days + each series' fee type."""
+    import yesno
+    w = wx()
+    w.FIRST_DAY, w.HOLDOUT_DAY = SEAL, "2026-12-23"
+    out, fee = {}, {}
+    for s in w.load("kalshi_stations"):
+        try:
+            x = yesno.kget(f"/series/{s}", {}).get("series") or {}
+            fee[s] = [x.get("fee_type"), x.get("fee_multiplier")]
+        except Exception as e:
+            fee[s] = str(e)[:80]
+        out[s] = w.kalshi_markets(s)
+        ds = [w.kday(m["e"]) for m in out[s]]
+        print(s, fee[s], len(out[s]), min(ds or ["-"]), max(ds or ["-"]), flush=True)
+    save("skm", {"m": out, "fee": fee})
+
+
+def stapes(part="0", of="2", minutes="100"):
+    """Sealed days: hourly quotes first, then tapes of every market with a side bid 85-98.5c at an hourly look late in the day."""
+    part, of, T0 = int(part), int(of), time.time()
+    w = wx()
+    kst, st = w.load("kalshi_stations"), w.load("stations")
+    ms = [(m, w.kday(m["e"])) for v in load("skm")["m"].values() for m in v]
+    days = sorted({d for _, d in ms})
+    have = set(k for f in os.listdir(D) if f.startswith("sk_") for k in load(f[:-8]))
+    for d in [x for x in days if dt.date.fromisoformat(x).toordinal() % of == part]:
+        today = [m for m, x in ms if x == d and m["t"] not in have]
+        if not today:
+            continue
+        if time.time() - T0 > float(minutes) * 60:
+            print("time used before", d)
+            break
+        with ThreadPoolExecutor(8) as ex:
+            cd = dict(ex.map(w.kcandles_one, today))
+        todo = []
+        for m in today:
+            kind = "low" if "LOW" in m["s"] else "high"
+            S = w.lst_day_start(d, st[kst[m["s"]]]["tz"])
+            if any(a and b is not None and (t - S) / 3600 >= kfirst_hour(kind) + 1 and (.85 <= b <= .985 or .85 <= 1 - a <= .985) for t, b, a, _ in cd[m["t"]]):
+                todo.append((m, S + kfirst_hour(kind) * 3600, min(m["close"], S + 32 * 3600)))
+        with ThreadPoolExecutor(8) as ex:
+            rs = list(ex.map(lambda x: tape(*x), todo))
+        box = {x[0]["t"]: r for x, r in zip(todo, rs) if r["ok"] and r["done"]}
+        print(d, len(today), "markets, no hourly quotes", sum(not v for v in cd.values()), "| taped", len(todo), "ok", len(box), "no trades", sum(not r["tr"] for r in rs),
+              f"{time.time() - T0:.0f}s", flush=True)
+        save(f"sk_{d}", box)
+
+
 # ---------- Polymarket
 def pevents(pages="2000"):
     """Every closed Polymarket daily temperature event, with condition ids. Sealed days go to their own file."""
