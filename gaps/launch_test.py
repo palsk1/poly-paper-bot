@@ -274,7 +274,54 @@ def run(sealed):
         print({k: c.get(k) for k in ("bets", "groups", "per100", "lo100", "hi100", "floor100", "verdict")})
 
 
+def kalshi():
+    """The same rule on Kalshi's launch / airdrop date markets, at the real hourly offers + 1c + fee."""
+    d = json.load(gzip.open(f"{DIR}/kalshi.json.gz"))
+    n = won = 0
+    P = C = 0.0
+    for t, m in sorted(d["m"].items()):
+        c = d["c"].get(t) or []
+        f = 100 if 0 < max([x[2] or 0 for x in c] or [0]) <= .0101 else 1      # quotes stored 100 times too small
+        x = re.search(r"-(\d\d)([A-Z]{3})(\d\d)", t)
+        if not x:
+            continue                                                            # celebrity coins, no date ladder
+        dl = calendar.timegm((2000 + int(x[1]), MON[x[2].lower()], int(x[3]), 5, 0, 0))
+        for now in range(int(max(m["open"] + 3600, dl - 90 * DAY)), int(min(m["close"], dl - 20 * DAY)), DAY):
+            q = [z for z in c if z[0] <= now]
+            b, a = ((q[-1][1] or 0) * f, (q[-1][2] or 0) * f) if q else (0, 0)
+            if 0 < b and a < 1 and a - b <= .25 and .2 <= (a + b) / 2 < .8:
+                p = 1 - b + .01
+                fee, win = .07 * p * (1 - p), m["res"] == "no"
+                P, C, n, won = P + (1 - p if win else -p) - fee, C + p + fee, n + 1, won + win
+                print(t, "bought No at", round(p, 2), "won" if win else "LOST")
+                break
+    print(f"{n} bets, {won} won, per $100 {100 * P / C:+.2f}")
+
+
+def open_now():
+    """Open date markets 20-100 days from their date with Yes in the middle: what $25 of No costs on the real book."""
+    B = json.load(gzip.open(f"{DIR}/books.json.gz"))
+    for e in events():
+        for m in e["m"] if e["fam"] == "date" else ():
+            b = B.get(m["id"])
+            o = T(m.get("acceptingOrdersTimestamp") or m.get("startDate") or m.get("createdAt"))
+            if m.get("closed") or not o or " not " in m["question"].lower() or not b or not b["bids"] or not b["asks"]:
+                continue
+            dl = deadline({"q": m["question"], "open": o})
+            left = (dl - b["t"]) / DAY if dl else -1
+            y, a = b["bids"][0][0], b["asks"][0][0]
+            if 20 <= left <= 100 and .2 <= (y + a) / 2 < .8:
+                sh = co = 0.0
+                for p, s in b["bids"]:
+                    x = min(25 - co, (1 - p) * s)
+                    co, sh = co + x, sh + x / (1 - p)
+                print(f"{left:.0f} days | {m['question']} | Yes {y:.2f} / {a:.2f} | ${co:.0f} of No costs {co / sh:.2f} a share")
+
+
 if __name__ == "__main__":
+    if sys.argv[1:2] in (["kalshi"], ["open"]):
+        {"kalshi": kalshi, "open": open_now}[sys.argv[1]]()
+        sys.exit()
     if sys.argv[1:2] == ["run"]:
         run(sys.argv[2:3] == ["sealed"])
         sys.exit()
