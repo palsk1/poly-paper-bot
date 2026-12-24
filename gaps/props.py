@@ -120,7 +120,6 @@ FAMS = {"nba": ["KXNBAPTS", "KXNBAREB", "KXNBAAST", "KXNBA3PT", "KXNBAPRA", "KXN
                  "KXNFLRECYDSPROT"],
         "main": ["KXNBATOTAL", "KXNBASPREAD", "KXNBAGAME", "KXNFLTOTAL", "KXNFLSPREAD", "KXNFLGAME", "KXNCAAFTOTAL",
                  "KXNCAAFSPREAD", "KXNCAAFGAME"]}
-FAMS["shoot"] = []
 
 
 def mkpath(s):
@@ -163,6 +162,16 @@ def do_rules():
                                          "expected_expiration_time", "occurrence_datetime")})
 
 
+def do_oldstarts():
+    """Game starts Oct 2025 to Nov 2026 from the November download (release price-store)."""
+    import subprocess
+    env = {k: v for k, v in os.environ.items() if k != "STORE_TAG"}
+    subprocess.run([sys.executable, "store.py", "pull", "bt_cache/pp"], env=env)
+    st = rj(props.STARTS, {})
+    wj(f"{OUT}/starts_old.json.gz", st)
+    print("old starts", len(st))
+
+
 def do_starts():
     """Scheduled starts since 20 Nov (props.starts() pages from Oct 2025; here only the new stretch)."""
     import yesno
@@ -186,7 +195,130 @@ def do_starts():
     print("starts", len(have))
 
 
+def all_starts():
+    st = rj(f"{OUT}/starts_old.json.gz", {}) or {}
+    st.update(rj(f"{OUT}/starts.json.gz", {}) or {})
+    return st
+
+
+def quotes(ms, a, b):
+    """Hourly real bid / ask for many markets: [ticker] -> [[hour end, bid, ask, traded]]. 60 a call, singles for misses."""
+    import bot, yesno
+    from concurrent.futures import ThreadPoolExecutor
+    out = {}
+
+    def rows(cs):
+        return [[*yesno.k_candle(c), bot.fnum(c.get("volume_fp") or c.get("volume"), 0)] for c in cs or []]
+
+    def batch(part):
+        try:
+            r = yesno.kget("/markets/candlesticks", {"market_tickers": ",".join(part), "start_ts": int(a), "end_ts": int(b),
+                                                     "period_interval": 60})
+        except Exception as e:
+            print("  batch failed", str(e)[:120], flush=True)
+            return {}
+        return {str(m.get("market_ticker") or m.get("ticker")): rows(m.get("candlesticks")) for m in r.get("markets") or []}
+
+    def one(t):
+        for path in (f"/historical/markets/{t}/candlesticks", f"/series/{t.split('-')[0]}/markets/{t}/candlesticks"):
+            try:
+                r = yesno.kget(path, {"start_ts": int(a), "end_ts": int(b), "period_interval": 60})
+                if r.get("candlesticks"):
+                    return t, rows(r["candlesticks"])
+            except Exception:
+                pass
+        return t, []
+    ts = [m["t"] for m in ms]
+    with ThreadPoolExecutor(6) as ex:
+        for g in ex.map(batch, [ts[i:i + 60] for i in range(0, len(ts), 60)]):
+            out.update({k: v for k, v in g.items() if v})
+        miss = [t for t in ts if t not in out]
+        for t, v in ex.map(one, miss):
+            out[t] = v
+    return out, len(miss)
+
+
+def tapes(ms, a, b):
+    """Every real trade in the stretch, for markets that ever traded (a market that never did cannot fill us)."""
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(8) as ex:
+        r = list(ex.map(lambda m: (m["t"], khouse.trades_span(m["t"], a, b, 8)), [m for m in ms if m["vol"] > 0]))
+    return {t: {"tr": sorted(x[0]), "full": x[1]} for t, x in r}
+
+
+KIND = {"nba": (["KXNBATEAMTOTAL", "KXNBA1HTOTAL", "KXNBA2HTOTAL", "KXNBA1HSPREAD", "KXNBA1HTEAMTOTAL"], ["KXNBATOTAL", "KXNBASPREAD"]),
+        "cfb": (["KXNCAAFTEAMTOTAL", "KXNCAAF1HTOTAL", "KXNCAAF1HSPREAD"], ["KXNCAAFTOTAL", "KXNCAAFSPREAD"]),
+        "nfl": (["KXNFLTEAMTOTAL", "KXNFL1HTOTAL", "KXNFL1HSPREAD"], ["KXNFLTOTAL", "KXNFLSPREAD"]),
+        "prot": (["KXNBAPTSPROT", "KXNBAREBPROT", "KXNBAASTPROT", "KXNBA3PTPROT"], ["KXNBAPTS", "KXNBAREB", "KXNBAAST", "KXNBA3PT"])}
+
+
+def do_games(kind, n="150", minutes="60"):
+    """Whole games picked at random over all dates (seed 5): quotes of the main ladders, quotes + every trade before
+    the start of the linked ones. Resumes where it stopped."""
+    t0, (link, main) = time.time(), KIND[kind]
+    st, by = all_starts(), collections.defaultdict(list)
+    for s in link + main:
+        for m in (rj(mkpath(s), {}) or {}).values():
+            by[props.game_key(m["ev"])].append(m)
+    gs = sorted(g for g in by if g in st and any(m["s"] == link[0] for m in by[g]) and any(m["s"] in main for m in by[g]))
+    random.Random(5).shuffle(gs)
+    print(kind, "games", len(gs), flush=True)
+    for k in range(0, int(n), 25):
+        f = f"{OUT}/g_{kind}_{k:04d}.json.gz"
+        if os.path.exists(f):
+            continue
+        if time.time() - t0 > float(minutes) * 60:
+            print("out of time, run again")
+            break
+        out = {}
+        for g in gs[k:k + 25]:
+            S, ms = st[g], by[g]
+            q, miss = quotes(ms, S - 27 * 3600, S + 3600)
+            tp = tapes([m for m in ms if m["s"] in link or kind == "prot"], S - 26 * 3600, S + 600)
+            out[g] = {"S": S, "m": {m["t"]: {"s": m["s"], "w": m["w"], "res": m["res"], "ev": m["ev"], "open": m["open"],
+                                            "c": q.get(m["t"], []), "tr": tp.get(m["t"], {}).get("tr"),
+                                            "full": tp.get(m["t"], {}).get("full")} for m in ms}}
+            print(g, D(S), len(ms), "markets", miss, "single", sum(len(x["tr"]) for x in tp.values()), "trades",
+                  f"{time.time() - t0:.0f}s", flush=True)
+        wj(f, out)
+
+
+def do_rand(fam, per="300", since="2026-11-25"):
+    """Random settled markets per series from games starting on or after `since` (seed 5, no volume filter)."""
+    st = all_starts()
+    lo = dt.datetime.fromisoformat(since + "T00:00:00+00:00").timestamp()
+    for s in FAMS[fam]:
+        f = f"{OUT}/r_{s}.json.gz"
+        if os.path.exists(f):
+            continue
+        ms = sorted((m for m in rj(mkpath(s), {}).values() if st.get(props.game_key(m["ev"]), 0) >= lo), key=lambda m: m["t"])
+        tot = len(ms)
+        ms = random.Random(5).sample(ms, min(tot, int(per)))
+        bygame, out = collections.defaultdict(list), {}
+        for m in ms:
+            bygame[props.game_key(m["ev"])].append(m)
+
+        def g1(g):
+            S = st[g]
+            q, _ = quotes(bygame[g], S - 27 * 3600, S + 3600)
+            tp = {m["t"]: khouse.trades_span(m["t"], S - 26 * 3600, S + 600, 8) if m["vol"] > 0 else ([], True) for m in bygame[g]}
+            return [(m["t"], {"s": s, "w": m["w"], "res": m["res"], "ev": g, "S": S, "open": m["open"], "close": m["close"],
+                              "c": q.get(m["t"], []), "tr": sorted(tp[m["t"]][0]), "full": tp[m["t"]][1]}) for m in bygame[g]]
+        from concurrent.futures import ThreadPoolExecutor
+        with ThreadPoolExecutor(3) as ex:
+            for r in ex.map(g1, sorted(bygame)):
+                out.update(r)
+        wj(f, {"total": tot, "m": out})
+        print(s, "of", tot, "took", len(out), "no quotes", sum(not x["c"] for x in out.values()), "trades",
+              sum(len(x["tr"]) for x in out.values()), flush=True)
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
-    {"list": do_list, "rules": do_rules, "starts": do_starts}[a[0]](*a[1:]) if a[0] != "first" else [
+    if a[0] == "multi":            # several steps in one run, split on "x": multi_oldstartsxlist-mainxgames-nba-25
+        for step in a[1].split("x"):
+            c, *r = step.split("-")
+            {"list": do_list, "oldstarts": do_oldstarts, "games": do_games, "rand": do_rand}[c](*r)
+        sys.exit()
+    {"list": do_list, "rules": do_rules, "starts": do_starts, "oldstarts": do_oldstarts, "games": do_games, "rand": do_rand}[a[0]](*a[1:]) if a[0] != "first" else [
         do_rules(), do_starts(), do_list(*(a[1:] or []))]
