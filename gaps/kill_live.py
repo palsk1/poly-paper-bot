@@ -16,8 +16,10 @@ def cents(rows):
 def books(ex, tks):
     def batch(x):
         try:
-            r = kget('/markets/orderbooks', {'tickers': ','.join(x)}); return [(o['ticker'], (o.get('orderbook_fp') or o.get('orderbook') or {})) for o in r.get('orderbooks') or []]
-        except Exception: return None
+            r = kget('/markets/orderbooks?'+'&'.join('tickers='+k for k in x)); return [(o['ticker'], (o.get('orderbook_fp') or o.get('orderbook') or {})) for o in r.get('orderbooks') or []]
+        except Exception as e:
+            if books.batch: print('batch books:', str(e)[:120], flush=True)
+            return None
     def one(t):
         try: return t, (kget(f'/markets/{t}/orderbook', {'depth': 6}).get('orderbook_fp') or {})
         except Exception: return t, None
@@ -25,8 +27,9 @@ def books(ex, tks):
         out = list(ex.map(batch, [tks[i:i+100] for i in range(0, len(tks), 100)]))
         if any(o for o in out): return [y for o in out if o for y in o]
         books.batch = False; print('no batch books, one call each', flush=True)
-    return list(ex.map(one, tks[:60]))
-books.batch = True
+    w = [t for t in tks if 'GAME-' in t]; r = [t for t in tks if 'GAME-' not in t]; n = max(0, 70-len(w)); i = books.turn % max(1, len(r)); books.turn += n
+    return list(ex.map(one, w[:70]+(r[i:]+r[:i])[:n]))        # every winner market each round, the spread rungs in turns
+books.batch = True; books.turn = 0
 def games(span):
     since = (dt.datetime.now(dt.timezone.utc)-dt.timedelta(hours=4)).strftime('%Y-%m-%dT%H:%M:%SZ'); out = {}; cur = None
     for _ in range(20):
