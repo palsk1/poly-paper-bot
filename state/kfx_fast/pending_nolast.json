@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-24T13:59:28Z",
- "last_window": "2026-12-24T14:00:00Z",
- "looks": 57708,
+ "last_look": "2026-12-24T14:14:04Z",
+ "last_window": "2026-12-24T14:15:00Z",
+ "looks": 57734,
  "orders": {
   "KXAUDUSD15M-26DEC240645-30": {
    "ask": 0.99,
@@ -402,27 +402,6 @@
    "ticker": "KXPLATINUM15M-26DEC240815-15",
    "title": "Platinum price up in next 15 mins? (Target Price: $1,386.710)"
   },
-  "KXSILVER15M-26DEC240615-15": {
-   "ask": 0.987,
-   "bid": 0.986,
-   "close": "2026-12-24T11:15:00Z",
-   "cost": 9.86,
-   "fast": true,
-   "front": false,
-   "kalshi_z": 2.37,
-   "minutes_left": 4.31,
-   "outcome": "no",
-   "placed": "2026-12-24T11:10:58Z",
-   "price": 0.986,
-   "queue": 45.27,
-   "series": "KXSILVER15M",
-   "shares": 10,
-   "side": "no",
-   "spot_z": null,
-   "strike": 42.51,
-   "ticker": "KXSILVER15M-26DEC240615-15",
-   "title": "Silver price up in next 15 mins? (Target Price: $42.510)"
-  },
   "KXSILVER15M-26DEC240745-45": {
    "ask": 0.998,
    "bid": 0.997,
@@ -507,26 +486,26 @@
    "ticker": "KXUSDCAD15M-26DEC240715-30",
    "title": "USD/CAD price up in next 15 mins? (Target price: 1.43616)"
   },
-  "KXUSDJPY15M-26DEC240615-30": {
+  "KXUSDJPY15M-26DEC240915-30": {
    "ask": 0.99,
    "bid": 0.98,
-   "close": "2026-12-24T11:15:00Z",
+   "close": "2026-12-24T14:15:00Z",
    "cost": 9.8,
    "fast": true,
    "front": false,
-   "kalshi_z": 2.78,
-   "minutes_left": 4.31,
-   "outcome": "yes",
-   "placed": "2026-12-24T11:11:01Z",
+   "kalshi_z": 3.99,
+   "minutes_left": 5.43,
+   "outcome": "no",
+   "placed": "2026-12-24T14:09:58Z",
    "price": 0.98,
-   "queue": 31.8,
+   "queue": 1053.0,
    "series": "KXUSDJPY15M",
    "shares": 10,
-   "side": "yes",
+   "side": "no",
    "spot_z": null,
-   "strike": 161.939,
-   "ticker": "KXUSDJPY15M-26DEC240615-30",
-   "title": "USD/JPY price up in next 15 mins? (Target price: 161.939)"
+   "strike": 161.958,
+   "ticker": "KXUSDJPY15M-26DEC240915-30",
+   "title": "USD/JPY price up in next 15 mins? (Target price: 161.958)"
   }
  }
 }
