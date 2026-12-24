@@ -13,6 +13,7 @@ import sys
 import time
 import urllib.parse
 import urllib.request
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -201,6 +202,73 @@ def tapes(keys=False):
             for k, v in load(f[:-8]).items():
                 out[k] = 1 if keys else v
     return out
+
+
+# ---------- Polymarket
+def pevents(pages="2000"):
+    """Every closed Polymarket daily temperature event, with condition ids. Sealed days go to their own file."""
+    import bot
+    w = wx()
+    st = w.load("stations")
+    out, cur, drop, shown = {}, None, Counter(), Counter()
+    for _ in range(int(pages)):
+        q = {"tag_slug": "daily-temperature", "closed": "true", "limit": 50}
+        if cur:
+            q["after_cursor"] = cur
+        try:
+            res = bot.http_json(w.G + "/events/keyset", q)
+        except Exception as e:
+            print("keyset failed", e)
+            break
+        evs = bot.envelope_rows(res, "events", "data")
+        for e in evs:
+            info = bot.wx_event_info(e)
+            if info:
+                kind, icao, a, b = info
+                day, s0, e0, src = (a + dt.timedelta(hours=12)).date().isoformat(), int(a.timestamp()), int(b.timestamp()), "metar"
+            else:
+                old = w.wunder_info(e)
+                if not old:
+                    drop["no station"] += 1
+                    mon = str(e.get("endDate"))[:7]
+                    shown[mon] += 1
+                    if shown[mon] <= 2:
+                        m0 = (e.get("markets") or [{}])[0]
+                        print("no station:", e.get("title"), e.get("endDate"), str(e.get("resolutionSource") or m0.get("resolutionSource"))[:160],
+                              "|", str(m0.get("description") or e.get("description"))[:1500].replace("\n", " "))
+                    continue
+                kind, icao, day = old
+                s0 = e0 = None
+                src = "wunderground"
+            ms = []
+            for m in e.get("markets") or []:
+                lab = m.get("groupItemTitle") or ""
+                b = bot.wx_bucket(lab)
+                fin = [bot.fnum(x, None) for x in bot.jlist(m.get("outcomePrices"))]
+                toks = bot.market_tokens(m)
+                if not b or len(fin) != 2 or len(toks) != 2:
+                    continue
+                ms.append({"cid": m.get("conditionId"), "lab": lab, "tok": toks, "y": fin[0], "fee": bot.fee_rate(m),
+                           "tick": m.get("orderPriceMinTickSize"), "min": m.get("orderMinSize"), "closed": m.get("closedTime"), "rw": m.get("rewardsMinSize")})
+            z = (st.get(icao) or {}).get("tz")
+            out[str(e.get("id"))] = {"kind": kind, "st": icao, "day": day, "s": s0, "e": e0, "src": src, "tz": z, "title": e.get("title"), "ms": ms}
+        cur = res.get("next_cursor") if isinstance(res, dict) else None
+        if not cur or not evs:
+            break
+    print(len(out), "events", dict(drop), sorted(Counter(x["day"][:7] for x in out.values()).items()), Counter(x["src"] for x in out.values()))
+    print("no time zone:", Counter(x["st"] for x in out.values() if not x["tz"]))
+    save("pev_pick", {k: v for k, v in out.items() if v["day"] < SEAL})
+    save("pev_sealed", {k: v for k, v in out.items() if v["day"] >= SEAL})
+
+
+def hf(st="KMDW"):
+    """Does the 5-minute feed carry temperatures?"""
+    for d in (("2026-06-01", "2026-06-02"),):
+        for r in iem(st, d[0], d[1], [1], "metar")[100:106] + iem(st, d[0], d[1], [1], "tmpf,metar")[100:103]:
+            print(r)
+    t = text("https://mesonet.agron.iastate.edu/cgi-bin/request/asos1min.py", {"station": st[1:], "vars": "tmpf", "sts": "2026-06-01T12:00Z",
+             "ets": "2026-06-01T13:00Z", "sample": "1min", "what": "view", "tz": "UTC", "delim": "comma"})
+    print((t or "")[:800])
 
 
 if __name__ == "__main__":
