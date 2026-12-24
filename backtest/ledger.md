@@ -2,9 +2,9 @@
 
 Kept by `exam.py`. One line per idea. A new line is added every time an idea sits the exam (`exam.score`). Rebuild this page with `python3 exam.py ledger`.
 
-**409 ideas examined, in about 195,684 versions.** 306 dropped, 103 still being tested or waiting. **Looks real: 21.**
+**413 ideas examined, in about 195,750 versions.** 307 dropped, 106 still being tested or waiting. **Looks real: 25.**
 
-Why count: if you test 409 ideas that are all worthless, the luckiest one still looks good. With 409 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
+Why count: if you test 413 ideas that are all worthless, the luckiest one still looks good. With 413 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
 
 | Date | Idea | Versions tried | Separate bets | Per $100 | Verdict | Now | Where |
 |---|---|---|---|---|---|---|---|
@@ -414,8 +414,12 @@ Why count: if you test 409 ideas that are all worthless, the luckiest one still 
 | 2026-12-14 | Kalshi weekly re-learner (all fast markets, best of 32 settings) | 32 | 1129 | +$6.40 | Ahead, but could be luck | dropped | kroll.py |
 | 2026-12-14 | Polymarket pre-game sports bid 1c under Kalshi's middle price (xsport) | 70 | 676 | +$8.70 | Ahead, but could be luck | lead | xsport.py |
 | 2026-12-22 | Re-check 21 Dec, written down 22 Nov: OpenRouter lab share (Kalshi), Yes at 15-85c on the first day, weeks ending 30 Nov-21 Dec | 1 | 4 | +$18.83 | Too early to tell | re-check | aim.py, backtest/aim.md |
+| 2026-12-23 | real Kalshi crypto rule with a jumpiest-stretch cushion (10 min or 1 h, bar 1.8) | 60 | 10648 | +$0.50 | Looks real | open | kjump.py |
+| 2026-12-23 | real Kalshi rule on NEAR + Zcash, all days (23 Dec re-check, $25 bids) | 4 | 3205 | +$0.40 | Looks real | open | kjump.py |
+| 2026-12-23 | real Kalshi rule on NEAR + Zcash, only the days after the idea (23 Dec re-check, $25 bids) | 1 | 879 | +$0.41 | Looks real | open | kjump.py |
 | 2026-12-24 | Copy all of ZaiZoiBele's $100+ buys, 1 min late + 1c, fresh markets | 30 | 2628 | +$0.44 | Ahead, but could be luck | dropped | topwallets.py, backtest/topwallets.md |
 | 2026-12-24 | Copy the future.news 7-day top 20, first buy per bet, 5 min late (bets before the list week) | 12 | 719 | -$5.42 | Behind, but could be bad luck | dropped | topwallets.py, backtest/topwallets.md |
 | 2026-12-24 | Copy ZaiZoiBele's live soccer buys at 60-80c, 1 min late + 1c, fresh markets (rule written down first) | 30 | 888 | -$1.03 | Behind, but could be bad luck | dropped | topwallets.py, backtest/topwallets_prereg.md |
+| 2026-12-24 | The Reddit $23-an-hour Bitcoin 5-minute wallet, its own bets 22 Nov-14 Dec (not copyable) | 1 | 6031 | +$2.09 | Looks real | dropped | wallet5m.py, backtest/wallet5m_23hour.md |
 
 "Per $100" is the strictest number the dig reported (real or pessimistic prices). Lines from before 2026-11-10 were filled in by hand from the reports: their verdicts are the dig's own words put into the exam's five verdicts, and their version counts are estimates.
