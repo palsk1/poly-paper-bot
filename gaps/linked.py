@@ -266,6 +266,136 @@ def presall(days="47"):
             print(w, "failed", repr(e)[:200])
 
 
+def live(minutes="60", every="2"):
+    """Every ~2 s, in the same instant: Kalshi's 15-minute rounds + hourly rungs (all in one call) and Polymarket's hourly
+    ladder, 5 / 15-minute, 1-hour and 4-hour rounds (one call). Best 3 levels, written when changed, real read times."""
+    import urllib.request
+    every = float(every)
+    G = "https://gamma-api.polymarket.com"
+    coins = {"BTC": "bitcoin", "ETH": "ethereum", "SOL": "solana"}
+    path = f"{DIR}/live_{int(time.time())}.jsonl.gz"
+    os.makedirs(DIR, exist_ok=True)
+    fh = gzip.open(path, "wt")
+    w = lambda x: fh.write(json.dumps(x, separators=(",", ":")) + "\n")
+    stop = time.time() + float(minutes) * 60
+    st = {"k": [], "p": {}, "next": 0}
+    last, cnt, errs = {}, collections.Counter(), collections.Counter()
+
+    def refresh():
+        now = int(time.time())
+        ks, sp = [], {}
+        for c in coins:
+            try:
+                r = bot.http_json("https://data-api.binance.vision/api/v3/ticker/price", {"symbol": c + "USDT"})
+                sp[c] = float(r["price"])
+            except Exception as e:  # noqa
+                errs["spot " + str(e)[:40]] += 1
+        for ser in [f"KX{c}15M" for c in coins] + [f"KX{c}D" for c in coins]:
+            try:
+                ms = kget("/markets", {"series_ticker": ser, "status": "open", "min_close_ts": now, "max_close_ts": now + 3700, "limit": 1000}).get("markets") or []
+            except Exception as e:  # noqa
+                errs["kl " + str(e)[:40]] += 1
+                continue
+            px = sp.get(ser[2:5])
+            keep = [m for m in ms if ser.endswith("15M") or (px and m.get("strike_type") == "greater" and abs(f(m.get("floor_strike"), 0) / px - 1) < 0.0075)]
+            for m in keep:
+                ks.append(m["ticker"])
+                w({"k": "km", "t": m["ticker"], "s": f(m.get("floor_strike"), None), "cl": kc.tsec(m.get("close_time"))})
+        ps = {}
+        ev, mk = [], []
+        for h in (0, 1):
+            cl = (now // 3600 + 1 + h) * 3600
+            et = dt.datetime.fromtimestamp(cl, UTC) - dt.timedelta(hours=5)
+            hh = f"{(et.hour % 12) or 12}{'am' if et.hour < 12 else 'pm'}"
+            if h == 0 or cl - now < 3900:
+                ev += [f"{n}-above-on-{et.strftime('%B').lower()}-{et.day}-{et.year}-{hh}-et" for n in ("bitcoin", "ethereum")]
+        for c in coins:
+            for nm, le in (("5m", 300), ("15m", 900), ("1h", 3600), ("4h", 14400)):
+                a = now // le * le
+                if a + le <= now + 3700:
+                    mk.append(f"{c.lower()}-updown-{nm}-{a}")
+                    if le < 3600:
+                        mk.append(f"{c.lower()}-updown-{nm}-{a + le}")
+        got = []
+        for e in gm("events", [("slug", x) for x in ev]) or []:
+            got += e.get("markets") or []
+        got += gm("markets", [("slug", x) for x in mk] + [("limit", 100)]) or []
+        for m in got:
+            tk = bot.jlist(m.get("clobTokenIds"))
+            if not tk or m.get("closed"):
+                continue
+            g = str(m.get("groupItemTitle") or "").replace(",", "").replace("$", "")
+            if "-above-" in m["slug"]:
+                px = sp.get("BTC" if m["slug"].startswith("bit") else "ETH")
+                try:
+                    if px and abs(float(g) / px - 1) > 0.012:
+                        continue
+                except ValueError:
+                    pass
+            ps[tk[0]] = m["slug"]
+            w({"k": "pm", "s": m["slug"], "o": bot.jlist(m.get("outcomes")), "line": g, "fee": m.get("feeSchedule"), "cid": m.get("conditionId")})
+        st.update(k=ks, p=ps, next=now + 60)
+
+    def kbooks():
+        out = {}
+        for i in range(0, len(st["k"]), 100):
+            r = kget("/markets/orderbooks", {"tickers": ",".join(st["k"][i:i + 100])})
+            for b in r.get("orderbooks") or []:
+                ob = b.get("orderbook_fp") or b.get("orderbook") or {}
+                s = {}
+                for a, nm in (("yes_dollars", "yb"), ("no_dollars", "nb")):
+                    lv = ob.get(a) or []
+                    s[nm] = [[f(p), f(q)] for p, q in sorted(lv, key=lambda z: -f(z[0]))[:3]]
+                out[b.get("ticker")] = s
+        return time.time(), out
+
+    def pbooks():
+        toks = list(st["p"])
+        if not toks:
+            return time.time(), {}
+        req = urllib.request.Request("https://clob.polymarket.com/books", data=json.dumps([{"token_id": t} for t in toks]).encode(), method="POST",
+                                     headers={"User-Agent": "Mozilla/5.0 (research)", "Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=8) as r:
+            d = json.loads(r.read())
+        out = {}
+        for b in d:
+            s = {"b": sorted(([f(x["price"]), f(x["size"])] for x in b.get("bids") or []), key=lambda z: -z[0])[:3],
+                 "a": sorted(([f(x["price"]), f(x["size"])] for x in b.get("asks") or []), key=lambda z: z[0])[:3], "ts": b.get("timestamp")}
+            out[st["p"].get(str(b.get("asset_id")))] = s
+        return time.time(), out
+
+    ex = ThreadPoolExecutor(2)
+    n = 0
+    while time.time() < stop:
+        t = time.time()
+        if t > st["next"] or int(t) % 300 in (1, 2):
+            try:
+                refresh()
+            except Exception as e:  # noqa
+                errs["refresh " + str(e)[:60]] += 1
+        t = time.time()
+        fk, fp = ex.submit(kbooks), ex.submit(pbooks)
+        for nm, fu in (("K", fk), ("P", fp)):
+            try:
+                t1, d = fu.result()
+            except Exception as e:  # noqa
+                errs[nm + str(e)[:60]] += 1
+                continue
+            cnt[nm] += 1
+            w({"k": "r", "w": nm, "a": round(t, 2), "b": round(t1, 2), "n": len(d)})
+            for key, b in d.items():
+                q = {x: y for x, y in b.items() if x != "ts"}
+                if last.get(key) != q:
+                    last[key] = q
+                    w({"k": nm, "t": key, **b})
+        n += 1
+        if n % 100 == 0:
+            print(n, dict(cnt), dict(errs), len(st["k"]), len(st["p"]), f"round {time.time() - t:.2f}s", flush=True)
+        time.sleep(max(0.05, every - (time.time() - t)))
+    fh.close()
+    print("done", n, dict(cnt), dict(errs), os.path.getsize(path))
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
-    {"htape": htape, "rules": rules, "pres": pres, "presall": presall}[a[0]](*a[1:])
+    {"htape": htape, "rules": rules, "pres": pres, "presall": presall, "live": live}[a[0]](*a[1:])
