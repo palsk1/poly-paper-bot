@@ -38,10 +38,9 @@ FX = {"KXEURUSD15M": "EUR/USD", "KXGBPUSD15M": "GBP/USD", "KXUSDJPY15M": "USD/JP
 FX_NORMAL = {"KXEURUSD15M": 0.927, "KXGBPUSD15M": 0.87, "KXUSDJPY15M": 0.929, "KXUSDCAD15M": 0.723,
              "KXAUDUSD15M": 1.149, "KXGOLD15M": 3.461, "KXSILVER15M": 6.64}
 COINS = {"KXBTC15M": "BTCUSDT", "KXETH15M": "ETHUSDT", "KXSOL15M": "SOLUSDT", "KXXRP15M": "XRPUSDT",
-         "KXDOGE15M": "DOGEUSDT", "KXBNB15M": "BNBUSDT", "KXHYPE15M": "HYPEUSDT",
-         "KXNEAR15M": "NEARUSDT", "KXZEC15M": "ZECUSDT"}   # NEAR / Zcash: in the real bot since 24 Dec
+         "KXDOGE15M": "DOGEUSDT", "KXBNB15M": "BNBUSDT", "KXHYPE15M": "HYPEUSDT"}
 PLAIN = {**FX, "KXBTC15M": "Bitcoin", "KXETH15M": "ETH", "KXSOL15M": "SOL", "KXXRP15M": "XRP", "KXDOGE15M": "DOGE",
-         "KXBNB15M": "BNB", "KXHYPE15M": "HYPE", "KXNEAR15M": "NEAR", "KXZEC15M": "Zcash"}
+         "KXBNB15M": "BNB", "KXHYPE15M": "HYPE"}
 CCY = {"EUR": ["KXEURUSD15M"], "GBP": ["KXGBPUSD15M"], "JPY": ["KXUSDJPY15M"], "CAD": ["KXUSDCAD15M"],
        "AUD": ["KXAUDUSD15M"], "CNY": ["KXAUDUSD15M"]}
 JUMPY = 1.2
@@ -128,8 +127,7 @@ def calendar(now):
 
 
 def paper_recent(now):
-    """Per series: [bids, lost, $] on the paper twins over the last 24 h (fx: kc_maker_fxmetal, coins: kc_maker_safe_usd,
-    NEAR / Zcash: kc_maker_safe_usd_new)."""
+    """Per series: [bids, lost, $] on the paper twins over the last 24 h (fx: kc_maker_fxmetal, coins: kc_maker_safe_usd)."""
     try:
         t = json.load(open("state/tracks.json"))
         t = t.get("tracks", t)
@@ -137,7 +135,7 @@ def paper_recent(now):
         return {}
     out = {}
     cut = (now - dt.timedelta(hours=24)).strftime("%Y-%m-%dT%H:%M")
-    for card in ("kc_maker_fxmetal", "kc_maker_safe_usd", "kc_maker_safe_usd_new"):
+    for card in ("kc_maker_fxmetal", "kc_maker_safe_usd"):
         for c in t.get(card, {}).get("closed", []):
             if c.get("placed", "") >= cut:
                 x = out.setdefault(c.get("series"), [0, 0, 0.0])
@@ -198,7 +196,7 @@ def score(path):
     t = json.load(open("state/tracks.json"))
     t = t.get("tracks", t)
     pnl = {}
-    for card in ("kc_maker_fxmetal", "kc_maker_safe_usd", "kc_maker_safe_usd_new"):
+    for card in ("kc_maker_fxmetal", "kc_maker_safe_usd"):
         for c in t.get(card, {}).get("closed", []):
             k = (c.get("series"), c.get("placed", "")[:10])
             x = pnl.setdefault(k, [0, 0, 0.0])

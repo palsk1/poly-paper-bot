@@ -135,14 +135,6 @@
       "rules": "kc_maker_safe_usd_10m",
       "fast_only": true
     },
-    "kc_maker_jump": {
-      "label": "The real Kalshi crypto bot's bid with a safety bar that notices when the price has just started jumping (24 Dec, Jan picked 'Båda'): same 7 coins, one tick in front of the best bid on the winning side, 95c+, last 0.75-5.5 minutes, $10, 15-second looks, but a 'usual move' is the bigger of the last 10 minutes' and the last hour's (the real bot uses only the last hour) and the bar is 1.8 instead of 2.0 / 2.3. Replay Jul-Dec: about $1.36 a day more than the real rule at $6 bids and ahead of it in all four periods, but picked from about 60 versions after seeing December, so this card is the test (backtest/kjump.md). Bids come only from the fast loop (kfxfast.py). Compare with the real bot and kc_maker_safe_usd. $100 paper",
-      "start_cash": 100,
-      "refill": true,
-      "source": "kmaker",
-      "rules": "kc_maker_jump",
-      "fast_only": true
-    },
     "kc_maker_mid_10m_fast": {
       "label": "kc_maker_mid_fast with a longer window (8 Dec, Jan: 'with 90c lowest and 10 minutes out with the same safety bar'): the same lower bar (Binance, moved onto Kalshi's price, at least 1.5 'typical moves until the close' past the start price; the real bot asks 2.3), one tick in front of the best bid on the winning side, $10 bids, looks every 15 seconds, but it may bid from 10 minutes left (not 5.5) and at 90c+ (not 95c+). Not tested on history first; the riskiest kc card: expect several lost bids a day. Bids come only from the fast loop (kfxfast.py). Compare with kc_maker_mid_fast and kc_maker_safe_usd_10m_fast. $100 paper",
       "start_cash": 100,
@@ -1527,11 +1519,6 @@
       "min_spot_z": 2.3,
       "level": 0.9,
       "max_minutes_left": 10.0
-    },
-    "kc_maker_jump": {
-      "inherit": "kc_maker",
-      "min_jump_z": 1.8,
-      "jump_minutes": 10
     },
     "kc_maker_mid": {
       "inherit": "kc_maker",

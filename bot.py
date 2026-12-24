@@ -3003,7 +3003,7 @@ def kalshi_book_sides(ticker):
 
 KMAKER_SPOT = {"KXBTC15M": "BTCUSDT", "KXETH15M": "ETHUSDT", "KXSOL15M": "SOLUSDT", "KXXRP15M": "XRPUSDT",
                "KXDOGE15M": "DOGEUSDT", "KXHYPE15M": "HYPEUSDT", "KXBNB15M": "BNBUSDT",
-               "KXNEAR15M": "NEARUSDT", "KXZEC15M": "ZECUSDT"}   # NEAR / Zcash: 27 Nov, backtest/kgrow15.md
+               "KXNEAR15M": "NEARUSDT", "KXZEC15M": "ZECUSDT"}   # NEAR / Zcash: paper only (27 Nov, backtest/kgrow15.md)
 _kmaker_spot = {}
 KMAKER_SPOT_MAX_AGE_S = 150   # the newest 1-minute candle starts at most ~60 s ago when the feed is alive; older than
                               # this and the price is stale, so every kc_maker z check answers None (no bid)
@@ -3044,23 +3044,6 @@ def kmaker_z(series, strike, minutes_left, side, open_ts=None):
         strike = strike * (((a + b) / 2 if b else a) / strike)
     z = (px - strike) / (sd1 * px * math.sqrt(max(minutes_left, 0.5)))
     return z if side == "yes" else -z
-
-
-def kmaker_jump_z(series, z, zu, minutes=10):
-    """Cushion for the paper card kc_maker_jump (24 Dec, Jan picked "Båda", backtest/kjump.md): the smaller of the two
-    Binance cushions, but a usual move is the larger of the last hour's and the last `minutes` minutes', so a calm
-    hour can't make a bid look safe while the price has just started jumping. Call after kmaker_z (uses its candles)."""
-    got = _kmaker_spot.get(KMAKER_SPOT.get(series))
-    if not got or z is None or zu is None or got[1] <= 0:
-        return None
-    by_t = got[2]
-    last = max(by_t)
-    rets = [math.log(by_t[last - 60 * i] / by_t[last - 60 * (i + 1)]) for i in range(minutes)
-            if by_t.get(last - 60 * i, 0) > 0 and by_t.get(last - 60 * (i + 1), 0) > 0]
-    if len(rets) < minutes / 2:
-        return None
-    short = math.sqrt(sum(x * x for x in rets) / len(rets))
-    return min(z, zu) * got[1] / max(got[1], short)
 
 
 _kmaker_kidx = {}
@@ -3301,17 +3284,6 @@ def kmaker_place(tracks, names):
                                                                    "bid": bid, "ask": ask, "placed": False,
                                                                    "z_usd": None if zu is None else round(zu, 2)}
                         continue
-                zj = None
-                if r.get("min_jump_z") is not None:   # cushion on the jumpier of the last 10 minutes and the last hour (kc_maker_jump)
-                    k = fnum(m.get("floor_strike"), None)
-                    z = kmaker_z(series, k, left, side)
-                    zu = kmaker_z(series, k, left, side, open_ts=(close - dt.timedelta(minutes=15)).timestamp())
-                    zj = kmaker_jump_z(series, z, zu, r.get("jump_minutes", 10))
-                    if zj is None or zj < r["min_jump_z"]:
-                        tr.setdefault("last_check", {})[series] = {"ts": iso(), "left": round(left, 1), "side": side,
-                                                                   "bid": bid, "ask": ask, "placed": False,
-                                                                   "jump_z": None if zj is None else round(zj, 2)}
-                        continue
                 zk = None
                 if r.get("min_kalshi_z") is not None:   # the check on Kalshi's own number (kc_maker_safe_kprice)
                     zk = kmaker_kz(m.get("event_ticker"), fnum(m.get("floor_strike"), None), left, side,
@@ -3355,7 +3327,6 @@ def kmaker_place(tracks, names):
                                     "strike": fnum(m.get("floor_strike"), None),
                                     "spot_z": None if z is None else round(z, 2),
                                     **({"spot_z_usd": round(zu, 2)} if zu is not None else {}),
-                                    **({"jump_z": round(zj, 2)} if zj is not None else {}),
                                     **({"kalshi_z": round(zk, 2)} if zk is not None else {}),
                                     **({"wx_z": round(zw, 2), "wx_age_s": round(wx_age)} if zw is not None else {})}
                 tr["peak_open_cost"] = round(max(tr["peak_open_cost"], sum(o["cost"] for o in tr["orders"].values())), 6)
@@ -3540,8 +3511,7 @@ KMAKER_FAST = {"kc_maker_fxmetal": os.path.join(STATE, "kfx_fast", "pending.json
                "kc_maker_temp_slow": os.path.join(STATE, "kfx_fast", "pending_temp_slow.json"),
                # 8 Dec, Jan: a 90c, 10-minute card that looks fast = kc_maker_safe_usd_10m at the real bot's speed
                "kc_maker_safe_usd_10m_fast": os.path.join(STATE, "kfx_fast", "pending_10m.json"),
-               "kc_maker_mid_10m_fast": os.path.join(STATE, "kfx_fast", "pending_mid10m.json"),   # 8 Dec, Jan: mid_fast at 90c, 10 min
-               "kc_maker_jump": os.path.join(STATE, "kfx_fast", "pending_jump.json")}   # 24 Dec, Jan: "Båda", backtest/kjump.md
+               "kc_maker_mid_10m_fast": os.path.join(STATE, "kfx_fast", "pending_mid10m.json")}   # 8 Dec, Jan: mid_fast at 90c, 10 min
 KMAKER_FAST_ALIVE_MIN = 20
 
 
