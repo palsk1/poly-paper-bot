@@ -152988,3 +152988,4 @@
 {"minutes_left": 1.71, "price": 0.966, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC240300-00", "track": "kc_maker", "ts": "2026-12-24T07:58:21Z", "type": "kmaker_order"}
 {"minutes_left": 1.71, "price": 0.966, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC240300-00", "track": "kc_maker_safe", "ts": "2026-12-24T07:58:22Z", "type": "kmaker_order"}
 {"minutes_left": 1.71, "price": 0.966, "queue": 0, "shares": 2, "side": "yes", "ticker": "KXXRP15M-26DEC240300-00", "track": "kc_maker_pct", "ts": "2026-12-24T07:58:22Z", "type": "kmaker_order"}
+{"filled": 2.46, "price": 0.97, "side": "no", "through": true, "ticker": "KXGOLDH-26DEC2403-T3663.99", "track": "kalshi_patient", "ts": "2026-12-24T08:01:42Z", "type": "kpatient_fill"}
