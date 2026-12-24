@@ -134,7 +134,7 @@ def tape_one(m):
     return m["t"], {"c": cs, "tr": tr, "full": done, "p": path}
 
 
-def tapes(rx, budget_min=100):
+def tapes(rx, budget_min=52):
     have, t0 = rj(LIST, {})["markets"], time.time()
     by = collections.defaultdict(list)
     for m in have.values():
