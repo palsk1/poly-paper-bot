@@ -10,7 +10,8 @@ import math
 import pickle
 import sys
 
-RATE = 0.07                 # Polymarket's old crypto fee; since the move the site lists 0.01. The dearer one is used.
+RATE = 0.07                 # Polymarket's crypto fee until 20 Nov 2026; 0.01 from 21 Nov (our own bot noted the rate on every bet)
+FEE_CUT = 1795219200        # 21 Nov 2026 00:00 UTC
 
 
 def results():
@@ -18,7 +19,7 @@ def results():
     return {s: float(m["p"][0]) > 0.5 for s, m in r.items() if m["closed"] and len(m["p"]) == 2 and max(map(float, m["p"])) > 0.99}
 
 
-def bets(rows, need=0.05, looks=2, lag=1, late=0, rate=RATE, usd=20, gap=95, coins=("BTC", "ETH"), res=None, minsize=5):
+def bets(rows, need=0.05, looks=2, lag=1, late=0, given=RATE, usd=20, gap=95, coins=("BTC", "ETH"), res=None, minsize=5):
     """late = buy that many looks after the signal, at the offer standing then (its size too)."""
     by = collections.defaultdict(list)
     for r in rows:
@@ -30,6 +31,7 @@ def bets(rows, need=0.05, looks=2, lag=1, late=0, rate=RATE, usd=20, gap=95, coi
         won = res.get(s) if res is not None else v[0][9]
         for side in ("yes", "no"):
             run, prev = 0, None
+            rate = given if given is not None else 0.07 if v[0][1] < FEE_CUT else 0.01
             for i, r in enumerate(v):
                 fr = r[12][lag] if side == "yes" else 1 - r[12][lag]
                 q = r[8] if side == "yes" else [[1 - b[0], b[1]] for b in r[7]]
@@ -80,12 +82,12 @@ if __name__ == "__main__":
     for f in sys.argv[2:]:
         rows += pickle.load(open(f, "rb"))
     rs = results() if sys.argv[1] == "pres" else None
-    for rate in (0.07, 0.01):
-        b, no = bets(rows, res=rs, rate=rate)
+    for rate in (0.07, 0.01, None):
+        b, no = bets(rows, res=rs, given=rate)
         print("fee rate", rate, "no result for", no)
         line(b, "rule 1"); line(worse(b, 0.01), "  1c worse")
         for late in (1, 2):
-            line(bets(rows, res=rs, rate=rate, late=late)[0], f"  bought {late} look(s) later")
+            line(bets(rows, res=rs, given=rate, late=late)[0], f"  bought {late} look(s) later")
         h = sorted({o["ev"] for o in b})
         if h:
             m = h[len(h) // 2]

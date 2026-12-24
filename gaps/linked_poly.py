@@ -95,13 +95,15 @@ def build(a, b, out):
                 g[m["open"]] = m["strike"] / (sum(x) / 2)
         ks = sorted(g)
         basis[c] = {k: median(g[x] for x in ks[max(0, i - 11):i + 1]) for i, k in enumerate(ks)}
-    kb, rows = {}, []
+    kb, rows, lastk = {}, [], {}       # lastk: second of the last Kalshi read of a round = before Polymarket's books were asked for
     files = [f for f in sorted(glob.glob("bt_cache/rec_linked/*.gz")) if a <= f.split("rec-")[1][:8] <= b]
     for f in files:
         pol = []
         for ln in gzip.open(f, "rt"):
             x = json.loads(ln)
             if x["k"] == "kbook":
+                if x.get("rt") is not None:
+                    lastk[x["t"]] = max(lastk.get(x["t"], 0), x["t"] + x["rt"])
                 p = parse(x["tk"])
                 if p and p[1] == "D" and p[3][0] == "T":
                     kb.setdefault((p[0], p[2]), collections.defaultdict(dict))[float(p[3][1:])][x["t"]] = (
@@ -128,7 +130,11 @@ def build(a, b, out):
             if not 0 <= tp - t <= 58:
                 continue
             fs = []
-            for lag in LAGS:
+            # TRAP (second helper): the recorder stamps a Polymarket book when the whole batch is back, up to 23 s after it was
+            # really read (middle 4 s). Binance "3 s before the stamp" can be later than the book = a peek at the future.
+            # The last entry uses only what was known before the batch was asked for.
+            safe = lastk.get(t)
+            for lag in LAGS + ((tp - safe,) if safe and safe <= tp else ()):
                 now = sec(c, tp - lag + 1)
                 rs = []
                 for s, h in kb[c, cl].items():
@@ -141,9 +147,9 @@ def build(a, b, out):
                 v = fair(rs, k * bs)
                 if v is not None:
                     fs.append(v)
-            if len(fs) < len(LAGS):
+            if len(fs) < len(LAGS) + (1 if safe and safe <= tp else 0):
                 continue
-            rows.append((c, cl, t, kind, k, fs[0], fs[0], x["b"][:3], x["a"][:3], end >= k if ud else end > k, x["s"], x.get("rt"), fs))
+            rows.append((c, cl, t, kind, k, fs[0], fs[0], x["b"][:3], x["a"][:3], end >= k if ud else end > k, x["s"], x.get("rt"), fs, tp - safe if safe and safe <= tp else None))
         for key in [q for q in kb if q[1] < int(dt.datetime.strptime(f.split("rec-")[1][:11], "%Y%m%d-%H").replace(tzinfo=dt.timezone.utc).timestamp())]:
             del kb[key]
     pickle.dump(rows, open(out, "wb"))

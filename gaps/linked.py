@@ -110,10 +110,10 @@ def rungs(series, close):
     return []
 
 
-def htape(coin, days="91"):
+def htape(coin, days="91", skip="0"):          # skip = leave out the newest <skip> days
     s15, sd = f"KX{coin}15M", f"KX{coin}D"
     now = int(time.time())
-    end = now // 3600 * 3600 - 3600
+    end = now // 3600 * 3600 - 3600 - int(skip) * 86400
     t0 = max(end - int(days) * 86400, 1790208000)
     ws = {}
     for a in range(t0, end + 1, 5 * 86400):
