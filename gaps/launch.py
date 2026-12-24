@@ -146,6 +146,34 @@ def books():
     print("books", len(out), "of", len(ms))
 
 
+KSER = ("KXTOKENLAUNCH KXTOKENLAUNCHUNIT KXTOKENLAUNCHINFINEX KXTOKENLAUNCHOPENSEA KXTOKENLAUNCHVENTUALS KXTOKENLAUNCHABSTRACT KXTOKENLAUNCHAXIOM "
+        "KXAIRDROPMONAD KXAIRDROPPUMPFUN KXAIRDROPMEGA KXAIRDROPQ KXAIRDROPHYPE KXNEWCOINLAUNCH").split()
+
+
+def kalshi():
+    """Kalshi's few launch / airdrop date markets: hourly real bid / ask, for the same rule as a check on a second site."""
+    import dates
+    import kmentions as km
+    ms = {}
+    for s in KSER:
+        try:
+            r = km.series_markets(s)
+            ms.update(r[1])
+            print(s, len(r[1]), "settled", flush=True)
+        except Exception as e:
+            print(s, "failed", repr(e)[:150])
+    dates.LIFE = 400 * 86400
+    out = {}
+    for m in ms.values():
+        try:
+            out[m["t"]] = dates.tape_one(m)[1]["c"]
+        except Exception as e:
+            print(m["t"], repr(e)[:100])
+    wj("kalshi", {"m": ms, "c": out})
+    for m in ms.values():
+        print({k: m.get(k) for k in ("t", "q", "w", "res", "vol")}, len(out.get(m["t"]) or []))
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
-    {"list": list_, "tapes": tapes, "books": books}[a[0]](*a[1:])
+    {"list": list_, "tapes": tapes, "books": books, "kalshi": kalshi}[a[0]](*a[1:])
