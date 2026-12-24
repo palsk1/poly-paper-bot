@@ -33,7 +33,7 @@ def games(sport):
     out.sort(key=lambda g: g["t0"])
     return out
 
-CUT = {"nba": "2026-03-26", "ncaamb": "2026-02-21", "nhl": "2026-04-05", "nfl": "2026-09-20", "ncaaf": "2026-10-03"}   # sealed from here on
+CUT = {"nba": "2026-03-26", "ncaamb": "2026-02-21", "nhl": "2026-04-05", "nfl": "2026-09-20", "ncaaf": "2026-10-03", "ncaawb": "2026-02-28", "wnba": "2026-08-07"}   # sealed from here on
 def cut(gs, sport): return time.mktime(time.strptime(CUT[sport], "%Y-%m-%d")) - time.timezone if sport in CUT else gs[len(gs) * 2 // 3]["t0"]
 if __name__ == "__main__":
     for s in ("nba", "nhl", "nfl", "ncaaf"):
