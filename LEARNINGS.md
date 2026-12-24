@@ -15,6 +15,18 @@ Deeper detail: every idea tried is in `backtest/ledger.md` (kept by `exam.py`), 
 bot runs on GitHub; three real-money bots sit on Jan's AWS server (Kalshi bid running, soccer draws and the speed bot
 stopped by their loss caps); the combo "house" listener runs on paper on its own AWS box; a speed-check box runs too.
 
+## Why the real Kalshi crypto bid went flat after 7 Dec (23 Dec)
+
+`kjump.py`, `backtest/kjump.md` (Jan: "find some improvement"). Real bot: 3 lost of 2,152 bought bids to 6 Dec, then 17 of
+2,399, about $0. The start was better than normal (about 1 in 172 is usual), but 7-23 Dec is also the worst stretch of the
+rule in five months of old rounds, so neither "a bot fault" nor "plain normal luck" explains it. Wins are half as big as
+in Aug-Sep. About 60 rule changes tried: none beats today's rule in every period. Two leads: **(1) add NEAR and
+Zcash** (picked 27 Nov, "Looks real" on the unseen days since: +$0.41 per $100, 1,094 bids, 3 lost; about +$1 a day at $6
+bids); **(2) a cushion on the jumpier of the last 10 minutes and the last hour, bar 1.8** (+$1.36 a day more in the
+replay, found by looking, needs a paper card). **Jan, 24 Dec: NEAR and Zcash stay on paper** (`kc_maker_safe_usd_new`
+keeps testing), the gain isn't worth the risk. The real bot is unchanged; the cushion runs as paper card
+`kc_maker_jump` since 24 Dec, first look about 10 Jan.
+
 ## The goal
 
 - Until **1 Jan 2027** this is a test: paper money, plus tiny real-money bots to see if real fills match paper.
