@@ -279,6 +279,32 @@ def rain():
     save("rain", box)
 
 
+def own_push():
+    """gap-store was full on 24 Dec (950 files): the last fetches go to this dig's own release, tag gap-temp-store."""
+    subprocess.run([sys.executable, "store.py", "push", D], env=dict(os.environ, STORE_TAG="gap-temp-store"), check=False)
+
+
+def only(prefix):
+    """Leave only this run's new files in the folder, so the own release doesn't copy the shared one."""
+    for f in os.listdir(D):
+        if not f.startswith(prefix):
+            os.remove(f"{D}/{f}")
+
+
+def rsealed():
+    rtapes("sealed")
+    only("rt_sealed")
+    own_push()
+
+
+def ssealed(part="1", of="2", minutes="170"):
+    stapes(part, of, minutes)
+    box = {f[3:13]: load(f[:-8]) for f in sorted(os.listdir(D)) if f.startswith("sk_") and dt.date.fromisoformat(f[3:13]).toordinal() % int(of) == int(part)}
+    save(f"sd_{part}of{of}", box)
+    only("sd_")
+    own_push()
+
+
 def rtapes(which="pick"):
     """KXRAIN (22 cities, closes at local standard midnight whatever happens): 1-minute quotes and trades of the last 20 hours, every market."""
     w = wx()
