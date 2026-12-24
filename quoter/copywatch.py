@@ -385,8 +385,9 @@ async def watch(mins, who=None):
         ws = {a[:8]: a for a in who.split(",")}
     elif who:
         c = collections.Counter()
-        for off in range(0, 2000, 500):
-            q = sc.http("GET", f"https://data-api.polymarket.com/v2/trades?limit=500&offset={off}") or {}
+        for _ in range(6):                                        # the newest 200 trades of the whole site, a few times
+            q = sc.http("GET", "https://data-api.polymarket.com/v2/trades?limit=200") or {}
+            time.sleep(2)
             for x in q.get("data", []):
                 if "updown" not in str(x.get("slug")):
                     c[str(x.get("proxy_wallet")).lower()] += float(x.get("size") or 0) * float(x.get("price") or 0)
