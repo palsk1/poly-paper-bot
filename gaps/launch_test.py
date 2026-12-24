@@ -82,6 +82,8 @@ def load(sealed=False, with_open=False):
         if (e["open"] >= C[e["fam"]]) != sealed:
             continue
         for m in e["m"]:
+            if e["fam"] == "date" and " not " in m["question"].lower():
+                continue
             fin = None
             if m.get("closed"):
                 o = [float(x) for x in json.loads(m.get("outcomePrices") or "[]")]
@@ -98,6 +100,42 @@ def load(sealed=False, with_open=False):
                         "open": T(m.get("acceptingOrdersTimestamp") or m.get("startDate") or m.get("createdAt")),
                         "closed_t": T(m.get("closedTime")) or T(m.get("endDate")), "end": T(m.get("endDate")), "tr": tr, "cut": x["cut"]})
     return out
+
+
+MON = {m: i + 1 for i, m in enumerate(("jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"))}
+
+
+def deadline(k):
+    """The promised last moment, read from the question (the site's own end date is often years later). End of that day, 05:00 UTC."""
+    q = k["q"].lower().replace("?", " ")
+    y0 = time.gmtime(k["open"]).tm_year
+    mm = r"(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*"
+    end = lambda y, m, d: calendar.timegm((y, m, d, 0, 0, 0)) + DAY + 5 * 3600
+
+    def yr(m, d, y):
+        if y:
+            return end(int(y), m, d)
+        t = end(y0, m, d)
+        return t if t > k["open"] + 5 * DAY else end(y0 + 1, m, d)
+    x = re.search(r"\bq([1-4])\s*(20\d\d)?", q)
+    if x:
+        m = int(x.group(1)) * 3
+        return yr(m, calendar.monthrange(y0, m)[1], x.group(2))
+    x = re.search(rf"(by|before|until|on)\s+{mm}\.?\s*(\d{{1,2}})(?:st|nd|rd|th)?\b(?:,?\s*(20\d\d))?", q)
+    if x:
+        t = yr(MON[x.group(2)], int(x.group(3)), x.group(4))
+        return t - DAY if x.group(1) == "before" else t
+    x = re.search(rf"(by|before|in)\s+(?:the end of )?{mm}\b\s*(20\d\d)?", q)
+    if x:
+        m = MON[x.group(2)]
+        if x.group(1) == "before":
+            t = yr(m, 1, x.group(3))
+            return t - DAY
+        return yr(m, calendar.monthrange(y0, m)[1], x.group(3))
+    x = re.search(r"(in|by end of|before|by the end of|by)\s+(20\d\d)", q)
+    if x:
+        return end(int(x.group(2)) - (x.group(1) in ("before", "by")), 12, 31)
+    return None
 
 
 def last(k, t, fresh=2 * DAY):
@@ -149,7 +187,97 @@ def ev_eq(b):
     return sum(per100(v) for v in g.values()) / len(g) if g else 0, len(g)
 
 
+NOW = T("2026-12-24T00:00:00")
+RULE = dict(lo=.20, hi=.80, dmin=20, dmax=90)
+TRIES = 1000
+
+
+def dated(sealed, with_open=False):
+    """Launch / airdrop 'by a date' markets whose promised date has passed (so late Yes and No are counted alike)."""
+    K = [k for k in load(sealed, with_open) if k["fam"] == "date"]
+    for k in K:
+        k["dl"] = deadline(k)
+    return [k for k in K if k["dl"] and (with_open or (k["dl"] < NOW and k["yes"] is not None))]
+
+
+def first(K, lo, hi, dmin, dmax, no=True, step=DAY, extra=.01, W=DAY, minage=3600, fresh=2 * DAY):
+    """Look once a day from an hour after opening (or dmax days before the date); buy the first time Yes is at lo..hi."""
+    out = []
+    for k in K:
+        t = max(k["open"] + minage, k["dl"] - dmax * DAY)
+        while t < min(k["closed_t"] or NOW, k["dl"] - dmin * DAY):
+            p = last(k, t, fresh)
+            if p is not None and lo <= p < hi:
+                z = buy(k, t, not no, extra, W, pp=p)
+                if z:
+                    out.append(z)
+                    break
+            t += step
+    return out
+
+
+def pot(b, bank=300, size=25, room=True):
+    """A real pot: bets in time order, only free cash, at most what really traded on our side that day."""
+    b = sorted(b, key=lambda x: x["t"])
+    cash, op, pn, n, held, worst = bank, [], 0.0, 0, 0.0, {}
+    for x in b:
+        for o in list(op):
+            if o[0] <= x["t"]:
+                cash += o[1]
+                op.remove(o)
+        s = min(size, cash, x["room"] if room else 1e9)
+        if s < 5:
+            continue
+        r = s / x["cost"]
+        cash -= s
+        end = x["k"]["closed_t"] + DAY
+        op.append((end, x["pay"] * r))
+        g = x["pay"] * r - s
+        pn, n, held = pn + g, n + 1, held + s * (end - x["t"]) / DAY
+        d = time.strftime("%Y-%m-%d", time.gmtime(end - DAY))
+        worst[d] = worst.get(d, 0) + g
+    days = (max(x["k"]["closed_t"] for x in b) - b[0]["t"]) / DAY
+    return {"profit": pn, "bets": n, "days": days, "a_day": pn / days, "avg_out": held / days, "worst_day": min(worst.values())}
+
+
+def line(nm, b):
+    if not b:
+        return print("|", nm, "| 0 |")
+    b = sorted(b, key=lambda x: x["t"])
+    h = len(b) // 2
+    pr = {}
+    for x in b:
+        pr[x["ev"]] = pr.get(x["ev"], 0) + x["pay"] - x["cost"]
+    top = sorted(pr, key=lambda v: -pr[v])[:5]
+    f = lambda v: f"{'+' if v >= 0 else '-'}${abs(v):.2f}"
+    print(f"| {nm} | {len(b)} | {len(pr)} | {sum(x['pay'] > 0 for x in b)} | {f(per100(b))} | {f(per100(b[:h]))} | {f(per100(b[h:]))} | "
+          f"{f(per100([x for x in b if x['ev'] not in top]))} | {sum(x['days'] for x in b) / len(b):.0f} |")
+
+
+def run(sealed):
+    import exam
+    P = dated(False)
+    sets = [("picking dates", P)] + ([("sealed dates", dated(True))] if sealed else [])
+    if sealed:
+        sets.append(("all", P + sets[1][1]))
+    print("| what | bets | projects | won | per $100 | first half | second half | without best 5 projects | days held |\n|---|---|---|---|---|---|---|---|---|")
+    for nm, K in sets:
+        b = first(K, **RULE)
+        line(nm, b)
+        line(nm + ", 1c worse", first(K, **RULE, extra=.02))
+        line(nm + ", 3c worse", first(K, **RULE, extra=.04))
+        line(nm + ", Yes instead", first(K, **RULE, no=False))
+    for nm, K in sets:
+        b = first(K, **RULE)
+        print("\n" + nm, "pot $300:", {k: round(v, 2) for k, v in pot(b).items()})
+        c = exam.score(b, "coin launch dates: No", tries=TRIES, log=False, quiet=True)
+        print({k: c.get(k) for k in ("bets", "groups", "per100", "lo100", "hi100", "floor100", "verdict")})
+
+
 if __name__ == "__main__":
+    if sys.argv[1:2] == ["run"]:
+        run(sys.argv[2:3] == ["sealed"])
+        sys.exit()
     E = events()
     for f, c in cuts().items():
         x = [e for e in E if e["fam"] == f]
