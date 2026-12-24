@@ -673,12 +673,92 @@ def whole(addr, days=150):
             print("leaderboard failed", e)
 
 
+def sisters(n=40, at=0):
+    """Who else trades Bitcoin 5-minute rounds like the "_test_i086" bot? Looks for names like it in Polymarket's profile search,
+    then lists the busiest wallets of `n` rounds (ending at unix time `at`, 0 = now) with both sides of every trade, and how each works:
+    share of waiting orders, dollars, both sides, and whether it splits dollars into Up + Down before the round."""
+    n, at = int(n), int(at) or int(time.time()) // 300 * 300 - 900
+    for q in ("_test_i086", "_test_i", "_test_i08", "test_i086_e2", "_test_", "_e2_", "Repentant-Dealer-Gliding"):
+        try:
+            r = bot.http_json(f"{bot.GAMMA}/public-search", {"q": q, "search_profiles": "true", "limit_per_type": 50})
+            print("SEARCH", q, [(p.get("name"), p.get("pseudonym"), p.get("proxyWallet")) for p in (r.get("profiles") or [])][:50])
+        except Exception as e:
+            print("SEARCH", q, "failed", e)
+    slugs = [f"btc-updown-5m-{at - 300 * k}" for k in range(n)]
+    cids = {}
+    for i in range(0, n, 20):
+        for m in bot.envelope_rows(bot.http_json(f"{bot.GAMMA}/markets", {"slug": slugs[i:i + 20], "closed": "true", "limit": 100}), "markets", "data"):
+            cids[m["slug"]] = m["conditionId"]
+    print("rounds found:", len(cids), "of", n)
+
+    def tape(c, **extra):
+        rows, cur = [], None
+        for _ in range(120):
+            p = dict({"condition_id": c, "limit": 500}, **extra)
+            if cur:
+                p["cursor"] = cur
+            for k in range(3):
+                try:
+                    r = bot.http_json(f"{bot.DATA}/v2/trades", p)
+                    break
+                except Exception as e:
+                    r = None
+                    time.sleep(1 + k)
+            if r is None:
+                break
+            page = bot.envelope_rows(r, "data")
+            rows += page
+            cur = (r.get("pagination") or {}).get("next_cursor") if isinstance(r, dict) else None
+            if not page or not cur:
+                break
+        return rows
+    one = next(iter(cids.values()))
+    size = {}
+    for ex in ({}, {"taker_only": "false"}, {"takerOnly": "false"}):
+        got = tape(one, **ex)
+        size[str(ex)] = (len(got), ex)
+        print("trade list with", ex, len(got), "rows", json.dumps(got[:1])[:700])
+    best = max(size.values(), key=lambda x: x[0])[1]
+    W = collections.defaultdict(lambda: {"n": 0, "usd": 0.0, "rounds": set(), "name": "", "sides": set()})
+    with ThreadPoolExecutor(8) as ex:
+        for slug, rows in zip(cids, ex.map(lambda c: tape(c, **best), cids.values())):
+            for r in rows:
+                w = W[r.get("proxy_wallet")]
+                w["n"] += 1
+                w["usd"] += bot.fnum(r.get("size")) * bot.fnum(r.get("price"))
+                w["rounds"].add(slug)
+                w["sides"].add((r.get("outcome"), r.get("side")))
+                w["name"] = r.get("name") or w["name"]
+    print("wallets:", len(W), "names with test:", [(a, w["name"], w["n"]) for a, w in W.items() if "test" in w["name"].lower() or "_e2" in w["name"]])
+    top = sorted((a for a in W if len(W[a]["rounds"]) >= n * 0.5), key=lambda a: -W[a]["n"])[:150]
+    end = at + 300
+
+    def look(a):
+        try:
+            t = bot.envelope_rows(bot.http_json(f"{bot.DATA}/v2/activity", {"user": a, "limit": 500, "end": end}), "data")
+            s = bot.envelope_rows(bot.http_json(f"{bot.DATA}/v2/activity", {"user": a, "limit": 20, "type": "SPLIT", "end": end}), "data")
+        except Exception as e:
+            return a, None, str(e)[:80]
+        tr = [x for x in t if x.get("type") == "TRADE"]
+        fee = sum(abs(bot.fnum(x.get("usdc_size")) - bot.fnum(x.get("size")) * bot.fnum(x.get("price"))) > 0.0006 for x in tr)
+        s5 = [x for x in s if "updown-5m" in str(x.get("slug"))]
+        name = next((x.get("name") for x in t if x.get("name")), "")
+        lead = [int(str(x["slug"]).rsplit("-", 1)[1]) - int(bot.fnum(x["timestamp"])) for x in s5]
+        return a, {"name": name, "waiting": round(1 - fee / max(1, len(tr)), 2), "sells": sum(x.get("side") == "SELL" for x in tr), "trades": len(tr),
+                   "splits": [bot.fnum(x.get("usdc_size")) for x in s5][:4], "lead": lead[:4]}, None
+    with ThreadPoolExecutor(8) as ex:
+        for a, v, err in ex.map(look, top):
+            print("WALLET", a, len(W[a]["rounds"]), W[a]["n"], round(W[a]["usd"]), len(W[a]["sides"]), json.dumps(v) if v else err)
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "fetch"
     if cmd == "fetch":
         fetch(*sys.argv[2:])
     elif cmd == "fetch2":
         fetch2(*sys.argv[2:])
+    elif cmd == "sisters":
+        sisters(*sys.argv[2:])
     elif cmd == "whole":
         whole(*sys.argv[2:])
     elif cmd == "run":
