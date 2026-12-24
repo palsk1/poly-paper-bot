@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-24T11:44:06Z",
- "last_window": "2026-12-24T11:45:00Z",
- "looks": 57477,
+ "last_look": "2026-12-24T11:59:23Z",
+ "last_window": "2026-12-24T12:00:00Z",
+ "looks": 57502,
  "orders": {
   "KXAUDUSD15M-26DEC240600-30": {
    "ask": 0.98,
@@ -44,6 +44,27 @@
    "strike": 0.65146,
    "ticker": "KXAUDUSD15M-26DEC240645-30",
    "title": "AUD/USD price up in next 15 mins? (Target price: 0.65146)"
+  },
+  "KXAUDUSD15M-26DEC240700-30": {
+   "ask": 0.99,
+   "bid": 0.98,
+   "close": "2026-12-24T12:00:00Z",
+   "cost": 9.8,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.68,
+   "minutes_left": 4.84,
+   "outcome": "no",
+   "placed": "2026-12-24T11:55:12Z",
+   "price": 0.98,
+   "queue": 1095.0,
+   "series": "KXAUDUSD15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 0.65178,
+   "ticker": "KXAUDUSD15M-26DEC240700-30",
+   "title": "AUD/USD price up in next 15 mins? (Target price: 0.65178)"
   },
   "KXCOPPER15M-26DEC240515-15": {
    "ask": 0.99,
@@ -128,6 +149,27 @@
    "strike": 1.06853,
    "ticker": "KXEURUSD15M-26DEC240645-30",
    "title": "EUR/USD price up in next 15 mins? (Target price: 1.06853)"
+  },
+  "KXPLATINUM15M-26DEC240700-00": {
+   "ask": 0.99,
+   "bid": 0.98,
+   "close": "2026-12-24T12:00:00Z",
+   "cost": 9.8,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.41,
+   "minutes_left": 2.98,
+   "outcome": "no",
+   "placed": "2026-12-24T11:57:22Z",
+   "price": 0.98,
+   "queue": 1316.68,
+   "series": "KXPLATINUM15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 1392.65,
+   "ticker": "KXPLATINUM15M-26DEC240700-00",
+   "title": "Platinum price up in next 15 mins? (Target Price: $1,392.650)"
   },
   "KXSILVER15M-26DEC240615-15": {
    "ask": 0.987,
