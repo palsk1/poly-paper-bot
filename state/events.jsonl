@@ -152095,3 +152095,4 @@
 {"filled": 10.0, "pnl": 0.14, "price": 0.986, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC232200-00", "track": "kc_maker_mid_fast", "ts": "2026-12-24T03:02:35Z", "type": "kmaker_fill"}
 {"filled": 2.0, "pnl": 0.072, "price": 0.964, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC232200-00", "track": "kc_maker_pct", "ts": "2026-12-24T03:02:35Z", "type": "kmaker_fill"}
 {"pnl": -9.1, "price": 0.91, "shares": 10.0, "side": "no", "ticker": "KXNBAAST-26DEC23CHAORL-CHARKALKBRENNER11-4", "track": "kalshi_patient", "ts": "2026-12-24T03:02:37Z", "type": "kpatient_result"}
+{"cost": 3.7594, "title": "Will the price of Ethereum be between $1,400 and $1,500 on December 28?", "token": "1317973888062497747768298723544448054403975507785404654397407447048005879041", "track": "crypto_no", "ts": "2026-12-24T03:09:41Z", "type": "skip_no_cash"}
