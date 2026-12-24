@@ -41,5 +41,64 @@ def pick():
         L(f"in1 gap {a}-{b}", gmin=a, gmax=b)
 
 
+NFL = ("KXNFLRECYDS", "KXNFLRSHYDS", "KXNFLREC")
+A = dict(how="in1", h0=24, h1=3, lo=.25, hi=.90, gmin=.03, gmax=.10)
+B = dict(A, gmin=.02)
+
+
+def load_big(name):
+    out, lost = [], 0
+    for f in sorted(glob.glob(f"{gp.OUT}/b_{name}_*.json.gz")):
+        for t, m in gp.rj(f)["m"].items():
+            lost += m["miss"]
+            if not m["c"] or not m["full"] or m["miss"]:
+                continue
+            d = {"c": m["c"], "tr": m["tr"]}
+            props.fix_quotes(d)
+            out.append({"t": t, "s": m["s"], "f": props.fam(m["s"]), "ev": m["ev"], "S": m["S"], "res": m["res"], "w": m["w"],
+                        "open": m["open"], "close": m["close"], "c": d["c"], "tr": d["tr"]})
+    print(name, "markets", len(out), "games", len({r["ev"] for r in out}), "lost tapes left out", lost)
+    return out
+
+
+def merged(name):
+    """All markets of the three series on one side of the seal, each once."""
+    a = {r["t"]: r for r in load_big(name)}
+    for r in (gp.load_old() if name == "old" else load_new()):
+        if r["s"] in NFL:
+            a.setdefault(r["t"], r)
+    return list(a.values())
+
+
+def best_out(b, k=5):
+    g = collections.Counter()
+    for x in b:
+        g[x["ev"]] += x["pay"] - x["cost"]
+    top = {e for e, _ in g.most_common(k)}
+    return [x for x in b if x["ev"] not in top]
+
+
+def table(rows, name, R):
+    b = gp.sell(rows, **R)
+    print(gp.line(name, b))
+    print(gp.line(name + ", 1c worse", gp.sell(rows, **R, extra=.01)))
+    print(gp.line(name + ", without best 5 games", best_out(b)), flush=True)
+    return b
+
+
+def sealed():
+    old, new = merged("old"), merged("new")
+    print(gp.HEAD)
+    for n, R in (("A", A), ("B", B)):
+        table(old, f"{n} picking", R)
+        b = table(new, f"{n} sealed", R)
+        table(old + new, f"{n} all", R)
+        for s in NFL:
+            print(gp.line(f"{n} sealed {s}", [x for x in b if x["s"] == s]))
+    pas = [r for r in load_new() if r["s"].startswith("KXNFLPASS")]
+    print(gp.line("A sealed, passing (extra)", gp.sell(pas, **A)))
+    print(gp.line("A sealed, all prices (extra)", gp.sell(new, **dict(A, lo=.03, hi=.97))))
+
+
 if __name__ == "__main__":
     globals()[sys.argv[1]](*sys.argv[2:])

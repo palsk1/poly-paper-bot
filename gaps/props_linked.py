@@ -21,7 +21,7 @@ def games(kind):
             m["q"] = {c[0]: (c[1], c[2]) for c in d["c"] if c[1] is not None and c[2] is not None and 0 < c[1] < c[2] < 1}
             m["tr"] = d["tr"]
             w = m["w"]
-            x = re.search(r"([\d.]+)", w.split(" over ")[-1] if " over " in w else w[5:])
+            x = re.search(r"(\d+(?:\.\d+)?)", w.split(" over ")[-1] if " over " in w else w[5:])
             m["line"] = float(x.group(1)) if x else None
             if m["line"] is not None and m["line"] == int(m["line"]):
                 m["line"] -= 0.5
