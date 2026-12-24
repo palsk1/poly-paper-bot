@@ -153930,3 +153930,11 @@
 {"kind": "other", "price": 0.961, "shares": 10, "side": "no", "ticker": "KXCONGRESSTRADES-25-SCOL", "track": "kalshi_patient", "ts": "2026-12-24T16:26:49Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.91, "shares": 10, "side": "yes", "ticker": "KXNFL2HTOTAL-26DEC25BUFDEN-15", "track": "kalshi_patient", "ts": "2026-12-24T16:26:49Z", "type": "kpatient_order"}
 {"filled": 10.0, "price": 0.91, "side": "no", "through": true, "ticker": "KXBRENTW-26DEC2417-T88.99", "track": "kalshi_patient", "ts": "2026-12-24T16:32:22Z", "type": "kpatient_fill"}
+{"fee": 0.0623, "outcome": "UNLV", "price": 0.53, "shares": 5, "title": "Spread: UNLV (-3.5)", "token": "586733609545070755874254859043627472556977489906078919793820165142046834688", "track": "w_0x448861", "ts": "2026-12-24T16:42:27Z", "type": "paper_buy"}
+{"fee": 0.0623, "outcome": "UNLV", "price": 0.53, "shares": 5, "title": "Spread: UNLV (-3.5)", "token": "586733609545070755874254859043627472556977489906078919793820165142046834688", "track": "wb_0x448861", "ts": "2026-12-24T16:42:27Z", "type": "paper_buy"}
+{"minutes_left": 1.35, "price": 0.97, "queue": 6823.65, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC241145-45", "track": "kc_maker", "ts": "2026-12-24T16:43:39Z", "type": "kmaker_order"}
+{"minutes_left": 1.35, "price": 0.97, "queue": 6823.65, "shares": 2, "side": "yes", "ticker": "KXBTC15M-26DEC241145-45", "track": "kc_maker_pct", "ts": "2026-12-24T16:43:39Z", "type": "kmaker_order"}
+{"minutes_left": 1.35, "price": 0.995, "queue": 0, "shares": 10, "side": "no", "ticker": "KXDOGE15M-26DEC241145-45", "track": "kc_maker", "ts": "2026-12-24T16:43:40Z", "type": "kmaker_order"}
+{"minutes_left": 1.35, "price": 0.995, "queue": 0, "shares": 10, "side": "no", "ticker": "KXDOGE15M-26DEC241145-45", "track": "kc_maker_mid", "ts": "2026-12-24T16:43:40Z", "type": "kmaker_order"}
+{"minutes_left": 1.35, "price": 0.995, "queue": 0, "shares": 2, "side": "no", "ticker": "KXDOGE15M-26DEC241145-45", "track": "kc_maker_pct", "ts": "2026-12-24T16:43:40Z", "type": "kmaker_order"}
+{"pnl": 0.9, "price": 0.91, "shares": 10.0, "side": "no", "ticker": "KXBOXING-26DEC24CONCEIVILLAV-VILLAV", "track": "kalshi_patient", "ts": "2026-12-24T16:43:45Z", "type": "kpatient_result"}
