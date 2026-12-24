@@ -1,8 +1,8 @@
-import sys,bisect; sys.path.insert(0,'.')
+import sys,bisect; sys.path.insert(0,'.'); D=sys.argv[1]   # folder with p1b.pkl p2b.pkl sb.pkl (linked_poly build, three date ranges) and raw.pkl (linked_raw.py)
 from gaps.linked_r1 import *
 a=[]
-for f in('p1','p2','s'): a+=[r for r in pickle.load(open(f'/tmp/lk/{f}b.pkl','rb')) if len(r[12])==4 and r[3]=='hour']
-rs=results(); KR,PR,BK,T=pickle.load(open('/tmp/lk/raw.pkl','rb')); TS=sorted(T)
+for f in('p1','p2','s'): a+=[r for r in pickle.load(open(f'{D}/{f}b.pkl','rb')) if len(r[12])==4 and r[3]=='hour']
+rs=results(); KR,PR,BK,T=pickle.load(open(D+'/raw.pkl','rb')); TS=sorted(T)
 fe=lambda e:.07 if e<FEE_CUT else .01
 def later(b,k):
     out=[];gone=0;same=0;lim=[]

@@ -61,14 +61,17 @@ Picking dates only; the sealed dates were not opened because every version loses
 | the same, 1 second or more late | | near the start price, 3c under, 2 s | -$5.42 or worse | -$9.50 |
 | Polymarket hourly ladder | Kalshi hourly ladder | 5c under, 5 s | -$0.79 | -$10.62 |
 | Polymarket 1-hour up / down | Kalshi hourly ladder | 5c under, 3 s | -$5.65 | -$14.85 |
-BTCROW
+
+Bitcoin on the Kalshi ladder was only checked on 10 to 23 Nov (305 hours; each hour has thousands of trades to fetch).
+Same story: buying or waiting at a price from the very same second looks good (up to +$21 per $100), two seconds later
+every one of the 16 versions loses (-$1.15 to -$5.95). Nobody gets the very same second, so this is a pure speed race.
 
 Our price itself is good: on 2,830 checks it forecasts as well as the last Polymarket trade (both are right on average to
 a cent or two). But people sell into our bid just after Bitcoin moved, before our price has moved.
 
 ## Versions tried
-About 200 by the first helper, about 120 by me: 3 fee settings, 4 ways to time Binance, one or two looks, 2 delays, 64
-waiting versions on Kalshi, 25 on Polymarket and the cuts by price, coin and reading time. About 320 in all.
+About 200 by the first helper, about 170 by me: 3 fee settings, 4 ways to time Binance, one or two looks, 2 delays, 128
+versions on Kalshi's ladder, 25 on Polymarket and the cuts by price, coin and reading time. About 370 in all.
 
 ## Traps
 - **The recorder's time stamp on Polymarket books is late.** It is written when the whole batch is back, 0 to 23 seconds
@@ -81,7 +84,7 @@ waiting versions on Kalshi, 25 on Polymarket and the cuts by price, coin and rea
 
 ## Run again
 `python3 -m gaps.linked_rec extract 20261108 20261224 bt_cache/rec_linked`, `python3 -m gaps.linked_poly build <from> <to> x.pkl`,
-`python3 -m gaps.linked_r1 pres x.pkl`, `python3 gaps/linked_raw.py` then `python3 gaps/linked_delay.py`,
+`python3 -m gaps.linked_r1 pres x.pkl`, `python3 gaps/linked_raw.py <folder>` then `python3 gaps/linked_delay.py <folder>`,
 `python3 -m gaps.linked_wait ladder|ud1h 20261110 20261208 5,8`, `python3 -m gaps.linked_sim pick ETH`,
 `python3 -m gaps.linked_books bt_cache/rec_linked`, `python3 -m gaps.linked_live a|b <live file>`.
 Data: `bt_cache/gap_linked` in release gap-store, plus `bt_cache/kc` and `bt_cache/nf/kwarn`.
