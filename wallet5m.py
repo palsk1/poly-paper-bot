@@ -596,12 +596,91 @@ def speed(say=print, lag=3):
                 f"{len(keep):,} of {len(rows):,} fills, {100 * (p - c) / c:+.2f} per $100 (${p - c:+,.0f})")
 
 
+# ================================================================ any wallet, whole life, sells and splits too (24 Dec 2026)
+def whole(addr, days=150):
+    """Every buy, sell, split, merge, redeem and reward of one wallet, asked per 6 hours side by side (a plain
+    page-by-page read stops at ~200,000 rows and takes far longer), plus the result of every crypto window it touched.
+    Saves bt_cache/w5w/<first 10 of address>.json.gz: {"acts": [[time, type, slug, outcome, side, price, shares, dollars, tx]], "res": {slug: 1 if Up won else 0}}."""
+    addr, now, step = addr.lower(), int(time.time()), 21600
+    t0 = time.time()
+
+    def read(a, b, **extra):
+        out, cur = [], None
+        while True:
+            p = dict({"user": addr, "limit": 500, "start": a, "end": b}, **extra)
+            if cur:
+                p["cursor"] = cur
+            for k in range(4):
+                try:
+                    res = bot.http_json(f"{bot.DATA}/v2/activity", p)
+                    break
+                except Exception as e:
+                    err = e
+                    time.sleep(1 + 2 * k)
+            else:
+                print("  gave up on", a, err)
+                return out, False
+            rows = bot.envelope_rows(res, "data")
+            out += rows
+            cur = (res.get("pagination") or {}).get("next_cursor") if isinstance(res, dict) else None
+            if not rows or not cur:
+                return out, True
+    first = bot.envelope_rows(bot.http_json(f"{bot.DATA}/v2/activity", {"user": addr, "limit": 5}), "data")
+    print("newest row:", json.dumps(first[:1])[:900])
+    end = int(bot.fnum(first[0]["timestamp"])) + 1
+    chk = bot.envelope_rows(bot.http_json(f"{bot.DATA}/v2/activity", {"user": addr, "limit": 500, "start": end - 90000, "end": end - 86400}), "data")
+    span = [bot.fnum(r["timestamp"]) - end for r in chk]
+    print("start/end respected:", bool(span) and min(span) >= -90001 and max(span) <= -86399, len(chk), min(span, default=None), max(span, default=None))
+    jobs = [(a, a + step - 1) for a in range((now - int(days) * 86400) // step * step, end + 1, step)]
+    acts, bad = {}, 0
+    with ThreadPoolExecutor(12) as ex:
+        for rows, ok in ex.map(lambda j: read(*j), jobs):
+            bad += not ok
+            for i, r in enumerate(rows):
+                row = [int(bot.fnum(r.get("timestamp"))), r.get("type"), r.get("slug"), r.get("outcome"), r.get("side"), bot.fnum(r.get("price")),
+                       bot.fnum(r.get("size")), bot.fnum(r.get("usdc_size")), r.get("transaction_hash")]
+                acts[(json.dumps(row), r.get("id") or r.get("log_index") or 0)] = row
+    acts = sorted(acts.values(), key=lambda r: r[0])
+    print(f"{len(acts)} rows, {bad} pieces failed, {time.time() - t0:.0f}s", collections.Counter(r[1] for r in acts))
+    for typ in sorted({str(r[1]) for r in acts}):
+        print("  sample", [r for r in acts if str(r[1]) == typ][-1])
+    slugs = sorted({r[2] for r in acts if r[2] and "-updown-" in r[2]})
+    print("windows:", len(slugs), collections.Counter("-".join(s.split("-")[:3]) for s in slugs))
+    res = {}
+
+    def batch(chunk):
+        for k in range(4):
+            try:
+                return bot.envelope_rows(bot.http_json(f"{bot.GAMMA}/markets", {"slug": chunk, "closed": "true", "limit": 100}), "markets", "data")
+            except Exception:
+                time.sleep(1 + 2 * k)
+        return []
+    with ThreadPoolExecutor(12) as ex:
+        for rows in ex.map(batch, [slugs[i:i + 20] for i in range(0, len(slugs), 20)]):
+            for m in rows:
+                names, prices = json.loads(m.get("outcomes") or "[]"), [float(x) for x in json.loads(m.get("outcomePrices") or "[]")]
+                if sorted(prices) == [0.0, 1.0] and "Up" in names:
+                    res[m["slug"]] = int(prices[names.index("Up")])
+    d = os.path.join(bot.ROOT, "bt_cache", "w5w")
+    os.makedirs(d, exist_ok=True)
+    with gzip.open(os.path.join(d, addr[:10] + ".json.gz"), "wt") as fh:
+        json.dump({"addr": addr, "acts": acts, "res": res}, fh)
+    print(f"results {len(res)} of {len(slugs)}, done in {time.time() - t0:.0f}s")
+    for period in ("ALL", "MONTH"):
+        try:
+            print("leaderboard", period, json.dumps(bot.http_json(f"{bot.DATA}/v2/leaderboard", {"user": addr, "timePeriod": period, "category": "OVERALL"}))[:500])
+        except Exception as e:
+            print("leaderboard failed", e)
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "fetch"
     if cmd == "fetch":
         fetch(*sys.argv[2:])
     elif cmd == "fetch2":
         fetch2(*sys.argv[2:])
+    elif cmd == "whole":
+        whole(*sys.argv[2:])
     elif cmd == "run":
         run()
     elif cmd == "speed":
