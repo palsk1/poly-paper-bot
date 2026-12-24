@@ -154344,3 +154344,8 @@
 {"pnl": 0.9, "price": 0.91, "shares": 10.0, "side": "yes", "ticker": "KXGOLDW-26DEC2413-T3542.99", "track": "kalshi_patient", "ts": "2026-12-24T18:51:54Z", "type": "kpatient_result"}
 {"fee": 0.0481, "outcome": "Paul", "price": 0.74, "shares": 5, "title": "Boxing: Jake Paul vs. C\u00e9dric Doumb\u00e9", "token": "778850642613670749811392627140203573099833331751499501491304721096778973184", "track": "w_rabbitfoot1", "ts": "2026-12-24T18:52:40Z", "type": "paper_buy"}
 {"fee": 0.0481, "outcome": "Paul", "price": 0.74, "shares": 5, "title": "Boxing: Jake Paul vs. C\u00e9dric Doumb\u00e9", "token": "778850642613670749811392627140203573099833331751499501491304721096778973184", "track": "wb_rabbitfoot1", "ts": "2026-12-24T18:52:40Z", "type": "paper_buy"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXUSDJPY15M-26DEC241400-30", "track": "kc_maker_fxmetal", "ts": "2026-12-24T19:02:24Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXUSDJPY15M-26DEC241400-30", "track": "kc_maker_fxmetal_nolast", "ts": "2026-12-24T19:02:24Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXUSDJPY15M-26DEC241400-30", "track": "kc_maker_fxmetal_nosmall", "ts": "2026-12-24T19:02:24Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXUSDJPY15M-26DEC241400-30", "track": "kc_maker_fxmetal_core", "ts": "2026-12-24T19:02:24Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.6, "price": 0.935, "side": "no", "through": false, "ticker": "KXNATGAS15M-26DEC241400-00", "track": "kc_take_natgas", "ts": "2026-12-24T19:02:24Z", "type": "kmaker_fill"}
