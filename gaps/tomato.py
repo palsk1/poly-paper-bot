@@ -180,6 +180,9 @@ def peek2():
     W = "https://en.wikipedia.org/w/api.php?format=json&formatversion=2&action=query&"
     for f in ("Superman 2025 film", "Avengers: Doomsday film", "Klara and the Sun film", "Mickey 17 film"):
         r = json.loads(web(W + "list=search&srlimit=3&srsearch=" + urllib.parse.quote(f)))
+        if "query" not in r:
+            print(json.dumps(r)[:600])
+            continue
         t = [x["title"] for x in r["query"]["search"]]
         print("\nSEARCH", f, t)
         r = json.loads(web(W + "prop=revisions&rvprop=content|timestamp&rvslots=main&titles=" + urllib.parse.quote(t[0])))
