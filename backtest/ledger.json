@@ -5426,6 +5426,32 @@
    "verdict": "Ahead, but could be luck",
    "status": "dropped (gone within seconds)",
    "src": "gaps/linked*.py"
+  },
+  {
+   "id": "gap_soccer_draw_full",
+   "date": "2026-12-24",
+   "what": "soccer draw at 15-50c a day before, every Polymarket game (24,104 bets, 2c extra)",
+   "tries": 10,
+   "bets": 24104,
+   "groups": 24104,
+   "per100": -10.17,
+   "floor100": null,
+   "verdict": "Losing",
+   "status": "dropped (old list leaked the result)",
+   "src": "gaps/draws.py"
+  },
+  {
+   "id": "gap_basket_ringer",
+   "date": "2026-12-24",
+   "what": "late basketball bid, everything bad at once (2 min old score, late bid, last in line)",
+   "tries": 250,
+   "bets": null,
+   "groups": null,
+   "per100": 1.11,
+   "floor100": null,
+   "verdict": "Ahead, but could be luck",
+   "status": "open (live recording 25 Dec)",
+   "src": "gaps/ringer.py"
   }
  ]
 }

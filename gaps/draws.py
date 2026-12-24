@@ -149,16 +149,23 @@ def score():
     G = games(); P = {}
     for f in glob.glob(DIR + "/h_*.json.gz"):
         P.update(json.load(gzip.open(f, "rt")))
+    for v in P.values():        # TRAP: the last point of every series is the FINAL result (1.00 or 0.00), stamped up to 12 h before the kick-off
+        v["p"] = v["p"][:-1]
+    fine = {s: v for s, v in P.items() if v["how"] == "h"}      # older games only have a price every 3 or 12 hours
     print("games", len(G), "with prices", sum(1 for s in G if P.get(s, {}).get("p")), "how", collections.Counter(v["how"] for v in P.values()))
     hd = "| | Bets | Listed | Draws per 100 | Per $100 | Luck range |\n|---|---|---|---|---|---|"
     B, miss = bets(G, P); print(dict(miss)); print(hd)
     for e in (0, .01, .02, .04):
         print(line(f"all games, {e * 100:.0f}c worse", bets(G, P, extra=e)[0]))
     print(line("same, 2c worse, one day = one bet", B, "d"))
+    print(line("same, 2c worse, today's fee on every game", bets(G, P, fee=.05)[0]))
+    print(line("same, only games with hourly prices", bets(G, fine)[0])); print(line("same, only 3- or 12-hourly prices", bets(G, {s: v for s, v in P.items() if s not in fine})[0]))
     for h in (6, 1):
-        print(line(f"{h} h before, 2c worse", bets(G, P, h)[0]))
+        print(line(f"{h} h before, hourly prices only, 2c worse", bets(G, fine, h)[0]))
     cut = S.its("2026-11-10T00:00:00Z"); feb = S.its("2026-02-15T00:00:00Z")
     print(line("before 15 Feb 2026", [b for b in B if b["ko"] < feb])); print(line("15 Feb to 9 Nov 2026 (the old test's months)", [b for b in B if feb <= b["ko"] < cut])); print(line("from 10 Nov 2026", [b for b in B if b["ko"] >= cut]))
+    live = [b for b in B if b["ko"] >= cut]; mine = {c["event_slug"] for c in json.load(open("state/tracks.json"))["soccer_draw"]["closed"]}
+    print(line("from 10 Nov, games the card bought", [b for b in live if b["s"] in mine])); print(line("from 10 Nov, games it did not", [b for b in live if b["s"] not in mine]))
     print("\nThe leak: same bets by what the draw market traded IN THE END"); print(hd)
     for n, a, b in (("under $1,000", 0, 1e3), ("$1,000 to 3,000", 1e3, 3e3), ("$3,000 to 10,000", 3e3, 1e4), ("$10,000 to 50,000", 1e4, 5e4), ("$50,000+", 5e4, 1e12), ("$3,000+ = the old list", 3e3, 1e12)):
         print(line(n, [x for x in B if a <= x["v"] < b]))

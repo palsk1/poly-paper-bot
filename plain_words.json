@@ -73,7 +73,7 @@
       "loses": "Bitcoin rockets (or crashes) to that price. Then the 80c is gone, about 4 wins' worth."
     },
     "soccer_draw": {
-      "say": "Bets on soccer games ending in a draw. In the history, draws happened a bit more often than their price said.",
+      "say": "Bets on soccer games ending in a draw. We thought draws were a bit too cheap. A new check on every game (24 Dec) says no, so this card is most likely running on luck.",
       "example": "Lazio vs Torino tomorrow. 'Will it be a draw?' costs 28c. The bot buys Yes. If it's a draw, it gets $1.00: a 72c win. If anyone wins, the 28c is lost.",
       "wins": "The game ends level. That's about 1 game in 4, but each win is big.",
       "loses": "Someone wins the game. It loses most bets, so expect long losing streaks."
