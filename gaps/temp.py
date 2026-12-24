@@ -258,6 +258,27 @@ def stapes(part="0", of="2", minutes="100"):
         save(f"sk_{d}", box)
 
 
+def rain():
+    """What daily rain markets exist on Kalshi: series, rules, days, and late-day quotes 85-98.5c (picking days only)."""
+    import yesno
+    w = wx()
+    w.HOLDOUT_DAY = SEAL
+    ser = [x for x in yesno.kget("/series", {"category": "Climate and Weather"}).get("series") or [] if "RAIN" in x["ticker"] or "SNOW" in x["ticker"]]
+    print(len(ser), [(x["ticker"], x.get("frequency"), x.get("fee_type")) for x in ser])
+    box = {}
+    for x in ser:
+        if x.get("frequency") != "daily":
+            continue
+        ms = w.kalshi_markets(x["ticker"])
+        if not ms:
+            continue
+        with ThreadPoolExecutor(6) as ex:
+            cd = dict(ex.map(w.kcandles_one, ms[:400]))
+        box[x["ticker"]] = {"m": ms, "c": cd}
+        print(x["ticker"], len(ms), "markets", sum(m["vol"] for m in ms) / len(ms), "contracts each |", ms[0]["rules"][:300], flush=True)
+    save("rain", box)
+
+
 # ---------- Polymarket
 def pevents(pages="2000"):
     """Every closed Polymarket daily temperature event, with condition ids. Sealed days go to their own file."""
