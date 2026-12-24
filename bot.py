@@ -6701,7 +6701,8 @@ def run_copy_tracks(tracks):
 # ================================================================ server boxes
 
 BOX_RELEASES = {"quoter-data": ("Combo listener", "combo-check-24plan", "quoter"),
-                "speed-data": ("Speed check", "speedcheck", "speedcheck")}
+                "speed-data": ("Speed check", "speedcheck", "speedcheck"),
+                "copy-data": ("Copy test", "combo-check-24plan", "copywatch")}
 BOX_QUIET_H = 2.0
 
 

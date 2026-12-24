@@ -300,6 +300,18 @@ account. Once a day `daily.yml` replays every game finished since 14 Dec from bo
 counts only for the shares that really traded under our price in that minute (the "filled whole" best case is shown
 beside it). It still can't see other offers standing in front of ours. State `state/sport_bid.json`.
 
+## Fast copy test (added 2026-12-24, `quoter/copywatch.py` + `copyscore.py`, UNTESTED live)
+
+`copy_fast`: copy one Polymarket wallet that really looks skilled (ZaiZoiBele, live soccer, `backtest/topwallets.md`)
+as fast as a small bot can. An always-on listener on the combo box hears each of its fills from free public Polygon
+nodes the moment they are written on the blockchain, then writes down every change in the offers for 90 seconds.
+Once a day `copyscore.py` turns that into paper bets with a rule fixed before the first bet: a bet counts when the
+wallet buys $100+ on one side within 5 seconds (one per side per 5 minutes); our order lands 0.15 s after we heard,
+plus the time Polymarket holds bets in that market; $10, never more than 1c above its price, at least 5 shares; fee
+paid; held to the end; all copies in one game are one bet. Shown beside it: any price, and one second slower.
+No key, no orders. Someone faster could still take the same offers, so it is a best case. Logs: release `copy-data`,
+state `state/copy_fast.json`.
+
 ## Maker: get paid to quote (added 2026-11-08)
 
 **Stopped 12 Nov 2026 (Jan: "Dump them").** All five maker tracks lost $416 of $1,000 in 3-4 days and earned $7.39 in rewards: a bot that looks every 5 minutes only gets filled by people with fresher news. A track with `"retired"` in config closes its open markets once (pairs merged, the rest sold at the real bid) and then stays frozen on the scoreboard (`bot.maker_retire`).

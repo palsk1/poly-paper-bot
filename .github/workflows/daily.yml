@@ -42,6 +42,11 @@ jobs:
         # Jan, 14 Dec: "Go". Scores every game that finished since 14 Dec with the frozen rule (sportbid.py).
         # Games already on the card are kept; if a site can't be read, they're picked up on the next run.
         run: (python3 sportbid.py selftest && timeout 12m python3 sportbid.py paper) || echo "Sports bid card not refreshed today (the bot is fine)"
+      - name: Fast copy test paper card (reads the combo box's recordings, no login, no orders)
+        # Jan, 24 Dec: "Go". Scores what quoter/copywatch.py wrote down with the frozen rule (copyscore.py).
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: (python3 copyscore.py selftest && timeout 8m python3 copyscore.py paper) || echo "Copy test card not refreshed today (the bot is fine)"
       - name: Two BTC and ETH paper cards (completed public data only)
         continue-on-error: true
         timeout-minutes: 4
