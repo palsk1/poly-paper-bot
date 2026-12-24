@@ -151839,3 +151839,5 @@
 {"kind": "other", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXERCOTNORTHW-18DEC26-T30", "track": "kalshi_patient", "ts": "2026-12-24T00:51:02Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.93, "shares": 10, "side": "yes", "ticker": "KXNFLTOTAL-26DEC27JACDAL-36", "track": "kalshi_patient", "ts": "2026-12-24T00:51:02Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXNFLEQBTTS-26DEC24HOUPHI-Y", "track": "kalshi_patient", "ts": "2026-12-24T00:51:02Z", "type": "kpatient_order"}
+{"outcome": "No", "pnl": 0.182, "price": 0.987, "reason": "take profit (now 99c), book", "title": "Will Bitcoin reach $49,000 on December 23?", "token": "780777014861350160316579976015350070748601990169729549217016593136085893121", "track": "endgame_sell98", "ts": "2026-12-24T00:56:46Z", "type": "paper_close"}
+{"cost": 3.6101, "title": "Will the price of Ethereum be between $1,400 and $1,500 on December 28?", "token": "1317973888062497747768298723544448054403975507785404654397407447048005879041", "track": "crypto_no", "ts": "2026-12-24T01:02:27Z", "type": "skip_no_cash"}
