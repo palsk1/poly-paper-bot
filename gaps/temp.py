@@ -8,10 +8,12 @@ import datetime as dt
 import gzip
 import json
 import os
+import subprocess
 import sys
 import time
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 D = "bt_cache/gap_temp"
@@ -79,6 +81,112 @@ def obs(a="2025-12-27", b="2026-09-15"):
         print(st, {k: len(v) for k, v in r.items()}, [v[0] for v in r.values() if v][:3], flush=True)
         save(n, r)
         time.sleep(2)
+
+# ---------- Kalshi tapes
+SEAL = "2026-09-15"          # events from this day on are sealed
+
+
+def wx():
+    """The older weather dig's module and cache (markets, results, hourly quotes)."""
+    if not os.path.exists("wx_cache/kalshi_markets.json.gz"):
+        env = {k: v for k, v in os.environ.items() if k != "STORE_TAG"}
+        subprocess.run([sys.executable, "store.py", "pull", "wx_cache"], env=env, check=True, stdout=subprocess.DEVNULL)
+    import wxcast
+    return wxcast
+
+
+def kfirst_hour(kind):
+    return 9 if kind == "high" else 3
+
+
+def klist(first="2025-12-28", last=SEAL):
+    """Every market whose likely side was bid 85-98.5c at some hourly look late in the day: (market, S, kind, station)."""
+    w = wx()
+    kst, st, cd = w.load("kalshi_stations"), w.load("stations"), w.load("kalshi_candles")
+    out = []
+    for s, v in w.load("kalshi_markets").items():
+        if s not in kst:
+            continue
+        kind = "low" if "LOW" in s else "high"
+        for m in v:
+            d = w.kday(m["e"])
+            if not first <= d < last:
+                continue
+            S = w.lst_day_start(d, st[kst[s]]["tz"])
+            h0 = kfirst_hour(kind) + 1
+            if any(a and b is not None and (t - S) / 3600 >= h0 and (.85 <= b <= .985 or .85 <= 1 - a <= .985)
+                   for t, b, a, _ in cd.get(m["t"]) or []):
+                out.append((m, S, kind, kst[s], d))
+    return out
+
+
+def tape(m, t0, t1):
+    """1-minute best bid / ask (changes only) and every trade between t0 and t1."""
+    import khouse
+    import yesno
+    w = wx()
+    q, last = [], None
+    ok = False
+    for path in (f"/historical/markets/{m['t']}/candlesticks", f"/series/{m['s']}/markets/{m['t']}/candlesticks"):
+        try:
+            r = yesno.kget(path, {"start_ts": int(t0), "end_ts": int(t1), "period_interval": 1})
+        except Exception:
+            continue
+        cs = r.get("candlesticks") or []
+        if cs:
+            ok = True
+            for c in cs:
+                t, b, a = int(c.get("end_period_ts") or 0), w.kpx(c.get("yes_bid"), "close"), w.kpx(c.get("yes_ask"), "close")
+                if (b, a) != last:
+                    q.append([t, b, a])
+                    last = (b, a)
+            break
+    tr, done = [], False
+    for path in ("/historical/trades", "/markets/trades"):
+        tr, cur, done = [], None, False
+        try:
+            for _ in range(60):
+                p = {"ticker": m["t"], "min_ts": int(t0), "max_ts": int(t1) + 1, "limit": 1000}
+                if cur:
+                    p["cursor"] = cur
+                r = yesno.kget(path, p)
+                got = r.get("trades") or []
+                tr += [x for x in map(khouse.trade_row, got) if x]
+                cur = r.get("cursor")
+                if not cur or not got:
+                    done = True
+                    break
+        except Exception:
+            continue
+        if tr:
+            break
+    tr.sort()
+    return {"q": q, "tr": tr, "ok": ok, "done": done}
+
+
+def ktapes(part="0", of="3", minutes="55"):
+    """Tapes of picking-days markets; days are dealt out in `of` parts."""
+    part, of = int(part), int(of)
+    T0 = time.time()
+    todo = [x for x in klist() if dt.date.fromisoformat(x[4]).toordinal() % of == part]
+    days = sorted({x[4] for x in todo})
+    print(len(todo), "markets", len(days), "days")
+    miss = 0
+    for d in days:
+        n = f"kt_{d}"
+        if os.path.exists(f"{D}/{n}.json.gz"):
+            continue
+        if time.time() - T0 > float(minutes) * 60:
+            print("time used, stopped before", d)
+            break
+        js = [x for x in todo if x[4] == d]
+        with ThreadPoolExecutor(8) as ex:
+            rs = list(ex.map(lambda x: tape(x[0], x[1] + kfirst_hour(x[2]) * 3600, min(x[0]["close"], x[1] + 32 * 3600)), js))
+        bad = sum(not r["ok"] or not r["tr"] for r in rs)
+        miss += bad
+        save(n, {x[0]["t"]: r for x, r in zip(js, rs)})
+        print(d, len(js), "markets,", sum(len(r["tr"]) for r in rs), "trades,", bad, "empty", f"{time.time() - T0:.0f}s", flush=True)
+    print("empty in all", miss)
 
 
 if __name__ == "__main__":
