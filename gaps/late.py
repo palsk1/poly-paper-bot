@@ -3,6 +3,8 @@
 
   probe gap_late_live_<minutes>    how late are the free score feeds? (ESPN and Kalshi's own, against Kalshi's price)
   probe gap_late_plays_<sport>     every play of every finished game: [wall time, period, clock left, away, home]
+  probe gap_late_new_<sport>       the same for games after 26 Nov (+ Kalshi minutes), into bt_cache/gap_late/new/
+  probe gap_late_trades_<sport>    every real trade late in the game
 Data bt_cache/gap_late/ (release gap-store). Research only, no orders. Report backtest/gaps/late.md.
 """
 import collections
@@ -51,12 +53,17 @@ def one_game(sport, gid):
     return out
 
 
-def plays(sport):
+XDIR = f"{DIR}/new"          # games after the 26 Nov fetch of stages.py, same file layout
+
+
+def plays(sport, new=False):
     path = f"{DIR}/plays_{sport}.json.gz"
     have = rj(path, {}) or {}
-    os.system(f"STORE_TAG= python3 store.py pull bt_cache/stg/{sport}")
-    games = rj(f"bt_cache/stg/{sport}/espn_games.json.gz", {}) or {}
-    match = rj(f"bt_cache/stg/{sport}/match.json.gz", {}) or {}
+    if not new:
+        os.system(f"STORE_TAG= python3 store.py pull bt_cache/stg/{sport}")
+    root = XDIR if new else "bt_cache/stg"
+    games = rj(f"{root}/{sport}/espn_games.json.gz", {}) or {}
+    match = rj(f"{root}/{sport}/match.json.gz", {}) or {}
     ids = sorted({v[0] for v in match.values()} - set(have))
     print(sport, "games", len(games), "matched to Kalshi", len(match), "to fetch", len(ids), flush=True)
 
@@ -77,6 +84,80 @@ def plays(sport):
                 print(f"  {i + 1}/{len(ids)} bad {bad} ({(time.time() - T0) / 60:.0f} min)", flush=True)
     wj(path, have)
     print(sport, "done", len(have), "bad", bad, "empty", sum(1 for v in have.values() if not v), flush=True)
+
+
+def new_games(sport, days=30):
+    stages.CACHE = XDIR
+    stages.SPORTS[sport] = stages.SPORTS[sport][:3] + ((),)
+    stages.fetch_sport(sport, days)
+    plays(sport, True)
+
+
+# ---------------------------------------------------------------- real trades late in the game
+def tape(tk, a, b):
+    """Every trade in [a, b]: [unix, yes price in 0.1c, contracts, 1 = the hurried side bought YES]. None = could not be read."""
+    import khouse
+    out, note = [], ""
+    for path in ("/markets/trades", "/historical/trades"):
+        cur = None
+        for _ in range(150):
+            p = {"ticker": tk, "min_ts": int(a), "max_ts": int(b) + 1, "limit": 1000, **({"cursor": cur} if cur else {})}
+            for i in range(5):
+                try:
+                    r = kget(path, p)
+                    break
+                except Exception as e:
+                    note = str(e)[:100]
+                    if "404" in note:
+                        r = {}
+                        break
+                    time.sleep(2 + 3 * i)
+            else:
+                return None
+            got = r.get("trades") or []
+            out += [x for x in map(khouse.trade_row, got) if x]
+            cur = r.get("cursor")
+            if not cur or not got:
+                break
+        if out:
+            break
+    out.sort(key=lambda x: x[0])
+    return out
+
+
+def trades(sport, maxmin=200):
+    """Trades of both markets of each game from the first minute a side is at 85c+ and 1+ cushions ahead in the last part."""
+    os.environ["GL_NOSEAL"] = "1"
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import late_tab
+    if not os.path.isdir(f"bt_cache/stg/{sport}"):
+        os.system(f"STORE_TAG= python3 store.py pull bt_cache/stg/{sport}")
+    want = []
+    for g in late_tab.games(sport):
+        R = late_tab.rows([g], sport, 30, 1200)
+        R = [r for r in R if r["z"] >= 1]
+        if R:
+            want.append((g["ev"], g["yes"]["t"], R[0]["t"] - 60, R[-1]["t"] + 600))
+    want.sort()
+    print(sport, "games with a late sure side", len(want), flush=True)
+    bad = n = 0
+    for i in range(0, len(want), 300):
+        fn = f"{DIR}/tr_{sport}_{i // 300:03d}.json.gz"
+        have = rj(fn, {}) or {}
+        todo = [w for w in want[i:i + 300] if w[0] not in have]
+        if not todo:
+            continue
+        with ThreadPoolExecutor(8) as ex:
+            for w, tr in zip(todo, ex.map(lambda w: tape(w[1], w[2], w[3]), todo)):
+                if tr is None:
+                    bad += 1
+                else:
+                    have[w[0]] = {"a": w[2], "b": w[3], "tk": w[1], "tr": tr}
+                    n += len(tr)
+        wj(fn, have)
+        print(f"  {i + len(todo)}/{len(want)} trades {n:,} bad {bad} empty {sum(1 for v in have.values() if not v['tr'])} ({(time.time() - T0) / 60:.0f} min)", flush=True)
+        if time.time() - T0 > maxmin * 60:
+            break
 
 
 # ---------------------------------------------------------------- live feed delay
@@ -196,6 +277,12 @@ if __name__ == "__main__":
     a = sys.argv[1:]
     if a[0] == "live":
         live(float(a[1]))
+    elif a[0] == "new":
+        for s in a[1:]:
+            new_games(s)
+    elif a[0] == "trades":
+        for s in a[1:]:
+            trades(s)
     elif a[0] == "plays":
         for s in a[1:]:
             plays(s)
