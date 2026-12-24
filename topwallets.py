@@ -13,6 +13,7 @@ For every wallet, from Polymarket's public data (no key, read-only):
   - closing price check: did the price at the start of the game move its way after it bought?
   - copy test: buy the same thing at the first real buy on the public trade list 5 s / 60 s / 5 min later.
 
+    probe ldr_life_<shard>_<shards>     the 7-day list over each wallet's whole life (luck test, where the profit comes from)
     probe ldr_run_<shard>_<shards>      prints one "TWJ" line per wallet and the raw events / copy bets ("TWZ", base64)
     python3 topwallets.py report <log files>     offline: tables + exam
 """
@@ -81,12 +82,15 @@ def meta(slugs):
     def one(chunk):
         out = []
         for closed in ("true", "false"):
+            left = [x for x in chunk if x not in {m.get("slug") for m in out}]
+            if not left:
+                break
             try:
-                out += bot.envelope_rows(bot.http_json(f"{bot.GAMMA}/markets", {"slug": chunk, "closed": closed, "limit": 50}), "markets", "data")
+                out += bot.envelope_rows(bot.http_json(f"{bot.GAMMA}/markets", {"slug": left, "closed": closed, "limit": 50}), "markets", "data")
             except Exception as e:
                 print("    gamma failed", str(e)[:120])
         return out
-    with ThreadPoolExecutor(6) as ex:
+    with ThreadPoolExecutor(12) as ex:
         for rows in ex.map(one, [todo[i:i + 20] for i in range(0, len(todo), 20)]):
             for m in rows:
                 try:
@@ -120,7 +124,7 @@ def topic(slug):
     return "-".join(s[:2]) if len(s) > 2 and s[1] in ("updown", "up") else s[0]
 
 
-def one_wallet(addr, name, now):
+def one_wallet(addr, name, now, days=DAYS, copytest=True):
     t0 = time.time()
     out = {"addr": addr, "name": name, "board": board(addr)}
     # money for quoting: all of it, ever
@@ -128,9 +132,9 @@ def one_wallet(addr, name, now):
         r, cut = pages("v2/activity", {"user": addr, "type": typ}, 20)
         out[typ] = [round(sum(F(x.get("usdc_size")) for x in r)), len(r), cut]
     # fills
-    since = now - DAYS * 86400
+    since = now - days * 86400
     probe, _ = pages("v2/activity", {"user": addr, "start": int(now - 2 * 86400), "end": int(now)}, 30)
-    busy = len(probe) >= 12000
+    busy = copytest and len(probe) >= 12000
     act, cut = [], False
     if busy:
         for d in BUSY_DAYS:
@@ -142,8 +146,8 @@ def one_wallet(addr, name, now):
         def span(k):
             a = int(since + k * 5 * 86400)
             return pages("v2/activity", {"user": addr, "start": a, "end": int(a + 5 * 86400 - 1)}, 80)
-        with ThreadPoolExecutor(3) as ex:
-            for r, c in ex.map(span, range(DAYS // 5)):
+        with ThreadPoolExecutor(6) as ex:
+            for r, c in ex.map(span, range(days // 5)):
                 act += r
                 cut |= c
     seen, a2 = set(), []
@@ -196,7 +200,7 @@ def one_wallet(addr, name, now):
         if a.get("type") not in ("TRADE", "MERGE", "SPLIT", "CONVERSION") or not cid:
             continue
         x = mk.setdefault(cid, {"slug": a.get("slug"), "ev": a.get("event_slug") or a.get("slug"), "t": F(a.get("timestamp")), "cash": 0.0,
-                                "sh": [0.0, 0.0], "cost": 0.0, "bought": [0.0, 0.0], "bad": False})
+                                "sh": [0.0, 0.0], "cost": 0.0, "bought": [0.0, 0.0], "px": [0.0, 0.0], "bad": False})
         u, s = usd(a), F(a.get("size"))
         if a["type"] == "TRADE":
             oi = a.get("outcome_index")
@@ -208,6 +212,7 @@ def one_wallet(addr, name, now):
                 x["cost"] += u
                 x["bought"][oi] += u
                 x["sh"][oi] += s
+                x["px"][oi] = x["px"][oi] or F(a.get("price"))
             else:
                 x["cash"] += u
                 x["sh"][oi] -= s
@@ -221,6 +226,7 @@ def one_wallet(addr, name, now):
         else:
             x["bad"] = True
     ev, skipped, openm, both = {}, 0, 0, 0.0
+    by = collections.defaultdict(lambda: [0, 0.0, 0.0])      # where the profit comes from (list week left out)
     for x in mk.values():
         m = META.get(x["slug"]) or {}
         if min(x["bought"]) > 0.2 * max(x["bought"]):
@@ -236,7 +242,18 @@ def one_wallet(addr, name, now):
         e[0] = min(e[0], x["t"])
         e[1] += x["cost"]
         e[2] += pnl
+        if x["t"] < now - WEEK * 86400 and x["cost"] > 0:
+            st = m.get("start")
+            oi = 0 if x["bought"][0] >= x["bought"][1] else 1
+            p = x["px"][oi]
+            for k in ("topic:" + topic(x["slug"]), "when:" + ("no game" if not st else "in play" if x["t"] >= st else "pre-game"), "kind:" + str(m.get("type")),
+                      "price:" + ("<20c" if p < .2 else "20-40c" if p < .4 else "40-60c" if p < .6 else "60-80c" if p < .8 else "80-95c" if p < .95 else "95c+"),
+                      "month:" + dt.datetime.fromtimestamp(x["t"], dt.timezone.utc).strftime("%Y-%m")):
+                by[k][0] += 1
+                by[k][1] += x["cost"]
+                by[k][2] += pnl
     out.update(both=round(both / tot, 3), markets=len(mk), skipped=skipped, open=openm)
+    out["by"] = {k: [v[0], round(v[1]), round(v[2])] for k, v in sorted(by.items(), key=lambda kv: -kv[1][1])[:70]}
     evs = [[k, int(v[0]), round(v[1], 2), round(v[2], 2)] for k, v in ev.items()]
     # copy test + closing price: only finished markets, picked blindly, most of them from before the list week
     byt = collections.defaultdict(list)
@@ -256,7 +273,7 @@ def one_wallet(addr, name, now):
     old = [c for c in cids if first[c] < now - WEEK * 86400]
     new = [c for c in cids if first[c] >= now - WEEK * 86400]
     heavy = {c for (c, o), v in byt.items() if sum(usd(a) for a in v) >= big}
-    pick = [c for c in old if c in heavy][:TAPES // 2] + [c for c in old if c not in heavy][:TAPES // 2] + [c for c in new if c in heavy][:10] + [c for c in new if c not in heavy][:10]
+    pick = [] if not copytest else [c for c in old if c in heavy][:TAPES // 2] + [c for c in old if c not in heavy][:TAPES // 2] + [c for c in new if c in heavy][:10] + [c for c in new if c not in heavy][:10]
     with ThreadPoolExecutor(8) as ex:
         list(ex.map(tape, pick))
     copy, clv, notape = [], [], 0
@@ -322,5 +339,82 @@ def run(shard=0, shards=1):
                 print("  FAILED", n, str(e)[:200], flush=True)
 
 
+def life(shard=0, shards=4):
+    """the 7-day list again, every bet since the wallet's first one, no copy test (probe ldr_life_<shard>_<shards>)"""
+    L = json.load(open(LIST))
+    for i, (a, n) in enumerate(L["week"]):
+        if i % int(shards) == int(shard):
+            try:
+                r = bot.envelope_rows(bot.http_json(f"{bot.DATA}/v2/activity", {"user": a, "limit": 5, "sortDirection": "ASC"}), "data")
+                days = int((L["read_at"] - min(F(x["timestamp"]) for x in r)) / 86400 // 5 * 5 + 5)
+                print(f"== {i} {n} {days} days", flush=True)
+                one_wallet(a, n, L["read_at"], days, False)
+            except Exception as e:
+                print("  FAILED", n, str(e)[:200], flush=True)
+
+
+def luck(rows):
+    """rows [profit, stake] per separate event -> how many times bigger the profit is than its usual luck swing"""
+    s2 = math.sqrt(sum(r[0] ** 2 for r in rows))
+    return sum(r[0] for r in rows) / s2 if s2 else 0.0
+
+
+def report(*logs):
+    """tables from the probe logs, and the exam on the copy bets of the fair period"""
+    import exam
+    W, Z, now = {}, collections.defaultdict(dict), json.load(open(LIST))["read_at"]
+    for f in logs:
+        for ln in open(f, errors="ignore"):
+            if ln.startswith("TWJ "):
+                d = json.loads(ln[4:])
+                W[d["addr"]] = d
+            elif ln.startswith("TWZ "):
+                _, a, i, z = ln.split()
+                Z[a][int(i)] = z
+    L = json.load(open(LIST))
+    cut = now - WEEK * 86400
+    pool = collections.defaultdict(list)
+    for key in ("week", "all"):
+        print(f"\n#### {key}")
+        for r, (a, n) in enumerate(L[key], 1):
+            d = W.get(a)
+            if not d:
+                print(r, n, "MISSING")
+                continue
+            D = json.loads(gzip.decompress(base64.b64decode("".join(Z[a][i] for i in sorted(Z[a]))))) if a in Z else {"ev": [], "copy": [], "clv": []}
+            old = [[e[3], e[2]] for e in D["ev"] if e[1] < cut]
+            new = [[e[3], e[2]] for e in D["ev"] if e[1] >= cut]
+            f = lambda x: f"{sum(y[0] for y in x):+,.0f} on {sum(y[1] for y in x):,.0f} ({len(x)} ev, {sum(y[0] > 0 for y in x)} up, luck {luck(x):+.1f})"
+            c = [x for x in D["clv"] if x[0] < cut]
+            u = sum(x[1] for x in c) or 1
+            clv = 100 * sum(x[1] * (x[3] - x[2]) for x in c) / u
+            print(f"\n{r}. {n} board {d['board']} rewards {d['REWARD'][0]} rebates {d['MAKER_REBATE'][0]}/{d['TAKER_REBATE'][0]} busy {d.get('busy')} cut {d.get('cut')}")
+            print(f"   wait {d.get('wait_share')} buys {d.get('buys')} ${d.get('buy_usd')} sells ${d.get('sell_usd')} both {d.get('both')} active {d.get('days_active')} skipped {d.get('skipped')}/{d.get('markets')} open {d.get('open')}")
+            print(f"   topics {d.get('topics')}\n   when {d.get('when')}\n   price {d.get('price')} kinds {d.get('kinds')}")
+            print(f"   BEFORE {f(old)}\n   WEEK   {f(new)}\n   close {clv:+.2f}c on {len(c)} pre-game bets, {sum(x[3] > x[2] for x in c)} better")
+            for kind in ("first", "big"):
+                for per, test in (("before", lambda t: t < cut), ("week", lambda t: t >= cut)):
+                    B = [x for x in D["copy"] if x[0] == kind and test(x[2])]
+                    res = []
+                    for i in range(-1, len(DELAYS)):
+                        b = []
+                        for x in B:
+                            if any(g is None for g in x[4]):
+                                continue
+                            p = x[3] if i < 0 else min(.99, x[4][i][0])
+                            s = 25 / p
+                            b.append({"ev": x[1], "t": x[2], "cost": 25 + bot.taker_fee(s, p, x[6] if i >= 0 else 0), "pay": s * x[5], "sh": s, "play": x[7], "w": n})
+                        if per == "before":
+                            pool[(key, kind, i)] += b
+                        res.append(f"{100 * sum(y['pay'] - y['cost'] for y in b) / max(1, sum(y['cost'] for y in b)):+.1f}")
+                    print(f"   copy {kind}/{per}: {len(b)} bets; per $100 at own price, 5s, 60s, 5min: {res}")
+    print("\n#### pooled copy tests, only bets from before the list week")
+    for k, b in sorted(pool.items()):
+        print(k, "own price" if k[2] < 0 else f"{DELAYS[k[2]]}s later", {q: v for q, v in exam.score(b, f"copy {k}", tries=12, log=False, quiet=True).items() if q in ("bets", "events", "per100", "lo100", "hi100", "half1", "half2", "verdict", "stress")})
+        for play in (0, 1):
+            y = [q for q in b if q["play"] == play]
+            print("     ", "in play" if play else "pre-game / no game", len(y), f"{100 * sum(q['pay'] - q['cost'] for q in y) / max(1, sum(q['cost'] for q in y)):+.2f}")
+
+
 if __name__ == "__main__":
-    {"run": run}[sys.argv[1]](*sys.argv[2:])
+    {"run": run, "life": life, "report": report}[sys.argv[1]](*sys.argv[2:])
