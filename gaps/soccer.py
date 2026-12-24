@@ -2,7 +2,7 @@
 """Soccer during the game (gap hunt, idea 6, 24 Dec 2026). Network parts run in GitHub Actions:
   probe gap_soccer_peek            what the free sources look like
 """
-import collections, gzip, json, os, re, sys, time
+import collections, gzip, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 import bot, yesno
 
@@ -33,24 +33,48 @@ def sh(x, n=1500):
     return (x if isinstance(x, str) else json.dumps(x, separators=(",", ":")))[:n]
 
 
-def peek():
-    for d in ("20260926", "20251108"):
-        j = bot.http_json(f"{E}/all/scoreboard", {"dates": d, "limit": 900})
-        evs = j.get("events") or []
-        print(d, "all:", len(evs), "events", collections.Counter((e.get("uid") or "").split("~e:")[0] for e in evs).most_common(15))
-        if evs:
-            print(sh(evs[0], 2500))
-        ok = n = 0
-        for e in evs[:: max(1, len(evs) // 12)]:
+UA = "research-script/1.0"        # honest generic name; if a site refuses it we use another source
+
+
+def get(url, params=None):
+    """One plain request with an honest name -> (status, json or text)."""
+    if params:
+        url += "?" + urllib.parse.urlencode(params, doseq=True)
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"}), timeout=30) as r:
+            t = r.read().decode("utf-8", "replace")
             try:
-                s = bot.http_json(f"{E}/all/summary", {"event": e["id"]})
-            except Exception as x:
-                print("  sum fail", str(x)[:100]); continue
-            ke = s.get("keyEvents") or []
-            w = [k for k in ke if k.get("wallclock")]
-            print("  ", e.get("name"), e.get("date"), sh((s.get("header") or {}).get("league", {}).get("slug") or ""), "keyEvents", len(ke), "wall", len(w), "comm", len(s.get("commentary") or []),
-                  [(k["type"].get("text"), k["clock"].get("displayValue"), k.get("wallclock")) for k in w][:14])
-    print(sh([k for k in ke if k.get("scoringPlay")][:2], 2500))
+                return r.status, json.loads(t)
+            except ValueError:
+                return r.status, t
+    except urllib.error.HTTPError as e:
+        return e.code, e.read()[:300].decode("utf-8", "replace")
+    except Exception as e:
+        return 0, str(e)[:200]
+
+
+def peek():
+    print("== espn, one league, honest name")
+    st, j = get(f"{E}/eng.1/scoreboard", {"dates": "20260926"})
+    print(st, sh(j, 1500))
+    if st == 200 and j.get("events"):
+        st, s = get(f"{E}/eng.1/summary", {"event": j["events"][0]["id"]})
+        print(st, sh([k for k in (s.get("keyEvents") or [])][:6], 3000) if st == 200 else sh(s))
+    print("== kalshi live data for soccer (milestones)")
+    r = yesno.kget("/markets", {"series_ticker": "KXEPLGAME", "status": "settled", "limit": 3})
+    ev = (r.get("markets") or [{}])[0].get("event_ticker")
+    for p in ({"related_event_ticker": ev, "limit": 5},):
+        try:
+            m = yesno.kget("/milestones", p).get("milestones") or []
+            print(ev, sh(m, 1800))
+            for x in m[:2]:
+                for path in (f"/live_data/{x.get('type')}/milestone/{x['id']}", f"/live_data/milestone/{x['id']}", f"/live_data/{x.get('type')}/milestone/{x['id']}/game_stats", f"/live_data/milestone/{x['id']}/game_stats"):
+                    try:
+                        print("  ", path, sh(yesno.kget(path, {}), 4000))
+                    except Exception as e:
+                        print("  ", path, str(e)[:120])
+        except Exception as e:
+            print("  milestones", str(e)[:200])
     print("== kalshi series")
     r = yesno.kget("/series", {})
     for s in r.get("series") or []:
