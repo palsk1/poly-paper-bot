@@ -153870,3 +153870,5 @@
 {"filled": 2.0, "pnl": 0.004, "price": 0.998, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC241045-45", "track": "kc_maker_pct", "ts": "2026-12-24T15:46:25Z", "type": "kmaker_fill"}
 {"filled": 2.0, "pnl": 0.004, "price": 0.998, "side": "no", "through": true, "ticker": "KXXRP15M-26DEC241045-45", "track": "kc_maker_pct", "ts": "2026-12-24T15:46:25Z", "type": "kmaker_fill"}
 {"filled": 6.0, "pnl": 0.012, "price": 0.998, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC241045-45", "track": "kc_filter_reference", "ts": "2026-12-24T15:46:25Z", "type": "kmaker_fill"}
+{"fee": 0.0011, "outcome": "Yes", "price": 0.978, "shares": 5, "title": "Will the price of Solana be above $60 on December 24?", "token": "460094332415816883236308717248840021943760281591933289334302016412307161088", "track": "endgame_sell98", "ts": "2026-12-24T15:51:21Z", "type": "paper_buy"}
+{"fee": 0.01, "outcome": "Up", "price": 0.96, "shares": 26, "title": "XRP Up or Down - December 24, 10:00AM-11:00AM ET", "token": "795096816772348741674158492859094969631395195748903122690818650750677155840", "track": "crypto_late", "ts": "2026-12-24T15:51:27Z", "type": "paper_buy"}
