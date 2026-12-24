@@ -11,6 +11,7 @@ import collections, concurrent.futures as cf, gzip, json, os, re, sys, time, url
 import bot
 import khouse
 import yesno
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))          # khouse / yesno replace the first entry
 
 list_ = list
 DIR = "bt_cache/gap_tomato"
