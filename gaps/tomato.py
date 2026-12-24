@@ -12,6 +12,7 @@ import bot
 import khouse
 import yesno
 
+list_ = list
 DIR = "bt_cache/gap_tomato"
 UA = "Mozilla/5.0 (compatible; research-script/1.0)"
 kget = yesno.kget
@@ -173,6 +174,25 @@ def tapes(mins="50", part="0", parts="1"):
     wj(name, got)
     bad = [k for k, d in got.items() if ms[k]["vol"] > 0 and not d["tr"]]
     print("done", len(got), "of", sum(len(ev[e]) for e in evs), "| volume but no trades:", len(bad), bad[:10], "| not full:", sum(not d["full"] for d in got.values()))
+
+
+def peek2():
+    W = "https://en.wikipedia.org/w/api.php?format=json&formatversion=2&action=query&"
+    for f in ("Superman 2025 film", "Avengers: Doomsday film", "Klara and the Sun film", "Mickey 17 film"):
+        r = json.loads(web(W + "list=search&srlimit=3&srsearch=" + urllib.parse.quote(f)))
+        t = [x["title"] for x in r["query"]["search"]]
+        print("\nSEARCH", f, t)
+        r = json.loads(web(W + "prop=revisions&rvprop=content|timestamp&rvslots=main&titles=" + urllib.parse.quote(t[0])))
+        c = r["query"]["pages"][0]["revisions"][0]["slots"]["main"]["content"]
+        for m in list_(re.finditer(r"otten.?[Tt]omatoes|rottentomatoes", c))[:12]:
+            print("   ..", c[max(0, m.start() - 100):m.end() + 160].replace("\n", " "))
+    b = web("https://web.archive.org/web/20250712232313id_/https://www.rottentomatoes.com/m/superman_2025")
+    print("\nSNAP", len(b))
+    for p in (r"reviewCount", r"critics-score", r"criticsScore", r"ratingCount", r"[Rr]eviews<", r"scorePercent"):
+        for m in list_(re.finditer(p, b))[:5]:
+            print(p, "..", b[max(0, m.start() - 200):m.end() + 200].replace("\n", " "))
+    b = web("https://web.archive.org/cdx/search/cdx?url=rottentomatoes.com/m/superman_2025/reviews&matchType=prefix&output=json&fl=timestamp,original&from=20250708&to=20250715&limit=100")
+    print("REV CDX", b[:3000])
 
 
 if __name__ == "__main__":
