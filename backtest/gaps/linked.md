@@ -44,12 +44,20 @@ two weeks hold 29 bets, so they prove nothing alone. And it is gone if we come l
 A minute later the offer costs 6.6c more on average.
 
 ## Were the gaps really there?
-LIVE
+Yes, but for seconds. Two recordings on 24 Dec:
+- 11:25 to 12:40 UTC, both sites and Binance read together every 2 seconds, 14,670 offers compared. The middle offer was
+  3.1c too dear. An offer 5c+ too cheap opened 4 times. The gaps were seen for 0, 2, 2 and 4 seconds, and the offers were
+  gone after 2 to 6 seconds. Shares on offer: 5, 5, 6 and 55. None lasted the minute that Rule 1's two looks span.
+- 03:52 to 06:43 UTC. That recording had no Kalshi books (a bug in our recorder), so Kalshi came from the minute recorder,
+  in the parts where the hourly ladder was listed. 8 openings; the offers stood 1 to 18 seconds, middle 15 shares.
+
+So a minute recorder catches a few of these by chance, and Rule 1 on paper buys them as if we stood there at that second.
+Both recordings are one quiet morning: they show how long gaps last, not how much money there is.
 
 ## Sure pairs on Kalshi (test a)
 Two bets on the same number that must pay $1 together, bought for less than $1 after fees. 840 hours of our minute
 recorder, 9 Nov to 24 Dec, about 2.4 million pair looks. Read within a second of each other: 27 looks, $37.40 in total,
-under $1 a day. Three of them make $21. The rest of the "gaps" came from reading the two books at different seconds.
+under $1 a day. Three of them make $21. The live recording (7,206 looks in the last 15 minutes of an hour) found none. The rest of the "gaps" came from reading the two books at different seconds.
 
 ## Waiting orders (test c)
 Our free bid stands at the other market's price minus a margin. It fills only when somebody really sold below it.
@@ -81,6 +89,7 @@ versions on Kalshi's ladder, 25 on Polymarket and the cuts by price, coin and re
 - `/markets/orderbooks` at Kalshi needs one `tickers=` per market. Joined with commas it answers an error or an empty book.
 - The first helper's own trap: using Kalshi's read before AND after keeps only the bets where the price came back.
 - Polymarket lists today's fee on old markets.
+- The gap-store release was full on 24 Dec 11:22 UTC (950 files): one 150-minute recording was lost. The live script now prints its answer itself.
 
 ## Run again
 `python3 -m gaps.linked_rec extract 20261108 20261224 bt_cache/rec_linked`, `python3 -m gaps.linked_poly build <from> <to> x.pkl`,
