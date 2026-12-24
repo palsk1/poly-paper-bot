@@ -20,3 +20,12 @@ Buy at the sell offer seen, but only as many contracts as hurried buyers really 
 
 Each is graded alone on marks a to f. Picking dates showed: W about +$1 to +$3 per $100 in every league, B +$2.02 per $100 on 1,025 games.
 Versions looked at so far: about 330 (first helper's tables included).
+
+## Added after W and B were scored, before any spread or total price was fetched
+
+**Rule S (rule W on point spreads and total points, nothing re-chosen).** 350 games a league picked blindly (by sha1 of the game's name)
+from all dates, NBA + men's + women's college. Same looks, prices, 12 minutes, bid, 60 seconds, fills, $25 a rung.
+Spread: lead becomes the lead minus the line. Total: lead becomes points now + this game's points a minute so far x minutes left, minus the line.
+Same swing, cushion 3.0 or more. One game = one group. Series that charge waiting orders (NBA and men's): fee counted; women's: none.
+Fetched rungs: cushion between 2 and 5 on either side when 12 minutes are left (nearer rungs flip too soon to count, further ones sit at 99c+).
+Only this one version is scored, on all dates at once (no sealed part needed, nothing chosen on them).

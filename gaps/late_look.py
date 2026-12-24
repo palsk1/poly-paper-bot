@@ -19,14 +19,14 @@ def games(sport):
     out = []
     for g in gs:
         p = pl.get(mt[g["ev"]][0]) or []
-        rows, best = [], None
+        rows, tot = [], []
         for w, n, c, a, h in p:
             if sport == "nhl" : c = plen - c if sport in UP else c
             left = (nper - n) * plen + c if n <= nper else -1
             lead = (h - a) if g["side"] == "home" else (a - h)
-            rows.append((w, left, lead, n))
+            rows.append((w, left, lead, n)); tot.append((w, a + h))
         if len(rows) < 20: continue
-        g["plays"] = rows; g["t0"] = rows[0][0]
+        g["plays"] = rows; g["tot"] = tot; g["t0"] = rows[0][0]
         g["w"] = [r[0] for r in rows]
         g["mw"] = [m[0] for m in g["mins"]]
         out.append(g)

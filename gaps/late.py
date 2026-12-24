@@ -273,6 +273,63 @@ def live(minutes):
     print("saved; games", len(pl))
 
 
+def rungs(sport, n=350):
+    """Spread and total rungs of n blindly picked games: minutes + trades of the last 12 game minutes."""
+    import hashlib
+    import tennis
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import late_look
+    if not os.path.isdir(f"bt_cache/stg/{sport}"):
+        os.system(f"STORE_TAG= python3 store.py pull bt_cache/stg/{sport}")
+    sig = {"nba": 2.0, "ncaamb": 1.75, "ncaawb": 1.9}[sport]
+    gs = sorted(late_look.games(sport), key=lambda g: hashlib.sha1(g["ev"].encode()).hexdigest())[:n]
+    for kind in ("SPREAD", "TOTAL"):
+        ser = f"KX{sport.upper()}{kind}"
+        evs = stages.k_events(ser, 420)
+        want, nog = [], 0
+        for g in gs:
+            ms = evs.get(ser + "-" + g["ev"].split("-", 1)[1])
+            k = next((i for i, r in enumerate(g["plays"]) if 0 < r[1] <= 720), None)
+            if not ms or k is None:
+                nog += 1
+                continue
+            w, left, lead, _ = g["plays"][k]
+            z0 = sig * (left / 60 + .25) ** .5
+            code = g["yes"]["t"].rsplit("-", 1)[1]
+            tot = {r[0]: r for r in g["tot"]}
+            full = {"nba": 2880}.get(sport, 2400)
+            proj = g["tot"][k][1] * full / max(60, full - left)
+            for m in ms:
+                x = re.search(r"(\d+(?:\.\d+)?)", m["w"][::-1])
+                line = float(x.group(1)[::-1]) if x and kind == "SPREAD" else None
+                if kind == "TOTAL":
+                    x = re.search(r"(\d+(?:\.\d+)?)", m["w"])
+                    line = float(x.group(1)) if x else None
+                if line is None:
+                    continue
+                if kind == "SPREAD":
+                    sfx = re.sub(r"\d+$", "", m["t"].rsplit("-", 1)[1])
+                    sg = 1 if sfx == code else -1
+                    L = sg * lead - line
+                else:
+                    sg, L = 0, proj - line
+                if 2 <= abs(L) / z0 <= 5:
+                    want.append({"t": m["t"], "g": g["ev"], "line": line, "sg": sg, "res": m["res"], "w": m["w"], "a": w - 120, "b": g["plays"][-1][0] + 300})
+        print(ser, "games without rungs", nog, "rungs to fetch", len(want), want[:3], flush=True)
+
+        def one(r):
+            m = tennis.k_minutes(ser, r["t"], r["a"], r["b"])
+            return r, m, (tape(r["t"], r["a"], r["b"]) if m else [])
+        out = []
+        with ThreadPoolExecutor(8) as ex:
+            for r, m, tr in ex.map(one, want):
+                out.append({**r, "mins": m, "tr": tr})
+                if len(out) % 500 == 0:
+                    print(" ", len(out), sum(1 for o in out if o["mins"]), f"{(time.time() - T0) / 60:.0f} min", flush=True)
+        wj(f"{DIR}/rungs_{sport}_{kind}.json.gz", out)
+        print(ser, "saved", len(out), "with minutes", sum(1 for o in out if o["mins"]), "unread tapes", sum(1 for o in out if o["tr"] is None), flush=True)
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     if a[0] == "live":
@@ -283,6 +340,8 @@ if __name__ == "__main__":
     elif a[0] == "trades":
         for s in a[1:]:
             trades(s)
+    elif a[0] == "rungs":
+        rungs(a[1], int(a[2]) if len(a) > 2 else 350)
     elif a[0] == "plays":
         for s in a[1:]:
             plays(s)
