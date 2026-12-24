@@ -157,6 +157,36 @@ def tapes(rx, budget_min=52):
               f"empty but traded {sum(1 for m in ms if m['vol'] > 0 and m['t'] in got and not got[m['t']]['tr'])} | no quotes {sum(1 for x in got.values() if not x['c'])} ({time.time() - t0:.0f}s)", flush=True)
 
 
+def minutes(rx, budget_min=52):
+    """1-minute quotes of the last 4 hours before trading stops -> min_<series>.json.gz"""
+    have, t0, by = rj(LIST, {})["markets"], time.time(), collections.defaultdict(list)
+    for m in have.values():
+        if re.search(rx, m["s"], re.I) and m["res"] in ("yes", "no") and m["vol"] > 0:
+            by[m["s"]].append(m)
+
+    def one1(m):
+        for path in (f"/series/{m['s']}/markets/{m['t']}/candlesticks", f"/historical/markets/{m['t']}/candlesticks"):
+            try:
+                r = kget(path, {"start_ts": m["close"] - 4 * 3600, "end_ts": m["close"], "period_interval": 1})
+            except Exception:
+                continue
+            if isinstance(r, dict) and r.get("candlesticks"):
+                return m["t"], [list(yesno.k_candle(c)) for c in r["candlesticks"]]
+        return m["t"], []
+    for s, ms in sorted(by.items()):
+        path = f"{DIR}/min_{s}.json.gz"
+        got = rj(path, {}) or {}
+        todo = [m for m in ms if m["t"] not in got]
+        for i in range(0, len(todo), 300):
+            if time.time() - t0 > budget_min * 60:
+                print("time budget used, run again")
+                return
+            with ThreadPoolExecutor(6) as ex:
+                got.update(ex.map(one1, todo[i:i + 300]))
+            wj(path, got)
+        print(f"{s}: {len(got)} of {len(ms)}, empty {sum(not v for v in got.values())} ({time.time() - t0:.0f}s)", flush=True)
+
+
 if __name__ == "__main__":
     a = sys.argv[1:] or ["list"]
     if a[0] == "list":
@@ -164,5 +194,7 @@ if __name__ == "__main__":
         ships()
     elif a[0] == "ships":
         ships()
+    elif a[0] == "min":
+        minutes("|".join(a[1:]))
     elif a[0] == "tapes":
         tapes("|".join(a[1:]))
