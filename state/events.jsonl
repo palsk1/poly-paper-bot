@@ -153819,3 +153819,5 @@
 {"filled": 2.0, "pnl": 0.014, "price": 0.993, "side": "no", "through": true, "ticker": "KXETH15M-26DEC241030-30", "track": "kc_maker_pct", "ts": "2026-12-24T15:32:13Z", "type": "kmaker_fill"}
 {"filled": 2.0, "pnl": 0.076, "price": 0.962, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC241030-30", "track": "kc_maker_pct", "ts": "2026-12-24T15:32:13Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.07, "price": 0.993, "side": "no", "through": true, "ticker": "KXETH15M-26DEC241030-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-24T15:32:13Z", "type": "kmaker_fill"}
+{"filled": 5.48, "price": 0.92, "side": "no", "through": true, "ticker": "KXDOTA2GAME-26DEC2409004PYES-4P", "track": "kalshi_patient", "ts": "2026-12-24T15:36:20Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.95, "side": "no", "through": true, "ticker": "KXPJMWESTW-18DEC26-T30", "track": "kalshi_patient", "ts": "2026-12-24T15:36:22Z", "type": "kpatient_fill"}
