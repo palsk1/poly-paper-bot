@@ -14,6 +14,7 @@ For every wallet, from Polymarket's public data (no key, read-only):
   - copy test: buy the same thing at the first real buy on the public trade list 5 s / 60 s / 5 min later.
 
     probe ldr_life_<shard>_<shards>     the 7-day list over each wallet's whole life (luck test, where the profit comes from)
+    probe ldr_deep_<0xaddress>_<markets>_<shard>_<shards>     one wallet, bigger copy test over its whole life (TWD lines)
     probe ldr_run_<shard>_<shards>      prints one "TWJ" line per wallet and the raw events / copy bets ("TWZ", base64)
     python3 topwallets.py report <log files>     offline: tables + exam
 """
@@ -353,6 +354,68 @@ def life(shard=0, shards=4):
                 print("  FAILED", n, str(e)[:200], flush=True)
 
 
+DEEP = (2, 5, 15, 60, 300)
+
+
+def deep(addr, n=600, shard=0, shards=1):
+    """bigger copy test for one wallet over its whole life: every separate buy ($100+, 5 minutes apart per side) of n random
+    finished markets, bought at the next real buy on the public trade list 2 s ... 5 min later (list week left out)"""
+    addr, n, shard, shards = addr.lower(), int(n), int(shard), int(shards)
+    now = json.load(open(LIST))["read_at"]
+    r = bot.envelope_rows(bot.http_json(f"{bot.DATA}/v2/activity", {"user": addr, "limit": 5, "sortDirection": "ASC"}), "data")
+    t0 = min(F(x["timestamp"]) for x in r)
+    act, spans = [], int((now - WEEK * 86400 - t0) / 432000) + 1
+    with ThreadPoolExecutor(6) as ex:
+        for rows, _ in ex.map(lambda k: pages("v2/activity", {"user": addr, "start": int(t0 + k * 432000), "end": int(min(now - WEEK * 86400, t0 + (k + 1) * 432000) - 1)}, 80), range(spans)):
+            act += rows
+    tk, _ = pages("v2/trades", {"user": addr}, 400)
+    took = {x.get("transaction_hash") for x in tk}
+    byc = collections.defaultdict(list)
+    for a in act:
+        if a.get("type") == "TRADE" and str(a.get("side")).upper() == "BUY" and a.get("outcome_index") in (0, 1):
+            byc[a["condition_id"]].append(a)
+    cids = sorted(byc)
+    random.Random(7).shuffle(cids)
+    pick = cids[:n][shard::shards]
+    meta([byc[c][0].get("slug") for c in pick])
+    pick = [c for c in pick if (META.get(byc[c][0].get("slug")) or {}).get("px")]
+    print(f"{len(act)} rows, {len(cids)} markets, {len(pick)} looked at", flush=True)
+    with ThreadPoolExecutor(10) as ex:
+        list(ex.map(tape, pick))
+    out, gone = [], 0
+    for c in pick:
+        tr = TAPE.get(c)
+        if not tr:
+            gone += 1
+            continue
+        m = META[byc[c][0]["slug"]]
+        for o in (0, 1):
+            v = sorted((a for a in byc[c] if a["outcome_index"] == o), key=lambda a: F(a["timestamp"]))
+            i, last = 0, -9e9
+            while i < len(v):
+                t = F(v[i]["timestamp"])
+                clip = [a for a in v[i:] if F(a["timestamp"]) <= t + 5]          # one decision = everything within 5 s
+                i += len(clip)
+                u, sh = sum(F(a["usdc_size"]) for a in clip), sum(F(a["size"]) for a in clip)
+                if u < 100 or t - last < 300:
+                    continue
+                last = t
+                got, mk = [], []
+                for d in DEEP:
+                    q = next((q for q in tr if q[0] >= t + d and q[1] == o and q[2] == "B" and 0 < q[3] < 1), None)
+                    got.append(q[3] if q and q[0] - t <= d + 600 else None)
+                    z = [q for q in tr if q[0] <= t + d]
+                    mk.append(z[-1][3] if z and z[-1][1] == o else round(1 - z[-1][3], 4) if z else None)
+                b4 = [q for q in tr if t - 600 <= q[0] < t - 1]
+                b4 = (b4[-1][3] if b4[-1][1] == o else round(1 - b4[-1][3], 4)) if b4 else None
+                room = sum(q[3] * q[4] for q in tr if t + 5 <= q[0] <= t + 65 and q[1] == o and q[2] == "B" and got[1] and q[3] <= got[1] + .01)
+                out.append([byc[c][0].get("event_slug"), byc[c][0]["slug"], int(t), round(sum(F(a["price"]) * F(a["size"]) for a in clip) / sh, 4), round(u), got, mk, b4,
+                            m["px"][o], m["fee"], None if not m["start"] else round((t - m["start"]) / 60), 1 if clip[0].get("transaction_hash") in took else 0, round(room), m["type"], o])
+    print(f"{len(out)} buys, {gone} trade lists too long or empty")
+    z = base64.b64encode(gzip.compress(json.dumps(out).encode())).decode()
+    print("\n".join(f"TWD {addr} {shard} {i // 6000} {z[i:i + 6000]}" for i in range(0, len(z), 6000)), flush=True)
+
+
 def luck(rows):
     """rows [profit, stake] per separate event -> how many times bigger the profit is than its usual luck swing"""
     s2 = math.sqrt(sum(r[0] ** 2 for r in rows))
@@ -417,4 +480,4 @@ def report(*logs):
 
 
 if __name__ == "__main__":
-    {"run": run, "life": life, "report": report}[sys.argv[1]](*sys.argv[2:])
+    {"run": run, "life": life, "deep": deep, "report": report}[sys.argv[1]](*sys.argv[2:])
