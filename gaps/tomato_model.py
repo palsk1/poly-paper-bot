@@ -2,7 +2,7 @@
 """Chance for each rung from the review count so far (Wikipedia edits, time of the edit). Local. python3 gaps/tomato_model.py fit|taker|cushion"""
 import bisect, collections, math, os, re, sys, time
 sys.path[:0] = [os.path.dirname(os.path.abspath(__file__)), os.path.dirname(os.path.dirname(os.path.abspath(__file__)))]
-import tomato as T, tomato_test as X, tomato_wait as W
+import tomato_wait as W, tomato_test as X, tomato as T
 H = 3600
 PAR = {"grow": {}, "drift": 0.0, "sd": 0.06}
 

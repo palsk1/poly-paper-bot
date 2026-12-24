@@ -28,3 +28,13 @@ Bought = only contracts really sold strictly BELOW our price by someone in a hur
 $300 bank, all films together in time order, at most $100 a rung and $200 a film, money back 3 hours after the read. Hold to the result.
 One film = one group. Scored once on the newest third (81 films). Marks a to f as in README. No counts of reviews in this rule: it is also
 the no-cushion control for rule S, which is written below before the sealed films are opened.
+
+## Counts of reviews (idea 9 itself): failed on the picking films, sealed not opened for it
+Wikipedia edits give a count for 88 of 162 picking films. The chance worked out from it misses more than Kalshi's price at every hour.
+Buying 5c, 10c or 20c gaps loses; the cushion bids do no better than bids with no cushion. (The Archive gave counts for one film only.)
+
+## Rule S (films only), written before the sealed films were opened
+Rule W word for word, with two changes: no TV shows (series with the RTTV terms), and looks start 36 hours before the planned read, not 24.
+Found by looking: 4 of the 5 lost shows/films of the last 24 hours were TV shows, whose reviews come in a burst on the day of the premiere
+(8 more points in the last day for The Rings of Power). Picking films: +$4.49 per $100 on 224 bets, 1 lost.
+Versions looked at so far, all together: about 200. Rules W and S are the two that get scored on the sealed films (`gaps/tomato_final.py sealed`).
