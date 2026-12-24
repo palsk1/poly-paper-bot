@@ -49,7 +49,7 @@ Per $100 bet. "Projects" is the honest count: all dates of one coin are one.
 
 ## What failed on the picking dates (sealed part never opened)
 
-- **Coin value one day after launch:** No made money in 2025 (+$31 per $100 in the first half) and lost it in 2026 (-$26). Yes lost too. Dropped.
+- **Coin value one day after launch:** No made money in the first half of the bets (about +$30 per $100) and lost about the same in the second half. Yes lost too. Dropped.
 - **Public sale totals:** No early on looks big (+$28 per $100, day 1 to 3), but five sales carry it. Without them -$11. Dropped.
 - **IPO closing value ladders:** No loses $7 to $23 per $100. Dropped.
 
