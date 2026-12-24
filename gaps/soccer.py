@@ -485,5 +485,37 @@ def tapes(part="p0", mins="100", n="0"):
             break
 
 
+def draws(mins="60"):
+    """Control: hourly prices of every draw market 30 to 18 hours before the planned kick-off, no volume filter: dr.json.gz"""
+    have, jobs = rj("dr.json.gz", {}), []
+    for ser in LG:
+        es, mt, mk = (rj(f"{a}_{ser}{b}.json.gz", {}) for a, b in (("espn", ""), ("mt", ""), ("mk", "_GAME")))
+        for code, (gid, *_) in mt.items():
+            m = mk.get(f"KX{ser}GAME-{code}-TIE")
+            ko = its((es.get(gid) or {}).get("d"))
+            if m and ko and m["t"] not in have:
+                jobs.append((m, ko, ser))
+    print("draw markets", len(jobs), flush=True)
+
+    def one(j):
+        m, ko, ser = j
+        for path in (f"/historical/markets/{m['t']}/candlesticks", f"/series/KX{ser}GAME/markets/{m['t']}/candlesticks")[::1 if m["old"] else -1]:
+            try:
+                r = yesno.kget(path, {"start_ts": ko - 30 * 3600, "end_ts": ko - 18 * 3600, "period_interval": 60})
+            except Exception:
+                continue
+            if r.get("candlesticks"):
+                return [crow(c) for c in r["candlesticks"]]
+        return []
+    for i in range(0, len(jobs), 1000):
+        with ThreadPoolExecutor(6) as ex:
+            for j, r in zip(jobs[i:i + 1000], ex.map(one, jobs[i:i + 1000])):
+                have[j[0]["t"]] = {"ko": j[1], "res": j[0]["res"], "open": j[0]["open"], "lg": j[2], "v": j[0]["v"], "c": r}
+        wj("dr.json.gz", have)
+        print(i + 1000, "empty", sum(1 for v in have.values() if not v["c"]), f"({time.time() - T0:.0f}s)", flush=True)
+        if time.time() - T0 > float(mins) * 60:
+            break
+
+
 if __name__ == "__main__":
     globals()[sys.argv[1]](*sys.argv[2:])
