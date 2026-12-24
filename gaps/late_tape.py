@@ -27,7 +27,7 @@ def bids(by,T,ok,usd=10,worse=0,s="nba",joinok=True,tick=1,hold=60,lag=3):
         if not d: continue
         got=0.;cost=0.;fee_=0.;first=None
         for r in R:
-            if not ok(r): continue
+            if not ok(r) or (first and r["yes"]!=first["yes"]): continue
             front=r["a"]-r["b"]>tick; p=(r["b"]+tick if front else r["b"])
             if not front and not joinok: continue
             want=usd/(p/100)-got

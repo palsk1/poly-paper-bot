@@ -5,13 +5,7 @@ from late_model import *
 import exam
 def okW(r): return 85<=r["b"]<98 and r["z"]>=3 and r["left"]<=720
 def okB(r): return 85<=r["b"]<98 and r["a"]<=98 and r["z"]>=2.5 and r["left"]<=1200
-def lock(by):
-    """one side a game: the first one that fits any rule"""
-    for R in by.values():
-        side=next((r["yes"] for r in R if r["z"]>=2.5 and r["b"]>=85),None)
-        for r in R: r["same"]=side is None or r["yes"]==side
-    return by
-def wait(by,T,s,ok=okW,usd=25,worse=0): return bids(by,T,lambda r:r["same"] and ok(r),usd=usd,worse=worse,s=s)
+def wait(by,T,s,ok=okW,usd=25,worse=0): return bids(by,T,ok,usd=usd,worse=worse,s=s)
 def buyreal(by,T,s,ok=okB,usd=25,worse=0,win=60):
     B=[]
     for ev,R in by.items():
@@ -19,7 +13,7 @@ def buyreal(by,T,s,ok=okB,usd=25,worse=0,win=60):
         if not d: continue
         got=cost=0.;first=None
         for r in R:
-            if not(r["same"] and ok(r)): continue
+            if not ok(r) or (first and r["yes"]!=first["yes"]): continue
             want=int((usd-cost)/(r["a"]/100))
             if want<1: break
             i=bisect.bisect_left(d["ts"],r["t"]+1); q=0.
@@ -36,7 +30,7 @@ def buylate(by,s,ok=okB,usd=25,worse=0):
     B=[]
     for ev,R in by.items():
         for r in R:
-            if not(r["same"] and ok(r)) or r["a1"] is None or max(r["a"],r["a1"])>98: continue
+            if not ok(r) or r["a1"] is None or max(r["a"],r["a1"])>98: continue
             p=(max(r["a"],r["a1"])+worse)/100; n=int(usd/p)
             B.append(dict(ev=ev,t=r["t"],cost=n*p+.07*n*p*(1-p),pay=float(n) if r["win"] else 0.,px=p,r=r,s=s)); break
     return B
@@ -45,7 +39,7 @@ def days(*bys):
     x=[r["t"]//86400 for by in bys for R in by.values() for r in R]; return len(set(x))
 if __name__=="__main__":
     parts=["pick"]+(["seal"] if "sealed" in sys.argv else [])
-    D={(s,p):lock(prep(s,p=="seal")) for s in("nba","ncaamb","ncaawb") for p in parts}; T={s:tapes(s) for s in("nba","ncaamb","ncaawb")}
+    D={(s,p):prep(s,p=="seal") for s in("nba","ncaamb","ncaawb") for p in parts}; T={s:tapes(s) for s in("nba","ncaamb","ncaawb")}
     def W(p,**k): return [b for s in T for q in p for b in wait(D[s,q],T[s],s,**k)]
     def Bn(p,f=buyreal,**k): return [b for q in p for b in (f(D["ncaawb",q],T["ncaawb"],"ncaawb",**k) if f is buyreal else f(D["ncaawb",q],"ncaawb",**k))]
     for p in parts:
