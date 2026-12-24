@@ -20,8 +20,8 @@ What that means for each thing we run or test:
 
 - **Kalshi 15-minute crypto (the real bot), fx / metals / oil / gas / S&P 15-minute rounds, hourly temperature
   rounds:** not in it at all. No series ending in 15M and no KXTEMP series exist in its market list. They started
-  after Nov 2025. Our own stores already go further back than anything here.
-- **Kalshi daily temperature highs (KXHIGHNY, CHI, MIA, AUS, DEN, LAX, PHIL):** Oct 2024 to Nov 2025, about 4.1
+  after Nov 2025. So it has no older days of these rounds for us.
+- **Kalshi daily temperature highs (KXHIGHNY, CHI, MIA, AUS, DEN, LAX, PHIL):** Oct 2024 to Nov 2025, about 3.6
   million trades. But a re-test of the weather card needs Kalshi's per-thermometer temperature number, which is not
   in the file and which Kalshi only keeps for about 44 days. Daily highs vs forecasts were already tested and dropped
   (10 Nov, `wxcast.py`). Saved anyway (`ktr_KXHIGH*.parquet`).
@@ -43,5 +43,5 @@ What that means for each thing we run or test:
 
 - The download host (s3.jbecker.dev) drops long downloads: the first run died after 17 minutes with an HTTP/2
   error. `pmadata.py` now reconnects and carries on from the byte it reached. A whole pass takes about 45 minutes.
-- Half the files are empty macOS "._" copies (skipped).
+- It is full of macOS "._" shadow files that hold no data (skipped).
 - Polymarket fill files are named by row count, not block number; the blocks table turns blocks into dates.
