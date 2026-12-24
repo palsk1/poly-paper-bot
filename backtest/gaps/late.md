@@ -87,3 +87,23 @@ First look on 1-minute prices, picking dates only: cushion 2.5+: NHL +$0.14 (494
 `STORE_TAG=gap-store GITHUB_REPOSITORY=palsk1/poly-paper-bot python3 store.py pull bt_cache/gap_late`, then `python3 store.py pull bt_cache/stg/<league>`,
 `python3 gaps/late_final.py sealed` (both rules), `gaps/late_check.py` (attacks), `gaps/late_delay.py` and `gaps/late_lead.py nba ncaamb` (feed delay),
 `gaps/late_rungs.py` (spreads and totals). Rules as written beforehand: `backtest/gaps/late_rule.md`.
+
+## Rule P, the same bid on point spreads: PASSES on games never seen before
+
+Rule S (spreads and totals together) lost 42 cents per $100, because totals lose. Spreads alone looked good there, so rule P
+(spreads only, nothing else changed) was written down, and then new games were fetched for it.
+
+| Rule P, $25 a rung | Rungs bet | Games | Rungs lost | Per $100 | Luck range |
+|---|---|---|---|---|---|
+| Old games (found here) | 215 | 128 | 2 | +$3.85 | +$3.42 to +$4.27 |
+| **New games (sealed)** | 532 | 312 | 7 | **+$2.21** | +$1.09 to +$3.34 |
+| New, first half / second half | | | | +$2.99 / +$1.44 | |
+| New, paying 1c more | 532 | 312 | 7 | +$1.18 | +$0.06 to +$2.30 |
+| New, never first in line | 437 | 268 | 7 | +$2.06 | +$0.71 to +$3.41 |
+| New, without the best 5 games | 506 | 307 | 7 | +$2.00 | +$0.82 to +$3.18 |
+| All | 747 | 440 | 9 | +$2.69 | +$1.88 to +$3.51 |
+| All, no cushion asked (control) | 2,543 | 1,156 | 95 | +$1.69 | +$0.69 to +$2.69 |
+
+About one game in four or five gives a bet, 1.7 rungs in each. Several rungs of one game can lose together: most out in one game $172,
+worst day -$37. Weak spots: the first half of the new games made twice the second half, and never first in line plus 1c more
+leaves +$1.03 (-$0.31 to +$2.37). Women's college has only 7 games with a bet. Run: `python3 gaps/late_p.py`.

@@ -23,7 +23,7 @@ if __name__=="__main__":
         for part in("old","new"):
                 by,T=one(part=="new",s,G)
                 if not by: continue
-                 X[part].append((s,by,T)); print(s,part,"games with rungs",len({R[0]["g"] for R in by.values()}),"rungs",len(by),"days",len({R[0]["t"]//86400 for R in by.values()}))
+                X[part].append((s,by,T)); print(s,part,"games with rungs",len({R[0]["g"] for R in by.values()}),"rungs",len(by),"days",len({R[0]["t"]//86400 for R in by.values()}))
     for nm,parts in(("old",("old",)),("NEW (sealed)",("new",)),("all",("old","new"))):
         Y=[y for p in parts for y in X[p]]
         A=lambda f,**k:[b for s,by,T in Y for b in f(by,T,s,**k)]
