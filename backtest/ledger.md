@@ -425,7 +425,7 @@ Why count: if you test 422 ideas that are all worthless, the luckiest one still 
 | 2026-12-24 | crypto bets ending at the same second priced apart (all dates, no peek) | 200 | 132 | +$22.39 | Ahead, but could be luck | dropped (gone within seconds) | gaps/linked*.py |
 | 2026-12-24 | NFL player bets on Kalshi, sell the over by waiting (unseen dates) | 130 | 60 | -$5.39 | Behind, but could be bad luck | dropped | gaps/props*.py |
 | 2026-12-24 | same evening bid on state pump prices, airport passengers, Trump posts; ship counts | 100 |  |  | Losing | dropped | backtest/gaps/counts.md |
-| 2026-12-24 | US pump price ladders on Kalshi, wait late in the evening (paper card pump_wait, waits for Jan) | 90 | 298 | +$4.57 | Looks real | open | gaps/counts*.py, gaps/killg*.py |
+| 2026-12-24 | US pump price ladders on Kalshi, wait late in the evening (paper card pump_wait since 24 Dec) | 90 | 298 | +$4.57 | Looks real | open | gaps/counts*.py, gaps/killg*.py |
 | 2026-12-24 | daily rain on Kalshi, wait on No (unseen days) | 80 | 99 | +$1.27 | Ahead, but could be luck | open | gaps/temp_rain*.py |
 | 2026-12-24 | soccer during the game on Kalshi, wait on the safe side late (unseen games) | 420 | 287 | -$1.70 | Behind, but could be bad luck | dropped | gaps/soccer*.py |
 | 2026-12-24 | Rotten Tomatoes film scores, wait at 90-98c in the last 36 hours, Kalshi (unseen films +$2.83) | 215 | 204 | +$3.95 | Looks real | open | gaps/tomato*.py |

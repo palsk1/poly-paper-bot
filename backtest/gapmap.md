@@ -13,7 +13,7 @@ About 1,700 versions tried over nine ideas. The rule was always written down bef
 
 | # | Idea | Unseen dates | Answer |
 |---|---|---|---|
-| 8 | **Pump prices** (Kalshi, wait late in the evening) | **+$5.60** | **The best one.** A second helper tried to break it and could not. Paper card `pump_wait` is written, waiting for Jan |
+| 8 | **Pump prices** (Kalshi, wait late in the evening) | **+$5.60** | **The best one.** A second helper tried to break it and could not. Paper card `pump_wait` runs since 24 Dec |
 | 1 | Late in a basketball game, wait on the safe side | +$1.59 | Runner-up. Holds up, but 1c worse leaves +$0.62. Needs a live score test first |
 | 9 | Rotten Tomatoes, wait at 90-98c on films | +$2.83 | Small and thin: about $1 a day. Counting reviews failed |
 | 2 | Daily rain, wait on No | +$1.27 | Thin: about $1 a day |
