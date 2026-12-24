@@ -21,3 +21,10 @@ any day after 8 Dec. On the picking dates it made +$30.81 per $100 on 177 bets, 
 about 200 versions were looked at.
 
 **Test (a), sure pairs on Kalshi, has no settings to choose**, so it was counted on all recorder dates at once.
+
+**Pinned by the second helper before opening the sealed dates (24 Dec, about 08:55 UTC).** The first helper's scoring script
+was never saved, so Rule 1 was coded again from the words above (`gaps/linked_r1.py`). On the picking dates it gives
++$32.29 per $100 on 159 bets (the first helper noted +$30.81 on 177), so it is the same rule or very near it. Settings left
+open by the words: fair price with Binance 3 seconds old; fee 0.07 x p x (1-p) a share (the dearer, older fee; the site
+lists 0.01 today, shown beside it only). Warning already seen on the picking dates: buying one look (a minute) later
+leaves +$2.65 per $100, and without the best five hours the rule is behind (-$19). Sealed dates scored once with this.
