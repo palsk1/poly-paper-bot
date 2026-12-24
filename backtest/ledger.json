@@ -5220,6 +5220,45 @@
    "src": "aim.py, backtest/aim.md"
   },
   {
+   "id": "real_kalshi_crypto_rule_with_a_jumpiest_stretch_cushion_10_m",
+   "date": "2026-12-23",
+   "what": "real Kalshi crypto rule with a jumpiest-stretch cushion (10 min or 1 h, bar 1.8)",
+   "tries": 60,
+   "bets": 27786,
+   "groups": 10648,
+   "per100": 0.5,
+   "floor100": 0.26,
+   "verdict": "Looks real",
+   "status": "open",
+   "src": "kjump.py"
+  },
+  {
+   "id": "real_kalshi_rule_on_near_zcash_all_days_23_dec_re_check_25_b",
+   "date": "2026-12-23",
+   "what": "real Kalshi rule on NEAR + Zcash, all days (23 Dec re-check, $25 bids)",
+   "tries": 4,
+   "bets": 4000,
+   "groups": 3205,
+   "per100": 0.4,
+   "floor100": 0.04,
+   "verdict": "Looks real",
+   "status": "open",
+   "src": "kjump.py"
+  },
+  {
+   "id": "real_kalshi_rule_on_near_zcash_only_the_days_after_the_idea_",
+   "date": "2026-12-23",
+   "what": "real Kalshi rule on NEAR + Zcash, only the days after the idea (23 Dec re-check, $25 bids)",
+   "tries": 1,
+   "bets": 1094,
+   "groups": 879,
+   "per100": 0.41,
+   "floor100": 0.08,
+   "verdict": "Looks real",
+   "status": "open",
+   "src": "kjump.py"
+  },
+  {
    "id": "the_reddit_23_an_hour_bitcoin_5_minute_wallet_its_own_bets_2",
    "date": "2026-12-24",
    "what": "The Reddit $23-an-hour Bitcoin 5-minute wallet, its own bets 22 Nov-14 Dec (not copyable)",

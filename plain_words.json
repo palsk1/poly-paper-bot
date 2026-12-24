@@ -220,6 +220,13 @@
       "loses": "The coin swings back across the start price before the close. One loss eats about 10-30 wins, and with the lower bar and the longer wait there will be several losses a day.",
       "group": "kcmaker"
     },
+    "kc_maker_jump": {
+      "say": "The real Kalshi crypto bot's bet with a smarter safety bar. The real bot asks how much the coin moved in the last hour. This one also looks at the last 10 minutes and uses whichever was jumpier, so a calm hour can't make a bet look safe when the price has just started jumping.",
+      "example": "Bitcoin started the 15 minutes at $63,400. With 3 minutes left it is $200 clear. The last hour was calm, so the real bot bids. But the last 10 minutes were wild, so this card skips it.",
+      "wins": "The coin stays on the winning side to the end, which it almost always does when it is that far clear.",
+      "loses": "The coin swings back across the start price in the last minutes. One loss eats about 100 wins or more.",
+      "group": "kcmaker"
+    },
     "kc_maker_mid": {
       "say": "Like kc_maker, but it skips the coins that sit close to their start price. Those near-the-line bets were where almost all the flips came from. It asks for less room than the real bot, so it bets more often.",
       "example": "Bitcoin started the 15 minutes at $63,400. With 3 minutes left it is $150 clear, enough for this one but not for the real bot. We offer 96c for Yes. Bitcoin stays above: the $0.96 pays $1.00.",

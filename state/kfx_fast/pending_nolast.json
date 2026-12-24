@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-24T00:29:08Z",
- "last_window": "2026-12-24T00:30:00Z",
- "looks": 56293,
+ "last_look": "2026-12-24T00:44:17Z",
+ "last_window": "2026-12-24T00:45:00Z",
+ "looks": 56319,
  "orders": {
   "KXAUDUSD15M-26DEC231700-30": {
    "ask": 0.98,
@@ -66,26 +66,26 @@
    "ticker": "KXAUDUSD15M-26DEC231730-30",
    "title": "AUD/USD price up in next 15 mins? (Target price: 0.64969)"
   },
-  "KXCOPPER15M-26DEC231645-45": {
+  "KXAUDUSD15M-26DEC231945-30": {
    "ask": 0.99,
    "bid": 0.98,
-   "close": "2026-12-23T21:45:00Z",
+   "close": "2026-12-24T00:45:00Z",
    "cost": 9.8,
    "fast": true,
    "front": false,
-   "kalshi_z": 3.08,
-   "minutes_left": 4.94,
+   "kalshi_z": 2.92,
+   "minutes_left": 5.02,
    "outcome": "yes",
-   "placed": "2026-12-23T21:40:08Z",
+   "placed": "2026-12-24T00:40:01Z",
    "price": 0.98,
-   "queue": 8208.43,
-   "series": "KXCOPPER15M",
+   "queue": 957.83,
+   "series": "KXAUDUSD15M",
    "shares": 10,
    "side": "yes",
    "spot_z": null,
-   "strike": 5.49338,
-   "ticker": "KXCOPPER15M-26DEC231645-45",
-   "title": "Copper price up in next 15 mins? (Target Price: $5.49338)"
+   "strike": 0.65019,
+   "ticker": "KXAUDUSD15M-26DEC231945-30",
+   "title": "AUD/USD price up in next 15 mins? (Target price: 0.65019)"
   },
   "KXCOPPER15M-26DEC231700-00": {
    "ask": 0.96,
@@ -401,6 +401,27 @@
    "strike": 1.43672,
    "ticker": "KXUSDCAD15M-26DEC231930-30",
    "title": "USD/CAD price up in next 15 mins? (Target price: 1.43672)"
+  },
+  "KXUSDCAD15M-26DEC231945-30": {
+   "ask": 0.98,
+   "bid": 0.97,
+   "close": "2026-12-24T00:45:00Z",
+   "cost": 9.7,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.65,
+   "minutes_left": 4.51,
+   "outcome": "no",
+   "placed": "2026-12-24T00:40:55Z",
+   "price": 0.97,
+   "queue": 243.1,
+   "series": "KXUSDCAD15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 1.43675,
+   "ticker": "KXUSDCAD15M-26DEC231945-30",
+   "title": "USD/CAD price up in next 15 mins? (Target price: 1.43675)"
   },
   "KXUSDJPY15M-26DEC231715-30": {
    "ask": 0.98,
