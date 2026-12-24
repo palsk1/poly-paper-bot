@@ -5218,6 +5218,19 @@
    "verdict": "Too early to tell",
    "status": "re-check",
    "src": "aim.py, backtest/aim.md"
+  },
+  {
+   "id": "the_reddit_23_an_hour_bitcoin_5_minute_wallet_its_own_bets_2",
+   "date": "2026-12-24",
+   "what": "The Reddit $23-an-hour Bitcoin 5-minute wallet, its own bets 22 Nov-14 Dec (not copyable)",
+   "tries": 1,
+   "bets": 6031,
+   "groups": 6031,
+   "per100": 2.09,
+   "floor100": 0.28,
+   "verdict": "Looks real",
+   "status": "dropped",
+   "src": "wallet5m.py, backtest/wallet5m_23hour.md"
   }
  ]
 }

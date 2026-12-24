@@ -2,9 +2,9 @@
 
 Kept by `exam.py`. One line per idea. A new line is added every time an idea sits the exam (`exam.score`). Rebuild this page with `python3 exam.py ledger`.
 
-**406 ideas examined, in about 195,612 versions.** 303 dropped, 103 still being tested or waiting. **Looks real: 21.**
+**407 ideas examined, in about 195,613 versions.** 304 dropped, 103 still being tested or waiting. **Looks real: 22.**
 
-Why count: if you test 406 ideas that are all worthless, the luckiest one still looks good. With 406 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
+Why count: if you test 407 ideas that are all worthless, the luckiest one still looks good. With 407 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
 
 | Date | Idea | Versions tried | Separate bets | Per $100 | Verdict | Now | Where |
 |---|---|---|---|---|---|---|---|
@@ -414,5 +414,6 @@ Why count: if you test 406 ideas that are all worthless, the luckiest one still 
 | 2026-12-14 | Kalshi weekly re-learner (all fast markets, best of 32 settings) | 32 | 1129 | +$6.40 | Ahead, but could be luck | dropped | kroll.py |
 | 2026-12-14 | Polymarket pre-game sports bid 1c under Kalshi's middle price (xsport) | 70 | 676 | +$8.70 | Ahead, but could be luck | lead | xsport.py |
 | 2026-12-22 | Re-check 21 Dec, written down 22 Nov: OpenRouter lab share (Kalshi), Yes at 15-85c on the first day, weeks ending 30 Nov-21 Dec | 1 | 4 | +$18.83 | Too early to tell | re-check | aim.py, backtest/aim.md |
+| 2026-12-24 | The Reddit $23-an-hour Bitcoin 5-minute wallet, its own bets 22 Nov-14 Dec (not copyable) | 1 | 6031 | +$2.09 | Looks real | dropped | wallet5m.py, backtest/wallet5m_23hour.md |
 
 "Per $100" is the strictest number the dig reported (real or pessimistic prices). Lines from before 2026-11-10 were filled in by hand from the reports: their verdicts are the dig's own words put into the exam's five verdicts, and their version counts are estimates.
