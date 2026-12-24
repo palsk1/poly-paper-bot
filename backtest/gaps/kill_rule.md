@@ -1,4 +1,4 @@
-# Breaking rules W and P: written before the last spread prices were opened (24 Dec 2026, ~16:20 UTC)
+# Breaking rules W and P: written before the last spread prices were opened (24 Dec 2026, about 15:58 UTC)
 
 Rule P as written ($25 on every rung) lost $1.88 per $100 on 730 NBA games never fetched before (207 bet, 413 rungs, 20 lost).
 One comeback (Cleveland at New York, 19 May 2026) took ten rungs at once.
