@@ -152667,3 +152667,5 @@
 {"filled": 6.0, "pnl": 0.036, "price": 0.994, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC240100-00", "track": "kc_filter_reference", "ts": "2026-12-24T06:02:35Z", "type": "kmaker_fill"}
 {"filled": 6.0, "pnl": 0.042, "price": 0.993, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC240100-00", "track": "kc_filter_reference", "ts": "2026-12-24T06:02:35Z", "type": "kmaker_fill"}
 {"pnl": 0.9, "price": 0.91, "shares": 10.0, "side": "no", "ticker": "KXNBA2D-26DEC23DENLAL-LALAREAVES15", "track": "kalshi_patient", "ts": "2026-12-24T06:02:36Z", "type": "kpatient_result"}
+{"outcome": "Under", "pnl": -2.4123, "price": 0.0, "reason": "resolved", "title": "Stanford vs. Oregon State: O/U 63.5", "token": "616134153302675563814496520579580923830286050326725633184736659353024593921", "track": "w_0x448861", "ts": "2026-12-24T06:05:40Z", "type": "paper_close"}
+{"outcome": "Under", "pnl": -2.4123, "price": 0.0, "reason": "resolved", "title": "Stanford vs. Oregon State: O/U 63.5", "token": "616134153302675563814496520579580923830286050326725633184736659353024593921", "track": "wb_0x448861", "ts": "2026-12-24T06:05:40Z", "type": "paper_close"}
