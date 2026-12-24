@@ -198,5 +198,130 @@ def peek2():
     print("REV CDX", b[:3000])
 
 
+CDX = "https://web.archive.org/cdx/search/cdx?output=json&fl=timestamp,original,statuscode,digest&filter=statuscode:200&limit=3000"
+SLUG = {}          # hand fixes: event -> page path
+
+
+def slugs(q, year, tv):
+    """Likely page addresses for a film title, best guess first."""
+    import unicodedata
+    t = re.sub(r"\s*Rotten Tomatoes score\?$", "", q).strip()
+    sea = re.search(r":? Season (\d+)", t)
+    t0 = re.sub(r":? Season \d+", "", t)
+    t0 = re.sub(r"\(.*?\)", "", t0)
+    t0 = unicodedata.normalize("NFKD", t0).encode("ascii", "ignore").decode().lower().replace("&", "and").replace("'", "").replace(".", "")
+    a = re.sub(r"[^a-z0-9]+", "_", t0).strip("_")
+    if tv:
+        n = int(sea.group(1)) if sea else 1
+        return [f"tv/{a}/s{n:02d}", f"tv/{a}"]
+    b = re.sub(r"^the_", "", a)
+    out = []
+    for x in (a, b):
+        for y in (f"{x}_{year}", x, f"{x}_{year - 1}"):
+            if "m/" + y not in out:
+                out.append("m/" + y)
+    return out
+
+
+def parse(b):
+    """(fresh, rotten, score, count) shown by an archived page."""
+    for k in ("criticsAll", "criticsScore"):
+        for m in re.finditer(r'"%s":\{([^{}]*)\}' % k, b):
+            x = m.group(1)
+            g = lambda n: (re.search(r'"%s":"?(\d+)' % n, x) or [None, None])[1]
+            f, r, s, n = g("likedCount"), g("notLikedCount"), g("score"), g("reviewCount") or g("ratingCount")
+            if s and (n or f):
+                return [int(f) if f else None, int(r) if r else None, int(s), int(n) if n else None]
+    m = re.search(r'"name":"Tomatometer"[^}]*?"ratingCount":(\d+)[^}]*?"ratingValue":"?(\d+)', b)
+    if m:
+        return [None, None, int(m.group(2)), int(m.group(1))]
+    m = re.search(r'tomatometerscore="?(\d+)', b)
+    n = re.search(r'(\d+)\+? (?:Critic )?Reviews', b)
+    if m and n:
+        return [None, None, int(m.group(1)), int(n.group(1))]
+    return None
+
+
+def st(t):
+    return time.strftime("%Y%m%d%H%M%S", time.gmtime(t))
+
+
+def uts(s):
+    import calendar
+    return calendar.timegm(time.strptime(s, "%Y%m%d%H%M%S"))
+
+
+def way(mins="55", part="0", parts="1", days="10", step="2"):
+    """Archived copies of each film's page in the last `days` days before the settle time -> review counts with honest times."""
+    T0 = time.time()
+    d = rj("markets")
+    ev = {}
+    for m in d["markets"].values():
+        if m["res"] in ("yes", "no"):
+            ev.setdefault(m["ev"], m)
+    evs = sorted(ev, key=lambda e: -ev[e]["close"])
+    evs = [e for i, e in enumerate(evs) if i % int(parts) == int(part)]
+    name = f"way_{part}"
+    got = rj(name, {}) or {}
+    nf = 0
+    for e in evs:
+        if time.time() - T0 > float(mins) * 60:
+            print("time is up")
+            break
+        m = ev[e]
+        g = got.get(e)
+        if g and g.get("done"):
+            continue
+        b = m["close"]
+        a = b - float(days) * 86400
+        yr = int(time.strftime("%Y", time.gmtime(b)))
+        best = None
+        for sl in ([SLUG[e]] if e in SLUG else slugs(m["q"], yr, "RTTV" in d["series"][m["s"]]["terms"])):
+            try:
+                r = json.loads(web(f"{CDX}&url=rottentomatoes.com/{sl}&from={st(a)}&to={st(b + 86400)}", tries=4, timeout=60) or "[]")[1:]
+            except Exception as x:
+                print("cdx fail", e, sl, str(x)[:80], flush=True)
+                time.sleep(20)
+                continue
+            if r and (best is None or len(r) > len(best[1])):
+                best = (sl, r)
+            if len(r) >= 8:
+                break
+            time.sleep(1)
+        if not best:
+            got[e] = {"slug": None, "snaps": [], "done": 1}
+            print(e, m["q"], "NO PAGE", flush=True)
+            continue
+        want, last = [], 0
+        for t, u, _, dg in best[1]:
+            if uts(t) - last >= float(step) * 3600 or uts(t) > b:
+                want.append((t, u))
+                last = uts(t)
+        out, bad = [], 0
+
+        def one(x):
+            for i in range(4):
+                try:
+                    return x[0], parse(web(f"https://web.archive.org/web/{x[0]}id_/{x[1]}", tries=1, timeout=60))
+                except Exception as err:
+                    er = str(err)
+                    if "404" in er or "403" in er:
+                        return x[0], None
+                    time.sleep(15 * (i + 1))
+            return x[0], "fail"
+        with cf.ThreadPoolExecutor(3) as ex:
+            for t, p in ex.map(one, want):
+                nf += 1
+                if p and p != "fail":
+                    out.append([uts(t)] + p)
+                else:
+                    bad += 1
+        got[e] = {"slug": best[0], "snaps": out, "bad": bad, "n": len(best[1]), "done": 1}
+        print(e, best[0], "copies", len(best[1]), "read", len(out), "bad", bad, "| last", out[-1][1:] if out else None, "settled", m["val"], f"| {nf} pages {time.time() - T0:.0f}s", flush=True)
+        wj(name, got)
+    wj(name, got)
+    print("films", len(got), "with counts", sum(bool(g["snaps"]) for g in got.values()))
+
+
 if __name__ == "__main__":
     globals()[sys.argv[1]](*sys.argv[2:])
