@@ -37,7 +37,8 @@ def games(span):
         cur = r.get('cursor')
         if not cur or not rows: break
     return out
-def run(minutes):
+def run(minutes, demo=False):
+    """demo: also treats games up to two days ahead as in play, to test the book reading when nothing is on"""
     os.makedirs(DIR, exist_ok=True); t0 = time.time(); end = t0+minutes*60; fn = f'{DIR}/book_{int(t0)}.jsonl.gz'; f = gzip.open(fn, 'wt'); last = {}; n = 0; px = {}; ms = {}; mk = {}; done = set(); tg = tp = 0; seen = set(); err = collections.Counter()
     def put(*x):
         if last.get((x[0], x[2])) != x[3:]: last[x[0], x[2]] = x[3:]; f.write(json.dumps(x)+'\n')
@@ -46,7 +47,7 @@ def run(minutes):
             t = time.time()
             if t-tg > 600:
                 tg = t
-                try: ms.update(games(900))
+                try: ms.update(games(2*86400 if demo else 900))
                 except Exception as e: err[str(e)[:60]] += 1
                 for i, (ev, st) in ms.items():
                     if ev in mk: continue
@@ -57,6 +58,7 @@ def run(minutes):
                                 mk[ev].append(m['ticker']); f.write(json.dumps(['m', t, m['ticker'], ev, m.get('yes_sub_title'), m.get('floor_strike'), m.get('custom_strike')])+'\n')
                         except Exception as e: err[str(e)[:60]] += 1
                 print(f'{(t-t0)/60:.0f} min: games {len(ms)}, markets {sum(map(len, mk.values()))}', flush=True)
+            if demo: seen |= set(list(mk)[:12])
             live = {i: e for i, (e, st) in ms.items() if st < t+300 and e not in done}
             ids = list(live)
             for i in range(0, len(ids), 50):
@@ -119,4 +121,4 @@ def score(files, usd=25):
         print(dict(tot))
 if __name__ == '__main__':
     if sys.argv[1] == 'score': score(sys.argv[2:])
-    else: run(float(sys.argv[1]))
+    else: run(float(sys.argv[1]), 'demo' in sys.argv)
