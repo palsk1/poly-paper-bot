@@ -2,9 +2,9 @@
 
 Kept by `exam.py`. One line per idea. A new line is added every time an idea sits the exam (`exam.score`). Rebuild this page with `python3 exam.py ledger`.
 
-**409 ideas examined, in about 195,677 versions.** 303 dropped, 106 still being tested or waiting. **Looks real: 24.**
+**410 ideas examined, in about 195,678 versions.** 304 dropped, 106 still being tested or waiting. **Looks real: 25.**
 
-Why count: if you test 409 ideas that are all worthless, the luckiest one still looks good. With 409 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
+Why count: if you test 410 ideas that are all worthless, the luckiest one still looks good. With 410 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
 
 | Date | Idea | Versions tried | Separate bets | Per $100 | Verdict | Now | Where |
 |---|---|---|---|---|---|---|---|
@@ -417,5 +417,6 @@ Why count: if you test 409 ideas that are all worthless, the luckiest one still 
 | 2026-12-23 | real Kalshi crypto rule with a jumpiest-stretch cushion (10 min or 1 h, bar 1.8) | 60 | 10648 | +$0.50 | Looks real | open | kjump.py |
 | 2026-12-23 | real Kalshi rule on NEAR + Zcash, all days (23 Dec re-check, $25 bids) | 4 | 3205 | +$0.40 | Looks real | open | kjump.py |
 | 2026-12-23 | real Kalshi rule on NEAR + Zcash, only the days after the idea (23 Dec re-check, $25 bids) | 1 | 879 | +$0.41 | Looks real | open | kjump.py |
+| 2026-12-24 | The Reddit $23-an-hour Bitcoin 5-minute wallet, its own bets 22 Nov-14 Dec (not copyable) | 1 | 6031 | +$2.09 | Looks real | dropped | wallet5m.py, backtest/wallet5m_23hour.md |
 
 "Per $100" is the strictest number the dig reported (real or pessimistic prices). Lines from before 2026-11-10 were filled in by hand from the reports: their verdicts are the dig's own words put into the exam's five verdicts, and their version counts are estimates.
