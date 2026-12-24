@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Gap 9: Rotten Tomatoes score markets (Kalshi KXRT). Research only, no orders.
   probe gap_tomato_peek     what series there are, rules text, which free review-count sources a script may read
-  probe gap_tomato_list     every KXRT market (settled + open) -> bt_cache/gap_tomato/markets.json.gz
+  probe gap_tomato_listing     every KXRT market (settled + open) -> bt_cache/gap_tomato/markets.json.gz
   probe gap_tomato_tapes    hourly quotes + full trade lists of settled markets
   probe gap_tomato_wiki     score + review count from the revision history of each film's Wikipedia article
   probe gap_tomato_way      the same from the Internet Archive's copies of the film's page
@@ -75,6 +75,104 @@ def peek():
     t("wayback robots", "https://web.archive.org/robots.txt", 600)
     t("cdx", "https://web.archive.org/cdx/search/cdx?url=rottentomatoes.com/m/superman_2025&output=json&fl=timestamp,statuscode,digest&collapse=timestamp:10&from=202506&to=202508&limit=300", 5000)
     t("wiki", "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Superman_(2025_film)&rvlimit=20&rvprop=timestamp|size&rvstart=2025-07-12T00:00:00Z&rvdir=older&format=json", 1500)
+
+
+def rt_series():
+    out = {}
+    for s in kget("/series", {}).get("series") or []:
+        u = s.get("contract_terms_url") or ""
+        if re.search(r"/(RT|RTTV)\.pdf", u) or s.get("ticker") in ("KXRT", "RT", "KXRTTV"):
+            out[s["ticker"]] = {"title": s.get("title"), "fee": s.get("fee_type"), "terms": u}
+    return out
+
+
+def listing():
+    ser, out = rt_series(), {}
+    for tk in ser:
+        for path, st in (("/markets", "settled"), ("/markets", "open"), ("/markets", "closed"), ("/historical/markets", None)):
+            cur = None
+            while True:
+                p = {"series_ticker": tk, "limit": 1000}
+                if st:
+                    p["status"] = st
+                if cur:
+                    p["cursor"] = cur
+                try:
+                    r = kget(path, p)
+                except Exception as e:
+                    print("fail", tk, path, str(e)[:80])
+                    break
+                got = r.get("markets") or []
+                for m in got:
+                    if m.get("event_ticker", "").split("-")[0] != tk and m.get("series_ticker") not in (None, tk):
+                        continue
+                    ot, ct = yesno.iso_ts(m.get("open_time")), yesno.iso_ts(m.get("close_time"))
+                    out[m["ticker"]] = {"t": m["ticker"], "ev": m["event_ticker"], "s": tk, "q": m.get("title"), "w": m.get("yes_sub_title"),
+                        "k": m.get("floor_strike"), "k2": m.get("cap_strike"), "ty": m.get("strike_type"), "open": ot, "close": ct,
+                        "occ": yesno.iso_ts(m.get("occurrence_datetime")), "exp": yesno.iso_ts(m.get("expected_expiration_time")), "lat": yesno.iso_ts(m.get("latest_expiration_time")), "res": m.get("result"),
+                        "val": m.get("expiration_value"), "rules": m.get("rules_primary"), "r2": (m.get("rules_secondary") or "")[:900],
+                        "vol": bot.fnum(m.get("volume_fp") or m.get("volume"), 0), "st": m.get("status")}
+                cur = r.get("cursor")
+                if not cur or not got:
+                    break
+    wj("markets", {"series": ser, "markets": out})
+    ev = collections.defaultdict(lambda: [])
+    for m in out.values():
+        ev[m["ev"]].append(m)
+    print(len(ser), "series", len(out), "markets", len(ev), "events")
+    by = collections.Counter(time.strftime("%Y-%m", time.gmtime(v[0]["close"])) for v in ev.values())
+    print(sorted(by.items()))
+    for e, v in sorted(ev.items(), key=lambda kv: kv[1][0]["close"])[-40:]:
+        print(e, v[0]["q"], len(v), time.strftime("%m-%d %H:%M", time.gmtime(v[0]["open"])), time.strftime("%m-%d %H:%M", time.gmtime(v[0]["close"])), v[0]["val"], round(sum(m["vol"] for m in v)))
+
+
+def tape(m):
+    a, b = m["open"], m["close"]
+    cs = []
+    for path in (f"/series/{m['s']}/markets/{m['t']}/candlesticks", f"/historical/markets/{m['t']}/candlesticks"):
+        try:
+            r = kget(path, {"start_ts": int(a - 3600), "end_ts": int(b), "period_interval": 60})
+        except Exception:
+            continue
+        for c in r.get("candlesticks") or []:
+            t, bid, ask = yesno.k_candle(c)
+            cs.append([t, bid, ask])
+        if cs:
+            break
+    tr, done, path = khouse.trades_span(m["t"], a, b, 80)
+    tr.sort()
+    return m["t"], {"c": cs, "tr": tr, "full": done, "p": path}
+
+
+def tapes(mins="50", part="0", parts="1"):
+    """One shard per event batch; skips what is there. Fetches settled markets of all RT series, newest events first."""
+    T0, ms = time.time(), rj("markets")["markets"]
+    ev = collections.defaultdict(dict)
+    for k, m in ms.items():
+        if m["res"] in ("yes", "no"):
+            ev[m["ev"]][k] = m
+    evs = sorted(ev, key=lambda e: -max(m["close"] for m in ev[e].values()))
+    evs = [e for i, e in enumerate(evs) if i % int(parts) == int(part)]
+    name = f"tapes_{part}"
+    got = rj(name, {}) or {}
+    n = 0
+    for e in evs:
+        todo = [m for k, m in ev[e].items() if k not in got]
+        if not todo:
+            continue
+        with cf.ThreadPoolExecutor(6) as ex:
+            for k, d in ex.map(tape, todo):
+                got[k] = d
+        n += 1
+        if n % 20 == 0:
+            wj(name, got)
+            print(n, "events", len(got), "markets", sum(len(x["tr"]) for x in got.values()), "trades", round(time.time() - T0), "s", flush=True)
+        if time.time() - T0 > float(mins) * 60:
+            print("time is up")
+            break
+    wj(name, got)
+    bad = [k for k, d in got.items() if ms[k]["vol"] > 0 and not d["tr"]]
+    print("done", len(got), "of", sum(len(ev[e]) for e in evs), "| volume but no trades:", len(bad), bad[:10], "| not full:", sum(not d["full"] for d in got.values()))
 
 
 if __name__ == "__main__":
