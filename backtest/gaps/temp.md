@@ -3,9 +3,10 @@
 24 Dec 2026. Research only. Scripts `gaps/temp*.py`. Rules written before the sealed days were fetched:
 `temp_rule.md` (temperature), `temp_rain_rule.md` (rain).
 
-**Short answer.** Daily temperature: FAIL. Great on the picking days, a small loss on the sealed days.
-Daily rain on Kalshi, waiting on No: passes every mark as written, but only just. The sealed days made about a fifth of
-what the picking days made, and alone they could be luck. Worth a paper card, not money.
+**Short answer.** Two rules, both weak passes. Read by the letter (marks b to f on all days together), both pass every mark. That flatters
+them, because the picking days are inside "all days". On the sealed days alone:
+- **Rain on Kalshi, waiting on No:** +$1.27 per $100, about a fifth of the picking days, $0.96 a day. Worth a paper card, not money.
+- **Temperature on Kalshi:** +$0.38 per $100, about a tenth of the picking days, behind if we pay 1c more, behind in its second half. Faded. No card advised.
 
 ## The four numbers (rain, waiting on No; rough guesses)
 
@@ -33,7 +34,7 @@ Both halves of all days are ahead (+$4.72, +$1.02). September to December: +$1.0
 Shared exam: "Looks real" (all days, picking days included, so it flatters). Buying No at once instead: +$3.32 picking, +$0.02 sealed. Dead.
 Betting Yes late in the day lost $7 to $10 per $100 on the picking days: people pay up when clouds show.
 
-## Temperature: the rule and why it failed
+## Temperature: the rule and how it faded
 
 Kalshi's 48 daily high and low series. The side that is winning now, and would still win if the day went 1 degree further. Bid 85c or more,
 offer 4c or more above it, afternoon for highs, early morning and evening for lows. Bid 1c more, one hour, $10.
@@ -41,13 +42,19 @@ offer 4c or more above it, afternoon for highs, early morning and evening for lo
 | Per $100 bet | Bets | Lost | Result | Luck range | 1c worse | Without best 5 | A day at $10 |
 |---|---|---|---|---|---|---|---|
 | Picking, 174 days | 4,105 | 180 | +$3.51 | +$2.83 to +$4.18 | +$2.39 | +$3.45 | $6.67 |
-| **Sealed, 50 days** (every second day) | 1,221 | 94 | **-$0.58** | -$2.26 to +$1.14 | -$1.65 | -$0.82 | -$1.13 |
-| All, 224 days | 5,326 | 274 | +$2.58 | +$1.98 to +$3.25 | +$1.47 | +$2.53 | $4.93 |
+| **Sealed, 99 days** | 2,481 | 174 | **+$0.38** | -$0.70 to +$1.49 | -$0.70 | +$0.27 | $0.76 |
+| All, 273 days | 6,586 | 354 | +$2.33 | +$1.68 to +$2.94 | +$1.23 | +$2.29 | $4.53 |
 
-- Every month from January to June was well ahead. It faded from July: about +$1 in July, August and September. October flat, November -$3.22, December -$1.48.
-- Not a data fault. Our final reading gave a different answer from Kalshi in about 1 bucket in 100, before and after. 83 of the 94 lost
-  sealed bets were real weather: the temperature moved further than usual.
-- Kalshi changed the source to The Weather Company in mid August. From then on the rule is at +$0.58, could be luck.
+- **How it was scored, so nobody is misled:** the sealed days came in two halves, because the file store was full. Every second day came first:
+  -$0.58 per $100 on 50 days, and this page first said FAIL. The rule file names all days from 15 Sep to 22 Dec, so the full set above counts. The rule was not touched in between.
+- Halves: all days +$3.77 and +$0.95. Sealed days alone +$1.99 and -$1.34.
+- By month: 15-30 September +$3.63, October +$0.55, November -$0.19, December -$2.11. It gets worse, not better.
+- Bigger bets don't help: at $25 a side the sealed days made $0.02 per $100, at $50 they lost $0.51.
+- $300 account at $10 a side, sealed days: $0.65 a day, 1 day in 20 worse than -$28, worst day -$46, behind on 46 of 99 days.
+- Not a data fault. Our final reading gave a different answer from Kalshi in about 1 bucket in 100, before and after. Most lost bets were real
+  weather: the temperature moved further than usual.
+- Kalshi changed the source to The Weather Company in mid August. From then on the rule is at +$0.87, could be luck.
+- The shared exam says "Looks real" for all days together. The picking days carry that; don't lean on it.
 
 **The other questions.** A side that is already settled is almost never on sale under 98.5c (565 of 156,370 hourly looks on Kalshi, 2 or 3 bets on Polymarket).
 No on an impossible bucket is not a free lunch: those few Kalshi bets lost about $1 per $100 waiting and $7 buying, because the station's report and
@@ -68,7 +75,7 @@ Old order books don't exist, so the best bid was guessed from the last sale, and
 - The 5-minute station feed (Iowa) has no temperatures for these airports, only "M".
 - KXRAIN closes at local standard midnight whether it rained or not, so counting back from the close is safe there.
 - One storm covers many cities. Look at the whole-day luck range too.
-- The shared `gap-store` release is full (950 files): new files are dropped with only a warning. The sealed rain file is in the release `gap-temp-store`.
+- The shared `gap-store` release is full (950 files): new files are dropped with only a warning. The sealed rain file and half of the sealed temperature days (`sd_1of2`) are in the release `gap-temp-store`.
 
 ## Not checked
 
