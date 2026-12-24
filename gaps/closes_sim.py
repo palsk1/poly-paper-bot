@@ -35,7 +35,7 @@ def rows(s, back=60, lo=800, hi=985):
     out = []
     for e, close, g in load(s):
         lad = [m for m in g if m["st"] in ABOVE and m["lo"] is not None]
-        sp = c.spots(lad, close, back * 60 + 3700) if len(lad) >= 3 else {}
+        sp = c.spots(lad, close, back * 60 + 3720) if len(lad) >= 3 else {}
         for m in g:
             ts = [x[0] for x in m["tr"]]
             for mn in range(back, 0, -1):
