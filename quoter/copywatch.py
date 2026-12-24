@@ -115,13 +115,15 @@ def parse_pending(inp, wallets):
     """orders of our wallets inside a waiting settlement: [(wallet, side, token)]. An order is written as
     maker, signer, token, amount given, amount wanted, side: look for the wallet and check that what follows fits."""
     d, out = inp.lower(), []
-    w = words("0x" + d[10:])
-    for i, v in enumerate(w[:-5]):
-        a = "0x" + v[24:]
-        if v[:24] == "0" * 24 and a in wallets:
-            tok, give, want, side = (int(q, 16) for q in w[i + 2:i + 6])
-            if tok > 2 ** 200 and 0 < give < 2 ** 60 and 0 < want < 2 ** 60 and side in (0, 1):
-                out.append((a, "BUY" if side == 0 else "SELL", str(tok)))
+    for a in wallets:                                        # the orders sit in a packed block, not on whole 32-byte steps
+        i = d.find("0" * 24 + a[2:])
+        while i >= 0:
+            w = words("0x" + d[i:i + 6 * 64])
+            if len(w) == 6:
+                tok, give, want, side = (int(q, 16) for q in w[2:])
+                if tok > 2 ** 200 and 0 < give < 2 ** 60 and 0 < want < 2 ** 60 and side in (0, 1):
+                    out.append((a, "BUY" if side == 0 else "SELL", str(tok)))
+            i = d.find("0" * 24 + a[2:], i + 64)
     return out
 
 
@@ -185,9 +187,9 @@ class Watch:
     def dbg(self, x):
         if self.n["pending ours"] > 3:
             return
-        ws = words("0x" + (x.get("input") or "0x")[10:])
-        i = next((i for i, v in enumerate(ws) if "0x" + v[24:] in self.w), None)
-        self.say("DBG", x.get("to"), (x.get("input") or "")[:10], len(ws), i, [v.lstrip("0")[:44] for v in ws[max(0, (i or 0) - 3):(i or 0) + 12]])
+        d = (x.get("input") or "").lower()
+        i = next((d.find(a[2:]) for a in self.w if a[2:] in d), 24)
+        self.say("DBG", i, parse_pending(d, self.w), [v.lstrip("0")[:44] for v in words("0x" + d[i - 24:i + 700])])
 
     def waiting(self, tx, inp, r):
         if tx in self.pre:
@@ -449,7 +451,7 @@ def selftest():
     assert w.fill(line(6, 0, 500_000_000, 900_000_000), "n", r + 500_000)["tk"] == 1
     w.until[t] = r + 90_000
     w.book_msg(json.dumps({"event_type": "price_change", "price_changes": [{"asset_id": t, "side": "SELL", "price": "0.61", "size": "0"}]}), r + 1500)
-    inp = "0x12345678" + pad(64) + pad(7) + pad(int(a, 16)) + pad(int(a, 16)) + pad(tok) + pad(6_000_000) + pad(10_000_000) + pad(0) + pad(0)
+    inp = "0x12345678" + "ab" * 4 + pad(64) + pad(7) + pad(int(a, 16)) + pad(int(a, 16)) + pad(tok) + pad(6_000_000) + pad(10_000_000) + pad(0) + pad(0)
     assert parse_pending(inp, w.w) == [(a, "BUY", t)] and parse_pending(inp[:-128], {"0x" + "3" * 40: 1}) == []
     w.waiting("0x9", inp, r + 1600)
     w.log.flush()
