@@ -313,6 +313,40 @@ def do_rand(fam, per="300", since="2026-11-25"):
               sum(len(x["tr"]) for x in out.values()), flush=True)
 
 
+def do_big(name, per, lo, hi, *series):
+    """Bigger random draw (seed 11, no volume filter) for games starting lo <= day < hi. Saves every 500 markets."""
+    from concurrent.futures import ThreadPoolExecutor
+    st, T = all_starts(), lambda x: dt.datetime.strptime(x, "%Y%m%d").replace(tzinfo=dt.timezone.utc).timestamp()
+    for s in series:
+        ms = sorted((m for m in rj(mkpath(s), {}).values() if T(lo) <= st.get(props.game_key(m["ev"]), 0) < T(hi)), key=lambda m: m["t"])
+        tot = len(ms)
+        ms = random.Random(11).sample(ms, min(tot, int(per)))
+        for k in range(0, len(ms), 500):
+            f = f"{OUT}/b_{name}_{s}_{k:05d}.json.gz"
+            if os.path.exists(f):
+                continue
+            bygame, out, t0 = collections.defaultdict(list), {}, time.time()
+            for m in ms[k:k + 500]:
+                bygame[props.game_key(m["ev"])].append(m)
+
+            def g1(g):
+                S = st[g]
+                q, _ = quotes(bygame[g], S - 27 * 3600, S + 3600)
+                r = []
+                for m in bygame[g]:
+                    tr, full, _p = khouse.trades_span(m["t"], S - 26 * 3600, S, 12) if m["vol"] > 0 else ([], True, "")
+                    c = q.get(m["t"], [])
+                    r.append((m["t"], {"s": s, "w": m["w"], "res": m["res"], "ev": g, "S": S, "open": m["open"], "close": m["close"],
+                                       "c": c, "tr": sorted(tr), "full": full, "miss": bool(not tr and sum(x[3] for x in c if x[0] <= S) > 0)}))
+                return r
+            with ThreadPoolExecutor(6) as ex:
+                for r in ex.map(g1, sorted(bygame)):
+                    out.update(r)
+            wj(f, {"total": tot, "m": out})
+            print(name, s, "of", tot, k, "took", len(out), "no quotes", sum(not x["c"] for x in out.values()), "lost tapes",
+                  sum(x["miss"] for x in out.values()), "trades", sum(len(x["tr"]) for x in out.values()), f"{time.time() - t0:.0f}s", flush=True)
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     if a[0] == "multi":            # several steps in one run, split on "x": multi_oldstartsxlist-mainxgames-nba-25
@@ -320,5 +354,5 @@ if __name__ == "__main__":
             c, *r = step.split("-")
             {"list": do_list, "oldstarts": do_oldstarts, "games": do_games, "rand": do_rand}[c](*r)
         sys.exit()
-    {"list": do_list, "rules": do_rules, "starts": do_starts, "oldstarts": do_oldstarts, "games": do_games, "rand": do_rand}[a[0]](*a[1:]) if a[0] != "first" else [
+    {"list": do_list, "rules": do_rules, "starts": do_starts, "oldstarts": do_oldstarts, "games": do_games, "rand": do_rand, "big": do_big}[a[0]](*a[1:]) if a[0] != "first" else [
         do_rules(), do_starts(), do_list(*(a[1:] or []))]
