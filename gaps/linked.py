@@ -200,6 +200,72 @@ def rules(_=None):
             print(x, "failed", str(ex)[:100])
 
 
+def gm(path, pairs):
+    import urllib.parse
+    u = f"https://gamma-api.polymarket.com/{path}?" + urllib.parse.urlencode(pairs)
+    for i in range(5):
+        try:
+            r = bot.http_json(u)
+            return [x for x in bot.envelope_rows(r, path, "data") if isinstance(x, dict)]
+        except Exception as e:  # noqa
+            if i == 4:
+                print("gamma failed", str(e)[:100], flush=True)
+            time.sleep(2 * 2 ** i)
+    return None
+
+
+def slim(m):
+    return {"cid": m.get("conditionId"), "o": bot.jlist(m.get("outcomes")), "p": bot.jlist(m.get("outcomePrices")), "tok": bot.jlist(m.get("clobTokenIds")),
+            "closed": m.get("closed"), "vol": f(m.get("volume"), 0), "fee": m.get("feeSchedule"), "ft": m.get("feeType"), "src": m.get("resolutionSource"),
+            "end": m.get("endDate"), "line": (m.get("groupItemThreshold"), m.get("groupItemTitle")), "tick": m.get("orderPriceMinTickSize"),
+            "d": str(m.get("description"))[:260]}
+
+
+def pres(what, days="47"):
+    """Polymarket's own results: pres_ud1h, pres_ud4h, pres_ud15m, pres_ladder -> pres_<what>.json.gz {slug: ...}."""
+    now = int(time.time())
+    t1 = now // 3600 * 3600 - 3600
+    t0 = t1 - int(days) * 86400
+    out = load(f"pres_{what}", {}) or {}
+    if what == "ladder":
+        jobs = []
+        for c in range(t0, t1 + 1, 3600):
+            et = dt.datetime.fromtimestamp(c, UTC) - dt.timedelta(hours=5)
+            hh = f"{(et.hour % 12) or 12}{'am' if et.hour < 12 else 'pm'}"
+            for n in ("bitcoin", "ethereum"):
+                a = f"{n}-above-on-{et.strftime('%B').lower()}-{et.day}"
+                jobs.append([("slug", f"{a}-{et.year}-{hh}-et"), ("slug", f"{a}-{hh}-et")])
+        with ThreadPoolExecutor(6) as ex:
+            for i, r in enumerate(ex.map(lambda j: gm("events", j), jobs)):
+                for e in r or []:
+                    for m in e.get("markets") or []:
+                        out[m.get("slug")] = slim(m)
+                if i % 400 == 0:
+                    print(i, len(jobs), len(out), flush=True)
+    else:
+        w = {"ud1h": 3600, "ud4h": 14400, "ud15m": 900}[what]
+        coins = ("btc", "eth", "sol", "xrp", "doge", "bnb", "hype") if w > 900 else ("btc", "eth", "sol")
+        sl = [f"{c}-updown-{what[2:]}-{a}" for a in range(t0 // 14400 * 14400, t1 - w + 1, w) for c in coins]
+        gr = [sl[i:i + 40] for i in range(0, len(sl), 40)]
+        with ThreadPoolExecutor(6) as ex:
+            for i, r in enumerate(ex.map(lambda g: gm("markets", [("slug", x) for x in g] + [("closed", "true"), ("limit", 100)]), gr)):
+                for m in r or []:
+                    out[m.get("slug")] = slim(m)
+                if i % 100 == 0:
+                    print(i, len(gr), len(out), flush=True)
+    save(f"pres_{what}", out)
+    k = sorted(out)
+    print(what, len(out), "markets;", json.dumps(out[k[len(k) // 2]]) if k else "")
+
+
+def presall(days="47"):
+    for w in ("ladder", "ud1h", "ud4h", "ud15m"):
+        try:
+            pres(w, days)
+        except Exception as e:  # noqa
+            print(w, "failed", repr(e)[:200])
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
-    {"htape": htape, "rules": rules}[a[0]](*a[1:])
+    {"htape": htape, "rules": rules, "pres": pres, "presall": presall}[a[0]](*a[1:])
