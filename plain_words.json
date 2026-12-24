@@ -179,6 +179,13 @@
       "loses": "The other player comes back. In the history the men's matches only broke even, so this one is here to compare with the women-only version.",
       "status": "New since 23 Nov, not tested live yet. It never pays more than the price it saw; if the price has moved up, it skips the bet. About 10 to 17 bets a day when the tours are playing, each done in about an hour."
     },
+    "pump_wait": {
+      "say": "Every evening on Kalshi you can bet on tomorrow's average US pump price. Late at night, when the answer is nearly settled, it offers to buy the likely side a little cheaper and waits for someone who wants their money back early.",
+      "example": "Gas is about $3.00 and the question is 'above $2.97 tomorrow?'. The best offer to buy Yes is 93c. The bot offers 94c. If someone sells to it and the price prints at $2.99, it gets $1.00: a 6c win.",
+      "wins": "Someone sells to it cheaply and the pump price moves about as usual.",
+      "loses": "The pump price jumps, stalls or gets printed late (94c gone). Several bets can lose on the same night.",
+      "status": "New, not tested live yet. In the history it made about $2 a day lately on $300. A bad night cost about $50."
+    },
     "kalshi_patient": {
       "say": "On Kalshi, instead of paying the full price for a near-sure thing, it puts in a slightly lower offer and waits an hour, hoping someone in a hurry sells to it.",
       "example": "Someone sells 'Yes' at 96c, and the best offer to buy is 93c. The bot offers 94c and waits. If someone sells to it and the thing happens, it gets $1.00: a 6c win. If nobody sells, nothing happens and nothing is lost.",
