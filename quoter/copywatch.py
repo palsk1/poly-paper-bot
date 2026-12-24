@@ -182,6 +182,13 @@ class Watch:
         self.say("SIG", sig)
         return sig
 
+    def dbg(self, x):
+        if self.n["pending ours"] > 3:
+            return
+        ws = words("0x" + (x.get("input") or "0x")[10:])
+        i = next((i for i, v in enumerate(ws) if "0x" + v[24:] in self.w), None)
+        self.say("DBG", x.get("to"), (x.get("input") or "")[:10], len(ws), i, [v.lstrip("0")[:44] for v in ws[max(0, (i or 0) - 3):(i or 0) + 12]])
+
     def waiting(self, tx, inp, r):
         if tx in self.pre:
             return
@@ -307,6 +314,8 @@ class Watch:
                         self.n["pending seen"] += 1
                         if any(k in raw for k in keys):           # cheap text look first; only ours are unpacked
                             x = json.loads(raw)["params"]["result"]
+                            self.n["pending ours"] += 1
+                            self.dbg(x)
                             self.waiting(x["hash"], x.get("input") or "0x", r)
                         wait = 3
             except Exception as e:  # noqa: BLE001

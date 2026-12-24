@@ -85,7 +85,8 @@ def score_lines(lines):
             sig.append(x)
     out = {}
     for s in sig:
-        m, b = mk.get(s["t"]) or {}, bk.get(s["t"]) or []
+        m = mk.get(s["t"]) or {}
+        b = [q for q in bk.get(s["t"]) or [] if q[0] >= s["r"] - 10_000]       # nothing left over from an earlier bet
         hold = 1000 * float(m.get("delay") or 0)
         e = {"r": s["r"], "slug": m.get("s"), "ev": m.get("ev") or m.get("s"), "q": m.get("q"), "o": m.get("o"), "fee": m.get("fee"),
              "hold": hold / 1000, "p": s["p"], "u": s["u"], "tk": s["tk"], "lag": s["r"] - s["bt"] if s.get("bt") else None,
