@@ -66,7 +66,7 @@ def guess(V, day, now, pub=9):
     return p, max(1e-4, sum(miss) / len(miss))
 
 
-def run(s, V, usd=10, pub=9, step=3600, until=None, since=None, lo=.85, hi=.98):
+def run(s, V, usd=10, pub=9, step=3600, until=None, since=None, lo=.85, hi=.98, strict=False):
     out = []
     ms = L.load(s)
     G = {}
@@ -90,7 +90,7 @@ def run(s, V, usd=10, pub=9, step=3600, until=None, since=None, lo=.85, hi=.98):
                         z = None
                         if g:
                             z = (g[0] - m["k"]) / g[1] * (1 if side == "yes" else -1)
-                        got, _ = L.wait_fill(m, side, p, t, min(t + step, plan), usd / p, front)
+                        got, _ = L.wait_fill(m, side, p, t, min(t + step, plan), usd / p, front and not strict)
                         if got > 0:
                             x = L.bet(m, side, p, got, t)
                             x.update(z=z, left=(plan - t) / 3600, front=front, day=str(day))
