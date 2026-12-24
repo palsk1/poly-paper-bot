@@ -325,5 +325,55 @@ def hf(st="KMDW"):
     print((t or "")[:800])
 
 
+def ptapes(which="pick", mod="9", rest="4", first="2026-04-01", minutes="100"):
+    """Every real trade late in the local day for a sample of Polymarket city-days (one day in `mod`)."""
+    import bot
+    import informed
+    from zoneinfo import ZoneInfo
+    T0 = time.time()
+    ev = [e for e in load(f"pev_{which}").values() if e["tz"] and e["day"] >= first and dt.date.fromisoformat(e["day"]).toordinal() % int(mod) == int(rest)]
+    for d in sorted({e["day"] for e in ev}):
+        n = f"pt_{d}"
+        if load(n) is not None:
+            continue
+        if time.time() - T0 > float(minutes) * 60:
+            print("time used before", d)
+            break
+        js = []
+        for e in ev:
+            if e["day"] == d:
+                z = dt.datetime.fromisoformat(d).replace(tzinfo=ZoneInfo(e["tz"]))
+                js += [(m["cid"], m["tok"], int((z + dt.timedelta(hours=9 if e["kind"] == "high" else 3)).timestamp())) for m in e["ms"]]
+
+        def one(j):
+            for i in range(3):
+                try:
+                    rows, more = informed.tape(j[0], 60)
+                    break
+                except Exception as x:
+                    err = x
+                    time.sleep(5)
+            else:
+                return j[0], None
+            tt = []
+            for r in rows:
+                t = bot.fnum(bot.pick(r, "timestamp", "time"))
+                t = int(t / 1000 if t > 1e11 else t)
+                oi, px, sh = r.get("outcome_index"), bot.fnum(r.get("price")), bot.fnum(r.get("size"))
+                if oi not in (0, 1):
+                    tok = str(bot.pick(r, "token_id", "asset", default=""))
+                    oi = 0 if tok == j[1][0] else 1 if tok == j[1][1] else None
+                if t and oi is not None and 0 < px < 1 and sh > 0:
+                    tt.append([t, oi, str(r.get("side") or "").upper()[:1], px, round(sh, 1)])
+            tt.sort()
+            k = sum(x[0] < j[2] for x in tt)
+            return j[0], {"n": len(tt), "more": more, "tr": tt[max(0, k - 5):]}
+        with ThreadPoolExecutor(8) as ex:
+            box = dict(ex.map(one, js))
+        print(d, len(js), "markets, failed", sum(v is None for v in box.values()), "empty", sum(v is not None and not v["n"] for v in box.values()), "cut", sum(bool(v and v["more"]) for v in box.values()),
+              "trades kept", sum(len(v["tr"]) for v in box.values() if v), f"{time.time() - T0:.0f}s", flush=True)
+        save(n, box)
+
+
 if __name__ == "__main__":
     globals()[sys.argv[1]](*sys.argv[2:])
