@@ -242,6 +242,7 @@ def tape(m):
 def cmd_tapes(series, mins="60"):
     """series: names joined with '-'. Newest events first; resumes; one file per series."""
     t0, cut = time.time(), yesno.k_cutoff()
+    kc.candle_row = crow
     mk = {}
     i = 0
     while os.path.exists(os.path.join(DIR, f"markets_{i:02d}.json.gz")):
