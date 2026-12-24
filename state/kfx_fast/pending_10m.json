@@ -1,29 +1,8 @@
 {
- "last_look": "2026-12-24T00:44:19Z",
- "last_window": "2026-12-24T00:45:00Z",
- "looks": 46839,
+ "last_look": "2026-12-24T00:59:31Z",
+ "last_window": "2026-12-24T01:00:00Z",
+ "looks": 46865,
  "orders": {
-  "KXBNB15M-26DEC231700-00": {
-   "ask": 0.995,
-   "bid": 0.994,
-   "close": "2026-12-23T22:00:00Z",
-   "cost": 9.94,
-   "fast": true,
-   "front": false,
-   "minutes_left": 2.18,
-   "outcome": "yes",
-   "placed": "2026-12-23T21:57:49Z",
-   "price": 0.994,
-   "queue": 481.69,
-   "series": "KXBNB15M",
-   "shares": 10,
-   "side": "yes",
-   "spot_z": 2.88,
-   "spot_z_usd": 2.37,
-   "strike": 452.47,
-   "ticker": "KXBNB15M-26DEC231700-00",
-   "title": "BNB price up in next 15 mins? (Target Price: $452.47)"
-  },
   "KXBNB15M-26DEC231715-15": {
    "ask": 0.981,
    "bid": 0.98,
