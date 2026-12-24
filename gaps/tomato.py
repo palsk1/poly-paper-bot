@@ -42,7 +42,8 @@ def web(url, tries=3, n=None, timeout=40):
             return b.decode("utf-8", "replace")
         except urllib.error.HTTPError as e:
             if e.code in (429, 503, 504, 502) and i < tries - 1:
-                time.sleep(8 * (i + 1))
+                ra = e.headers.get("Retry-After") or ""
+                time.sleep(min(300, int(ra)) if ra.isdigit() and int(ra) else 20 * (i + 1))      # do what the site asks
                 continue
             raise
         except Exception:
@@ -328,7 +329,8 @@ WAPI = "https://en.wikipedia.org/w/api.php?format=json&formatversion=2&maxlag=8&
 
 def wq(p):
     for i in range(6):
-        r = json.loads(web(WAPI + urllib.parse.urlencode(p), tries=4, timeout=60))
+        time.sleep(1.0)
+        r = json.loads(web(WAPI + urllib.parse.urlencode(p), tries=7, timeout=60))
         if "error" in r:
             time.sleep(5 * (i + 1))
             continue
@@ -409,8 +411,8 @@ def wiki(mins="55", days="12", step="2"):
             if i + 1 == len(revs) or int(revs[i + 1][0] // (float(step) * 3600)) != int(t2 // (float(step) * 3600)):
                 want.append((t2, rid))
         out = []
-        for i in range(0, len(want), 10):
-            q, _ = wq({"prop": "revisions", "rvprop": "ids|timestamp|content", "rvslots": "main", "revids": "|".join(str(r) for _, r in want[i:i + 10])})
+        for i in range(0, len(want), 5):
+            q, _ = wq({"prop": "revisions", "rvprop": "ids|timestamp|content", "rvslots": "main", "revids": "|".join(str(r) for _, r in want[i:i + 5])})
             for pp in q.get("pages") or []:
                 for r in pp.get("revisions") or []:
                     x = wparse(r["slots"]["main"].get("content") or "")
@@ -419,8 +421,7 @@ def wiki(mins="55", days="12", step="2"):
         out.sort()
         got[e] = {"title": pick, "slug": sl.group(1) if sl else None, "snaps": out, "edits": len(revs), "asked": len(want), "done": 1}
         print(e, "|", pick, "|", got[e]["slug"], "| edits", len(revs), "read", len(want), "with a score", len(out), "| last", out[-1][1:] if out else None, "settled", m["val"], f"| {time.time() - T0:.0f}s", flush=True)
-        if len(got) % 10 == 0:
-            wj("wiki", got)
+        wj("wiki", got)
     wj("wiki", got)
     print("films", len(got), "with counts", sum(bool(g["snaps"]) for g in got.values()))
 
