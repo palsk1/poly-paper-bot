@@ -1,6 +1,6 @@
 # Why the real Kalshi crypto bid went flat after 7 Dec, and what could help (23 Dec 2026)
 
-Jan's ask: the bot went straight up from 22 Nov to 7 Dec and has gone sideways since; he doesn't buy "the market was rough". Find an improvement, use the paper cards too. Research only: no bot or card is changed. Tool: `kjump.py`.
+Jan's ask: the bot went straight up from 22 Nov to 7 Dec and has gone sideways since; he doesn't buy "the market was rough". Find an improvement, use the paper cards too. Research only: no bot or card is changed (Jan, 24 Dec: NEAR and Zcash keep testing on paper, the value is not above the risk). Tool: `kjump.py`.
 
 ## What happened
 
