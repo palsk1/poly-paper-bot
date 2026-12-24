@@ -8,6 +8,8 @@ Replays the real bot's rule once a minute (5 to 1 minutes left) on every Kalshi 
 and compares it with a "jumpiest stretch" cushion: the same cushion, but the size of a usual move is the largest of
 the last 10 minutes, the last hour (today's rule) and the last 4 hours, so a calm hour can't make a bid look safe.
 `coins` part: the rule per coin on real trade lists (khourly.grow_rows), NEAR and Zcash included.
+`live` (needs the internet, so run it as probe nfx_kjump_live): which part of a Kalshi account pays for each coin's
+bids and its price steps, then kc_maker_jump's looks through the next round. Saves nothing, sends nothing.
 Paper research only. Report: backtest/kjump.md (text above the <!-- tables --> line is kept).
 """
 import collections
@@ -209,6 +211,29 @@ def coin_table():
     return L
 
 
+def live():
+    import time
+    import bot
+    import kfxfast
+    for s in list(kc.SERIES) + ["KXNEAR15M", "KXZEC15M"]:
+        m = (bot.kmaker_open_markets(s) or [{}])[0]
+        print(s, {k: v for k, v in m.items() if "exchange" in k or "price_level" in k or "price_ranges" in k or k in ("ticker", "status", "fee_type")})
+    end, d = time.time() + 21 * 60, {}
+    seen = bot.kmaker_jump_z
+
+    def show(series, z, zu, minutes=10):
+        j = seen(series, z, zu, minutes)
+        print(f"  {bot.iso()} {series}: cushions {z and round(z, 2)} / {zu and round(zu, 2)}, with the jumpier stretch {j and round(j, 2)}")
+        return j
+    bot.kmaker_jump_z = show
+    while time.time() < end and not (d.get("orders") and time.time() % 900 < 60):
+        kfxfast.look(d, "kc_maker_jump")
+        time.sleep(15)
+    for tk, o in d.get("orders", {}).items():
+        print("BID", tk, {k: o.get(k) for k in ("side", "price", "shares", "minutes_left", "spot_z", "spot_z_usd", "jump_z")})
+    print(f"{d.get('looks', 0)} looks, {len(d.get('orders', {}))} bids")
+
+
 def main():
     with ProcessPoolExecutor(3) as ex:
         rows = [r for part in ex.map(looks, list(kc.SERIES)) for r in part]
@@ -225,4 +250,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    live() if sys.argv[1:2] == ["live"] else main()

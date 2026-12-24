@@ -676,6 +676,7 @@ def sportbid_rows():
 # ---------------------------------------------------------------- the two REAL-MONEY bots (live/, Jan's server)
 LIVE_BOTS = [
     {"bot": "kalshi", "label": "Kalshi: crypto 15-minute bids", "twin": "kc_maker_safe_usd",
+     "twin_more": (("kc_maker_safe_usd_new", "2026-12-24T01:00"),),     # NEAR + Zcash, in the real bot since 24 Dec
      "say": "Waits with a small buy offer on the side that's almost sure to win in Kalshi's 15-minute crypto bets, "
             "in the last few minutes. Wins a few cents a time; one loss costs the whole bet."},
     {"bot": "poly", "label": "Polymarket: soccer draws", "twin": "soccer_draw",
@@ -847,6 +848,8 @@ def live_rows(tracks):
         since = (first_live if live else (starts[0]["t"] if starts else state.get("started"))) or state.get("started")
         # the paper twin over the same stretch (bets opened since the real bot started in this mode)
         tw = [c for c in (tracks.get(b["twin"]) or {}).get("closed", []) if str(c.get("opened") or "") >= str(since or "")]
+        for n2, d2 in b.get("twin_more", ()):   # cards for coins the real bot added later, counted from that day
+            tw += [c for c in (tracks.get(n2) or {}).get("closed", []) if str(c.get("opened") or "") >= max(d2, str(since or ""))]
         tw_cost = sum(float(c.get("cost") or (c.get("entry", 0) * c.get("shares", 0) + c.get("entry_fee", 0))) for c in tw)
         tw_pnl = sum(float(c.get("pnl") or 0) for c in tw)
         last = rows[-1]["t"] if rows else None
@@ -958,6 +961,8 @@ def safety_bar(tc):
             checks.append(f"{f(ku)} on Binance moved onto Kalshi's price")
     if r.get("min_kalshi_z") is not None:
         checks.append(f"{f(r['min_kalshi_z'])} on Kalshi's own price")
+    if r.get("min_jump_z") is not None:
+        checks.append(f"{f(r['min_jump_z'])} on Binance, both on its own price and moved onto Kalshi's, where a usual move is the bigger of the last {r.get('jump_minutes', 10)} minutes' and the last hour's")
     if r.get("min_wx_z") is not None:
         src = "the thermometer feed, about 2.5 min old" if r.get("wx_src", "feed") == "feed" else "Kalshi's finished number, 5-6 min old"
         bar = f"Safety bar: the temperature ({src}) must be {f(r['min_wx_z'])} usual moves away from the line."
