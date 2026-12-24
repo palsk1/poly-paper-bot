@@ -51,6 +51,8 @@ CANDIDATES = [
      "first look only; verdict at 100 bets with trump_week: ahead, low end of the luck range above -$5 per $100 (proposed, not locked)"),
     ("trump_week", "YES on words Trump says most weeks, Polymarket (untested)", DECISION_DAY,
      "first look only; counted together with trump_week_k (proposed, not locked)"),
+    ("openrouter_week", "YES on OpenRouter lab-share rungs on the first day of the week, Kalshi (untested)", dt.date(2027, 2, 15),
+     "first look only: ahead, and ahead in most weeks (count weeks, not bets; no pass bar yet)"),
     ("arb", "Same question on Kalshi and Polymarket", DECISION_DAY, "pays out on 1 Jan"),
 ]
 KC_TARGET, KC_BAR, KC_START = 2500, 0.22, "2026-11-09T19:00"
