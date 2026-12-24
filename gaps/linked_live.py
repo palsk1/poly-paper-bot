@@ -10,7 +10,7 @@ import json
 import sys
 from statistics import median
 
-from gaps.linked_books import parse
+from gaps.linked_books import fee, parse
 from gaps.linked_poly import fair, pslug
 
 
@@ -34,8 +34,14 @@ def load(path):
     return p, k, line, bn, reads
 
 
+_T = {}          # read times per list, made once
+
+
 def at(v, t):
-    i = bisect.bisect_right([x[0] for x in v], t) - 1
+    ts = _T.get(id(v))
+    if ts is None or len(ts) != len(v):
+        ts = _T[id(v)] = [x[0] for x in v]
+    i = bisect.bisect_right(ts, t) - 1
     return v[i] if i >= 0 else None
 
 
@@ -84,8 +90,6 @@ def main(mode, path):
                 q = parse(tk)
                 if q and q[1] == "D" and q[3][0] == "T" and q[2] > t:
                     z = at(v, t + 0.5)
-                    if z and t - z[0] < 60:
-                        pass
                     if z:
                         g[q[0], q[2]].append((float(q[3][1:]), z[1][0][0] if z[1] else 0.0, 1 - z[2][0][0] if z[2] else 1.0))
             looks.append((t, g))
@@ -110,6 +114,7 @@ def main(mode, path):
                         hit[s, side].append((t, q[0][0], q[0][1], round(f, 3)))
     ed.sort()
     print(len(ed), "offers compared; cheap by (dollars): middle", round(ed[len(ed) // 2], 3) if ed else None, "| 2c+", sum(e > .02 for e in ed), "| 3c+", sum(e > .03 for e in ed), "| 5c+", sum(e > .05 for e in ed))
+    lives, shares = [], []
     for (s, side), v in sorted(hit.items(), key=lambda z: z[1][0][0]):
         ep, st = [], None                        # stretches
         for h in v:
@@ -122,8 +127,55 @@ def main(mode, path):
             t0, p0 = st[0][0], st[0][1]
             life = next((r - t0 for r in reads if r > t0 and ((lambda q: not q or q[0][0] > p0 + 1e-9)(
                 at(p[s], r)[2] if side == "yes" else [[1 - z[0], z[1]] for z in at(p[s], r)[1]]))), None)
-            print(f"  {int(t0) % 86400 // 3600:02d}:{int(t0) % 3600 // 60:02d}:{int(t0) % 60:02d} {s[:44]:44s} {side:3s} offer {p0:.3f} fair {st[0][3]:.3f} shares {st[0][2]:.0f}; gap seen {len(st)} looks / {st[-1][0] - t0:.0f} s; offer itself stood {life if life is None else round(life)} s")
+            lives.append(st[-1][0] - t0)
+            shares.append(st[0][2])
+            if len(lives) <= 60:
+                print(f"  {int(t0) % 86400 // 3600:02d}:{int(t0) % 3600 // 60:02d}:{int(t0) % 60:02d} {s[:44]:44s} {side:3s} offer {p0:.3f} fair {st[0][3]:.3f} shares {st[0][2]:.0f}; gap seen {len(st)} looks / {st[-1][0] - t0:.0f} s; offer itself stood {life if life is None else round(life)} s")
+    if lives:
+        a, b = sorted(lives), sorted(shares)
+        print(f"{len(a)} openings of 5c+; seconds the gap lasted: middle {a[len(a) // 2]:.0f}, 60 s or more: {sum(x >= 60 for x in a)}, one read only: {sum(x < 1 for x in a)}; shares on offer: middle {b[len(b) // 2]:.0f}")
+
+
+def sure(path):
+    """Two Kalshi bets on the same number read in one call: Yes above the lower line + No above the higher one pays $1 or more."""
+    _, k, line, _, reads = load(path)
+    up = collections.defaultdict(list)
+    for tk, v in k.items():
+        q = parse(tk)
+        if not q or tk not in line or not line[tk][0]:
+            continue
+        up[q[0], line[tk][1]].append((line[tk][0], tk, v))
+    looks, st, eps = 0, {}, []
+    for t in reads:
+        for (c, cl), v in up.items():
+            if not 0 < cl - t <= 900:
+                continue
+            v = sorted(v)
+            for i in range(len(v)):
+                for j in range(i + 1, len(v)):
+                    a, b = at(v[i][2], t + 0.5), at(v[j][2], t + 0.5)
+                    if not a or not b or not a[2] or not b[1]:
+                        continue
+                    looks += 1
+                    pa, pb = 1 - a[2][0][0], 1 - b[1][0][0]
+                    n = int(min(a[2][0][1], b[1][0][1], 300))
+                    if n < 1 or pa + pb >= 1:
+                        continue
+                    w = n * (1 - pa - pb) - fee(n, pa) - fee(n, pb)
+                    if w > 0:
+                        key = (v[i][1], v[j][1])
+                        if key in st and t - st[key][1] <= 5:
+                            st[key][1] = t
+                            st[key][2] = max(st[key][2], w)
+                        else:
+                            st[key] = [t, t, w, n, round(pa, 3), round(pb, 3), key]
+                            eps.append(st[key])
+    print("SURE PAIRS on Kalshi, last 15 minutes:", looks, "looks,", len(eps), "openings after fees, sum of the best of each $", round(sum(e[2] for e in eps), 2))
+    for e in eps[:40]:
+        print(f"  {int(e[0]) % 86400 // 3600:02d}:{int(e[0]) % 3600 // 60:02d}:{int(e[0]) % 60:02d} stood {e[1] - e[0]:.0f} s, ${e[2]:.2f}, {e[3]} contracts, {e[4]} + {e[5]}", *e[6])
 
 
 if __name__ == "__main__":
     main(*sys.argv[1:3])
+    if sys.argv[1] == "b":
+        sure(sys.argv[2])

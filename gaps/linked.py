@@ -490,6 +490,10 @@ def live(minutes="60", every="2"):
         time.sleep(max(0.05, every - (time.time() - t)))
     fh.close()
     print("done", n, dict(cnt), dict(errs), os.path.getsize(path))
+    # the store is full since 24 Dec 11:22 UTC (950 files), so the answer is worked out here and printed
+    import subprocess
+    sys.stdout.flush()
+    subprocess.run([sys.executable, "-m", "gaps.linked_live", "b", path])
 
 
 if __name__ == "__main__":
