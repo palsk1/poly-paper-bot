@@ -121,14 +121,15 @@ def days(a, b):
 
 
 def espn_list(slug, a, b):
-    """Every finished game of a league between two unix days (10-day ranges)."""
-    out, t, bad = {}, a, None
-    while t < b:
-        u = min(t + 9 * 86400, b)
-        st, j = get(f"{E}/{slug}/scoreboard", {"dates": time.strftime("%Y%m%d", time.gmtime(t)) + "-" + time.strftime("%Y%m%d", time.gmtime(u))})
+    """Every finished game of a league between two unix days (month by month)."""
+    out, bad = {}, None
+    for mo in sorted({d[:6] for d in days(a, b)}):
+        st, j = get(f"{E}/{slug}/scoreboard", {"dates": mo, "limit": 400})
+        if st == 400:
+            st, j = get(f"{E}/{slug}/scoreboard", {"dates": mo})
         if st != 200:
             bad = f"{st} {sh(j, 80)}"
-            if st in (400, 403, 404):
+            if st == 403:
                 break
         else:
             for e in j.get("events") or []:
@@ -138,7 +139,6 @@ def espn_list(slug, a, b):
                 if "home" in x and "away" in x:
                     f = lambda q: [q["team"].get("displayName"), q["team"].get("shortDisplayName"), q["team"].get("abbreviation"), q.get("score")]
                     out[e["id"]] = {"d": e.get("date"), "h": f(x["home"]), "a": f(x["away"]), "hid": x["home"]["team"].get("id"), "st": ty.get("name")}
-        t = u + 86400
     return out, bad
 
 
