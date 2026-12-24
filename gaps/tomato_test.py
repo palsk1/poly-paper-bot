@@ -124,5 +124,59 @@ def comb():
             print(f"{h:4d}h {'Yes' if yes else 'No '}", " ".join(row))
 
 
+def wait(F, h0, h1, lo, hi, usd=10.0, extra=0.0, ok=None, join=False, side=None, maxgap=.10):
+    """A waiting offer to buy the likely side, one per market (hold to the result). From h0 to h1 hours before the planned
+    end, renewed every hour on the quote known then: 1c in front of the best bid when the gap is 2c+ (first in line);
+    when the gap is 1c only trades that went THROUGH the bid count (we do not know the line). Fee on waiting: none.
+    ok(f, m, t, yes, p) can refuse. Bids for a $`usd` stake; fills only from real trades selling into us."""
+    out = []
+    for f in F:
+        for m in f["ms"]:
+            tt = m.setdefault("tt", [x[0] for x in m["tr"]])
+            got = {}
+            t = m["close"] - h0 * H
+            while t < m["close"] - h1 * H:
+                if t >= m["open"] + H:
+                    q = quote(m, t, back=2 * H)
+                    if q and q[1] - q[0] <= maxgap + 1e-9:
+                        for yes in (True, False):
+                            if side is not None and yes != side:
+                                continue
+                            bb = q[0] if yes else 1 - q[1]
+                            g = q[1] - q[0]
+                            p = round(bb + .01, 2) if g >= .02 - 1e-9 else round(bb, 2)
+                            front = g >= .02 - 1e-9
+                            if not (lo - 1e-9 <= p <= hi + 1e-9) or (ok and not ok(f, m, t, yes, p)):
+                                continue
+                            a = got.setdefault(yes, [0.0, 0.0, None])
+                            left = usd - a[1]
+                            if left < .5:
+                                continue
+                            i, j = bisect.bisect_left(tt, t + 60), bisect.bisect_left(tt, t + H)
+                            for k in range(i, j):
+                                _, yp, n, ty = m["tr"][k]
+                                yp /= 1000
+                                hit = (ty == 0 and (yp <= p + 1e-9 if front or join else yp < p - 1e-9)) if yes else (ty == 1 and (1 - yp <= p + 1e-9 if front or join else 1 - yp < p - 1e-9))
+                                if hit:
+                                    n = min(n, (usd - a[1]) / p)
+                                    if n <= 0:
+                                        break
+                                    a[0] += n; a[1] += n * p
+                                    a[2] = a[2] or tt[k]
+                t += H
+            for yes, (n, c, t1) in got.items():
+                if c >= 1:
+                    out.append({"ev": f["key"], "t": t1, "end": f["end"], "cost": c + n * extra, "sh": n, "px": c / n, "pay": n if yes == m["yes"] else 0.0, "win": yes == m["yes"], "m": m["t"], "yes": yes})
+    return out
+
+
+def waits():
+    F = films()
+    for h0, h1 in ((72, 48), (48, 24), (24, 6), (6, 0), (72, 0)):
+        for lo, hi in ((.85, .92), (.93, .96), (.97, .99), (.90, .98)):
+            for j in (False, True):
+                show(f"wait {h0}-{h1}h {lo}-{hi} {'join counts' if j else 'strict'}", wait(F, h0, h1, lo, hi, join=j))
+
+
 if __name__ == "__main__":
     globals()[sys.argv[1]](*sys.argv[2:])
