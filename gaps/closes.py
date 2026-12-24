@@ -133,6 +133,75 @@ def candles_hist(m):
     return [] if err is None else None
 
 
+def px(block, key):
+    """Dollars. The old endpoints answer {"close": "0.9500"} (a dollar string), the live one close_dollars. kc.candle_row
+    divides plain "close" by 100, which made every quote 100 times too small (24 Dec)."""
+    b = block or {}
+    v = b.get(key + "_dollars")
+    v = b.get(key) if v in (None, "") else v
+    if v in (None, ""):
+        return None
+    return f(v, None) if isinstance(v, str) and "." in v else f(v, 0) / 100
+
+
+def crow(c):
+    return [int(c.get("end_period_ts") or 0), px(c.get("yes_bid"), "close"), px(c.get("yes_ask"), "close"), None, None,
+            f(c.get("volume_fp") or c.get("volume"), 0)]
+
+
+def cmd_quotes(series, mins="60"):
+    """Right-scaled quotes for the markets that have trades in tapes_<S>: quotes_<S>.json.gz {ticker: [[minute, bid, ask]]}."""
+    t0, cut = time.time(), yesno.k_cutoff()
+    kc.candle_row = crow
+    mk, i = {}, 0
+    while os.path.exists(os.path.join(DIR, f"markets_{i:02d}.json.gz")):
+        mk.update({k: v for k, v in rj(f"markets_{i:02d}.json.gz").items() if k in series.split("-")})
+        i += 1
+    for s in series.split("-"):
+        T, Q = rj(f"tapes_{s}.json.gz", {}) or {}, rj(f"quotes_{s}.json.gz", {}) or {}
+        ms = sorted((m for m in mk.get(s, []) if (T.get(m["t"]) or {}).get("tr") and m["t"] not in Q), key=lambda m: -m["close"])
+        print(s, len(ms), "to read", len(Q), "had", flush=True)
+        bad = 0
+        for j in range(0, len(ms), 400):
+            if time.time() - t0 > float(mins) * 60:
+                print("  time is up", flush=True)
+                break
+            g = ms[j:j + 400]
+            live = collections.defaultdict(list)
+            for m in g:
+                if m["close"] >= cut:
+                    live[(m["close"], look(m))].append(m)
+            groups = []
+            for (c, lk), x in live.items():
+                step = max(1, min(90, int(9500 / (lk / 60 + 2))))
+                groups += [x[k:k + step] for k in range(0, len(x), step)]
+
+            def one(x):
+                try:
+                    return candles_live(x)
+                except Exception as e:
+                    print("  live", str(e)[:80])
+                    return {}
+
+            def hist(m):
+                try:
+                    return candles_hist(m)
+                except Exception:
+                    return None
+            with ThreadPoolExecutor(7) as ex:
+                for r in ex.map(one, groups):
+                    Q.update({k: pack(v) for k, v in r.items() if v})
+                old = [m for m in g if m["close"] < cut]
+                for m, r in zip(old, ex.map(hist, old)):
+                    if r:
+                        Q[m["t"]] = pack(r)
+                    else:
+                        bad += 1
+        wj(f"quotes_{s}.json.gz", Q)
+        hi = max((x[2] or 0 for v in Q.values() for x in v), default=0)
+        print(f"  {s}: {len(Q)} with quotes, failed {bad}, highest ask {hi}, {time.time() - t0:.0f}s", flush=True)
+
+
 def pack(cs):
     """[minute, bid, ask] only when the quote changes, prices in tenths of a cent."""
     out, last = [], None
@@ -226,4 +295,4 @@ def cmd_tapes(series, mins="60"):
 
 if __name__ == "__main__":
     a = sys.argv[1:]
-    {"list": cmd_list, "tapes": cmd_tapes}[a[0]](*a[1:])
+    {"list": cmd_list, "tapes": cmd_tapes, "quotes": cmd_quotes}[a[0]](*a[1:])
