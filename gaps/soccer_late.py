@@ -98,7 +98,7 @@ def rows(sealed=False, u0=20, dly=DLY):
     out = []
     for g in gs:
         for u in range(u0, 66):
-            t = g["s2"] + u * 60
+            t = -(-(g["s2"] + u * 60) // 60) * 60       # whole clock minutes: quotes are the close of the minute just ended
             if t - dly >= g["end"]:
                 break                       # we learn of the final whistle a feed delay late, like the score
             h, a = score(g, t - dly)
@@ -145,6 +145,61 @@ def cbets(R, ok, usd=20, worse=0, need=True):
         n = usd / P
         f = .0175 * n * P * (1 - P) if r["lg"] in MAKERPAY else 0
         B.append({"ev": r["ev"], "t": r["t"], "cost": n * P + f, "pay": n if r["won"] else 0.0, "n": n, "r": r})
+    return B
+
+
+def tapes():
+    import glob
+    T = {}
+    for f in sorted(glob.glob("bt_cache/gap_soccer/tr_p*.json.gz")):
+        T.update(S.rj(os.path.basename(f), {}))
+    for v in T.values():
+        v["ts"] = [x[0] for x in v["tr"]]
+    return T
+
+
+def tbets(R, T, ok, usd=25, worse=0, strict=False, lag=3, hold=60, half=1.0, one=True):
+    """Real trades: every minute the rule holds, a bid stands for the next minute, 1c in front when there is room (then trades
+    at our price or lower count), else at the best bid (then only trades below it). strict: only trades below our price.
+    Counts only contracts sold into bids. One side of one market a game, biggest gap first, held to the result."""
+    by = collections.defaultdict(lambda: collections.defaultdict(list))
+    for r in R:
+        if ok(r):
+            by[r["ev"]][r["t"]].append(r)
+    B, bids = [], set()
+    for ev, M in by.items():
+        lock, got, cost, first, bidn, avail = None, 0.0, 0.0, None, 0, 0.0
+        for t in sorted(M):
+            rs = [r for r in M[t] if lock is None or (r["tk"], r["yes"]) == lock]
+            if not rs or usd - cost < 1:
+                continue
+            r = max(rs, key=lambda x: x["p"] - x["b"])
+            d = T.get(r["tk"])
+            if not d or t < d["a"] - 60:
+                continue
+            bidn += 1
+            front = r["a"] - r["b"] > 1
+            p = r["b"] + 1 if front else r["b"]
+            q, i = 0.0, bisect.bisect_left(d["ts"], t + lag)
+            while i < len(d["ts"]) and d["ts"][i] < t + lag + hold:
+                _, yp, n, ty = d["tr"][i]
+                i += 1
+                if bool(ty) == r["yes"]:
+                    continue
+                px = yp / 10 if r["yes"] else 100 - yp / 10
+                if px < p - 1e-6 or front and not strict and px <= p + 1e-6:
+                    q += n * half
+            avail += q
+            q = min(q, (usd - cost) / (p / 100))
+            if q > 0:
+                got += q
+                cost += q * (p + worse) / 100 + (.0175 * q * p * (100 - p) / 1e4 if r["lg"] in MAKERPAY else 0)
+                lock, first = (r["tk"], r["yes"]), first or r
+        if bidn:
+            bids.add(ev)
+        if got > 0:
+            B.append({"ev": ev, "t": first["t"], "cost": cost, "pay": got if first["won"] else 0.0, "n": got, "r": first, "av": avail})
+    tbets.bids = bids
     return B
 
 
