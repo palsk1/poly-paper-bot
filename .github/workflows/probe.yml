@@ -1,4 +1,5 @@
 name: probe
+run-name: probe ${{ inputs.what }}
 # Manual only: prints raw API shapes for debugging. No pushes, no state changes.
 on:
   workflow_dispatch:
