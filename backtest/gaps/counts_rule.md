@@ -22,3 +22,9 @@
 
 - NOT clean: all weeks were seen while the idea was found, so nothing is sealed. It can only be proven on coming Tuesdays.
 - On the closing day, when PortWatch has printed the week, buy the decided side of every rung at up to 97c until trading stops.
+
+## Rule G3 (written after G was scored, before these sealed dates were opened): rule G's bid on two other number ladders
+
+- KXTSAW (airport passengers, week average) and KXTRUTHSOCIALD (Trump posts today). Same bid, same last 3 hours before the
+  planned stop (23:59 New York time), $25 a rung, $150 a ladder. Sealed: the newest third of each series' events. One score, both together.
+- Picking dates: TSA +$4.60 per $100 (56 weeks with a bet), posts +$5.10 (26 days). Found by trying the bid on about 15 series x 3 time windows.
