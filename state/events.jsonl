@@ -156477,3 +156477,5 @@
 {"filled": 2.0, "pnl": 0.004, "price": 0.998, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC250045-45", "track": "kc_maker_pct", "ts": "2026-12-25T05:49:05Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC250045-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-25T05:49:05Z", "type": "kmaker_fill"}
 {"filled": 6.0, "pnl": 0.012, "price": 0.998, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC250045-45", "track": "kc_filter_reference", "ts": "2026-12-25T05:49:05Z", "type": "kmaker_fill"}
+{"fee": 0.0123, "outcome": "No", "price": 0.44, "shares": 5, "title": "Will Ethereum dip to $1,500 in December?", "token": "590103054328367447318107997913962104211640976739312761679502039870968168449", "track": "w_tokor", "ts": "2026-12-25T05:55:41Z", "type": "paper_buy"}
+{"fee": 0.0123, "outcome": "No", "price": 0.44, "shares": 5, "title": "Will Ethereum dip to $1,500 in December?", "token": "590103054328367447318107997913962104211640976739312761679502039870968168449", "track": "wb_tokor", "ts": "2026-12-25T05:55:41Z", "type": "paper_buy"}
