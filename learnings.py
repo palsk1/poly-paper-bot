@@ -30,10 +30,10 @@ CANDIDATES = [
     # track, plain name, check date, what decides it
     ("kc_maker_safe", "Kalshi 15-min crypto bids, spot check", dt.date(2026, 12, 1),
      "after 2,500 bets: pass if above +$0.22 per $100"),
-    ("mention_no", "NO on 'will X say Y'", dt.date(2026, 12, 21), "holdout, scored once"),
-    ("panic_fade_10c", "Boring side after a 10c scare", dt.date(2026, 12, 21), "holdout, scored once"),
-    ("boring_no", "NO at 90-97c, 30+ days out", dt.date(2026, 12, 21), "holdout, scored once"),
-    ("crypto_no", "NO on crypto price, 70-90c, 3-7 days out", dt.date(2026, 12, 21), "holdout, scored once"),
+    ("mention_no", "NO on 'will X say Y'", dt.date(2026, 12, 21), "holdout scored 22 Dec: FAILED (-$38.54 per $100, only 3 events)"),
+    ("panic_fade_10c", "Boring side after a 10c scare", dt.date(2026, 12, 21), "holdout scored 22 Dec: passed on paper, but only 4 trades (too few to mean anything)"),
+    ("boring_no", "NO at 90-97c, 30+ days out", dt.date(2026, 12, 21), "holdout scored 22 Dec: FAILED (-$3.42 per $100, 35 bets)"),
+    ("crypto_no", "NO on crypto price, 70-90c, 3-7 days out", dt.date(2026, 12, 21), "holdout scored 22 Dec: FAILED (-$5.01 per $100, 93 bets)"),
     ("econ_fav", "Economy favorites the forecast backs", None, "not registered yet"),
     ("kalshi_patient", "Kalshi patient buyer, nearly-sure side (untested)", DECISION_DAY,
      "1,000+ bets, ahead, low end of the luck range above $0"),
@@ -53,6 +53,8 @@ CANDIDATES = [
      "first look only; counted together with trump_week_k (proposed, not locked)"),
     ("openrouter_week", "YES on OpenRouter lab-share rungs on the first day of the week, Kalshi (untested)", dt.date(2027, 2, 15),
      "first look only: ahead, and ahead in most weeks (count weeks, not bets; no pass bar yet)"),
+    ("pump_wait", "Waiting late in the evening on US pump price ladders, Kalshi (untested)", dt.date(2027, 2, 8),
+     "first look only: ahead after 40 nights with a bet (count nights, not bets; no pass bar yet)"),
     ("arb", "Same question on Kalshi and Polymarket", DECISION_DAY, "pays out on 1 Jan"),
 ]
 KC_TARGET, KC_BAR, KC_START = 2500, 0.22, "2026-11-09T19:00"

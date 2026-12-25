@@ -88,8 +88,7 @@ def peek():
             except Exception as e:
                 print("  with", extra, "failed", str(e)[:150])
         try:
-            h = bot.http_json(f"{C}/prices-history", {"market": m["toks"][0], "startTs": int(m["end"]) - 3 * 86400, "endTs": int(m["end"]), "fidelity": 5})
-            pts = h.get("history") or []
+            pts = bt.v2_window(m["toks"][0], int(m["end"]) - 3 * 86400, int(m["end"]), 300)
             print("  prices-history fidelity 5 last 3d:", len(pts), short(pts[:2], 200))
         except Exception as e:
             print("  prices-history failed", str(e)[:150])

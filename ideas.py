@@ -390,7 +390,7 @@ def fetch_events():
     def one_day(d):
         out, cur = [], None
         for _ in range(200):
-            p = {"closed": "true", "limit": 100, "end_date_min": bot.iso(d), "end_date_max": bot.iso(d + dt.timedelta(days=1))}
+            p = {"closed": "true", "limit": 50, "end_date_min": bot.iso(d), "end_date_max": bot.iso(d + dt.timedelta(days=1))}  # 100 a page answers HTTP 406 (seen 12 Nov and 22 Dec)
             if cur:
                 p["after_cursor"] = cur
             try:
