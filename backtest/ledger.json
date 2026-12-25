@@ -5452,6 +5452,19 @@
    "verdict": "Looks real",
    "status": "paper",
    "src": "btc5seller.py, backtest/btc5_avg.md"
+  },
+  {
+   "id": "combo_house_3_6_legs_only_tickets_of_100_11_24_dec_check",
+   "date": "2026-12-25",
+   "what": "Combo house, 3-6 legs, only tickets of $100+ (11-24 Dec check)",
+   "tries": 2,
+   "bets": 1335,
+   "groups": 14,
+   "per100": -3.74,
+   "floor100": -23.28,
+   "verdict": "Behind, but could be bad luck",
+   "status": "dropped",
+   "src": "combomiss.py"
   }
  ]
 }
