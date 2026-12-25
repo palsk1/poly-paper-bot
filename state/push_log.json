@@ -148,16 +148,10 @@
   "2026-12-25": {
    "failed": 0,
    "muted": 85,
-   "sent": 4
+   "sent": 5
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[kc_maker_safe_usd_10m] FLIP: a late favorite lost ($-9.77)",
-   "track": "kc_maker_safe_usd_10m",
-   "ts": "2026-12-14T17:02:31Z"
-  },
   {
    "result": "sent",
    "title": "[kc_maker_mid_fast] FLIP: a late favorite lost ($-9.65)",
@@ -1351,6 +1345,12 @@
    "title": "[kc_maker] FLIP: a late favorite lost ($-9.53)",
    "track": "kc_maker",
    "ts": "2026-12-25T12:18:32Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.89)",
+   "track": "kc_maker",
+   "ts": "2026-12-25T18:51:50Z"
   }
  ]
 }
