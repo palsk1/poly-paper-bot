@@ -20,6 +20,10 @@ The replay engine is maker5m.py (same code as the re-check). Days start 9 Dec 00
 the re-check ended 8 Dec ~19:00 UTC). A day is scored once it is over, and scored again while the box still
 re-uploads its file. State: state/btc5_seller.json. Dashboard card: dashboard.btc5_rows().
 
+Twin card `btc5_avg` (Jan, 25 Dec 2026: "Both"): the same frozen rule on the same recordings, but its fair price knows
+that the rounds end on a 60-second average (maker5m.window_fair_avg, backtest/btc5_avg.md). Days from 25 Dec, state
+state/btc5_avg.json. btc5_seller itself is unchanged.
+
     python3 btc5seller.py paper        # score new / changed days (downloads ~100 MB a day from speed-data)
     python3 btc5seller.py show         # the card's numbers so far
     python3 btc5seller.py selftest     # offline checks of the rule on a made-up window
@@ -40,6 +44,8 @@ import maker5m
 HERE = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(HERE, "state", "btc5_seller.json")
 REPO = "palsk1/poly-paper-bot"
+TWIN_STATE = os.path.join(HERE, "state", "btc5_avg.json")
+TWIN_START = "20261225"     # the day Jan said yes; the idea was found on 9-23 Dec
 TAG = "speed-data"
 START_DAY = "20261209"
 RULE = {"rule": "guard", "guard": 0.04, "size": 5.0, "cap": 5.0, "side_max": 10.0}
@@ -89,12 +95,17 @@ def download(a, path):
     return False
 
 
-def score_day(d, day):
+# card -> state file, first day, fair price
+CARDS = {"btc5_seller": (STATE, START_DAY, maker5m.window_fair),
+         "btc5_avg": (TWIN_STATE, TWIN_START, maker5m.window_fair_avg)}
+
+
+def score_day(d, day, fair=None):
     """One prepared day (maker5m.prep output) -> per-window rows [w, cost, pnl, reward, fills] at 0.1 s and the
     slow copy's totals at 0.25 s."""
     one = {day: d}
-    fast = maker5m.run_all(one, DELAY_MS, RULE["rule"], **{k: v for k, v in RULE.items() if k != "rule"})
-    slow = maker5m.run_all(one, SLOW_MS, RULE["rule"], **{k: v for k, v in RULE.items() if k != "rule"})
+    fast = maker5m.run_all(one, DELAY_MS, RULE["rule"], fair=fair, **{k: v for k, v in RULE.items() if k != "rule"})
+    slow = maker5m.run_all(one, SLOW_MS, RULE["rule"], fair=fair, **{k: v for k, v in RULE.items() if k != "rule"})
     rows = []
     for x in fast:
         f = x["fills"]
@@ -106,32 +117,36 @@ def score_day(d, day):
     return {"windows": len(rows), "rows": rows, "slow": {"cost": round(sc, 2), "pnl": round(sp - sc, 2)}}
 
 
-def load():
+def load(card="btc5_seller"):
+    path, start, _ = CARDS[card]
     try:
-        with open(STATE) as fh:
+        with open(path) as fh:
             return json.load(fh)
     except (OSError, ValueError):
-        return {"start": START_DAY, "rule": RULE, "delay_ms": DELAY_MS, "days": {}}
+        return {"start": start, "rule": RULE, "delay_ms": DELAY_MS, "days": {}}
 
 
-def save(st):
+def save(st, card="btc5_seller"):
+    path = CARDS[card][0]
     st["updated"] = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    tmp = STATE + ".tmp"
+    tmp = path + ".tmp"
     with open(tmp, "w") as fh:
         json.dump(st, fh, separators=(",", ":"))
-    os.replace(tmp, STATE)
+    os.replace(tmp, path)
 
 
 def paper(max_days=4):
-    st = load()
+    sts = {c: load(c) for c in CARDS}
     today = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d")
     try:
         al = assets()
     except Exception as e:
         print(f"btc5seller: release list not read ({e}); card unchanged")
         return
-    todo = [d for d in sorted(al) if START_DAY <= d < today
-            and (st["days"].get(d) or {}).get("asset_updated") != al[d].get("updated_at")]
+
+    def due(c, d):
+        return CARDS[c][1] <= d < today and (sts[c]["days"].get(d) or {}).get("asset_updated") != al[d].get("updated_at")
+    todo = [d for d in sorted(al) if any(due(c, d) for c in CARDS)]
     todo = todo[-max_days:]
     if not todo:
         print("btc5seller: nothing new")
@@ -151,14 +166,17 @@ def paper(max_days=4):
             with gzip.open(pk, "rb") as fh:
                 d = pickle.load(fh)
             os.remove(pk)
-            res = score_day(d, day)
-            res["asset_updated"] = a.get("updated_at")
-            res["scored"] = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-            st["days"][day] = res
-            save(st)       # day by day, so a timeout keeps what was done
-            pnl = sum(r[2] for r in res["rows"])
-            print(f"btc5seller: {day} {res['windows']} windows, P&L ${pnl:+.2f}, slow copy ${res['slow']['pnl']:+.2f} "
-                  f"({time.time() - t0:.0f} s)", flush=True)
+            for c, st in sts.items():
+                if not due(c, day):
+                    continue
+                res = score_day(d, day, CARDS[c][2])
+                res["asset_updated"] = a.get("updated_at")
+                res["scored"] = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+                st["days"][day] = res
+                save(st, c)       # day by day, so a timeout keeps what was done
+                pnl = sum(r[2] for r in res["rows"])
+                print(f"{c}: {day} {res['windows']} windows, P&L ${pnl:+.2f}, slow copy ${res['slow']['pnl']:+.2f} "
+                      f"({time.time() - t0:.0f} s)", flush=True)
     finally:
         shutil.rmtree(work, ignore_errors=True)
 
@@ -227,8 +245,9 @@ def totals(st=None):
             "slow_pnl": sp, "slow_per100": 100 * sp / sc if sc else 0.0}
 
 
-def show():
-    t = totals()
+def show(card="btc5_seller"):
+    t = totals(load(card))
+    print(f"== {card}")
     print(f"{t['days']} days, {t['windows']} windows ({t['active']} traded), {t['fills']} fills")
     print(f"P&L ${t['pnl']:+.2f} on ${t['cost']:.2f} tied up in all = ${t['per100']:+.2f} per $100; "
           f"seller reward not counted ${t['reward']:.2f}")
@@ -270,6 +289,19 @@ def selftest():
            "tr": [((w + 30 + i) * 1000 + maker5m.FEED_LAG, "a", 0.60, 100.0) for i in range(5)]}
     f = maker5m.replay(win, w, False, fu, bn_t, bn_p, delay=DELAY_MS, rule=RULE["rule"], **kw)
     ok &= abs(sum(x["sh"] for x in f) - 5) < 1e-9
+    # the 60-second-average fair price: flat = 50c; a jump in the last 10 s moves it far less than the old fair price
+    # (made-up prices again, but flat already in the minute before the start, which is what the average starts from)
+    flat = [(t, p if t < (w - 60) * 1000 else 100000.0) for t, p in bn]
+    fa = maker5m.window_fair_avg([x[0] for x in flat], [x[1] for x in flat], w)
+    ok &= fa is not None and abs(fa((w + 60) * 1000) - 0.5) < 0.05
+    b2 = [(t, p + (40.0 if t >= (w + 240) * 1000 else 0.0) - (60.0 if t >= (w + 290) * 1000 else 0.0)) for t, p in flat]
+    t2, p2 = [x[0] for x in b2], [x[1] for x in b2]
+    r = (w + 291) * 1000            # 50 s at +$40, then below the start: the average is still above it
+    ok &= maker5m.window_fair_avg(t2, p2, w)(r) > 0.95 and maker5m.window_fair(t2, p2, w)(r) < 0.5
+    # it must not peek: prices after r change nothing
+    cut = [x for x in b2 if x[0] <= (w + 270) * 1000]
+    q = (w + 270) * 1000
+    ok &= abs(maker5m.window_fair_avg([x[0] for x in cut], [x[1] for x in cut], w)(q) - maker5m.window_fair_avg(t2, p2, w)(q)) < 1e-12
     # totals / bets on a tiny state
     st = {"days": {"20261209": {"rows": [[w, 2.0, 3.0, 0.01, 1], [w + 300, 0.0, 0.0, 0.0, 0]],
                                 "slow": {"cost": 2.0, "pnl": -1.0}}}}
@@ -288,4 +320,5 @@ if __name__ == "__main__":
     elif cmd == "selftest":
         sys.exit(0 if selftest() else 1)
     else:
-        show()
+        for card in CARDS:
+            show(card)

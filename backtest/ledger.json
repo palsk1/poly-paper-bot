@@ -5439,6 +5439,19 @@
    "verdict": "Ahead, but could be luck",
    "status": "dropped (gone within seconds)",
    "src": "gaps/linked*.py"
+  },
+  {
+   "id": "bitcoin_5_minute_seller_priced_on_the_60_second_average_unse",
+   "date": "2026-12-25",
+   "what": "Bitcoin 5-minute seller priced on the 60-second average, unseen days 28 Nov-8 Dec (each round = $20)",
+   "tries": 1,
+   "bets": 2929,
+   "groups": 2929,
+   "per100": 2.77,
+   "floor100": 2.4,
+   "verdict": "Looks real",
+   "status": "paper",
+   "src": "btc5seller.py, backtest/btc5_avg.md"
   }
  ]
 }

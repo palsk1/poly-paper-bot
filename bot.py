@@ -5068,18 +5068,27 @@ def mention_candidates(names):
 
 
 def week_range(token):
-    """(high - low over the last 7 days, number of points) from the CLOB price history of a token, or None."""
+    """(high - low over the last 7 days, number of points) from a token's hourly price history, or None.
+    Bug fix 2026-12-25: Polymarket closed the CLOB address on 11 Dec (HTTP 410), so quiet_no saw no history and found
+    nothing from then on. Now the Data API's /v2/prices-history, every page, one point an hour as before."""
+    px, cur, t_now = [], None, int(now().timestamp())
     try:
-        res = http_json(f"{CLOB}/prices-history", {"market": token, "interval": "1w", "fidelity": 60})
+        for _ in range(20):
+            q = {"token_id": token, "start": t_now - 7 * 86400, "end": t_now, "bucket_seconds": 3600}
+            if cur:
+                q["cursor"] = cur
+            res = http_json(f"{DATA}/v2/prices-history", q)
+            for p in envelope_rows(res, "data", "history"):
+                v = fnum(pick(p, "p", "price"), None) if isinstance(p, dict) else None
+                if v is not None:
+                    px.append(v)
+            pg = (res.get("pagination") or {}) if isinstance(res, dict) else {}
+            cur = pg.get("next_cursor") if pg.get("has_more") else None
+            if not cur:
+                break
     except Exception as e:
         print(f"week history failed for {token[:12]}...: {e}")
         return None
-    px = []
-    for p in envelope_rows(res, "history", "data"):
-        if isinstance(p, dict):
-            v = fnum(pick(p, "p", "price"), None)
-            if v is not None:
-                px.append(v)
     if len(px) < 2:
         return None
     return max(px) - min(px), len(px)
