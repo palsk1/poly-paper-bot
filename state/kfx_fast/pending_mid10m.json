@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-25T02:14:11Z",
- "last_window": "2026-12-25T02:15:00Z",
- "looks": 49490,
+ "last_look": "2026-12-25T02:29:27Z",
+ "last_window": "2026-12-25T02:30:00Z",
+ "looks": 49516,
  "orders": {
   "KXBNB15M-26DEC241845-45": {
    "ask": 0.997,
@@ -528,6 +528,27 @@
    "ticker": "KXDOGE15M-26DEC242115-15",
    "title": "DOGE price up in next 15 mins? (Target Price: $0.0502413)"
   },
+  "KXDOGE15M-26DEC242130-30": {
+   "ask": 0.998,
+   "bid": 0.997,
+   "close": "2026-12-25T02:30:00Z",
+   "cost": 9.97,
+   "fast": true,
+   "front": false,
+   "minutes_left": 1.55,
+   "outcome": "no",
+   "placed": "2026-12-25T02:28:34Z",
+   "price": 0.997,
+   "queue": 125.0,
+   "series": "KXDOGE15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "spot_z_usd": 2.01,
+   "strike": 0.050197,
+   "ticker": "KXDOGE15M-26DEC242130-30",
+   "title": "DOGE price up in next 15 mins? (Target Price: $0.0501973)"
+  },
   "KXETH15M-26DEC241845-45": {
    "ask": 0.994,
    "bid": 0.993,
@@ -1032,26 +1053,26 @@
    "ticker": "KXSOL15M-26DEC242115-15",
    "title": "SOL price up in next 15 mins? (Target Price: $61.4388)"
   },
-  "KXXRP15M-26DEC241830-30": {
-   "ask": 0.991,
-   "bid": 0.99,
-   "close": "2026-12-24T23:30:00Z",
-   "cost": 9.9,
+  "KXSOL15M-26DEC242130-30": {
+   "ask": 0.996,
+   "bid": 0.995,
+   "close": "2026-12-25T02:30:00Z",
+   "cost": 9.95,
    "fast": true,
    "front": false,
-   "minutes_left": 2.57,
+   "minutes_left": 1.55,
    "outcome": "no",
-   "placed": "2026-12-24T23:27:37Z",
-   "price": 0.99,
-   "queue": 526.19,
-   "series": "KXXRP15M",
+   "placed": "2026-12-25T02:28:41Z",
+   "price": 0.995,
+   "queue": 575.64,
+   "series": "KXSOL15M",
    "shares": 10,
    "side": "no",
    "spot_z": null,
-   "spot_z_usd": 1.59,
-   "strike": 0.8113,
-   "ticker": "KXXRP15M-26DEC241830-30",
-   "title": "XRP price up in next 15 mins? (Target Price: $0.8113)"
+   "spot_z_usd": 1.99,
+   "strike": 61.5093,
+   "ticker": "KXSOL15M-26DEC242130-30",
+   "title": "SOL price up in next 15 mins? (Target Price: $61.5093)"
   },
   "KXXRP15M-26DEC241845-45": {
    "ask": 0.999,
