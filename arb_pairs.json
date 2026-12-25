@@ -520,6 +520,14 @@
    "poly_outcome_for_kalshi_yes": "Yes",
    "note": "Both need a public (not closed-beta) release of a model named Fable 5.3 or higher by 31 Dec 2026 ET; Kalshi allows a pricey paid tier, Polymarket needs general public access, which a paid tier still is; open beta counts on both.",
    "approved": "2026-12-15"
+  },
+  {
+   "id": "KXPRESRUN-27JAN01-JMCE|will-john-mcentee-announce-a-presidential-run-before-2027",
+   "kalshi": "KXPRESRUN-27JAN01-JMCE",
+   "poly_slug": "will-john-mcentee-announce-a-presidential-run-before-2027",
+   "poly_outcome_for_kalshi_yes": "Yes",
+   "note": "Same McEntee 2028 run announcement by him or his official campaign, before Jan 1 2027 ET on Kalshi = by Dec 31 2026 11:59 PM ET on Polymarket; paperwork or exploratory talk isn't an announcement on either; same pattern as the approved run pairs.",
+   "approved": "2026-12-25"
   }
  ],
  "rejected": [
@@ -9382,6 +9390,121 @@
    "id": "KXTRUMPMEETM-27JAN01-BNET|will-donald-trump-publicly-insult-benjamin-netanyahu-by-december-31-2026",
    "reason": "Different questions: meet or call vs publicly insult.",
    "date": "2026-12-23"
+  },
+  {
+   "id": "KXLOL-LECWIN27-G2|will-g2-esports-win-lec-winter-2027",
+   "reason": "Polymarket goes 'Other' if postponed past 31 Mar or no winner, and breaks ties alphabetically; Kalshi has neither.",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "KXNCAAFFINALIST-27-TEX|will-a-team-from-texas-win-the-2027-college-football-national-championship",
+   "reason": "Different questions: Kalshi is Texas (one team) reaching the final, Polymarket any team from the state winning it.",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "KXCBDCHILE-27JAN26-H25|will-the-central-bank-of-chile-make-no-change-to-the-monetary-policy-rate-at-the-january-2027-meeting",
+   "reason": "Different outcomes: Kalshi a 1-25bp hike, Polymarket no change.",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "KXNETFLIXRANKSHOWGLOBAL-26DEC28-EMI|will-emily-in-paris-season-6-be-the-top-global-netflix-show-this-week-20261229",
+   "reason": "Kalshi doesn't say English or non-English list; Polymarket uses English only, ties alphabetical, 'Other' if late (as earlier Netflix rejects).",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "KXGTEMP-27-P0|will-december-2026-be-the-1st-hottest-on-record",
+   "reason": "Different questions: Kalshi the whole year 2026, Polymarket the month December 2026.",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "KXSTARSHIPFL-26JUN-27FEB01|will-the-spacex-starship-launch-from-florida-by-january-31-2027",
+   "reason": "Kalshi gives no definition of a launch; Polymarket needs a successful launch from a Florida pad (as earlier dates).",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "KXBABELMANDEBWEEKLY-26DEC27-T190|will-190-ships-transit-the-bab-el-mandeb-strait-week-of-december-21",
+   "reason": "Kalshi needs strictly ABOVE the number, Polymarket AT LEAST it: an exact hit splits them.",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "KXTRUTHSOCIAL-26DEC26-B149|donald-trump-of-truth-social-posts-december-22-december-29-2026-140-159",
+   "reason": "Different weeks (Kalshi 20-26 Dec ET, Polymarket 22 Dec noon-29 Dec noon) and different counters (Roll Call vs xtracker).",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "KXCBDISRAEL-27JAN04-C25|will-the-bank-of-israel-decrease-the-bank-of-israel-interest-rate-by-25-bps-at-the-january-2027-meeting",
+   "reason": "Kalshi bucket is a 1-25bp cut; Polymarket rounds odd-sized changes to 25bp steps; postponed-meeting rules differ.",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "KXCBDECISIONBRAZIL-27JAN27-HOLD|will-the-central-bank-of-chile-decrease-the-monetary-policy-rate-by-50-bps-at-the-january-2027-meeting",
+   "reason": "Different banks: Brazil vs Chile.",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "KXAOCSENFILE-27-27JUL01|will-aoc-announce-a-presidential-run-by-june-30-2027",
+   "reason": "Different questions: Senate candidacy filing vs announcing a presidential run.",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "KXTRUTHSOCIAL-26DEC26-T160|donald-trump-of-truth-social-posts-december-22-december-29-2026-160-179",
+   "reason": "Different weeks (Kalshi 20-26 Dec ET, Polymarket 22 Dec noon-29 Dec noon) and different counters (Roll Call vs xtracker).",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "KXUE-AUS26DEC-4.7|will-the-uks-september-2026november-2026-unemployment-rate-be-4pt7",
+   "reason": "Different countries: Australia vs the UK.",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "KXFEATURETRAVISSCOTT-27-DON|will-travis-scott-release-an-album-in-2026",
+   "reason": "Different questions: a guest on the album vs the album being released.",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "KXCANCPIYOY-27JAN18-T2.6|will-argentinas-monthly-inflation-in-december-2026-be-at-least-2pt6",
+   "reason": "Different countries and measures: Canada yearly vs Argentina monthly inflation.",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "KXAIPARETO-26DEC31-XIAO|will-xiaomi-have-the-best-chinese-ai-model-at-the-end-of-december-2026",
+   "reason": "Different rankings: Artificial Analysis cost chart vs Arena's best Chinese lab.",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "KXNHLSEASONPTS-27DET-70|will-the-detroit-red-wings-make-the-2026-27-nhl-playoffs",
+   "reason": "Different questions: 70+ points vs making the playoffs.",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "KXHORMUZZERO-28JAN01-B261222|will-22-ships-transit-the-strait-of-hormuz-week-of-december-21",
+   "reason": "Different questions: a zero-ship day before 22 Dec vs 22+ ships in the week.",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "KXEPLTEAMPOINTS-27-LEE50|will-leeds-united-finish-in-the-top-2-of-the-2026-27-english-premier-league-season",
+   "reason": "Different questions: a points total vs a top 2 finish.",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "KXTRUMPMEETM-27JAN01-MPEZ|trump-and-pezeshkian-meet-by-december-31",
+   "reason": "Kalshi counts phone calls; Polymarket needs them to meet in person.",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "KXEPLTEAMPOINTS-27-MCI70|will-manchester-city-finish-in-the-top-2-of-the-2026-27-english-premier-league-season",
+   "reason": "Different questions: a points total vs a top 2 finish.",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "KXROLLINGSTONECOVER-27-BAD|will-bad-bunny-release-an-album-in-2026",
+   "reason": "Different questions: magazine cover vs releasing an album.",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "KXALBUMRELEASE-26-WAY|will-lil-uzi-vert-release-an-album-in-2026-20260611145511507",
+   "reason": "Different artists: Lil Wayne vs Lil Uzi Vert.",
+   "date": "2026-12-25"
   }
  ],
  "rejected_events": [
@@ -9654,6 +9777,26 @@
    "event": "KXHORMUZPEAK-26DEC27",
    "reason": "Kalshi needs strictly ABOVE the number, Polymarket AT LEAST it: an exact hit splits them.",
    "date": "2026-12-23"
+  },
+  {
+   "event": "KXLOL-LECWIN27",
+   "reason": "Polymarket goes 'Other' if postponed past 31 Mar or no winner, and breaks ties alphabetically; Kalshi has neither.",
+   "date": "2026-12-25"
+  },
+  {
+   "event": "KXNETFLIXRANKSHOWGLOBAL-26DEC28",
+   "reason": "Kalshi doesn't say English or non-English list; Polymarket uses English only, ties alphabetical, 'Other' if late (as earlier Netflix rejects).",
+   "date": "2026-12-25"
+  },
+  {
+   "event": "KXBABELMANDEBWEEKLY-26DEC27",
+   "reason": "Kalshi needs strictly ABOVE the number, Polymarket AT LEAST it: an exact hit splits them.",
+   "date": "2026-12-25"
+  },
+  {
+   "event": "KXTRUTHSOCIAL-26DEC26",
+   "reason": "Different weeks (Kalshi 20-26 Dec ET, Polymarket 22 Dec noon-29 Dec noon) and different counters (Roll Call vs xtracker).",
+   "date": "2026-12-25"
   }
  ]
 }
