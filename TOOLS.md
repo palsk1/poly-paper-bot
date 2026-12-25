@@ -182,6 +182,7 @@ and you read the result in the run log. All of it is paper only.
 | `gaps/pump_card_test.py` (24 Dec) | Runs the bot's own `pump_wait` code over all past nights: `python3 gaps/pump_card_test.py` (needs `bt_cache/gap_counts`) |
 | `bot.py kpumptest` (24 Dec) | Live dry run of `pump_wait`: the four ladders and what it would bid now, nothing saved: probe `kpumptest` |
 | `gaps/kill_live.py`, `gaps/countship.py` (24 Dec) | Recorders: live basketball scores beside Kalshi books; ship counts beside Kalshi books: probes `gap_kill_live_<minutes>`, `gap_countship_rec_<minutes>`, then `score` |
+| `metaculus/` + workflow `metaculus` (25 Dec) | Forecasting bot for Metaculus' bot tournaments: reads open questions, searches the web, sends the middle of 3 forecasts, keeps the AI bill under a cap. Switched off until Jan adds the keys. `python3 metaculus/forecastbot.py list / test / run`; offline check `python3 metaculus/selftest.py` (first `pip install -r metaculus/requirements.txt`); steps in `metaculus/README.md` |
 | `bot.integrity()` | Data check after every run, `state/integrity.json`, "Data check" in summary (PR #22) |
 | `bot.plain_verdict()` | Plain-word verdicts used by dashboard, pushes and the morning review (PR #34) |
 | `bot.bets_to_go()` | How many more finished bets until a strategy's verdict flips, if it keeps its current average and swings (-1 = never, lead too thin). Called by `bot.trust()` (keys `to_go`, `to_go_to`); the dashboard shows it with a days estimate from the last week's pace (16 Nov) |
