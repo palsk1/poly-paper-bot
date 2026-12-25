@@ -157577,3 +157577,11 @@
 {"minutes_left": 4.03, "price": 0.957, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC250645-45", "track": "kc_maker", "ts": "2026-12-25T11:41:02Z", "type": "kmaker_order"}
 {"minutes_left": 4.03, "price": 0.957, "queue": 0, "shares": 3, "side": "yes", "ticker": "KXXRP15M-26DEC250645-45", "track": "kc_maker_pct", "ts": "2026-12-25T11:41:03Z", "type": "kmaker_order"}
 {"minutes_left": 4.03, "price": 0.997, "queue": 5672.47, "shares": 10, "side": "yes", "ticker": "KXZEC15M-26DEC250645-45", "track": "kc_maker_safe_usd_new", "ts": "2026-12-25T11:41:04Z", "type": "kmaker_order"}
+{"fee": 0.0015, "outcome": "Yes", "price": 0.97, "shares": 5, "title": "Will the price of XRP be above $0.80 on December 25?", "token": "730394743201101050514746606365782567814508217841508896008121281001709109248", "track": "endgame_sell98", "ts": "2026-12-25T11:42:30Z", "type": "paper_buy"}
+{"minutes_left": 2.49, "price": 0.989, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXBNB15M-26DEC250645-45", "track": "kc_maker", "ts": "2026-12-25T11:42:30Z", "type": "kmaker_order"}
+{"minutes_left": 2.49, "price": 0.989, "queue": 0, "shares": 3, "side": "yes", "ticker": "KXBNB15M-26DEC250645-45", "track": "kc_maker_pct", "ts": "2026-12-25T11:42:31Z", "type": "kmaker_order"}
+{"minutes_left": 2.49, "price": 0.993, "queue": 12547.78, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC250645-45", "track": "kc_maker", "ts": "2026-12-25T11:42:31Z", "type": "kmaker_order"}
+{"minutes_left": 2.49, "price": 0.993, "queue": 12547.78, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC250645-45", "track": "kc_maker_safe", "ts": "2026-12-25T11:42:32Z", "type": "kmaker_order"}
+{"minutes_left": 2.49, "price": 0.993, "queue": 12547.78, "shares": 3, "side": "yes", "ticker": "KXBTC15M-26DEC250645-45", "track": "kc_maker_pct", "ts": "2026-12-25T11:42:32Z", "type": "kmaker_order"}
+{"minutes_left": 2.49, "price": 0.993, "queue": 226.0, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC250645-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-25T11:42:33Z", "type": "kmaker_order"}
+{"minutes_left": 2.49, "price": 0.997, "queue": 246.0, "shares": 10, "side": "yes", "ticker": "KXNEAR15M-26DEC250645-45", "track": "kc_maker_safe_usd_new", "ts": "2026-12-25T11:42:34Z", "type": "kmaker_order"}
