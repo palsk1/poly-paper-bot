@@ -204,9 +204,9 @@ _dbg = [0]
 
 def price_at(tok, t):
     """Last chart price of a single-leg token at or before t (1-minute points, up to 3 h back)."""
-    res = get(CLOB + "/prices-history", {"market": tok, "startTs": t - 3 * 3600, "endTs": t + 60, "fidelity": 1})
-    pts = [(bot.fnum(x.get("t"), 0), bot.fnum(x.get("p"), None)) for x in bot.envelope_rows(res, "history", "data") if isinstance(x, dict)]
-    pts = [x for x in pts if x[1] is not None and x[0] <= t + 60]
+    import backtest as bt
+    res = bt.v2_window(tok, t - 3 * 3600, t + 60, 60)
+    pts = sorted(x for x in res if x[1] is not None and x[0] <= t + 60)
     if _dbg[0] < 0:
         _dbg[0] += 1
         print("debug hist", tok[:12], t, str(res)[:300])

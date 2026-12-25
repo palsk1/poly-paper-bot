@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """Read-only check: do our Polymarket lookups still see every market since Protocol V2 started (1 Dec 2026)?
 Asks each listing the bot uses with and without version=v1&v2, compares what comes back, and tries books, price history and
-trades on a few V2 markets. Changes nothing, saves nothing.   python3 polyv2.py   (probe nfx_polyv2)"""
+trades on a few V2 markets. Changes nothing, saves nothing.   python3 polyv2.py   (probe nfx_polyv2)
+`history` = only the price-history address behind quiet_no and the older digs (probe nfx_polyv2_history)"""
 import collections
 import datetime as dt
 import json
 import re
+import sys
 import time
 
 import bot
@@ -115,5 +117,23 @@ def main():
     print("\nfee rates now, by first tag / type:", collections.Counter((m.get("feeType"), bot.fee_rate(m), ver(m)) for m in al).most_common(20))
 
 
+def history():
+    """Does the price history behind quiet_no and the older digs work on the v2 address? Runs the real quiet_no scan."""
+    import backtest as bt
+    names = [n for n, t in bot.CFG["tracks"].items() if t.get("source") == "quiet"]
+    for n, cands in bot.quiet_candidates(names).items():
+        for c in cands[:15]:
+            print(f"  {n}: {json.dumps(c, default=str)[:260]}")
+    ms = pages("markets", {"closed": "false", "order": "volume24hr", "ascending": "false", "limit": 50}, "markets", 1)[:4]
+    t1 = int(time.time())
+    for m in ms:
+        tok = bot.market_tokens(m)[0]
+        print(str(m.get("question"))[:60], "| week_range", bot.week_range(tok))
+        for bucket, span in ((60, 3 * 3600), (300, 2 * 86400), (3600, 30 * 86400)):
+            pts = bt.v2_window(tok, t1 - span, t1, bucket)
+            gaps = sorted(b[0] - a[0] for a, b in zip(sorted(pts), sorted(pts)[1:]))
+            print(f"   one point per {bucket} s, {span // 3600} h back: {len(pts)} points, middle gap {gaps[len(gaps) // 2] if gaps else None} s")
+
+
 if __name__ == "__main__":
-    main()
+    history() if "history" in sys.argv else main()

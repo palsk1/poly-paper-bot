@@ -600,14 +600,20 @@ def kraken_rows():
 
 # ---------------------------------------------------------------- Bitcoin 5-minute seller (Jan, 9 Dec: "Yes to bitcoin")
 BTC5_POT = 100.0
+NOTE_AVG = "@@NOTE@@"
 
 
 def btc5_rows():
     """Paper card btc5_seller (state/btc5_seller.json, written once a day by `btc5seller.py paper` from the speed box's
-    own recordings). One bet = one 5-minute window that traded. Listen only, nothing is sent to Polymarket."""
+    own recordings) and its twin btc5_avg (Jan, 25 Dec: "Both"; same rule, fair price on the 60-second average).
+    One bet = one 5-minute window that traded. Listen only, nothing is sent to Polymarket."""
+    return _btc5_row("btc5_seller") + _btc5_row("btc5_avg")
+
+
+def _btc5_row(card):
     try:
         import btc5seller as b5
-        st = b5.load()
+        st = b5.load(card)
     except Exception as e:
         print(f"dashboard: Bitcoin seller card not read ({e})")
         return []
@@ -630,7 +636,13 @@ def btc5_rows():
              "It can't know if someone else's offer stood in front of ours, so treat it as a best case until a real test.",
              f"Each 5-minute round counts as a ${b5.ROUND_BANK:.0f} bet, the most it can have out in one round. "
              f"Money really out so far: ${t['cost']:,.2f} in all, ${t['per100']:+.2f} per $100 of that.",
-             "The 8 Dec history check said \"Looks real\", but 3 of 11 days made almost all the money."]
+             "The 8 Dec history check said \"Looks real\", but 3 of 11 days made almost all the money."
+             if card == "btc5_seller" else NOTE_AVG]
+    if card == "btc5_avg":
+        return [ext_row(card, "Bitcoin 5-minute seller, 60-second average (practice, listens only, no account): the same rule as "
+                        "btc5_seller, but its fair price knows that these bets end on Bitcoin's average price over the last "
+                        "60 seconds, not on one last price. Fixed rule, not to be changed.",
+                        bets, BTC5_POT, extra=extra, notes=notes, recent=recent)]
     return [ext_row("btc5_seller", "Bitcoin 5-minute seller (practice, listens only, no account): on Polymarket's Bitcoin "
                     "5-minute bets it waits as the seller on both sides, 5 shares at a time, but only at prices at least 4c "
                     "better than Bitcoin's own price says is fair, and holds to the end. Fixed rule, not to be changed.",
