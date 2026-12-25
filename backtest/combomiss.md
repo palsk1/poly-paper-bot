@@ -2,7 +2,7 @@
 
 Jan: "research the Combo House now that there is a new model out. I want to see if we have missed something."
 Data: everything our listener heard, 11 Nov-24 Dec (43 days, 197,525 sold parlays with a result, counted fairly).
-Tool: `combomiss.py`. "Per $100" = per $100 of our own money at risk. Nothing was built and nothing live was changed.
+Tool: `combomiss.py`. "Per $100" = per $100 of our own money at risk. Nothing live was changed.
 
 ## The short answer
 
@@ -56,7 +56,8 @@ nothing left to take. Bad day: one parlay we can't sell on, so $2 to $100 depend
 
 **Next step if Jan wants it:** a listen-and-ask test on his server for a week: ask for a buy price and a sell price on the
 same parlay, write both down, accept nothing. It answers the only open question: how often is there a gap when WE ask?
-It needs a Polymarket account key on his server (his to make, never in this repo), and Jan's go. **Not built.**
+It needs a Polymarket account login on his server (his to make, never in this repo).
+**Jan said yes the same day ("Ja bygg det"):** `quoter/asker.py`, start steps in `quoter/README.md`, pass rule in `backtest/combomiss_prereg.md`.
 
 ## Why the house itself still isn't good enough
 

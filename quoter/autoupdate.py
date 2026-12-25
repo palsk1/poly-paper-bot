@@ -32,7 +32,7 @@ import time
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO_DIR = os.path.dirname(HERE)
 WATCH = ["quoter"]                       # only this folder restarts a listener
-SERVICES = {"quoter": "quoter/quoter.py", "speedcheck": "quoter/speedcheck.py"}   # service -> its program
+SERVICES = {"quoter": "quoter/quoter.py", "speedcheck": "quoter/speedcheck.py", "asker": "quoter/asker.py"}   # service -> its program
 WAIT_S = 90
 PY = sys.executable
 STATE = os.path.expanduser("~/.quoter-update.json")

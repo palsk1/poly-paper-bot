@@ -26,3 +26,19 @@ charge (over the legs multiplied) from kind of legs, prices, sport, time to star
 same combo. Quote = the model's middle guess - 2%. Model: gradient boosted trees on all sales 11 Nov-10 Dec. Tuned on
 3-10 Dec with a model that knew only 11 Nov-2 Dec: +$8.86 per $100 (+-1.69) on 6,982, luck taken out +$1.49 (+-0.94).
 Pass on 11-24 Dec: above $0 as it really paid AND luck-taken-out above $0 by more than its own +-.
+
+## The ask-only test, written before its first question (25 Dec 2026, Jan: "Ja bygg det")
+
+`quoter/asker.py` asks real pros for a buy price and a sell price on the same parlay for about 8 days, at most 12 questions a
+minute, $10 (every fourth $50). It never accepts. Read once, after 7 full days, with `asker.py score`.
+
+- **Kept** = sell price 3 s after the buy answer, minus the buy cost, both after fees, for every ask where the first pair showed a
+  gap. If the second sale is worse than the buy, that loss counts.
+- **Stuck** = nobody gives a sell price after 3 s. Half the stake is counted as lost.
+- **Good enough to talk about real money:** kept minus stuck is $5 a day or more on average, ahead on 5 of 7 days, and still
+  ahead without the best 5 asks.
+- **Drop it:** under $2 a day. In between: small, say so and let Jan decide.
+- Side look, not a pass: do the gaps sit in parlays others already trade (`hot`) or also where nobody was seen (`own`)?
+
+What it can't show: whether a pro says no at the last second when we accept (last look), or whether pros change their prices
+against an account that takes them. Only small real trades would show that.
