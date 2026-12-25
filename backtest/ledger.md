@@ -2,9 +2,9 @@
 
 Kept by `exam.py`. One line per idea. A new line is added every time an idea sits the exam (`exam.score`). Rebuild this page with `python3 exam.py ledger`.
 
-**422 ideas examined, in about 197,563 versions.** 311 dropped, 111 still being tested or waiting. **Looks real: 28.**
+**423 ideas examined, in about 197,564 versions.** 311 dropped, 112 still being tested or waiting. **Looks real: 29.**
 
-Why count: if you test 422 ideas that are all worthless, the luckiest one still looks good. With 422 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
+Why count: if you test 423 ideas that are all worthless, the luckiest one still looks good. With 423 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
 
 | Date | Idea | Versions tried | Separate bets | Per $100 | Verdict | Now | Where |
 |---|---|---|---|---|---|---|---|
@@ -430,5 +430,6 @@ Why count: if you test 422 ideas that are all worthless, the luckiest one still 
 | 2026-12-24 | soccer during the game on Kalshi, wait on the safe side late (unseen games) | 420 | 287 | -$1.70 | Behind, but could be bad luck | dropped | gaps/soccer*.py |
 | 2026-12-24 | Rotten Tomatoes film scores, wait at 90-98c in the last 36 hours, Kalshi (unseen films +$2.83) | 215 | 204 | +$3.95 | Looks real | open | gaps/tomato*.py |
 | 2026-12-24 | The Reddit $23-an-hour Bitcoin 5-minute wallet, its own bets 22 Nov-14 Dec (not copyable) | 1 | 6031 | +$2.09 | Looks real | dropped | wallet5m.py, backtest/wallet5m_23hour.md |
+| 2026-12-25 | Bitcoin 5-minute seller priced on the 60-second average, unseen days 28 Nov-8 Dec (each round = $20) | 1 | 2929 | +$2.77 | Looks real | paper | btc5seller.py, backtest/btc5_avg.md |
 
 "Per $100" is the strictest number the dig reported (real or pessimistic prices). Lines from before 2026-11-10 were filled in by hand from the reports: their verdicts are the dig's own words put into the exam's five verdicts, and their version counts are estimates.

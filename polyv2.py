@@ -120,10 +120,15 @@ def main():
 def history():
     """Does the price history behind quiet_no and the older digs work on the v2 address? Runs the real quiet_no scan."""
     import backtest as bt
+    real, got = bot.week_range, []
+    bot.week_range = lambda tok: (got.append(real(tok)), got[-1])[1]      # note every answer the scan gets
     names = [n for n, t in bot.CFG["tracks"].items() if t.get("source") == "quiet"]
     for n, cands in bot.quiet_candidates(names).items():
         for c in cands[:15]:
             print(f"  {n}: {json.dumps(c, default=str)[:260]}")
+    bot.week_range = real
+    print(f"  {len(got)} markets asked, {sum(x is None for x in got)} without history; moved this week (cents, points):",
+          sorted((round(100 * x[0], 1), x[1]) for x in got if x))
     ms = pages("markets", {"closed": "false", "order": "volume24hr", "ascending": "false", "limit": 50}, "markets", 1)[:4]
     t1 = int(time.time())
     for m in ms:

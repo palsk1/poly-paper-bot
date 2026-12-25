@@ -600,7 +600,7 @@ def kraken_rows():
 
 # ---------------------------------------------------------------- Bitcoin 5-minute seller (Jan, 9 Dec: "Yes to bitcoin")
 BTC5_POT = 100.0
-NOTE_AVG = "@@NOTE@@"
+NOTE_AVG = "History, paper fills: ahead on all 11 check days (28 Nov-8 Dec, +$1,621), then +$1,034 on 9-23 Dec, but the last four of those days lost $213 together."
 
 
 def btc5_rows():
