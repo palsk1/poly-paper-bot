@@ -2,9 +2,9 @@
 
 Kept by `exam.py`. One line per idea. A new line is added every time an idea sits the exam (`exam.score`). Rebuild this page with `python3 exam.py ledger`.
 
-**423 ideas examined, in about 197,564 versions.** 311 dropped, 112 still being tested or waiting. **Looks real: 29.**
+**424 ideas examined, in about 197,615 versions.** 312 dropped, 112 still being tested or waiting. **Looks real: 29.**
 
-Why count: if you test 423 ideas that are all worthless, the luckiest one still looks good. With 423 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
+Why count: if you test 424 ideas that are all worthless, the luckiest one still looks good. With 424 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
 
 | Date | Idea | Versions tried | Separate bets | Per $100 | Verdict | Now | Where |
 |---|---|---|---|---|---|---|---|
@@ -413,6 +413,7 @@ Why count: if you test 423 ideas that are all worthless, the luckiest one still 
 | 2026-12-14 | Combo house legs 3-6 with last look (5 s) | 14 | 11 | +$1.34 | Ahead, but could be luck | open: needs last look (about $2,500 of combo sales first) | combolosses.py cancel |
 | 2026-12-14 | Kalshi weekly re-learner (all fast markets, best of 32 settings) | 32 | 1129 | +$6.40 | Ahead, but could be luck | dropped | kroll.py |
 | 2026-12-14 | Polymarket pre-game sports bid 1c under Kalshi's middle price (xsport) | 70 | 676 | +$8.70 | Ahead, but could be luck | lead | xsport.py |
+| 2026-12-21 | Kraken day trading on price levels (51 rules: yesterday / Asia / US-open / day high-low, bounce or break, quick profit + runner; best of the batch on 2026) | 51 | 403 | -$0.08 | Losing | dropped (21 Dec) | backtest/kdaytrade.md |
 | 2026-12-22 | Re-check 21 Dec, written down 22 Nov: OpenRouter lab share (Kalshi), Yes at 15-85c on the first day, weeks ending 30 Nov-21 Dec | 1 | 4 | +$18.83 | Too early to tell | re-check | aim.py, backtest/aim.md |
 | 2026-12-23 | real Kalshi crypto rule with a jumpiest-stretch cushion (10 min or 1 h, bar 1.8) | 60 | 10648 | +$0.50 | Looks real | open | kjump.py |
 | 2026-12-23 | real Kalshi rule on NEAR + Zcash, all days (23 Dec re-check, $25 bids) | 4 | 3205 | +$0.40 | Looks real | open | kjump.py |
