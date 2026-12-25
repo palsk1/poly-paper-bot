@@ -290,6 +290,10 @@ the release `speed-data` and replays the rule on it with `maker5m.py` (fills onl
 shares in line ahead of us). It is a day behind, our offer is not really in the line, and the seller reward is
 shown apart and not counted. A 0.25 s copy is scored as a warning light. State `state/btc5_seller.json`.
 
+`btc5_avg` (added 2026-12-25, Jan: "Both", UNTESTED live): the same rule scored on the same recordings, but its fair price
+knows that the rounds start and end on Bitcoin's average price over 60 seconds, not on one last price
+(`backtest/btc5_avg.md`). Days from 25 Dec, state `state/btc5_avg.json`. `btc5_seller` is unchanged.
+
 ## Pre-game sports bid (added 2026-12-14, `sportbid.py`, UNTESTED live)
 
 `sport_bid`: before NBA, NFL, NHL, college football and basketball, ATP and WTA games listed on both Kalshi and
