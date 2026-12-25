@@ -958,6 +958,8 @@ def safety_bar(tc):
             checks.append(f"{f(ku)} on Binance moved onto Kalshi's price")
     if r.get("min_kalshi_z") is not None:
         checks.append(f"{f(r['min_kalshi_z'])} on Kalshi's own price")
+    if r.get("min_jump_z") is not None:
+        checks.append(f"{f(r['min_jump_z'])} on Binance, both on its own price and moved onto Kalshi's, where a usual move is the bigger of the last {r.get('jump_minutes', 10)} minutes' and the last hour's")
     if r.get("min_wx_z") is not None:
         src = "the thermometer feed, about 2.5 min old" if r.get("wx_src", "feed") == "feed" else "Kalshi's finished number, 5-6 min old"
         bar = f"Safety bar: the temperature ({src}) must be {f(r['min_wx_z'])} usual moves away from the line."

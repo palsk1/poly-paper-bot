@@ -1,606 +1,851 @@
 {
  "candidates": [
   {
-   "est_gap_before_fees": 0.05,
+   "est_gap_before_fees": 0.04,
    "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
-   "id": "KXTRUTHSOCIAL-26DEC26-B69|donald-trump-of-truth-social-posts-december-22-december-29-2026-60-79",
+   "id": "KXLOL-LECWIN27-G2|will-g2-esports-win-lec-winter-2027",
    "kalshi": {
     "can_close_early": true,
-    "close_time": "2026-12-27T14:59:00Z",
-    "event_ticker": "KXTRUTHSOCIAL-26DEC26",
-    "no_ask": 0.83,
-    "no_sub_title": "60-79",
-    "rules_primary": "If the number of Truth Social posts by Donald Trump from Dec 20, 2026 to Dec 26, 2026 (ET) is between 60 and 79, then the market resolves to Yes.",
-    "rules_secondary": "How this is resolved\n\nThe observation period begins at 12:00:00 AM ET on Dec 20, 2026 and ends at 11:59:59 PM ET on Dec 26, 2026.\nThe primary resolution source for this market is Roll Call.\nIn the event that Roll Call data is unavailable or inaccurate, alternative sources may be used at Kalshi's discretion.\n\nPayout criteria\n\nTruths, ReTruths, and Quote Truths are included in the total count.\nReplies are included if captured by Roll Call.\n\"Between\" is inclusive of the lower and upper bound.\n\nDoesn\u2019t count for payout: Posts deleted as of 12:00 AM ET.",
-    "ticker": "KXTRUTHSOCIAL-26DEC26-B69",
-    "title": "Will Donald Trump make between 60 and 79 Truth Social posts the week of Dec 20, 2026?",
-    "volume": 6655.02,
-    "yes_ask": 0.2,
-    "yes_sub_title": "60-79"
+    "close_time": "2027-03-29T14:00:00Z",
+    "event_ticker": "KXLOL-LECWIN27",
+    "no_ask": 0.75,
+    "no_sub_title": "G2 Esports",
+    "rules_primary": "If G2 Esports is the 2027 LEC Winter Split champion, then the market resolves to Yes.",
+    "rules_secondary": "Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+    "ticker": "KXLOL-LECWIN27-G2",
+    "title": "Will G2 Esports win LEC Winter Split?",
+    "volume": 1928.1,
+    "yes_ask": 0.32,
+    "yes_sub_title": "G2 Esports"
    },
-   "match_score": 0.726,
+   "match_score": 0.901,
    "polymarket": {
-    "best_ask_yes": 0.27,
-    "best_bid_yes": 0.25,
-    "description": "This market will resolve according to the number of times Donald Trump (@realDonaldTrump), posts on Truth Social between December 22, 12:00 PM ET and December 29, 2026, 12:00 PM ET.\n\nFor the purposes of this market, only main feed posts, quote posts and reposts will count.\n\nReplies will NOT count towards the total - however, replies which are recorded on the main feed will be counted by the tracker.\n\nDeleted posts will count as long as they remain available long enough to be captured by the tracker (~5 minutes).\n\nThe resolution source for this market is the \"Post Counter\" figure for posts found at https://xtracker.polymarket.com. Individual posts can be viewed by clicking \"Export Data\". If the tracker does not update correctly in accordance with the rules, Truth Social itself may be used as a secondary resolution source.",
-    "end": "2026-12-29",
-    "fee_rate": 0.01,
-    "liquidity": 2625,
+    "best_ask_yes": 0.21,
+    "best_bid_yes": 0.17,
+    "description": "This market will resolve according to the team that wins the League of Legends EMEA Championship (LEC) 2027 Winter split, as determined by the Winter Playoffs. LEC Winter 2027 is currently scheduled to begin on January 15, 2027.\n\nIf at any point it becomes impossible for the listed team to win the LEC Winter 2027 (e.g., they are eliminated), the corresponding market will resolve to \"No\".\n\nIf a listed team competes in the LEC Winter 2027 under a different name because of a rebrand or sponsorship change by the same organization, it will be considered the listed team. If a listed team's league slot is sold or transferred to a different organization, the team that competes in that slot will not be considered the listed team.\n\nIf the LEC Winter 2027 is cancelled, postponed after March 31, 2027, 11:59 PM ET, or a winner has not been declared within this timeframe, this market will resolve to \"Other\".\n\nIf multiple teams are declared winner, this market will resolve in favor of the team whose listed team name comes first alphabetically.\n\nThe primary resolution source for this market will be official information from the tournament organizer, Riot Games (https://lolesports.com/); however, a consensus of credible reporting may also be used.",
+    "end": "2027-04-01",
+    "fee_rate": 0.05,
+    "liquidity": 2446,
     "outcomes": [
      "Yes",
      "No"
     ],
-    "question": "Will Donald Trump post 60-79 Truth Social posts from December 22 to December 29, 2026?",
-    "slug": "donald-trump-of-truth-social-posts-december-22-december-29-2026-60-79",
-    "url": "https://polymarket.com/event/donald-trump-of-truth-social-posts-december-22-december-29-2026"
-   }
-  },
-  {
-   "est_gap_before_fees": 0.071,
-   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
-   "id": "KXDJTATTACKWARSH-26DEC-27JAN01|trump-publicly-insults-warsh-by-december-31",
-   "kalshi": {
-    "can_close_early": true,
-    "close_time": "2027-01-01T04:59:00Z",
-    "event_ticker": "KXDJTATTACKWARSH-26DEC",
-    "no_ask": 0.86,
-    "no_sub_title": "Before Jan 1, 2027",
-    "rules_primary": "If Donald Trump publicly criticizes Kevin Warsh after Issuance and before Jan 1, 2027 (ET), then the market resolves to Yes.",
-    "rules_secondary": "For purposes of this Contract, \"publicly criticize\" means Donald Trump must:\n\nMake a statement that explicitly expresses disapproval, negative judgment, or unfavorable assessment of Kevin Warsh\nThe criticism must be directed at Kevin Warsh by name, title, or clear contextual reference that a reasonable observer would understand refers to Kevin Warsh in a clear and unambiguous manner\nThe statement must be negative in substance, not merely mentioning Kevin Warsh in a neutral or positive context\n\nA statement counts if Trump makes it publicly after Issuance, in spoken remarks, an interview, a speech, a press conference, a social media post, a written statement or a press release, and a Source Agency publishes or reports it, including a Source Agency's video or transcript of his remarks.\n\nDisap",
-    "ticker": "KXDJTATTACKWARSH-26DEC-27JAN01",
-    "title": "Will Trump publicly criticize Kevin Warsh before Jan 1, 2027?",
-    "volume": 46387.53,
-    "yes_ask": 0.15,
-    "yes_sub_title": "Before Jan 1, 2027"
-   },
-   "match_score": 0.628,
-   "polymarket": {
-    "best_ask_yes": 0.069,
-    "best_bid_yes": 0.03,
-    "description": "This market will resolve to \"Yes\" if Donald Trump makes any public statement in which he insults Kevin Warsh between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nA public statement is any written, verbal, or recorded statement which is either made in a public setting, published by the speaker, or on the record to media, and the direct language of which is made publicly available within the specified timeframe. Pre-recorded public statements will count for the date (ET) that they are made publicly available. Statements made in private that are subsequently leaked will not qualify, even if credibly reported. Narrations and paraphrasings do not qualify.\n\nImages and videos posted on verified social media accounts will only qualify if they contain insulting language clearly directed at Kevin Warsh, whether within the content itself or in an accompanying caption. Language within the content of a video will only qualify if Donald Trump is clearly portrayed as saying it. Insulting language within the content of a video said by anyone other than Donald Trump or a portrayal thereof will not qualify.\n\nA quote post will qualify if added language independently qualifies as an insult, or endorses insulting language directed at Kevin Warsh within the quoted post; a repost of another account's post will not qualify.\n\nA public statement qualifies as an insult if it mocks, degrades, or disparages Kevin Warsh either personally or professionally. This includes calling him a clearly insulting trait (e.g., weak, stupid, disloyal, a failure), using an insulting nickname (e.g., Crooked Hillary), using other clearly derogatory language, or using the negative form of a positive trait in a clearly derogatory manner (e.g., \u201cHe isn\u2019t smart\u201d, \u201cHe",
-    "end": "2027-01-01",
-    "fee_rate": 0.01,
-    "liquidity": 5446,
-    "outcomes": [
-     "Yes",
-     "No"
-    ],
-    "question": "Will Donald Trump publicly insult Kevin Warsh by December 31, 2026?",
-    "slug": "trump-publicly-insults-warsh-by-december-31",
-    "url": "https://polymarket.com/event/trump-publicly-insults-warsh-by"
-   }
-  },
-  {
-   "est_gap_before_fees": -0.02,
-   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
-   "id": "KXGOVFORMNZ-27MAR-27JAN01|next-new-zealand-government-formed-by-december-31-2026",
-   "kalshi": {
-    "can_close_early": true,
-    "close_time": "2027-01-01T04:59:00Z",
-    "event_ticker": "KXGOVFORMNZ-27MAR",
-    "no_ask": 0.89,
-    "no_sub_title": "Before Jan 1, 2027",
-    "rules_primary": "If a new government is formed in New Zealand after Issuance and before Jan 1, 2027 (ET), then the market resolves to Yes.",
-    "rules_secondary": "A new government is formed when the Governor-General has appointed or sworn in the Prime Minister and the government has begun exercising executive functions, such as making decisions, issuing orders or conducting official business beyond merely being appointed. A prime minister reappointed after the election counts once both of these have happened. Coalition agreements and announcements do NOT count, and caretaker service by the previous government does not count.",
-    "ticker": "KXGOVFORMNZ-27MAR-27JAN01",
-    "title": "Will a new government be formed in New Zealand before Jan 1, 2027?",
-    "volume": 513.09,
-    "yes_ask": 0.14,
-    "yes_sub_title": "Before Jan 1, 2027"
-   },
-   "match_score": 0.824,
-   "polymarket": {
-    "best_ask_yes": 0.13,
-    "best_bid_yes": 0.08,
-    "description": "This market will resolve to \"Yes\" if a new Government of New Zealand is officially sworn in by the specified date, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nTo qualify, a newly formed government, headed by a Prime Minister and composed of appointed ministers must be sworn in by the Governor-General within this market's timeframe.\n\nOnly a government formed as a result of the 2026 New Zealand general election or any subsequent election will qualify. Caretaker or transitional governments, including the outgoing government continuing to serve in a caretaker capacity, will not count.\n\nThe primary resolution source for this market will be official information from the Government of New Zealand or the New Zealand Parliament; however, a consensus of credible reporting may also be used.",
-    "end": "2027-01-01",
-    "fee_rate": 0.01,
-    "liquidity": 8290,
-    "outcomes": [
-     "Yes",
-     "No"
-    ],
-    "question": "Next New Zealand government formed by December 31, 2026?",
-    "slug": "next-new-zealand-government-formed-by-december-31-2026",
-    "url": "https://polymarket.com/event/next-new-zealand-government-formed-by"
-   }
-  },
-  {
-   "est_gap_before_fees": -0.05,
-   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
-   "id": "KXZINIANNOUNCEOUT-26DEC-27JUL01|david-zini-out-as-head-of-shin-bet-by-june-30-2027",
-   "kalshi": {
-    "can_close_early": true,
-    "close_time": "2027-07-01T03:59:00Z",
-    "event_ticker": "KXZINIANNOUNCEOUT-26DEC",
-    "no_ask": 0.31,
-    "no_sub_title": "Before Jul 1, 2027",
-    "rules_primary": "If David Zini leaves (or announces he will leave) as Director of the Shin Bet after Issuance and before Jul 1, 2027 (ET), then the market resolves to Yes.",
-    "rules_secondary": "This market resolves based on when the departure is publicly announced or officially communicated, regardless of the effective date. An acknowledgement that the person will leave the role due solely to the scheduled expiration of a term, including the end of David Zini's five-year term, does not count.\n\nA claim or report by someone other than David Zini, the Israel Security Agency or the Government of Israel that he will be or has been removed is not, on its own, an announcement or official communication of his departure. The filed Source Agencies decide whether a qualifying announcement or communication occurred. The date that counts is the date of the qualifying public announcement or official communication shown by the evidence, even if a later source verifies it.\n\nBeing considered for ",
-    "ticker": "KXZINIANNOUNCEOUT-26DEC-27JUL01",
-    "title": "Will David Zini be out as Director of the Shin Bet before Jul 1, 2027?",
-    "volume": 593.99,
-    "yes_ask": 0.75,
-    "yes_sub_title": "Before Jul 1, 2027"
-   },
-   "match_score": 0.766,
-   "polymarket": {
-    "best_ask_yes": 0.81,
-    "best_bid_yes": 0.7,
-    "description": "This market will resolve to \u201cYes\u201d if David Zini\u2019s departure through resignation or removal as Head of the Israel Security Agency (Shin Bet) is officially announced between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to \u201cNo\u201d.\n\nAnnouncements made before this market\u2019s creation will not qualify.\n\nThe departure will be considered to be announced when David Zini, the Prime Minister of Israel, the Government of Israel, the Shin Bet, or their authorized representatives publicly and definitively announce that Zini has resigned or been removed, or will resign or be removed, as Head of the Shin Bet. Such an announcement will qualify regardless of when the specified person formally leaves the position; resignation includes retiring or stepping down as Head of the Shin Bet, including to take another role, and removal includes dismissal by the Prime Minister of Israel or the Government of Israel, or the appointment of another Head of the Shin Bet.\n\nOnly announcements which are framed as announcing a departure through resignation or removal intended to be effective within 18 months of the date of the announcement will qualify (e.g., neither \u201cI will leave office in 2 years,\u201d nor \u201cI will not be in office forever,\u201d would qualify).\n\nAnnouncements of temporary leaves of absence, dated suspensions, indefinite suspensions, administrative leaves, or other temporary changes to the specified person\u2019s duties in the specified position do not qualify.\n\nThe following do not qualify as public and definitive announcements: statements that the specified person is considering or open to departing; conditional statements that the specified person will depart only if certain conditions are met; the announcement of an offer of resignation that requires acceptan",
-    "end": "2027-07-01",
-    "fee_rate": 0.01,
-    "liquidity": 9210,
-    "outcomes": [
-     "Yes",
-     "No"
-    ],
-    "question": "David Zini out as head of Shin Bet by June 30, 2027?",
-    "slug": "david-zini-out-as-head-of-shin-bet-by-june-30-2027",
-    "url": "https://polymarket.com/event/david-zini-out-as-head-of-shin-bet-by"
-   }
-  },
-  {
-   "est_gap_before_fees": 0.01,
-   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
-   "id": "KXTRUMPMEETM-27JAN01-BNET|will-trump-meet-with-benjamin-netanyahu-by-december-31-2026",
-   "kalshi": {
-    "can_close_early": true,
-    "close_time": "2027-01-01T04:59:00Z",
-    "event_ticker": "KXTRUMPMEETM-27JAN01",
-    "no_ask": 0.95,
-    "no_sub_title": "Benjamin Netanyahu",
-    "rules_primary": "If Donald Trump and Benjamin Netanyahu meet (including phone calls) in Dec 2026, then the market resolves to Yes.",
-    "rules_secondary": "",
-    "ticker": "KXTRUMPMEETM-27JAN01-BNET",
-    "title": "Will Donald Trump meet (including phone calls) Benjamin Netanyahu in Dec 2026?",
-    "volume": 9994.97,
-    "yes_ask": 0.14,
-    "yes_sub_title": "Benjamin Netanyahu"
-   },
-   "match_score": 0.653,
-   "polymarket": {
-    "best_ask_yes": 0.04,
-    "best_bid_yes": 0.01,
-    "description": "This market will resolve to \"Yes\" if the listed individual meets with Donald Trump between market creation and December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nA meeting is defined as any encounter where both the listed individual and Trump are present and interact with each other in person.\n\nThe resolution source will be a consensus of credible reporting.",
-    "end": "2027-01-01",
-    "fee_rate": 0.0,
-    "liquidity": 6859,
-    "outcomes": [
-     "Yes",
-     "No"
-    ],
-    "question": "Will Trump meet with Benjamin Netanyahu by December 31, 2026?",
-    "slug": "will-trump-meet-with-benjamin-netanyahu-by-december-31-2026",
-    "url": "https://polymarket.com/event/who-will-trump-meet-with-by-december-31-2026"
-   }
-  },
-  {
-   "est_gap_before_fees": 0.001,
-   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
-   "id": "KXCBDECISIONBRAZIL-27JAN27-H25|will-the-central-bank-of-chile-decrease-the-monetary-policy-rate-by-25-bps-at-the-january-2027-meeting",
-   "kalshi": {
-    "can_close_early": true,
-    "close_time": "2027-01-27T21:29:00Z",
-    "event_ticker": "KXCBDECISIONBRAZIL-27JAN27",
-    "no_ask": 0.98,
-    "no_sub_title": "Hike 1-25bps",
-    "rules_primary": "If the Central Bank of Brazil takes the action of hike 1-25bps at its January Monetary Policy Meeting, then the market resolves to Yes.",
-    "rules_secondary": "The market resolves based on the official policy rate decision announced by the central bank. For central banks with multiple policy rates, only changes to the primary policy rate count. If the meeting is cancelled or delayed past the expiration date, markets for \"Maintain current rate\" resolve to Yes and all others resolve to No. Emergency rate changes between scheduled meetings do not affect resolution of contracts tied to scheduled meetings.",
-    "ticker": "KXCBDECISIONBRAZIL-27JAN27-H25",
-    "title": "Will the Central Bank of Brazil hike 1-25bps at the January Monetary Policy Meeting?",
-    "volume": 3476.06,
-    "yes_ask": 0.04,
-    "yes_sub_title": "Hike 1-25bps"
-   },
-   "match_score": 0.711,
-   "polymarket": {
-    "best_ask_yes": 0.019,
-    "best_bid_yes": 0.006,
-    "description": "This market will resolve according to the change in basis points in the monetary policy rate resulting from the January 2027 meeting of the Central Bank of Chile (Banco Central de Chile), relative to the level it was prior to this meeting.\n\nThe resolution source will be official information from the Central Bank of Chile, including the statement or release from its January 2027 meeting, scheduled for January 26, 2027, as listed on the official Central Bank of Chile calendar (https://www.bcentral.cl/es/web/banco-central/noticias-y-publicaciones/prensa/calendario-de-politica-monetaria-y-financiera). This market may resolve as soon as the statement or release of the Central Bank of Chile resulting from its January 2027 meeting with relevant data is issued.\n\nIf the specified rate is defined by an upper and lower bound, the relevant change will be the change to the upper bound.\n\nIf the specified rate is changed to a level not expressed in the displayed options, the change will be rounded according to the following guidelines. Increases or decreases of less than 25 bps will be rounded to 25 bps (e.g. an increase or decrease of 10 bps would be considered to be an increase or decrease of 25 bps). Increases or decreases of greater than 25 bps will be rounded to the nearest 25 bps and will be rounded away from 0 in cases of equidistance (e.g., an increase or decrease of 37.5 bps would be considered to be an increase or decrease of 50 bps). Displayed options of \u201cIncrease\u201d or \u201cDecrease\u201d will include policy rate increases or decreases of any size.\n\nIf the specified meeting is postponed to a date and time before the start of the next scheduled meeting, this market will resolve based on the outcome of that postponed meeting. If the specified meeting is cancelled, or postponed such tha",
-    "end": "2027-01-26",
-    "fee_rate": 0.01,
-    "liquidity": 3029,
-    "outcomes": [
-     "Yes",
-     "No"
-    ],
-    "question": "Will the Central Bank of Chile decrease the monetary policy rate by 25 bps at the January meeting?",
-    "slug": "will-the-central-bank-of-chile-decrease-the-monetary-policy-rate-by-25-bps-at-the-january-2027-meeting",
-    "url": "https://polymarket.com/event/central-bank-of-chile-decision-in-january-2027"
+    "question": "Will G2 Esports win LEC Winter 2027?",
+    "slug": "will-g2-esports-win-lec-winter-2027",
+    "url": "https://polymarket.com/event/lol-lec-winter-2027-winner"
    }
   },
   {
    "est_gap_before_fees": 0.07,
    "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
-   "id": "KXNHLPACIFIC-27-EDM|will-the-edmonton-oilers-record-100-points",
+   "id": "KXNCAAFFINALIST-27-TEX|will-a-team-from-texas-win-the-2027-college-football-national-championship",
    "kalshi": {
     "can_close_early": true,
-    "close_time": "2027-05-01T14:00:00Z",
-    "event_ticker": "KXNHLPACIFIC-27",
-    "no_ask": 0.24,
-    "no_sub_title": "Edmonton Oilers",
-    "rules_primary": "If the Edmonton Oilers win the 2026-27 NHL Pacific Division, then the market resolves to Yes.",
-    "rules_secondary": "",
-    "ticker": "KXNHLPACIFIC-27-EDM",
-    "title": "Will the Edmonton Oilers win the Pacific Division?",
-    "volume": 25725.71,
-    "yes_ask": 0.79,
-    "yes_sub_title": "Edmonton Oilers"
+    "close_time": "2027-01-25T15:00:00Z",
+    "event_ticker": "KXNCAAFFINALIST-27",
+    "no_ask": 0.8,
+    "no_sub_title": "Texas",
+    "rules_primary": "If Texas is one of the teams to reach the College Football Playoff National Championship Game, then the market resolves to Yes.",
+    "rules_secondary": "Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All trademarks, logos, and brand names are the property of their respective owners.",
+    "ticker": "KXNCAAFFINALIST-27-TEX",
+    "title": "Will Texas reach the College Football Playoff National Championship Game?",
+    "volume": 160683.78,
+    "yes_ask": 0.21,
+    "yes_sub_title": "Texas"
    },
-   "match_score": 0.567,
+   "match_score": 0.692,
    "polymarket": {
-    "best_ask_yes": 0.87,
-    "best_bid_yes": 0.86,
-    "description": "This market will resolve to \"Yes\" if the listed team records 100 or more points during the 2026-27 NHL regular season. Otherwise, the associated market will resolve to \"No\".\n\nIf at any point it becomes impossible for the listed team to record 100 or more points during the 2026-27 NHL regular season (e.g. they are mathematically eliminated), the associated market will resolve to \"No\". Any tiebreaker will be considered part of the NHL regular season.\n\nIf the 2026-27 NHL regular season is cancelled, postponed after April 30, 2027, 11:59 PM ET, or it cannot be determined whether the listed team has recorded 100 or more points within that timeframe, this market will resolve to \"No\".\n\nThe primary resolution source will be official information from the NHL; however, a consensus of credible reporting may also be used.",
-    "end": "2027-04-30",
+    "best_ask_yes": 0.13,
+    "best_bid_yes": 0.06,
+    "description": "This market will resolve to \"Yes\" if a team from the state of Texas wins the 2027 College Football Playoff National Championship Game (the title game of the 2026-27 College Football Playoff, scheduled for January 25, 2027). Otherwise, this market will resolve to \"No\".\n\nThe FBS teams from the state of Texas are Baylor, Houston, North Texas, Rice, Sam Houston, SMU, TCU, Texas, Texas A&M, Texas State, Texas Tech, UTEP, and UTSA. If at any point it becomes impossible for every one of these teams to win the 2027 College Football Playoff National Championship Game (e.g., all have been eliminated or failed to qualify), this market will resolve to \"No\".\n\nIf the 2027 College Football Playoff National Championship Game is cancelled, postponed after February 8, 2027, 11:59 PM ET, or no champion has been declared within that timeframe, this market will resolve to \"No\".\n\nThe primary resolution source will be official information from the College Football Playoff (https://collegefootballplayoff.com); however, a consensus of credible reporting may also be used.",
+    "end": "2027-01-25",
     "fee_rate": 0.05,
-    "liquidity": 2184,
+    "liquidity": 2007,
     "outcomes": [
      "Yes",
      "No"
     ],
-    "question": "Will the Edmonton Oilers record 100+ points?",
-    "slug": "will-the-edmonton-oilers-record-100-points",
-    "url": "https://polymarket.com/event/nhl-teams-100-plus-points-2026-27"
+    "question": "Will a team from Texas win the 2027 College Football National Championship?",
+    "slug": "will-a-team-from-texas-win-the-2027-college-football-national-championship",
+    "url": "https://polymarket.com/event/will-a-team-from-texas-win-the-2027-college-football-national-championship"
    }
   },
   {
-   "est_gap_before_fees": 0.015,
-   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
-   "id": "KXFEAR-26DEC31-GREE|will-the-fear-greed-index-be-76-100-on-january-8-2027",
+   "est_gap_before_fees": 0.04,
+   "guess_poly_outcome_for_kalshi_yes": "No (price-based guess; verify from the rules)",
+   "id": "KXCBDCHILE-27JAN26-H25|will-the-central-bank-of-chile-make-no-change-to-the-monetary-policy-rate-at-the-january-2027-meeting",
    "kalshi": {
     "can_close_early": true,
-    "close_time": "2027-01-07T21:00:00Z",
-    "event_ticker": "KXFEAR-26DEC31",
-    "no_ask": 0.9,
-    "no_sub_title": "Greed",
-    "rules_primary": "If the value at 4:00 PM ET on Dec 31, 2026 is Greed, then the market resolves to Yes.",
-    "rules_secondary": "",
-    "ticker": "KXFEAR-26DEC31-GREE",
-    "title": "Fear & Greed Index on Dec 31, 2026?",
-    "volume": 4271.32,
-    "yes_ask": 0.12,
-    "yes_sub_title": "Greed"
+    "close_time": "2027-01-26T20:59:00Z",
+    "event_ticker": "KXCBDCHILE-27JAN26",
+    "no_ask": 0.62,
+    "no_sub_title": "Hike 1-25bps",
+    "rules_primary": "If the Central Bank of Chile takes the action of hike 1-25bps at its January Monetary Policy Meeting, then the market resolves to Yes.",
+    "rules_secondary": "The market resolves based on the official policy rate decision announced by the central bank. For central banks with multiple policy rates, only changes to the primary policy rate count. If the meeting is cancelled or delayed past the expiration date, markets for \"Maintain current rate\" resolve to Yes and all others resolve to No. Emergency rate changes between scheduled meetings do not affect resolution of contracts tied to scheduled meetings.",
+    "ticker": "KXCBDCHILE-27JAN26-H25",
+    "title": "Will the Central Bank of Chile hike 1-25bps at the January Monetary Policy Meeting?",
+    "volume": 12322.17,
+    "yes_ask": 0.42,
+    "yes_sub_title": "Hike 1-25bps"
    },
-   "match_score": 0.636,
+   "match_score": 0.705,
    "polymarket": {
-    "best_ask_yes": 0.085,
-    "best_bid_yes": 0.034,
-    "description": "This market will resolve according to the CNN Fear & Greed Index closing value for January 8, 2027.\n\nThe closing value is the value shown for January 8, 2027 in the \"Timeline\" tab (the historical chart) of the Fear & Greed Index at https://www.cnn.com/markets/fear-and-greed at the time CNN first shows a value for the next trading day after January 8, 2027. Changes CNN makes to the value for January 8, 2027 after that time are not considered, unless the value shown at that time was clearly erroneous, in which case the correction paragraph below applies. Values shown for January 8, 2027 before then, while the index is still updating, and the separate previous-close and other summary figures CNN displays, are not used. If the value is shown with decimals, the decimals are dropped (e.g., 24.9 counts as 24).\n\nThe brackets are whole-number ranges that include both numbers shown (e.g., \"25\u201334\" includes 25 and 34). They follow CNN's own rating zones: 0\u201324 Extreme Fear; 25\u201344 Fear; 45\u201355 Neutral; 56\u201375 Greed; 76\u2013100 Extreme Greed.\n\nIf CNN has not shown a value for the next trading day within seven (7) calendar days after January 8, 2027, the value shown for January 8, 2027 at the end of that period will be used. If CNN shows no value for January 8, 2027 within that period, this market will resolve according to the value for January 8, 2027 published by a successor index from CNN under the same or a substantially similar name, if one exists. Otherwise, this market will resolve to the \"45\u201355\" bracket.\n\nThe resolution source for this market is CNN's Fear & Greed Index, available at https://www.cnn.com/markets/fear-and-greed.\n\nIn the case that the Resolution Source publishes data, sufficient to settle a Market, that is clearly erroneous and the result of technical or operational err",
-    "end": "2027-01-09",
+    "best_ask_yes": 0.54,
+    "best_bid_yes": 0.5,
+    "description": "This market will resolve according to the change in basis points in the monetary policy rate resulting from the January 2027 meeting of the Central Bank of Chile (Banco Central de Chile), relative to the level it was prior to this meeting.\n\nThe resolution source will be official information from the Central Bank of Chile, including the statement or release from its January 2027 meeting, scheduled for January 26, 2027, as listed on the official Central Bank of Chile calendar (https://www.bcentral.cl/es/web/banco-central/noticias-y-publicaciones/prensa/calendario-de-politica-monetaria-y-financiera). This market may resolve as soon as the statement or release of the Central Bank of Chile resulting from its January 2027 meeting with relevant data is issued.\n\nIf the specified rate is defined by an upper and lower bound, the relevant change will be the change to the upper bound.\n\nIf the specified rate is changed to a level not expressed in the displayed options, the change will be rounded according to the following guidelines. Increases or decreases of less than 25 bps will be rounded to 25 bps (e.g. an increase or decrease of 10 bps would be considered to be an increase or decrease of 25 bps). Increases or decreases of greater than 25 bps will be rounded to the nearest 25 bps and will be rounded away from 0 in cases of equidistance (e.g., an increase or decrease of 37.5 bps would be considered to be an increase or decrease of 50 bps). Displayed options of \u201cIncrease\u201d or \u201cDecrease\u201d will include policy rate increases or decreases of any size.\n\nIf the specified meeting is postponed to a date and time before the start of the next scheduled meeting, this market will resolve based on the outcome of that postponed meeting. If the specified meeting is cancelled, or postponed such tha",
+    "end": "2027-01-26",
     "fee_rate": 0.01,
-    "liquidity": 2051,
+    "liquidity": 2103,
     "outcomes": [
      "Yes",
      "No"
     ],
-    "question": "Will the Fear & Greed Index be 76 or above on January 8?",
-    "slug": "will-the-fear-greed-index-be-76-100-on-january-8-2027",
-    "url": "https://polymarket.com/event/fear-greed-index-on-january-8-2027"
+    "question": "Will the Central Bank of Chile make no change to the monetary policy rate at the January meeting?",
+    "slug": "will-the-central-bank-of-chile-make-no-change-to-the-monetary-policy-rate-at-the-january-2027-meeting",
+    "url": "https://polymarket.com/event/central-bank-of-chile-decision-in-january-2027"
+   }
+  },
+  {
+   "est_gap_before_fees": -0.016,
+   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
+   "id": "KXNETFLIXRANKSHOWGLOBAL-26DEC28-EMI|will-emily-in-paris-season-6-be-the-top-global-netflix-show-this-week-20261229",
+   "kalshi": {
+    "can_close_early": true,
+    "close_time": "2026-12-29T04:59:00Z",
+    "event_ticker": "KXNETFLIXRANKSHOWGLOBAL-26DEC28",
+    "no_ask": 0.08,
+    "no_sub_title": "Emily in Paris: Season 6",
+    "rules_primary": "If Emily in Paris: Season 6 is #1 on the Netflix Top 10 Global Show on the chart published on Dec 29, 2026, then the market resolves to Yes.",
+    "rules_secondary": "The Netflix charts are updated on Tuesday. Therefore, the market will close at 11:59 PM ET the day before. The chart published on Dec 29, 2026 will be for the week ending the previous Sunday.\n\nThis market and these products have not been endorsed by Netflix. Any references to Netflix, or any associated marks are descriptive only and do not indicate an endorsement of this product or any affiliation between Netflix and Kalshi.",
+    "ticker": "KXNETFLIXRANKSHOWGLOBAL-26DEC28-EMI",
+    "title": "Will Emily in Paris: Season 6 be Top Global Netflix Show on Dec 28, 2026?",
+    "volume": 624.61,
+    "yes_ask": 0.94,
+    "yes_sub_title": "Emily in Paris: Season 6"
+   },
+   "match_score": 0.874,
+   "polymarket": {
+    "best_ask_yes": 0.936,
+    "best_bid_yes": 0.913,
+    "description": "Netflix is expected to update its global Top 10 TV shows list on top10.netflix.com on Tuesday, December 29, 2026, 3:00 PM ET, reflecting viewership from the previous week (Monday to Sunday).\n\nThis market will resolve based on which show this update ranks as the #1 global Netflix show. If multiple shows tie for #1, this market will resolve according to the show whose listed title comes first alphabetically.\n\nThe ranking is based on total views globally, as reported by Netflix for TV shows (English only).\n\nIf the top10.netflix.com update does not occur by January 1, 2027, 11:59 PM ET, this market will resolve to \"Other\".",
+    "end": "2026-12-30",
+    "fee_rate": 0.01,
+    "liquidity": 2174,
+    "outcomes": [
+     "Yes",
+     "No"
+    ],
+    "question": "Will \"Emily in Paris: Season 6\" be the top global Netflix show this week?",
+    "slug": "will-emily-in-paris-season-6-be-the-top-global-netflix-show-this-week-20261229",
+    "url": "https://polymarket.com/event/what-will-be-the-top-global-netflix-show-this-week-december-29"
+   }
+  },
+  {
+   "est_gap_before_fees": -0.011,
+   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
+   "id": "KXGTEMP-27-P0|will-december-2026-be-the-1st-hottest-on-record",
+   "kalshi": {
+    "can_close_early": true,
+    "close_time": "2027-01-01T04:59:00Z",
+    "event_ticker": "KXGTEMP-27",
+    "no_ask": 0.03,
+    "no_sub_title": "Hottest",
+    "rules_primary": "If the unsmoothed Land-Ocean Temperature Index value for 2026 reported by NASA\u2019s Goddard Institute for Space Studies (GISS) is above 2025 value and 1.28 degrees Celsius, then the market resolves to Yes.",
+    "rules_secondary": "The market will close at 11:59 PM ET on December 31, 2026. The market will expire at the sooner of the first 10:00 AM following the release of the data for 2026, or 10:00 AM ET April 01, 2027",
+    "ticker": "KXGTEMP-27-P0",
+    "title": "Will 2026 be the hottest year on record?",
+    "volume": 43588.51,
+    "yes_ask": 0.98,
+    "yes_sub_title": "Hottest"
+   },
+   "match_score": 0.751,
+   "polymarket": {
+    "best_ask_yes": 0.981,
+    "best_bid_yes": 0.95,
+    "description": "This market will resolve based on the data for the Global Land-Ocean Temperature Index for December 2026 versus the data points available for all other Decembers on record.\n\nNote: If December 2026 is tied for first, second, or third hottest with another year, it will qualify for the bracket it ties with.\n\nThe primary resolution source for this market will be the figures found in the table titled \"GLOBAL Land-Ocean Temperature Index in 0.01 degrees Celsius\" under the column for the relevant month (https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.txt). If NASA's \"Global Temperature Index\" is rendered permanently unavailable, other information from NASA may be used.\n\nIf no information for December 2026 is provided by NASA by the last day of the following month, 11:59:59 PM ET, a consensus of credible sources will be used to resolve this market.",
+    "end": "2027-01-01",
+    "fee_rate": 0.01,
+    "liquidity": 3129,
+    "outcomes": [
+     "Yes",
+     "No"
+    ],
+    "question": "Will December 2026 be the 1st hottest on record?",
+    "slug": "will-december-2026-be-the-1st-hottest-on-record",
+    "url": "https://polymarket.com/event/december-2026-1st-2nd-or-3rd-hottest-on-record"
+   }
+  },
+  {
+   "est_gap_before_fees": -0.017,
+   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
+   "id": "KXPRESRUN-27JAN01-JMCE|will-john-mcentee-announce-a-presidential-run-before-2027",
+   "kalshi": {
+    "can_close_early": true,
+    "close_time": "2027-01-01T15:00:00Z",
+    "event_ticker": "KXPRESRUN-27JAN01",
+    "no_ask": 0.98,
+    "no_sub_title": "John McEntee",
+    "rules_primary": "If John McEntee has announced that they will run for President of the United States in 2028 after Issuance and before Jan 1, 2027 (ET), as reported by the candidate or another Source Agency, then the market resolves to Yes.",
+    "rules_secondary": "Only a public announcement by the person or their official campaign that they are running counts, and it must be reported by a Source Agency. A run for any party's nomination, or as an independent or third-party candidate, counts.\n\nThe following do NOT count:\nFiling paperwork without a public announcement, such as an FEC statement of candidacy or ballot petitions\nForming an exploratory committee, or saying they are interested in or considering a run\nReports about their plans that do not come from them or their campaign\nAn announcement made before Issuance\n\nA person who announces and later withdraws still resolves to YES.\n\nRunning for Vice President, including being named a running mate, does NOT count.",
+    "ticker": "KXPRESRUN-27JAN01-JMCE",
+    "title": "Will John McEntee announce a 2028 presidential run before Jan 1, 2027?",
+    "volume": 30956.12,
+    "yes_ask": 0.04,
+    "yes_sub_title": "John McEntee"
+   },
+   "match_score": 0.84,
+   "polymarket": {
+    "best_ask_yes": 0.046,
+    "best_bid_yes": 0.023,
+    "description": "This market will resolve to \u201cYes\u201d if the listed individual announces that they are running for President in the 2028 United States presidential election by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \u201cNo\u201d.\n\nAn announcement by the listed individual will be sufficient to trigger a \"Yes\" resolution, regardless of whether they actually filed a nomination to run, or whether they actually file a nomination to run in the future.\n\nThe primary resolution source for this market will be official statements by the listed individual (ex: via speech, social media, etc.), however a consensus of credible reporting may also be used.",
+    "end": "2027-01-01",
+    "fee_rate": 0.01,
+    "liquidity": 16839,
+    "outcomes": [
+     "Yes",
+     "No"
+    ],
+    "question": "Will John McEntee announce a presidential run before 2027?",
+    "slug": "will-john-mcentee-announce-a-presidential-run-before-2027",
+    "url": "https://polymarket.com/event/who-will-announce-presidential-run-before-2027"
+   }
+  },
+  {
+   "est_gap_before_fees": -0.07,
+   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
+   "id": "KXSTARSHIPFL-26JUN-27FEB01|will-the-spacex-starship-launch-from-florida-by-january-31-2027",
+   "kalshi": {
+    "can_close_early": true,
+    "close_time": "2027-02-01T04:59:00Z",
+    "event_ticker": "KXSTARSHIPFL-26JUN",
+    "no_ask": 0.82,
+    "no_sub_title": "Before Feb 1, 2027",
+    "rules_primary": "If the SpaceX Starship has launched from Florida before Feb 1, 2027, then the market resolves to Yes.",
+    "rules_secondary": "",
+    "ticker": "KXSTARSHIPFL-26JUN-27FEB01",
+    "title": "Will SpaceX's Starship launch from Florida?",
+    "volume": 5139.46,
+    "yes_ask": 0.24,
+    "yes_sub_title": "Before Feb 1, 2027"
+   },
+   "match_score": 0.813,
+   "polymarket": {
+    "best_ask_yes": 0.25,
+    "best_bid_yes": 0.16,
+    "description": "If the SpaceX Starship successfully launches from a launch pad in Florida by the listed date, 11:59 PM ET, this market will resolve to \u201cYes\u201d. Otherwise, this market will resolve to \u201cNo.\u201d\n\nThe outcome of any launch will be corroborated by examining official video provided by SpaceX (https://www.youtube.com/c/SpaceX), as well as secondary video feeds and/or written reports if necessary.\n\nAny subsequent anomaly (e.g., an explosion) after the launch will have no bearing on the outcome. Any renaming of the Starship vehicle will have no bearing on the outcome.\n\nThe resolution source for this market will be official information from SpaceX, however, a consensus of credible reporting will also be used.",
+    "end": "2027-02-01",
+    "fee_rate": 0.05,
+    "liquidity": 2983,
+    "outcomes": [
+     "Yes",
+     "No"
+    ],
+    "question": "Will the SpaceX Starship launch from Florida by January 31, 2027?",
+    "slug": "will-the-spacex-starship-launch-from-florida-by-january-31-2027",
+    "url": "https://polymarket.com/event/spacex-starship-florida-launch-by-20260617154757803"
+   }
+  },
+  {
+   "est_gap_before_fees": 0.0,
+   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
+   "id": "KXBABELMANDEBWEEKLY-26DEC27-T190|will-190-ships-transit-the-bab-el-mandeb-strait-week-of-december-21",
+   "kalshi": {
+    "can_close_early": true,
+    "close_time": "2026-12-29T15:00:00Z",
+    "event_ticker": "KXBABELMANDEBWEEKLY-26DEC27",
+    "no_ask": 0.19,
+    "no_sub_title": "Above 190",
+    "rules_primary": "If the number of transit calls through the Bab el-Mandeb Strait as reported by the IMF PortWatch is above 190 from Dec 21, 2026 to Dec 27, 2026, then the market resolves to Yes.",
+    "rules_secondary": "The total is calculated by summing daily counts from Dec 21, 2026 to Dec 27, 2026.",
+    "ticker": "KXBABELMANDEBWEEKLY-26DEC27-T190",
+    "title": "Will there be more than 190 transit calls through the Bab el-Mandeb Strait from Dec 21, 2026 to Dec 27, 2026?",
+    "volume": 12178.57,
+    "yes_ask": 0.82,
+    "yes_sub_title": "Above 190"
+   },
+   "match_score": 0.679,
+   "polymarket": {
+    "best_ask_yes": 0.84,
+    "best_bid_yes": 0.82,
+    "description": "This market will resolve to \u201cYes\u201d if the total number of transit calls through the Bab el-Mandeb Strait from December 21, 2026 to December 27, 2026, according to IMF PortWatch, is at least the number specified in the title. Otherwise, this market will resolve to \u201cNo\u201d.\n\nThe total is the sum of the daily figures for every date in the period. Daily figures are the total transit calls by container, dry bulk, roll-on/roll-off, general cargo, and tanker ships that IMF PortWatch publishes for each date.\n\nThis market will resolve once IMF PortWatch has published data for every date in the period. Revisions made after that point will not be considered, unless subject to the data integrity clause below. If any data is still unpublished 14 calendar days after the period\u2019s final date, this market will resolve on the most recent data published at that time.\n\nIn the case that the Resolution Source publishes data, sufficient to settle a Market, that is clearly erroneous and the result of technical or operational error, or of unauthorized interference with the Resolution Source or its data, the Market may remain open for a period of up to seven (7) calendar days (ET) from the time of the original release, in anticipation of a correction by the Resolution Source. If the Resolution Source publishes a corrected value within that period, that value will be eligible for resolution. If no corrected value is published within that period, Polymarket will issue a Clarification to determine whether the originally published value may be eligible for resolution, or whether other action is required to preserve the orderly functioning of the Market.\n\nThe resolution source for this market will be IMF PortWatch, specifically the Transit Calls data published for the Bab el-Mandeb Strait at https://port",
+    "end": "2026-12-28",
+    "fee_rate": 0.01,
+    "liquidity": 2191,
+    "outcomes": [
+     "Yes",
+     "No"
+    ],
+    "question": "Will 190+ ships transit the Bab el-Mandeb Strait week of December 21?",
+    "slug": "will-190-ships-transit-the-bab-el-mandeb-strait-week-of-december-21",
+    "url": "https://polymarket.com/event/ship-traffic-through-the-bab-el-mandeb-strait-week-of-december-21"
+   }
+  },
+  {
+   "est_gap_before_fees": 0.0,
+   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
+   "id": "KXTRUTHSOCIAL-26DEC26-B149|donald-trump-of-truth-social-posts-december-22-december-29-2026-140-159",
+   "kalshi": {
+    "can_close_early": true,
+    "close_time": "2026-12-27T14:59:00Z",
+    "event_ticker": "KXTRUTHSOCIAL-26DEC26",
+    "no_ask": 0.96,
+    "no_sub_title": "140-159",
+    "rules_primary": "If the number of Truth Social posts by Donald Trump from Dec 20, 2026 to Dec 26, 2026 (ET) is between 140 and 159, then the market resolves to Yes.",
+    "rules_secondary": "How this is resolved\n\nThe observation period begins at 12:00:00 AM ET on Dec 20, 2026 and ends at 11:59:59 PM ET on Dec 26, 2026.\nThe primary resolution source for this market is Roll Call.\nIn the event that Roll Call data is unavailable or inaccurate, alternative sources may be used at Kalshi's discretion.\n\nPayout criteria\n\nTruths, ReTruths, and Quote Truths are included in the total count.\nReplies are included if captured by Roll Call.\n\"Between\" is inclusive of the lower and upper bound.\n\nDoesn\u2019t count for payout: Posts deleted as of 12:00 AM ET.",
+    "ticker": "KXTRUTHSOCIAL-26DEC26-B149",
+    "title": "Will Donald Trump make between 140 and 159 Truth Social posts the week of Dec 20, 2026?",
+    "volume": 15014.61,
+    "yes_ask": 0.05,
+    "yes_sub_title": "140-159"
+   },
+   "match_score": 0.722,
+   "polymarket": {
+    "best_ask_yes": 0.089,
+    "best_bid_yes": 0.05,
+    "description": "This market will resolve according to the number of times Donald Trump (@realDonaldTrump), posts on Truth Social between December 22, 12:00 PM ET and December 29, 2026, 12:00 PM ET.\n\nFor the purposes of this market, only main feed posts, quote posts and reposts will count.\n\nReplies will NOT count towards the total - however, replies which are recorded on the main feed will be counted by the tracker.\n\nDeleted posts will count as long as they remain available long enough to be captured by the tracker (~5 minutes).\n\nThe resolution source for this market is the \"Post Counter\" figure for posts found at https://xtracker.polymarket.com. Individual posts can be viewed by clicking \"Export Data\". If the tracker does not update correctly in accordance with the rules, Truth Social itself may be used as a secondary resolution source.",
+    "end": "2026-12-29",
+    "fee_rate": 0.01,
+    "liquidity": 3001,
+    "outcomes": [
+     "Yes",
+     "No"
+    ],
+    "question": "Will Donald Trump post 140-159 Truth Social posts from December 22 to December 29, 2026?",
+    "slug": "donald-trump-of-truth-social-posts-december-22-december-29-2026-140-159",
+    "url": "https://polymarket.com/event/donald-trump-of-truth-social-posts-december-22-december-29-2026"
    }
   },
   {
    "est_gap_before_fees": -0.01,
    "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
-   "id": "KXHORMUZWEEKLY-26DEC27-T18|will-18-ships-transit-the-strait-of-hormuz-week-of-december-21",
+   "id": "KXCBDISRAEL-27JAN04-C25|will-the-bank-of-israel-decrease-the-bank-of-israel-interest-rate-by-25-bps-at-the-january-2027-meeting",
    "kalshi": {
     "can_close_early": true,
-    "close_time": "2026-12-29T15:00:00Z",
-    "event_ticker": "KXHORMUZWEEKLY-26DEC27",
-    "no_ask": 0.31,
-    "no_sub_title": "Above 18",
-    "rules_primary": "If the number of transit calls through the Strait of Hormuz as reported by the IMF PortWatch is above 18 from Dec 21, 2026 to Dec 27, 2026, then the market resolves to Yes.",
-    "rules_secondary": "The total is calculated by summing daily counts from Dec 21, 2026 to Dec 27, 2026.",
-    "ticker": "KXHORMUZWEEKLY-26DEC27-T18",
-    "title": "Will there be more than 18 transit calls through the Strait of Hormuz from Dec 21, 2026 to Dec 27, 2026?",
-    "volume": 2397.81,
-    "yes_ask": 0.71,
-    "yes_sub_title": "Above 18"
-   },
-   "match_score": 0.56,
-   "polymarket": {
-    "best_ask_yes": 0.72,
-    "best_bid_yes": 0.7,
-    "description": "This market will resolve to \u201cYes\u201d if the total number of transit calls through the Strait of Hormuz from December 21, 2026 to December 27, 2026, according to IMF PortWatch, is at least the number specified in the title. Otherwise, this market will resolve to \u201cNo\u201d.\n\nThe total is the sum of the daily figures for every date in the period. Daily figures are the total transit calls by container, dry bulk, roll-on/roll-off, general cargo, and tanker ships that IMF PortWatch publishes for each date.\n\nThis market will resolve once IMF PortWatch has published data for every date in the period. Revisions made after that point will not be considered, unless subject to the data integrity clause below. If any data is still unpublished 14 calendar days after the period\u2019s final date, this market will resolve on the most recent data published at that time.\n\nIn the case that the Resolution Source publishes data, sufficient to settle a Market, that is clearly erroneous and the result of technical or operational error, or of unauthorized interference with the Resolution Source or its data, the Market may remain open for a period of up to seven (7) calendar days (ET) from the time of the original release, in anticipation of a correction by the Resolution Source. If the Resolution Source publishes a corrected value within that period, that value will be eligible for resolution. If no corrected value is published within that period, Polymarket will issue a Clarification to determine whether the originally published value may be eligible for resolution, or whether other action is required to preserve the orderly functioning of the Market.\n\nThe resolution source for this market will be IMF PortWatch, specifically the Transit Calls data published for the Strait of Hormuz at https://portwatch.im",
-    "end": "2026-12-28",
-    "fee_rate": 0.01,
-    "liquidity": 3374,
-    "outcomes": [
-     "Yes",
-     "No"
-    ],
-    "question": "Will 18+ ships transit the Strait of Hormuz week of December 21?",
-    "slug": "will-18-ships-transit-the-strait-of-hormuz-week-of-december-21",
-    "url": "https://polymarket.com/event/ship-traffic-through-the-strait-of-hormuz-week-of-december-21"
-   }
-  },
-  {
-   "est_gap_before_fees": -0.013,
-   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
-   "id": "KXUSACOMPANYSTAKE-27JAN01-ANDU|will-the-us-federal-government-take-a-stake-in-openai",
-   "kalshi": {
-    "can_close_early": true,
-    "close_time": "2027-01-01T04:59:00Z",
-    "event_ticker": "KXUSACOMPANYSTAKE-27JAN01",
-    "no_ask": 0.97,
-    "no_sub_title": "Anduril",
-    "rules_primary": "If any part of the United States federal government has taken or announced it is taking a stake in Anduril before Jan 1, 2027, then the market resolves to Yes.",
-    "rules_secondary": "A stake announced before the deadline counts, even if the deal closes after it. Taking a stake means acquiring direct equity ownership, voting shares, or equivalent ownership interests. This includes indirect ownership through wholly controlled investment vehicles and convertible rights treated as equity. Pre-existing stakes count toward the threshold. Ownership is aggregated across all share classes and listings. Crossing the threshold at any point satisfies the criterion regardless of subsequent changes. Non-equity instruments like bonds or loans don't qualify. Stakes by sovereign wealth funds, state-owned enterprises, or government investment arms attributed to the body count. The value can be expressed as percentage ownership, monetary value, or share count, with percentage being the d",
-    "ticker": "KXUSACOMPANYSTAKE-27JAN01-ANDU",
-    "title": "Will any part of the United States federal government take a stake of above 0% in Anduril?",
-    "volume": 262394.22,
+    "close_time": "2027-01-04T13:59:00Z",
+    "event_ticker": "KXCBDISRAEL-27JAN04",
+    "no_ask": 0.98,
+    "no_sub_title": "Cut 1-25bps",
+    "rules_primary": "If the Bank of Israel takes the action of cut 1-25bps at its January Monetary Committee meeting, then the market resolves to Yes.",
+    "rules_secondary": "The market resolves based on the official policy rate decision announced by the central bank. For central banks with multiple policy rates, only changes to the primary policy rate count. If the meeting is cancelled or delayed past the expiration date, markets for \"Maintain current rate\" resolve to Yes and all others resolve to No. Emergency rate changes between scheduled meetings do not affect resolution of contracts tied to scheduled meetings.",
+    "ticker": "KXCBDISRAEL-27JAN04-C25",
+    "title": "Will the Bank of Israel cut 1-25bps at the January Monetary Committee meeting?",
+    "volume": 786.45,
     "yes_ask": 0.04,
-    "yes_sub_title": "Anduril"
+    "yes_sub_title": "Cut 1-25bps"
    },
-   "match_score": 0.557,
+   "match_score": 0.695,
    "polymarket": {
-    "best_ask_yes": 0.043,
-    "best_bid_yes": 0.014,
-    "description": "This market will resolve to \u201cYes\u201d if the U.S. federal government takes a stake in the listed company by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \u201cNo\u201d.\n\nTakes a stake refers to the U.S. federal government acquiring direct equity ownership, voting shares, convertible rights treated as equity, or equivalent ownership interests in the listed company or of a legal vehicle that primarily owns the listed company. Stakes acquired through independent entities entirely controlled or owned by the U.S. federal government (e.g. a sovereign wealth fund, state-owned enterprise, etc.) will count. Non-equity financial instruments or stakes acquired by private persons or entities not owned or controlled by the US federal government will not count; acquisitions by by states, pensions, index or mutual funds, or consortia will not qualify.\n\nAn official US federal government announcement of a completed qualifying acquisition, or of a binding agreement to complete a qualifying acquisition, within this market\u2019s timeframe will be sufficient to resolve this market to \u201cYes\u201d. Speculation, suggestions, plans, or other announcements which do not announce a completed acquisition or a binding acquisition agreement, however, will not count.\n\nThe resolution source for this market will be official information from the US federal government and a consensus of credible reporting.",
-    "end": "2027-01-01",
+    "best_ask_yes": 0.06,
+    "best_bid_yes": 0.03,
+    "description": "This market will resolve according to the change in basis points in the Bank of Israel Interest Rate resulting from the January 2027 meeting of the Bank of Israel Monetary Committee, relative to the level it was prior to this meeting.\n\nThe resolution source will be official information from the Bank of Israel, including the statement or release from its January 2027 meeting, scheduled for January 4, 2027, as listed on the official Bank of Israel calendar (https://www.boi.org.il/en/economic-roles/monetary-policy/). This market may resolve as soon as the statement or release of the Bank of Israel Monetary Committee resulting from its January 2027 meeting with relevant data is issued.\n\nIf the specified rate is defined by an upper and lower bound, the relevant change will be the change to the upper bound.\n\nIf the specified rate is changed to a level not expressed in the displayed options, the change will be rounded according to the following guidelines. Increases or decreases of less than 25 bps will be rounded to 25 bps (e.g. an increase or decrease of 10 bps would be considered to be an increase or decrease of 25 bps). Increases or decreases of greater than 25 bps will be rounded to the nearest 25 bps and will be rounded away from 0 in cases of equidistance (e.g., an increase or decrease of 37.5 bps would be considered to be an increase or decrease of 50 bps). Displayed options of \u201cIncrease\u201d or \u201cDecrease\u201d will include policy rate increases or decreases of any size.\n\nIf the specified meeting is postponed to a date and time before the start of the next scheduled meeting, this market will resolve based on the outcome of that postponed meeting. If the specified meeting is cancelled, or postponed such that no decision is announced by the start of the next scheduled meeting, th",
+    "end": "2027-01-04",
     "fee_rate": 0.01,
-    "liquidity": 2344,
+    "liquidity": 14395,
     "outcomes": [
      "Yes",
      "No"
     ],
-    "question": "Will the US federal government take a stake in OpenAI?",
-    "slug": "will-the-us-federal-government-take-a-stake-in-openai",
-    "url": "https://polymarket.com/event/which-companies-will-the-us-take-a-stake-in"
+    "question": "Will the Bank of Israel decrease the Bank of Israel Interest Rate by 25 bps at the January meeting?",
+    "slug": "will-the-bank-of-israel-decrease-the-bank-of-israel-interest-rate-by-25-bps-at-the-january-2027-meeting",
+    "url": "https://polymarket.com/event/bank-of-israel-decision-in-january-2027"
    }
   },
   {
-   "est_gap_before_fees": -0.06,
-   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
-   "id": "KXCLAUDE-OPUS56-27JAN08|next-claude-opus-released-by-january-8-2027",
+   "est_gap_before_fees": 0.057,
+   "guess_poly_outcome_for_kalshi_yes": "No (price-based guess; verify from the rules)",
+   "id": "KXCBDECISIONBRAZIL-27JAN27-HOLD|will-the-central-bank-of-chile-decrease-the-monetary-policy-rate-by-50-bps-at-the-january-2027-meeting",
    "kalshi": {
     "can_close_early": true,
-    "close_time": "2027-01-08T04:59:00Z",
-    "event_ticker": "KXCLAUDE-OPUS56",
-    "no_ask": 0.34,
-    "no_sub_title": "Before Jan 8, 2027",
-    "rules_primary": "If Anthropic releases Opus 5.6 before Jan 8, 2027, then the market resolves to Yes.",
-    "rules_secondary": "Release must be to the public, outside of a closed beta, though limiting it to a high-cost subscription tier is acceptable. A qualifying model is an Anthropic Claude model whose official name or model identifier includes \u201cOpus\u201d and designates version 5.6 or higher, including later generations such as Opus 6.",
-    "ticker": "KXCLAUDE-OPUS56-27JAN08",
-    "title": "Will Anthropic release Opus 5.6 before Jan 8, 2027?",
-    "volume": 553.2,
-    "yes_ask": 0.9,
-    "yes_sub_title": "Before Jan 8, 2027"
+    "close_time": "2027-01-27T21:29:00Z",
+    "event_ticker": "KXCBDECISIONBRAZIL-27JAN27",
+    "no_ask": 0.07,
+    "no_sub_title": "Maintain current rate",
+    "rules_primary": "If the Central Bank of Brazil takes the action of maintain current rate at its January Monetary Policy Meeting, then the market resolves to Yes.",
+    "rules_secondary": "The market resolves based on the official policy rate decision announced by the central bank. For central banks with multiple policy rates, only changes to the primary policy rate count. If the meeting is cancelled or delayed past the expiration date, markets for \"Maintain current rate\" resolve to Yes and all others resolve to No. Emergency rate changes between scheduled meetings do not affect resolution of contracts tied to scheduled meetings.",
+    "ticker": "KXCBDECISIONBRAZIL-27JAN27-HOLD",
+    "title": "Will the Central Bank of Brazil maintain the current rate at the January Monetary Policy Meeting?",
+    "volume": 9613.27,
+    "yes_ask": 0.94,
+    "yes_sub_title": "Maintain current rate"
    },
-   "match_score": 0.575,
+   "match_score": 0.588,
    "polymarket": {
-    "best_ask_yes": 0.72,
-    "best_bid_yes": 0.67,
-    "description": "This market will resolve to \"Yes\" if Anthropic's next Claude Opus model is made available to the general public between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nA qualifying model must have a name or model identifier that includes \"Opus\" and be designated as version 5.6 or higher, regardless of capitalization or surrounding prefixes, suffixes, dates, or descriptors. For example, a version 5.6 or higher named in the same manner as Claude Opus 5 or Claude Opus 5.5 would qualify, including a new whole-number generation such as Claude Opus 6, while models whose name does not include \"Opus\" or which retain a version designation below 5.6, such as Claude Opus 5.5, including any rollout, promotion, or snapshot of it, will not qualify.\n\nA qualifying model must be launched and publicly accessible, including via open beta or open rolling waitlist signups. A closed beta or any form of private access will not suffice. The release must either be clearly defined and publicly announced by Anthropic as accessible to the general public, or otherwise be made publicly accessible and explicitly labeled on the company's official website. Labeling errors, placeholder text, or version names displayed on the website that do not correspond to a model that is actually accessible to the general public will not qualify.\n\nThe primary resolution source for this market will be official information from Anthropic, with additional verification from a consensus of credible reporting.",
-    "end": "2027-01-09",
-    "fee_rate": 0.05,
-    "liquidity": 9346,
-    "outcomes": [
-     "Yes",
-     "No"
-    ],
-    "question": "Next Claude Opus (5.6+) released by January 8, 2027?",
-    "slug": "next-claude-opus-released-by-january-8-2027",
-    "url": "https://polymarket.com/event/next-claude-opus-released-byptptpt-20260923144500000"
-   }
-  },
-  {
-   "est_gap_before_fees": 0.1,
-   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
-   "id": "KXHORMUZPEAK-26DEC27-T5|will-5-ships-transit-the-strait-of-hormuz-on-any-day-week-of-december-21",
-   "kalshi": {
-    "can_close_early": true,
-    "close_time": "2026-12-29T15:00:00Z",
-    "event_ticker": "KXHORMUZPEAK-26DEC27",
-    "no_ask": 0.35,
-    "no_sub_title": "Above 5",
-    "rules_primary": "If the highest single-day number of transit calls through the Strait of Hormuz as reported by the IMF PortWatch is above 5 from Dec 21, 2026 to Dec 27, 2026, then the market resolves to Yes.",
-    "rules_secondary": "The Expiration Value is determined by identifying the highest single-day count from Dec 21, 2026 to Dec 27, 2026.",
-    "ticker": "KXHORMUZPEAK-26DEC27-T5",
-    "title": "Will the highest single-day number of transit calls through the Strait of Hormuz be more than 5 from Dec 21, 2026 to Dec 27, 2026?",
-    "volume": 3064.24,
-    "yes_ask": 0.66,
-    "yes_sub_title": "Above 5"
-   },
-   "match_score": 0.527,
-   "polymarket": {
-    "best_ask_yes": 0.79,
-    "best_bid_yes": 0.76,
-    "description": "This market will resolve to \u201cYes\u201d if the number of transit calls through the Strait of Hormuz on any single date from December 21, 2026 to December 27, 2026, according to IMF PortWatch, is at least the number specified in the title. Otherwise, this market will resolve to \u201cNo\u201d.\n\nDaily figures are the total transit calls by container, dry bulk, roll-on/roll-off, general cargo, and tanker ships that IMF PortWatch publishes for each date.\n\nThis market will resolve once IMF PortWatch has published data for every date in the period. Revisions made after that point will not be considered, unless subject to the data integrity clause below. If any data is still unpublished 14 calendar days after the period\u2019s final date, this market will resolve on the most recent data published at that time.\n\nIn the case that the Resolution Source publishes data, sufficient to settle a Market, that is clearly erroneous and the result of technical or operational error, or of unauthorized interference with the Resolution Source or its data, the Market may remain open for a period of up to seven (7) calendar days (ET) from the time of the original release, in anticipation of a correction by the Resolution Source. If the Resolution Source publishes a corrected value within that period, that value will be eligible for resolution. If no corrected value is published within that period, Polymarket will issue a Clarification to determine whether the originally published value may be eligible for resolution, or whether other action is required to preserve the orderly functioning of the Market.\n\nThe resolution source for this market will be IMF PortWatch, specifically the Transit Calls data published for the Strait of Hormuz at https://portwatch.imf.org/pages/cb5856222a5b4105adc6ee7e880a1730.",
-    "end": "2026-12-28",
+    "best_ask_yes": 0.003,
+    "best_bid_yes": 0.002,
+    "description": "This market will resolve according to the change in basis points in the monetary policy rate resulting from the January 2027 meeting of the Central Bank of Chile (Banco Central de Chile), relative to the level it was prior to this meeting.\n\nThe resolution source will be official information from the Central Bank of Chile, including the statement or release from its January 2027 meeting, scheduled for January 26, 2027, as listed on the official Central Bank of Chile calendar (https://www.bcentral.cl/es/web/banco-central/noticias-y-publicaciones/prensa/calendario-de-politica-monetaria-y-financiera). This market may resolve as soon as the statement or release of the Central Bank of Chile resulting from its January 2027 meeting with relevant data is issued.\n\nIf the specified rate is defined by an upper and lower bound, the relevant change will be the change to the upper bound.\n\nIf the specified rate is changed to a level not expressed in the displayed options, the change will be rounded according to the following guidelines. Increases or decreases of less than 25 bps will be rounded to 25 bps (e.g. an increase or decrease of 10 bps would be considered to be an increase or decrease of 25 bps). Increases or decreases of greater than 25 bps will be rounded to the nearest 25 bps and will be rounded away from 0 in cases of equidistance (e.g., an increase or decrease of 37.5 bps would be considered to be an increase or decrease of 50 bps). Displayed options of \u201cIncrease\u201d or \u201cDecrease\u201d will include policy rate increases or decreases of any size.\n\nIf the specified meeting is postponed to a date and time before the start of the next scheduled meeting, this market will resolve based on the outcome of that postponed meeting. If the specified meeting is cancelled, or postponed such tha",
+    "end": "2027-01-26",
     "fee_rate": 0.01,
-    "liquidity": 4153,
+    "liquidity": 2076,
     "outcomes": [
      "Yes",
      "No"
     ],
-    "question": "Will 5+ ships transit the Strait of Hormuz on any day week of December 21?",
-    "slug": "will-5-ships-transit-the-strait-of-hormuz-on-any-day-week-of-december-21",
-    "url": "https://polymarket.com/event/peak-daily-ship-traffic-through-the-strait-of-hormuz-week-of-december-21"
+    "question": "Will the Central Bank of Chile decrease the monetary policy rate by 50+ bps at the January meeting?",
+    "slug": "will-the-central-bank-of-chile-decrease-the-monetary-policy-rate-by-50-bps-at-the-january-2027-meeting",
+    "url": "https://polymarket.com/event/central-bank-of-chile-decision-in-january-2027"
    }
   },
   {
-   "est_gap_before_fees": 0.05,
-   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
-   "id": "KXRT-MRI-85|will-werwulf-score-at-least-85-on-the-rotten-tomatoes-tomatometer-20261228",
+   "est_gap_before_fees": 0.003,
+   "guess_poly_outcome_for_kalshi_yes": "No (price-based guess; verify from the rules)",
+   "id": "KXAOCSENFILE-27-27JUL01|will-aoc-announce-a-presidential-run-by-june-30-2027",
    "kalshi": {
     "can_close_early": true,
-    "close_time": "2026-12-28T15:00:00Z",
-    "event_ticker": "KXRT-MRI",
-    "no_ask": 0.79,
-    "no_sub_title": "Above 85",
-    "rules_primary": "If Mr. Irrelevant has a Tomatometer score of above 85 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes.",
-    "rules_secondary": "The \"Fresh!\" and \"Certified Fresh!\" subtitles are meant for illustrative purposes only. The Tomatometer score must be above the strike value to resolve as YES (for example, a score of 75 would resolve \"Above 75\" as No.) The market will be determined the Monday after wide release at 10:00 AM ET.\n\nThis market and these products have not been endorsed by Rotten Tomatoes. Any references to Rotten Tomatoes or any associated marks are descriptive only and do not indicate an endorsement of this product or any affiliation between Rotten Tomatoes and Kalshi.",
-    "ticker": "KXRT-MRI-85",
-    "title": "Mr. Irrelevant Rotten Tomatoes score?",
-    "volume": 18776.75,
-    "yes_ask": 0.24,
-    "yes_sub_title": "Above 85"
+    "close_time": "2027-07-01T03:59:00Z",
+    "event_ticker": "KXAOCSENFILE-27",
+    "no_ask": 0.1,
+    "no_sub_title": "Before Jul 1, 2027",
+    "rules_primary": "If Alexandria Ocasio-Cortez, or her campaign on her behalf, files a Statement of Candidacy (FEC Form 2, or a letter the FEC accepts in its place) with the Federal Election Commission naming her a candidate in the 2028 U.S. Senate election in New York after Issuance and before Jul 1, 2027 (ET), then the market resolves to Yes.",
+    "rules_secondary": "This must be confirmed, verified, or established as factual by at least one Source Agency.\n\nA filing counts even if she later withdraws it, amends it, or changes the office or committee.\n\nThe following do NOT count:\nA public announcement of a run, or exploratory activity, without a filed Statement of Candidacy\nA Statement of Candidacy or amendment that names only the U.S. House of Representatives, or does not name the U.S. Senate\nA Statement of Organization (Form 1) or any other committee filing without a Statement of Candidacy",
+    "ticker": "KXAOCSENFILE-27-27JUL01",
+    "title": "Will Alexandria Ocasio-Cortez file to run for Senate before Jul 1, 2027?",
+    "volume": 14401.06,
+    "yes_ask": 0.96,
+    "yes_sub_title": "Before Jul 1, 2027"
+   },
+   "match_score": 0.64,
+   "polymarket": {
+    "best_ask_yes": 0.037,
+    "best_bid_yes": 0.03,
+    "description": "This market will resolve to \u201cYes\u201d if Alexandria Ocasio-Cortez officially announces that they are running for U.S. President in the 2028 United States presidential election by the specified date, 11:59 PM ET. Otherwise, this market will resolve to \u201cNo\u201d.\n\nAn announcement by Alexandria Ocasio-Cortez will be sufficient to trigger a \"Yes\" resolution, regardless of whether they actually filed a nomination to run, or whether they actually file a nomination to run in the future.\n\nA qualifying announcement must be explicit and unambiguous. Conditional statements, or statements that are clearly sarcastic, made in jest, or immediately clarified as not being genuine will not count.\n\nThe primary resolution source for this market will be official statements by Alexandria Ocasio-Cortez (ex: via speech, social media, etc.), however a consensus of credible reporting may also be used.",
+    "end": "2027-07-01",
+    "fee_rate": 0.01,
+    "liquidity": 77132,
+    "outcomes": [
+     "Yes",
+     "No"
+    ],
+    "question": "Will Alexandria Ocasio-Cortez announce a presidential run by June 30, 2027?",
+    "slug": "will-aoc-announce-a-presidential-run-by-june-30-2027",
+    "url": "https://polymarket.com/event/aoc-announces-a-presidential-run-byptptpt"
+   }
+  },
+  {
+   "est_gap_before_fees": 0.001,
+   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
+   "id": "KXTRUTHSOCIAL-26DEC26-T160|donald-trump-of-truth-social-posts-december-22-december-29-2026-160-179",
+   "kalshi": {
+    "can_close_early": true,
+    "close_time": "2026-12-27T14:59:00Z",
+    "event_ticker": "KXTRUTHSOCIAL-26DEC26",
+    "no_ask": 0.98,
+    "no_sub_title": "160+",
+    "rules_primary": "If the number of Truth Social posts by Donald Trump from Dec 20, 2026 to Dec 26, 2026 (ET) is at least 160, then the market resolves to Yes.",
+    "rules_secondary": "How this is resolved\n\nThe observation period begins at 12:00:00 AM ET on Dec 20, 2026 and ends at 11:59:59 PM ET on Dec 26, 2026.\nThe primary resolution source for this market is Roll Call.\nIn the event that Roll Call data is unavailable or inaccurate, alternative sources may be used at Kalshi's discretion.\n\nPayout criteria\n\nTruths, ReTruths, and Quote Truths are included in the total count.\nReplies are included if captured by Roll Call.\n\"Between\" is inclusive of the lower and upper bound.\n\nDoesn\u2019t count for payout: Posts deleted as of 12:00 AM ET.",
+    "ticker": "KXTRUTHSOCIAL-26DEC26-T160",
+    "title": "Will Donald Trump make at least 160 Truth Social posts the week of Dec 20, 2026?",
+    "volume": 19746.27,
+    "yes_ask": 0.03,
+    "yes_sub_title": "160+"
+   },
+   "match_score": 0.621,
+   "polymarket": {
+    "best_ask_yes": 0.039,
+    "best_bid_yes": 0.031,
+    "description": "This market will resolve according to the number of times Donald Trump (@realDonaldTrump), posts on Truth Social between December 22, 12:00 PM ET and December 29, 2026, 12:00 PM ET.\n\nFor the purposes of this market, only main feed posts, quote posts and reposts will count.\n\nReplies will NOT count towards the total - however, replies which are recorded on the main feed will be counted by the tracker.\n\nDeleted posts will count as long as they remain available long enough to be captured by the tracker (~5 minutes).\n\nThe resolution source for this market is the \"Post Counter\" figure for posts found at https://xtracker.polymarket.com. Individual posts can be viewed by clicking \"Export Data\". If the tracker does not update correctly in accordance with the rules, Truth Social itself may be used as a secondary resolution source.",
+    "end": "2026-12-29",
+    "fee_rate": 0.01,
+    "liquidity": 2407,
+    "outcomes": [
+     "Yes",
+     "No"
+    ],
+    "question": "Will Donald Trump post 160-179 Truth Social posts from December 22 to December 29, 2026?",
+    "slug": "donald-trump-of-truth-social-posts-december-22-december-29-2026-160-179",
+    "url": "https://polymarket.com/event/donald-trump-of-truth-social-posts-december-22-december-29-2026"
+   }
+  },
+  {
+   "est_gap_before_fees": 0.0,
+   "guess_poly_outcome_for_kalshi_yes": "No (price-based guess; verify from the rules)",
+   "id": "KXUE-AUS26DEC-4.7|will-the-uks-september-2026november-2026-unemployment-rate-be-4pt7",
+   "kalshi": {
+    "can_close_early": true,
+    "close_time": "2027-01-21T00:29:00Z",
+    "event_ticker": "KXUE-AUS26DEC",
+    "no_ask": 0.36,
+    "no_sub_title": "Above 4.7%",
+    "rules_primary": "If the Australia unemployment rate is above 4.7% for December 2026, then the market resolves to Yes.",
+    "rules_secondary": "",
+    "ticker": "KXUE-AUS26DEC-4.7",
+    "title": "Australia unemployment rate in December 2026?",
+    "volume": 928.0,
+    "yes_ask": 0.75,
+    "yes_sub_title": "Above 4.7%"
+   },
+   "match_score": 0.576,
+   "polymarket": {
+    "best_ask_yes": 0.39,
+    "best_bid_yes": 0.36,
+    "description": "This market will resolve according to the UK seasonally adjusted unemployment rate (aged 16+) for September 2026 to November 2026 reported by the Office for National Statistics (ONS) in the \u2018Employment in the UK\u2019 release for the specified period.\n\nThe resolution source for this market is the 'Employment in the UK' release, published by the ONS every month at https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/employmentintheuk/previousreleases\n\nThe next data release is currently scheduled to be released on January 19, 2027. This market will resolve as soon as the relevant data is issued. Any revisions to the data after the first release will not count toward this market's resolution.\n\nIf no relevant data for the specified period is released by the date the next period\u2019s data is scheduled to be released, this market will resolve based on data from the last available \u2018Employment in the UK\u2019 release.\n\nNote: the resolution source for this market reports unemployment to one decimal point. Thus, this is the level of precision that will be used when resolving the market.",
+    "end": "2027-01-19",
+    "fee_rate": 0.01,
+    "liquidity": 5467,
+    "outcomes": [
+     "Yes",
+     "No"
+    ],
+    "question": "Will the U.K.\u2019s September 2026\u2013November 2026 unemployment rate be 4.7%?",
+    "slug": "will-the-uks-september-2026november-2026-unemployment-rate-be-4pt7",
+    "url": "https://polymarket.com/event/sep-nov-2026-unemployment-rate-uk"
+   }
+  },
+  {
+   "est_gap_before_fees": -0.029,
+   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
+   "id": "KXFEATURETRAVISSCOTT-27-DON|will-travis-scott-release-an-album-in-2026",
+   "kalshi": {
+    "can_close_early": true,
+    "close_time": "2027-01-01T15:00:00Z",
+    "event_ticker": "KXFEATURETRAVISSCOTT-27",
+    "no_ask": 0.98,
+    "no_sub_title": "Don Toliver",
+    "rules_primary": "If Don Toliver is featured on Travis Scott's next album before Jan 1, 2027, then the market resolves to Yes.",
+    "rules_secondary": "",
+    "ticker": "KXFEATURETRAVISSCOTT-27-DON",
+    "title": "Will Don Toliver be featured on Travis Scott's next album?",
+    "volume": 43554.5,
+    "yes_ask": 0.07,
+    "yes_sub_title": "Don Toliver"
+   },
+   "match_score": 0.566,
+   "polymarket": {
+    "best_ask_yes": 0.049,
+    "best_bid_yes": 0.022,
+    "description": "This market will resolve to \u201cYes\u201d if the listed artist officially releases a new album between market creation and December 31, 2026, 11:59 PM PT (Los Angeles time). Otherwise, this market will resolve to \u201cNo\u201d.\n\nOfficially released means that a newly released album is officially available for download or streaming (not including recordings of live events) by the resolution date.\n\nAlbum releases including non-original tracks such as live-versions, re-releases, deluxe editions, compilations, or greatest hits albums, or similar non original or altered versions of previously released songs will not count, unless they contain at least 50% tracks that have never been officially released in any format prior to the album's release.\n\nThe primary resolution sources will be official streaming and download platforms. In cases of ambiguity over how a song/album is labeled, the listed resolution sources will be consulted in the following order of precedence: Spotify, Apple Music, YouTube Music, and Deezer.",
+    "end": "2027-01-02",
+    "fee_rate": 0.0,
+    "liquidity": 3952,
+    "outcomes": [
+     "Yes",
+     "No"
+    ],
+    "question": "Will Travis Scott release an album in 2026?",
+    "slug": "will-travis-scott-release-an-album-in-2026",
+    "url": "https://polymarket.com/event/which-artists-will-release-new-albums-in-2026"
+   }
+  },
+  {
+   "est_gap_before_fees": 0.04,
+   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
+   "id": "KXCANCPIYOY-27JAN18-T2.6|will-argentinas-monthly-inflation-in-december-2026-be-at-least-2pt6",
+   "kalshi": {
+    "can_close_early": true,
+    "close_time": "2027-01-18T13:29:00Z",
+    "event_ticker": "KXCANCPIYOY-27JAN18",
+    "no_ask": 0.95,
+    "no_sub_title": "Above 2.6%",
+    "rules_primary": "If Canada\u2019s annual inflation rate for December 2026 is above 2.6%, then the market resolves to Yes.",
+    "rules_secondary": "The annual inflation rate compares Canada\u2019s all-items CPI for December 2026 with its level in the same month one year earlier.",
+    "ticker": "KXCANCPIYOY-27JAN18-T2.6",
+    "title": "Will Canada\u2019s annual inflation rate for December 2026 be above 2.6%?",
+    "volume": 3797.66,
+    "yes_ask": 0.11,
+    "yes_sub_title": "Above 2.6%"
+   },
+   "match_score": 0.531,
+   "polymarket": {
+    "best_ask_yes": 0.01,
+    "best_bid_yes": 0.003,
+    "description": "This is a market about the monthly variation of consumer prices in Argentina, before seasonal adjustment, as reported by the National Institute of Statistics and Census (INDEC) of Argentina.\n\nThis market will resolve according to the monthly percentage change in Argentina's Consumer Price Index (CPI / IPC) in December 2026 (Variaci\u00f3n % mensual Total nacional), according to the monthly INDEC Consumer Price Index report for the specified month.\n\nThe resolution source for this market will be the INDEC Consumer Price Index report released for December 2026, currently scheduled to be released on January 14, 2027. Resolution of this market will take place upon release of the aforementioned data. If no data for the specified month is released by the date the next month's data is scheduled to be released, this market will resolve based on data from the last available month.\n\nThe relevant report will be made available upon release at: https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-5-31. The relevant figure is the one listed in the report under \"Variaci\u00f3n % mensual Total nacional\".\n\nNote: This market's resolution source reports the monthly percentage change in the Argentine Consumer Price Index to one decimal point (e.g. 1.9%). Thus this is the level of precision that will be used when resolving this market. For the full release schedule, see: https://www.indec.gob.ar/indec/web/Calendario-Fecha-0",
+    "end": "2027-01-14",
+    "fee_rate": 0.01,
+    "liquidity": 2669,
+    "outcomes": [
+     "Yes",
+     "No"
+    ],
+    "question": "Will Argentina's monthly inflation in December 2026 be at least 2.6%?",
+    "slug": "will-argentinas-monthly-inflation-in-december-2026-be-at-least-2pt6",
+    "url": "https://polymarket.com/event/argentina-monthly-inflation-december"
+   }
+  },
+  {
+   "est_gap_before_fees": 0.04,
+   "guess_poly_outcome_for_kalshi_yes": "No (price-based guess; verify from the rules)",
+   "id": "KXAIPARETO-26DEC31-XIAO|will-xiaomi-have-the-best-chinese-ai-model-at-the-end-of-december-2026",
+   "kalshi": {
+    "can_close_early": true,
+    "close_time": "2026-12-31T15:00:00Z",
+    "event_ticker": "KXAIPARETO-26DEC31",
+    "no_ask": 0.98,
+    "no_sub_title": "Xiaomi",
+    "rules_primary": "If Xiaomi has a model on the Pareto frontier of Artificial Analysis's Intelligence Index vs. Cost per Intelligence Index Task chart on Dec 31, 2026, then the market resolves to Yes.",
+    "rules_secondary": "Resolves at 10:00 AM ET on Dec 31, 2026, using the chart on artificialanalysis.ai with the Pareto line shown. A model counts for the creator Artificial Analysis lists for it. A model is on the frontier if the chart's Pareto line passes through it: no other plotted model has an Intelligence Index at least as high and a Cost per Task at least as low, both unrounded, with one of the two strictly better; models with identical values are both on it. A model without a positive Cost per Task is not plotted and cannot be on the frontier.",
+    "ticker": "KXAIPARETO-26DEC31-XIAO",
+    "title": "Which AI companies will have a Pareto efficient model at the end of 2026?",
+    "volume": 1754.0,
+    "yes_ask": 0.05,
+    "yes_sub_title": "Xiaomi"
    },
    "match_score": 0.512,
    "polymarket": {
-    "best_ask_yes": 0.16,
-    "best_bid_yes": 0.12,
-    "description": "This market will resolve to \"Yes\" if the displayed Rotten Tomatoes \"All Critics\" Tomatometer score for Werwulf is at least equal to the specified number at 10:00 AM ET on December 28, 2026. Otherwise, this market will resolve to \"No\".\n\nIf, for any reason, the resolution data is unavailable at this market's specified end time, the resolution source will be checked until the relevant data is available. This market will resolve to \"No\" if no data is available by January 1, 2027, 11:59 PM ET.",
-    "end": "2026-12-28",
-    "fee_rate": 0.01,
-    "liquidity": 6542,
-    "outcomes": [
-     "Yes",
-     "No"
-    ],
-    "question": "Will \"Werwulf\" score at least 85 on the Rotten Tomatoes Tomatometer?",
-    "slug": "will-werwulf-score-at-least-85-on-the-rotten-tomatoes-tomatometer-20261228",
-    "url": "https://polymarket.com/event/werwulf-rotten-tomatoes-score-20261228"
-   }
-  },
-  {
-   "est_gap_before_fees": 0.021,
-   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
-   "id": "KXNFLCOACHOUT-27MAR01-JBRA|will-joe-brady-win-the-2026-nfl-coach-of-the-year-award-for-the-2026-27-nfl-season-20260716005217092",
-   "kalshi": {
-    "can_close_early": true,
-    "close_time": "2027-03-01T04:59:00Z",
-    "event_ticker": "KXNFLCOACHOUT-27MAR01",
-    "no_ask": 0.97,
-    "no_sub_title": "Joe Brady",
-    "rules_primary": "If the head coach of the Buffalo Pro Football team leaves, or announces they will leave, before Mar 1, 2027, then the market resolves to Yes.",
-    "rules_secondary": "In order for the market to resolve Yes, the head coach of the Buffalo Pro Football team must be fired, resign, or otherwise leave their position as head coach; or has announced that they will do so before Mar 1, 2027.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
-    "ticker": "KXNFLCOACHOUT-27MAR01-JBRA",
-    "title": "Joe Brady out before Mar 1, 2027",
-    "volume": 41173.55,
-    "yes_ask": 0.04,
-    "yes_sub_title": "Joe Brady"
-   },
-   "match_score": 0.517,
-   "polymarket": {
-    "best_ask_yes": 0.009,
-    "best_bid_yes": 0.001,
-    "description": "This market will resolve to the coach who wins the 2026 Associated Press (AP) NFL Coach of the Year award for the 2026-27 NFL season.\n\nIn the event of a tie, this market will resolve according to the official winner as determined by NFL rules. If multiple winners are announced then this market will resolve to the coach whose listed last name comes first alphabetically.\n\nIf the 2026-27 NFL season is cancelled, postponed after February 28, 2027, 11:59 PM ET, or there is otherwise no winner declared within that timeframe, this market will resolve to \u201cOther\u201d.\n\nThe resolution source for this market will be official information from the NFL; however, a consensus of credible reporting may also be used.",
-    "end": "2027-03-01",
+    "best_ask_yes": 0.91,
+    "best_bid_yes": 0.88,
+    "description": "This market will resolve according to the company that owns the model that has the highest arena rank among primarily Chinese companies, based on the arena.ai Text Arena (Overall) when the table under the \"Leaderboard\" tab is checked on December 31, 2026, 12:00 PM ET.\n\nChinese Companies include but are not limited to Alibaba, Moonshot, Baidu, Z.ai, Xiaomi, DeepSeek, ByteDance, MiniMax, Meituan, Tencent, and StepFun. Companies not headquartered in China or not primarily owned or operating within the Chinese technology ecosystem are not considered primarily Chinese.\n\nResults from the \"Rank\" column under the \"Text Arena | Overall\" Leaderboard tab at https://arena.ai/leaderboard/text/overall-no-style-control with style control off (Adjustments: None) and filtered for \"Models\" will be used to resolve this market.\n\nNote: Models marked \u201cAutoEval\u201d at the applicable check time will not be considered, regardless of whether they display a rank or score.\n\nQualifying Chinese Models will be ordered primarily by their leaderboard rank at the market\u2019s check time. If two or more models are tied on rank, they will be ordered by their Arena score, including any underlying, unrounded, granular values reflected in the data below the leaderboard. If a tie still remains, alphabetical order of company names as listed in this market group will be used as a final tiebreaker (e.g., if the two models are tied by exact arena score, \u201cMeituan\u201d would be ranked ahead of \u201cXiaomi\u201d). This market will resolve based on the company that occupies first place under this ranking.\n\nThe resolution source for this market is the arena.ai Text Arena (Overall). If this resolution source is unavailable at check time, this market will remain open until the leaderboard comes back online and will resolve based on the fir",
+    "end": "2027-01-01",
     "fee_rate": 0.05,
-    "liquidity": 4045,
+    "liquidity": 4695,
     "outcomes": [
      "Yes",
      "No"
     ],
-    "question": "Will Joe Brady win the 2026 NFL Coach of the Year award for the 2026-27 NFL season?",
-    "slug": "will-joe-brady-win-the-2026-nfl-coach-of-the-year-award-for-the-2026-27-nfl-season-20260716005217092",
-    "url": "https://polymarket.com/event/pro-football-2026-27-ap-coach-of-the-year-winner"
+    "question": "Will Xiaomi have the best Chinese AI model at the end of December 2026?",
+    "slug": "will-xiaomi-have-the-best-chinese-ai-model-at-the-end-of-december-2026",
+    "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-december-2026"
    }
   },
   {
-   "est_gap_before_fees": 0.01,
-   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
-   "id": "KXCBDECISIONMEXICO-27FEB11-H25|will-the-bank-of-mexico-increase-the-target-for-the-overnight-interbank-interest-rate-by-25-bps-at-the-february-2027-meeting",
+   "est_gap_before_fees": 0.032,
+   "guess_poly_outcome_for_kalshi_yes": "No (price-based guess; verify from the rules)",
+   "id": "KXNHLSEASONPTS-27DET-70|will-the-detroit-red-wings-make-the-2026-27-nhl-playoffs",
    "kalshi": {
     "can_close_early": true,
-    "close_time": "2027-02-11T18:59:00Z",
-    "event_ticker": "KXCBDECISIONMEXICO-27FEB11",
-    "no_ask": 0.98,
-    "no_sub_title": "Hike 1-25bps",
-    "rules_primary": "If the Bank of Mexico takes the action of hike 1-25bps at its February Bank of Mexico Governing Board meeting, then the market resolves to Yes.",
-    "rules_secondary": "The market resolves based on the official policy rate decision announced by the central bank. For central banks with multiple policy rates, only changes to the primary policy rate count. If the meeting is cancelled or delayed past the expiration date, markets for \"Maintain current rate\" resolve to Yes and all others resolve to No. Emergency rate changes between scheduled meetings do not affect resolution of contracts tied to scheduled meetings.",
-    "ticker": "KXCBDECISIONMEXICO-27FEB11-H25",
-    "title": "Will the Bank of Mexico hike 1-25bps at the February Bank of Mexico Governing Board meeting?",
-    "volume": 1458.66,
-    "yes_ask": 0.04,
-    "yes_sub_title": "Hike 1-25bps"
+    "close_time": "2027-04-18T14:00:00Z",
+    "event_ticker": "KXNHLSEASONPTS-27DET",
+    "no_ask": 0.19,
+    "no_sub_title": "70+ points",
+    "rules_primary": "If the DET Red Wings earn at least 70 points in the 2026-27 regular season, then the market resolves to Yes.",
+    "rules_secondary": "This market resolves based on the DET Red Wings official NHL standings points, awarded for wins and overtime or shootout losses in the 2026-27 NHL regular season",
+    "ticker": "KXNHLSEASONPTS-27DET-70",
+    "title": "Will the DET Red Wings NHL team earn at least 70 points in the 2026-27 regular season?",
+    "volume": 1023.0,
+    "yes_ask": 0.9,
+    "yes_sub_title": "70+ points"
    },
-   "match_score": 0.534,
+   "match_score": 0.503,
    "polymarket": {
-    "best_ask_yes": 0.08,
-    "best_bid_yes": 0.05,
-    "description": "This market will resolve according to the change in basis points in the target for the overnight interbank interest rate resulting from the February 2027 meeting of the Bank of Mexico, relative to the level it was prior to this meeting.\n\nThe resolution source will be official information from the Bank of Mexico, including the statement or release from its February 2027 meeting, scheduled for February 11, 2027, as listed on the official Bank of Mexico calendar (https://www.banxico.org.mx/viewers2/JSP/calendarioDifusion_es.jsp). This market may resolve as soon as the statement or release of the Bank of Mexico resulting from its February 2027 meeting with relevant data is issued. \n\nIf the specified rate is defined by an upper and lower bound, the relevant change will be the change to the upper bound.\n\nIf the specified rate is changed to a level not expressed in the displayed options, the change will be rounded according to the following guidelines. Increases or decreases of less than 25 bps will be rounded to 25 bps (e.g. an increase or decrease of 10 bps would be considered to be an increase or decrease of 25 bps). Increases or decreases of greater than 25 bps will be rounded to the nearest 25 bps and will be rounded away from 0 in cases of equidistance (e.g., an increase or decrease of 37.5 bps would be considered to be an increase or decrease of 50 bps). Displayed options of \u201cIncrease\u201d or \u201cDecrease\u201d will include policy rate increases or decreases of any size.\n\nIf the specified meeting is postponed to a date and time before the start of the next scheduled meeting, this market will resolve based on the outcome of that postponed meeting.  If the specified meeting is cancelled, or postponed such that no decision is announced by the start of the next scheduled meeting, this ",
-    "end": "2027-02-11",
-    "fee_rate": 0.01,
+    "best_ask_yes": 0.068,
+    "best_bid_yes": 0.053,
+    "description": "This market will resolve to \"Yes\" if the listed team makes the 2026-27 NHL Playoffs. Otherwise, this market will resolve to \"No.\"\n\nA team will be considered to have made the Playoffs if it qualifies for the postseason bracket under the official rules of the NHL for the 2026-27 season. Qualification through any officially recognized NHL format (including Wild Card berths) will count.\n\nIf it becomes impossible for the listed team to qualify for the Playoffs based on the rules of the NHL (e.g. the team is mathematically eliminated), this market will resolve immediately to \"No.\"\n\nThe resolution source for this market will be official information from the NHL, however a consensus of credible reporting will also be used.",
+    "end": "2027-04-16",
+    "fee_rate": 0.05,
     "liquidity": 4958,
     "outcomes": [
      "Yes",
      "No"
     ],
-    "question": "Will the Bank of Mexico increase the target for the overnight interbank interest rate by 25 bps at the February meeting?",
-    "slug": "will-the-bank-of-mexico-increase-the-target-for-the-overnight-interbank-interest-rate-by-25-bps-at-the-february-2027-meeting",
-    "url": "https://polymarket.com/event/bank-of-mexico-decision-in-february-2027"
+    "question": "Will the Detroit Red Wings make the 2026-27 NHL Playoffs?",
+    "slug": "will-the-detroit-red-wings-make-the-2026-27-nhl-playoffs",
+    "url": "https://polymarket.com/event/which-teams-will-make-the-nhl-playoffs-2026-27"
    }
   },
   {
-   "est_gap_before_fees": -0.02,
+   "est_gap_before_fees": 0.03,
    "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
-   "id": "KXCBDECISIONMEXICO-27FEB11-C25|will-the-bank-of-mexico-decrease-the-target-for-the-overnight-interbank-interest-rate-by-25-bps-at-the-february-2027-meeting",
+   "id": "KXHORMUZZERO-28JAN01-B261222|will-22-ships-transit-the-strait-of-hormuz-week-of-december-21",
    "kalshi": {
     "can_close_early": true,
-    "close_time": "2027-02-11T18:59:00Z",
-    "event_ticker": "KXCBDECISIONMEXICO-27FEB11",
-    "no_ask": 0.96,
-    "no_sub_title": "Cut 1-25bps",
-    "rules_primary": "If the Bank of Mexico takes the action of cut 1-25bps at its February Bank of Mexico Governing Board meeting, then the market resolves to Yes.",
-    "rules_secondary": "The market resolves based on the official policy rate decision announced by the central bank. For central banks with multiple policy rates, only changes to the primary policy rate count. If the meeting is cancelled or delayed past the expiration date, markets for \"Maintain current rate\" resolve to Yes and all others resolve to No. Emergency rate changes between scheduled meetings do not affect resolution of contracts tied to scheduled meetings.",
-    "ticker": "KXCBDECISIONMEXICO-27FEB11-C25",
-    "title": "Will the Bank of Mexico cut 1-25bps at the February Bank of Mexico Governing Board meeting?",
-    "volume": 3907.73,
-    "yes_ask": 0.07,
-    "yes_sub_title": "Cut 1-25bps"
+    "close_time": "2026-12-29T13:59:00Z",
+    "event_ticker": "KXHORMUZZERO-28JAN01",
+    "no_ask": 0.98,
+    "no_sub_title": "Before Dec 22, 2026",
+    "rules_primary": "If the daily number of transit calls through the Strait of Hormuz as reported by the IMF PortWatch is exactly 0 on any complete UTC day after Issuance and, as a calendar date, before December 22, 2026, then the market resolves to Yes.",
+    "rules_secondary": "The daily number of transit calls is the n_total value in the IMF PortWatch Daily Chokepoint Transit Calls data for the Strait of Hormuz, which counts container, dry bulk, general cargo, roll-on/roll-off and tanker ships.\n\nThe market resolves to Yes if any daily row dated (UTC) after the day of Issuance and before the date in the market's title shows that value as 0. A row dated on or after that date does not count.\n\nThe value as first published for each day governs; later revisions are not counted.\n\nTransit counts from other trackers or authorities do not count. A day with zero tanker calls, or zero calls in any other single ship category, does not count while the daily number of transit calls is above 0. A blank, null or unpublished value is not a 0. If no data is released by the Expirat",
+    "ticker": "KXHORMUZZERO-28JAN01-B261222",
+    "title": "Will the Strait of Hormuz have a zero-transit day before Dec 22, 2026?",
+    "volume": 1110.46,
+    "yes_ask": 0.09,
+    "yes_sub_title": "Before Dec 22, 2026"
    },
-   "match_score": 0.536,
+   "match_score": 0.522,
    "polymarket": {
-    "best_ask_yes": 0.08,
-    "best_bid_yes": 0.05,
-    "description": "This market will resolve according to the change in basis points in the target for the overnight interbank interest rate resulting from the February 2027 meeting of the Bank of Mexico, relative to the level it was prior to this meeting.\n\nThe resolution source will be official information from the Bank of Mexico, including the statement or release from its February 2027 meeting, scheduled for February 11, 2027, as listed on the official Bank of Mexico calendar (https://www.banxico.org.mx/viewers2/JSP/calendarioDifusion_es.jsp). This market may resolve as soon as the statement or release of the Bank of Mexico resulting from its February 2027 meeting with relevant data is issued. \n\nIf the specified rate is defined by an upper and lower bound, the relevant change will be the change to the upper bound.\n\nIf the specified rate is changed to a level not expressed in the displayed options, the change will be rounded according to the following guidelines. Increases or decreases of less than 25 bps will be rounded to 25 bps (e.g. an increase or decrease of 10 bps would be considered to be an increase or decrease of 25 bps). Increases or decreases of greater than 25 bps will be rounded to the nearest 25 bps and will be rounded away from 0 in cases of equidistance (e.g., an increase or decrease of 37.5 bps would be considered to be an increase or decrease of 50 bps). Displayed options of \u201cIncrease\u201d or \u201cDecrease\u201d will include policy rate increases or decreases of any size.\n\nIf the specified meeting is postponed to a date and time before the start of the next scheduled meeting, this market will resolve based on the outcome of that postponed meeting.  If the specified meeting is cancelled, or postponed such that no decision is announced by the start of the next scheduled meeting, this ",
-    "end": "2027-02-11",
+    "best_ask_yes": 0.16,
+    "best_bid_yes": 0.12,
+    "description": "This market will resolve to \u201cYes\u201d if the total number of transit calls through the Strait of Hormuz from December 21, 2026 to December 27, 2026, according to IMF PortWatch, is at least the number specified in the title. Otherwise, this market will resolve to \u201cNo\u201d.\n\nThe total is the sum of the daily figures for every date in the period. Daily figures are the total transit calls by container, dry bulk, roll-on/roll-off, general cargo, and tanker ships that IMF PortWatch publishes for each date.\n\nThis market will resolve once IMF PortWatch has published data for every date in the period. Revisions made after that point will not be considered, unless subject to the data integrity clause below. If any data is still unpublished 14 calendar days after the period\u2019s final date, this market will resolve on the most recent data published at that time.\n\nIn the case that the Resolution Source publishes data, sufficient to settle a Market, that is clearly erroneous and the result of technical or operational error, or of unauthorized interference with the Resolution Source or its data, the Market may remain open for a period of up to seven (7) calendar days (ET) from the time of the original release, in anticipation of a correction by the Resolution Source. If the Resolution Source publishes a corrected value within that period, that value will be eligible for resolution. If no corrected value is published within that period, Polymarket will issue a Clarification to determine whether the originally published value may be eligible for resolution, or whether other action is required to preserve the orderly functioning of the Market.\n\nThe resolution source for this market will be IMF PortWatch, specifically the Transit Calls data published for the Strait of Hormuz at https://portwatch.im",
+    "end": "2026-12-28",
     "fee_rate": 0.01,
-    "liquidity": 3532,
+    "liquidity": 5982,
     "outcomes": [
      "Yes",
      "No"
     ],
-    "question": "Will the Bank of Mexico decrease the target for the overnight interbank interest rate by 25 bps at the February meeting?",
-    "slug": "will-the-bank-of-mexico-decrease-the-target-for-the-overnight-interbank-interest-rate-by-25-bps-at-the-february-2027-meeting",
-    "url": "https://polymarket.com/event/bank-of-mexico-decision-in-february-2027"
+    "question": "Will 22+ ships transit the Strait of Hormuz week of December 21?",
+    "slug": "will-22-ships-transit-the-strait-of-hormuz-week-of-december-21",
+    "url": "https://polymarket.com/event/ship-traffic-through-the-strait-of-hormuz-week-of-december-21"
    }
   },
   {
-   "est_gap_before_fees": -0.1,
+   "est_gap_before_fees": 0.028,
    "guess_poly_outcome_for_kalshi_yes": "No (price-based guess; verify from the rules)",
-   "id": "KXBUNDESLIGATOP-27TOP4-RBL|will-sc-freiburg-finish-in-the-top-4-of-the-2026-27-bundesliga-season",
+   "id": "KXEPLTEAMPOINTS-27-LEE50|will-leeds-united-finish-in-the-top-2-of-the-2026-27-english-premier-league-season",
    "kalshi": {
     "can_close_early": true,
-    "close_time": "2027-06-06T02:00:00Z",
-    "event_ticker": "KXBUNDESLIGATOP-27TOP4",
-    "no_ask": 0.47,
-    "no_sub_title": "Leipzig",
-    "rules_primary": "If Leipzig is a top 4 finisher in the 2026-27 Bundesliga season, then the market resolves to Yes.",
-    "rules_secondary": "Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
-    "ticker": "KXBUNDESLIGATOP-27TOP4-RBL",
-    "title": "Will Leipzig finish in the top 4 in the Bundesliga season?",
-    "volume": 546.14,
-    "yes_ask": 0.58,
-    "yes_sub_title": "Leipzig"
+    "close_time": "2027-06-13T21:00:00Z",
+    "event_ticker": "KXEPLTEAMPOINTS-27",
+    "no_ask": 0.13,
+    "no_sub_title": "Leeds United: 50+ Points",
+    "rules_primary": "If Leeds United reaches at least 50 points in the 2026-27 EPL season, then the market resolves to Yes.",
+    "rules_secondary": "This market resolves based on the points awarded to Leeds United in the 2026-27 EPL season standings.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+    "ticker": "KXEPLTEAMPOINTS-27-LEE50",
+    "title": "Will Leeds United finish the 2026-27 EPL season with 50+ points?",
+    "volume": 2263.24,
+    "yes_ask": 0.93,
+    "yes_sub_title": "Leeds United: 50+ Points"
    },
-   "match_score": 0.54,
+   "match_score": 0.543,
    "polymarket": {
-    "best_ask_yes": 0.54,
-    "best_bid_yes": 0.37,
-    "description": "This market will resolve to \"Yes\" if the listed club finishes in the top 4 (positions 1 through 4) of the final standings of the 2026-27 Bundesliga season. Otherwise, this market will resolve to \"No\".\n\nIf at any point it becomes impossible for the listed club to finish in the top 4 of the 2026-27 Bundesliga season (e.g., they are mathematically unable to achieve enough points), this market will resolve to \"No\".\n\nIn the event of a tie for the final top-4 position, this market will resolve based on the clubs officially recognized by the Bundesliga as finishing in the top 4 of the final standings.\n\nIf the 2026-27 Bundesliga season is cancelled, postponed after June 5, 2027, 11:59 PM ET, or there are otherwise no final standings declared within that timeframe, this market will resolve to \"No\".\n\nThe primary resolution source will be official information from the Bundesliga; however, a consensus of credible reporting may also be used.",
-    "end": "2027-06-06",
+    "best_ask_yes": 0.042,
+    "best_bid_yes": 0.035,
+    "description": "This market will resolve to \"Yes\" if the listed club finishes in the top 2 (positions 1 through 2) of the final standings of the 2026-27 English Premier League (EPL) season. Otherwise, this market will resolve to \"No\".\n\nIf at any point it becomes impossible for the listed club to finish in the top 2 of the 2026-27 English Premier League (EPL) season (e.g., they are mathematically unable to achieve enough points), this market will resolve to \"No\".\n\nIn the event of a tie for the final top-2 position, this market will resolve based on the clubs officially recognized by the Premier League as finishing in the top 2 of the final standings.\n\nIf the 2026-27 English Premier League (EPL) season is cancelled, postponed after June 13, 2027, 11:59 PM ET, or there are otherwise no final standings declared within that timeframe, this market will resolve to \"No\".\n\nThe primary resolution source will be official information from the Premier League; however, a consensus of credible reporting may also be used.",
+    "end": "2027-06-14",
     "fee_rate": 0.05,
-    "liquidity": 2266,
+    "liquidity": 2151,
     "outcomes": [
      "Yes",
      "No"
     ],
-    "question": "Will SC Freiburg finish in the top 4 of the 2026-27 Bundesliga season?",
-    "slug": "will-sc-freiburg-finish-in-the-top-4-of-the-2026-27-bundesliga-season",
-    "url": "https://polymarket.com/event/bundesliga-top-4-finishers-2026-27"
+    "question": "Will Leeds United finish in the top 2 of the 2026-27 English Premier League season?",
+    "slug": "will-leeds-united-finish-in-the-top-2-of-the-2026-27-english-premier-league-season",
+    "url": "https://polymarket.com/event/epl-2026-27-top-2-finishers"
+   }
+  },
+  {
+   "est_gap_before_fees": 0.001,
+   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
+   "id": "KXTRUMPMEETM-27JAN01-MPEZ|trump-and-pezeshkian-meet-by-december-31",
+   "kalshi": {
+    "can_close_early": true,
+    "close_time": "2027-01-01T04:59:00Z",
+    "event_ticker": "KXTRUMPMEETM-27JAN01",
+    "no_ask": 0.98,
+    "no_sub_title": "Masoud Pezeshkian",
+    "rules_primary": "If Donald Trump and Masoud Pezeshkian meet (including phone calls) in Dec 2026, then the market resolves to Yes.",
+    "rules_secondary": "",
+    "ticker": "KXTRUMPMEETM-27JAN01-MPEZ",
+    "title": "Will Donald Trump meet (including phone calls) Masoud Pezeshkian in Dec 2026?",
+    "volume": 965.71,
+    "yes_ask": 0.09,
+    "yes_sub_title": "Masoud Pezeshkian"
+   },
+   "match_score": 0.534,
+   "polymarket": {
+    "best_ask_yes": 0.019,
+    "best_bid_yes": 0.005,
+    "description": "This market will resolve to \"Yes\" if Donald Trump meets with Masoud Pezeshkian between market creation and December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nA meeting is defined as any encounter where both Trump and Pezeshkian are present and interact with each other in person.\n\nAn exchange of words, handshake, direct conversation, or other clear personal interaction between the named individuals will qualify as a meeting. Merely standing in proximity, making eye contact, or being present in the same room or event without direct interaction will not qualify.\n\nThe meeting must have occurred and must be confirmed to have occurred within the specified timeframe. A meeting that occurs after the specified date, or that is not confirmed until after the specified date, will not count.\n\nThe resolution source will be a consensus of credible reporting.",
+    "end": "2027-01-01",
+    "fee_rate": 0.01,
+    "liquidity": 15024,
+    "outcomes": [
+     "Yes",
+     "No"
+    ],
+    "question": "Trump and Pezeshkian meet by December 31?",
+    "slug": "trump-and-pezeshkian-meet-by-december-31",
+    "url": "https://polymarket.com/event/trump-and-pezeshkian-meet-by-december-31"
+   }
+  },
+  {
+   "est_gap_before_fees": 0.0,
+   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
+   "id": "KXEPLTEAMPOINTS-27-MCI70|will-manchester-city-finish-in-the-top-2-of-the-2026-27-english-premier-league-season",
+   "kalshi": {
+    "can_close_early": true,
+    "close_time": "2027-06-13T21:00:00Z",
+    "event_ticker": "KXEPLTEAMPOINTS-27",
+    "no_ask": 0.81,
+    "no_sub_title": "Manchester City: 70+ Points",
+    "rules_primary": "If Manchester City reaches at least 70 points in the 2026-27 EPL season, then the market resolves to Yes.",
+    "rules_secondary": "This market resolves based on the points awarded to Manchester City in the 2026-27 EPL season standings.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+    "ticker": "KXEPLTEAMPOINTS-27-MCI70",
+    "title": "Will Manchester City finish the 2026-27 EPL season with 70+ points?",
+    "volume": 6355.32,
+    "yes_ask": 0.35,
+    "yes_sub_title": "Manchester City: 70+ Points"
+   },
+   "match_score": 0.503,
+   "polymarket": {
+    "best_ask_yes": 0.19,
+    "best_bid_yes": 0.18,
+    "description": "This market will resolve to \"Yes\" if the listed club finishes in the top 2 (positions 1 through 2) of the final standings of the 2026-27 English Premier League (EPL) season. Otherwise, this market will resolve to \"No\".\n\nIf at any point it becomes impossible for the listed club to finish in the top 2 of the 2026-27 English Premier League (EPL) season (e.g., they are mathematically unable to achieve enough points), this market will resolve to \"No\".\n\nIn the event of a tie for the final top-2 position, this market will resolve based on the clubs officially recognized by the Premier League as finishing in the top 2 of the final standings.\n\nIf the 2026-27 English Premier League (EPL) season is cancelled, postponed after June 13, 2027, 11:59 PM ET, or there are otherwise no final standings declared within that timeframe, this market will resolve to \"No\".\n\nThe primary resolution source will be official information from the Premier League; however, a consensus of credible reporting may also be used.",
+    "end": "2027-06-14",
+    "fee_rate": 0.05,
+    "liquidity": 5974,
+    "outcomes": [
+     "Yes",
+     "No"
+    ],
+    "question": "Will Manchester City finish in the top 2 of the 2026-27 English Premier League season?",
+    "slug": "will-manchester-city-finish-in-the-top-2-of-the-2026-27-english-premier-league-season",
+    "url": "https://polymarket.com/event/epl-2026-27-top-2-finishers"
+   }
+  },
+  {
+   "est_gap_before_fees": -0.01,
+   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
+   "id": "KXROLLINGSTONECOVER-27-BAD|will-bad-bunny-release-an-album-in-2026",
+   "kalshi": {
+    "can_close_early": true,
+    "close_time": "2027-01-01T15:00:00Z",
+    "event_ticker": "KXROLLINGSTONECOVER-27",
+    "no_ask": 0.98,
+    "no_sub_title": "Bad Bunny",
+    "rules_primary": "If it is announced that Bad Bunny is on the cover of Rolling Stone, then the market resolves to Yes.",
+    "rules_secondary": "",
+    "ticker": "KXROLLINGSTONECOVER-27-BAD",
+    "title": "Will Bad Bunny be on the cover of Rolling Stone in 2026?",
+    "volume": 9190.38,
+    "yes_ask": 0.03,
+    "yes_sub_title": "Bad Bunny"
+   },
+   "match_score": 0.524,
+   "polymarket": {
+    "best_ask_yes": 0.032,
+    "best_bid_yes": 0.02,
+    "description": "This market will resolve to \u201cYes\u201d if the listed artist officially releases a new album between market creation and December 31, 2026, 11:59 PM PT (Los Angeles time). Otherwise, this market will resolve to \u201cNo\u201d.\n\nOfficially released means that a newly released album is officially available for download or streaming (not including recordings of live events) by the resolution date.\n\nAlbum releases including non-original tracks such as live-versions, re-releases, deluxe editions, compilations, or greatest hits albums, or similar non original or altered versions of previously released songs will not count, unless they contain at least 50% tracks that have never been officially released in any format prior to the album's release.\n\nThe primary resolution sources will be official streaming and download platforms. In cases of ambiguity over how a song/album is labeled, the listed resolution sources will be consulted in the following order of precedence: Spotify, Apple Music, YouTube Music, and Deezer.",
+    "end": "2027-01-02",
+    "fee_rate": 0.0,
+    "liquidity": 3158,
+    "outcomes": [
+     "Yes",
+     "No"
+    ],
+    "question": "Will Bad Bunny release an album in 2026?",
+    "slug": "will-bad-bunny-release-an-album-in-2026",
+    "url": "https://polymarket.com/event/which-artists-will-release-new-albums-in-2026"
+   }
+  },
+  {
+   "est_gap_before_fees": -0.03,
+   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
+   "id": "KXALBUMRELEASE-26-WAY|will-lil-uzi-vert-release-an-album-in-2026-20260611145511507",
+   "kalshi": {
+    "can_close_early": true,
+    "close_time": "2027-01-01T04:59:00Z",
+    "event_ticker": "KXALBUMRELEASE-26",
+    "no_ask": 0.98,
+    "no_sub_title": "Lil Wayne",
+    "rules_primary": "If Lil Wayne releases a new album in 2026, then the market resolves to Yes.",
+    "rules_secondary": "A \u201cnew album\u201d,  must be an original\ncomposition first released during  2026, including new singles, unreleased\ntracks, or collaborations featuring new material. It may take the form of an LP or EP.\nRe-recordings (unless in a new language), remasters, radio edits, clean or explicit releases\nof the same underlying track(s), remixes, live versions, acoustic versions, instrumentals,\ndemos, alternative takes, \u201cartist version\u201d-style releases, or any other full reproduction of a\nsong already available on Spotify before 2026 does NOT meet the Payout\nCriterion. Additionally, uploading albums that have not previously been available on\nSpotify but have been widely publicly available before time period does NOT meet the\nPayout Criterion for a \u201cnew album\u201d",
+    "ticker": "KXALBUMRELEASE-26-WAY",
+    "title": "Will Lil Wayne release a new album in 2026?",
+    "volume": 3679.96,
+    "yes_ask": 0.07,
+    "yes_sub_title": "Lil Wayne"
+   },
+   "match_score": 0.516,
+   "polymarket": {
+    "best_ask_yes": 0.13,
+    "best_bid_yes": 0.04,
+    "description": "This market will resolve to \u201cYes\u201d if the listed artist officially releases a new album between market creation and December 31, 2026, 11:59 PM PT (Los Angeles time). Otherwise, this market will resolve to \u201cNo\u201d.\n\nOfficially released means that a newly released album is officially available for download or streaming (not including recordings of live events) by the resolution date.\n\nAlbum releases including non-original tracks such as live-versions, re-releases, deluxe editions, compilations, or greatest hits albums, or similar non original or altered versions of previously released songs will not count, unless they contain at least 50% tracks that have never been officially released in any format prior to the album's release.\n\nThe primary resolution sources will be official streaming and download platforms. In cases of ambiguity over how a song/album is labeled, the listed resolution sources will be consulted in the following order of precedence: Spotify, Apple Music, YouTube Music, and Deezer.",
+    "end": "2027-01-01",
+    "fee_rate": 0.0,
+    "liquidity": 2612,
+    "outcomes": [
+     "Yes",
+     "No"
+    ],
+    "question": "Will Lil Uzi Vert release an album in 2026? ",
+    "slug": "will-lil-uzi-vert-release-an-album-in-2026-20260611145511507",
+    "url": "https://polymarket.com/event/which-artists-will-release-new-albums-in-2026"
    }
   }
  ],
- "generated": "2026-12-21T05:05:35Z",
+ "generated": "2026-12-25T05:08:14Z",
  "how_to_review": "Compare kalshi.rules_* with polymarket.description. Approve only true twins into arb_pairs.json (see 'about' there).",
- "kalshi_kept": 8036,
- "kalshi_scanned": 89111,
- "matched_unreviewed": 17,
- "poly_markets": 9173,
- "review_first": 2
+ "kalshi_kept": 8545,
+ "kalshi_scanned": 101442,
+ "matched_unreviewed": 24,
+ "poly_markets": 9295,
+ "review_first": 3
 }
