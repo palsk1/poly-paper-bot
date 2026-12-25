@@ -514,50 +514,33 @@ def cancel(exams=True):
         row("no quote when a leg is already playing", [d for d in B if d["inplay"] == 0])
 
 
-def buyers(n=60000, workers=12):
-    """Who bought each sold combo (25 Dec, "what have we missed")? The listener never wrote down who asked, but every
-    combo trade is public: /v2/trades?condition=<combo id>. Sales from 3 Dec on, random order; wallets are saved only as
-    a short hash. bt_cache/cmbq/buyers.jsonl.gz: [combo id, seconds, wallet hash, BUY/SELL, outcome, price, shares]."""
-    import hashlib
-    import random
-    from concurrent.futures import ThreadPoolExecutor
+def _combo_trades(c, how=None):
+    """Public trades of one combo. how = (path, parameter name, id form); None = the one that works (25 Dec peek)."""
     import bot
-    cids = set()
+    path, par, form = how or ("/v2/trades", "condition", "plain")
+    cid = {"plain": c, "pad": c + "0" * (66 - len(c)), "short": c[:64], "lead": "0x" + "0" * (66 - len(c)) + c[2:]}[form]
+    return bot.envelope_rows(bot.http_json(bot.DATA + path, {par: cid, "limit": 500}), "data", "trades", "activity")
+
+
+def buyerspeek():
+    """Which address and id form gives a combo's public trades? Prints counts only (no wallets)."""
+    cids = []
     with gzip.open(os.path.join(DIR, "sold.jsonl.gz"), "rt") as f:
         for ln in f:
             if _is_req(ln):
                 x = json.loads(ln)
-                if x["seen"] / 1000 >= 1796256000:
-                    cids.add(x["cid"])
-    cids = sorted(cids)
-    random.Random(5).shuffle(cids)
-    cids = cids[:n]
-    t0, bad, shown = time.time(), 0, 0
-
-    def job(c):
-        try:
-            return c, bot.envelope_rows(bot.http_json(bot.DATA + "/v2/trades", {"condition": c, "limit": 500}), "data", "trades")
-        except Exception as e:  # noqa: BLE001
-            return c, str(e)
-    with gzip.open(os.path.join(DIR, "buyers.jsonl.gz"), "wt") as out, ThreadPoolExecutor(workers) as ex:
-        for i in range(0, len(cids), 600):
-            if time.time() - t0 > 40 * 60:
-                print("time is up at", i)
-                break
-            for c, rs in ex.map(job, cids[i:i + 600]):
-                if isinstance(rs, str):
-                    bad += 1
-                    if bad < 4:
-                        print(rs[:200])
-                    continue
-                if shown < 2 and rs:
-                    print("one row looks like", {k: v for k, v in rs[0].items() if "name" not in k.lower() and "wallet" not in k.lower() and "image" not in k.lower()})
-                    shown += 1
-                for r in rs:
-                    w = str(r.get("proxyWallet") or r.get("proxy_wallet") or r.get("user") or r.get("wallet") or "").lower()
-                    out.write(json.dumps([c, r.get("timestamp"), hashlib.sha1(w.encode()).hexdigest()[:12] if w else None, r.get("side"),
-                                          r.get("outcome") or r.get("outcome_index"), r.get("price"), r.get("size")]) + "\n")
-            print(i + 600, "combos,", bad, "failed,", round(time.time() - t0), "s", flush=True)
+                cids.append((x["cid"], x["trade"]))
+    cids = [cids[5000], cids[len(cids) // 2], cids[-3000]]
+    for c, t in cids:
+        print(c, len(c), t)
+        for path in ("/v2/trades", "/v2/activity", "/v2/activity/combos"):
+            for par in ("condition", "condition_id"):
+                for form in ("plain", "pad", "short", "lead"):
+                    try:
+                        rs = _combo_trades(c, (path, par, form))
+                    except Exception as e:  # noqa: BLE001
+                        rs = str(e)[:120]
+                    print("  ", path, par, form, len(rs) if isinstance(rs, list) else rs, sorted(rs[0]) if isinstance(rs, list) and rs else "", flush=True)
 
 
 def selftest():
@@ -581,5 +564,5 @@ def selftest():
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "report"
     t0 = time.time()
-    {"fetch": fetch, "report": report, "pull": pull, "cancel": cancel, "buyers": buyers, "selftest": selftest}[cmd]()
+    {"fetch": fetch, "report": report, "pull": pull, "cancel": cancel, "buyerspeek": buyerspeek, "selftest": selftest}[cmd]()
     print(f"done in {time.time() - t0:.0f}s")
