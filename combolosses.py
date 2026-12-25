@@ -10,6 +10,7 @@ Research only. Nothing here changes the listener (quoter/quoter.py) or its locke
     python3 combolosses.py report    # cuts, rule search on the early days, check on the held-back days
     python3 combolosses.py pull      # would pulling the quote in time have caught the stale sales? (needs sales logged
                                      # after 3 Dec, when the listener began writing each leg's price path)
+    python3 combolosses.py buyers    # on a runner (probe `cl_buyers`): who bought each combo sold since 3 Dec
     python3 combolosses.py selftest
 
 Data (bt_cache/cmbq/, `python3 store.py pull bt_cache/cmbq`):
@@ -513,6 +514,52 @@ def cancel(exams=True):
         row("no quote when a leg is already playing", [d for d in B if d["inplay"] == 0])
 
 
+def buyers(n=60000, workers=12):
+    """Who bought each sold combo (25 Dec, "what have we missed")? The listener never wrote down who asked, but every
+    combo trade is public: /v2/trades?condition=<combo id>. Sales from 3 Dec on, random order; wallets are saved only as
+    a short hash. bt_cache/cmbq/buyers.jsonl.gz: [combo id, seconds, wallet hash, BUY/SELL, outcome, price, shares]."""
+    import hashlib
+    import random
+    from concurrent.futures import ThreadPoolExecutor
+    import bot
+    cids = set()
+    with gzip.open(os.path.join(DIR, "sold.jsonl.gz"), "rt") as f:
+        for ln in f:
+            if _is_req(ln):
+                x = json.loads(ln)
+                if x["seen"] / 1000 >= 1796256000:
+                    cids.add(x["cid"])
+    cids = sorted(cids)
+    random.Random(5).shuffle(cids)
+    cids = cids[:n]
+    t0, bad, shown = time.time(), 0, 0
+
+    def job(c):
+        try:
+            return c, bot.envelope_rows(bot.http_json(bot.DATA + "/v2/trades", {"condition": c, "limit": 500}), "data", "trades")
+        except Exception as e:  # noqa: BLE001
+            return c, str(e)
+    with gzip.open(os.path.join(DIR, "buyers.jsonl.gz"), "wt") as out, ThreadPoolExecutor(workers) as ex:
+        for i in range(0, len(cids), 600):
+            if time.time() - t0 > 40 * 60:
+                print("time is up at", i)
+                break
+            for c, rs in ex.map(job, cids[i:i + 600]):
+                if isinstance(rs, str):
+                    bad += 1
+                    if bad < 4:
+                        print(rs[:200])
+                    continue
+                if shown < 2 and rs:
+                    print("one row looks like", {k: v for k, v in rs[0].items() if "name" not in k.lower() and "wallet" not in k.lower() and "image" not in k.lower()})
+                    shown += 1
+                for r in rs:
+                    w = str(r.get("proxyWallet") or r.get("proxy_wallet") or r.get("user") or r.get("wallet") or "").lower()
+                    out.write(json.dumps([c, r.get("timestamp"), hashlib.sha1(w.encode()).hexdigest()[:12] if w else None, r.get("side"),
+                                          r.get("outcome") or r.get("outcome_index"), r.get("price"), r.get("size")]) + "\n")
+            print(i + 600, "combos,", bad, "failed,", round(time.time() - t0), "s", flush=True)
+
+
 def selftest():
     dd = {"fair": 0.2, "seen_ms": 1000, "path": [[[900, 0.5], [3000, 0.6]], [[950, 0.4], [2000, 0.4]]]}
     assert pull_time(dd) == 3000 and pull_time(dd, 0.2) is None and pull_time(dict(dd, path=[[], []])) is None
@@ -534,5 +581,5 @@ def selftest():
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "report"
     t0 = time.time()
-    {"fetch": fetch, "report": report, "pull": pull, "cancel": cancel, "selftest": selftest}[cmd]()
+    {"fetch": fetch, "report": report, "pull": pull, "cancel": cancel, "buyers": buyers, "selftest": selftest}[cmd]()
     print(f"done in {time.time() - t0:.0f}s")
