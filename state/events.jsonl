@@ -159940,3 +159940,6 @@
 {"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXCHISNOWM-26DEC-8", "track": "kalshi_patient", "ts": "2026-12-25T22:52:02Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXNCAAFTEAMTOTAL-26DEC26ILLUNC-ILL35", "track": "kalshi_patient", "ts": "2026-12-25T22:52:02Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXNCAAF1H-26DEC29OKSTCLEM-TIE", "track": "kalshi_patient", "ts": "2026-12-25T22:52:02Z", "type": "kpatient_order"}
+{"cost": 4.0577, "title": "Will Ethereum reach $1,750 by December 31, 2026?", "token": "76361602369941673272367249804885414395404815818577846947281571026445191595077", "track": "crypto_no", "ts": "2026-12-25T23:05:52Z", "type": "skip_no_cash"}
+{"filled": 10.0, "price": 0.93, "side": "no", "through": true, "ticker": "KXLOWTNYC-26DEC25-B31.5", "track": "kalshi_patient", "ts": "2026-12-25T23:06:17Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.93, "side": "no", "through": true, "ticker": "KXNBAAST-26DEC25OKCMIN-OKCAMARA15-6", "track": "kalshi_patient", "ts": "2026-12-25T23:06:17Z", "type": "kpatient_fill"}
