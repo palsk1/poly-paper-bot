@@ -156201,3 +156201,4 @@
 {"pnl": 0.5, "price": 0.95, "shares": 10.0, "side": "no", "ticker": "KXNFLPASSINT-26DEC24HOUPHI-PHITMCKEE16-3", "track": "kalshi_patient", "ts": "2026-12-25T04:22:00Z", "type": "kpatient_result"}
 {"pnl": 0.9, "price": 0.91, "shares": 10.0, "side": "no", "ticker": "KXNFLRSHYDSPROT-26DEC24HOUPHI-HOUCSTROUD7-40", "track": "kalshi_patient", "ts": "2026-12-25T04:22:00Z", "type": "kpatient_result"}
 {"pnl": 0.5, "price": 0.95, "shares": 10.0, "side": "no", "ticker": "KXNFLWINMARGIN-26DEC24HOUPHI-PHI7TO14", "track": "kalshi_patient", "ts": "2026-12-25T04:22:01Z", "type": "kpatient_result"}
+{"outcome": "No", "pnl": 0.1173, "price": 0.984, "reason": "take profit (now 99c), book", "title": "Will Bitcoin reach $50,000 on December 24?", "token": "496228466110120499543253769425622743535230240386584177172199382172328525825", "track": "endgame_sell98", "ts": "2026-12-25T04:23:12Z", "type": "paper_close"}
