@@ -1,8 +1,8 @@
 {
  "delta": {
   "G": [
-   219,
-   510
+   224,
+   523
   ],
   "S:andy burnham": [
    8,
@@ -97,8 +97,8 @@
    8
   ],
   "S:trump": [
-   74,
-   162
+   79,
+   175
   ],
   "S:trump or melania": [
    7,
@@ -1370,13 +1370,17 @@
   ],
   "ST:trump|canada": [
    1,
-   1
+   2
   ],
   "ST:trump|ceasefire": [
    1,
    1
   ],
   "ST:trump|child": [
+   1,
+   1
+  ],
+  "ST:trump|chimney": [
    1,
    1
   ],
@@ -1428,9 +1432,13 @@
    1,
    1
   ],
-  "ST:trump|cuba/cuban": [
-   0,
+  "ST:trump|country (3+ times)": [
+   1,
    1
+  ],
+  "ST:trump|cuba/cuban": [
+   1,
+   2
   ],
   "ST:trump|death penalty/death row": [
    1,
@@ -1560,9 +1568,13 @@
    1,
    1
   ],
+  "ST:trump|iq": [
+   0,
+   1
+  ],
   "ST:trump|iran": [
-   2,
-   3
+   3,
+   4
   ],
   "ST:trump|iran (5+ times)": [
    1,
@@ -1604,6 +1616,14 @@
    1,
    1
   ],
+  "ST:trump|landslide": [
+   0,
+   1
+  ],
+  "ST:trump|love (4+ times)": [
+   1,
+   1
+  ],
   "ST:trump|make iran great again": [
    0,
    1
@@ -1620,6 +1640,10 @@
    1,
    1
   ],
+  "ST:trump|movie/star": [
+   0,
+   1
+  ],
   "ST:trump|national security": [
    1,
    1
@@ -1633,6 +1657,10 @@
    1
   ],
   "ST:trump|nobel": [
+   0,
+   1
+  ],
+  "ST:trump|norway/slovakia": [
    0,
    1
   ],
@@ -1716,6 +1744,10 @@
    0,
    1
   ],
+  "ST:trump|santa claus": [
+   0,
+   1
+  ],
   "ST:trump|shark": [
    0,
    1
@@ -1762,7 +1794,7 @@
   ],
   "ST:trump|tariff": [
    1,
-   2
+   3
   ],
   "ST:trump|tariff (3+ times)": [
    1,
@@ -1794,6 +1826,10 @@
   ],
   "ST:trump|veto": [
    1,
+   1
+  ],
+  "ST:trump|vote/voted": [
+   0,
    1
   ],
   "ST:trump|wafer": [
@@ -2162,7 +2198,7 @@
   ],
   "T:canada": [
    1,
-   1
+   2
   ],
   "T:capital": [
    1,
@@ -2201,6 +2237,10 @@
    1
   ],
   "T:child": [
+   1,
+   1
+  ],
+  "T:chimney": [
    1,
    1
   ],
@@ -2304,6 +2344,10 @@
    1,
    2
   ],
+  "T:country (3+ times)": [
+   1,
+   1
+  ],
   "T:crane": [
    1,
    1
@@ -2313,8 +2357,8 @@
    2
   ],
   "T:cuba/cuban": [
-   0,
-   1
+   1,
+   2
   ],
   "T:customer#25+": [
    1,
@@ -2788,9 +2832,13 @@
    0,
    1
   ],
+  "T:iq": [
+   0,
+   1
+  ],
   "T:iran": [
-   3,
-   5
+   4,
+   6
   ],
   "T:iran (5+ times)": [
    1,
@@ -2868,6 +2916,10 @@
    1,
    1
   ],
+  "T:landslide": [
+   0,
+   1
+  ],
   "T:latency": [
    0,
    1
@@ -2881,6 +2933,10 @@
    1
   ],
   "T:limerick": [
+   1,
+   1
+  ],
+  "T:love (4+ times)": [
    1,
    1
   ],
@@ -2932,6 +2988,10 @@
    1,
    1
   ],
+  "T:movie/star": [
+   0,
+   1
+  ],
   "T:mr speaker#30+": [
    1,
    2
@@ -2973,6 +3033,10 @@
    2
   ],
   "T:nobel": [
+   0,
+   1
+  ],
+  "T:norway/slovakia": [
    0,
    1
   ],
@@ -3180,6 +3244,10 @@
    0,
    1
   ],
+  "T:santa claus": [
+   0,
+   1
+  ],
   "T:school": [
    1,
    2
@@ -3314,7 +3382,7 @@
   ],
   "T:tariff": [
    4,
-   6
+   7
   ],
   "T:tariff (3+ times)": [
    1,
@@ -3414,6 +3482,10 @@
   ],
   "T:volatility": [
    1,
+   1
+  ],
+  "T:vote/voted": [
+   0,
    1
   ],
   "T:wafer": [
@@ -3559,6 +3631,10 @@
   "W:what will trump say news conference": [
    9,
    12
+  ],
+  "W:what will trump say norad santa calls": [
+   5,
+   13
   ],
   "W:what will trump say philippines": [
    2,
@@ -5236,6 +5312,58 @@
    0,
    1
   ],
+  "WT:what will trump say norad santa calls|canada": [
+   0,
+   1
+  ],
+  "WT:what will trump say norad santa calls|chimney": [
+   1,
+   1
+  ],
+  "WT:what will trump say norad santa calls|country (3+ times)": [
+   1,
+   1
+  ],
+  "WT:what will trump say norad santa calls|cuba/cuban": [
+   1,
+   1
+  ],
+  "WT:what will trump say norad santa calls|iq": [
+   0,
+   1
+  ],
+  "WT:what will trump say norad santa calls|iran": [
+   1,
+   1
+  ],
+  "WT:what will trump say norad santa calls|landslide": [
+   0,
+   1
+  ],
+  "WT:what will trump say norad santa calls|love (4+ times)": [
+   1,
+   1
+  ],
+  "WT:what will trump say norad santa calls|movie/star": [
+   0,
+   1
+  ],
+  "WT:what will trump say norad santa calls|norway/slovakia": [
+   0,
+   1
+  ],
+  "WT:what will trump say norad santa calls|santa claus": [
+   0,
+   1
+  ],
+  "WT:what will trump say norad santa calls|tariff": [
+   0,
+   1
+  ],
+  "WT:what will trump say norad santa calls|vote/voted": [
+   0,
+   1
+  ],
   "WT:what will trump say philippines|bitcoin/crypto": [
    0,
    1
@@ -5989,9 +6117,22 @@
   "7988645": 1798174740,
   "7988646": 1798174740,
   "7988647": 1798174740,
+  "7988648": 1798174740,
   "7988649": 1798174740,
+  "7988650": 1798174740,
   "7988651": 1798174740,
-  "7988653": 1798174740
+  "7988652": 1798174740,
+  "7988653": 1798174740,
+  "7988654": 1798174740,
+  "7988655": 1798174740,
+  "7988656": 1798174740,
+  "7988657": 1798174740,
+  "7988658": 1798174740,
+  "7988659": 1798174740,
+  "7988660": 1798174740,
+  "7988661": 1798174740,
+  "7988662": 1798174740,
+  "7988663": 1798174740
  },
- "synced": 1798188360
+ "synced": 1798190194
 }
