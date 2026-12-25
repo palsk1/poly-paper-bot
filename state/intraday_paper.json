@@ -1,35 +1,35 @@
 {
- "day": "2026-12-21",
- "digest": "sha256:62f468457f262fd881db9c4cac05b8a1686dde44af5a7d09a832e72664b84c43",
- "latest": 1797813258857,
+ "day": "2026-12-25",
+ "digest": "sha256:5d9ae3cd5a83127327cc6b43b8a7d97cee8a44f916ad83006e71c6964f3e36fa",
+ "latest": 1798179635462,
  "rows": {
   "ML": {
    "buys": 0,
    "cost": 0,
    "net": 0,
    "pending": 0,
-   "signals": 0
+   "signals": 1
   },
   "btc60": {
    "buys": 1,
-   "cost": 2.12,
-   "net": -2.12,
+   "cost": 7.73,
+   "net": 2.27,
    "pending": 0,
-   "signals": 1
+   "signals": 2
   },
   "down": {
-   "buys": 1,
-   "cost": 7.8858,
-   "net": -7.8858,
-   "pending": 1,
-   "signals": 2
+   "buys": 2,
+   "cost": 13.12775,
+   "net": -3.12775,
+   "pending": 0,
+   "signals": 4
   },
   "gaussian": {
-   "buys": 1,
-   "cost": 6.365,
-   "net": -6.365,
+   "buys": 4,
+   "cost": 6.4037,
+   "net": -6.4037,
    "pending": 0,
-   "signals": 2
+   "signals": 7
   }
  }
 }

@@ -4,7 +4,7 @@ Tool: `aim.py`. Rebuild the tables below with `python3 aim.py use` (data: `bt_ca
 
 ## In short
 
-**No track. One small lead to re-check for free on 21 Dec.**
+**No track. One small lead, re-checked 22 Dec: passed the written bar (+$167.59 on 4 fresh weeks, 3 of 4 ahead) but about $0 counting the 23 Nov week too. See "The re-check result".**
 
 - **The bets.** Kalshi lists ladders on public usage numbers: "Will OpenAI's share on OpenRouter this week be above 18.4 in 100?", "Will OpenRouter handle more than 215 trillion tokens this week?", the same every day for Vercel's AI Gateway, and monthly app downloads. 4,125 finished markets since August, in four kinds. Polymarket only has a small copy (312 markets on who is 1st / 2nd / 3rd on OpenRouter): both sides lose there, Yes -$63 and No -$14 per $100.
 - **Weekly token total: the public count is right, and the price still beats it.** OpenRouter gives away each day's token count (free file, new every night). Adding up the days gives Kalshi's result in 11 of 12 weeks. But betting on "days so far + the rest like last week" loses: -$31.92 per $100 on 53 Yes bets, -$15.31 on 54 No bets. The price misses less at every point of the week. Usage can drop by a quarter over a weekend, and the people trading seem to see it first (the site shows the running day live).
@@ -24,6 +24,23 @@ Yes. About 20 bets a week at $10, so about $200 out at once, back within 7 days.
 - Fresh weeks: those ending 30 Nov, 7 Dec, 14 Dec and 21 Dec. None of them is in the data above.
 - Look once, on 21 Dec, with `python3 aim.py use` after a new `aim_kall-use` probe.
 - It passes if the four weeks together are ahead and at least 3 of the 4 are ahead. If it passes, it is worth a paper track. If not, drop it.
+
+## The re-check result (22 Dec)
+
+Same rule, nothing changed, scored once on the four written-down weeks (data from a new `aim_kall-use` probe; the older weeks were already in the store, the weeks ending 30 Nov to 21 Dec are new).
+
+| week ending | bets | won | P&L at $10 a bet |
+|---|---|---|---|
+| 30 Nov | 24 | 15 | +$55.98 |
+| 7 Dec | 22 | 17 | +$150.11 |
+| 14 Dec | 18 | 13 | +$76.35 |
+| 21 Dec | 25 | 9 | -$114.86 |
+| **four weeks** | **89** | **54** | **+$167.59 (+$18.83 per $100)** |
+
+- **It passes the written bar:** ahead overall, ahead in 3 of 4 weeks. Exam: "Too early to tell" (the 4 weeks are only 4 separate bets).
+- **But read it with care.** The week ending 23 Nov was also unseen (it had not settled when the rule was written, so it sat just outside the window): 17 bets, 1 won, -$157.01. All five unseen weeks together: +$10.58 on $1,060, about $0 (+$1.00 per $100).
+- The biggest wins are long shots on OpenAI's share rising (KXOPENSHARE rungs bought at 18-27c that paid $37-56) and Google's in the week ending 30 Nov. Lose a couple of those and the four weeks are flat.
+- Verdict: worth a cheap paper card if Jan wants one (about 20 bets a week, ~$200 out, back in 7 days); not worth real money on this evidence.
 
 ## Traps (for the next dig)
 

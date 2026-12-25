@@ -1,8 +1,8 @@
 {
  "delta": {
   "G": [
-   208,
-   495
+   219,
+   510
   ],
   "S:andy burnham": [
    8,
@@ -97,8 +97,8 @@
    8
   ],
   "S:trump": [
-   63,
-   147
+   74,
+   162
   ],
   "S:trump or melania": [
    7,
@@ -1316,6 +1316,10 @@
    0,
    1
   ],
+  "ST:trump|b-2": [
+   1,
+   1
+  ],
   "ST:trump|ballroom": [
    0,
    2
@@ -1352,11 +1356,23 @@
    1,
    1
   ],
+  "ST:trump|billion/million/trillion (5+ times)": [
+   1,
+   1
+  ],
   "ST:trump|bitcoin/crypto": [
    0,
    1
   ],
+  "ST:trump|blockade": [
+   1,
+   1
+  ],
   "ST:trump|canada": [
+   1,
+   1
+  ],
+  "ST:trump|ceasefire": [
    1,
    1
   ],
@@ -1388,6 +1404,10 @@
    0,
    1
   ],
+  "ST:trump|china/xi": [
+   1,
+   1
+  ],
   "ST:trump|china/xi (5+ times)": [
    1,
    1
@@ -1406,6 +1426,10 @@
   ],
   "ST:trump|communist": [
    1,
+   1
+  ],
+  "ST:trump|cuba/cuban": [
+   0,
    1
   ],
   "ST:trump|death penalty/death row": [
@@ -1435,6 +1459,10 @@
   "ST:trump|election": [
    1,
    3
+  ],
+  "ST:trump|epic fury/midnight hammer": [
+   1,
+   1
   ],
   "ST:trump|epstein": [
    0,
@@ -1506,10 +1534,14 @@
   ],
   "ST:trump|hegseth": [
    1,
-   1
+   2
   ],
   "ST:trump|heritage": [
    1,
+   1
+  ],
+  "ST:trump|hormuz": [
+   0,
    1
   ],
   "ST:trump|hormuz/strait": [
@@ -1536,6 +1568,10 @@
    1,
    1
   ],
+  "ST:trump|iran/iranian": [
+   1,
+   1
+  ],
   "ST:trump|iran/iranian (3+ times)": [
    1,
    1
@@ -1546,7 +1582,7 @@
   ],
   "ST:trump|israel": [
    0,
-   3
+   4
   ],
   "ST:trump|japan": [
    0,
@@ -1664,6 +1700,10 @@
    0,
    1
   ],
+  "ST:trump|russia/russian": [
+   1,
+   1
+  ],
   "ST:trump|russia/ukraine": [
    1,
    1
@@ -1705,8 +1745,8 @@
    1
   ],
   "ST:trump|space force": [
-   1,
-   1
+   2,
+   2
   ],
   "ST:trump|spy": [
    1,
@@ -1745,8 +1785,12 @@
    1
   ],
   "ST:trump|ukraine": [
-   3,
-   3
+   4,
+   4
+  ],
+  "ST:trump|venezuela": [
+   1,
+   1
   ],
   "ST:trump|veto": [
    1,
@@ -1980,6 +2024,10 @@
    1,
    1
   ],
+  "T:b-2": [
+   1,
+   1
+  ],
   "T:backlog": [
    0,
    1
@@ -2056,6 +2104,10 @@
    0,
    1
   ],
+  "T:billion/million/trillion (5+ times)": [
+   1,
+   1
+  ],
   "T:billion/million/trillion#5+": [
    1,
    2
@@ -2073,8 +2125,8 @@
    3
   ],
   "T:blockade": [
-   0,
-   1
+   1,
+   2
   ],
   "T:board#3+": [
    1,
@@ -2118,6 +2170,10 @@
   ],
   "T:catholic/catholicism": [
    0,
+   1
+  ],
+  "T:ceasefire": [
+   1,
    1
   ],
   "T:challenge": [
@@ -2177,8 +2233,8 @@
    1
   ],
   "T:china/xi": [
-   0,
-   1
+   1,
+   2
   ],
   "T:china/xi (5+ times)": [
    1,
@@ -2255,6 +2311,10 @@
   "T:crowdstrike": [
    0,
    2
+  ],
+  "T:cuba/cuban": [
+   0,
+   1
   ],
   "T:customer#25+": [
    1,
@@ -2381,6 +2441,10 @@
    1
   ],
   "T:energy#10+": [
+   1,
+   1
+  ],
+  "T:epic fury/midnight hammer": [
    1,
    1
   ],
@@ -2614,13 +2678,17 @@
   ],
   "T:hegseth": [
    1,
-   1
+   2
   ],
   "T:heritage": [
    1,
    1
   ],
   "T:hope": [
+   0,
+   1
+  ],
+  "T:hormuz": [
    0,
    1
   ],
@@ -2729,8 +2797,8 @@
    1
   ],
   "T:iran/iranian": [
-   1,
-   1
+   2,
+   2
   ],
   "T:iran/iranian (3+ times)": [
    1,
@@ -2746,7 +2814,7 @@
   ],
   "T:israel": [
    0,
-   4
+   5
   ],
   "T:israel/israeli": [
    1,
@@ -3092,6 +3160,10 @@
    0,
    1
   ],
+  "T:russia/russian": [
+   1,
+   1
+  ],
   "T:russia/ukraine": [
    1,
    2
@@ -3189,8 +3261,8 @@
    2
   ],
   "T:space force": [
-   1,
-   1
+   2,
+   2
   ],
   "T:splunk": [
    1,
@@ -3317,8 +3389,8 @@
    1
   ],
   "T:ukraine": [
-   3,
-   4
+   4,
+   5
   ],
   "T:united nations": [
    0,
@@ -3326,6 +3398,10 @@
   ],
   "T:uranium": [
    0,
+   1
+  ],
+  "T:venezuela": [
+   1,
    1
   ],
   "T:vera rubin": [
@@ -3467,6 +3543,10 @@
   "W:what will trump say china": [
    5,
    10
+  ],
+  "W:what will trump say christmas eve calls service members": [
+   11,
+   15
   ],
   "W:what will trump say g press conference": [
    7,
@@ -4968,6 +5048,66 @@
    1,
    1
   ],
+  "WT:what will trump say christmas eve calls service members|b-2": [
+   1,
+   1
+  ],
+  "WT:what will trump say christmas eve calls service members|billion/million/trillion (5+ times)": [
+   1,
+   1
+  ],
+  "WT:what will trump say christmas eve calls service members|blockade": [
+   1,
+   1
+  ],
+  "WT:what will trump say christmas eve calls service members|ceasefire": [
+   1,
+   1
+  ],
+  "WT:what will trump say christmas eve calls service members|china/xi": [
+   1,
+   1
+  ],
+  "WT:what will trump say christmas eve calls service members|cuba/cuban": [
+   0,
+   1
+  ],
+  "WT:what will trump say christmas eve calls service members|epic fury/midnight hammer": [
+   1,
+   1
+  ],
+  "WT:what will trump say christmas eve calls service members|hegseth": [
+   0,
+   1
+  ],
+  "WT:what will trump say christmas eve calls service members|hormuz": [
+   0,
+   1
+  ],
+  "WT:what will trump say christmas eve calls service members|iran/iranian": [
+   1,
+   1
+  ],
+  "WT:what will trump say christmas eve calls service members|israel": [
+   0,
+   1
+  ],
+  "WT:what will trump say christmas eve calls service members|russia/russian": [
+   1,
+   1
+  ],
+  "WT:what will trump say christmas eve calls service members|space force": [
+   1,
+   1
+  ],
+  "WT:what will trump say christmas eve calls service members|ukraine": [
+   1,
+   1
+  ],
+  "WT:what will trump say christmas eve calls service members|venezuela": [
+   1,
+   1
+  ],
   "WT:what will trump say g press conference|canada": [
    1,
    1
@@ -5836,7 +5976,22 @@
   "7881666": 1797829140,
   "7881667": 1797829140,
   "7881668": 1797829140,
-  "7881669": 1797829140
+  "7881669": 1797829140,
+  "7988636": 1798174740,
+  "7988637": 1798174740,
+  "7988638": 1798174740,
+  "7988639": 1798174740,
+  "7988640": 1798174740,
+  "7988641": 1798174740,
+  "7988642": 1798174740,
+  "7988643": 1798174740,
+  "7988644": 1798174740,
+  "7988645": 1798174740,
+  "7988646": 1798174740,
+  "7988647": 1798174740,
+  "7988649": 1798174740,
+  "7988651": 1798174740,
+  "7988653": 1798174740
  },
- "synced": 1797815627
+ "synced": 1798186175
 }
