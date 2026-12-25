@@ -156929,3 +156929,5 @@
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": true, "ticker": "KXWTI15M-26DEC250330-30", "track": "kc_maker_oil_26", "ts": "2026-12-25T08:31:31Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXBRENT15M-26DEC250330-30", "track": "kc_maker_oil_26", "ts": "2026-12-25T08:31:32Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": false, "ticker": "KXETH15M-26DEC250330-30", "track": "kc_maker_mid_fast", "ts": "2026-12-25T08:31:33Z", "type": "kmaker_fill"}
+{"fee": 0.0067, "outcome": "No", "price": 0.84, "shares": 5, "title": "Will the price of Solana be above $65 on December 27?", "token": "710265878009432358760012136144700053901408214452687790553244762834158485505", "track": "w_tokor", "ts": "2026-12-25T08:32:15Z", "type": "paper_buy"}
+{"fee": 0.0067, "outcome": "No", "price": 0.84, "shares": 5, "title": "Will the price of Solana be above $65 on December 27?", "token": "710265878009432358760012136144700053901408214452687790553244762834158485505", "track": "wb_tokor", "ts": "2026-12-25T08:32:15Z", "type": "paper_buy"}
