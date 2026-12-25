@@ -9,3 +9,12 @@ Jan: "put the runner up through the ringer too". The rule stays as it is in `lat
 6. **Fake cushion:** shuffle which game's score belongs to which price (same league, same minutes left). If the fake does as well, the score adds nothing.
 7. **Live:** real order books and Kalshi's own score on 25 Dec (`gaps/kill_live.py`), with everyone already waiting at our price in front of us.
 **It passes** if 1 without the extra cent, 3 and 6 are ahead with the low end above $0, and 7 shows fills that look like the replay. Buy-now is reported, not required.
+
+## What "the recording looks good" means (written 25 Dec 2026, 09:45 Stockholm, before any game was recorded)
+
+Jan: "Yes if recording looks good then buidl it". One evening is far too few bets to judge by profit, so profit is not a mark. All three must hold:
+1. **The score comes in time.** 9 in 10 score changes reach us from Kalshi's own live score within 2 minutes of the play (ESPN's time stamp). At 2 minutes the old games still paid.
+2. **We really get to buy.** In at least a quarter of the games with a bid we get some shares, waiting behind everyone shown at our price.
+3. **Enough to look at.** At least 5 games with a bid. If there are fewer, record more evenings first; that is not a no.
+
+If all three hold: build the paper card with rule W exactly as it is ($300 pot, $25 a game) and open a pull request. If 1 or 2 fails: no card.
