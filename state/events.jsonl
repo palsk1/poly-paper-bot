@@ -161852,3 +161852,4 @@
 {"kind": "other", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXSPINOFFTELLMELIES-27-JAN01", "track": "kalshi_patient", "ts": "2026-12-26T09:38:23Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXALBUMRELEASE-26-BRY", "track": "kalshi_patient", "ts": "2026-12-26T09:38:23Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXNFL1HTD-26DEC27SFKC-SFKJUSZCZYK44-1", "track": "kalshi_patient", "ts": "2026-12-26T09:38:23Z", "type": "kpatient_order"}
+{"filled": 10.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXFEATURETRAVISSCOTT-27-DON", "track": "kalshi_patient", "ts": "2026-12-26T09:45:46Z", "type": "kpatient_fill"}
