@@ -161581,3 +161581,8 @@
 {"kind": "other", "price": 0.97, "shares": 10, "side": "yes", "ticker": "KXBTCD-27JAN0117-T40499.99", "track": "kalshi_patient", "ts": "2026-12-26T07:39:02Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.924, "shares": 10, "side": "no", "ticker": "KXNGUARDCITY-26-DET", "track": "kalshi_patient", "ts": "2026-12-26T07:39:02Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXNFLFIRSTTD-26DEC27ARINO-NOSRATTLER2", "track": "kalshi_patient", "ts": "2026-12-26T07:39:02Z", "type": "kpatient_order"}
+{"fee": 0.0023, "outcome": "Yes", "price": 0.951, "shares": 5, "title": "Will the price of Bitcoin be above $48,000 on December 26?", "token": "666706171369867848933819131602398342963633289378139791516569106318725480448", "track": "endgame_sell98", "ts": "2026-12-26T07:46:44Z", "type": "paper_buy"}
+{"cost": 4.4053, "title": "Will Ethereum reach $1,750 by December 31, 2026?", "token": "76361602369941673272367249804885414395404815818577846947281571026445191595077", "track": "crypto_no", "ts": "2026-12-26T07:51:25Z", "type": "skip_no_cash"}
+{"minutes_left": 8.32, "price": 0.961, "queue": 2180.41, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC260300-00", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-26T07:51:42Z", "type": "kmaker_order"}
+{"minutes_left": 8.32, "price": 0.98, "queue": 779.64, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC260300-00", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-26T07:51:43Z", "type": "kmaker_order"}
+{"filled": 5.08, "price": 0.97, "side": "no", "through": false, "ticker": "KXLOWTNYC-26DEC26-B30.5", "track": "kalshi_patient", "ts": "2026-12-26T07:51:55Z", "type": "kpatient_fill"}
