@@ -160553,3 +160553,12 @@
 {"kind": "other", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXCHOANNOUNCEOUT-26DEC-27JAN01", "track": "kalshi_patient", "ts": "2026-12-26T01:48:57Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.943, "shares": 10, "side": "no", "ticker": "KXSYRIA-26-27", "track": "kalshi_patient", "ts": "2026-12-26T01:48:57Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXATCFUNDING-26NOV-27JAN01", "track": "kalshi_patient", "ts": "2026-12-26T01:48:57Z", "type": "kpatient_order"}
+{"minutes_left": 2.67, "price": 0.952, "queue": 351.1, "shares": 10, "side": "no", "ticker": "KXBNB15M-26DEC252100-00", "track": "kc_maker", "ts": "2026-12-26T01:57:20Z", "type": "kmaker_order"}
+{"minutes_left": 2.67, "price": 0.952, "queue": 351.1, "shares": 2, "side": "no", "ticker": "KXBNB15M-26DEC252100-00", "track": "kc_maker_pct", "ts": "2026-12-26T01:57:20Z", "type": "kmaker_order"}
+{"minutes_left": 2.67, "price": 0.994, "queue": 336.3, "shares": 10, "side": "no", "ticker": "KXDOGE15M-26DEC252100-00", "track": "kc_maker", "ts": "2026-12-26T01:57:20Z", "type": "kmaker_order"}
+{"minutes_left": 2.67, "price": 0.994, "queue": 336.3, "shares": 10, "side": "no", "ticker": "KXDOGE15M-26DEC252100-00", "track": "kc_maker_mid", "ts": "2026-12-26T01:57:21Z", "type": "kmaker_order"}
+{"minutes_left": 2.67, "price": 0.994, "queue": 336.3, "shares": 2, "side": "no", "ticker": "KXDOGE15M-26DEC252100-00", "track": "kc_maker_pct", "ts": "2026-12-26T01:57:21Z", "type": "kmaker_order"}
+{"minutes_left": 2.67, "price": 0.967, "queue": 0, "shares": 10, "side": "no", "ticker": "KXETH15M-26DEC252100-00", "track": "kc_maker", "ts": "2026-12-26T01:57:21Z", "type": "kmaker_order"}
+{"minutes_left": 2.67, "price": 0.967, "queue": 0, "shares": 2, "side": "no", "ticker": "KXETH15M-26DEC252100-00", "track": "kc_maker_pct", "ts": "2026-12-26T01:57:22Z", "type": "kmaker_order"}
+{"filled": 10.0, "price": 0.94, "side": "no", "through": true, "ticker": "KXAAAGASEOYNJ-26DEC31-3.6000", "track": "kalshi_patient", "ts": "2026-12-26T01:57:31Z", "type": "kpatient_fill"}
+{"filled": 1.06, "price": 0.93, "side": "no", "through": true, "ticker": "KXPODCASTGUESTCALLHERDADDY-27JAN-JENN", "track": "kalshi_patient", "ts": "2026-12-26T01:57:35Z", "type": "kpatient_fill"}
