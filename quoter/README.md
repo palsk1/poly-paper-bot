@@ -48,6 +48,19 @@ off) and writes each sold parlay's leg prices from our quote to the sale into it
 never touch the prices we would have quoted. Score: `python3 combolosses.py pull` (probe `cl_fetch`, then `cl_pull`).
 Needs one restart after the merge: `sudo systemctl restart quoter`.
 
+## Ask-only parlay test (25 Dec 2026, `asker.py`)
+
+Jan: "Ja bygg det". A second small service on the same box, `asker`. It asks what a parlay costs and what a pro pays for the same
+parlay, writes both down and buys nothing (`backtest/combomiss.md`, pass rule in `backtest/combomiss_prereg.md`). No code in it
+signs an order. It needs an API login of an ordinary Polymarket account (Polymarket refuses the listener's empty wallet here).
+The private key is typed hidden, on the server only, once, and not saved.
+
+Start (Jan, on the box "combo-check-24plan", after the merge):
+`cd ~/poly-paper-bot && git fetch -q --depth 1 origin main && git reset -q --hard FETCH_HEAD && bash quoter/asker_setup.sh`
+It asks for the key, the wallet address and how you log in, asks for one price, and only starts the service if that worked.
+Stop: `sudo systemctl disable --now asker`. It stops asking by itself after 8 days. Answers go hourly to the release `asker-data`;
+`python3 quoter/asker.py score` prints the result.
+
 ## Rules written down before the first request (PROTOCOL.md 5c)
 
 | Rule | What we'd quote | Which requests |
