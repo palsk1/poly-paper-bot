@@ -122,6 +122,40 @@ def score(files, usd=25):
                 tot['bought'] += got > 0; tot['outbid within a minute'] += over
                 print(f'  {k} left {left/60:.1f} lead {lead} z {z:.1f} bid {bid} x {b[3][0][1]} ask {ask} x {b[4][0][1]} ours {p}, ahead of us {ahead}, sold {sold:.0f}, we get {min(got, usd/p*100):.0f}{", outbid" if over else ""}')
         print(dict(tot))
+def lag():
+    """Mark 1 of ringer_rule.md: seconds from a play (ESPN's own time stamp) to the moment we read the new score from Kalshi. Runs on GitHub: probe gap_kill_lag"""
+    P = collections.defaultdict(list)
+    for fn in sorted(glob.glob(DIR+'/book_*.jsonl.gz')):
+        try:
+            for l in gzip.open(fn, 'rt'):
+                if l.startswith('["s"'):
+                    r = json.loads(l)
+                    if r[3] == 'inprogress' and r[6] is not None: P[r[2]].append((r[1], r[6], r[7]))
+        except EOFError: print('cut file', fn)
+    out, E = {}, {}
+    for ev, ss in P.items():
+        L = lg(ev); g = None
+        for d in (ss[0][0], ss[0][0]-86400):
+            k = L, int(d//86400)
+            if k not in E:
+                E[k] = []
+                for x in stages.espn_day(L, d):
+                    j = stages.ejson(f"{stages.ESPN}{stages.SPORTS[L][0]}/summary?event={x['id']}"); f = {}
+                    for q in j.get('plays') or []:
+                        w = its(q.get('wallclock'))
+                        if w: f.setdefault((q.get('awayScore'), q.get('homeScore')), w)
+                    E[k].append(f)
+            for f in E[k]:                                   # the ESPN game that shares most scores at about the same time
+                n = sum((a, h) in f and abs(f[a, h]-t) < 900 for t, a, h in ss)
+                if n > 5 and (g is None or n > g[0]): g = n, f
+        if not g: print(ev, 'no ESPN game'); continue
+        seen, o = {(ss[0][1], ss[0][2])}, []                 # the first score was already up when we started
+        for t, a, h in ss:
+            if (a, h) not in seen and (a, h) in g[1]: o.append(round(t-g[1][a, h], 1))
+            seen.add((a, h))
+        out[ev] = o; q = sorted(o); print(ev, 'scores', len(o), 'middle', q[len(q)//2], '9 in 10 within', q[int(.9*len(q))], 'worst', q[-1], 'over 120 s', sum(x > 120 for x in o), flush=True)
+    q = sorted(x for o in out.values() for x in o)
+    if q: print('ALL games', len(out), 'scores', len(q), 'middle', q[len(q)//2], '9 in 10 within', q[int(.9*len(q))], 'over 120 s', sum(x > 120 for x in q))
 if __name__ == '__main__':
     if sys.argv[1] == 'score': score(sys.argv[2:])
     else: run(float(sys.argv[1]), 'demo' in sys.argv)
