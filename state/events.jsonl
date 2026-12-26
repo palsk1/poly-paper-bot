@@ -160527,3 +160527,4 @@
 {"filled": 6.0, "pnl": 0.03, "price": 0.995, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC252030-30", "track": "kc_filter_reference", "ts": "2026-12-26T01:32:07Z", "type": "kmaker_fill"}
 {"filled": 6.0, "pnl": 0.018, "price": 0.997, "side": "yes", "through": false, "ticker": "KXETH15M-26DEC252030-30", "track": "kc_filter_reference", "ts": "2026-12-26T01:32:07Z", "type": "kmaker_fill"}
 {"filled": 6.0, "pnl": 0.018, "price": 0.997, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC252030-30", "track": "kc_filter_reference", "ts": "2026-12-26T01:32:07Z", "type": "kmaker_fill"}
+{"fee": 0.0019, "outcome": "No", "price": 0.96, "shares": 5, "title": "Will the highest temperature in Dallas be between 66\u00b0F and 67\u00b0F on December 26?", "token": "985270186190383875395631291142310218152497515636275611559538818654196991233", "track": "endgame_sell98", "ts": "2026-12-26T01:38:59Z", "type": "paper_buy"}
