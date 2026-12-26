@@ -449,11 +449,77 @@ def pull():
     line("\nstale 5%+ at the sale but never seen moving before it", late)
 
 
+def caught_by(d, gap_ms, thr=0.0):
+    """True = the legs reached our price (x(1+thr)) at least gap_ms before the trade's execution time."""
+    t = pull_time(d, thr)
+    return t is not None and t + gap_ms <= d["at_ms"]
+
+
+def last_look_keep(B, gap_ms, cap=0.15):
+    """Last look replay: decline a selected quote when its legs reached our price gap_ms before execution, but never
+    decline more than cap of the selected quotes in the past hour (Polymarket pauses makers above 15 in 100)."""
+    kept, win = [], collections.deque()
+    for d in sorted(B, key=lambda x: x["t"]):
+        while win and win[0][0] < d["t"] - 3600:
+            win.popleft()
+        dec = caught_by(d, gap_ms) and (sum(x[1] for x in win) + 1) / (len(win) + 1) <= cap
+        win.append((d["t"], 1 if dec else 0))
+        if not dec:
+            kept.append(d)
+    return kept
+
+
+def cancel(exams=True):
+    """Could a real house cancel stale combo quotes in time? (Jan, 14 Dec: "Could we cancel? Explore deeply",
+    backtest/combocancel.md.) The listener's executed_at comes 5.4-19 s after the request: 0.4 s quote race, up to
+    10 s for the buyer, then a few seconds of execution. So the buyer's yes sits 3-8 s before the trade time, and
+    that is the deadline for any cancel or last-look decline. Replays both cards with each guess."""
+    import exam
+    A = [d for d in load() if d["win"] is not None and d.get("path") and d.get("at_ms") and d.get("seen_ms")]
+    dl = sorted(d["at_ms"] - d["seen_ms"] for d in A)
+    if not dl:
+        print("no sales with a price path")
+        return
+    print(f"sales with a price path and a result: {len(A)} (from {time.strftime('%d %b', time.gmtime(A[0]['t']))})")
+    print("request -> execution time, ms: fastest", dl[0], "1 in 100", dl[len(dl) // 100], "middle", dl[len(dl) // 2],
+          "slowest 1 in 100", dl[-len(dl) // 100])
+    gaps = sorted(b[0] - a[0] for d in A[:3000] for leg in d["path"] for a, b in zip(leg, leg[1:]))
+    print("listener reads a leg every", gaps[len(gaps) // 2], "ms (middle)")
+    cards = {"main (2-4 legs)": [d for d in A if is_main(d)],
+             "legs 3-6": [d for d in A if 3 <= d["n"] <= 6 and not d["sg"] and wins(d)]}
+    for cn, B in cards.items():
+        days = len({int(d["t"] // 86400) for d in B})
+        print(f"\n== {cn}: {len(B)} sales, {days} days; dollars at $1 a parlay, every sale taken")
+
+        def row(name, K):
+            K = sorted(K, key=lambda x: x["t"])
+            h = len(K) // 2
+            m = sum(pnl(d) for d in K)
+            per = lambda X: 100 * sum(pnl(d) for d in X) / max(len(X), 1)
+            print(f"  {name:48s} kept {len(K):5d}  ${m:7.2f} ({m / days:+.2f} a day)  per $100 {per(K):+.2f}"
+                  f"  halves {per(K[:h]):+.2f} / {per(K[h:]):+.2f}")
+            return K
+        row("as it ran", B)
+        row("cancel only inside the 400 ms race", [d for d in B if not (pull_time(d) or 9e15) <= d["seen_ms"] + 400])
+        for L in (3000, 5000, 8000):
+            row(f"cancel while the buyer decides, yes {L // 1000} s before", [d for d in B if not caught_by(d, L)])
+        for L in (3000, 5000, 8000):
+            K = row(f"last look (1 s), yes {L // 1000} s before, 15/100 cap", last_look_keep(B, L - 1000))
+            if exams and L == 5000:
+                exam.score([{"ev": d["rfq"], "t": d["t"], "cost": 1.0, "pay": 1.0 + pnl(d)} for d in K],
+                           f"Combo house {cn} with last look (5 s)", tries=14, src="combolosses.py cancel",
+                           note="price paths from 3 Dec; execution lag guessed", log=(cn == "legs 3-6"),
+                           status="open: needs last look (about $2,500 of combo sales first)")
+        row("no quote when a leg is already playing", [d for d in B if d["inplay"] == 0])
+
+
 def selftest():
     dd = {"fair": 0.2, "seen_ms": 1000, "path": [[[900, 0.5], [3000, 0.6]], [[950, 0.4], [2000, 0.4]]]}
     assert pull_time(dd) == 3000 and pull_time(dd, 0.2) is None and pull_time(dict(dd, path=[[], []])) is None
     d = {"fair": 0.2, "price": 0.22, "win": 1, "n": 2, "sg": False}
     assert wins(d) and not wins(d, 1.10) and abs(pnl(d) - 0.21 / 0.79) < 1e-9 and pnl(dict(d, win=0)) == -1.0
+    dd2 = dict(dd, at_ms=6000)
+    assert caught_by(dd2, 3000) and not caught_by(dd2, 3500) and len(last_look_keep([dict(dd2, t=1)], 3000)) == 1  # 1 of 1 = over the cap
     assert is_main(d) and not is_main(dict(d, n=5)) and not is_main(dict(d, sg=True))
     assert sport_of("nba-2026") == "nba" and sport_of("premier-league-2025") == "soccer" and sport_of(None) == "?"
     assert band(0.65, [.6, .7]) == "0.6 to 0.7" and band(0.1, [.6]) == "under 0.6" and band(2, [1]) == "1 and up"
@@ -468,5 +534,5 @@ def selftest():
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "report"
     t0 = time.time()
-    {"fetch": fetch, "report": report, "pull": pull, "selftest": selftest}[cmd]()
+    {"fetch": fetch, "report": report, "pull": pull, "cancel": cancel, "selftest": selftest}[cmd]()
     print(f"done in {time.time() - t0:.0f}s")

@@ -1,8 +1,8 @@
 {
  "delta": {
   "G": [
-   183,
-   438
+   224,
+   523
   ],
   "S:andy burnham": [
    8,
@@ -28,6 +28,10 @@
    8,
    16
   ],
+  "S:dario amodei": [
+   5,
+   8
+  ],
   "S:deere": [
    4,
    8
@@ -40,6 +44,14 @@
    4,
    9
   ],
+  "S:howard lutnick": [
+   9,
+   11
+  ],
+  "S:jd vance": [
+   4,
+   10
+  ],
   "S:jensen huang": [
    6,
    26
@@ -51,6 +63,10 @@
   "S:mamdani": [
    13,
    36
+  ],
+  "S:melania": [
+   0,
+   8
   ],
   "S:mrbeast": [
    7,
@@ -81,8 +97,8 @@
    8
   ],
   "S:trump": [
-   56,
-   127
+   79,
+   175
   ],
   "S:trump or melania": [
    7,
@@ -396,6 +412,38 @@
    0,
    1
   ],
+  "ST:dario amodei|ation/atory)/regul(ate#2+": [
+   1,
+   1
+  ],
+  "ST:dario amodei|china": [
+   1,
+   1
+  ],
+  "ST:dario amodei|defense/military": [
+   1,
+   1
+  ],
+  "ST:dario amodei|huang/jensen/nvidia": [
+   1,
+   1
+  ],
+  "ST:dario amodei|models)/open (source/weight": [
+   0,
+   1
+  ],
+  "ST:dario amodei|national security agency/nist/nsa": [
+   1,
+   1
+  ],
+  "ST:dario amodei|trump": [
+   0,
+   1
+  ],
+  "ST:dario amodei|zuckerberg": [
+   0,
+   1
+  ],
   "ST:deere|demand#20+": [
    1,
    1
@@ -489,6 +537,90 @@
    1
   ],
   "ST:disney|trump": [
+   0,
+   1
+  ],
+  "ST:howard lutnick|affair/spy": [
+   0,
+   1
+  ],
+  "ST:howard lutnick|bessent/rubio": [
+   1,
+   1
+  ],
+  "ST:howard lutnick|biden": [
+   1,
+   1
+  ],
+  "ST:howard lutnick|chip (10+ times)": [
+   1,
+   1
+  ],
+  "ST:howard lutnick|i do not recall/i don't recall": [
+   0,
+   1
+  ],
+  "ST:howard lutnick|jinping/xi": [
+   1,
+   1
+  ],
+  "ST:howard lutnick|megaspeed": [
+   1,
+   1
+  ],
+  "ST:howard lutnick|smuggled/smuggling": [
+   1,
+   1
+  ],
+  "ST:howard lutnick|taiwan": [
+   1,
+   1
+  ],
+  "ST:howard lutnick|tariff": [
+   1,
+   1
+  ],
+  "ST:howard lutnick|trump (10+ times)": [
+   1,
+   1
+  ],
+  "ST:jd vance|american dream (5+ times)": [
+   0,
+   1
+  ],
+  "ST:jd vance|catholic/catholicism": [
+   0,
+   1
+  ],
+  "ST:jd vance|charlie/kirk (10+ times)": [
+   1,
+   1
+  ],
+  "ST:jd vance|china/chinese": [
+   0,
+   1
+  ],
+  "ST:jd vance|christian/christianity": [
+   1,
+   1
+  ],
+  "ST:jd vance|communism/communist": [
+   1,
+   1
+  ],
+  "ST:jd vance|faith (2+ times)": [
+   1,
+   1
+  ],
+  "ST:jd vance|family (10+ times)": [
+   0,
+   1
+  ],
+  "ST:jd vance|fraud/fraudster (2+ times)": [
+   0,
+   1
+  ],
+  "ST:jd vance|israel/israeli": [
    0,
    1
   ],
@@ -726,6 +858,38 @@
   ],
   "ST:mamdani|surgery": [
    1,
+   1
+  ],
+  "ST:melania|be best": [
+   0,
+   1
+  ],
+  "ST:melania|beautiful": [
+   0,
+   1
+  ],
+  "ST:melania|donald": [
+   0,
+   1
+  ],
+  "ST:melania|foster/fostering (5+ times)": [
+   0,
+   1
+  ],
+  "ST:melania|future (5+ times)": [
+   0,
+   1
+  ],
+  "ST:melania|invest/investing": [
+   0,
+   1
+  ],
+  "ST:melania|trump account": [
+   0,
+   1
+  ],
+  "ST:melania|ukraine": [
+   0,
    1
   ],
   "ST:mrbeast|africa": [
@@ -1152,6 +1316,10 @@
    0,
    1
   ],
+  "ST:trump|b-2": [
+   1,
+   1
+  ],
   "ST:trump|ballroom": [
    0,
    2
@@ -1180,7 +1348,15 @@
    1,
    1
   ],
+  "ST:trump|billion/million/trillion (10+ times)": [
+   0,
+   1
+  ],
   "ST:trump|billion/million/trillion (15+ times)": [
+   1,
+   1
+  ],
+  "ST:trump|billion/million/trillion (5+ times)": [
    1,
    1
   ],
@@ -1188,7 +1364,23 @@
    0,
    1
   ],
+  "ST:trump|blockade": [
+   1,
+   1
+  ],
+  "ST:trump|canada": [
+   1,
+   2
+  ],
+  "ST:trump|ceasefire": [
+   1,
+   1
+  ],
   "ST:trump|child": [
+   1,
+   1
+  ],
+  "ST:trump|chimney": [
    1,
    1
   ],
@@ -1216,6 +1408,18 @@
    0,
    1
   ],
+  "ST:trump|china/xi": [
+   1,
+   1
+  ],
+  "ST:trump|china/xi (5+ times)": [
+   1,
+   1
+  ],
+  "ST:trump|chip/data center": [
+   0,
+   1
+  ],
   "ST:trump|clown": [
    0,
    1
@@ -1227,6 +1431,14 @@
   "ST:trump|communist": [
    1,
    1
+  ],
+  "ST:trump|country (3+ times)": [
+   1,
+   1
+  ],
+  "ST:trump|cuba/cuban": [
+   1,
+   2
   ],
   "ST:trump|death penalty/death row": [
    1,
@@ -1244,6 +1456,10 @@
    0,
    1
   ],
+  "ST:trump|drone": [
+   0,
+   1
+  ],
   "ST:trump|duterte": [
    0,
    1
@@ -1252,13 +1468,25 @@
    1,
    3
   ],
+  "ST:trump|epic fury/midnight hammer": [
+   1,
+   1
+  ],
   "ST:trump|epstein": [
    0,
+   1
+  ],
+  "ST:trump|european union": [
+   1,
    1
   ],
   "ST:trump|fake news": [
    0,
    1
+  ],
+  "ST:trump|farm/farmer": [
+   0,
+   2
   ],
   "ST:trump|fire and fury": [
    0,
@@ -1270,6 +1498,10 @@
   ],
   "ST:trump|friend": [
    1,
+   1
+  ],
+  "ST:trump|friend of mine": [
+   0,
    1
   ],
   "ST:trump|front row joe": [
@@ -1310,10 +1542,14 @@
   ],
   "ST:trump|hegseth": [
    1,
-   1
+   2
   ],
   "ST:trump|heritage": [
    1,
+   1
+  ],
+  "ST:trump|hormuz": [
+   0,
    1
   ],
   "ST:trump|hormuz/strait": [
@@ -1322,7 +1558,7 @@
   ],
   "ST:trump|huang/jensen": [
    1,
-   3
+   4
   ],
   "ST:trump|illegal alien": [
    1,
@@ -1332,11 +1568,19 @@
    1,
    1
   ],
+  "ST:trump|iq": [
+   0,
+   1
+  ],
   "ST:trump|iran": [
-   1,
-   2
+   3,
+   4
   ],
   "ST:trump|iran (5+ times)": [
+   1,
+   1
+  ],
+  "ST:trump|iran/iranian": [
    1,
    1
   ],
@@ -1350,11 +1594,15 @@
   ],
   "ST:trump|israel": [
    0,
-   2
+   4
   ],
   "ST:trump|japan": [
    0,
    1
+  ],
+  "ST:trump|japan/korea": [
+   1,
+   2
   ],
   "ST:trump|job (3+ times)": [
    0,
@@ -1368,6 +1616,14 @@
    1,
    1
   ],
+  "ST:trump|landslide": [
+   0,
+   1
+  ],
+  "ST:trump|love (4+ times)": [
+   1,
+   1
+  ],
   "ST:trump|make iran great again": [
    0,
    1
@@ -1376,8 +1632,16 @@
    0,
    1
   ],
+  "ST:trump|manufacturing": [
+   1,
+   1
+  ],
   "ST:trump|moon": [
    1,
+   1
+  ],
+  "ST:trump|movie/star": [
+   0,
    1
   ],
   "ST:trump|national security": [
@@ -1396,13 +1660,17 @@
    0,
    1
   ],
+  "ST:trump|norway/slovakia": [
+   0,
+   1
+  ],
   "ST:trump|not on the ballot": [
    1,
    1
   ],
   "ST:trump|nuclear": [
    1,
-   1
+   2
   ],
   "ST:trump|nuclear/nuke": [
    2,
@@ -1413,6 +1681,10 @@
    2
   ],
   "ST:trump|palestine": [
+   0,
+   1
+  ],
+  "ST:trump|peace": [
    0,
    1
   ],
@@ -1429,6 +1701,10 @@
    1
   ],
   "ST:trump|putin/russia (5+ times)": [
+   0,
+   1
+  ],
+  "ST:trump|putin/russia/russian": [
    0,
    1
   ],
@@ -1452,6 +1728,10 @@
    0,
    1
   ],
+  "ST:trump|russia/russian": [
+   1,
+   1
+  ],
   "ST:trump|russia/ukraine": [
    1,
    1
@@ -1461,6 +1741,10 @@
    1
   ],
   "ST:trump|santa": [
+   0,
+   1
+  ],
+  "ST:trump|santa claus": [
    0,
    1
   ],
@@ -1493,8 +1777,8 @@
    1
   ],
   "ST:trump|space force": [
-   1,
-   1
+   2,
+   2
   ],
   "ST:trump|spy": [
    1,
@@ -1510,7 +1794,11 @@
   ],
   "ST:trump|tariff": [
    1,
-   2
+   3
+  ],
+  "ST:trump|tariff (3+ times)": [
+   1,
+   1
   ],
   "ST:trump|tariff (5+ times)": [
    1,
@@ -1529,11 +1817,19 @@
    1
   ],
   "ST:trump|ukraine": [
-   3,
-   3
+   4,
+   4
+  ],
+  "ST:trump|venezuela": [
+   1,
+   1
   ],
   "ST:trump|veto": [
    1,
+   1
+  ],
+  "ST:trump|vote/voted": [
+   0,
    1
   ],
   "ST:trump|wafer": [
@@ -1545,6 +1841,10 @@
    1
   ],
   "ST:trump|world war": [
+   0,
+   1
+  ],
+  "ST:trump|xi (5+ times)": [
    0,
    1
   ],
@@ -1642,7 +1942,7 @@
   ],
   "T:affair/spy": [
    1,
-   3
+   4
   ],
   "T:afford/affordability/affordable": [
    2,
@@ -1712,6 +2012,10 @@
    0,
    1
   ],
+  "T:american dream (5+ times)": [
+   0,
+   1
+  ],
   "T:animal": [
    0,
    1
@@ -1736,6 +2040,10 @@
    0,
    2
   ],
+  "T:ation/atory)/regul(ate#2+": [
+   1,
+   1
+  ],
   "T:auction": [
    1,
    1
@@ -1752,6 +2060,10 @@
    1,
    1
   ],
+  "T:b-2": [
+   1,
+   1
+  ],
   "T:backlog": [
    0,
    1
@@ -1764,6 +2076,10 @@
    1,
    1
   ],
+  "T:be best": [
+   0,
+   1
+  ],
   "T:bean": [
    0,
    1
@@ -1772,13 +2088,21 @@
    0,
    1
   ],
+  "T:beautiful": [
+   0,
+   1
+  ],
+  "T:bessent/rubio": [
+   1,
+   1
+  ],
   "T:bibi": [
    0,
    2
   ],
   "T:biden": [
-   0,
-   1
+   1,
+   2
   ],
   "T:biden (3+ times)": [
    0,
@@ -1804,12 +2128,20 @@
    1,
    1
   ],
+  "T:billion/million/trillion (10+ times)": [
+   0,
+   1
+  ],
   "T:billion/million/trillion (15+ times)": [
    1,
    1
   ],
   "T:billion/million/trillion (30+ times)": [
    0,
+   1
+  ],
+  "T:billion/million/trillion (5+ times)": [
+   1,
    1
   ],
   "T:billion/million/trillion#5+": [
@@ -1829,8 +2161,8 @@
    3
   ],
   "T:blockade": [
-   0,
-   1
+   1,
+   2
   ],
   "T:board#3+": [
    1,
@@ -1864,7 +2196,19 @@
    1,
    1
   ],
+  "T:canada": [
+   1,
+   2
+  ],
   "T:capital": [
+   1,
+   1
+  ],
+  "T:catholic/catholicism": [
+   0,
+   1
+  ],
+  "T:ceasefire": [
    1,
    1
   ],
@@ -1880,6 +2224,10 @@
    0,
    1
   ],
+  "T:charlie/kirk (10+ times)": [
+   1,
+   1
+  ],
   "T:chatgpt/openai": [
    1,
    1
@@ -1892,13 +2240,17 @@
    1,
    1
   ],
+  "T:chimney": [
+   1,
+   1
+  ],
   "T:chimp/monkey": [
    0,
    1
   ],
   "T:china": [
-   1,
-   2
+   2,
+   3
   ],
   "T:china (3+ times)/xi": [
    0,
@@ -1914,14 +2266,30 @@
   ],
   "T:china/chinese": [
    1,
-   3
+   4
   ],
   "T:china/russia (15+ times)": [
    0,
    1
   ],
   "T:china/xi": [
+   1,
+   2
+  ],
+  "T:china/xi (5+ times)": [
+   1,
+   1
+  ],
+  "T:chip (10+ times)": [
+   1,
+   1
+  ],
+  "T:chip/data center": [
    0,
+   1
+  ],
+  "T:christian/christianity": [
+   1,
    1
   ],
   "T:christmas": [
@@ -1952,6 +2320,10 @@
    0,
    1
   ],
+  "T:communism/communist": [
+   1,
+   1
+  ],
   "T:communist": [
    1,
    1
@@ -1972,12 +2344,20 @@
    1,
    2
   ],
+  "T:country (3+ times)": [
+   1,
+   1
+  ],
   "T:crane": [
    1,
    1
   ],
   "T:crowdstrike": [
    0,
+   2
+  ],
+  "T:cuba/cuban": [
+   1,
    2
   ],
   "T:customer#25+": [
@@ -2005,6 +2385,10 @@
    2
   ],
   "T:defense": [
+   1,
+   1
+  ],
+  "T:defense/military": [
    1,
    1
   ],
@@ -2048,6 +2432,10 @@
    0,
    1
   ],
+  "T:donald": [
+   0,
+   1
+  ],
   "T:doom/doomsday#5+": [
    0,
    1
@@ -2070,7 +2458,7 @@
   ],
   "T:drone": [
    0,
-   1
+   2
   ],
   "T:drone/helipad": [
    1,
@@ -2100,6 +2488,10 @@
    1,
    1
   ],
+  "T:epic fury/midnight hammer": [
+   1,
+   1
+  ],
   "T:epstein": [
    0,
    1
@@ -2108,11 +2500,19 @@
    1,
    1
   ],
+  "T:european union": [
+   1,
+   1
+  ],
   "T:exactshot": [
    0,
    1
   ],
   "T:fabric": [
+   1,
+   1
+  ],
+  "T:faith (2+ times)": [
    1,
    1
   ],
@@ -2128,6 +2528,10 @@
    1,
    2
   ],
+  "T:family (10+ times)": [
+   0,
+   1
+  ],
   "T:family feud/family fight": [
    1,
    1
@@ -2135,6 +2539,10 @@
   "T:fantastic": [
    0,
    1
+  ],
+  "T:farm/farmer": [
+   0,
+   2
   ],
   "T:feastable/feastables": [
    1,
@@ -2180,8 +2588,20 @@
    1,
    1
   ],
+  "T:foster/fostering (5+ times)": [
+   0,
+   1
+  ],
+  "T:fraud/fraudster (2+ times)": [
+   0,
+   1
+  ],
   "T:friend": [
    1,
+   1
+  ],
+  "T:friend of mine": [
+   0,
    1
   ],
   "T:front row joe": [
@@ -2194,6 +2614,10 @@
   ],
   "T:fuck/fucking#10+": [
    1,
+   1
+  ],
+  "T:future (5+ times)": [
+   0,
    1
   ],
   "T:galactus/thanos": [
@@ -2298,13 +2722,17 @@
   ],
   "T:hegseth": [
    1,
-   1
+   2
   ],
   "T:heritage": [
    1,
    1
   ],
   "T:hope": [
+   0,
+   1
+  ],
+  "T:hormuz": [
    0,
    1
   ],
@@ -2318,11 +2746,11 @@
   ],
   "T:huang/jensen": [
    1,
-   3
+   4
   ],
   "T:huang/jensen/nvidia": [
-   0,
-   1
+   1,
+   2
   ],
   "T:huge": [
    0,
@@ -2346,6 +2774,10 @@
   ],
   "T:i do not know/i don't know": [
    1,
+   1
+  ],
+  "T:i do not recall/i don't recall": [
+   0,
    1
   ],
   "T:iger": [
@@ -2388,6 +2820,10 @@
    0,
    1
   ],
+  "T:invest/investing": [
+   0,
+   1
+  ],
   "T:investigation": [
    1,
    1
@@ -2396,17 +2832,21 @@
    0,
    1
   ],
+  "T:iq": [
+   0,
+   1
+  ],
   "T:iran": [
-   2,
-   4
+   4,
+   6
   ],
   "T:iran (5+ times)": [
    1,
    1
   ],
   "T:iran/iranian": [
-   1,
-   1
+   2,
+   2
   ],
   "T:iran/iranian (3+ times)": [
    1,
@@ -2422,11 +2862,11 @@
   ],
   "T:israel": [
    0,
-   3
+   5
   ],
   "T:israel/israeli": [
    1,
-   2
+   3
   ],
   "T:japan": [
    0,
@@ -2436,13 +2876,17 @@
    0,
    1
   ],
+  "T:japan/korea": [
+   1,
+   2
+  ],
   "T:jewish": [
    0,
    1
   ],
   "T:jinping/xi": [
-   1,
-   1
+   2,
+   2
   ],
   "T:job (3+ times)": [
    0,
@@ -2472,6 +2916,10 @@
    1,
    1
   ],
+  "T:landslide": [
+   0,
+   1
+  ],
   "T:latency": [
    0,
    1
@@ -2488,6 +2936,10 @@
    1,
    1
   ],
+  "T:love (4+ times)": [
+   1,
+   1
+  ],
   "T:macroeconomy": [
    0,
    1
@@ -2500,12 +2952,20 @@
    0,
    1
   ],
+  "T:manufacturing": [
+   1,
+   1
+  ],
   "T:market": [
    0,
    1
   ],
   "T:medicare/obamacare": [
    0,
+   1
+  ],
+  "T:megaspeed": [
+   1,
    1
   ],
   "T:meraki": [
@@ -2520,8 +2980,16 @@
    1,
    1
   ],
+  "T:models)/open (source/weight": [
+   0,
+   1
+  ],
   "T:moon": [
    1,
+   1
+  ],
+  "T:movie/star": [
+   0,
    1
   ],
   "T:mr speaker#30+": [
@@ -2544,6 +3012,10 @@
    2,
    2
   ],
+  "T:national security agency/nist/nsa": [
+   1,
+   1
+  ],
   "T:nato": [
    0,
    1
@@ -2564,13 +3036,17 @@
    0,
    1
   ],
+  "T:norway/slovakia": [
+   0,
+   1
+  ],
   "T:not on the ballot": [
    1,
    1
   ],
   "T:nuclear": [
    1,
-   1
+   2
   ],
   "T:nuclear#20+": [
    1,
@@ -2606,7 +3082,7 @@
   ],
   "T:peace": [
    0,
-   1
+   2
   ],
   "T:peace in the middle east": [
    1,
@@ -2673,6 +3149,10 @@
    2
   ],
   "T:putin/russia (5+ times)": [
+   0,
+   1
+  ],
+  "T:putin/russia/russian": [
    0,
    1
   ],
@@ -2744,6 +3224,10 @@
    0,
    1
   ],
+  "T:russia/russian": [
+   1,
+   1
+  ],
   "T:russia/ukraine": [
    1,
    2
@@ -2757,6 +3241,10 @@
    1
   ],
   "T:santa": [
+   0,
+   1
+  ],
+  "T:santa claus": [
    0,
    1
   ],
@@ -2816,6 +3304,10 @@
    1,
    1
   ],
+  "T:smuggled/smuggling": [
+   1,
+   1
+  ],
   "T:snap": [
    0,
    2
@@ -2837,8 +3329,8 @@
    2
   ],
   "T:space force": [
-   1,
-   1
+   2,
+   2
   ],
   "T:splunk": [
    1,
@@ -2881,16 +3373,20 @@
    1
   ],
   "T:taiwan": [
-   0,
-   5
+   1,
+   6
   ],
   "T:talarico": [
    0,
    1
   ],
   "T:tariff": [
-   3,
-   5
+   4,
+   7
+  ],
+  "T:tariff (3+ times)": [
+   1,
+   1
   ],
   "T:tariff (5+ times)": [
    1,
@@ -2942,9 +3438,17 @@
   ],
   "T:trump": [
    1,
-   8
+   9
+  ],
+  "T:trump (10+ times)": [
+   1,
+   1
   ],
   "T:trump (5+ times)": [
+   0,
+   1
+  ],
+  "T:trump account": [
    0,
    1
   ],
@@ -2953,8 +3457,8 @@
    1
   ],
   "T:ukraine": [
-   3,
-   3
+   4,
+   5
   ],
   "T:united nations": [
    0,
@@ -2962,6 +3466,10 @@
   ],
   "T:uranium": [
    0,
+   1
+  ],
+  "T:venezuela": [
+   1,
    1
   ],
   "T:vera rubin": [
@@ -2974,6 +3482,10 @@
   ],
   "T:volatility": [
    1,
+   1
+  ],
+  "T:vote/voted": [
+   0,
    1
   ],
   "T:wafer": [
@@ -3004,11 +3516,19 @@
    0,
    1
   ],
+  "T:xi (5+ times)": [
+   0,
+   1
+  ],
   "T:zelensky": [
    0,
    1
   ],
   "T:zipline": [
+   0,
+   1
+  ],
+  "T:zuckerberg": [
    0,
    1
   ],
@@ -3056,6 +3576,18 @@
    8,
    11
   ],
+  "W:what will dario amodei say minutes extended interview": [
+   5,
+   8
+  ],
+  "W:what will howard lutnick say senate hearing": [
+   9,
+   11
+  ],
+  "W:what will jd vance say americafest speech": [
+   4,
+   10
+  ],
   "W:what will jensen huang say gtc washington d c keynote": [
    0,
    12
@@ -3063,6 +3595,10 @@
   "W:what will jensen huang say senate hearing": [
    6,
    14
+  ],
+  "W:what will melania say g fostering future together": [
+   0,
+   8
   ],
   "W:what will obama say democracy forum keynote": [
    0,
@@ -3072,8 +3608,20 @@
    7,
    12
   ],
+  "W:what will trump say bilateral meeting with xi jinping": [
+   0,
+   10
+  ],
   "W:what will trump say china": [
    5,
+   10
+  ],
+  "W:what will trump say christmas eve calls service members": [
+   11,
+   15
+  ],
+  "W:what will trump say g press conference": [
+   7,
    10
   ],
   "W:what will trump say national christmas tree lighting": [
@@ -3083,6 +3631,10 @@
   "W:what will trump say news conference": [
    9,
    12
+  ],
+  "W:what will trump say norad santa calls": [
+   5,
+   13
   ],
   "W:what will trump say philippines": [
    2,
@@ -4152,6 +4704,122 @@
    1,
    1
   ],
+  "WT:what will dario amodei say minutes extended interview|ation/atory)/regul(ate#2+": [
+   1,
+   1
+  ],
+  "WT:what will dario amodei say minutes extended interview|china": [
+   1,
+   1
+  ],
+  "WT:what will dario amodei say minutes extended interview|defense/military": [
+   1,
+   1
+  ],
+  "WT:what will dario amodei say minutes extended interview|huang/jensen/nvidia": [
+   1,
+   1
+  ],
+  "WT:what will dario amodei say minutes extended interview|models)/open (source/weight": [
+   0,
+   1
+  ],
+  "WT:what will dario amodei say minutes extended interview|national security agency/nist/nsa": [
+   1,
+   1
+  ],
+  "WT:what will dario amodei say minutes extended interview|trump": [
+   0,
+   1
+  ],
+  "WT:what will dario amodei say minutes extended interview|zuckerberg": [
+   0,
+   1
+  ],
+  "WT:what will howard lutnick say senate hearing|affair/spy": [
+   0,
+   1
+  ],
+  "WT:what will howard lutnick say senate hearing|bessent/rubio": [
+   1,
+   1
+  ],
+  "WT:what will howard lutnick say senate hearing|biden": [
+   1,
+   1
+  ],
+  "WT:what will howard lutnick say senate hearing|chip (10+ times)": [
+   1,
+   1
+  ],
+  "WT:what will howard lutnick say senate hearing|i do not recall/i don't recall": [
+   0,
+   1
+  ],
+  "WT:what will howard lutnick say senate hearing|jinping/xi": [
+   1,
+   1
+  ],
+  "WT:what will howard lutnick say senate hearing|megaspeed": [
+   1,
+   1
+  ],
+  "WT:what will howard lutnick say senate hearing|smuggled/smuggling": [
+   1,
+   1
+  ],
+  "WT:what will howard lutnick say senate hearing|taiwan": [
+   1,
+   1
+  ],
+  "WT:what will howard lutnick say senate hearing|tariff": [
+   1,
+   1
+  ],
+  "WT:what will howard lutnick say senate hearing|trump (10+ times)": [
+   1,
+   1
+  ],
+  "WT:what will jd vance say americafest speech|american dream (5+ times)": [
+   0,
+   1
+  ],
+  "WT:what will jd vance say americafest speech|catholic/catholicism": [
+   0,
+   1
+  ],
+  "WT:what will jd vance say americafest speech|charlie/kirk (10+ times)": [
+   1,
+   1
+  ],
+  "WT:what will jd vance say americafest speech|china/chinese": [
+   0,
+   1
+  ],
+  "WT:what will jd vance say americafest speech|christian/christianity": [
+   1,
+   1
+  ],
+  "WT:what will jd vance say americafest speech|communism/communist": [
+   1,
+   1
+  ],
+  "WT:what will jd vance say americafest speech|faith (2+ times)": [
+   1,
+   1
+  ],
+  "WT:what will jd vance say americafest speech|family (10+ times)": [
+   0,
+   1
+  ],
+  "WT:what will jd vance say americafest speech|fraud/fraudster (2+ times)": [
+   0,
+   1
+  ],
+  "WT:what will jd vance say americafest speech|israel/israeli": [
+   0,
+   1
+  ],
   "WT:what will jensen huang say gtc washington d c keynote|401k/stock market": [
    0,
    1
@@ -4256,6 +4924,38 @@
    0,
    1
   ],
+  "WT:what will melania say g fostering future together|be best": [
+   0,
+   1
+  ],
+  "WT:what will melania say g fostering future together|beautiful": [
+   0,
+   1
+  ],
+  "WT:what will melania say g fostering future together|donald": [
+   0,
+   1
+  ],
+  "WT:what will melania say g fostering future together|foster/fostering (5+ times)": [
+   0,
+   1
+  ],
+  "WT:what will melania say g fostering future together|future (5+ times)": [
+   0,
+   1
+  ],
+  "WT:what will melania say g fostering future together|invest/investing": [
+   0,
+   1
+  ],
+  "WT:what will melania say g fostering future together|trump account": [
+   0,
+   1
+  ],
+  "WT:what will melania say g fostering future together|ukraine": [
+   0,
+   1
+  ],
   "WT:what will obama say democracy forum keynote|affordability": [
    0,
    1
@@ -4344,6 +5044,46 @@
    1,
    1
   ],
+  "WT:what will trump say bilateral meeting with xi jinping|billion/million/trillion (10+ times)": [
+   0,
+   1
+  ],
+  "WT:what will trump say bilateral meeting with xi jinping|chip/data center": [
+   0,
+   1
+  ],
+  "WT:what will trump say bilateral meeting with xi jinping|farm/farmer": [
+   0,
+   1
+  ],
+  "WT:what will trump say bilateral meeting with xi jinping|friend of mine": [
+   0,
+   1
+  ],
+  "WT:what will trump say bilateral meeting with xi jinping|huang/jensen": [
+   0,
+   1
+  ],
+  "WT:what will trump say bilateral meeting with xi jinping|japan/korea": [
+   0,
+   1
+  ],
+  "WT:what will trump say bilateral meeting with xi jinping|nuclear": [
+   0,
+   1
+  ],
+  "WT:what will trump say bilateral meeting with xi jinping|peace": [
+   0,
+   1
+  ],
+  "WT:what will trump say bilateral meeting with xi jinping|putin/russia/russian": [
+   0,
+   1
+  ],
+  "WT:what will trump say bilateral meeting with xi jinping|xi (5+ times)": [
+   0,
+   1
+  ],
   "WT:what will trump say china|artificial": [
    0,
    1
@@ -4381,6 +5121,106 @@
    1
   ],
   "WT:what will trump say china|ukraine": [
+   1,
+   1
+  ],
+  "WT:what will trump say christmas eve calls service members|b-2": [
+   1,
+   1
+  ],
+  "WT:what will trump say christmas eve calls service members|billion/million/trillion (5+ times)": [
+   1,
+   1
+  ],
+  "WT:what will trump say christmas eve calls service members|blockade": [
+   1,
+   1
+  ],
+  "WT:what will trump say christmas eve calls service members|ceasefire": [
+   1,
+   1
+  ],
+  "WT:what will trump say christmas eve calls service members|china/xi": [
+   1,
+   1
+  ],
+  "WT:what will trump say christmas eve calls service members|cuba/cuban": [
+   0,
+   1
+  ],
+  "WT:what will trump say christmas eve calls service members|epic fury/midnight hammer": [
+   1,
+   1
+  ],
+  "WT:what will trump say christmas eve calls service members|hegseth": [
+   0,
+   1
+  ],
+  "WT:what will trump say christmas eve calls service members|hormuz": [
+   0,
+   1
+  ],
+  "WT:what will trump say christmas eve calls service members|iran/iranian": [
+   1,
+   1
+  ],
+  "WT:what will trump say christmas eve calls service members|israel": [
+   0,
+   1
+  ],
+  "WT:what will trump say christmas eve calls service members|russia/russian": [
+   1,
+   1
+  ],
+  "WT:what will trump say christmas eve calls service members|space force": [
+   1,
+   1
+  ],
+  "WT:what will trump say christmas eve calls service members|ukraine": [
+   1,
+   1
+  ],
+  "WT:what will trump say christmas eve calls service members|venezuela": [
+   1,
+   1
+  ],
+  "WT:what will trump say g press conference|canada": [
+   1,
+   1
+  ],
+  "WT:what will trump say g press conference|china/xi (5+ times)": [
+   1,
+   1
+  ],
+  "WT:what will trump say g press conference|drone": [
+   0,
+   1
+  ],
+  "WT:what will trump say g press conference|european union": [
+   1,
+   1
+  ],
+  "WT:what will trump say g press conference|farm/farmer": [
+   0,
+   1
+  ],
+  "WT:what will trump say g press conference|iran": [
+   1,
+   1
+  ],
+  "WT:what will trump say g press conference|israel": [
+   0,
+   1
+  ],
+  "WT:what will trump say g press conference|japan/korea": [
+   1,
+   1
+  ],
+  "WT:what will trump say g press conference|manufacturing": [
+   1,
+   1
+  ],
+  "WT:what will trump say g press conference|tariff (3+ times)": [
    1,
    1
   ],
@@ -4469,6 +5309,58 @@
    1
   ],
   "WT:what will trump say news conference|world war": [
+   0,
+   1
+  ],
+  "WT:what will trump say norad santa calls|canada": [
+   0,
+   1
+  ],
+  "WT:what will trump say norad santa calls|chimney": [
+   1,
+   1
+  ],
+  "WT:what will trump say norad santa calls|country (3+ times)": [
+   1,
+   1
+  ],
+  "WT:what will trump say norad santa calls|cuba/cuban": [
+   1,
+   1
+  ],
+  "WT:what will trump say norad santa calls|iq": [
+   0,
+   1
+  ],
+  "WT:what will trump say norad santa calls|iran": [
+   1,
+   1
+  ],
+  "WT:what will trump say norad santa calls|landslide": [
+   0,
+   1
+  ],
+  "WT:what will trump say norad santa calls|love (4+ times)": [
+   1,
+   1
+  ],
+  "WT:what will trump say norad santa calls|movie/star": [
+   0,
+   1
+  ],
+  "WT:what will trump say norad santa calls|norway/slovakia": [
+   0,
+   1
+  ],
+  "WT:what will trump say norad santa calls|santa claus": [
+   0,
+   1
+  ],
+  "WT:what will trump say norad santa calls|tariff": [
+   0,
+   1
+  ],
+  "WT:what will trump say norad santa calls|vote/voted": [
    0,
    1
   ],
@@ -5145,6 +6037,17 @@
   "7550188": 1796360340,
   "7550189": 1796360340,
   "7550190": 1796360340,
+  "7659722": 1797569940,
+  "7659723": 1797569940,
+  "7659724": 1797569940,
+  "7659725": 1797569940,
+  "7659726": 1797569940,
+  "7659727": 1797569940,
+  "7659728": 1797569940,
+  "7659729": 1797569940,
+  "7659730": 1797569940,
+  "7659731": 1797569940,
+  "7659732": 1797569940,
   "7660557": 1796844900,
   "7660558": 1796844900,
   "7660559": 1796844900,
@@ -5155,7 +6058,81 @@
   "7660564": 1796844900,
   "7660565": 1796844900,
   "7660566": 1796844900,
-  "7692578": 1796844900
+  "7692578": 1796844900,
+  "7726257": 1797397140,
+  "7726258": 1797397140,
+  "7726259": 1797397140,
+  "7726260": 1797397140,
+  "7726261": 1797397140,
+  "7726262": 1797397140,
+  "7726263": 1797397140,
+  "7726264": 1797397140,
+  "7754081": 1797397140,
+  "7754082": 1797397140,
+  "7754083": 1797397140,
+  "7754084": 1797397140,
+  "7754085": 1797397140,
+  "7754086": 1797397140,
+  "7754087": 1797397140,
+  "7754088": 1797397140,
+  "7754089": 1797397140,
+  "7754090": 1797397140,
+  "7755642": 1797206400,
+  "7755643": 1797206400,
+  "7755644": 1797206400,
+  "7755645": 1797206400,
+  "7755646": 1797206400,
+  "7755647": 1797206400,
+  "7755648": 1797206400,
+  "7755649": 1797206400,
+  "7777239": 1797397140,
+  "7777240": 1797397140,
+  "7777241": 1797397140,
+  "7777242": 1797397140,
+  "7777243": 1797397140,
+  "7777244": 1797397140,
+  "7777245": 1797397140,
+  "7777246": 1797397140,
+  "7777247": 1797397140,
+  "7777248": 1797397140,
+  "7881659": 1797829140,
+  "7881661": 1797829140,
+  "7881662": 1797829140,
+  "7881663": 1797829140,
+  "7881664": 1797829140,
+  "7881665": 1797829140,
+  "7881666": 1797829140,
+  "7881667": 1797829140,
+  "7881668": 1797829140,
+  "7881669": 1797829140,
+  "7988636": 1798174740,
+  "7988637": 1798174740,
+  "7988638": 1798174740,
+  "7988639": 1798174740,
+  "7988640": 1798174740,
+  "7988641": 1798174740,
+  "7988642": 1798174740,
+  "7988643": 1798174740,
+  "7988644": 1798174740,
+  "7988645": 1798174740,
+  "7988646": 1798174740,
+  "7988647": 1798174740,
+  "7988648": 1798174740,
+  "7988649": 1798174740,
+  "7988650": 1798174740,
+  "7988651": 1798174740,
+  "7988652": 1798174740,
+  "7988653": 1798174740,
+  "7988654": 1798174740,
+  "7988655": 1798174740,
+  "7988656": 1798174740,
+  "7988657": 1798174740,
+  "7988658": 1798174740,
+  "7988659": 1798174740,
+  "7988660": 1798174740,
+  "7988661": 1798174740,
+  "7988662": 1798174740,
+  "7988663": 1798174740
  },
- "synced": 1797067107
+ "synced": 1798270694
 }

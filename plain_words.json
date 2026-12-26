@@ -158,6 +158,13 @@
       "loses": "He doesn't say it and the bet is lost. Cheap words lose more often than they win, so expect dry spells.",
       "status": "New since 16 Nov. The history looked good on two sites, but it hasn't been tested live yet. About 20 bets a month."
     },
+    "openrouter_week": {
+      "say": "Bets on which AI company gets used most on OpenRouter (a big site that sells access to AI models) that week, on Kalshi. On the first day of each week it buys $10 of Yes on every 'Anthropic / OpenAI / Google ... above X%' rung that costs between 15c and 85c.",
+      "example": "'OpenAI above 18% this week?' sells at 25c on Monday. The bot buys 40 shares for $10. If OpenAI ends the week above 18%, it gets $40.00: about $30 won. If not, the $10 is gone.",
+      "wins": "Labs end the week a bit higher than the price guessed. A few cheap wins pay for many losses.",
+      "loses": "The shares end lower than hoped. All rungs of one company win or lose together, so a whole week can go bad at once.",
+      "status": "New since 22 Dec. Made money in 8 of 11 old weeks and 3 of 4 fresh ones, but one more fresh week lost $157, so it could be luck. About 20 bets a week; results come up to a week after the market closes."
+    },
     "tennis_set_w": {
       "say": "Women's pro tennis on Kalshi. Right after a player wins the first set, if she still costs between 50c and 80c, it buys $25 of her to win the match.",
       "example": "A player wins set 1 by 6-4 and someone sells her at 63c. The bot buys 39 shares for about $25. If she wins the match it gets $39.00: about $14 won. If she loses, the $25 is gone.",
@@ -171,6 +178,13 @@
       "wins": "The set winner goes on to win the match.",
       "loses": "The other player comes back. In the history the men's matches only broke even, so this one is here to compare with the women-only version.",
       "status": "New since 23 Nov, not tested live yet. It never pays more than the price it saw; if the price has moved up, it skips the bet. About 10 to 17 bets a day when the tours are playing, each done in about an hour."
+    },
+    "pump_wait": {
+      "say": "Every evening on Kalshi you can bet on tomorrow's average US pump price. Late at night, when the answer is nearly settled, it offers to buy the likely side a little cheaper and waits for someone who wants their money back early.",
+      "example": "Gas is about $3.00 and the question is 'above $2.97 tomorrow?'. The best offer to buy Yes is 93c. The bot offers 94c. If someone sells to it and the price prints at $2.99, it gets $1.00: a 6c win.",
+      "wins": "Someone sells to it cheaply and the pump price moves about as usual.",
+      "loses": "The pump price jumps, stalls or gets printed late (94c gone). Several bets can lose on the same night.",
+      "status": "New, not tested live yet. In the history it made about $2 a day lately on $300. A bad night cost about $50."
     },
     "kalshi_patient": {
       "say": "On Kalshi, instead of paying the full price for a near-sure thing, it puts in a slightly lower offer and waits an hour, hoping someone in a hurry sells to it.",
@@ -211,6 +225,13 @@
       "example": "Bitcoin started the 15 minutes at $63,400. With 8 minutes left it is $200 clear, enough for this one but not for the real bot. We offer 92c for Yes. Bitcoin stays above: the $0.92 pays $1.00.",
       "wins": "The coin stays on the winning side to the end, which it usually does once it has some room.",
       "loses": "The coin swings back across the start price before the close. One loss eats about 10-30 wins, and with the lower bar and the longer wait there will be several losses a day.",
+      "group": "kcmaker"
+    },
+    "kc_maker_jump": {
+      "say": "The real Kalshi crypto bot's bet with a smarter safety bar. The real bot asks how much the coin moved in the last hour. This one also looks at the last 10 minutes and uses whichever was jumpier, so a calm hour can't make a bet look safe when the price has just started jumping.",
+      "example": "Bitcoin started the 15 minutes at $63,400. With 3 minutes left it is $200 clear. The last hour was calm, so the real bot bids. But the last 10 minutes were wild, so this card skips it.",
+      "wins": "The coin stays on the winning side to the end, which it almost always does when it is that far clear.",
+      "loses": "The coin swings back across the start price in the last minutes. One loss eats about 100 wins or more.",
       "group": "kcmaker"
     },
     "kc_maker_mid": {
@@ -260,13 +281,6 @@
       "example": "Gold started the 15 minutes at $2,650.00. With 3 minutes left it is at $2,652.40, far clear for gold. We offer 98c for Yes. Gold stays above: the $0.98 pays $1.00. The same setup on palladium: this card sits it out.",
       "wins": "The price stays on the winning side to the end, which it almost always does when it is that far clear.",
       "loses": "The price swings back to or across the start price before the close. One loss eats about 50 wins.",
-      "group": "kcmaker"
-    },
-    "kc_maker_real_no98": {
-      "say": "The real Kalshi crypto bot's exact bet, looking just as fast (every 15 seconds), but it never bids at 98c to under 99c. Since 23 Nov the real bot's 98-99c bids came out about even while every other price made money. This card tests whether leaving them out really helps.",
-      "example": "Ethereum started the 15 minutes at $3,100. With 3 minutes left it is $25 clear, far enough. The best bid is 98.2c: the real bot offers 98.3c, this card sits it out. At 99.4c both bid.",
-      "wins": "The coin stays on the winning side to the end, which it almost always does when it is that far clear.",
-      "loses": "The coin swings back across the start price before the close. One loss eats about 50-100 wins.",
       "group": "kcmaker"
     },
     "kc_maker_fxmetal_core": {
@@ -420,6 +434,8 @@
     "kraken_strongweak": {"say": "Every Monday it looks at Kraken's smaller coins. It bets that the 5 that rose most in the last month keep doing better than the 5 that fell most. It bets up on the strong ones and down on the weak ones, so it doesn't matter if all coins rise or fall together. Fake money, no account.", "example": "Coin A rose a lot last month, coin B fell a lot. It puts $20 on A going up and $20 on B going down. A week later A is up a bit and B is down a bit more: both bets win a little.", "wins": "Strong coins stay stronger than weak coins for another week.", "loses": "The fallen coins bounce back hard, or a strong coin suddenly drops. A bad week costs about $20 to $35 of the $200.", "status": "Started 7 Dec 2026. Untested live. In the history test it made about 15c a day on $200, and the exam said: ahead, but could be luck. Needs 2 to 3 months."},
     "kraken_crashday": {"say": "When a coin on Kraken has a crash day, falling three times more than its normal day, it bets that the coin comes back up a bit over the next 3 days. Fake money, no account.", "example": "A coin normally moves $2 in a day. Today it fell $7. The bot puts $40 on it going up and holds for 3 days. It bounces $3: a small win.", "wins": "The crash was a panic and the coin bounces.", "loses": "The crash was real news and the coin keeps falling. It bets on few days, and a couple of lucky weeks made most of its history profit.", "status": "Started 7 Dec 2026. Untested live. History test: ahead, but could be luck."},
     "kraken_newlist": {"say": "When Kraken adds a brand-new coin, it bets that the coin slides in its first two weeks, once the first excitement is over. Fake money, no account.", "example": "A new coin starts trading on Monday. On Wednesday the bot puts $40 on it going down and holds for 14 days. The coin falls from $1.00 to $0.80: the bet wins $8.", "wins": "New coins fade after the launch hype, as they have since 2025.", "loses": "A new coin takes off. A coin that doubles costs the whole $40, and one that triples costs more than the bet.", "status": "Started 7 Dec 2026. A hunch found by looking, not a tested result: it lost in 2023-24 and won since 2025. Only a handful of bets a year."},
-    "btc5_seller": {"say": "On Polymarket's 5-minute Bitcoin bets (\"will Bitcoin be up in 5 minutes?\"), it plays the shop instead of the customer: it waits for buyers on both sides, but only at prices clearly better than Bitcoin's own move says is fair. Fake money, it only listens.", "example": "Bitcoin is flat, so Up is worth about 50c. Someone wants Up right now and pays 58c to our waiting offer. We now hold Down at 42c. Bitcoin ends down: we get $1.00, a 58c win. It ends up: the 42c is gone.", "wins": "Buyers in a hurry pay us more than the bet is worth, again and again, and it evens out to a small profit.", "loses": "Bitcoin jumps and a faster trader grabs our old price before we can pull it. Then we hold the losing side.", "status": "Started 9 Dec 2026. Untested live. History re-check on 11 unseen days: looks real, but 3 days made almost all of it."}
+    "btc5_avg": {"say": "The same shop as btc5_seller, with one thing put right. These 5-minute bets are not decided by one last Bitcoin price but by the average price over the last 60 seconds. This one knows that when it works out what is fair. Fake money, it only listens.", "example": "50 seconds of the last minute have been well above the start price, then Bitcoin dips. The old card thinks Down is likely now. This one knows the average is almost locked in, so Up is still nearly sure, and it asks a price that fits.", "wins": "Buyers in a hurry pay us more than the bet is worth, again and again, and it evens out to a small profit.", "loses": "Bitcoin jumps and a faster trader grabs our old price before we can pull it. Then we hold the losing side.", "status": "Started 25 Dec 2026. Untested live. In the recordings it was ahead on all 11 check days (28 Nov-8 Dec) and on 11 of 15 days after that, but it lost on the last four, 20-23 Dec."},
+    "btc5_seller": {"say": "On Polymarket's 5-minute Bitcoin bets (\"will Bitcoin be up in 5 minutes?\"), it plays the shop instead of the customer: it waits for buyers on both sides, but only at prices clearly better than Bitcoin's own move says is fair. Fake money, it only listens.", "example": "Bitcoin is flat, so Up is worth about 50c. Someone wants Up right now and pays 58c to our waiting offer. We now hold Down at 42c. Bitcoin ends down: we get $1.00, a 58c win. It ends up: the 42c is gone.", "wins": "Buyers in a hurry pay us more than the bet is worth, again and again, and it evens out to a small profit.", "loses": "Bitcoin jumps and a faster trader grabs our old price before we can pull it. Then we hold the losing side.", "status": "Started 9 Dec 2026. Untested live. History re-check on 11 unseen days: looks real, but 3 days made almost all of it."},
+    "sport_bid": {"say": "Before big sports games (NBA, NHL, NFL, college, tennis) both Kalshi and Polymarket sell bets on who wins. Kalshi usually moves first and Polymarket follows a minute later. So it waits on Polymarket with an offer to buy 1c cheaper than Kalshi's price, and when someone sells to it in a quick dip, it holds the bet to the end of the game. Fake money, it only listens.", "example": "Kalshi has the Lakers at 60c. Someone on Polymarket sells Lakers at 58c in a hurry, through our 59c offer. We hold Lakers at 59c for $10. The Lakers win: we get about $16.95. They lose: the $10 is gone.", "wins": "Polymarket's quick dips keep coming back to Kalshi's price, so on average we buy a bit too cheap.", "loses": "The dip on Polymarket was real news that Kalshi hadn't priced yet, or other offers stood in front of ours and we only got filled when the price kept falling.", "status": "Started 14 Dec 2026, Jan: \"Go\". Untested live. History 4 Oct-13 Dec: +$8.70 per $100 on 676 games, \"Ahead, but could be luck\". Scored a day late from public prices. First real look about 4 Jan."}
   }
 }

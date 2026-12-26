@@ -70,20 +70,24 @@ def prep(paths):
     os.makedirs(CACHE, exist_ok=True)
     for p in sorted(paths):
         day = os.path.basename(p).split("-")[1][:8]
+        coin = os.environ.get("MAKER5M_COIN", "btc")    # btc (Binance "bn" feed) or eth / sol (the box's "ax" feed, s = ETH / SOL)
         bn, wins, res = [], collections.defaultdict(lambda: {"bk": [], "tr": []}), {}
         op = gzip.open if p.endswith(".gz") else open
         with op(p, "rt") as fh:
             for line in fh:
-                if line.startswith(('{"k":"c', '{"k":"a', '{"k":"k', '{"k":"b', '{"k":"p')) and not line.startswith(('{"k":"bn"', '{"k":"bk"')):
+                keep = ('{"k":"bn"', '{"k":"bk"') if coin == "btc" else ('{"k":"ax"', '{"k":"bk"')
+                if line.startswith(('{"k":"c', '{"k":"a', '{"k":"k', '{"k":"b', '{"k":"p')) and not line.startswith(keep):
                     continue
                 try:
                     o = json.loads(line)
                 except ValueError:
                     continue
                 k = o.get("k")
-                if k == "bn":
+                if k == "bn" and coin == "btc" or k == "ax" and coin != "btc" and str(o.get("s", "")).lower() == coin:
                     bn.append((o["r"], o["p"]))
-                elif k in ("bk", "tr", "res") and o.get("c", "btc") != "btc":
+                elif k in ("bn", "ax"):
+                    continue
+                elif k in ("bk", "tr", "res") and o.get("c", "btc") != coin:
                     continue
                 elif k == "bk" and o.get("o") == "Up":
                     wins[o["w"]]["bk"].append((o["r"], o.get("bb"), o.get("bs") or 0.0, o.get("ba"), o.get("as") or 0.0))
@@ -147,6 +151,42 @@ def window_fair(bn_t, bn_p, w):
         if not s or left <= 1:
             return None
         return norm_cdf(math.log(s / s0) / (sig * math.sqrt(left)))
+    return fair_up
+
+
+def window_fair_avg(bn_t, bn_p, w):
+    """Like window_fair, for how the rounds really settle since 14 Aug 2026: the average price of the last 60 s of the
+    round against the average of the 60 s before it. In the last minute the seconds already gone are known.
+    Report backtest/btc5_avg.md."""
+    def price_at(r):
+        i = bisect.bisect_right(bn_t, r) - 1
+        return bn_p[i] if i >= 0 else None
+    pre = [price_at((w - k) * 1000) for k in range(60)]
+    if None in pre:
+        return None
+    a0 = sum(pre) / 60
+    hist = [price_at((w - k) * 1000) for k in range(0, 901, 5)]
+    rets = [math.log(hist[i] / hist[i + 1]) for i in range(len(hist) - 1) if hist[i] and hist[i + 1]]
+    if len(rets) < 100:
+        return None
+    sig = statistics.pstdev(rets) / math.sqrt(5)
+    if sig <= 0:
+        return None
+    known = [0.0]                     # sum of the last minute's first k seconds (only used once they have passed)
+    for k in range(1, 61):
+        known.append(known[-1] + price_at((w + WIN - 60 + k) * 1000))
+
+    def fair_up(r, s=None):
+        s = s or price_at(r)
+        left = (w + WIN) - r / 1000
+        if not s or left <= 1:
+            return None
+        if left >= 60:
+            m, sd = s, sig * math.sqrt(left - 40)       # an average over the last 60 s swings like 40 s less
+        else:
+            k = int(60 - left)
+            m, sd = (known[k] + s * (60 - k)) / 60, sig * (left / 60) * math.sqrt(left / 3)
+        return norm_cdf(math.log(m / a0) / sd)
     return fair_up
 
 
@@ -282,7 +322,8 @@ def replay(win, w, up_won, fair_up, bn_t, bn_p, delay=250, rule="plain", size=5.
     return out
 
 
-def run_all(days, delay, rule, **kw):
+def run_all(days, delay, rule, fair=None, **kw):
+    """fair = the fair price to use (default window_fair; window_fair_avg = the 60-second average)."""
     per_win = []
     for day, d in sorted(days.items()):
         bn_t = [x[0] for x in d["bn"]]
@@ -290,7 +331,7 @@ def run_all(days, delay, rule, **kw):
         for w, win in sorted(d["wins"].items()):
             if w not in d["res"] or not win["bk"]:
                 continue
-            fu = window_fair(bn_t, bn_p, w)
+            fu = (fair or window_fair)(bn_t, bn_p, w)
             if fu is None:
                 continue
             f = replay(win, w, d["res"][w], fu, bn_t, bn_p, delay=delay, rule=rule, **kw)

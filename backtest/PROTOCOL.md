@@ -37,6 +37,7 @@ strategy doesn't beat those twins, the "edge" is in the band or the exits, not t
    **2026-12-21** the `btholdout` probe scores the pre-registered tests below, once (it refreshes the
    cache first). Its log is committed as `backtest/holdout.md`; once that file exists, `btholdout` refuses to run again. No rule changes between now and then for these tests, and don't rerun `calib.py` or `backtest.py` slices about
    mention markets or panic fades on data past 2026-11-10 before then (those tools don't hold the holdout back).
+   **Used 2026-12-22 02:18 UTC** (`holdout21.py score`, all seven rules once): result and notes in `backtest/holdout.md`.
 
 ## 5. Pre-registered holdout tests (fixed now)
 
@@ -74,6 +75,10 @@ Written before the result, from `backtest/kcdepth.md` (probe `btkcdepth`, run 42
   really sold at our price (after the queue) or below. Bets closed before the fix were counted the old, kinder way,
   so at scoring time **every** closed bet is re-scored on its real trade tape with the fixed rule (probe
   `big_kalshi`, the "$10" row), and that number is the one compared with +$0.22. Pass bar unchanged.
+
+- **Result (written down 2026-12-22): PASS.** The 2,500th closed bet came in on 1 Dec 02:17 UTC: 14 lost, +$118.02,
+  **+$0.48 per $100**. The official tape re-score was not run, but it can't change the pass: only 119 bets closed before
+  the fill fix, and with all their wins counted as $0 it is still +$0.43. Bets 2,501-4,648 (to 21 Dec): 19 lost, -$1.72.
 
 ## 5c. Pre-registered live test: paper combo quoter (fixed 2026-11-11, Jan's OK)
 

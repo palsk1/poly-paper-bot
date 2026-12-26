@@ -600,14 +600,20 @@ def kraken_rows():
 
 # ---------------------------------------------------------------- Bitcoin 5-minute seller (Jan, 9 Dec: "Yes to bitcoin")
 BTC5_POT = 100.0
+NOTE_AVG = "History, paper fills: ahead on all 11 check days (28 Nov-8 Dec, +$1,621), then +$1,034 on 9-23 Dec, but the last four of those days lost $213 together."
 
 
 def btc5_rows():
     """Paper card btc5_seller (state/btc5_seller.json, written once a day by `btc5seller.py paper` from the speed box's
-    own recordings). One bet = one 5-minute window that traded. Listen only, nothing is sent to Polymarket."""
+    own recordings) and its twin btc5_avg (Jan, 25 Dec: "Both"; same rule, fair price on the 60-second average).
+    One bet = one 5-minute window that traded. Listen only, nothing is sent to Polymarket."""
+    return _btc5_row("btc5_seller") + _btc5_row("btc5_avg")
+
+
+def _btc5_row(card):
     try:
         import btc5seller as b5
-        st = b5.load()
+        st = b5.load(card)
     except Exception as e:
         print(f"dashboard: Bitcoin seller card not read ({e})")
         return []
@@ -630,11 +636,53 @@ def btc5_rows():
              "It can't know if someone else's offer stood in front of ours, so treat it as a best case until a real test.",
              f"Each 5-minute round counts as a ${b5.ROUND_BANK:.0f} bet, the most it can have out in one round. "
              f"Money really out so far: ${t['cost']:,.2f} in all, ${t['per100']:+.2f} per $100 of that.",
-             "The 8 Dec history check said \"Looks real\", but 3 of 11 days made almost all the money."]
+             "The 8 Dec history check said \"Looks real\", but 3 of 11 days made almost all the money."
+             if card == "btc5_seller" else NOTE_AVG]
+    if card == "btc5_avg":
+        return [ext_row(card, "Bitcoin 5-minute seller, 60-second average (practice, listens only, no account): the same rule as "
+                        "btc5_seller, but its fair price knows that these bets end on Bitcoin's average price over the last "
+                        "60 seconds, not on one last price. Fixed rule, not to be changed.",
+                        bets, BTC5_POT, extra=extra, notes=notes, recent=recent)]
     return [ext_row("btc5_seller", "Bitcoin 5-minute seller (practice, listens only, no account): on Polymarket's Bitcoin "
                     "5-minute bets it waits as the seller on both sides, 5 shares at a time, but only at prices at least 4c "
                     "better than Bitcoin's own price says is fair, and holds to the end. Fixed rule, not to be changed.",
                     bets, BTC5_POT, extra=extra, notes=notes, recent=recent)]
+
+
+# ---------------------------------------------------------------- pre-game sports bid (Jan, 14 Dec: "Go")
+def sportbid_rows():
+    """Paper card sport_bid (state/sport_bid.json, written once a day by `sportbid.py paper` from both sites' public
+    price history). One bet = one game (its bids win and lose together). Listen only, nothing is sent anywhere."""
+    try:
+        import sportbid as sb
+        st = sb.load()
+    except Exception as e:
+        print(f"dashboard: sports bid card not read ({e})")
+        return []
+    if not st.get("games"):
+        return []
+    t = sb.totals(st)
+    real = sb.bets(st)
+    recent = []
+    for g in sorted(st["games"].values(), key=lambda g: -g["start"]):
+        for b in g["bets"]:
+            if len(recent) >= 12:
+                break
+            name = g["team"] if b["side"] == "yes" else f"against {g['team']}"
+            recent.append({"t": f"{g['lg'].upper()}: {name}", "o": "", "e": None, "x": None, "pnl": r2(b["pnl"]), "c": r2(b["cost"]),
+                           "n": None, "why": f"bid {b['px']}c, {b['below']:.0f} of our {b['ours']:.0f} shares traded under it, held to the end",
+                           "at": iso_s(b["t"])[:16]})
+    extra = [[f"{t['games']:,}", "games watched on both sites"], [f"{t['bids']:,}", "bids that someone traded through"],
+             [f"{t['full']:,}", "of those, enough shares traded to fill our whole $10"],
+             [f"${t['pnl_best']:+.2f}", f"best case, if every bid had been filled whole (${t['per100_best']:+.2f} per $100)"]]
+    notes = ["Scored the day after, from both sites' public price history. A bid only counts for the part that real "
+             "sellers traded under our price in that minute, so this is fairer than the history test, but it still "
+             "can't know if other bids stood in front of ours.",
+             "History 4 Oct-13 Dec: +$8.70 per $100 on 676 games, \"Ahead, but could be luck\". First real look about 4 Jan."]
+    return [ext_row("sport_bid", "Pre-game sports bid (practice, listens only, no account): before NBA, NHL, NFL, college "
+                    "and tennis games, it waits on Polymarket with a buy offer 1c under Kalshi's price, on either team, "
+                    "$10 a bid, held to the end. Fixed rule, not to be changed.",
+                    real, sb.POT, extra=extra, notes=notes, recent=recent)]
 
 
 # ---------------------------------------------------------------- the two REAL-MONEY bots (live/, Jan's server)
@@ -922,6 +970,8 @@ def safety_bar(tc):
             checks.append(f"{f(ku)} on Binance moved onto Kalshi's price")
     if r.get("min_kalshi_z") is not None:
         checks.append(f"{f(r['min_kalshi_z'])} on Kalshi's own price")
+    if r.get("min_jump_z") is not None:
+        checks.append(f"{f(r['min_jump_z'])} on Binance, both on its own price and moved onto Kalshi's, where a usual move is the bigger of the last {r.get('jump_minutes', 10)} minutes' and the last hour's")
     if r.get("min_wx_z") is not None:
         src = "the thermometer feed, about 2.5 min old" if r.get("wx_src", "feed") == "feed" else "Kalshi's finished number, 5-6 min old"
         bar = f"Safety bar: the temperature ({src}) must be {f(r['min_wx_z'])} usual moves away from the line."
@@ -933,8 +983,7 @@ def safety_bar(tc):
     lvl = round(float(r.get("level", 0.95)) * 100)
     verb = "Buys now" if r.get("kind") == "take" else "Bids"
     when = f" with {hi:g} to {lo:g} min left" if lo is not None and hi is not None else ""
-    skip = "".join(f" Never bids at {round(lo * 100):d}c to under {round(hi * 100):d}c." for lo, hi in r.get("skip_prices", []))
-    return f"{bar} {verb} at {lvl}c+{when}.{skip}"
+    return f"{bar} {verb} at {lvl}c+{when}."
 
 
 def plain_words(rows):
@@ -1015,7 +1064,7 @@ def build(offline=False):
             quoter = {k: v for k, v in json.load(fh).items() if k != "leg_results"}
     except (OSError, ValueError):
         quoter = None
-    ext = [r for r in [combo_row(quoter), combo_legs_row(quoter), combo_pulled_row(quoter), combo_pot_row(quoter), combo_pre_row(quoter)] + kfast_rows() + kraken_rows() + btc5_rows() if r]
+    ext = [r for r in [combo_row(quoter), combo_legs_row(quoter), combo_pulled_row(quoter), combo_pot_row(quoter), combo_pre_row(quoter)] + kfast_rows() + kraken_rows() + btc5_rows() + sportbid_rows() if r]
     order = bot.ranked(stats)
     rows += ext
     plain_words(rows)
@@ -1033,6 +1082,35 @@ def build(offline=False):
             "repo": "https://github.com/palsk1/poly-paper-bot"}
     with open(os.path.join(bot.ROOT, "dashboard.html")) as fh:
         page = fh.read()
+    try:
+        from research.kalshi_filters.cards import render as filter_cards
+        comparison = filter_cards(tracks.get("kc_filter_reference"), os.path.join(bot.STATE, "events.jsonl"))
+    except Exception as exc:
+        print(f"dashboard: paper filter comparison unavailable ({type(exc).__name__})")
+        comparison = '<p class="note">Paper comparison pending a complete order log. No results counted.</p>'
+    page = page.replace("<!--KALSHI_FILTERS-->", comparison)
+    try:
+        from research.btc_eth_15m.cards import render
+        pricing = render()
+    except Exception as exc:
+        print(f"dashboard: BTC/ETH paper data unavailable ({exc})")
+        pricing = '<p class="note">Paper results unavailable. Check the latest daily run.</p>'
+    page = page.replace("<!--PRICING-->", pricing)
+    try:
+        from research.btc60.card import render as last_minute
+        btc60 = last_minute()
+    except Exception as exc:
+        print(f"dashboard: BTC last-minute paper data unavailable ({exc})")
+        btc60 = '<p class="note">BTC last-minute paper data unavailable. Check the daily run.</p>'
+    page = page.replace("<!--LAST_MINUTE-->", btc60)
+    for key, method in [("PAPER_SNAPSHOT", "preview"), ("POLY_DOWN", "render")]:
+        try:
+            from research.poly_down import card as down_card
+            content = getattr(down_card, method)()
+        except Exception as exc:
+            print(f"dashboard: paper panel {key} unavailable ({exc})")
+            content = '<p class="note">Paper data unavailable. Check the latest run.</p>'
+        page = page.replace("<!--"+key+"-->", content)
     blob = json.dumps(data, separators=(",", ":")).replace("</", "<\\/")
     os.makedirs(OUT, exist_ok=True)
     with open(os.path.join(OUT, "index.html"), "w") as fh:

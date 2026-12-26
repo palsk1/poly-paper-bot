@@ -75,14 +75,6 @@
       "rules": "kc_maker_fxmetal_core",
       "fast_only": true
     },
-    "kc_maker_real_no98": {
-      "label": "The real Kalshi crypto bot's exact rule and looking speed (every 15 s), but it never bids at 98c to under 99c (12 Dec, Jan: 'Sure'). Since 23 Nov the real bot's 98-99c bids were about even (403 bids, 4 lost, -$1.41) while every other price made money. Found by looking, so this card is the test: compare with the real bot for 1-2 weeks before any change there. Bids come only from the fast loop (kfxfast.py). $100 paper",
-      "start_cash": 100,
-      "refill": true,
-      "source": "kmaker",
-      "rules": "kc_maker_real_no98",
-      "fast_only": true
-    },
     "kc_take_natgas": {
       "label": "Natural gas, buy now (7 Dec, Jan: 'All three'): Kalshi's 15-minute natural gas rounds. From 6 minutes to 1 minute before the end, when the winning side's best bid is 85c or more and Kalshi's own number is 1.5+ usual moves past the start price, it BUYS about $10 from the sellers really in the book (at most 99c, at most 1c above the cheapest seller) and pays Kalshi's fee. No waiting in line, so every bet is filled. Looks every 15 seconds (fast loop only). History: 2,617 bets, 78 lost, +$2.88 a day at $10; on the fresh half +$2.10 a day, 'Ahead, but could be luck', found by looking through 840 settings (backtest/kstocks.md). $100 paper",
       "start_cash": 100,
@@ -141,6 +133,14 @@
       "refill": true,
       "source": "kmaker",
       "rules": "kc_maker_safe_usd_10m",
+      "fast_only": true
+    },
+    "kc_maker_jump": {
+      "label": "The real Kalshi crypto bot's bid with a safety bar that notices when the price has just started jumping (24 Dec, Jan's ok): same 7 coins, one tick in front of the best bid on the winning side, 95c+, last 0.75-5.5 minutes, $10, 15-second looks, but a 'usual move' is the bigger of the last 10 minutes' and the last hour's (the real bot uses only the last hour) and the bar is 1.8 instead of 2.0 / 2.3. Replay Jul-Dec: about $1.36 a day more than the real rule at $6 bids and ahead of it in all four periods, but picked from about 60 versions after seeing December, so this card is the test (backtest/kjump.md). Bids come only from the fast loop (kfxfast.py). Compare with the real bot and kc_maker_safe_usd. $100 paper",
+      "start_cash": 100,
+      "refill": true,
+      "source": "kmaker",
+      "rules": "kc_maker_jump",
       "fast_only": true
     },
     "kc_maker_mid_10m_fast": {
@@ -322,6 +322,12 @@
       "source": "ktrump",
       "rules": "trump_week_k"
     },
+    "openrouter_week": {
+      "label": "UNTESTED (added 2026-12-22, Jan: 'Yes, paper card'). Which AI lab gets used most on OpenRouter, on Kalshi: Kalshi's weekly 'Anthropic / OpenAI / Google / DeepSeek ... market share this week? Above X%' ladders. On the first day of the week (144+ hours before the close), every rung whose real Yes offer is 15-85c with at most 15c between buy and sell: buys about $10 of Yes and holds to the result. History +$40.36 per $100 on 239 bets (11 weeks, found by looking); written-down re-check on 4 fresh weeks +$167.59 on 89 bets, 3 of 4 weeks ahead, but about $0 counting one more unseen week (backtest/aim_use.md). Real order-book fills. $500 paper, no refills",
+      "start_cash": 500,
+      "source": "kshare",
+      "rules": "openrouter_week"
+    },
     "tennis_set_w": {
       "label": "UNTESTED (added 2026-11-23). Tennis, women's main tour, on Kalshi: when a player has just won the first set and still costs 50c to under 80c, buys up to $25 of her and holds to the end of the match. Looks once per match, right after set 1. History: +$6.96 per $100 on 1,402 bets, about 7 in 10 win; found by looking, and it only works at the price shown, not 2c higher (backtest/tennis.md). Real order-book fills. $300 paper, no refills",
       "start_cash": 300,
@@ -340,6 +346,12 @@
       "refill": true,
       "source": "econ",
       "rules": "econ_fav"
+    },
+    "pump_wait": {
+      "label": "UNTESTED, added 2026-12-24. Pump prices, waiting late: Kalshi's ladders on the US average gas and diesel price (AAA) stop trading at 23:59 New York time and the number is printed about 4 hours later. At 9, 10 and 11 pm New York it leaves a free waiting order on every rung whose likely side stands at 85c to under 98c, 1c in front of the best buy order when there is room. Counts only contracts really sold to it on Kalshi's trade list. Held to the result. History: +$4.57 per $100 on 298 nights, sealed nights +$5.54; about $2 a day lately (backtest/gaps/killg.md). $300 paper, no refills",
+      "start_cash": 300,
+      "source": "kpump",
+      "rules": "pump_wait"
     },
     "kalshi_patient": {
       "label": "UNTESTED, added 2026-11-12. Kalshi patient buyer on the nearly-sure side: once an hour, where the likely side's best buy order is at 90-97c with a 2c+ gap to the asking price, it leaves a $10 buy order 1c above the best one for about an hour. Sports only before the game, no 15-minute crypto. Counts only contracts really sold to it on Kalshi's trade list. One bet per market, held to the result. History: +$0.61 per $100 on 1,275 bets over three samples (+$1.42 on the two it was found in, -$1.99 on a fresh third), could be luck (backtest/khouse.md). $1,000 paper, no refills",
@@ -1383,9 +1395,23 @@
       "address": "0x7ea7bcd658a253bfa78618a8e127cc73b54879ac",
       "rules": "wallet_copy",
       "backfill": true
+    },
+    "kc_filter_reference": {
+      "label": "Common paper orders for the 98 cent and two-per-side comparisons. Six dollars per bid, no top-ups.",
+      "source": "kmaker",
+      "rules": "kc_filter_reference",
+      "start_cash": 300,
+      "refill": false,
+      "comparison_only": true,
+      "hidden": true
     }
   },
   "rules": {
+    "kc_filter_reference": {
+      "inherit": "kc_maker_safe_usd",
+      "min_usd_z": 2.3,
+      "usd_per_order": 6
+    },
     "kc_maker_fxmetal": {
       "inherit": "kc_maker",
       "why": "28 Nov, Jan: 'go and merge' on the k15x lead (backtest/k15x.md). Paper twin first: compare 1-2 weeks with the history before any real-money talk. Claude's track, rule changes reported.",
@@ -1441,12 +1467,6 @@
         "KXGOLD15M",
         "KXSILVER15M"
       ]
-    },
-    "kc_maker_real_no98": {
-      "inherit": "kc_maker_safe",
-      "why": "12 Dec, Jan: 'Sure'. The real Kalshi bot's exact rule (Binance 2.0, and 2.3 after moving Binance onto Kalshi's price, 95c+, 0.75-5.5 min left) without bids at 98c to under 99c: since 23 Nov the real bot's 403 bids there were about even (4 lost, -$1.41) while every other price band was ahead. Found by looking. Paper only. Claude's track, rule changes reported.",
-      "min_usd_z": 2.3,
-      "skip_prices": [[0.98, 0.99]]
     },
     "kc_take_natgas": {
       "inherit": "kc_maker_fxmetal",
@@ -1513,6 +1533,11 @@
       "min_spot_z": 2.3,
       "level": 0.9,
       "max_minutes_left": 10.0
+    },
+    "kc_maker_jump": {
+      "inherit": "kc_maker",
+      "min_jump_z": 1.8,
+      "jump_minutes": 10
     },
     "kc_maker_mid": {
       "inherit": "kc_maker",
@@ -2298,6 +2323,31 @@
       "min_usd_note": "Skip when less than $5 is on offer at a price that fits.",
       "scan_minutes": 55
     },
+    "openrouter_week": {
+      "why": "2026-12-22 (Research AI, tech and app bets thread, Jan picked 'Yes, paper card'). aim.py use (backtest/aim_use.md): Yes at 15-85c on the first day of the week on Kalshi's OpenRouter lab-share ladders made +$40.36 per $100 on 239 bets in 11 weeks (found by looking, one week made half). Rule written down 22 Nov, scored once 22 Dec on the 4 weeks ending 30 Nov-21 Dec: +$167.59 on 89 bets at $10, 3 of 4 weeks ahead (passed); the week ending 23 Nov, also unseen, lost $157. Answers inside a week are linked: count weeks, not bets. Results come up to a week after the close. Claude's track, rule frozen (changing it resets the test).",
+      "series": [
+        "KXANTHSHARE",
+        "KXOPENSHARE",
+        "KXGOOGSHARE",
+        "KXDEEPSHARE",
+        "KXBABASHARE",
+        "KXTENCENTSHARE",
+        "KXZAISHARE",
+        "KXXIAOMISHARE",
+        "KXSTEALTHSHARE",
+        "KXMISTRALSHARE",
+        "KXMETASHARE"
+      ],
+      "week_hours": 156,
+      "min_hours_left": 144,
+      "ask_band": [
+        0.15,
+        0.85
+      ],
+      "max_spread": 0.15,
+      "usd_per_bet": 10,
+      "scan_minutes": 55
+    },
     "tennis_set_w": {
       "why": "2026-11-23 (tennis thread, Jan: 'yes build a paper track'). tennis.py lead (backtest/tennis.md): on Kalshi the winner of set 1, bought at the real sell offer 50c to under 80c about 7 minutes after the set and held to the end, made +$6.96 per $100 on 1,402 women's main tour bets (both halves ahead; +$5.46 on 720 with a second, stricter clock), all four tours +$2.45 on 6,469. Found by looking (130 cuts), gone at 2c more a share. The live bot reads Kalshi's own live score every 5 minutes and looks ONCE per match, the first time set 1 is over and set 2 is at most 3 games old, so it buys 0 to about 15 minutes after the set. UNTESTED live. Claude's track, rule changes reported.",
       "series": ["KXWTAMATCH"],
@@ -2336,6 +2386,20 @@
       "min_edge": 0.03,
       "usd_per_bet": 5,
       "scan_minutes": 55
+    },
+    "pump_wait": {
+      "why": "2026-12-24 gap hunt (backtest/gaps/counts.md, killg.md): rule G was written before its sealed dates and passed all six marks (+$5.60 per $100 on 115 sealed nights); a second helper rebuilt it from the rule text (+$4.57 on all 298 nights, 28 of 1,267 bets lost) and could not break it. Buying at the real offer with the fee was ahead too (+$2.49), so it does not rest on our place in line alone. Three looks a night, never more: looking every 5 minutes on our recorded order books made only +$0.61. Weak spots: 37 nights on real books are few (-$2.90 to +$6.70), and if AAA repeats an old number a night can cost $50 or more. Claude's track, rule changes reported.",
+      "series": ["KXAAAGASD", "KXAAAGASW", "KXDIESELD", "KXDIESELW"],
+      "look_hours_ny": [21, 22, 23],
+      "latest_minute": 45,
+      "max_minutes_to_close": 240,
+      "min_bid": 0.85,
+      "max_bid": 0.98,
+      "min_gap": 0.02,
+      "improve": 0.01,
+      "usd_per_rung": 25,
+      "usd_per_ladder": 150,
+      "usd_per_night": 300
     },
     "kalshi_patient": {
       "why": "2026-11-12 khouse.py (backtest/khouse.md): 19,385 settled Kalshi markets, 3.2 million real trades. A patient buyer loses on slow questions, weather, crypto and stocks at most prices and badly in live sports (picked off). Only the nearly-sure side (best buy order 90-97c) was ahead in the two samples it was found in (+$1.42 per $100 on 971 bets); on a fresh third sample it was behind (-$1.99 on 304). All three: +$0.61 per $100, luck range -$0.60 to +$1.82, exam verdict 'Ahead, but could be luck'. Hourly orders like the backtest. Claude's track, rule changes reported; pass bar locked in PROTOCOL.md 5d (Jan's OK, 12 Nov). $1,000 because 40 waiting orders ($400) plus bets held up to a week need room; the scoreboard shows the most money ever tied up.",

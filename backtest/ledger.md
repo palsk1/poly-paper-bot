@@ -2,9 +2,9 @@
 
 Kept by `exam.py`. One line per idea. A new line is added every time an idea sits the exam (`exam.score`). Rebuild this page with `python3 exam.py ledger`.
 
-**395 ideas examined, in about 195,466 versions.** 300 dropped, 95 still being tested or waiting. **Looks real: 19.**
+**424 ideas examined, in about 197,615 versions.** 312 dropped, 112 still being tested or waiting. **Looks real: 29.**
 
-Why count: if you test 395 ideas that are all worthless, the luckiest one still looks good. With 395 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
+Why count: if you test 424 ideas that are all worthless, the luckiest one still looks good. With 424 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
 
 | Date | Idea | Versions tried | Separate bets | Per $100 | Verdict | Now | Where |
 |---|---|---|---|---|---|---|---|
@@ -402,6 +402,35 @@ Why count: if you test 395 ideas that are all worthless, the luckiest one still 
 | 2026-12-07 | Hourly temperature: per-station feed, cushion 1.5 with drift, 90c+, 10 to 1 min, $10 | 1,224 | 1051 | +$1.21 | Looks real | lead | wxhour.py run, backtest/wxhour.md |
 | 2026-12-07 | Hourly temperature: real rule on Kalshi's number, $10 | 1,224 | 753 | +$0.97 | Promising, needs more bets | lead | wxhour.py run, backtest/wxhour.md |
 | 2026-12-07 | Hourly temperature: real rule on the per-station feed, $10 | 1,224 | 848 | +$1.21 | Looks real | lead | wxhour.py run, backtest/wxhour.md |
+| 2026-12-07 | kc_maker_fxmetal rule (15-s loop replay, cushion 2.3, $10) on Kalshi Palladium 15-minute rounds | 3 | 837 | +$0.27 | Ahead, but could be luck | dropped | k15x.py metals, backtest/smallmetals.md |
+| 2026-12-07 | kc_maker_oil rule variant on Brent + WTI (Higher bar: cushion 2.6), minute replay, $10 | 5 | 1870 | +$0.90 | Looks real | open | k15x.py oil, backtest/oilskip.md |
+| 2026-12-07 | kc_maker_oil rule variant on Brent + WTI (Higher bar: cushion 3.0), minute replay, $10 | 5 | 1531 | +$0.82 | Promising, needs more bets | open | k15x.py oil, backtest/oilskip.md |
+| 2026-12-07 | kc_maker_oil rule variant on Brent + WTI (No bid with 1 minute left), minute replay, $10 | 5 | 1535 | +$0.52 | Ahead, but could be luck | dropped | k15x.py oil, backtest/oilskip.md |
+| 2026-12-07 | kc_maker_oil rule variant on Brent + WTI (One oil bid per window), minute replay, $10 | 5 | 2157 | +$0.56 | Promising, needs more bets | open | k15x.py oil, backtest/oilskip.md |
+| 2026-12-07 | kc_maker_oil rule variant on Brent + WTI (One per window + no last minute), minute replay, $10 | 5 | 1535 | +$0.62 | Promising, needs more bets | open | k15x.py oil, backtest/oilskip.md |
 | 2026-12-07 | Real Kalshi bid rule on hourly temperature rounds (4 cities), $10 bids, tape fills | 1 | 753 | +$0.97 | Looks real | dropped | wxhour.py run, backtest/wxhour.md |
+| 2026-12-08 | BTC 5-min seller, offers 4c on the safe side of fair, 0.1 s, skip first 12 s (re-check 28 Nov-8 Dec, fixed 27 Nov) | 1 | 2918 | +$2.96 | Looks real | open | maker5m.py (re-check) |
+| 2026-12-14 | Combo house legs 3-6 with last look (5 s) | 14 | 11 | +$1.34 | Ahead, but could be luck | open: needs last look (about $2,500 of combo sales first) | combolosses.py cancel |
+| 2026-12-14 | Kalshi weekly re-learner (all fast markets, best of 32 settings) | 32 | 1129 | +$6.40 | Ahead, but could be luck | dropped | kroll.py |
+| 2026-12-14 | Polymarket pre-game sports bid 1c under Kalshi's middle price (xsport) | 70 | 676 | +$8.70 | Ahead, but could be luck | lead | xsport.py |
+| 2026-12-21 | Kraken day trading on price levels (51 rules: yesterday / Asia / US-open / day high-low, bounce or break, quick profit + runner; best of the batch on 2026) | 51 | 403 | -$0.08 | Losing | dropped (21 Dec) | backtest/kdaytrade.md |
+| 2026-12-22 | Re-check 21 Dec, written down 22 Nov: OpenRouter lab share (Kalshi), Yes at 15-85c on the first day, weeks ending 30 Nov-21 Dec | 1 | 4 | +$18.83 | Too early to tell | re-check | aim.py, backtest/aim.md |
+| 2026-12-23 | real Kalshi crypto rule with a jumpiest-stretch cushion (10 min or 1 h, bar 1.8) | 60 | 10648 | +$0.50 | Looks real | open | kjump.py |
+| 2026-12-23 | real Kalshi rule on NEAR + Zcash, all days (23 Dec re-check, $25 bids) | 4 | 3205 | +$0.40 | Looks real | open | kjump.py |
+| 2026-12-23 | real Kalshi rule on NEAR + Zcash, only the days after the idea (23 Dec re-check, $25 bids) | 1 | 879 | +$0.41 | Looks real | open | kjump.py |
+| 2026-12-24 | "will the coin launch by" markets, buy No, Polymarket (unseen events) | 40 | 22 | +$19.91 | Ahead, but could be luck | open | gaps/launch*.py |
+| 2026-12-24 | Kalshi daily closing-price ladders (metals, oil, gas), wait near the close (unseen days) | 150 |  | +$0.89 | Ahead, but could be luck | dropped (faded) | gaps/closes*.py |
+| 2026-12-24 | daily high and low temperature on Kalshi, wait on the settled side (unseen days) | 80 |  | +$0.38 | Ahead, but could be luck | dropped (faded) | gaps/temp*.py |
+| 2026-12-24 | late in a basketball game, wait on the side with a safe lead, Kalshi (rebuilt) | 370 | 2238 | +$1.65 | Looks real | open | gaps/late*.py, gaps/kill*.py |
+| 2026-12-24 | same late bid on basketball point spreads, new games | 10 |  | -$0.66 | Losing | dropped | gaps/kill_p.py |
+| 2026-12-24 | crypto bets ending at the same second priced apart (all dates, no peek) | 200 | 132 | +$22.39 | Ahead, but could be luck | dropped (gone within seconds) | gaps/linked*.py |
+| 2026-12-24 | NFL player bets on Kalshi, sell the over by waiting (unseen dates) | 130 | 60 | -$5.39 | Behind, but could be bad luck | dropped | gaps/props*.py |
+| 2026-12-24 | same evening bid on state pump prices, airport passengers, Trump posts; ship counts | 100 |  |  | Losing | dropped | backtest/gaps/counts.md |
+| 2026-12-24 | US pump price ladders on Kalshi, wait late in the evening (paper card pump_wait since 24 Dec) | 90 | 298 | +$4.57 | Looks real | open | gaps/counts*.py, gaps/killg*.py |
+| 2026-12-24 | daily rain on Kalshi, wait on No (unseen days) | 80 | 99 | +$1.27 | Ahead, but could be luck | open | gaps/temp_rain*.py |
+| 2026-12-24 | soccer during the game on Kalshi, wait on the safe side late (unseen games) | 420 | 287 | -$1.70 | Behind, but could be bad luck | dropped | gaps/soccer*.py |
+| 2026-12-24 | Rotten Tomatoes film scores, wait at 90-98c in the last 36 hours, Kalshi (unseen films +$2.83) | 215 | 204 | +$3.95 | Looks real | open | gaps/tomato*.py |
+| 2026-12-24 | The Reddit $23-an-hour Bitcoin 5-minute wallet, its own bets 22 Nov-14 Dec (not copyable) | 1 | 6031 | +$2.09 | Looks real | dropped | wallet5m.py, backtest/wallet5m_23hour.md |
+| 2026-12-25 | Bitcoin 5-minute seller priced on the 60-second average, unseen days 28 Nov-8 Dec (each round = $20) | 1 | 2929 | +$2.77 | Looks real | paper | btc5seller.py, backtest/btc5_avg.md |
 
 "Per $100" is the strictest number the dig reported (real or pessimistic prices). Lines from before 2026-11-10 were filled in by hand from the reports: their verdicts are the dig's own words put into the exam's five verdicts, and their version counts are estimates.
