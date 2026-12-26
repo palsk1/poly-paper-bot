@@ -541,13 +541,12 @@ def poly_soccer_closed():
 
 def price_before(token, t_end, minutes=15):
     try:
-        res = bot.http_json(f"{bot.CLOB}/prices-history", {"market": token, "startTs": int(t_end.timestamp()) - 4 * 3600,
-                                                        "endTs": int(t_end.timestamp()), "fidelity": 5})
+        import backtest as bt
+        res = bt.v2_window(token, int(t_end.timestamp()) - 4 * 3600, int(t_end.timestamp()), 300)
     except Exception as e:
         return None
     cut = int(t_end.timestamp()) - minutes * 60
-    pts = [(bot.pick(x, "t"), bot.fnum(bot.pick(x, "p"), None)) for x in bot.envelope_rows(res, "history", "data")]
-    pts = [(t, p) for t, p in pts if t is not None and p is not None and t <= cut and t >= cut - 3 * 3600]
+    pts = [(t, p) for t, p in res if t is not None and p is not None and t <= cut and t >= cut - 3 * 3600]
     return max(pts)[1] if pts else None
 
 

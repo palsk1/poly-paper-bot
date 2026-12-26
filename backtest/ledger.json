@@ -5207,6 +5207,19 @@
    "src": "combolosses.py cancel"
   },
   {
+   "id": "kraken_day_trading_on_price_levels_51_rules_yesterday_asia_u",
+   "date": "2026-12-21",
+   "what": "Kraken day trading on price levels (51 rules: yesterday / Asia / US-open / day high-low, bounce or break, quick profit + runner; best of the batch on 2026)",
+   "tries": 51,
+   "bets": 403,
+   "groups": 403,
+   "per100": -0.08,
+   "floor100": -1.2,
+   "verdict": "Losing",
+   "status": "dropped (21 Dec)",
+   "src": "backtest/kdaytrade.md"
+  },
+  {
    "id": "re_check_21_dec_written_down_22_nov_openrouter_lab_share_kal",
    "date": "2026-12-22",
    "what": "Re-check 21 Dec, written down 22 Nov: OpenRouter lab share (Kalshi), Yes at 15-85c on the first day, weeks ending 30 Nov-21 Dec",
@@ -5452,6 +5465,19 @@
    "verdict": "Ahead, but could be luck",
    "status": "open (live recording 25 Dec)",
    "src": "gaps/ringer.py"
+  },
+  {
+   "id": "bitcoin_5_minute_seller_priced_on_the_60_second_average_unse",
+   "date": "2026-12-25",
+   "what": "Bitcoin 5-minute seller priced on the 60-second average, unseen days 28 Nov-8 Dec (each round = $20)",
+   "tries": 1,
+   "bets": 2929,
+   "groups": 2929,
+   "per100": 2.77,
+   "floor100": 2.4,
+   "verdict": "Looks real",
+   "status": "paper",
+   "src": "btc5seller.py, backtest/btc5_avg.md"
   }
  ]
 }

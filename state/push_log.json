@@ -1,15 +1,5 @@
 {
  "days": {
-  "2026-11-25": {
-   "failed": 0,
-   "muted": 115,
-   "sent": 17
-  },
-  "2026-11-26": {
-   "failed": 0,
-   "muted": 93,
-   "sent": 16
-  },
   "2026-11-27": {
    "failed": 0,
    "muted": 132,
@@ -147,71 +137,21 @@
   },
   "2026-12-24": {
    "failed": 0,
-   "muted": 102,
-   "sent": 6
+   "muted": 103,
+   "sent": 7
+  },
+  "2026-12-25": {
+   "failed": 0,
+   "muted": 105,
+   "sent": 9
+  },
+  "2026-12-26": {
+   "failed": 0,
+   "muted": 7,
+   "sent": 0
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[kc_maker_pct] FLIP: a late favorite lost ($-26.91)",
-   "track": "kc_maker_pct",
-   "ts": "2026-12-14T14:47:57Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker_pct] FLIP: a late favorite lost ($-26.99)",
-   "track": "kc_maker_pct",
-   "ts": "2026-12-14T14:47:57Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker_pct] FLIP: a late favorite lost ($-27.08)",
-   "track": "kc_maker_pct",
-   "ts": "2026-12-14T14:47:57Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker_pct] FLIP: a late favorite lost ($-26.94)",
-   "track": "kc_maker_pct",
-   "ts": "2026-12-14T14:47:58Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker_safe_usd_10m] FLIP: a late favorite lost ($-9.86)",
-   "track": "kc_maker_safe_usd_10m",
-   "ts": "2026-12-14T17:02:28Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker_safe_usd_10m] FLIP: a late favorite lost ($-9.77)",
-   "track": "kc_maker_safe_usd_10m",
-   "ts": "2026-12-14T17:02:31Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker_mid_fast] FLIP: a late favorite lost ($-9.65)",
-   "track": "kc_maker_mid_fast",
-   "ts": "2026-12-14T17:02:45Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker_mid_fast] FLIP: a late favorite lost ($-9.57)",
-   "track": "kc_maker_mid_fast",
-   "ts": "2026-12-14T17:02:45Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker_mid_fast] FLIP: a late favorite lost ($-9.73)",
-   "track": "kc_maker_mid_fast",
-   "ts": "2026-12-14T19:17:27Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker] FLIP: a late favorite lost ($-9.71)",
-   "track": "kc_maker",
-   "ts": "2026-12-14T19:32:39Z"
-  },
   {
    "result": "sent",
    "title": "[kc_maker_mid_fast] FLIP: a late favorite lost ($-9.83)",
@@ -1351,6 +1291,66 @@
    "title": "[kc_maker_mid_fast] FLIP: a late favorite lost ($-9.78)",
    "track": "kc_maker_mid_fast",
    "ts": "2026-12-24T05:49:11Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_mid_fast] FLIP: a late favorite lost ($-9.77)",
+   "track": "kc_maker_mid_fast",
+   "ts": "2026-12-24T23:02:16Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.66)",
+   "track": "kc_maker",
+   "ts": "2026-12-25T03:32:00Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_mid_fast] FLIP: a late favorite lost ($-9.62)",
+   "track": "kc_maker_mid_fast",
+   "ts": "2026-12-25T03:32:01Z"
+  },
+  {
+   "result": "sent",
+   "title": "Paper top 10",
+   "track": null,
+   "ts": "2026-12-25T05:08:38Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.53)",
+   "track": "kc_maker",
+   "ts": "2026-12-25T12:18:32Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.89)",
+   "track": "kc_maker",
+   "ts": "2026-12-25T18:51:50Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_safe_usd_10m_fast] FLIP: a late favorite lost ($-9.92)",
+   "track": "kc_maker_safe_usd_10m_fast",
+   "ts": "2026-12-25T20:33:21Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.52)",
+   "track": "kc_maker",
+   "ts": "2026-12-25T21:16:59Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_safe] FLIP: a late favorite lost ($-9.52)",
+   "track": "kc_maker_safe",
+   "ts": "2026-12-25T21:16:59Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_mid_fast] FLIP: a late favorite lost ($-9.53)",
+   "track": "kc_maker_mid_fast",
+   "ts": "2026-12-25T21:16:59Z"
   }
  ]
 }
