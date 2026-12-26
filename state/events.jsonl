@@ -162338,3 +162338,4 @@
 {"kind": "other", "price": 0.974, "shares": 10, "side": "no", "ticker": "KXLEADERSOUT-27JAN01-MFREPMD", "track": "kalshi_patient", "ts": "2026-12-26T14:34:26Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXPRESSBRIEFINGCOUNT-26DEC-A4", "track": "kalshi_patient", "ts": "2026-12-26T14:34:26Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXNCAAFOT-26DEC26MINNUCF-1", "track": "kalshi_patient", "ts": "2026-12-26T14:34:26Z", "type": "kpatient_order"}
+{"fee": 0.0015, "outcome": "No", "price": 0.968, "shares": 5, "title": "Will the highest temperature in Austin be between 60\u00b0F and 61\u00b0F on December 27?", "token": "1000311080724596586369970890909078654880298372412903420786988447233256456961", "track": "endgame_sell98", "ts": "2026-12-26T14:37:53Z", "type": "paper_buy"}
