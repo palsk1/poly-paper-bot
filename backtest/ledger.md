@@ -2,9 +2,9 @@
 
 Kept by `exam.py`. One line per idea. A new line is added every time an idea sits the exam (`exam.score`). Rebuild this page with `python3 exam.py ledger`.
 
-**424 ideas examined, in about 197,615 versions.** 312 dropped, 112 still being tested or waiting. **Looks real: 29.**
+**427 ideas examined, in about 197,687 versions.** 315 dropped, 112 still being tested or waiting. **Looks real: 29.**
 
-Why count: if you test 424 ideas that are all worthless, the luckiest one still looks good. With 424 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
+Why count: if you test 427 ideas that are all worthless, the luckiest one still looks good. With 427 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
 
 | Date | Idea | Versions tried | Separate bets | Per $100 | Verdict | Now | Where |
 |---|---|---|---|---|---|---|---|
@@ -418,6 +418,9 @@ Why count: if you test 424 ideas that are all worthless, the luckiest one still 
 | 2026-12-23 | real Kalshi crypto rule with a jumpiest-stretch cushion (10 min or 1 h, bar 1.8) | 60 | 10648 | +$0.50 | Looks real | open | kjump.py |
 | 2026-12-23 | real Kalshi rule on NEAR + Zcash, all days (23 Dec re-check, $25 bids) | 4 | 3205 | +$0.40 | Looks real | open | kjump.py |
 | 2026-12-23 | real Kalshi rule on NEAR + Zcash, only the days after the idea (23 Dec re-check, $25 bids) | 1 | 879 | +$0.41 | Looks real | open | kjump.py |
+| 2026-12-24 | Copy all of ZaiZoiBele's $100+ buys, 1 min late + 1c, fresh markets | 30 | 2628 | +$0.44 | Ahead, but could be luck | dropped | topwallets.py, backtest/topwallets.md |
+| 2026-12-24 | Copy the future.news 7-day top 20, first buy per bet, 5 min late (bets before the list week) | 12 | 719 | -$5.42 | Behind, but could be bad luck | dropped | topwallets.py, backtest/topwallets.md |
+| 2026-12-24 | Copy ZaiZoiBele's live soccer buys at 60-80c, 1 min late + 1c, fresh markets (rule written down first) | 30 | 888 | -$1.03 | Behind, but could be bad luck | dropped | topwallets.py, backtest/topwallets_prereg.md |
 | 2026-12-24 | "will the coin launch by" markets, buy No, Polymarket (unseen events) | 40 | 22 | +$19.91 | Ahead, but could be luck | open | gaps/launch*.py |
 | 2026-12-24 | Kalshi daily closing-price ladders (metals, oil, gas), wait near the close (unseen days) | 150 |  | +$0.89 | Ahead, but could be luck | dropped (faded) | gaps/closes*.py |
 | 2026-12-24 | daily high and low temperature on Kalshi, wait on the settled side (unseen days) | 80 |  | +$0.38 | Ahead, but could be luck | dropped (faded) | gaps/temp*.py |

@@ -685,6 +685,40 @@ def sportbid_rows():
                     real, sb.POT, extra=extra, notes=notes, recent=recent)]
 
 
+# ---------------------------------------------------------------- copy one good wallet fast (Jan, 24 Dec: "Go")
+def copy_rows():
+    """Paper card copy_fast (state/copy_fast.json, written once a day by `copyscore.py paper` from what the listener
+    on the combo box wrote down). One bet = one game (its copies win and lose together). Listen only."""
+    try:
+        import copyscore as cs
+        st = cs.load()
+    except Exception as e:
+        print(f"dashboard: copy test card not read ({e})")
+        return []
+    if not st.get("days"):
+        return []
+    t = cs.totals(st)
+    done = sorted((s for s in st["sigs"].values() if s.get("pay") is not None and s.get("rule")), key=lambda s: -s["r"])
+    recent = [{"t": s.get("q") or s["slug"], "o": "", "e": s["rule"][0], "x": None, "pnl": r2(cs.money(s, "rule")[1]),
+               "c": r2(cs.money(s, "rule")[0]), "n": s["rule"][1], "why": f"the wallet paid {100 * s['p']:.1f}c, held to the end",
+               "at": iso_s(s["r"] / 1000)[:16]} for s in done[:12]]
+    sec = lambda ms: "not known yet" if ms is None else f"{ms / 1000:.1f} s"
+    extra = [[f"{t['sigs']:,}", "bets of the wallet we heard"], [f"{t['nothing_left']:,}", "of those, nothing left within 1c of its price"],
+             [sec(t["match_ms"]), "usual time from its bet until we heard of it"],
+             ["-" if t["above_c"] is None else f"{t['above_c']:+.1f}c", "cheapest offer left against its own price, usually"],
+             [f"${t['any']['per100']:+.2f}", f"per $100 if we paid any price ({t['any']['games']} games)"],
+             [f"${t['slow']['per100']:+.2f}", f"per $100 if we were one second slower ({t['slow']['games']} games)"],
+             [f"${t['own_per100']:+.2f}", "per $100 the wallet itself made on the same bets, before fees"]]
+    notes = ["Scored once a day from what our box really saw on offer when our order would have landed. Our order is not "
+             "really there, so another fast buyer could still have taken it first: treat it as a best case.",
+             "History (guessed from the trade list): +$2.70 per $100 when 2 seconds late, about $1 with 1c worse prices. "
+             "Could be luck. First real look about two weeks after the start."]
+    return [ext_row("copy_fast", "Copy one good soccer bettor fast (practice, listens only, no account): when the Polymarket "
+                    "wallet ZaiZoiBele buys $100 or more, buy $10 of the same side at the offers left a moment later, at most "
+                    "1c above its price, held to the end. Fixed rule, not to be changed.",
+                    cs.bets(st), cs.POT, tied=t["tied"], waiting=t["waiting"], extra=extra, notes=notes, recent=recent)]
+
+
 # ---------------------------------------------------------------- the two REAL-MONEY bots (live/, Jan's server)
 LIVE_BOTS = [
     {"bot": "kalshi", "label": "Kalshi: crypto 15-minute bids", "twin": "kc_maker_safe_usd",
@@ -1064,7 +1098,7 @@ def build(offline=False):
             quoter = {k: v for k, v in json.load(fh).items() if k != "leg_results"}
     except (OSError, ValueError):
         quoter = None
-    ext = [r for r in [combo_row(quoter), combo_legs_row(quoter), combo_pulled_row(quoter), combo_pot_row(quoter), combo_pre_row(quoter)] + kfast_rows() + kraken_rows() + btc5_rows() + sportbid_rows() if r]
+    ext = [r for r in [combo_row(quoter), combo_legs_row(quoter), combo_pulled_row(quoter), combo_pot_row(quoter), combo_pre_row(quoter)] + kfast_rows() + kraken_rows() + btc5_rows() + sportbid_rows() + copy_rows() if r]
     order = bot.ranked(stats)
     rows += ext
     plain_words(rows)
