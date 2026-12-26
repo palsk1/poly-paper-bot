@@ -160609,3 +160609,4 @@
 {"filled": 10.0, "pnl": 0.06, "price": 0.994, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC252115-15", "track": "kc_maker_mid_fast", "ts": "2026-12-26T02:21:36Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.19, "price": 0.981, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC252115-15", "track": "kc_maker_mid_fast", "ts": "2026-12-26T02:21:37Z", "type": "kmaker_fill"}
 {"filled": 2.0, "pnl": 0.064, "price": 0.968, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC252115-15", "track": "kc_maker_pct", "ts": "2026-12-26T02:21:37Z", "type": "kmaker_fill"}
+{"fee": 0.0013, "outcome": "No", "price": 0.973, "shares": 5, "title": "Will the highest temperature in Milan be 4\u00b0C or below on December 26?", "token": "1353233542733272908346298637481413160539767951378121394832976877039753625601", "track": "endgame_sell98", "ts": "2026-12-26T02:29:49Z", "type": "paper_buy"}
