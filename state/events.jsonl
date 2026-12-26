@@ -161986,3 +161986,5 @@
 {"kind": "sports", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXNBASPREAD-26DEC26INDUTA-IND25", "track": "kalshi_patient", "ts": "2026-12-26T11:33:05Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXHYPEY-27JAN0100-B800000", "track": "kalshi_patient", "ts": "2026-12-26T11:33:05Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXWINDSPEEDNYC-27DEC26-T24", "track": "kalshi_patient", "ts": "2026-12-26T11:33:05Z", "type": "kpatient_order"}
+{"filled": 10.0, "price": 0.966, "side": "no", "through": true, "ticker": "KXSCOTUSAICOPYRIGHT-27JAN-AICOPYRIGHT", "track": "kalshi_patient", "ts": "2026-12-26T11:50:53Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.97, "side": "no", "through": true, "ticker": "KXSWIFTWEDDING-26DEC31-DIO", "track": "kalshi_patient", "ts": "2026-12-26T11:50:54Z", "type": "kpatient_fill"}
