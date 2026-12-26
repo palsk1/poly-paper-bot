@@ -183,6 +183,8 @@ and you read the result in the run log. All of it is paper only.
 | `gaps/scan.py` (24 Dec) | Lists every kind of market open right now on both sites, with volume: probe `gap_scan` |
 | `gaps/pump_card_test.py` (24 Dec) | Runs the bot's own `pump_wait` code over all past nights: `python3 gaps/pump_card_test.py` (needs `bt_cache/gap_counts`) |
 | `bot.py kpumptest` (24 Dec) | Live dry run of `pump_wait`: the four ladders and what it would bid now, nothing saved: probe `kpumptest` |
+| `gaps/draws.py` (24 Dec) | Soccer draws on Polymarket's full game list, volume never used to pick: probes `gap_soccer_pmlist...`, `gap_draws_fetch_<k>_<n>_<mins>`, `gap_draws_tape_<k>_<n>_<mins>` (release `gap-store-draws`), then `python3 gaps/draws.py score` |
+| `gaps/ringer.py` (24 Dec) | Second round of attacks on the late basketball bid: `python3 gaps/ringer.py harsh`, `now`, `days`, `knobs`, `sports` or `fake <times>`, one at a time (needs a lot of memory) |
 | `gaps/kill_live.py`, `gaps/countship.py` (24 Dec) | Recorders: live basketball scores beside Kalshi books; ship counts beside Kalshi books: probes `gap_kill_live_<minutes>`, `gap_countship_rec_<minutes>`, then `score` |
 | `bot.integrity()` | Data check after every run, `state/integrity.json`, "Data check" in summary (PR #22) |
 | `bot.plain_verdict()` | Plain-word verdicts used by dashboard, pushes and the morning review (PR #34) |

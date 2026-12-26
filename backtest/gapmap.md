@@ -14,7 +14,7 @@ About 1,700 versions tried over nine ideas. The rule was always written down bef
 | # | Idea | Unseen dates | Answer |
 |---|---|---|---|
 | 8 | **Pump prices** (Kalshi, wait late in the evening) | **+$5.60** | **The best one.** A second helper tried to break it and could not. Paper card `pump_wait` runs since 24 Dec |
-| 1 | Late in a basketball game, wait on the safe side | +$1.59 | Runner-up. Holds up, but 1c worse leaves +$0.62. Needs a live score test first |
+| 1 | Late in a basketball game, wait on the safe side | +$1.59 | Runner-up. Survived a second round of attacks ([gaps/ringer.md](gaps/ringer.md)). 1c worse leaves +$0.62. Needs a live score test first |
 | 9 | Rotten Tomatoes, wait at 90-98c on films | +$2.83 | Small and thin: about $1 a day. Counting reviews failed |
 | 2 | Daily rain, wait on No | +$1.27 | Thin: about $1 a day |
 | 7 | "Will the coin launch by...": buy No | +$19.91 on 27 bets | Thin: without its best 5 coins it loses |
@@ -27,6 +27,7 @@ About 1,700 versions tried over nine ideas. The rule was always written down bef
 
 **A warning for a card that already runs:** `soccer_draw`. When every pre-game draw on Kalshi is counted, buying them loses $8.51 per $100
 (10,282 bets). Keep only the games that ended up busy, and the same bets show about +$28. Our draw history used such a list.
+**Redone the same night on every Polymarket game:** -$10.17 per $100 on 24,104 bets. The lead was never real ([gaps/draws.md](gaps/draws.md)).
 
 | Kind of market | Waiting offers | Slow prices | Linked markets that disagree | Rules people misread | Forecast from free data | Rewards |
 |---|---|---|---|---|---|---|
