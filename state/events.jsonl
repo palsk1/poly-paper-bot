@@ -163644,3 +163644,4 @@
 {"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXMANDERSSONOUT-28-27JAN01", "track": "kalshi_patient", "ts": "2026-12-26T22:19:27Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXMARRIAGESTYLESKRAVITZ-HSZK-27JAN01", "track": "kalshi_patient", "ts": "2026-12-26T22:19:27Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXNFLTD-26DEC27JACDAL-DALJWILLIAMS33-3", "track": "kalshi_patient", "ts": "2026-12-26T22:19:27Z", "type": "kpatient_order"}
+{"outcome": "Draw", "pnl": -1.2456, "price": 0.0, "reason": "resolved", "title": "Will Newcastle United FC vs. Manchester City FC end in a draw?", "token": "1345599140420814031698883637682130666570034791301749480637948505089430782208", "track": "soccer_draw", "ts": "2026-12-26T22:20:06Z", "type": "paper_close"}
