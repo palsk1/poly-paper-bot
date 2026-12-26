@@ -163864,3 +163864,20 @@
 {"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXNFLFIRSTTD-26DEC27LACMIA-MIAGDULCICH85", "track": "kalshi_patient", "ts": "2026-12-26T23:21:56Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXFRAGRANCE-27-150", "track": "kalshi_patient", "ts": "2026-12-26T23:21:56Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXPOKEMON-26DECPIKEX109-24.48", "track": "kalshi_patient", "ts": "2026-12-26T23:21:56Z", "type": "kpatient_order"}
+{"fee": 0.0385, "outcome": "Cavaliers", "price": 0.81, "shares": 5, "title": "Wizards vs. Cavaliers", "token": "481081195124949298325156169385340952914519339979709558931246064896063832065", "track": "w_rabbitfoot1", "ts": "2026-12-26T23:27:47Z", "type": "paper_buy"}
+{"fee": 0.0385, "outcome": "Cavaliers", "price": 0.81, "shares": 5, "title": "Wizards vs. Cavaliers", "token": "481081195124949298325156169385340952914519339979709558931246064896063832065", "track": "wb_rabbitfoot1", "ts": "2026-12-26T23:27:47Z", "type": "paper_buy"}
+{"minutes_left": 1.08, "price": 0.998, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXBNB15M-26DEC261830-30", "track": "kc_maker", "ts": "2026-12-26T23:28:55Z", "type": "kmaker_order"}
+{"minutes_left": 1.08, "price": 0.998, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXBNB15M-26DEC261830-30", "track": "kc_maker_safe", "ts": "2026-12-26T23:28:55Z", "type": "kmaker_order"}
+{"minutes_left": 1.08, "price": 0.998, "queue": 0, "shares": 3, "side": "yes", "ticker": "KXBNB15M-26DEC261830-30", "track": "kc_maker_pct", "ts": "2026-12-26T23:28:55Z", "type": "kmaker_order"}
+{"minutes_left": 1.08, "price": 0.998, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXBNB15M-26DEC261830-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-26T23:28:56Z", "type": "kmaker_order"}
+{"minutes_left": 1.08, "price": 0.998, "queue": 33010.48, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC261830-30", "track": "kc_maker", "ts": "2026-12-26T23:28:56Z", "type": "kmaker_order"}
+{"minutes_left": 1.08, "price": 0.998, "queue": 33010.48, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC261830-30", "track": "kc_maker_safe", "ts": "2026-12-26T23:28:56Z", "type": "kmaker_order"}
+{"minutes_left": 1.08, "price": 0.998, "queue": 33010.48, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC261830-30", "track": "kc_maker_mid", "ts": "2026-12-26T23:28:56Z", "type": "kmaker_order"}
+{"minutes_left": 1.08, "price": 0.998, "queue": 33010.48, "shares": 3, "side": "yes", "ticker": "KXBTC15M-26DEC261830-30", "track": "kc_maker_pct", "ts": "2026-12-26T23:28:56Z", "type": "kmaker_order"}
+{"minutes_left": 1.08, "price": 0.998, "queue": 1693.77, "shares": 10, "side": "yes", "ticker": "KXDOGE15M-26DEC261830-30", "track": "kc_maker", "ts": "2026-12-26T23:28:57Z", "type": "kmaker_order"}
+{"minutes_left": 1.08, "price": 0.998, "queue": 1693.77, "shares": 10, "side": "yes", "ticker": "KXDOGE15M-26DEC261830-30", "track": "kc_maker_safe", "ts": "2026-12-26T23:28:57Z", "type": "kmaker_order"}
+{"minutes_left": 1.08, "price": 0.998, "queue": 1693.77, "shares": 3, "side": "yes", "ticker": "KXDOGE15M-26DEC261830-30", "track": "kc_maker_pct", "ts": "2026-12-26T23:28:57Z", "type": "kmaker_order"}
+{"minutes_left": 1.08, "price": 0.998, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC261830-30", "track": "kc_maker", "ts": "2026-12-26T23:28:59Z", "type": "kmaker_order"}
+{"minutes_left": 1.08, "price": 0.998, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC261830-30", "track": "kc_maker_safe", "ts": "2026-12-26T23:29:00Z", "type": "kmaker_order"}
+{"minutes_left": 1.08, "price": 0.998, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC261830-30", "track": "kc_maker_mid", "ts": "2026-12-26T23:29:00Z", "type": "kmaker_order"}
+{"minutes_left": 1.08, "price": 0.998, "queue": 0, "shares": 3, "side": "yes", "ticker": "KXXRP15M-26DEC261830-30", "track": "kc_maker_pct", "ts": "2026-12-26T23:29:00Z", "type": "kmaker_order"}
