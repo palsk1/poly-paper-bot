@@ -161178,3 +161178,20 @@
 {"minutes_left": 2.83, "price": 0.968, "queue": 185.0, "shares": 2, "side": "yes", "ticker": "KXHYPE15M-26DEC252345-45", "track": "kc_maker_pct", "ts": "2026-12-26T04:42:14Z", "type": "kmaker_order"}
 {"minutes_left": 2.83, "price": 0.967, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC252345-45", "track": "kc_maker", "ts": "2026-12-26T04:42:15Z", "type": "kmaker_order"}
 {"minutes_left": 2.83, "price": 0.967, "queue": 0, "shares": 2, "side": "yes", "ticker": "KXSOL15M-26DEC252345-45", "track": "kc_maker_pct", "ts": "2026-12-26T04:42:15Z", "type": "kmaker_order"}
+{"outcome": "Seahawks", "pnl": 1.7917, "price": 1.0, "reason": "resolved", "title": "Spread: Seahawks (-1.5)", "token": "861178491199808026444411081890590595568647907028807040256735893748705132544", "track": "w_0x448861", "ts": "2026-12-26T04:45:52Z", "type": "paper_close"}
+{"outcome": "Seahawks", "pnl": 1.7917, "price": 1.0, "reason": "resolved", "title": "Spread: Seahawks (-1.5)", "token": "861178491199808026444411081890590595568647907028807040256735893748705132544", "track": "wb_0x448861", "ts": "2026-12-26T04:45:52Z", "type": "paper_close"}
+{"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "yes", "through": true, "ticker": "KXWTI15M-26DEC252345-45", "track": "kc_maker_oil", "ts": "2026-12-26T04:47:07Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.46, "price": 0.95, "side": "yes", "through": false, "ticker": "KXNATGAS15M-26DEC252345-45", "track": "kc_take_natgas", "ts": "2026-12-26T04:47:07Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.23, "price": 0.977, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC252345-45", "track": "kc_maker", "ts": "2026-12-26T04:47:07Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.32, "price": 0.968, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC252345-45", "track": "kc_maker", "ts": "2026-12-26T04:47:08Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.33, "price": 0.967, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC252345-45", "track": "kc_maker", "ts": "2026-12-26T04:47:09Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC252345-45", "track": "kc_maker_jump", "ts": "2026-12-26T04:47:09Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC252345-45", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-26T04:47:09Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXDOGE15M-26DEC252345-45", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-26T04:47:09Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC252345-45", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-26T04:47:09Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "yes", "through": false, "ticker": "KXBNB15M-26DEC252345-45", "track": "kc_maker_mid_fast", "ts": "2026-12-26T04:47:09Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXDOGE15M-26DEC252345-45", "track": "kc_maker_mid_fast", "ts": "2026-12-26T04:47:09Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC252345-45", "track": "kc_maker_mid_fast", "ts": "2026-12-26T04:47:09Z", "type": "kmaker_fill"}
+{"filled": 2.0, "pnl": 0.046, "price": 0.977, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC252345-45", "track": "kc_maker_pct", "ts": "2026-12-26T04:47:09Z", "type": "kmaker_fill"}
+{"filled": 1.0, "pnl": 0.032, "price": 0.968, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC252345-45", "track": "kc_maker_pct", "ts": "2026-12-26T04:47:09Z", "type": "kmaker_fill"}
+{"filled": 2.0, "pnl": 0.066, "price": 0.967, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC252345-45", "track": "kc_maker_pct", "ts": "2026-12-26T04:47:09Z", "type": "kmaker_fill"}
