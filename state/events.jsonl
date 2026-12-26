@@ -163313,3 +163313,5 @@
 {"kind": "other", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXRAINAUSM-26DEC-1", "track": "kalshi_patient", "ts": "2026-12-26T20:23:55Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXARTISTSTREAMSY-ATRIP26DEC31-32.5M", "track": "kalshi_patient", "ts": "2026-12-26T20:23:55Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.945, "shares": 10, "side": "no", "ticker": "KXCALLIMPEACHRCONGRESS-26-27", "track": "kalshi_patient", "ts": "2026-12-26T20:23:55Z", "type": "kpatient_order"}
+{"fee": 0.0019, "outcome": "No", "price": 0.96, "shares": 5, "title": "Will the highest temperature in Los Angeles be between 74\u00b0F and 75\u00b0F on December 27?", "token": "1066576152712424210643173461552890294940126752841343200880756213971815499265", "track": "endgame_sell98", "ts": "2026-12-26T20:31:06Z", "type": "paper_buy"}
+{"filled": 10.0, "price": 0.94, "side": "no", "through": true, "ticker": "KXLOWTDAL-26DEC26-B41.5", "track": "kalshi_patient", "ts": "2026-12-26T20:31:14Z", "type": "kpatient_fill"}
