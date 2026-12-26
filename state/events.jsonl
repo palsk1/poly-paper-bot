@@ -163566,3 +163566,5 @@
 {"filled": 3.0, "pnl": 0.09, "price": 0.97, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC261700-00", "track": "kc_maker_pct", "ts": "2026-12-26T22:04:14Z", "type": "kmaker_fill"}
 {"filled": 3.0, "pnl": 0.129, "price": 0.957, "side": "yes", "through": true, "ticker": "KXDOGE15M-26DEC261700-00", "track": "kc_maker_pct", "ts": "2026-12-26T22:04:14Z", "type": "kmaker_fill"}
 {"pnl": 0.7, "price": 0.93, "shares": 10.0, "side": "yes", "ticker": "KXSOLD-26DEC2617-T57.9999", "track": "kalshi_patient", "ts": "2026-12-26T22:04:15Z", "type": "kpatient_result"}
+{"minutes_left": 7.79, "price": 0.983, "queue": 3669.34, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC261715-15", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-26T22:07:14Z", "type": "kmaker_order"}
+{"minutes_left": 7.79, "price": 0.989, "queue": 407.98, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC261715-15", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-26T22:07:15Z", "type": "kmaker_order"}
