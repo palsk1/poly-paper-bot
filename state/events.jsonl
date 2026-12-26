@@ -161505,3 +161505,5 @@
 {"kind": "other", "price": 0.97, "shares": 10, "side": "yes", "ticker": "KXNOTE10Y-26DEC31-T4.74", "track": "kalshi_patient", "ts": "2026-12-26T06:39:05Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXMANDERSSONOUT-28-27JAN01", "track": "kalshi_patient", "ts": "2026-12-26T06:39:05Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXGONORRHEACOUNT-27JAN01-A450000", "track": "kalshi_patient", "ts": "2026-12-26T06:39:05Z", "type": "kpatient_order"}
+{"fee": 0.0605, "outcome": "Toyama Grouses", "price": 0.41, "shares": 5, "title": "Akita Northern Happinets vs. Toyama Grouses", "token": "686910125051550170479341667919564655716504411773651605329249696105889792001", "track": "w_cigarettes", "ts": "2026-12-26T06:41:01Z", "type": "paper_buy"}
+{"cost": 4.4053, "title": "Will Ethereum reach $1,750 by December 31, 2026?", "token": "76361602369941673272367249804885414395404815818577846947281571026445191595077", "track": "crypto_no", "ts": "2026-12-26T06:47:31Z", "type": "skip_no_cash"}
