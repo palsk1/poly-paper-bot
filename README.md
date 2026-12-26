@@ -388,7 +388,7 @@ A book is saved only when it changed. One gzipped JSON-lines file per UTC hour i
 ## Files
 
 - `state/summary.md`: human-readable daily report (start here)
-- `state/tracks.json`: every paper position, arb, every-horse set and closed trade
+- `state/tracks.json` + `state/archive/`: every paper position, arb, every-horse set and closed trade (finished bets older than about 3 days sit in the archive files; `trackstore.py` / `bot.load_tracks()` puts them back together, so never read tracks.json alone)
 - `state/events.jsonl`: everything that happened, one line per event
 - `state/history.csv`: daily P&L per track
 - `state/candidates.json`: what the rule tracks were choosing from

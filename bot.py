@@ -27,6 +27,8 @@ from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from statistics import NormalDist
 
+import trackstore
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(ROOT, "state")
 with open(os.path.join(ROOT, "config.json")) as _fh:
@@ -137,6 +139,8 @@ def cents(p):
 # ================================================================ state
 
 def load(name, default):
+    if name == "tracks.json":   # old finished bets live in state/archive/ and are put back here (trackstore.py)
+        return trackstore.load(STATE, default)
     p = os.path.join(STATE, name)
     if os.path.exists(p):
         with open(p) as fh:
@@ -146,13 +150,12 @@ def load(name, default):
 
 def save(name, obj):
     os.makedirs(STATE, exist_ok=True)
+    if name == "tracks.json":   # no blank space, and old finished bets go to state/archive/ (100 MB GitHub limit)
+        return trackstore.save(STATE, obj)
     p = os.path.join(STATE, name)
     tmp = p + ".tmp"
-    # tracks.json has no spaces or line breaks (22 Dec 2026): GitHub refuses files over 100 MB and it was at 77 MB,
-    # a third of it blank space. Same content, so every reader (json.load) works as before.
-    style = {"separators": (",", ":")} if name == "tracks.json" else {"indent": 1}
     with open(tmp, "w") as fh:
-        json.dump(obj, fh, sort_keys=True, **style)
+        json.dump(obj, fh, sort_keys=True, indent=1)
         fh.write("\n")
     os.replace(tmp, p)
 

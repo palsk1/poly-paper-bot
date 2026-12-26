@@ -5,6 +5,10 @@ on:
     - cron: "17 5 * * *"
     - cron: "47 6 * * *"   # backup; does nothing if the first one already ran
   workflow_dispatch:
+    inputs:
+      catchup:
+        description: "true = started by watch because today's run was bumped; don't redo a main part that already ran"
+        default: "false"
 
 permissions:
   contents: write
@@ -24,7 +28,7 @@ jobs:
       - name: Run daily jobs
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-          FORCE: ${{ github.event_name == 'workflow_dispatch' }}
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && inputs.catchup != 'true' }}
         run: python3 bot.py daily
       - name: Kraken paper cards (public prices only, no login, no orders)
         # Jan, 6 Dec: three paper cards on Kraken's price bets. Every run rebuilds all bets from Kraken's public
@@ -60,6 +64,8 @@ jobs:
         run: |
           git config user.name "poly-paper-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # tells watch that today's whole daily run got through (its last step looks for this)
+          echo "{\"day\": \"$(date -u +%Y-%m-%d)\"}" > state/daily_done.json
           git add state LEARNINGS.md
           if ! git diff --cached --quiet; then
             git commit -m "daily: $(date -u +%Y-%m-%d)"
