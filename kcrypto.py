@@ -664,8 +664,7 @@ def _mid_after(w, t, side, k):
 def live_fills(track):
     """Closed live paper bets of a kmaker track from state/tracks.json."""
     try:
-        with open(os.path.join(bot.ROOT, "state", "tracks.json")) as fh:
-            tr = json.load(fh).get(track) or {}
+        tr = bot.load("tracks.json", {}).get(track) or {}
     except Exception:
         return []
     out = []
@@ -847,8 +846,7 @@ def losstape(track="kc_maker_safe"):
     bet: the real Kalshi trade tape from our bid to the close (when our paper bid would have filled, who sold to us,
     how low it traded). For the lost bets also Binance 1-second spot around the window and Kalshi's own settle value.
     Prints one JSON line per bet (prefix LT) for the write-up in backtest/kcloss.md. Reads only."""
-    with open(os.path.join(bot.ROOT, "state", "tracks.json")) as fh:
-        closed = (json.load(fh).get(track) or {}).get("closed") or []
+    closed = (bot.load("tracks.json", {}).get(track) or {}).get("closed") or []
     for c in closed:
         if c.get("reason") != "resolved":
             continue
@@ -929,8 +927,7 @@ def live_basis(track="kc_maker_safe"):
     CF Benchmarks' US-dollar index; Binance quotes in USDT, which ran ~0.09% higher over 60 days. The window's strike
     IS Kalshi's index at the open, so Binance at the open / strike = the gap at that moment, known before we bid.
     Prints one LB line per bet: the z the bot used and the z with Binance moved onto Kalshi's scale. Reads only."""
-    with open(os.path.join(bot.ROOT, "state", "tracks.json")) as fh:
-        closed = (json.load(fh).get(track) or {}).get("closed") or []
+    closed = (bot.load("tracks.json", {}).get(track) or {}).get("closed") or []
     for c in closed:
         if c.get("reason") != "resolved" or not c.get("strike"):
             continue
@@ -1234,8 +1231,7 @@ def fillaudit(arg=None):
     Prints one FA line per bet and a summary (FA_SUM). Reads only. Probe kc_fillaudit or kc_fillaudit_<track>."""
     import random
     track = arg or "kc_maker_safe_usd"
-    with open(os.path.join(bot.ROOT, "state", "tracks.json")) as fh:
-        closed = [c for c in ((json.load(fh).get(track) or {}).get("closed") or []) if c.get("reason") == "resolved"]
+    closed = [c for c in ((bot.load("tracks.json", {}).get(track) or {}).get("closed") or []) if c.get("reason") == "resolved"]
     rng = random.Random(1119)
     lost = [c for c in closed if c["exit"] < 0.5]
     pick = lost + rng.sample([c for c in closed if c["exit"] >= 0.5], min(80, len(closed) - len(lost)))
@@ -1371,7 +1367,7 @@ def night(minutes=3, level=0.95):
         rows = [{"t": r["t"], "c": r["price"], "p": (1.0 if r["won"] else 0.0) - r["price"]}
                 for r in variant_trades(sigs, "improve", level, z) if r["fills"][1]]
         table(f"{title}, {minutes} min left", rows)
-    st = json.load(open(os.path.join(bot.ROOT, "state", "tracks.json")))
+    st = bot.load("tracks.json", {})
     for tn in ("kc_maker", "kc_maker_safe", "kc_maker_safe_usd"):
         rows = [{"t": tsec(x["close"]) - 180, "c": x["cost"], "p": x["pnl"]} for x in st.get(tn, {}).get("closed", [])
                 if x.get("cost")]
