@@ -9618,6 +9618,51 @@
    "id": "KXEPLTEAMPOINTS-27-MCI75|will-manchester-city-finish-in-the-top-2-of-the-2026-27-english-premier-league-season",
    "reason": "Different questions: 75+ points vs top 2 finish.",
    "date": "2026-12-26"
+  },
+  {
+   "id": "KXPRESRUN-27JAN01-REMA|will-rahm-emanuel-announce-a-presidential-run-before-2027",
+   "reason": "Kalshi only counts a new announcement made after the market opened and excludes paperwork or exploratory committees; Polymarket has neither limit. No price gap either.",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "KXRT-CHI-60|children-of-blood-and-bone-rotten-tomatoes-score-20270118-threshold-60",
+   "reason": "Kalshi above 60, Polymarket 60 or higher: a score of exactly 60 splits them.",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "KXNFLCOACHOUT-27MAR01-SSTE|will-shane-steichen-win-the-2026-nfl-coach-of-the-year-award-for-the-2026-27-nfl-season-20260716005217094",
+   "reason": "Different questions: Steichen leaving the Colts vs Steichen winning Coach of the Year.",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "KXCBDCHILE-27JAN26-H25P|will-the-central-bank-of-colombia-decrease-the-monetary-policy-interest-rate-by-25-bps-at-the-january-2027-meeting",
+   "reason": "Different central banks and moves: Chile hiking 25+ bps vs Colombia cutting 25 bps.",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "KXWHRTOP5-27MAR20-CRI|will-sweden-be-top-5-in-the-world-happiness-report-2027",
+   "reason": "Different countries: Costa Rica vs Sweden.",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "KXEPLTEAMPOINTS-27-SUN50|will-sunderland-finish-in-the-top-2-of-the-2026-27-english-premier-league-season",
+   "reason": "Different questions: 50+ points vs top 2 finish.",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "KXFEATURETRAVISSCOTT-27-21S|will-travis-scott-release-an-album-in-2026",
+   "reason": "Different questions: 21 Savage featured on the album vs the album being released.",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "KXARENASCORE-OPUS56-1470|will-the-next-google-gemini-pro-model-added-to-the-arena-leaderboard-debut-at-a-score-of-at-least-1470",
+   "reason": "Different models: Claude Opus 5.6+ vs the next Gemini Pro.",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "KXBUNDESLIGATOP-27TOP4-VFB|will-mainz-05-finish-in-the-top-4-of-the-2026-27-bundesliga-season",
+   "reason": "Different clubs: Stuttgart vs Mainz 05.",
+   "date": "2026-12-27"
   }
  ],
  "rejected_events": [
@@ -9930,6 +9975,26 @@
    "event": "KXPCSALAW-26DEC",
    "reason": "Polymarket also counts any other 'qualifying' college-athlete bill; Kalshi only S. 4668.",
    "date": "2026-12-26"
+  },
+  {
+   "event": "KXNETFLIXRANKMOVIEGLOBAL2-26DEC28",
+   "reason": "Kalshi doesn't say English or non-English list; Polymarket breaks ties alphabetically and resolves 'Other' if the chart is late; Kalshi has neither.",
+   "date": "2026-12-27"
+  },
+  {
+   "event": "KXNETFLIXRANKMOVIEGLOBAL-26DEC28",
+   "reason": "Kalshi doesn't say English or non-English list; Polymarket breaks ties alphabetically and resolves 'Other' if the chart is late; Kalshi has neither.",
+   "date": "2026-12-27"
+  },
+  {
+   "event": "KXNETFLIXRANKSHOWGLOBAL2-26DEC28",
+   "reason": "Kalshi doesn't say English or non-English list; Polymarket breaks ties alphabetically and resolves 'Other' if the chart is late; Kalshi has neither.",
+   "date": "2026-12-27"
+  },
+  {
+   "event": "KXNETFLIXRANKSHOWRUNNERUP-26DEC28",
+   "reason": "Polymarket breaks ties alphabetically and resolves 'Other' if the chart is late; Kalshi has neither.",
+   "date": "2026-12-27"
   }
  ]
 }
