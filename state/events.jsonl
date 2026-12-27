@@ -168460,3 +168460,9 @@
 {"minutes_left": 2.71, "price": 0.951, "queue": 284.42, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC271700-00", "track": "kc_maker", "ts": "2026-12-27T21:57:19Z", "type": "kmaker_order"}
 {"minutes_left": 2.71, "price": 0.951, "queue": 284.42, "shares": 3, "side": "yes", "ticker": "KXETH15M-26DEC271700-00", "track": "kc_maker_pct", "ts": "2026-12-27T21:57:20Z", "type": "kmaker_order"}
 {"fee": 0.0014, "outcome": "No", "price": 0.972, "shares": 5, "title": "Will Bitcoin reach $52,000 on December 27?", "token": "585670201467624316530025452620560562343887355456907340065051149570433613825", "track": "endgame_sell98", "ts": "2026-12-27T21:59:29Z", "type": "paper_buy"}
+{"filled": 10.0, "pnl": 0.16, "price": 0.984, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC271700-00", "track": "kc_maker", "ts": "2026-12-27T22:01:58Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.49, "price": 0.951, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC271700-00", "track": "kc_maker", "ts": "2026-12-27T22:01:59Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC271700-00", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-27T22:01:59Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC271700-00", "track": "kc_maker_mid_fast", "ts": "2026-12-27T22:01:59Z", "type": "kmaker_fill"}
+{"filled": 3.0, "pnl": 0.048, "price": 0.984, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC271700-00", "track": "kc_maker_pct", "ts": "2026-12-27T22:01:59Z", "type": "kmaker_fill"}
+{"filled": 3.0, "pnl": 0.147, "price": 0.951, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC271700-00", "track": "kc_maker_pct", "ts": "2026-12-27T22:01:59Z", "type": "kmaker_fill"}
