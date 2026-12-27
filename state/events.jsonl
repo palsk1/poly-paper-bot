@@ -167582,3 +167582,7 @@
 {"filled": 3.0, "pnl": 0.048, "price": 0.984, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC271400-00", "track": "kc_maker_pct", "ts": "2026-12-27T19:03:19Z", "type": "kmaker_fill"}
 {"filled": 3.0, "pnl": 0.012, "price": 0.996, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC271400-00", "track": "kc_maker_pct", "ts": "2026-12-27T19:03:19Z", "type": "kmaker_fill"}
 {"fee": 0.0079, "outcome": "No", "price": 0.803, "shares": 5, "title": "Will Trump veto the chip export bill?", "token": "663094924839797153654363357775561765625074323219966592597761603860619591681", "track": "panic_fade_10c", "ts": "2026-12-27T19:07:44Z", "type": "paper_buy"}
+{"minutes_left": 3.05, "price": 0.974, "queue": 663.0, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC271415-15", "track": "kc_maker", "ts": "2026-12-27T19:11:59Z", "type": "kmaker_order"}
+{"minutes_left": 3.05, "price": 0.974, "queue": 663.0, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC271415-15", "track": "kc_maker_safe", "ts": "2026-12-27T19:11:59Z", "type": "kmaker_order"}
+{"minutes_left": 3.05, "price": 0.974, "queue": 663.0, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC271415-15", "track": "kc_maker_mid", "ts": "2026-12-27T19:11:59Z", "type": "kmaker_order"}
+{"minutes_left": 3.05, "price": 0.974, "queue": 663.0, "shares": 3, "side": "yes", "ticker": "KXHYPE15M-26DEC271415-15", "track": "kc_maker_pct", "ts": "2026-12-27T19:11:59Z", "type": "kmaker_order"}
