@@ -166055,3 +166055,9 @@
 {"filled": 6.0, "pnl": 0.03, "price": 0.995, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC270530-30", "track": "kc_filter_reference", "ts": "2026-12-27T10:32:22Z", "type": "kmaker_fill"}
 {"filled": 6.0, "pnl": 0.06, "price": 0.99, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC270530-30", "track": "kc_filter_reference", "ts": "2026-12-27T10:32:22Z", "type": "kmaker_fill"}
 {"filled": 6.0, "pnl": 0.042, "price": 0.993, "side": "yes", "through": true, "ticker": "KXDOGE15M-26DEC270530-30", "track": "kc_filter_reference", "ts": "2026-12-27T10:32:22Z", "type": "kmaker_fill"}
+{"minutes_left": 2.96, "price": 0.968, "queue": 107.0, "shares": 10, "side": "no", "ticker": "KXBNB15M-26DEC270545-45", "track": "kc_maker", "ts": "2026-12-27T10:42:02Z", "type": "kmaker_order"}
+{"minutes_left": 2.96, "price": 0.968, "queue": 107.0, "shares": 3, "side": "no", "ticker": "KXBNB15M-26DEC270545-45", "track": "kc_maker_pct", "ts": "2026-12-27T10:42:03Z", "type": "kmaker_order"}
+{"minutes_left": 2.96, "price": 0.961, "queue": 0, "shares": 10, "side": "no", "ticker": "KXSOL15M-26DEC270545-45", "track": "kc_maker", "ts": "2026-12-27T10:42:06Z", "type": "kmaker_order"}
+{"minutes_left": 2.96, "price": 0.961, "queue": 0, "shares": 10, "side": "no", "ticker": "KXSOL15M-26DEC270545-45", "track": "kc_maker_mid", "ts": "2026-12-27T10:42:06Z", "type": "kmaker_order"}
+{"minutes_left": 2.96, "price": 0.961, "queue": 0, "shares": 3, "side": "no", "ticker": "KXSOL15M-26DEC270545-45", "track": "kc_maker_pct", "ts": "2026-12-27T10:42:06Z", "type": "kmaker_order"}
+{"minutes_left": 2.96, "price": 0.996, "queue": 390.27, "shares": 10, "side": "no", "ticker": "KXZEC15M-26DEC270545-45", "track": "kc_maker_safe_usd_new", "ts": "2026-12-27T10:42:08Z", "type": "kmaker_order"}
