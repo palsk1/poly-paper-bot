@@ -5452,6 +5452,45 @@
    "verdict": "Looks real",
    "status": "paper",
    "src": "btc5seller.py, backtest/btc5_avg.md"
+  },
+  {
+   "id": "copy_the_future_news_7_day_top_20_first_buy_per_bet_5_min_la",
+   "date": "2026-12-24",
+   "what": "Copy the future.news 7-day top 20, first buy per bet, 5 min late (bets before the list week)",
+   "tries": 12,
+   "bets": 1078,
+   "groups": 719,
+   "per100": -5.42,
+   "floor100": -17.4,
+   "verdict": "Behind, but could be bad luck",
+   "status": "dropped",
+   "src": "topwallets.py, backtest/topwallets.md"
+  },
+  {
+   "id": "copy_zaizoibele_s_live_soccer_buys_at_60_80c_1_min_late_1c_f",
+   "date": "2026-12-24",
+   "what": "Copy ZaiZoiBele's live soccer buys at 60-80c, 1 min late + 1c, fresh markets (rule written down first)",
+   "tries": 30,
+   "bets": 1230,
+   "groups": 888,
+   "per100": -1.03,
+   "floor100": -8.8,
+   "verdict": "Behind, but could be bad luck",
+   "status": "dropped",
+   "src": "topwallets.py, backtest/topwallets_prereg.md"
+  },
+  {
+   "id": "copy_all_of_zaizoibele_s_100_buys_1_min_late_1c_fresh_market",
+   "date": "2026-12-24",
+   "what": "Copy all of ZaiZoiBele's $100+ buys, 1 min late + 1c, fresh markets",
+   "tries": 30,
+   "bets": 5637,
+   "groups": 2628,
+   "per100": 0.44,
+   "floor100": -6.54,
+   "verdict": "Ahead, but could be luck",
+   "status": "dropped",
+   "src": "topwallets.py, backtest/topwallets.md"
   }
  ]
 }

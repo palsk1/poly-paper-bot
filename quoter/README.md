@@ -111,7 +111,7 @@ GITHUB_TOKEN as the quoter. Score: `gh release download speed-data -p '*.gz'` th
 
 Jan asked for a restart from the phone. The listening boxes have no phone channel, so instead they look after
 themselves: `quoter/autoupdate.py`, every 10 minutes, checks GitHub for new code under `quoter/`, tests it in a
-side folder first, switches, restarts the listeners that are switched on (`quoter`, `speedcheck`), and goes back
+side folder first, switches, restarts the listeners that are switched on (`quoter`, `speedcheck`, `copywatch`), and goes back
 to the old code if one is not running 90 seconds later. Commits that touch nothing under `quoter/` never restart
 anything. It also removes the `git pull` from the services' start (the cause of the 28 Nov and 1-2 Dec silences).
 
@@ -121,3 +121,11 @@ Turn it on once per listening box (not on the real-money box, which has `live/au
 
 What it did last: `~/qenv/bin/python ~/poly-paper-bot/quoter/autoupdate.py status`, or
 `journalctl -u quoter-update -n 20 --no-pager`. Turn it off: `sudo systemctl disable --now quoter-update.timer`.
+
+## Fast copy test (24 Dec 2026)
+
+A third service, `copywatch`, on the combo box next to the combo listener: `quoter/copywatch.py` hears every fill of one
+wallet (ZaiZoiBele) from free public Polygon nodes and writes down the offers left afterwards. No key, no orders.
+Set up with one line: `curl -fsSL https://raw.githubusercontent.com/palsk1/poly-paper-bot/main/quoter/copy_setup.sh | bash`.
+Watch: `journalctl -u copywatch -f`. Stop for good: `sudo systemctl disable --now copywatch`. Logs: `~/copy-data`, and
+every half hour the release `copy-data`. Scored once a day by `copyscore.py`.
