@@ -167260,3 +167260,11 @@
 {"pnl": 0.3, "price": 0.97, "shares": 10.0, "side": "yes", "ticker": "KXTEMPCHIHS-26DEC2712-T41.99", "track": "kalshi_patient", "ts": "2026-12-27T17:08:35Z", "type": "kpatient_result"}
 {"fee": 0.0, "outcome": "Yes", "price": 0.84, "shares": 5, "title": "Houthis capture Taiz city by January 31, 2027?", "token": "11970986922994015226187497805761829291530410946263635096929745507538736805676", "track": "panic_fade_10c", "ts": "2026-12-27T17:09:39Z", "type": "paper_buy"}
 {"fee": 0.0, "outcome": "Yes", "price": 0.64, "shares": 5, "title": "Pedro S\u00e1nchez out as PM of Spain by January 15, 2027?", "token": "45406750871258656182294233314739356366484036131728089353963257435158056442188", "track": "panic_fade_10c", "ts": "2026-12-27T17:09:39Z", "type": "paper_buy"}
+{"minutes_left": 2.73, "price": 0.994, "queue": 0, "shares": 10, "side": "no", "ticker": "KXBNB15M-26DEC271215-15", "track": "kc_maker", "ts": "2026-12-27T17:12:16Z", "type": "kmaker_order"}
+{"minutes_left": 2.73, "price": 0.994, "queue": 0, "shares": 10, "side": "no", "ticker": "KXBNB15M-26DEC271215-15", "track": "kc_maker_mid", "ts": "2026-12-27T17:12:17Z", "type": "kmaker_order"}
+{"minutes_left": 2.73, "price": 0.994, "queue": 0, "shares": 3, "side": "no", "ticker": "KXBNB15M-26DEC271215-15", "track": "kc_maker_pct", "ts": "2026-12-27T17:12:17Z", "type": "kmaker_order"}
+{"minutes_left": 2.73, "price": 0.994, "queue": 0, "shares": 10, "side": "no", "ticker": "KXBNB15M-26DEC271215-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-27T17:12:17Z", "type": "kmaker_order"}
+{"minutes_left": 2.73, "price": 0.985, "queue": 0, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC271215-15", "track": "kc_maker", "ts": "2026-12-27T17:12:20Z", "type": "kmaker_order"}
+{"minutes_left": 2.73, "price": 0.985, "queue": 0, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC271215-15", "track": "kc_maker_mid", "ts": "2026-12-27T17:12:20Z", "type": "kmaker_order"}
+{"minutes_left": 2.73, "price": 0.985, "queue": 0, "shares": 3, "side": "no", "ticker": "KXXRP15M-26DEC271215-15", "track": "kc_maker_pct", "ts": "2026-12-27T17:12:20Z", "type": "kmaker_order"}
+{"minutes_left": 2.73, "price": 0.985, "queue": 0, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC271215-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-27T17:12:20Z", "type": "kmaker_order"}
