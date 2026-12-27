@@ -168528,3 +168528,4 @@
 {"filled": 3.0, "pnl": 0.006, "price": 0.998, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC271715-15", "track": "kc_maker_pct", "ts": "2026-12-27T22:17:55Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC271715-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-27T22:17:55Z", "type": "kmaker_fill"}
 {"filled": 6.0, "pnl": 0.012, "price": 0.998, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC271715-15", "track": "kc_filter_reference", "ts": "2026-12-27T22:17:55Z", "type": "kmaker_fill"}
+{"fee": 0.002, "outcome": "No", "price": 0.959, "shares": 5, "title": "Will the highest temperature in New York City be between 44\u00b0F and 45\u00b0F on December 28?", "token": "1257247565147083013211410932659884914096891061011105782063675099759360606977", "track": "endgame_sell98", "ts": "2026-12-27T22:22:22Z", "type": "paper_buy"}
