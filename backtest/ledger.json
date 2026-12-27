@@ -5491,6 +5491,45 @@
    "verdict": "Ahead, but could be luck",
    "status": "dropped",
    "src": "topwallets.py, backtest/topwallets.md"
+  },
+  {
+   "id": "ssrn_1_momentum_12_months_years_after_the_paper_300_costs",
+   "date": "2026-12-27",
+   "what": "SSRN 1 momentum 12 months, years after the paper, $300 costs",
+   "tries": 13,
+   "bets": 171,
+   "groups": 171,
+   "per100": -0.0,
+   "floor100": -2.44,
+   "verdict": "Behind, but could be bad luck",
+   "status": "dropped",
+   "src": "outside/ssrn.py"
+  },
+  {
+   "id": "ssrn_11_turn_of_the_month_indices_years_after_the_paper_300_",
+   "date": "2026-12-27",
+   "what": "SSRN 11 turn of the month, indices, years after the paper, $300 costs",
+   "tries": 13,
+   "bets": 219,
+   "groups": 219,
+   "per100": -0.14,
+   "floor100": -3.19,
+   "verdict": "Behind, but could be bad luck",
+   "status": "dropped",
+   "src": "outside/ssrn.py"
+  },
+  {
+   "id": "ssrn_13_dual_momentum_3_funds_over_cash_years_after_the_pape",
+   "date": "2026-12-27",
+   "what": "SSRN 13 dual momentum (3 funds), over cash, years after the paper",
+   "tries": 13,
+   "bets": 178,
+   "groups": 178,
+   "per100": 0.48,
+   "floor100": -2.26,
+   "verdict": "Ahead, but could be luck",
+   "status": "dropped",
+   "src": "outside/ssrn.py"
   }
  ]
 }

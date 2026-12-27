@@ -333,8 +333,9 @@ def run(pst, etf):
                 z, _ = scale(*money(W, R, False, [f], daily))
                 print(line(f"     {f} alone, after, $300 costs", stats(y[y.index > end], bb)),
                       "| paper costs", usd(stats(z[z.index > end])["a_year"] * BANK))
-        if "--exam" in sys.argv:
-            exam.score(exam_bets(a, b), f"SSRN {name}, years after the paper, $300 costs", tries=13, src="outside/ssrn.py")
+        c = exam.score(exam_bets(a, b), f"SSRN {name}, years after the paper, $300 costs", tries=13, src="outside/ssrn.py",
+                       log="--exam" in sys.argv and name.split()[0] in ("1", "11"), quiet=True)
+        print(f"  exam: {c['verdict']}, {usd(c['per100'], 2)} per $100 (luck range {usd(c['lo100'], 2)} to {usd(c['hi100'], 2)}), {c['groups']} months")
     print("\n## with government bonds added (4 families), after the paper")
     for name, (W, end, daily) in rules(R, P, C, list(FAM)).items():
         if int(name.split()[0]) <= 8:
@@ -354,10 +355,52 @@ def run(pst, etf):
             print(f"  {nm:10s} {a[:7]}-{b[:4]}: {usd(z.mean() / z.std() * 12 ** .5 * RISK * BANK)}/yr at $45 swings, "
                   f"ratio {z.mean() / z.std() * 12 ** .5:+.2f}")
     funds(etf)
+    backward(R, P, C, book)
     return book
 
 
+def backward(R, P, C, book):
+    """Jan's backward look: start from what won. Everything here is found by looking."""
+    print("\n## backward look, 12-month momentum, 2010 on")
+    W = rules(R, P, C)["1 momentum 12 months"][0]
+    x, b, _ = book["1 momentum 12 months", False]
+    y = x["2010":].groupby(x["2010":].index.year).sum() * BANK
+    print("  by year, paper costs:", " ".join(f"{k}:{usd(v)}" for k, v in y.items()))
+    m = x["2010":].groupby([x["2010":].index.year, x["2010":].index.month]).sum().sort_values() * BANK
+    print(f"  best 9 of {len(m)} months {usd(m[-9:].sum())}, all months {usd(m.sum())}")
+    for nm, f in (("bet up only", lambda w: w.clip(lower=0)), ("bet down only", lambda w: w.clip(upper=0))):
+        for small in (False, True):
+            print(line(f"  {nm}, {'$300' if small else 'paper'} costs", stats(scale(*money(f(W), R, small))[0]["2010":])))
+    g = {c: stats(scale(*money(W[[c]], R, True))[0]["2010":]) for c in W}
+    g = sorted(((d["a_year"] * BANK, c) for c, d in g.items() if d), reverse=True)
+    print("  markets, $300 costs, each alone, best 8:", ", ".join(f"{c} {usd(v)}" for v, c in g[:8]),
+          "| worst 5:", ", ".join(f"{c} {usd(v)}" for v, c in g[-5:]), f"| ahead {sum(v > 0 for v, _ in g)} of {len(g)}")
+    print("  just hold everything, same bumpiness, no signal:")
+    V, E = ann_vol(R), month_ends(R)
+    for f in MAIN:
+        r = R[FAM[f]]
+        w = (.4 / V[FAM[f]]).where(r.notna().rolling(10).sum() > 0).reindex(E)
+        w = w.div(w.notna().sum(axis=1).replace(0, np.nan), axis=0)
+        print(line(f"    hold {f}, $300 costs", stats(scale(*money(w, R, True))[0]["2010":])),
+              "| paper costs", usd(stats(scale(*money(w, R, False))[0]["2010":])["a_year"] * BANK))
+    print("  momentum 12 months at other yearly holding fees (all markets the same):")
+    global hold_cost
+    keep = hold_cost
+    for fee in (0, .005, .01, .02, .03, .04):
+        hold_cost = lambda m, fee=fee: fee
+        z = scale(*money(W, R, True))[0]["2010":]
+        print(f"    ${100 * fee:.1f} per $100: {usd(stats(z)['a_year'] * BANK)}/yr")
+    hold_cost = keep
+    names = [n for n, s in book if not s]
+    z = pd.DataFrame({n: book[n, False][0]["2013":] for n in names})
+    mix = z.mean(axis=1)
+    mix = mix * RISK / (mix.std() * YEAR ** .5)
+    k = pd.DataFrame({n: book[n, True][0]["2013":] for n in names}).mean(axis=1) * RISK / (z.mean(axis=1).std() * YEAR ** .5)
+    print(line("  all 11 rules together 2013 on, paper", stats(mix)), "| $300 costs", usd(stats(k)["a_year"] * BANK))
+
+
 def funds(etf):
+    import exam
     p = load_funds(etf)
     r, WW = fund_rules(p)
     print("\n## funds, real $300 bought, no loans, dividends in, 20c per $100 each way;", p.index[-1].date())
@@ -368,6 +411,12 @@ def funds(etf):
             x, turn = fund_money(W, r, start)
             d = stats(x)
             ex = x - cash.reindex(x.index).fillna(0)
+            if (n[:2], start[:4]) in (("12", "2008"), ("13", "2012")):
+                h = len(ex) // 2
+                c = exam.score(exam_bets(ex, pd.Series(1.0, ex.index)), f"SSRN {n}, over cash, years after the paper", tries=13,
+                               src="outside/ssrn.py", log="--exam" in sys.argv and n[:2] == "13", quiet=True)
+                print(f"  -> exam {n}: {c['verdict']}, {usd(c['per100'], 2)} per $100 a month (luck range {usd(c['lo100'], 2)} to "
+                      f"{usd(c['hi100'], 2)}); halves over cash {usd(ex[:h].sum() * BANK)} then {usd(ex[h:].sum() * BANK)}")
             eq = (1 + x).cumprod()
             print(f"  {n:42s} {usd(BANK * (eq.iloc[-1] - 1)):>7s} total, {usd(d['a_year'] * BANK):>5s}/yr, over cash "
                   f"{usd(ex.mean() * YEAR * BANK):>5s}/yr, ratio {ex.mean() / ex.std() * YEAR ** .5:+.2f}, deepest dip "
