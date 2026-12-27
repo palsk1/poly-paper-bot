@@ -165877,3 +165877,16 @@
 {"filled": 10.0, "pnl": 0.08, "price": 0.992, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC270445-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-27T09:47:11Z", "type": "kmaker_fill"}
 {"filled": 6.0, "pnl": 0.012, "price": 0.998, "side": "no", "through": true, "ticker": "KXBNB15M-26DEC270445-45", "track": "kc_filter_reference", "ts": "2026-12-27T09:47:11Z", "type": "kmaker_fill"}
 {"fee": 0.0011, "outcome": "No", "price": 0.978, "shares": 5, "title": "Will \"Jumanji: Open World\" Opening Weekend Box Office be between 60m and 65m?", "token": "1035000128076140573463199953896051627427798250339495139050052406269249062401", "track": "endgame_sell98", "ts": "2026-12-27T09:51:50Z", "type": "paper_buy"}
+{"cost": 4.4053, "title": "Will the price of Ethereum be above $1,700 on December 30?", "token": "852270766364862931845764626431521777149428320568520718253091806280568274945", "track": "crypto_no", "ts": "2026-12-27T10:02:16Z", "type": "skip_no_cash"}
+{"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXARTISTSTREAMSY-DOMDOL26DEC31-425.0M", "track": "kalshi_patient", "ts": "2026-12-27T10:03:14Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXFERT-26-1200", "track": "kalshi_patient", "ts": "2026-12-27T10:03:14Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.93, "shares": 10, "side": "yes", "ticker": "KXARTISTSTREAMSY-SZA26DEC31-7.75B", "track": "kalshi_patient", "ts": "2026-12-27T10:03:14Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXNFLRECYDSPROT-26DEC27SFKC-SFCMCCAFFREY23-100", "track": "kalshi_patient", "ts": "2026-12-27T10:03:14Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.978, "shares": 10, "side": "no", "ticker": "KXRECOGPALESTINE-27-FIN", "track": "kalshi_patient", "ts": "2026-12-27T10:03:14Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXFTCYOUTUBE-26SEP", "track": "kalshi_patient", "ts": "2026-12-27T10:03:14Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.961, "shares": 10, "side": "no", "ticker": "KXCALIFORNIALEAVE-27-CPAL", "track": "kalshi_patient", "ts": "2026-12-27T10:03:14Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXNFLTD-26DEC27JACDAL-JACBTUTEN33-3", "track": "kalshi_patient", "ts": "2026-12-27T10:03:14Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXBOARDNVDA-01JAN27-JDAB", "track": "kalshi_patient", "ts": "2026-12-27T10:03:14Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXNFLREC-26DEC27ARINO-NOJJOHNSON83-7", "track": "kalshi_patient", "ts": "2026-12-27T10:03:14Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXHYPEY-27JAN0100-B550000", "track": "kalshi_patient", "ts": "2026-12-27T10:03:14Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXPHILSNOWM-26DEC-4", "track": "kalshi_patient", "ts": "2026-12-27T10:03:14Z", "type": "kpatient_order"}
