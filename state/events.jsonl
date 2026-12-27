@@ -167497,3 +167497,8 @@
 {"filled": 10.0, "pnl": 0.19, "price": 0.981, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC271300-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-27T18:03:09Z", "type": "kmaker_fill"}
 {"fee": 0.0057, "outcome": "No", "price": 0.87, "shares": 5, "title": "Will Bitcoin reach $52,000 on December 27?", "token": "585670201467624316530025452620560562343887355456907340065051149570433613825", "track": "w_tokor", "ts": "2026-12-27T18:05:41Z", "type": "paper_buy"}
 {"fee": 0.0057, "outcome": "No", "price": 0.87, "shares": 5, "title": "Will Bitcoin reach $52,000 on December 27?", "token": "585670201467624316530025452620560562343887355456907340065051149570433613825", "track": "wb_tokor", "ts": "2026-12-27T18:05:42Z", "type": "paper_buy"}
+{"minutes_left": 2.85, "price": 0.956, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXBNB15M-26DEC271315-15", "track": "kc_maker", "ts": "2026-12-27T18:12:09Z", "type": "kmaker_order"}
+{"minutes_left": 2.85, "price": 0.956, "queue": 0, "shares": 3, "side": "yes", "ticker": "KXBNB15M-26DEC271315-15", "track": "kc_maker_pct", "ts": "2026-12-27T18:12:09Z", "type": "kmaker_order"}
+{"minutes_left": 2.85, "price": 0.997, "queue": 23.0, "shares": 10, "side": "yes", "ticker": "KXNEAR15M-26DEC271315-15", "track": "kc_maker_safe_usd_new", "ts": "2026-12-27T18:12:12Z", "type": "kmaker_order"}
+{"minutes_left": 2.85, "price": 0.97, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC271315-15", "track": "kc_maker", "ts": "2026-12-27T18:12:12Z", "type": "kmaker_order"}
+{"minutes_left": 2.85, "price": 0.97, "queue": 0, "shares": 3, "side": "yes", "ticker": "KXSOL15M-26DEC271315-15", "track": "kc_maker_pct", "ts": "2026-12-27T18:12:12Z", "type": "kmaker_order"}
