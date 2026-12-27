@@ -164033,3 +164033,6 @@
 {"kind": "other", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXPJMWESTM-01DEC26-T80", "track": "kalshi_patient", "ts": "2026-12-27T00:21:45Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXPRESSBRIEFINGCOUNT-26DEC-A4", "track": "kalshi_patient", "ts": "2026-12-27T00:21:45Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXPANAMAWEEKLY-26DEC27-T205", "track": "kalshi_patient", "ts": "2026-12-27T00:21:45Z", "type": "kpatient_order"}
+{"minutes_left": 1.19, "price": 0.992, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC261930-30", "track": "kc_maker", "ts": "2026-12-27T00:28:50Z", "type": "kmaker_order"}
+{"minutes_left": 1.19, "price": 0.992, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC261930-30", "track": "kc_maker_safe", "ts": "2026-12-27T00:28:51Z", "type": "kmaker_order"}
+{"minutes_left": 1.19, "price": 0.992, "queue": 0, "shares": 3, "side": "yes", "ticker": "KXETH15M-26DEC261930-30", "track": "kc_maker_pct", "ts": "2026-12-27T00:28:51Z", "type": "kmaker_order"}
