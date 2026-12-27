@@ -168954,3 +168954,7 @@
 {"pnl": 0.4, "price": 0.96, "shares": 10.0, "side": "no", "ticker": "KXNHLFIRSTGOAL-26DEC27PHICHI-CHIAFRONDELL16", "track": "kalshi_patient", "ts": "2026-12-27T23:33:07Z", "type": "kpatient_result"}
 {"filled": 10.0, "price": 0.92, "side": "yes", "through": true, "ticker": "KXNETFLIXRANKMOVIERUNNERUP-26DEC28-FUR", "track": "kalshi_patient", "ts": "2026-12-27T23:36:43Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.95, "side": "no", "through": true, "ticker": "KXNFLSFTY-26DEC27JACDAL-Y", "track": "kalshi_patient", "ts": "2026-12-27T23:36:44Z", "type": "kpatient_fill"}
+{"fee": 0.0013, "outcome": "No", "price": 0.974, "shares": 5, "title": "Will the highest temperature in Madrid be 14\u00b0C on December 28?", "token": "1269284021674352424328949067865820362686392000502570193479086269836430411265", "track": "endgame_sell98", "ts": "2026-12-27T23:42:33Z", "type": "paper_buy"}
+{"minutes_left": 2.38, "price": 0.993, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC271845-45", "track": "kc_maker", "ts": "2026-12-27T23:42:40Z", "type": "kmaker_order"}
+{"minutes_left": 2.38, "price": 0.993, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC271845-45", "track": "kc_maker_mid", "ts": "2026-12-27T23:42:40Z", "type": "kmaker_order"}
+{"minutes_left": 2.38, "price": 0.993, "queue": 0, "shares": 3, "side": "yes", "ticker": "KXSOL15M-26DEC271845-45", "track": "kc_maker_pct", "ts": "2026-12-27T23:42:40Z", "type": "kmaker_order"}
