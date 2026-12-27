@@ -167745,3 +167745,8 @@
 {"kind": "other", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXCOPPERCABLE-28-27JAN01", "track": "kalshi_patient", "ts": "2026-12-27T19:37:41Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXPRESRUN-27JAN01-BCAR", "track": "kalshi_patient", "ts": "2026-12-27T19:37:41Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXNHLFIRSTGOAL-26DEC27EDMCBJ-CBJLDELBELBELLUZ93", "track": "kalshi_patient", "ts": "2026-12-27T19:37:41Z", "type": "kpatient_order"}
+{"fee": 0.0022, "outcome": "No", "price": 0.953, "shares": 5, "title": "Will Ethereum reach $1,700 December 21-27?", "token": "538807378304017651535652611291149559245671982965187077733070531828876574721", "track": "endgame_sell98", "ts": "2026-12-27T19:41:59Z", "type": "paper_buy"}
+{"cost": 4.4053, "title": "Will Solana reach $70 in December?", "token": "776682665872391157942539878960653967655602304613943089659003216561623269377", "track": "crypto_no", "ts": "2026-12-27T19:45:47Z", "type": "skip_no_cash"}
+{"filled": 10.0, "price": 0.92, "side": "no", "through": true, "ticker": "KXHIGHTTTN-26DEC27-B48.5", "track": "kalshi_patient", "ts": "2026-12-27T19:45:58Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.94, "side": "no", "through": false, "ticker": "KXNFLTD-26DEC27JACDAL-JACJMEYERS3-2", "track": "kalshi_patient", "ts": "2026-12-27T19:45:58Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.95, "side": "yes", "through": true, "ticker": "KXRAINNYCM-26DEC-8", "track": "kalshi_patient", "ts": "2026-12-27T19:45:58Z", "type": "kpatient_fill"}
