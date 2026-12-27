@@ -7,6 +7,7 @@ Jan asked: is https://polymarket.com/combos worth exploring?
 - Your request goes to pro market makers. They have 0.4 seconds to answer with a price, you get 5-10 seconds to take it.
   There is no order book. If no maker answers, you can't buy.
 - A user can **only buy (or sell back) the Yes side**, the parlay. The No side ("not all legs win") is the maker's side.
+  (Out of date since 25 Dec: a user can split $1 into both sides and sell the parlay, see combomiss.md.)
   So you can't bet against parlay gamblers as a user. Only a maker can, and that needs an API key (on Jan's own
   server), money and a bot that answers in 0.4 seconds.
 - Fee: the sports rate, 0.05 x price x (1 - price) per share (checked on a real buy: $515.74 on 44,044 shares at 37.4c).

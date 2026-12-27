@@ -5493,6 +5493,19 @@
    "src": "topwallets.py, backtest/topwallets.md"
   },
   {
+   "id": "combo_house_3_6_legs_only_tickets_of_100_11_24_dec_check",
+   "date": "2026-12-25",
+   "what": "Combo house, 3-6 legs, only tickets of $100+ (11-24 Dec check)",
+   "tries": 2,
+   "bets": 1335,
+   "groups": 14,
+   "per100": -3.74,
+   "floor100": -23.28,
+   "verdict": "Behind, but could be bad luck",
+   "status": "dropped",
+   "src": "combomiss.py"
+  },
+  {
    "id": "ssrn_1_momentum_12_months_years_after_the_paper_300_costs",
    "date": "2026-12-27",
    "what": "SSRN 1 momentum 12 months, years after the paper, $300 costs",
