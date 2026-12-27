@@ -164456,3 +164456,5 @@
 {"filled": 4.0, "price": 0.97, "side": "yes", "through": true, "ticker": "KXDIESELD-26DEC27-T4.910", "track": "pump_wait", "ts": "2026-12-27T03:03:06Z", "type": "kpatient_fill"}
 {"filled": 25.0, "price": 0.98, "side": "no", "through": true, "ticker": "KXDIESELD-26DEC27-T4.925", "track": "pump_wait", "ts": "2026-12-27T03:03:06Z", "type": "kpatient_fill"}
 {"ask": 0.96, "price": 0.95, "shares": 26, "side": "no", "ticker": "KXDIESELD-26DEC27-T4.920", "track": "pump_wait", "ts": "2026-12-27T03:03:07Z", "type": "kpump_order"}
+{"fee": 0.0013, "outcome": "No", "price": 0.973, "shares": 5, "title": "Will \"Jumanji: Open World\" Opening Weekend Box Office be between 45m and 50m?", "token": "1035000128076140573463199953896051627427798250339495139050052406269249061633", "track": "endgame_sell98", "ts": "2026-12-27T03:07:01Z", "type": "paper_buy"}
+{"pnl": 0.7, "price": 0.93, "shares": 10.0, "side": "yes", "ticker": "KXETHD-26DEC2622-T1569.99", "track": "kalshi_patient", "ts": "2026-12-27T03:07:15Z", "type": "kpatient_result"}
