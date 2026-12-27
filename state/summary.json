@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T21:04:25Z",
+ "generated": "2026-12-27T22:07:56Z",
  "his_book": {
   "biggest_position_share": 0.123,
   "cost_min_size_each": 129.03,
@@ -65,11 +65,11 @@
    "money_needed": 0.0,
    "open": 100,
    "peak_open_cost": 473.041237,
-   "pnl": 12.4045,
+   "pnl": 13.6195,
    "realized": 1.7401,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": -0.6876,
+   "today": 0.5274,
    "trust": {
     "avg_per_100": 1.31,
     "best_per_100": 8.29,
@@ -90,7 +90,7 @@
     "to_go_to": "Looks real",
     "worst_per_100": -20.75
    },
-   "unrealized": 10.6645,
+   "unrealized": 11.8795,
    "wins": 24
   },
   "claude": {
@@ -101,11 +101,11 @@
    "money_needed": 0.0,
    "open": 10,
    "peak_open_cost": 45.341408,
-   "pnl": 4.7136,
+   "pnl": 4.7836,
    "realized": 1.17,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.41,
+   "today": 0.48,
    "trust": {
     "avg_per_100": 5.15,
     "best_per_100": 8.47,
@@ -126,7 +126,7 @@
     "to_go_to": "Looks real",
     "worst_per_100": -69.18
    },
-   "unrealized": 3.5436,
+   "unrealized": 3.6136,
    "wins": 5
   },
   "consensus_2": {
@@ -137,11 +137,11 @@
    "money_needed": 184.6455,
    "open": 60,
    "peak_open_cost": 180.9353,
-   "pnl": 22.6518,
+   "pnl": 22.7518,
    "realized": 22.6005,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": -0.04,
+   "today": 0.06,
    "trust": {
     "avg_per_100": 9.25,
     "best_per_100": 25.85,
@@ -162,7 +162,7 @@
     "to_go_to": "Looks real",
     "worst_per_100": -24.07
    },
-   "unrealized": 0.0513,
+   "unrealized": 0.1513,
    "wins": 61
   },
   "consensus_3": {
@@ -173,11 +173,11 @@
    "money_needed": 181.0427,
    "open": 56,
    "peak_open_cost": 184.596945,
-   "pnl": 26.7885,
+   "pnl": 26.8435,
    "realized": 25.2036,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.9697,
+   "today": 1.0247,
    "trust": {
     "avg_per_100": 21.28,
     "best_per_100": 46.1,
@@ -198,7 +198,7 @@
     "to_go_to": "Looks real",
     "worst_per_100": -29.0
    },
-   "unrealized": 1.585,
+   "unrealized": 1.64,
    "wins": 59
   },
   "control_longshot": {
@@ -209,11 +209,11 @@
    "money_needed": 0.0,
    "open": 38,
    "peak_open_cost": 13.727311,
-   "pnl": 5.7673,
+   "pnl": 5.9273,
    "realized": 8.6439,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": -1.6564,
+   "today": -1.4964,
    "trust": {
     "avg_per_100": 21.04,
     "best_per_100": 86.03,
@@ -234,7 +234,7 @@
     "to_go_to": "Looks real",
     "worst_per_100": -100.0
    },
-   "unrealized": -2.8767,
+   "unrealized": -2.7167,
    "wins": 9
   },
   "control_random": {
@@ -245,11 +245,11 @@
    "money_needed": 0.0,
    "open": 28,
    "peak_open_cost": 78.815579,
-   "pnl": -36.4571,
+   "pnl": -36.6321,
    "realized": -34.837,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": -0.705,
+   "today": -0.88,
    "trust": {
     "avg_per_100": -26.67,
     "best_per_100": -5.75,
@@ -266,7 +266,7 @@
     "proven": false,
     "worst_per_100": -68.29
    },
-   "unrealized": -1.6201,
+   "unrealized": -1.7951,
    "wins": 26
   },
   "crypto_late": {
@@ -313,11 +313,11 @@
    "money_needed": 0.0,
    "open": 9,
    "peak_open_cost": 50.240689,
-   "pnl": -11.8106,
+   "pnl": -11.3806,
    "realized": -9.9088,
    "refills": 0,
-   "skipped_no_cash": 733,
-   "today": -1.34,
+   "skipped_no_cash": 734,
+   "today": -0.91,
    "trust": {
     "avg_per_100": -3.17,
     "best_per_100": 5.62,
@@ -338,7 +338,7 @@
     "to_go_to": "Losing",
     "worst_per_100": -21.57
    },
-   "unrealized": -1.9018,
+   "unrealized": -1.4718,
    "wins": 68
   },
   "econ_fav": {
@@ -430,11 +430,11 @@
    "money_needed": 0.0,
    "open": 5,
    "peak_open_cost": 197.655143,
-   "pnl": -32.9078,
+   "pnl": -32.8478,
    "realized": -31.4099,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": -0.685,
+   "today": -0.625,
    "trust": {
     "avg_per_100": -4.43,
     "best_per_100": -1.24,
@@ -451,7 +451,7 @@
     "proven": false,
     "worst_per_100": -11.65
    },
-   "unrealized": -1.4979,
+   "unrealized": -1.4379,
    "wins": 136
   },
   "endgame_ending_soon": {
@@ -487,36 +487,36 @@
    "wins": 123
   },
   "endgame_sell98": {
-   "cash": 272.8167,
-   "closed": 2342,
+   "cash": 287.6726,
+   "closed": 2346,
    "deposited": 500.0,
    "losses": 131,
    "money_needed": 0.0,
-   "open": 27,
+   "open": 24,
    "peak_open_cost": 194.683414,
-   "pnl": -108.9183,
-   "realized": -96.1472,
+   "pnl": -106.2074,
+   "realized": -95.8308,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": -6.2975,
+   "today": -3.5866,
    "trust": {
-    "avg_per_100": -1.13,
+    "avg_per_100": -1.12,
     "best_per_100": -0.55,
-    "finished": 2342,
-    "profit": -623.3142,
+    "finished": 2346,
+    "profit": -622.1059,
     "proven": false,
-    "worst_per_100": -2.31
+    "worst_per_100": -2.3
    },
    "trust_paper": {
     "avg_per_100": -0.84,
-    "best_per_100": -0.27,
-    "finished": 2342,
-    "profit": -96.1472,
+    "best_per_100": -0.26,
+    "finished": 2346,
+    "profit": -95.8308,
     "proven": false,
     "worst_per_100": -2.02
    },
-   "unrealized": -12.7711,
-   "wins": 2211
+   "unrealized": -10.3766,
+   "wins": 2215
   },
   "endgame_strict": {
    "cash": 501.8211,
@@ -606,11 +606,11 @@
    "money_needed": 0.0,
    "open": 1,
    "peak_open_cost": 28.51703,
-   "pnl": -17.4833,
+   "pnl": -17.4333,
    "realized": -17.0833,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": -0.2,
+   "today": -0.15,
    "trust": {
     "avg_per_100": -8.6,
     "best_per_100": -3.48,
@@ -627,7 +627,7 @@
     "proven": false,
     "worst_per_100": -19.82
    },
-   "unrealized": -0.4,
+   "unrealized": -0.35,
    "wins": 43
   },
   "fade_sure": {
@@ -674,11 +674,11 @@
    "money_needed": 0.0,
    "open": 30,
    "peak_open_cost": 138.598429,
-   "pnl": -10.5103,
+   "pnl": -10.4753,
    "realized": -19.4078,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.665,
+   "today": 0.7,
    "trust": {
     "avg_per_100": -33.18,
     "best_per_100": -8.06,
@@ -695,7 +695,7 @@
     "proven": false,
     "worst_per_100": -86.1
    },
-   "unrealized": 8.8975,
+   "unrealized": 8.9325,
    "wins": 8
   },
   "fav_cut_losses": {
@@ -706,11 +706,11 @@
    "money_needed": 0.0,
    "open": 19,
    "peak_open_cost": 135.407383,
-   "pnl": -4.2692,
+   "pnl": -4.2042,
    "realized": -4.7918,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": -0.4644,
+   "today": -0.3994,
    "trust": {
     "avg_per_100": -1.48,
     "best_per_100": 2.08,
@@ -731,7 +731,7 @@
     "to_go_to": "Losing",
     "worst_per_100": -10.61
    },
-   "unrealized": 0.5226,
+   "unrealized": 0.5876,
    "wins": 62
   },
   "fav_fee_free": {
@@ -742,11 +742,11 @@
    "money_needed": 0.0,
    "open": 40,
    "peak_open_cost": 187.475,
-   "pnl": 0.05,
+   "pnl": 0.085,
    "realized": -7.09,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 4.095,
+   "today": 4.13,
    "trust": {
     "avg_per_100": -6.05,
     "best_per_100": 5.63,
@@ -767,7 +767,7 @@
     "to_go_to": "Losing",
     "worst_per_100": -34.55
    },
-   "unrealized": 7.14,
+   "unrealized": 7.175,
    "wins": 22
   },
   "fav_mid_80_90": {
@@ -778,11 +778,11 @@
    "money_needed": 0.0,
    "open": 30,
    "peak_open_cost": 130.869438,
-   "pnl": -7.7262,
+   "pnl": -7.6262,
    "realized": -22.2155,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 3.07,
+   "today": 3.17,
    "trust": {
     "avg_per_100": -18.43,
     "best_per_100": -1.31,
@@ -799,7 +799,7 @@
     "proven": false,
     "worst_per_100": -55.02
    },
-   "unrealized": 14.4893,
+   "unrealized": 14.5893,
    "wins": 19
   },
   "fav_short_90_95": {
@@ -810,11 +810,11 @@
    "money_needed": 0.0,
    "open": 32,
    "peak_open_cost": 159.747153,
-   "pnl": 5.1714,
+   "pnl": 5.2114,
    "realized": 0.8714,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 1.4219,
+   "today": 1.4619,
    "trust": {
     "avg_per_100": 0.08,
     "best_per_100": 3.98,
@@ -835,7 +835,7 @@
     "to_go_to": "Looks real",
     "worst_per_100": -8.96
    },
-   "unrealized": 4.3,
+   "unrealized": 4.34,
    "wins": 101
   },
   "fav_short_95_98": {
@@ -911,78 +911,78 @@
    "wins": 2
   },
   "kalshi_patient": {
-   "cash": 234.7596,
-   "closed": 2283,
+   "cash": 87.3496,
+   "closed": 2289,
    "deposited": 1000.0,
    "losses": 140,
    "money_needed": 1033.2464,
-   "open": 82,
+   "open": 98,
    "peak_open_cost": 1033.246429,
-   "pnl": -73.7274,
-   "realized": -73.7274,
+   "pnl": -70.2474,
+   "realized": -70.2474,
    "refills": 0,
-   "skipped_no_cash": 970,
-   "today": -4.8995,
+   "skipped_no_cash": 971,
+   "today": -1.4195,
    "trust": {
-    "avg_per_100": -0.19,
-    "best_per_100": 0.69,
-    "finished": 2283,
-    "profit": -271.1082,
+    "avg_per_100": -0.17,
+    "best_per_100": 0.7,
+    "finished": 2289,
+    "profit": -262.6688,
     "proven": false,
-    "to_go": 47193,
+    "to_go": 57263,
     "to_go_to": "Losing",
-    "worst_per_100": -1.95
+    "worst_per_100": -1.93
    },
    "trust_paper": {
-    "avg_per_100": -0.19,
-    "best_per_100": 0.69,
-    "finished": 2283,
-    "profit": -73.7274,
+    "avg_per_100": -0.17,
+    "best_per_100": 0.7,
+    "finished": 2289,
+    "profit": -70.2474,
     "proven": false,
-    "to_go": 47202,
+    "to_go": 57275,
     "to_go_to": "Losing",
-    "worst_per_100": -1.95
+    "worst_per_100": -1.93
    },
-   "unfilled": 15000,
+   "unfilled": 15002,
    "unrealized": 0.0,
-   "wins": 2143
+   "wins": 2149
   },
   "kc_maker": {
-   "cash": 207.6053,
-   "closed": 10552,
+   "cash": 209.1053,
+   "closed": 10566,
    "deposited": 100.0,
    "losses": 147,
    "money_needed": 69.86,
    "open": 0,
    "peak_open_cost": 69.86,
-   "pnl": 107.6053,
-   "realized": 107.6053,
+   "pnl": 109.1053,
+   "realized": 109.1053,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": -5.52,
+   "today": -4.02,
    "trust": {
     "avg_per_100": 0.12,
     "best_per_100": 0.31,
-    "finished": 10552,
-    "profit": 231.7301,
+    "finished": 10566,
+    "profit": 235.5718,
     "proven": false,
-    "to_go": 98564,
+    "to_go": 96071,
     "to_go_to": "Looks real",
     "worst_per_100": -0.27
    },
    "trust_paper": {
     "avg_per_100": 0.12,
     "best_per_100": 0.31,
-    "finished": 10552,
-    "profit": 107.6053,
+    "finished": 10566,
+    "profit": 109.1053,
     "proven": false,
-    "to_go": 98531,
+    "to_go": 96039,
     "to_go_to": "Looks real",
     "worst_per_100": -0.27
    },
-   "unfilled": 2485,
+   "unfilled": 2487,
    "unrealized": 0.0,
-   "wins": 10405
+   "wins": 10419
   },
   "kc_maker_early": {
    "cash": 129.6413,
@@ -1170,97 +1170,97 @@
    "wins": 1708
   },
   "kc_maker_jump": {
-   "cash": 134.5754,
-   "closed": 652,
+   "cash": 135.6354,
+   "closed": 663,
    "deposited": 100.0,
    "losses": 2,
    "money_needed": 69.8,
    "open": 0,
    "peak_open_cost": 69.8,
-   "pnl": 34.5754,
-   "realized": 34.5754,
+   "pnl": 35.6354,
+   "realized": 35.6354,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 3.3782,
+   "today": 4.4382,
    "trust": {
-    "avg_per_100": 0.54,
+    "avg_per_100": 0.55,
     "best_per_100": 0.9,
-    "finished": 652,
-    "profit": 86.4151,
+    "finished": 663,
+    "profit": 89.1184,
     "proven": false,
-    "to_go": 1042,
+    "to_go": 979,
     "to_go_to": "Looks real",
-    "worst_per_100": -0.48
+    "worst_per_100": -0.46
    },
    "trust_paper": {
-    "avg_per_100": 0.54,
+    "avg_per_100": 0.55,
     "best_per_100": 0.9,
-    "finished": 652,
-    "profit": 34.5754,
+    "finished": 663,
+    "profit": 35.6354,
     "proven": false,
-    "to_go": 1042,
+    "to_go": 979,
     "to_go_to": "Looks real",
-    "worst_per_100": -0.48
+    "worst_per_100": -0.46
    },
-   "unfilled": 198,
+   "unfilled": 201,
    "unrealized": 0.0,
-   "wins": 650
+   "wins": 661
   },
   "kc_maker_mid": {
-   "cash": 132.465,
-   "closed": 4691,
+   "cash": 133.315,
+   "closed": 4703,
    "deposited": 200.0,
    "losses": 55,
    "money_needed": 69.86,
    "open": 0,
    "peak_open_cost": 69.86,
-   "pnl": -67.535,
-   "realized": -67.535,
+   "pnl": -66.685,
+   "realized": -66.685,
    "refills": 1,
    "skipped_no_cash": 0,
-   "today": 7.79,
+   "today": 8.64,
    "trust": {
     "avg_per_100": -0.14,
     "best_per_100": 0.12,
-    "finished": 4691,
-    "profit": -178.8092,
+    "finished": 4703,
+    "profit": -176.6621,
     "proven": false,
-    "to_go": 11969,
+    "to_go": 12448,
     "to_go_to": "Losing",
     "worst_per_100": -0.68
    },
    "trust_paper": {
     "avg_per_100": -0.14,
     "best_per_100": 0.12,
-    "finished": 4691,
-    "profit": -67.535,
+    "finished": 4703,
+    "profit": -66.685,
     "proven": false,
-    "to_go": 11979,
+    "to_go": 12458,
     "to_go_to": "Losing",
     "worst_per_100": -0.68
    },
-   "unfilled": 1537,
+   "unfilled": 1539,
    "unrealized": 0.0,
-   "wins": 4636
+   "wins": 4648
   },
   "kc_maker_mid_10m_fast": {
-   "cash": 302.0032,
-   "closed": 7105,
+   "cash": 299.221,
+   "closed": 7126,
    "deposited": 300.0,
-   "losses": 255,
+   "losses": 256,
    "money_needed": 69.69,
    "open": 0,
    "peak_open_cost": 69.69,
-   "pnl": 2.0032,
-   "realized": 2.0032,
+   "pnl": -0.779,
+   "realized": -0.779,
    "refills": 2,
    "skipped_no_cash": 0,
-   "today": -36.8334,
+   "today": -39.6156,
    "trust": {
     "avg_per_100": 0.02,
-    "best_per_100": 0.41,
-    "finished": 7105,
-    "profit": -42.9442,
+    "best_per_100": 0.4,
+    "finished": 7126,
+    "profit": -51.0905,
     "proven": false,
     "to_go": -1,
     "to_go_to": "Promising, needs more bets",
@@ -1268,9 +1268,9 @@
    },
    "trust_paper": {
     "avg_per_100": 0.02,
-    "best_per_100": 0.41,
-    "finished": 7105,
-    "profit": 2.0032,
+    "best_per_100": 0.4,
+    "finished": 7126,
+    "profit": -0.779,
     "proven": false,
     "to_go": -1,
     "to_go_to": "Promising, needs more bets",
@@ -1278,44 +1278,44 @@
    },
    "unfilled": 1199,
    "unrealized": 0.0,
-   "wins": 6850
+   "wins": 6870
   },
   "kc_maker_mid_fast": {
-   "cash": 229.5521,
-   "closed": 8881,
+   "cash": 232.2819,
+   "closed": 8902,
    "deposited": 200.0,
    "losses": 167,
    "money_needed": 69.75,
    "open": 0,
    "peak_open_cost": 69.75,
-   "pnl": 29.5521,
-   "realized": 29.5521,
+   "pnl": 32.2819,
+   "realized": 32.2819,
    "refills": 1,
    "skipped_no_cash": 0,
-   "today": 12.7075,
+   "today": 15.4373,
    "trust": {
-    "avg_per_100": 0.04,
+    "avg_per_100": 0.05,
     "best_per_100": 0.29,
-    "finished": 8881,
-    "profit": 38.8387,
+    "finished": 8902,
+    "profit": 45.785,
     "proven": false,
-    "to_go": -1,
-    "to_go_to": "Promising, needs more bets",
+    "to_go": 894287,
+    "to_go_to": "Looks real",
     "worst_per_100": -0.44
    },
    "trust_paper": {
-    "avg_per_100": 0.04,
+    "avg_per_100": 0.05,
     "best_per_100": 0.29,
-    "finished": 8881,
-    "profit": 29.5521,
+    "finished": 8902,
+    "profit": 32.2819,
     "proven": false,
-    "to_go": -1,
-    "to_go_to": "Promising, needs more bets",
+    "to_go": 894544,
+    "to_go_to": "Looks real",
     "worst_per_100": -0.44
    },
    "unfilled": 1668,
    "unrealized": 0.0,
-   "wins": 8714
+   "wins": 8735
   },
   "kc_maker_oil": {
    "cash": 111.2596,
@@ -1392,370 +1392,370 @@
    "wins": 550
   },
   "kc_maker_pct": {
-   "cash": 32.0414,
-   "closed": 6387,
+   "cash": 32.4914,
+   "closed": 6401,
    "deposited": 250.0,
    "losses": 103,
    "money_needed": 223.52,
    "open": 0,
    "peak_open_cost": 223.52,
-   "pnl": -217.9586,
-   "realized": -217.9586,
+   "pnl": -217.5086,
+   "realized": -217.5086,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": -2.672,
+   "today": -2.222,
    "trust": {
-    "avg_per_100": -0.12,
+    "avg_per_100": -0.11,
     "best_per_100": 0.15,
-    "finished": 6387,
-    "profit": -230.6108,
+    "finished": 6401,
+    "profit": -226.7691,
     "proven": false,
-    "to_go": 27412,
+    "to_go": 28936,
     "to_go_to": "Losing",
     "worst_per_100": -0.65
    },
    "trust_paper": {
-    "avg_per_100": -0.12,
+    "avg_per_100": -0.11,
     "best_per_100": 0.15,
-    "finished": 6387,
-    "profit": -217.9586,
+    "finished": 6401,
+    "profit": -217.5086,
     "proven": false,
-    "to_go": 27431,
+    "to_go": 28956,
     "to_go_to": "Losing",
     "worst_per_100": -0.65
    },
-   "unfilled": 1778,
+   "unfilled": 1780,
    "unrealized": 0.0,
-   "wins": 6284
+   "wins": 6298
   },
   "kc_maker_safe": {
-   "cash": 210.6147,
-   "closed": 5316,
+   "cash": 211.2547,
+   "closed": 5325,
    "deposited": 100.0,
    "losses": 41,
    "money_needed": 69.86,
    "open": 0,
    "peak_open_cost": 69.86,
-   "pnl": 110.6147,
-   "realized": 110.6147,
+   "pnl": 111.2547,
+   "realized": 111.2547,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 7.1134,
+   "today": 7.7534,
    "trust": {
     "avg_per_100": 0.22,
     "best_per_100": 0.42,
-    "finished": 5316,
-    "profit": 270.1378,
+    "finished": 5325,
+    "profit": 271.7559,
     "proven": false,
-    "to_go": 13303,
+    "to_go": 13124,
     "to_go_to": "Looks real",
     "worst_per_100": -0.2
    },
    "trust_paper": {
     "avg_per_100": 0.22,
     "best_per_100": 0.42,
-    "finished": 5316,
-    "profit": 110.6147,
+    "finished": 5325,
+    "profit": 111.2547,
     "proven": false,
-    "to_go": 13301,
+    "to_go": 13122,
     "to_go_to": "Looks real",
     "worst_per_100": -0.2
    },
-   "unfilled": 1790,
+   "unfilled": 1792,
    "unrealized": 0.0,
-   "wins": 5275
+   "wins": 5284
   },
   "kc_maker_safe_kprice": {
-   "cash": 173.8709,
-   "closed": 3701,
+   "cash": 174.3509,
+   "closed": 3710,
    "deposited": 100.0,
    "losses": 19,
    "money_needed": 69.86,
    "open": 0,
    "peak_open_cost": 69.86,
-   "pnl": 73.8709,
-   "realized": 73.8709,
+   "pnl": 74.3509,
+   "realized": 74.3509,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 11.49,
+   "today": 11.97,
    "trust": {
     "avg_per_100": 0.21,
-    "best_per_100": 0.4,
-    "finished": 3701,
-    "profit": 185.5496,
+    "best_per_100": 0.41,
+    "finished": 3710,
+    "profit": 186.757,
     "proven": false,
-    "to_go": 9891,
+    "to_go": 9754,
     "to_go_to": "Looks real",
     "worst_per_100": -0.21
    },
    "trust_paper": {
     "avg_per_100": 0.21,
-    "best_per_100": 0.4,
-    "finished": 3701,
-    "profit": 73.8709,
+    "best_per_100": 0.41,
+    "finished": 3710,
+    "profit": 74.3509,
     "proven": false,
-    "to_go": 9886,
+    "to_go": 9749,
     "to_go_to": "Looks real",
     "worst_per_100": -0.21
    },
-   "unfilled": 1410,
+   "unfilled": 1412,
    "unrealized": 0.0,
-   "wins": 3682
+   "wins": 3691
   },
   "kc_maker_safe_usd": {
-   "cash": 209.657,
-   "closed": 3313,
+   "cash": 210.297,
+   "closed": 3322,
    "deposited": 100.0,
    "losses": 7,
    "money_needed": 69.86,
    "open": 0,
    "peak_open_cost": 69.86,
-   "pnl": 109.657,
-   "realized": 109.657,
+   "pnl": 110.297,
+   "realized": 110.297,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 5.8,
+   "today": 6.44,
    "trust": {
     "avg_per_100": 0.34,
     "best_per_100": 0.47,
-    "finished": 3313,
-    "profit": 273.1661,
+    "finished": 3322,
+    "profit": 274.7842,
     "proven": true,
     "worst_per_100": 0.03
    },
    "trust_paper": {
     "avg_per_100": 0.34,
     "best_per_100": 0.47,
-    "finished": 3313,
-    "profit": 109.657,
+    "finished": 3322,
+    "profit": 110.297,
     "proven": true,
     "worst_per_100": 0.03
    },
-   "unfilled": 1392,
+   "unfilled": 1394,
    "unrealized": 0.0,
-   "wins": 3306
+   "wins": 3315
   },
   "kc_maker_safe_usd_10m": {
-   "cash": 161.0761,
-   "closed": 1932,
+   "cash": 161.6561,
+   "closed": 1940,
    "deposited": 100.0,
    "losses": 7,
    "money_needed": 69.85,
    "open": 0,
    "peak_open_cost": 69.85,
-   "pnl": 61.0761,
-   "realized": 61.0761,
+   "pnl": 61.6561,
+   "realized": 61.6561,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 3.55,
+   "today": 4.13,
    "trust": {
     "avg_per_100": 0.32,
     "best_per_100": 0.55,
-    "finished": 1932,
-    "profit": 152.3115,
+    "finished": 1940,
+    "profit": 153.7787,
     "proven": false,
-    "to_go": 2689,
+    "to_go": 2623,
     "to_go_to": "Looks real",
     "worst_per_100": -0.21
    },
    "trust_paper": {
     "avg_per_100": 0.32,
     "best_per_100": 0.55,
-    "finished": 1932,
-    "profit": 61.0761,
+    "finished": 1940,
+    "profit": 61.6561,
     "proven": false,
-    "to_go": 2689,
+    "to_go": 2622,
     "to_go_to": "Looks real",
     "worst_per_100": -0.21
    },
-   "unfilled": 756,
+   "unfilled": 758,
    "unrealized": 0.0,
-   "wins": 1925
+   "wins": 1933
   },
   "kc_maker_safe_usd_10m_fast": {
-   "cash": 169.2519,
-   "closed": 2603,
+   "cash": 170.242,
+   "closed": 2613,
    "deposited": 100.0,
    "losses": 20,
    "money_needed": 69.8,
    "open": 0,
    "peak_open_cost": 69.8,
-   "pnl": 69.2519,
-   "realized": 69.2519,
+   "pnl": 70.242,
+   "realized": 70.242,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 13.38,
+   "today": 14.3701,
    "trust": {
-    "avg_per_100": 0.27,
+    "avg_per_100": 0.28,
     "best_per_100": 0.56,
-    "finished": 2603,
-    "profit": 168.8029,
+    "finished": 2613,
+    "profit": 171.3073,
     "proven": false,
-    "to_go": 9251,
+    "to_go": 8972,
     "to_go_to": "Looks real",
     "worst_per_100": -0.34
    },
    "trust_paper": {
-    "avg_per_100": 0.27,
+    "avg_per_100": 0.28,
     "best_per_100": 0.56,
-    "finished": 2603,
-    "profit": 69.252,
+    "finished": 2613,
+    "profit": 70.242,
     "proven": false,
-    "to_go": 9248,
+    "to_go": 8968,
     "to_go_to": "Looks real",
     "worst_per_100": -0.34
    },
-   "unfilled": 984,
+   "unfilled": 986,
    "unrealized": 0.0,
-   "wins": 2583
+   "wins": 2593
   },
   "kc_maker_safe_usd_new": {
-   "cash": 125.6454,
-   "closed": 618,
+   "cash": 125.6854,
+   "closed": 619,
    "deposited": 100.0,
    "losses": 0,
    "money_needed": 19.96,
    "open": 0,
    "peak_open_cost": 19.96,
-   "pnl": 25.6454,
-   "realized": 25.6454,
+   "pnl": 25.6854,
+   "realized": 25.6854,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 1.02,
+   "today": 1.06,
    "trust": {
     "avg_per_100": 0.42,
     "best_per_100": 0.44,
-    "finished": 618,
-    "profit": 64.1395,
+    "finished": 619,
+    "profit": 64.2399,
     "proven": false,
-    "to_go": 395,
+    "to_go": 394,
     "to_go_to": "Looks real",
     "worst_per_100": -0.27
    },
    "trust_paper": {
     "avg_per_100": 0.42,
     "best_per_100": 0.44,
-    "finished": 618,
-    "profit": 25.6454,
+    "finished": 619,
+    "profit": 25.6854,
     "proven": false,
-    "to_go": 395,
+    "to_go": 394,
     "to_go_to": "Looks real",
     "worst_per_100": -0.27
    },
    "unfilled": 239,
    "unrealized": 0.0,
-   "wins": 618
+   "wins": 619
   },
   "kc_maker_safe_usd_nobtc": {
-   "cash": 129.5757,
-   "closed": 1392,
+   "cash": 130.1857,
+   "closed": 1400,
    "deposited": 100.0,
    "losses": 3,
    "money_needed": 59.88,
    "open": 0,
    "peak_open_cost": 59.88,
-   "pnl": 29.5757,
-   "realized": 29.5757,
+   "pnl": 30.1857,
+   "realized": 30.1857,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 2.88,
+   "today": 3.49,
    "trust": {
-    "avg_per_100": 0.21,
+    "avg_per_100": 0.22,
     "best_per_100": 0.42,
-    "finished": 1392,
-    "profit": 72.5291,
+    "finished": 1400,
+    "profit": 74.072,
     "proven": false,
-    "to_go": 4921,
+    "to_go": 4724,
     "to_go_to": "Looks real",
-    "worst_per_100": -0.33
+    "worst_per_100": -0.32
    },
    "trust_paper": {
-    "avg_per_100": 0.21,
+    "avg_per_100": 0.22,
     "best_per_100": 0.42,
-    "finished": 1392,
-    "profit": 29.5757,
+    "finished": 1400,
+    "profit": 30.1857,
     "proven": false,
-    "to_go": 4920,
+    "to_go": 4723,
     "to_go_to": "Looks real",
-    "worst_per_100": -0.33
+    "worst_per_100": -0.32
    },
-   "unfilled": 715,
+   "unfilled": 717,
    "unrealized": 0.0,
-   "wins": 1389
+   "wins": 1397
   },
   "kc_maker_temp": {
-   "cash": 109.5252,
-   "closed": 617,
+   "cash": 525.6252,
+   "closed": 621,
    "deposited": 500.0,
    "losses": 9,
    "money_needed": 445.2,
-   "open": 42,
+   "open": 0,
    "peak_open_cost": 445.2,
-   "pnl": 24.8252,
-   "realized": 24.8252,
+   "pnl": 25.6252,
+   "realized": 25.6252,
    "refills": 4,
    "skipped_no_cash": 0,
-   "today": -8.1,
+   "today": -7.3,
    "trust": {
-    "avg_per_100": 0.36,
-    "best_per_100": 1.17,
-    "finished": 617,
-    "profit": 55.0996,
+    "avg_per_100": 0.37,
+    "best_per_100": 1.18,
+    "finished": 621,
+    "profit": 57.1565,
     "proven": false,
-    "to_go": 12202,
+    "to_go": 11397,
     "to_go_to": "Looks real",
-    "worst_per_100": -1.48
+    "worst_per_100": -1.46
    },
    "trust_paper": {
-    "avg_per_100": 0.36,
-    "best_per_100": 1.17,
-    "finished": 617,
-    "profit": 24.8252,
+    "avg_per_100": 0.37,
+    "best_per_100": 1.18,
+    "finished": 621,
+    "profit": 25.6252,
     "proven": false,
-    "to_go": 12200,
+    "to_go": 11395,
     "to_go_to": "Looks real",
-    "worst_per_100": -1.48
+    "worst_per_100": -1.46
    },
-   "unfilled": 15043,
+   "unfilled": 15116,
    "unrealized": 0.0,
-   "wins": 608
+   "wins": 612
   },
   "kc_maker_temp_slow": {
-   "cash": 105.3977,
-   "closed": 436,
+   "cash": 511.4977,
+   "closed": 439,
    "deposited": 500.0,
    "losses": 6,
    "money_needed": 425.6,
-   "open": 41,
+   "open": 0,
    "peak_open_cost": 425.6,
-   "pnl": 10.7977,
-   "realized": 10.7977,
+   "pnl": 11.4977,
+   "realized": 11.4977,
    "refills": 4,
    "skipped_no_cash": 0,
-   "today": -8.4,
+   "today": -7.7,
    "trust": {
-    "avg_per_100": 0.33,
+    "avg_per_100": 0.34,
     "best_per_100": 1.27,
-    "finished": 436,
-    "profit": 21.521,
+    "finished": 439,
+    "profit": 23.3254,
     "proven": false,
-    "to_go": 13903,
+    "to_go": 12683,
     "to_go_to": "Looks real",
-    "worst_per_100": -1.88
+    "worst_per_100": -1.85
    },
    "trust_paper": {
-    "avg_per_100": 0.33,
+    "avg_per_100": 0.34,
     "best_per_100": 1.27,
-    "finished": 436,
-    "profit": 10.7977,
+    "finished": 439,
+    "profit": 11.4977,
     "proven": false,
-    "to_go": 13899,
+    "to_go": 12680,
     "to_go_to": "Looks real",
-    "worst_per_100": -1.88
+    "worst_per_100": -1.85
    },
-   "unfilled": 14563,
+   "unfilled": 14635,
    "unrealized": 0.0,
-   "wins": 430
+   "wins": 433
   },
   "kc_take_natgas": {
    "cash": 90.93,
@@ -2044,11 +2044,11 @@
    "money_needed": 0.0,
    "open": 1,
    "peak_open_cost": 24.00246,
-   "pnl": -5.289,
+   "pnl": -5.239,
    "realized": -4.6766,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 1.5,
+   "today": 1.55,
    "trust": {
     "avg_per_100": 0.49,
     "best_per_100": 31.74,
@@ -2069,7 +2069,7 @@
     "to_go_to": "Looks real",
     "worst_per_100": -62.8
    },
-   "unrealized": -0.6125,
+   "unrealized": -0.5625,
    "wins": 18
   },
   "mirror": {
@@ -2080,11 +2080,11 @@
    "money_needed": 0.0,
    "open": 4,
    "peak_open_cost": 20.2332,
-   "pnl": -3.5157,
+   "pnl": -3.6157,
    "realized": -6.5094,
    "refills": 0,
    "skipped_no_cash": 23,
-   "today": 0.02,
+   "today": -0.08,
    "trust": {
     "avg_per_100": -40.28,
     "best_per_100": 0.1,
@@ -2105,7 +2105,7 @@
     "to_go_to": "Losing",
     "worst_per_100": -100.0
    },
-   "unrealized": 2.9937,
+   "unrealized": 2.8937,
    "wins": 2
   },
   "mirror_unlimited": {
@@ -2116,11 +2116,11 @@
    "money_needed": 98.8936,
    "open": 22,
    "peak_open_cost": 89.77114,
-   "pnl": -7.0586,
+   "pnl": -7.2236,
    "realized": -9.1225,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 1.005,
+   "today": 0.84,
    "trust": {
     "avg_per_100": -27.38,
     "best_per_100": -1.14,
@@ -2141,44 +2141,44 @@
     "to_go_to": "Losing",
     "worst_per_100": -85.18
    },
-   "unrealized": 2.0639,
+   "unrealized": 1.8989,
    "wins": 6
   },
   "momentum_week": {
-   "cash": 468.8766,
-   "closed": 89,
+   "cash": 473.4225,
+   "closed": 90,
    "deposited": 500.0,
    "losses": 32,
    "money_needed": 0.0,
-   "open": 5,
+   "open": 4,
    "peak_open_cost": 45.23564,
-   "pnl": -12.2134,
-   "realized": -11.905,
+   "pnl": -12.0675,
+   "realized": -11.5162,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": -1.195,
+   "today": -1.0491,
    "trust": {
-    "avg_per_100": -3.87,
-    "best_per_100": 0.14,
-    "finished": 89,
-    "profit": -86.9535,
+    "avg_per_100": -3.72,
+    "best_per_100": 0.25,
+    "finished": 90,
+    "profit": -84.6115,
     "proven": false,
-    "to_go": 8,
+    "to_go": 14,
     "to_go_to": "Losing",
-    "worst_per_100": -13.45
+    "worst_per_100": -13.22
    },
    "trust_paper": {
-    "avg_per_100": -3.51,
-    "best_per_100": 0.5,
-    "finished": 89,
-    "profit": -11.905,
+    "avg_per_100": -3.37,
+    "best_per_100": 0.6,
+    "finished": 90,
+    "profit": -11.5162,
     "proven": false,
-    "to_go": 29,
+    "to_go": 37,
     "to_go_to": "Losing",
-    "worst_per_100": -13.1
+    "worst_per_100": -12.86
    },
-   "unrealized": -0.3084,
-   "wins": 57
+   "unrealized": -0.5513,
+   "wins": 58
   },
   "no_only_90_97": {
    "cash": 304.062,
@@ -2188,11 +2188,11 @@
    "money_needed": 0.0,
    "open": 40,
    "peak_open_cost": 189.90058,
-   "pnl": -0.313,
+   "pnl": -0.303,
    "realized": -6.0374,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.64,
+   "today": 0.65,
    "trust": {
     "avg_per_100": -2.4,
     "best_per_100": 3.99,
@@ -2213,7 +2213,7 @@
     "to_go_to": "Losing",
     "worst_per_100": -17.78
    },
-   "unrealized": 5.7244,
+   "unrealized": 5.7344,
    "wins": 49
   },
   "openrouter_week": {
@@ -2256,11 +2256,11 @@
    "money_needed": 0.0,
    "open": 7,
    "peak_open_cost": 32.865674,
-   "pnl": -1.7744,
+   "pnl": -2.3694,
    "realized": -1.3719,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.085,
+   "today": -0.51,
    "trust": {
     "avg_per_100": -0.73,
     "best_per_100": 4.43,
@@ -2281,7 +2281,7 @@
     "to_go_to": "Losing",
     "worst_per_100": -13.07
    },
-   "unrealized": -0.4025,
+   "unrealized": -0.9975,
    "wins": 53
   },
   "panic_fade_10c": {
@@ -2292,11 +2292,11 @@
    "money_needed": 0.0,
    "open": 11,
    "peak_open_cost": 65.554511,
-   "pnl": -5.6164,
+   "pnl": -5.0014,
    "realized": -3.6619,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": -0.1629,
+   "today": 0.4521,
    "trust": {
     "avg_per_100": -1.05,
     "best_per_100": 4.85,
@@ -2317,7 +2317,7 @@
     "to_go_to": "Losing",
     "worst_per_100": -13.85
    },
-   "unrealized": -1.9545,
+   "unrealized": -1.3395,
    "wins": 54
   },
   "panic_fade_4c": {
@@ -2328,11 +2328,11 @@
    "money_needed": 0.0,
    "open": 10,
    "peak_open_cost": 84.575519,
-   "pnl": -0.7699,
+   "pnl": -1.4049,
    "realized": -0.3984,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.77,
+   "today": 0.135,
    "trust": {
     "avg_per_100": -0.22,
     "best_per_100": 2.73,
@@ -2353,7 +2353,7 @@
     "to_go_to": "Losing",
     "worst_per_100": -6.86
    },
-   "unrealized": -0.3716,
+   "unrealized": -1.0066,
    "wins": 124
   },
   "postcount_no": {
@@ -2364,11 +2364,11 @@
    "money_needed": 0.0,
    "open": 17,
    "peak_open_cost": 99.984771,
-   "pnl": 8.1455,
+   "pnl": 7.8305,
    "realized": 14.5056,
    "refills": 0,
    "skipped_no_cash": 48,
-   "today": -0.6995,
+   "today": -1.0145,
    "trust": {
     "avg_per_100": 4.39,
     "best_per_100": 13.89,
@@ -2389,7 +2389,7 @@
     "to_go_to": "Looks real",
     "worst_per_100": -14.75
    },
-   "unrealized": -6.3601,
+   "unrealized": -6.6751,
    "wins": 118
   },
   "pump_wait": {
@@ -2509,11 +2509,11 @@
    "money_needed": 101.7967,
    "open": 24,
    "peak_open_cost": 98.938595,
-   "pnl": -6.0967,
+   "pnl": -6.2717,
    "realized": -2.8581,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.885,
+   "today": 0.71,
    "trust": {
     "avg_per_100": -19.43,
     "best_per_100": 24.84,
@@ -2534,7 +2534,7 @@
     "to_go_to": "Losing",
     "worst_per_100": -100.0
    },
-   "unrealized": -3.2386,
+   "unrealized": -3.4136,
    "wins": 3
   },
   "screener": {
@@ -2610,40 +2610,40 @@
    "wins": 54
   },
   "soccer_draw": {
-   "cash": 100.1806,
-   "closed": 1239,
+   "cash": 105.1806,
+   "closed": 1241,
    "deposited": 50.0,
-   "losses": 890,
+   "losses": 891,
    "money_needed": 0.0,
-   "open": 32,
+   "open": 30,
    "peak_open_cost": 56.815425,
-   "pnl": 93.4281,
-   "realized": 93.8662,
+   "pnl": 95.8256,
+   "realized": 96.1718,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 2.3125,
+   "today": 4.71,
    "trust": {
-    "avg_per_100": 5.24,
-    "best_per_100": 13.24,
-    "finished": 1239,
-    "profit": 1545.4601,
+    "avg_per_100": 5.45,
+    "best_per_100": 13.46,
+    "finished": 1241,
+    "profit": 1618.6101,
     "proven": false,
-    "to_go": 9939,
+    "to_go": 9090,
     "to_go_to": "Looks real",
-    "worst_per_100": -10.54
+    "worst_per_100": -10.33
    },
    "trust_paper": {
-    "avg_per_100": 6.32,
-    "best_per_100": 14.41,
-    "finished": 1239,
-    "profit": 93.8662,
+    "avg_per_100": 6.54,
+    "best_per_100": 14.63,
+    "finished": 1241,
+    "profit": 96.1718,
     "proven": false,
-    "to_go": 6589,
+    "to_go": 6098,
     "to_go_to": "Looks real",
-    "worst_per_100": -9.61
+    "worst_per_100": -9.41
    },
-   "unrealized": -0.4381,
-   "wins": 349
+   "unrealized": -0.3462,
+   "wins": 350
   },
   "stock_no": {
    "cash": 106.5716,
@@ -2857,11 +2857,11 @@
    "money_needed": 8.4521,
    "open": 2,
    "peak_open_cost": 6.72067,
-   "pnl": 5.6396,
+   "pnl": 5.6896,
    "realized": 4.3102,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": -0.25,
+   "today": -0.2,
    "trust": {
     "avg_per_100": 106.16,
     "best_per_100": 302.76,
@@ -2882,7 +2882,7 @@
     "to_go_to": "Looks real",
     "worst_per_100": -100.0
    },
-   "unrealized": 1.3293,
+   "unrealized": 1.3793,
    "wins": 2
   },
   "w_albert_1953": {
@@ -2893,11 +2893,11 @@
    "money_needed": 108.3475,
    "open": 21,
    "peak_open_cost": 115.500892,
-   "pnl": 7.8302,
+   "pnl": 7.8602,
    "realized": 7.1001,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.115,
+   "today": 0.145,
    "trust": {
     "avg_per_100": -12.58,
     "best_per_100": 8.0,
@@ -2918,7 +2918,7 @@
     "to_go_to": "Losing",
     "worst_per_100": -54.93
    },
-   "unrealized": 0.7301,
+   "unrealized": 0.7601,
    "wins": 23
   },
   "w_anoin123": {
@@ -2927,13 +2927,13 @@
    "deposited": 0.0,
    "losses": 45,
    "money_needed": 292.6402,
-   "open": 77,
+   "open": 78,
    "peak_open_cost": 276.828513,
-   "pnl": 20.17,
+   "pnl": 19.4409,
    "realized": -5.8446,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 7.1012,
+   "today": 6.3721,
    "trust": {
     "avg_per_100": 10.51,
     "best_per_100": 33.12,
@@ -2954,7 +2954,7 @@
     "to_go_to": "Looks real",
     "worst_per_100": -34.38
    },
-   "unrealized": 26.0146,
+   "unrealized": 25.2855,
    "wins": 71
   },
   "w_balerinacapuchina": {
@@ -3037,11 +3037,11 @@
    "money_needed": 28.6788,
    "open": 4,
    "peak_open_cost": 26.233801,
-   "pnl": -11.6129,
+   "pnl": -11.5979,
    "realized": -11.5309,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.185,
+   "today": 0.2,
    "trust": {
     "avg_per_100": 9.16,
     "best_per_100": 100.22,
@@ -3062,39 +3062,39 @@
     "to_go_to": "Looks real",
     "worst_per_100": -100.0
    },
-   "unrealized": -0.0821,
+   "unrealized": -0.0671,
    "wins": 7
   },
   "w_bigggggggg": {
    "cash": null,
-   "closed": 238,
+   "closed": 239,
    "deposited": 0.0,
-   "losses": 159,
+   "losses": 160,
    "money_needed": 233.4949,
-   "open": 39,
+   "open": 40,
    "peak_open_cost": 211.503826,
-   "pnl": -23.4503,
-   "realized": -22.164,
+   "pnl": -23.3208,
+   "realized": -22.2183,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 3.8317,
+   "today": 3.9612,
    "trust": {
-    "avg_per_100": -9.15,
-    "best_per_100": -5.43,
-    "finished": 238,
-    "profit": -494.4745,
+    "avg_per_100": -9.12,
+    "best_per_100": -5.42,
+    "finished": 239,
+    "profit": -495.0597,
     "proven": false,
-    "worst_per_100": -16.88
+    "worst_per_100": -16.82
    },
    "trust_paper": {
-    "avg_per_100": -8.55,
-    "best_per_100": -4.86,
-    "finished": 238,
-    "profit": -22.164,
+    "avg_per_100": -8.52,
+    "best_per_100": -4.85,
+    "finished": 239,
+    "profit": -22.2183,
     "proven": false,
-    "worst_per_100": -16.25
+    "worst_per_100": -16.19
    },
-   "unrealized": -1.2863,
+   "unrealized": -1.1025,
    "wins": 79
   },
   "w_blondbeast": {
@@ -3105,11 +3105,11 @@
    "money_needed": 18.8502,
    "open": 4,
    "peak_open_cost": 17.514238,
-   "pnl": -7.3502,
+   "pnl": -7.3452,
    "realized": -7.5945,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": -0.04,
+   "today": -0.035,
    "trust": {
     "avg_per_100": -10.29,
     "best_per_100": 21.69,
@@ -3130,7 +3130,7 @@
     "to_go_to": "Losing",
     "worst_per_100": -75.61
    },
-   "unrealized": 0.2443,
+   "unrealized": 0.2493,
    "wins": 13
   },
   "w_cigarettes": {
@@ -3141,11 +3141,11 @@
    "money_needed": 342.7401,
    "open": 80,
    "peak_open_cost": 274.67919,
-   "pnl": -109.9076,
+   "pnl": -112.3676,
    "realized": -72.0325,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": -2.3368,
+   "today": -4.7968,
    "trust": {
     "avg_per_100": -14.63,
     "best_per_100": -5.74,
@@ -3162,7 +3162,7 @@
     "proven": false,
     "worst_per_100": -32.0
    },
-   "unrealized": -37.8751,
+   "unrealized": -40.3351,
    "wins": 183
   },
   "w_debased": {
@@ -3241,11 +3241,11 @@
    "money_needed": 8.0849,
    "open": 4,
    "peak_open_cost": 13.178129,
-   "pnl": -1.2604,
+   "pnl": -1.3104,
    "realized": 0.2197,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.015,
+   "today": -0.035,
    "trust": {
     "avg_per_100": -17.09,
     "best_per_100": 39.32,
@@ -3266,7 +3266,7 @@
     "to_go_to": "Losing",
     "worst_per_100": -100.0
    },
-   "unrealized": -1.4801,
+   "unrealized": -1.5301,
    "wins": 4
   },
   "w_dropper": {
@@ -3277,11 +3277,11 @@
    "money_needed": 39.2894,
    "open": 7,
    "peak_open_cost": 25.70932,
-   "pnl": -14.0559,
+   "pnl": -14.0409,
    "realized": -13.4666,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": -0.115,
+   "today": -0.1,
    "trust": {
     "avg_per_100": -25.1,
     "best_per_100": 8.03,
@@ -3302,7 +3302,7 @@
     "to_go_to": "Losing",
     "worst_per_100": -91.92
    },
-   "unrealized": -0.5893,
+   "unrealized": -0.5743,
    "wins": 8
   },
   "w_ecash": {
@@ -3413,11 +3413,11 @@
    "money_needed": 110.3571,
    "open": 33,
    "peak_open_cost": 94.118532,
-   "pnl": -10.6596,
+   "pnl": -11.4496,
    "realized": -16.2385,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.2867,
+   "today": -0.5033,
    "trust": {
     "avg_per_100": -18.77,
     "best_per_100": 7.48,
@@ -3438,7 +3438,7 @@
     "to_go_to": "Losing",
     "worst_per_100": -72.67
    },
-   "unrealized": 5.579,
+   "unrealized": 4.789,
    "wins": 19
   },
   "w_hauchn": {
@@ -3449,11 +3449,11 @@
    "money_needed": 17.0801,
    "open": 7,
    "peak_open_cost": 17.350659,
-   "pnl": 2.8199,
+   "pnl": 2.8049,
    "realized": 4.9576,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.1,
+   "today": 0.085,
    "trust": {
     "avg_per_100": 16.68,
     "best_per_100": 62.34,
@@ -3474,7 +3474,7 @@
     "to_go_to": "Looks real",
     "worst_per_100": -88.57
    },
-   "unrealized": -2.1377,
+   "unrealized": -2.1527,
    "wins": 5
   },
   "w_hell0pia": {
@@ -3485,11 +3485,11 @@
    "money_needed": 18.5528,
    "open": 4,
    "peak_open_cost": 14.730967,
-   "pnl": 0.8472,
+   "pnl": 0.8572,
    "realized": -3.8218,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.345,
+   "today": 0.355,
    "trust": {
     "avg_per_100": -18.32,
     "best_per_100": 8.8,
@@ -3510,7 +3510,7 @@
     "to_go_to": "Losing",
     "worst_per_100": -82.54
    },
-   "unrealized": 4.669,
+   "unrealized": 4.679,
    "wins": 2
   },
   "w_hellyeahtrader": {
@@ -3553,11 +3553,11 @@
    "money_needed": 45.7185,
    "open": 3,
    "peak_open_cost": 42.234534,
-   "pnl": -8.7959,
+   "pnl": -8.7859,
    "realized": -6.5213,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.025,
+   "today": 0.035,
    "trust": {
     "avg_per_100": -10.3,
     "best_per_100": 2.61,
@@ -3578,7 +3578,7 @@
     "to_go_to": "Losing",
     "worst_per_100": -38.79
    },
-   "unrealized": -2.2746,
+   "unrealized": -2.2646,
    "wins": 16
   },
   "w_jsram": {
@@ -3721,11 +3721,11 @@
    "money_needed": 33.6299,
    "open": 8,
    "peak_open_cost": 24.871769,
-   "pnl": -14.64,
+   "pnl": -14.665,
    "realized": -11.6983,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": -4.1451,
+   "today": -4.1701,
    "trust": {
     "avg_per_100": -41.92,
     "best_per_100": -8.2,
@@ -3742,7 +3742,7 @@
     "proven": false,
     "worst_per_100": -100.0
    },
-   "unrealized": -2.9417,
+   "unrealized": -2.9667,
    "wins": 1
   },
   "w_pako": {
@@ -3753,11 +3753,11 @@
    "money_needed": 22.9911,
    "open": 4,
    "peak_open_cost": 26.415722,
-   "pnl": 2.4639,
+   "pnl": 2.5089,
    "realized": 1.4946,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.17,
+   "today": 0.215,
    "trust": {
     "avg_per_100": 28.06,
     "best_per_100": 87.4,
@@ -3778,7 +3778,7 @@
     "to_go_to": "Looks real",
     "worst_per_100": -92.05
    },
-   "unrealized": 0.9693,
+   "unrealized": 1.0143,
    "wins": 7
   },
   "w_rabbitfoot1": {
@@ -3857,11 +3857,11 @@
    "money_needed": 15.0548,
    "open": 5,
    "peak_open_cost": 11.819275,
-   "pnl": -6.7523,
+   "pnl": -6.7023,
    "realized": -3.4099,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.0,
+   "today": 0.05,
    "trust": {
     "avg_per_100": -30.08,
     "best_per_100": 5.12,
@@ -3882,7 +3882,7 @@
     "to_go_to": "Losing",
     "worst_per_100": -100.0
    },
-   "unrealized": -3.3424,
+   "unrealized": -3.2924,
    "wins": 5
   },
   "w_sbel": {
@@ -3925,11 +3925,11 @@
    "money_needed": 31.0719,
    "open": 2,
    "peak_open_cost": 29.832281,
-   "pnl": 3.9854,
+   "pnl": 3.9554,
    "realized": 2.4123,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.17,
+   "today": 0.14,
    "trust": {
     "avg_per_100": 9.03,
     "best_per_100": 43.09,
@@ -3950,7 +3950,7 @@
     "to_go_to": "Looks real",
     "worst_per_100": -60.91
    },
-   "unrealized": 1.573,
+   "unrealized": 1.543,
    "wins": 16
   },
   "w_thereturnofdarthmaul": {
@@ -3961,11 +3961,11 @@
    "money_needed": 14.3086,
    "open": 2,
    "peak_open_cost": 14.30855,
-   "pnl": 6.3559,
+   "pnl": 6.406,
    "realized": 5.3545,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.1199,
+   "today": 0.17,
    "trust": {
     "avg_per_100": 295.15,
     "best_per_100": 764.94,
@@ -3986,7 +3986,7 @@
     "to_go_to": "Looks real",
     "worst_per_100": -100.0
    },
-   "unrealized": 1.0015,
+   "unrealized": 1.0515,
    "wins": 3
   },
   "w_tokor": {
@@ -3997,11 +3997,11 @@
    "money_needed": 173.565,
    "open": 37,
    "peak_open_cost": 136.12693,
-   "pnl": -21.6584,
+   "pnl": -21.9784,
    "realized": -18.3078,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": -1.0557,
+   "today": -1.3757,
    "trust": {
     "avg_per_100": 3.41,
     "best_per_100": 12.87,
@@ -4022,7 +4022,7 @@
     "to_go_to": "Looks real",
     "worst_per_100": -14.92
    },
-   "unrealized": -3.3506,
+   "unrealized": -3.6706,
    "wins": 251
   },
   "w_tunatyler": {
@@ -4033,11 +4033,11 @@
    "money_needed": 29.7247,
    "open": 5,
    "peak_open_cost": 25.992463,
-   "pnl": -3.9522,
+   "pnl": -3.9572,
    "realized": -5.4812,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.01,
+   "today": 0.005,
    "trust": {
     "avg_per_100": -13.71,
     "best_per_100": 3.97,
@@ -4058,7 +4058,7 @@
     "to_go_to": "Losing",
     "worst_per_100": -51.18
    },
-   "unrealized": 1.529,
+   "unrealized": 1.524,
    "wins": 11
   },
   "w_underperformingforal": {
@@ -4105,11 +4105,11 @@
    "money_needed": 26.4038,
    "open": 4,
    "peak_open_cost": 22.187258,
-   "pnl": -2.7638,
+   "pnl": -2.7038,
    "realized": -4.1016,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.26,
+   "today": 0.32,
    "trust": {
     "avg_per_100": -21.37,
     "best_per_100": 21.74,
@@ -4130,7 +4130,7 @@
     "to_go_to": "Losing",
     "worst_per_100": -100.0
    },
-   "unrealized": 1.3377,
+   "unrealized": 1.3977,
    "wins": 3
   },
   "w_wan123": {
@@ -4141,11 +4141,11 @@
    "money_needed": 17.2899,
    "open": 4,
    "peak_open_cost": 13.371,
-   "pnl": 0.7173,
+   "pnl": 0.7423,
    "realized": -0.5147,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": -0.205,
+   "today": -0.18,
    "trust": {
     "avg_per_100": 38.98,
     "best_per_100": 166.39,
@@ -4166,7 +4166,7 @@
     "to_go_to": "Looks real",
     "worst_per_100": -100.0
    },
-   "unrealized": 1.232,
+   "unrealized": 1.257,
    "wins": 4
   },
   "w_youngalphagoat": {
@@ -4209,11 +4209,11 @@
    "money_needed": 62.5722,
    "open": 1,
    "peak_open_cost": 39.55995,
-   "pnl": 4.4981,
+   "pnl": 4.5031,
    "realized": 2.3426,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 9.105,
+   "today": 9.11,
    "trust": {
     "avg_per_100": 0.59,
     "best_per_100": 14.06,
@@ -4234,7 +4234,7 @@
     "to_go_to": "Looks real",
     "worst_per_100": -26.57
    },
-   "unrealized": 2.1555,
+   "unrealized": 2.1605,
    "wins": 66
   },
   "wb_aghy": {
@@ -4245,11 +4245,11 @@
    "money_needed": 18.6102,
    "open": 2,
    "peak_open_cost": 15.68535,
-   "pnl": 12.4011,
+   "pnl": 12.4511,
    "realized": 11.0717,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": -0.25,
+   "today": -0.2,
    "trust": {
     "avg_per_100": 82.56,
     "best_per_100": 186.36,
@@ -4270,7 +4270,7 @@
     "to_go_to": "Looks real",
     "worst_per_100": -100.0
    },
-   "unrealized": 1.3293,
+   "unrealized": 1.3793,
    "wins": 6
   },
   "wb_albert_1953": {
@@ -4281,11 +4281,11 @@
    "money_needed": 141.2736,
    "open": 30,
    "peak_open_cost": 150.234189,
-   "pnl": 18.9341,
+   "pnl": 18.9791,
    "realized": 13.3686,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.68,
+   "today": 0.725,
    "trust": {
     "avg_per_100": 7.76,
     "best_per_100": 44.91,
@@ -4306,7 +4306,7 @@
     "to_go_to": "Looks real",
     "worst_per_100": -66.35
    },
-   "unrealized": 5.5655,
+   "unrealized": 5.6105,
    "wins": 26
   },
   "wb_anoin123": {
@@ -4315,13 +4315,13 @@
    "deposited": 0.0,
    "losses": 45,
    "money_needed": 303.0782,
-   "open": 79,
+   "open": 80,
    "peak_open_cost": 287.186747,
-   "pnl": 16.4389,
+   "pnl": 15.7648,
    "realized": -3.3051,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 7.4662,
+   "today": 6.7921,
    "trust": {
     "avg_per_100": 4.64,
     "best_per_100": 24.04,
@@ -4342,7 +4342,7 @@
     "to_go_to": "Looks real",
     "worst_per_100": -34.0
    },
-   "unrealized": 19.744,
+   "unrealized": 19.0699,
    "wins": 75
   },
   "wb_balerinacapuchina": {
@@ -4389,11 +4389,11 @@
    "money_needed": 53.8539,
    "open": 8,
    "peak_open_cost": 53.733996,
-   "pnl": 0.4266,
+   "pnl": 0.2766,
    "realized": 4.3929,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.385,
+   "today": 0.235,
    "trust": {
     "avg_per_100": 1.69,
     "best_per_100": 23.94,
@@ -4414,7 +4414,7 @@
     "to_go_to": "Looks real",
     "worst_per_100": -47.27
    },
-   "unrealized": -3.9663,
+   "unrealized": -4.1163,
    "wins": 13
   },
   "wb_betwick": {
@@ -4425,11 +4425,11 @@
    "money_needed": 50.8204,
    "open": 10,
    "peak_open_cost": 52.844616,
-   "pnl": -10.6107,
+   "pnl": -10.5857,
    "realized": -7.9842,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.055,
+   "today": 0.08,
    "trust": {
     "avg_per_100": 5.08,
     "best_per_100": 72.05,
@@ -4450,39 +4450,39 @@
     "to_go_to": "Looks real",
     "worst_per_100": -100.0
    },
-   "unrealized": -2.6265,
+   "unrealized": -2.6015,
    "wins": 11
   },
   "wb_bigggggggg": {
    "cash": null,
-   "closed": 247,
+   "closed": 248,
    "deposited": 0.0,
-   "losses": 166,
+   "losses": 167,
    "money_needed": 240.187,
-   "open": 39,
+   "open": 40,
    "peak_open_cost": 211.498867,
-   "pnl": -30.1425,
-   "realized": -28.8562,
+   "pnl": -30.013,
+   "realized": -28.9104,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 3.8317,
+   "today": 3.9612,
    "trust": {
-    "avg_per_100": -10.07,
-    "best_per_100": -6.32,
-    "finished": 247,
-    "profit": -572.0594,
+    "avg_per_100": -10.04,
+    "best_per_100": -6.31,
+    "finished": 248,
+    "profit": -572.6446,
     "proven": false,
-    "worst_per_100": -17.86
+    "worst_per_100": -17.8
    },
    "trust_paper": {
-    "avg_per_100": -9.5,
-    "best_per_100": -5.77,
-    "finished": 247,
-    "profit": -28.8562,
+    "avg_per_100": -9.47,
+    "best_per_100": -5.75,
+    "finished": 248,
+    "profit": -28.9104,
     "proven": false,
-    "worst_per_100": -17.25
+    "worst_per_100": -17.19
    },
-   "unrealized": -1.2863,
+   "unrealized": -1.1025,
    "wins": 81
   },
   "wb_blondbeast": {
@@ -4493,11 +4493,11 @@
    "money_needed": 78.7834,
    "open": 13,
    "peak_open_cost": 78.783363,
-   "pnl": -7.8131,
+   "pnl": -7.8081,
    "realized": -11.894,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": -0.04,
+   "today": -0.035,
    "trust": {
     "avg_per_100": -12.14,
     "best_per_100": 11.22,
@@ -4518,7 +4518,7 @@
     "to_go_to": "Losing",
     "worst_per_100": -60.01
    },
-   "unrealized": 4.0809,
+   "unrealized": 4.0859,
    "wins": 19
   },
   "wb_cigarettes": {
@@ -4529,11 +4529,11 @@
    "money_needed": 316.5961,
    "open": 80,
    "peak_open_cost": 268.857642,
-   "pnl": -86.8154,
+   "pnl": -87.9904,
    "realized": -46.5136,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 1.61,
+   "today": 0.435,
    "trust": {
     "avg_per_100": -10.37,
     "best_per_100": -0.07,
@@ -4552,7 +4552,7 @@
     "to_go_to": "Losing",
     "worst_per_100": -30.46
    },
-   "unrealized": -40.3018,
+   "unrealized": -41.4768,
    "wins": 176
   },
   "wb_debased": {
@@ -4631,11 +4631,11 @@
    "money_needed": 21.9723,
    "open": 12,
    "peak_open_cost": 27.06556,
-   "pnl": 6.8022,
+   "pnl": 6.7472,
    "realized": 13.8658,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.03,
+   "today": -0.025,
    "trust": {
     "avg_per_100": 104.81,
     "best_per_100": 224.69,
@@ -4656,7 +4656,7 @@
     "to_go_to": "Looks real",
     "worst_per_100": -100.0
    },
-   "unrealized": -7.0636,
+   "unrealized": -7.1186,
    "wins": 8
   },
   "wb_dropper": {
@@ -4667,11 +4667,11 @@
    "money_needed": 44.921,
    "open": 9,
    "peak_open_cost": 33.009,
-   "pnl": -9.7574,
+   "pnl": -9.7374,
    "realized": -11.7984,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": -0.115,
+   "today": -0.095,
    "trust": {
     "avg_per_100": -17.01,
     "best_per_100": 20.57,
@@ -4692,7 +4692,7 @@
     "to_go_to": "Losing",
     "worst_per_100": -92.15
    },
-   "unrealized": 2.041,
+   "unrealized": 2.061,
    "wins": 9
   },
   "wb_ecash": {
@@ -4739,11 +4739,11 @@
    "money_needed": 36.4443,
    "open": 11,
    "peak_open_cost": 41.138689,
-   "pnl": -10.967,
+   "pnl": -10.977,
    "realized": -5.8518,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.08,
+   "today": 0.07,
    "trust": {
     "avg_per_100": 0.53,
     "best_per_100": 65.69,
@@ -4764,7 +4764,7 @@
     "to_go_to": "Looks real",
     "worst_per_100": -100.0
    },
-   "unrealized": -5.1152,
+   "unrealized": -5.1252,
    "wins": 11
   },
   "wb_flawfence": {
@@ -4775,11 +4775,11 @@
    "money_needed": 35.9851,
    "open": 8,
    "peak_open_cost": 35.312468,
-   "pnl": 1.59,
+   "pnl": 1.585,
    "realized": 1.1768,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.11,
+   "today": 0.105,
    "trust": {
     "avg_per_100": -17.78,
     "best_per_100": 36.9,
@@ -4800,7 +4800,7 @@
     "to_go_to": "Losing",
     "worst_per_100": -100.0
    },
-   "unrealized": 0.4132,
+   "unrealized": 0.4082,
    "wins": 3
   },
   "wb_groth": {
@@ -4811,11 +4811,11 @@
    "money_needed": 141.4287,
    "open": 38,
    "peak_open_cost": 116.684547,
-   "pnl": -17.4212,
+   "pnl": -18.2212,
    "realized": -24.7441,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.3467,
+   "today": -0.4533,
    "trust": {
     "avg_per_100": -19.78,
     "best_per_100": -0.83,
@@ -4834,7 +4834,7 @@
     "to_go_to": "Losing",
     "worst_per_100": -58.69
    },
-   "unrealized": 7.323,
+   "unrealized": 6.523,
    "wins": 26
   },
   "wb_hauchn": {
@@ -4845,11 +4845,11 @@
    "money_needed": 35.4284,
    "open": 11,
    "peak_open_cost": 35.428396,
-   "pnl": 1.815,
+   "pnl": 1.7,
    "realized": 3.7689,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.05,
+   "today": -0.065,
    "trust": {
     "avg_per_100": 23.88,
     "best_per_100": 68.47,
@@ -4870,7 +4870,7 @@
     "to_go_to": "Looks real",
     "worst_per_100": -69.05
    },
-   "unrealized": -1.9539,
+   "unrealized": -2.0689,
    "wins": 10
   },
   "wb_hell0pia": {
@@ -4881,11 +4881,11 @@
    "money_needed": 27.7109,
    "open": 4,
    "peak_open_cost": 27.710855,
-   "pnl": 5.9824,
+   "pnl": 5.9924,
    "realized": 1.3134,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.345,
+   "today": 0.355,
    "trust": {
     "avg_per_100": -3.93,
     "best_per_100": 17.14,
@@ -4906,7 +4906,7 @@
     "to_go_to": "Losing",
     "worst_per_100": -52.82
    },
-   "unrealized": 4.669,
+   "unrealized": 4.679,
    "wins": 8
   },
   "wb_hellyeahtrader": {
@@ -4949,11 +4949,11 @@
    "money_needed": 90.6383,
    "open": 9,
    "peak_open_cost": 87.104394,
-   "pnl": -1.5999,
+   "pnl": -1.5799,
    "realized": -2.6326,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.085,
+   "today": 0.105,
    "trust": {
     "avg_per_100": -5.49,
     "best_per_100": 7.68,
@@ -4974,7 +4974,7 @@
     "to_go_to": "Losing",
     "worst_per_100": -33.82
    },
-   "unrealized": 1.0327,
+   "unrealized": 1.0527,
    "wins": 20
   },
   "wb_jsram": {
@@ -5085,11 +5085,11 @@
    "money_needed": 101.9405,
    "open": 17,
    "peak_open_cost": 98.496974,
-   "pnl": -3.3518,
+   "pnl": -3.3868,
    "realized": -8.4339,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.0,
+   "today": -0.035,
    "trust": {
     "avg_per_100": -15.47,
     "best_per_100": 9.14,
@@ -5110,7 +5110,7 @@
     "to_go_to": "Losing",
     "worst_per_100": -69.59
    },
-   "unrealized": 5.0822,
+   "unrealized": 5.0472,
    "wins": 10
   },
   "wb_new_jeans": {
@@ -5121,11 +5121,11 @@
    "money_needed": 37.4155,
    "open": 8,
    "peak_open_cost": 24.901918,
-   "pnl": -18.4257,
+   "pnl": -18.4507,
    "realized": -15.4538,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": -4.1452,
+   "today": -4.1702,
    "trust": {
     "avg_per_100": -40.11,
     "best_per_100": -16.98,
@@ -5142,7 +5142,7 @@
     "proven": false,
     "worst_per_100": -87.16
    },
-   "unrealized": -2.9719,
+   "unrealized": -2.9969,
    "wins": 4
   },
   "wb_pako": {
@@ -5153,11 +5153,11 @@
    "money_needed": 31.1736,
    "open": 5,
    "peak_open_cost": 31.105722,
-   "pnl": -0.7586,
+   "pnl": -0.7086,
    "realized": -1.9979,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.185,
+   "today": 0.235,
    "trust": {
     "avg_per_100": -0.09,
     "best_per_100": 44.67,
@@ -5178,7 +5178,7 @@
     "to_go_to": "Promising, needs more bets",
     "worst_per_100": -89.39
    },
-   "unrealized": 1.2393,
+   "unrealized": 1.2893,
    "wins": 7
   },
   "wb_rabbitfoot1": {
@@ -5325,11 +5325,11 @@
    "money_needed": 81.209,
    "open": 10,
    "peak_open_cost": 74.144053,
-   "pnl": -0.177,
+   "pnl": -0.207,
    "realized": -2.8484,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.255,
+   "today": 0.225,
    "trust": {
     "avg_per_100": 2.72,
     "best_per_100": 31.28,
@@ -5350,7 +5350,7 @@
     "to_go_to": "Looks real",
     "worst_per_100": -55.56
    },
-   "unrealized": 2.6715,
+   "unrealized": 2.6415,
    "wins": 19
   },
   "wb_thereturnofdarthmaul": {
@@ -5361,11 +5361,11 @@
    "money_needed": 81.7738,
    "open": 8,
    "peak_open_cost": 81.773762,
-   "pnl": 20.144,
+   "pnl": 20.204,
    "realized": 17.4332,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.19,
+   "today": 0.25,
    "trust": {
     "avg_per_100": 97.79,
     "best_per_100": 198.29,
@@ -5386,7 +5386,7 @@
     "to_go_to": "Looks real",
     "worst_per_100": -100.0
    },
-   "unrealized": 2.7109,
+   "unrealized": 2.7709,
    "wins": 13
   },
   "wb_tokor": {
@@ -5397,11 +5397,11 @@
    "money_needed": 205.9352,
    "open": 42,
    "peak_open_cost": 163.493027,
-   "pnl": -32.5155,
+   "pnl": -32.8355,
    "realized": -31.51,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": -1.0556,
+   "today": -1.3756,
    "trust": {
     "avg_per_100": 0.38,
     "best_per_100": 7.62,
@@ -5422,7 +5422,7 @@
     "to_go_to": "Looks real",
     "worst_per_100": -13.7
    },
-   "unrealized": -1.0054,
+   "unrealized": -1.3254,
    "wins": 259
   },
   "wb_tunatyler": {
@@ -5433,11 +5433,11 @@
    "money_needed": 32.2475,
    "open": 8,
    "peak_open_cost": 28.520096,
-   "pnl": -4.105,
+   "pnl": -4.145,
    "realized": -5.4714,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.13,
+   "today": 0.09,
    "trust": {
     "avg_per_100": -13.7,
     "best_per_100": 3.98,
@@ -5458,7 +5458,7 @@
     "to_go_to": "Losing",
     "worst_per_100": -51.16
    },
-   "unrealized": 1.3664,
+   "unrealized": 1.3264,
    "wins": 11
   },
   "wb_underperformingforal": {
@@ -5505,11 +5505,11 @@
    "money_needed": 27.8628,
    "open": 5,
    "peak_open_cost": 23.229497,
-   "pnl": -3.1978,
+   "pnl": -3.1378,
    "realized": -4.5183,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 0.26,
+   "today": 0.32,
    "trust": {
     "avg_per_100": -23.67,
     "best_per_100": 2.2,
@@ -5530,7 +5530,7 @@
     "to_go_to": "Losing",
     "worst_per_100": -83.84
    },
-   "unrealized": 1.3205,
+   "unrealized": 1.3805,
    "wins": 5
   },
   "wb_wan123": {
@@ -5541,11 +5541,11 @@
    "money_needed": 56.0251,
    "open": 13,
    "peak_open_cost": 52.106245,
-   "pnl": 6.2821,
+   "pnl": 6.3721,
    "realized": 5.2939,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": -0.54,
+   "today": -0.45,
    "trust": {
     "avg_per_100": 34.41,
     "best_per_100": 122.51,
@@ -5566,7 +5566,7 @@
     "to_go_to": "Looks real",
     "worst_per_100": -100.0
    },
-   "unrealized": 0.9882,
+   "unrealized": 1.0782,
    "wins": 9
   },
   "wb_youngalphagoat": {
@@ -5577,11 +5577,11 @@
    "money_needed": 82.666,
    "open": 1,
    "peak_open_cost": 82.666047,
-   "pnl": -26.1865,
+   "pnl": -26.0865,
    "realized": -23.3889,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": -0.55,
+   "today": -0.45,
    "trust": {
     "avg_per_100": -38.07,
     "best_per_100": -21.4,
@@ -5598,7 +5598,7 @@
     "proven": false,
     "worst_per_100": -71.58
    },
-   "unrealized": -2.7976,
+   "unrealized": -2.6976,
    "wins": 6
   },
   "word_no": {
@@ -5677,11 +5677,11 @@
    "money_needed": 0.0,
    "open": 30,
    "peak_open_cost": 139.055493,
-   "pnl": -20.9874,
+   "pnl": -21.2474,
    "realized": -16.1074,
    "refills": 0,
    "skipped_no_cash": 0,
-   "today": 1.3,
+   "today": 1.04,
    "trust": {
     "avg_per_100": -6.3,
     "best_per_100": 1.9,
@@ -5702,7 +5702,7 @@
     "to_go_to": "Losing",
     "worst_per_100": -24.42
    },
-   "unrealized": -4.88,
+   "unrealized": -5.14,
    "wins": 50
   }
  }
