@@ -167211,3 +167211,11 @@
 {"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXENGAGEMENTSWEENEYBRUAN-26", "track": "kalshi_patient", "ts": "2026-12-27T16:42:44Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.951, "shares": 10, "side": "no", "ticker": "KXMARALAGO-27-JFIS", "track": "kalshi_patient", "ts": "2026-12-27T16:42:44Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXNFLRSHYDS-26DEC27NENYJ-NYJBHALL20-100", "track": "kalshi_patient", "ts": "2026-12-27T16:42:44Z", "type": "kpatient_order"}
+{"outcome": "Yes", "pnl": -0.85, "price": 0.6, "reason": "stop loss (now 62c), book", "title": "Pedro S\u00e1nchez out as PM of Spain by January 15, 2027?", "token": "45406750871258656182294233314739356366484036131728089353963257435158056442188", "track": "momentum_week", "ts": "2026-12-27T16:45:58Z", "type": "paper_close"}
+{"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC271145-45", "track": "kc_maker_safe_usd_10m_fast", "ts": "2026-12-27T16:47:59Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.06, "price": 0.994, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC271145-45", "track": "kc_maker_jump", "ts": "2026-12-27T16:47:59Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.75, "price": 0.925, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC271145-45", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-27T16:47:59Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.45, "price": 0.955, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC271145-45", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-27T16:48:03Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.08, "price": 0.992, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC271145-45", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-27T16:48:03Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.45, "price": 0.955, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC271145-45", "track": "kc_maker_mid_fast", "ts": "2026-12-27T16:48:03Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC271145-45", "track": "kc_maker_mid_fast", "ts": "2026-12-27T16:48:03Z", "type": "kmaker_fill"}
