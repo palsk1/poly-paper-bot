@@ -1,31 +1,241 @@
 {
  "candidates": [
   {
-   "est_gap_before_fees": 0.041,
+   "est_gap_before_fees": 0.063,
+   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
+   "id": "KXNETFLIXRANKMOVIEGLOBAL2-26DEC28-GIV|will-give-me-some-sugah-be-the-top-global-netflix-movie-this-week-20261229",
+   "kalshi": {
+    "can_close_early": true,
+    "close_time": "2026-12-29T04:59:00Z",
+    "event_ticker": "KXNETFLIXRANKMOVIEGLOBAL2-26DEC28",
+    "no_ask": 0.92,
+    "no_sub_title": "Give Me Some Sugah",
+    "rules_primary": "If Give Me Some Sugah is #2 on the Netflix Top 10 Global Movie on the chart published on Dec 29, 2026, then the market resolves to Yes.",
+    "rules_secondary": "The Netflix charts are updated on Tuesday. Therefore, the market will close at 11:59 PM ET the day before. The chart published on Dec 29, 2026 will be for the week ending the previous Sunday.\n\nThis market and these products have not been endorsed by Netflix. Any references to Netflix, or any associated marks are descriptive only and do not indicate an endorsement of this product or any affiliation between Netflix and Kalshi.",
+    "ticker": "KXNETFLIXRANKMOVIEGLOBAL2-26DEC28-GIV",
+    "title": "Will Give Me Some Sugah be #2 Global Netflix Movie on Dec 28, 2026?",
+    "volume": 1639.78,
+    "yes_ask": 0.15,
+    "yes_sub_title": "Give Me Some Sugah"
+   },
+   "match_score": 0.867,
+   "polymarket": {
+    "best_ask_yes": 0.017,
+    "best_bid_yes": 0.004,
+    "description": "Netflix is expected to update its global Top 10 movies list on top10.netflix.com on Tuesday, December 29, 2026, 3:00 PM ET, reflecting viewership from the previous week (Monday to Sunday).\n\nThis market will resolve based on which movie this update ranks as the #1 global Netflix movie. If multiple movies tie for #1, this market will resolve according to the movie whose listed title comes first alphabetically.\n\nThe ranking is based on total views globally, as reported by Netflix for Global Top 10 Movies (English only).\n\nIf the top10.netflix.com update does not occur by January 1, 2027, 11:59 PM ET, this market will resolve to \"Other\".",
+    "end": "2026-12-30",
+    "fee_rate": 0.01,
+    "liquidity": 5777,
+    "outcomes": [
+     "Yes",
+     "No"
+    ],
+    "question": "Will \"Give Me Some Sugah\" be the top global Netflix movie this week?",
+    "slug": "will-give-me-some-sugah-be-the-top-global-netflix-movie-this-week-20261229",
+    "url": "https://polymarket.com/event/what-will-be-the-top-global-netflix-movie-this-week-december-29"
+   }
+  },
+  {
+   "est_gap_before_fees": 0.043,
+   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
+   "id": "KXNETFLIXRANKMOVIEGLOBAL-26DEC28-DRS|will-dr-seuss-the-grinch-be-the-2-us-netflix-movie-this-week-20261229",
+   "kalshi": {
+    "can_close_early": true,
+    "close_time": "2026-12-29T04:59:00Z",
+    "event_ticker": "KXNETFLIXRANKMOVIEGLOBAL-26DEC28",
+    "no_ask": 0.92,
+    "no_sub_title": "Dr. Seuss' The Grinch",
+    "rules_primary": "If Dr. Seuss' The Grinch is #1 on the Netflix Top 10 Global Movie on the chart published on Dec 29, 2026, then the market resolves to Yes.",
+    "rules_secondary": "The Netflix charts are updated on Tuesday. Therefore, the market will close at 11:59 PM ET the day before. The chart published on Dec 29, 2026 will be for the week ending the previous Sunday.\n\nThis market and these products have not been endorsed by Netflix. Any references to Netflix, or any associated marks are descriptive only and do not indicate an endorsement of this product or any affiliation between Netflix and Kalshi.",
+    "ticker": "KXNETFLIXRANKMOVIEGLOBAL-26DEC28-DRS",
+    "title": "Will Dr. Seuss' The Grinch be Top Global Netflix Movie on Dec 28, 2026?",
+    "volume": 7483.14,
+    "yes_ask": 0.11,
+    "yes_sub_title": "Dr. Seuss' The Grinch"
+   },
+   "match_score": 0.78,
+   "polymarket": {
+    "best_ask_yes": 0.037,
+    "best_bid_yes": 0.007,
+    "description": "Netflix is expected to update its Top 10 movies list on top10.netflix.com on Tuesday, December 29, 2026, 3:00 PM ET, reflecting viewership from the previous week (Monday to Sunday).\n\nThis market will resolve based on which movie this update ranks as the #2 US Netflix movie. Movies will be primarily ranked by chart ranking. If two or more movies are tied on chart ranking, ties will be broken by alphabetical order of the movies' listed titles. This market will resolve to the movie that occupies the second-highest finishing position after applying this ranking.\n\nThe ranking is based on total views in the United States, as reported by Netflix for US Top 10 Movies.\n\nIf the top10.netflix.com update does not occur by January 1, 2027, 11:59 PM ET, this market will resolve to \"Other\".",
+    "end": "2026-12-30",
+    "fee_rate": 0.01,
+    "liquidity": 2367,
+    "outcomes": [
+     "Yes",
+     "No"
+    ],
+    "question": "Will \"Dr. Seuss' The Grinch\" be the #2 US Netflix movie this week?",
+    "slug": "will-dr-seuss-the-grinch-be-the-2-us-netflix-movie-this-week-20261229",
+    "url": "https://polymarket.com/event/what-will-be-the-2-us-netflix-movie-this-week-december-29"
+   }
+  },
+  {
+   "est_gap_before_fees": -0.008,
+   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
+   "id": "KXPRESRUN-27JAN01-REMA|will-rahm-emanuel-announce-a-presidential-run-before-2027",
+   "kalshi": {
+    "can_close_early": true,
+    "close_time": "2027-01-01T15:00:00Z",
+    "event_ticker": "KXPRESRUN-27JAN01",
+    "no_ask": 0.98,
+    "no_sub_title": "Rahm Emanuel",
+    "rules_primary": "If Rahm Emanuel has announced that they will run for President of the United States in 2028 after Issuance and before Jan 1, 2027 (ET), as reported by the candidate or another Source Agency, then the market resolves to Yes.",
+    "rules_secondary": "Only a public announcement by the person or their official campaign that they are running counts, and it must be reported by a Source Agency. A run for any party's nomination, or as an independent or third-party candidate, counts.\n\nThe following do NOT count:\nFiling paperwork without a public announcement, such as an FEC statement of candidacy or ballot petitions\nForming an exploratory committee, or saying they are interested in or considering a run\nReports about their plans that do not come from them or their campaign\nAn announcement made before Issuance\n\nA person who announces and later withdraws still resolves to YES.\n\nRunning for Vice President, including being named a running mate, does NOT count.",
+    "ticker": "KXPRESRUN-27JAN01-REMA",
+    "title": "Will Rahm Emanuel announce a 2028 presidential run before Jan 1, 2027?",
+    "volume": 4196.33,
+    "yes_ask": 0.04,
+    "yes_sub_title": "Rahm Emanuel"
+   },
+   "match_score": 0.862,
+   "polymarket": {
+    "best_ask_yes": 0.046,
+    "best_bid_yes": 0.032,
+    "description": "This market will resolve to \u201cYes\u201d if the listed individual officially announces that they are running for U.S. President in the 2028 United States presidential election by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \u201cNo\u201d.\n\nAn announcement by the listed individual  will be sufficient to trigger a \"Yes\" resolution, regardless of whether they actually filed a nomination to run, or whether they actually file a nomination to run in the future.\n\nThe primary resolution source for this market will be official statements by the listed individual (ex: via speech, social media, etc.), however a consensus of credible reporting may also be used.",
+    "end": "2027-01-01",
+    "fee_rate": 0.01,
+    "liquidity": 21490,
+    "outcomes": [
+     "Yes",
+     "No"
+    ],
+    "question": "Will Rahm Emanuel announce a Presidential run before 2027?",
+    "slug": "will-rahm-emanuel-announce-a-presidential-run-before-2027",
+    "url": "https://polymarket.com/event/who-will-announce-presidential-run-before-2027"
+   }
+  },
+  {
+   "est_gap_before_fees": -0.022,
+   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
+   "id": "KXNETFLIXRANKSHOWRUNNERUP-26DEC28-EMI|will-emily-in-paris-season-6-be-the-2-us-netflix-show-this-week-20261229",
+   "kalshi": {
+    "can_close_early": true,
+    "close_time": "2026-12-29T04:59:00Z",
+    "event_ticker": "KXNETFLIXRANKSHOWRUNNERUP-26DEC28",
+    "no_ask": 0.06,
+    "no_sub_title": "Emily in Paris: Season 6",
+    "rules_primary": "If Emily in Paris: Season 6 is #2 on the Netflix Top 10 US Show on the chart published on Dec 29, 2026, then the market resolves to Yes.",
+    "rules_secondary": "The Netflix charts are updated on Tuesday. Therefore, the market will close at 11:59 PM ET the day before. The chart published on Dec 29, 2026 will be for the week ending the previous Sunday.\n\nThis market and these products have not been endorsed by Netflix. Any references to Netflix, or any associated marks are descriptive only and do not indicate an endorsement of this product or any affiliation between Netflix and Kalshi.",
+    "ticker": "KXNETFLIXRANKSHOWRUNNERUP-26DEC28-EMI",
+    "title": "Will Emily in Paris: Season 6 be #2 US Netflix Show on Dec 28, 2026?",
+    "volume": 10900.64,
+    "yes_ask": 0.96,
+    "yes_sub_title": "Emily in Paris: Season 6"
+   },
+   "match_score": 0.864,
+   "polymarket": {
+    "best_ask_yes": 0.964,
+    "best_bid_yes": 0.938,
+    "description": "Netflix is expected to update its Top 10 TV shows list on top10.netflix.com on Tuesday, December 29, 2026, 3:00 PM ET, reflecting viewership from the previous week (Monday to Sunday).\n\nThis market will resolve based on which show this update ranks as the #2 US Netflix show. Shows will be primarily ranked by chart ranking. If two or more shows are tied on chart ranking, ties will be broken by alphabetical order of the shows' listed titles. This market will resolve to the show that occupies the second-highest finishing position after applying this ranking.\n\nThe ranking is based on total views in the United States, as reported by Netflix for TV shows.\n\nIf the top10.netflix.com update does not occur by January 1, 2027, 11:59 PM ET, this market will resolve to \"Other\".",
+    "end": "2026-12-30",
+    "fee_rate": 0.01,
+    "liquidity": 2289,
+    "outcomes": [
+     "Yes",
+     "No"
+    ],
+    "question": "Will \"Emily in Paris: Season 6\" be the #2 US Netflix show this week?",
+    "slug": "will-emily-in-paris-season-6-be-the-2-us-netflix-show-this-week-20261229",
+    "url": "https://polymarket.com/event/what-will-be-the-2-us-netflix-show-this-week-december-29"
+   }
+  },
+  {
+   "est_gap_before_fees": -0.03,
+   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
+   "id": "KXRT-CHI-60|children-of-blood-and-bone-rotten-tomatoes-score-20270118-threshold-60",
+   "kalshi": {
+    "can_close_early": true,
+    "close_time": "2027-01-18T15:00:00Z",
+    "event_ticker": "KXRT-CHI",
+    "no_ask": 0.63,
+    "no_sub_title": "Above 60",
+    "rules_primary": "If Children of Blood and Bone has a Tomatometer score of above 60 on Jan 18, 2027 at 10:00 AM ET, then the market resolves to Yes.",
+    "rules_secondary": "The \"Fresh!\" and \"Certified Fresh!\" subtitles are meant for illustrative purposes only. The Tomatometer score must be above the strike value to resolve as YES (for example, a score of 75 would resolve \"Above 75\" as No.) The market will be determined the Monday after wide release at 10:00 AM ET.\n\nThis market and these products have not been endorsed by Rotten Tomatoes. Any references to Rotten Tomatoes or any associated marks are descriptive only and do not indicate an endorsement of this product or any affiliation between Rotten Tomatoes and Kalshi.",
+    "ticker": "KXRT-CHI-60",
+    "title": "Children of Blood and Bone Rotten Tomatoes score?",
+    "volume": 56131.8,
+    "yes_ask": 0.38,
+    "yes_sub_title": "Above 60"
+   },
+   "match_score": 0.861,
+   "polymarket": {
+    "best_ask_yes": 0.53,
+    "best_bid_yes": 0.35,
+    "description": "This market will resolve to \"Yes\" if it contains the displayed Rotten Tomatoes \"All Critics\" Tomatometer score for Children of Blood and Bone at 10:00 AM ET on January 18, 2027. Otherwise, this market will resolve to \"No\".\n\nIf, for any reason, the resolution data is unavailable at this market's specified end time, the resolution source will be checked until the relevant data is available. This market will resolve to \"No\" if no data is available by January 22, 2027, 11:59 PM ET.",
+    "end": "2027-01-18",
+    "fee_rate": 0.01,
+    "liquidity": 2262,
+    "outcomes": [
+     "Yes",
+     "No"
+    ],
+    "question": "Will \"Children of Blood and Bone\" score 60 or higher on the Rotten Tomatoes Tomatometer?",
+    "slug": "children-of-blood-and-bone-rotten-tomatoes-score-20270118-threshold-60",
+    "url": "https://polymarket.com/event/children-of-blood-and-bone-rotten-tomatoes-score-20270118"
+   }
+  },
+  {
+   "est_gap_before_fees": -0.056,
+   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
+   "id": "KXNETFLIXRANKMOVIEGLOBAL2-26DEC28-FUR|will-the-further-mis-adventures-of-cliff-booth-be-the-2-global-netflix-movie-this-week-20261229",
+   "kalshi": {
+    "can_close_early": true,
+    "close_time": "2026-12-29T04:59:00Z",
+    "event_ticker": "KXNETFLIXRANKMOVIEGLOBAL2-26DEC28",
+    "no_ask": 0.92,
+    "no_sub_title": "The Further Mis-Adventures of Cliff Booth",
+    "rules_primary": "If The Further Mis-Adventures of Cliff Booth is #2 on the Netflix Top 10 Global Movie on the chart published on Dec 29, 2026, then the market resolves to Yes.",
+    "rules_secondary": "The Netflix charts are updated on Tuesday. Therefore, the market will close at 11:59 PM ET the day before. The chart published on Dec 29, 2026 will be for the week ending the previous Sunday.\n\nThis market and these products have not been endorsed by Netflix. Any references to Netflix, or any associated marks are descriptive only and do not indicate an endorsement of this product or any affiliation between Netflix and Kalshi.",
+    "ticker": "KXNETFLIXRANKMOVIEGLOBAL2-26DEC28-FUR",
+    "title": "Will The Further Mis-Adventures of Cliff Booth be #2 Global Netflix Movie on Dec 28, 2026?",
+    "volume": 1148.03,
+    "yes_ask": 0.14,
+    "yes_sub_title": "The Further Mis-Adventures of Cliff Booth"
+   },
+   "match_score": 0.911,
+   "polymarket": {
+    "best_ask_yes": 0.146,
+    "best_bid_yes": 0.084,
+    "description": "Netflix is expected to update its global Top 10 movies list on top10.netflix.com on Tuesday, December 29, 2026, 3:00 PM ET, reflecting viewership from the previous week (Monday to Sunday).\n\nThis market will resolve based on which movie this update ranks as the #2 global Netflix movie. Movies will be primarily ranked by chart ranking. If two or more movies are tied on chart ranking, ties will be broken by alphabetical order of the movies' listed titles. This market will resolve to the movie that occupies the second-highest finishing position after applying this ranking.\n\nThe ranking is based on total views globally, as reported by Netflix for Global Top 10 Movies (English only).\n\nIf the top10.netflix.com update does not occur by January 1, 2027, 11:59 PM ET, this market will resolve to \"Other\".",
+    "end": "2026-12-30",
+    "fee_rate": 0.01,
+    "liquidity": 2051,
+    "outcomes": [
+     "Yes",
+     "No"
+    ],
+    "question": "Will \"The Further Mis-Adventures of Cliff Booth\" be the #2 global Netflix movie this week?",
+    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-2-global-netflix-movie-this-week-20261229",
+    "url": "https://polymarket.com/event/what-will-be-the-2-global-netflix-movie-this-week-december-29"
+   }
+  },
+  {
+   "est_gap_before_fees": 0.001,
    "guess_poly_outcome_for_kalshi_yes": "No (price-based guess; verify from the rules)",
    "id": "KXNETFLIXRANKSHOWGLOBAL2-26DEC28-RAI|will-raising-the-cannons-season-1-be-the-2-us-netflix-show-this-week-20261229",
    "kalshi": {
     "can_close_early": true,
     "close_time": "2026-12-29T04:59:00Z",
     "event_ticker": "KXNETFLIXRANKSHOWGLOBAL2-26DEC28",
-    "no_ask": 0.07,
+    "no_ask": 0.05,
     "no_sub_title": "Raising The Cannons: Season 1",
     "rules_primary": "If Raising The Cannons: Season 1 is #2 on the Netflix Top 10 Global Show on the chart published on Dec 29, 2026, then the market resolves to Yes.",
     "rules_secondary": "The Netflix charts are updated on Tuesday. Therefore, the market will close at 11:59 PM ET the day before. The chart published on Dec 29, 2026 will be for the week ending the previous Sunday.\n\nThis market and these products have not been endorsed by Netflix. Any references to Netflix, or any associated marks are descriptive only and do not indicate an endorsement of this product or any affiliation between Netflix and Kalshi.",
     "ticker": "KXNETFLIXRANKSHOWGLOBAL2-26DEC28-RAI",
     "title": "Will Raising The Cannons: Season 1 be #2 Global Netflix Show on Dec 28, 2026?",
-    "volume": 4842.47,
-    "yes_ask": 0.94,
+    "volume": 9813.93,
+    "yes_ask": 0.97,
     "yes_sub_title": "Raising The Cannons: Season 1"
    },
-   "match_score": 0.796,
+   "match_score": 0.791,
    "polymarket": {
-    "best_ask_yes": 0.019,
-    "best_bid_yes": 0.011,
+    "best_ask_yes": 0.029,
+    "best_bid_yes": 0.02,
     "description": "Netflix is expected to update its Top 10 TV shows list on top10.netflix.com on Tuesday, December 29, 2026, 3:00 PM ET, reflecting viewership from the previous week (Monday to Sunday).\n\nThis market will resolve based on which show this update ranks as the #2 US Netflix show. Shows will be primarily ranked by chart ranking. If two or more shows are tied on chart ranking, ties will be broken by alphabetical order of the shows' listed titles. This market will resolve to the show that occupies the second-highest finishing position after applying this ranking.\n\nThe ranking is based on total views in the United States, as reported by Netflix for TV shows.\n\nIf the top10.netflix.com update does not occur by January 1, 2027, 11:59 PM ET, this market will resolve to \"Other\".",
     "end": "2026-12-30",
     "fee_rate": 0.01,
-    "liquidity": 2168,
+    "liquidity": 2557,
     "outcomes": [
      "Yes",
      "No"
@@ -36,81 +246,256 @@
    }
   },
   {
-   "est_gap_before_fees": -0.01,
-   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
-   "id": "KXRT-CHI-50|children-of-blood-and-bone-rotten-tomatoes-score-20270118-threshold-50",
+   "est_gap_before_fees": 0.073,
+   "guess_poly_outcome_for_kalshi_yes": "No (price-based guess; verify from the rules)",
+   "id": "KXNFLCOACHOUT-27MAR01-SSTE|will-shane-steichen-win-the-2026-nfl-coach-of-the-year-award-for-the-2026-27-nfl-season-20260716005217094",
    "kalshi": {
     "can_close_early": true,
-    "close_time": "2027-01-18T15:00:00Z",
-    "event_ticker": "KXRT-CHI",
-    "no_ask": 0.41,
-    "no_sub_title": "Above 50",
-    "rules_primary": "If Children of Blood and Bone has a Tomatometer score of above 50 on Jan 18, 2027 at 10:00 AM ET, then the market resolves to Yes.",
-    "rules_secondary": "The \"Fresh!\" and \"Certified Fresh!\" subtitles are meant for illustrative purposes only. The Tomatometer score must be above the strike value to resolve as YES (for example, a score of 75 would resolve \"Above 75\" as No.) The market will be determined the Monday after wide release at 10:00 AM ET.\n\nThis market and these products have not been endorsed by Rotten Tomatoes. Any references to Rotten Tomatoes or any associated marks are descriptive only and do not indicate an endorsement of this product or any affiliation between Rotten Tomatoes and Kalshi.",
-    "ticker": "KXRT-CHI-50",
-    "title": "Children of Blood and Bone Rotten Tomatoes score?",
-    "volume": 67055.0,
-    "yes_ask": 0.6,
-    "yes_sub_title": "Above 50"
+    "close_time": "2027-03-01T04:59:00Z",
+    "event_ticker": "KXNFLCOACHOUT-27MAR01",
+    "no_ask": 0.11,
+    "no_sub_title": "Shane Steichen",
+    "rules_primary": "If the head coach of the Indianapolis Pro Football team leaves, or announces they will leave, before Mar 1, 2027, then the market resolves to Yes.",
+    "rules_secondary": "In order for the market to resolve Yes, the head coach of the Indianapolis Pro Football team must be fired, resign, or otherwise leave their position as head coach; or has announced that they will do so before Mar 1, 2027.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+    "ticker": "KXNFLCOACHOUT-27MAR01-SSTE",
+    "title": "Shane Steichen out before Mar 1, 2027",
+    "volume": 27024.77,
+    "yes_ask": 0.92,
+    "yes_sub_title": "Shane Steichen"
    },
-   "match_score": 0.86,
+   "match_score": 0.594,
    "polymarket": {
-    "best_ask_yes": 0.75,
-    "best_bid_yes": 0.59,
-    "description": "This market will resolve to \"Yes\" if it contains the displayed Rotten Tomatoes \"All Critics\" Tomatometer score for Children of Blood and Bone at 10:00 AM ET on January 18, 2027. Otherwise, this market will resolve to \"No\".\n\nIf, for any reason, the resolution data is unavailable at this market's specified end time, the resolution source will be checked until the relevant data is available. This market will resolve to \"No\" if no data is available by January 22, 2027, 11:59 PM ET.",
-    "end": "2027-01-18",
-    "fee_rate": 0.01,
-    "liquidity": 2064,
+    "best_ask_yes": 0.007,
+    "best_bid_yes": 0.002,
+    "description": "This market will resolve to the coach who wins the 2026 Associated Press (AP) NFL Coach of the Year award for the 2026-27 NFL season.\n\nIn the event of a tie, this market will resolve according to the official winner as determined by NFL rules. If multiple winners are announced then this market will resolve to the coach whose listed last name comes first alphabetically.\n\nIf the 2026-27 NFL season is cancelled, postponed after February 28, 2027, 11:59 PM ET, or there is otherwise no winner declared within that timeframe, this market will resolve to \u201cOther\u201d.\n\nThe resolution source for this market will be official information from the NFL; however, a consensus of credible reporting may also be used.",
+    "end": "2027-03-01",
+    "fee_rate": 0.05,
+    "liquidity": 4798,
     "outcomes": [
      "Yes",
      "No"
     ],
-    "question": "Will \"Children of Blood and Bone\" score 50 or higher on the Rotten Tomatoes Tomatometer?",
-    "slug": "children-of-blood-and-bone-rotten-tomatoes-score-20270118-threshold-50",
-    "url": "https://polymarket.com/event/children-of-blood-and-bone-rotten-tomatoes-score-20270118"
+    "question": "Will Shane Steichen win the 2026 NFL Coach of the Year award for the 2026-27 NFL season?",
+    "slug": "will-shane-steichen-win-the-2026-nfl-coach-of-the-year-award-for-the-2026-27-nfl-season-20260716005217094",
+    "url": "https://polymarket.com/event/pro-football-2026-27-ap-coach-of-the-year-winner"
    }
   },
   {
-   "est_gap_before_fees": 0.014,
-   "guess_poly_outcome_for_kalshi_yes": "No (price-based guess; verify from the rules)",
-   "id": "KXJPNCPIYOY-27JAN21-T2.2|will-the-eurozones-2026-annual-inflation-be-between-2pt4-and-2pt5",
+   "est_gap_before_fees": -0.024,
+   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
+   "id": "KXCBDCHILE-27JAN26-H25P|will-the-central-bank-of-colombia-decrease-the-monetary-policy-interest-rate-by-25-bps-at-the-january-2027-meeting",
    "kalshi": {
     "can_close_early": true,
-    "close_time": "2027-01-21T23:29:00Z",
-    "event_ticker": "KXJPNCPIYOY-27JAN21",
-    "no_ask": 0.03,
-    "no_sub_title": "Above 2.2%",
-    "rules_primary": "If Japan's annual inflation rate for December 2026 is above 2.2%, then the market resolves to Yes.",
-    "rules_secondary": "The annual inflation rate compares consumer prices across Japan in December 2026 with the same month one year earlier. The Statistics Bureau publishes Tokyo-area CPI separately.",
-    "ticker": "KXJPNCPIYOY-27JAN21-T2.2",
-    "title": "Will Japan's annual inflation rate for December 2026 be above 2.2%?",
-    "volume": 17354.0,
-    "yes_ask": 0.98,
-    "yes_sub_title": "Above 2.2%"
+    "close_time": "2027-01-26T20:59:00Z",
+    "event_ticker": "KXCBDCHILE-27JAN26",
+    "no_ask": 0.98,
+    "no_sub_title": "Hike more than 25bps",
+    "rules_primary": "If the Central Bank of Chile takes the action of hike more than 25bps at its January Monetary Policy Meeting, then the market resolves to Yes.",
+    "rules_secondary": "The market resolves based on the official policy rate decision announced by the central bank. For central banks with multiple policy rates, only changes to the primary policy rate count. If the meeting is cancelled or delayed past the expiration date, markets for \"Maintain current rate\" resolve to Yes and all others resolve to No. Emergency rate changes between scheduled meetings do not affect resolution of contracts tied to scheduled meetings.",
+    "ticker": "KXCBDCHILE-27JAN26-H25P",
+    "title": "Will the Central Bank of Chile hike more than 25bps at the January Monetary Policy Meeting?",
+    "volume": 11118.92,
+    "yes_ask": 0.03,
+    "yes_sub_title": "Hike more than 25bps"
    },
-   "match_score": 0.502,
+   "match_score": 0.628,
    "polymarket": {
-    "best_ask_yes": 0.006,
-    "best_bid_yes": 0.001,
-    "description": "This is a market about the variation of consumer prices in the Eurozone over the 12-month period ending December 2026 as reported by Eurostat.\n\nThis market will resolve according to the percentage change in the Harmonised Index of Consumer Prices (HICP) over the 12-month period ending December 2026, according to the monthly Eurostat report.\n\nThe resolution source for this market will be the Eurostat Harmonised Index of Consumer Prices monthly report released for December 2026, currently scheduled to be released on January 19, 2027. Resolution of this market will take place upon release of the aforementioned data. If no data for the specified month is released by the date the next month's data is scheduled to be released, this market will resolve based on data from the last available month.\n\nYou can find this report on the Eurostat website (https://ec.europa.eu/eurostat/en/) by selecting the \"Database\" option from the \"Data\" dropdown, opening the \"Data navigation tree\" folder, then the \"Economy and finance\" folder, then the \"Prices (prc)\" folder, then the \"Harmonised index of consumer prices (HICP) (prc_hicp)\" folder, and opening the file named \"HICP - monthly data (annual rate of change) (prc_hicp_manr)\". The relevant figure can be found in the column for the relevant month in the row marked \"Euro area - 20 countries (from 2023)\".\n\nNote: the resolution source for this market will be the official monthly Eurostat HICP news release which reports inflation change over 12-month periods to only one decimal point (e.g. 1.9%). Thus, this is the level of precision that will be used when resolving the market. For the full release schedule, see: https://ec.europa.eu/eurostat/web/main/news/release-calendar or https://www.ecb.europa.eu/press/calendars/statscal/ges/html/sthicp.en.ht",
-    "end": "2027-01-19",
+    "best_ask_yes": 0.068,
+    "best_bid_yes": 0.006,
+    "description": "This market will resolve according to the change in basis points in the monetary policy interest rate resulting from the January 2027 meeting of the Central Bank of Colombia (Banco de la Republica), relative to the level it was prior to this meeting.\n\nThe resolution source will be official information from the Central Bank of Colombia, including the statement or release from its January 2027 meeting, scheduled for January 29, 2027, as listed on the official Central Bank of Colombia calendar (https://www.banrep.gov.co/es/calendario-eventos). This market may resolve as soon as the statement or release of the Central Bank of Colombia's January 2027 meeting with relevant data is issued.\n\nIf the specified rate is defined by an upper and lower bound, the relevant change will be the change to the upper bound.\n\nIf the specified rate is changed to a level not expressed in the displayed options, the change will be rounded according to the following guidelines. Increases or decreases of less than 25 bps will be rounded to 25 bps (e.g. an increase or decrease of 10 bps would be considered to be an increase or decrease of 25 bps). Increases or decreases of greater than 25 bps will be rounded to the nearest 25 bps and will be rounded away from 0 in cases of equidistance (e.g., an increase or decrease of 37.5 bps would be considered to be an increase or decrease of 50 bps). Displayed options of \u201cIncrease\u201d or \u201cDecrease\u201d will include policy rate increases or decreases of any size.\n\nIf the specified meeting is postponed to a date and time before the start of the next scheduled meeting, this market will resolve based on the outcome of that postponed meeting. If the specified meeting is cancelled, or postponed such that no decision is announced by the start of the next scheduled meeting, t",
+    "end": "2027-01-29",
     "fee_rate": 0.01,
-    "liquidity": 4060,
+    "liquidity": 2394,
     "outcomes": [
      "Yes",
      "No"
     ],
-    "question": "Will the Eurozone's 2026 Annual Inflation be between 2.2% and 2.4%?",
-    "slug": "will-the-eurozones-2026-annual-inflation-be-between-2pt4-and-2pt5",
-    "url": "https://polymarket.com/event/eurozone-2026-annual-inflation"
+    "question": "Will the Central Bank of Colombia decrease the monetary policy interest rate by 25 bps at the January meeting?",
+    "slug": "will-the-central-bank-of-colombia-decrease-the-monetary-policy-interest-rate-by-25-bps-at-the-january-2027-meeting",
+    "url": "https://polymarket.com/event/central-bank-of-colombia-decision-in-january-2027"
+   }
+  },
+  {
+   "est_gap_before_fees": 0.08,
+   "guess_poly_outcome_for_kalshi_yes": "No (price-based guess; verify from the rules)",
+   "id": "KXWHRTOP5-27MAR20-CRI|will-sweden-be-top-5-in-the-world-happiness-report-2027",
+   "kalshi": {
+    "can_close_early": true,
+    "close_time": "2027-04-03T14:00:00Z",
+    "event_ticker": "KXWHRTOP5-27MAR20",
+    "no_ask": 0.24,
+    "no_sub_title": "Costa Rica",
+    "rules_primary": "If Costa Rica ranks in the top 5 of the Wellbeing Research Centre's World Happiness Report overall country rankings by life evaluations for the 2027 edition, then the market resolves to Yes.",
+    "rules_secondary": "A country whose rank, including a shared rank in a tie, is 5 or better counts as in the top five. If multiple candidates are tied for a given rank, then their Contracts will resolve to $1/(the number of candidates tied), rounded down.",
+    "ticker": "KXWHRTOP5-27MAR20-CRI",
+    "title": "Will Costa Rica rank in the World Happiness Report 2027 top 5?",
+    "volume": 782.02,
+    "yes_ask": 0.81,
+    "yes_sub_title": "Costa Rica"
+   },
+   "match_score": 0.54,
+   "polymarket": {
+    "best_ask_yes": 0.34,
+    "best_bid_yes": 0.32,
+    "description": "This market will resolve to \"Yes\" if the listed country finishes in the top 5 of the World Happiness Report 2027 ranking of countries by life evaluations (in the World Happiness Report 2026, this ranking was published as \"Figure 2.1: Country rankings by life evaluations. Gallup World Poll (2023\u20132025)\"). Otherwise, this market will resolve to \"No\".\n\nThe World Happiness Report 2027 is expected to be published in March 2027.\n\nCountries will be ranked according to their published rank in the World Happiness Report 2027. If two or more countries share the same published rank, they will be ranked by their life evaluation score (the average Cantril ladder score) as published in the report, with higher scores ranking higher. If they remain tied, they will be ranked in alphabetical order of their English names. This market will resolve to \"Yes\" for each country that occupies one of the top 5 places after applying this ranking.\n\nIf no World Happiness Report 2027 ranking is published by June 30, 2027, 11:59 PM ET, this market will resolve to \"No\".\n\nThe resolution source for this market will be official information from the World Happiness Report (https://worldhappiness.report/); a consensus of credible reporting may also be used.",
+    "end": "2027-04-01",
+    "fee_rate": 0.05,
+    "liquidity": 2529,
+    "outcomes": [
+     "Yes",
+     "No"
+    ],
+    "question": "Will Sweden be top 5 in the World Happiness Report 2027?",
+    "slug": "will-sweden-be-top-5-in-the-world-happiness-report-2027",
+    "url": "https://polymarket.com/event/world-happiness-report-2027-top-5"
+   }
+  },
+  {
+   "est_gap_before_fees": 0.002,
+   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
+   "id": "KXEPLTEAMPOINTS-27-SUN50|will-sunderland-finish-in-the-top-2-of-the-2026-27-english-premier-league-season",
+   "kalshi": {
+    "can_close_early": true,
+    "close_time": "2027-06-13T21:00:00Z",
+    "event_ticker": "KXEPLTEAMPOINTS-27",
+    "no_ask": 0.97,
+    "no_sub_title": "Sunderland: 50+ Points",
+    "rules_primary": "If Sunderland reaches at least 50 points in the 2026-27 EPL season, then the market resolves to Yes.",
+    "rules_secondary": "This market resolves based on the points awarded to Sunderland in the 2026-27 EPL season standings.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+    "ticker": "KXEPLTEAMPOINTS-27-SUN50",
+    "title": "Will Sunderland finish the 2026-27 EPL season with 50+ points?",
+    "volume": 1006.0,
+    "yes_ask": 0.09,
+    "yes_sub_title": "Sunderland: 50+ Points"
+   },
+   "match_score": 0.5,
+   "polymarket": {
+    "best_ask_yes": 0.028,
+    "best_bid_yes": 0.003,
+    "description": "This market will resolve to \"Yes\" if the listed club finishes in the top 2 (positions 1 through 2) of the final standings of the 2026-27 English Premier League (EPL) season. Otherwise, this market will resolve to \"No\".\n\nIf at any point it becomes impossible for the listed club to finish in the top 2 of the 2026-27 English Premier League (EPL) season (e.g., they are mathematically unable to achieve enough points), this market will resolve to \"No\".\n\nIn the event of a tie for the final top-2 position, this market will resolve based on the clubs officially recognized by the Premier League as finishing in the top 2 of the final standings.\n\nIf the 2026-27 English Premier League (EPL) season is cancelled, postponed after June 13, 2027, 11:59 PM ET, or there are otherwise no final standings declared within that timeframe, this market will resolve to \"No\".\n\nThe primary resolution source will be official information from the Premier League; however, a consensus of credible reporting may also be used.",
+    "end": "2027-06-14",
+    "fee_rate": 0.05,
+    "liquidity": 2678,
+    "outcomes": [
+     "Yes",
+     "No"
+    ],
+    "question": "Will Sunderland finish in the top 2 of the 2026-27 English Premier League season?",
+    "slug": "will-sunderland-finish-in-the-top-2-of-the-2026-27-english-premier-league-season",
+    "url": "https://polymarket.com/event/epl-2026-27-top-2-finishers"
+   }
+  },
+  {
+   "est_gap_before_fees": -0.019,
+   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
+   "id": "KXFEATURETRAVISSCOTT-27-21S|will-travis-scott-release-an-album-in-2026",
+   "kalshi": {
+    "can_close_early": true,
+    "close_time": "2027-01-01T15:00:00Z",
+    "event_ticker": "KXFEATURETRAVISSCOTT-27",
+    "no_ask": 0.98,
+    "no_sub_title": "21 Savage",
+    "rules_primary": "If 21 Savage is featured on Travis Scott's next album before Jan 1, 2027, then the market resolves to Yes.",
+    "rules_secondary": "",
+    "ticker": "KXFEATURETRAVISSCOTT-27-21S",
+    "title": "Will 21 Savage be featured on Travis Scott's next album?",
+    "volume": 7472.26,
+    "yes_ask": 0.07,
+    "yes_sub_title": "21 Savage"
+   },
+   "match_score": 0.549,
+   "polymarket": {
+    "best_ask_yes": 0.039,
+    "best_bid_yes": 0.013,
+    "description": "This market will resolve to \u201cYes\u201d if the listed artist officially releases a new album between market creation and December 31, 2026, 11:59 PM PT (Los Angeles time). Otherwise, this market will resolve to \u201cNo\u201d.\n\nOfficially released means that a newly released album is officially available for download or streaming (not including recordings of live events) by the resolution date.\n\nAlbum releases including non-original tracks such as live-versions, re-releases, deluxe editions, compilations, or greatest hits albums, or similar non original or altered versions of previously released songs will not count, unless they contain at least 50% tracks that have never been officially released in any format prior to the album's release.\n\nThe primary resolution sources will be official streaming and download platforms. In cases of ambiguity over how a song/album is labeled, the listed resolution sources will be consulted in the following order of precedence: Spotify, Apple Music, YouTube Music, and Deezer.",
+    "end": "2027-01-02",
+    "fee_rate": 0.0,
+    "liquidity": 3333,
+    "outcomes": [
+     "Yes",
+     "No"
+    ],
+    "question": "Will Travis Scott release an album in 2026?",
+    "slug": "will-travis-scott-release-an-album-in-2026",
+    "url": "https://polymarket.com/event/which-artists-will-release-new-albums-in-2026"
+   }
+  },
+  {
+   "est_gap_before_fees": -0.031,
+   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
+   "id": "KXARENASCORE-OPUS56-1470|will-the-next-google-gemini-pro-model-added-to-the-arena-leaderboard-debut-at-a-score-of-at-least-1470",
+   "kalshi": {
+    "can_close_early": true,
+    "close_time": "2027-01-01T15:00:00Z",
+    "event_ticker": "KXARENASCORE-OPUS56",
+    "no_ask": 0.98,
+    "no_sub_title": "Above 1470",
+    "rules_primary": "If A Anthropic Claude Opus model designated version 5.6 or higher scores Above 1470 on Arena AI Text Score (Remove Style Control) before Jan 1, 2027, then the market resolves to Yes.",
+    "rules_secondary": "If multiple qualifying models are added, the highest scoring model will be used for resolution. Models added following the initial qualifying model will not count.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with Arena. All trademarks, logos, and brand names are the property of their respective owners.",
+    "ticker": "KXARENASCORE-OPUS56-1470",
+    "title": "Opus 5.6+ debut arena score?",
+    "volume": 7447.79,
+    "yes_ask": 0.05,
+    "yes_sub_title": "Above 1470"
+   },
+   "match_score": 0.513,
+   "polymarket": {
+    "best_ask_yes": 0.051,
+    "best_bid_yes": 0.006,
+    "description": "This market will resolve to \"Yes\" if the next Google Gemini Pro model added to the Arena.AI Leaderboard (arena.ai/leaderboard/text) has at least the specified score at 12:00 PM ET on the calendar date following the date on which it first appears on the leaderboard. Otherwise, this market will resolve to \"No\".\n\nAny Gemini model newly added to the leaderboard and labeled as \"Pro\" may qualify (e.g., gemini-2.5-pro, gemini-3-pro, or gemini-3.1-pro-preview). Gemini models labeled only as Flash, Flash-Lite, or another non-Pro variant will not qualify.\n\nResults from the \"Score\" column under the \"Text Arena | Overall\" Leaderboard tab at https://lmarena.ai/leaderboard/text with style control off will be used to resolve this market. This market will resolve solely based on the specified score in the Score column of the leaderboard, regardless of any underlying granular or unrounded data presented elsewhere.\n\nIf multiple models are added to the leaderboard on the same calendar date (ET), the highest-scoring model will be used for resolution. Models added to the leaderboard on the calendar date following the initial qualifying model\u2019s first appearance will not be considered.\n\nA qualifying model must be newly added to the Arena.AI Leaderboard. Whether the model was previously released, publicly accessible, in beta, or otherwise available before appearing on the leaderboard is irrelevant for this market.\n\nThe resolution source for this market is the Chatbot Arena LLM Leaderboard found at arena.ai/leaderboard/text. If this resolution source is unavailable at 12:00 PM ET on the calendar date following the date on which the qualifying model first appears on the leaderboard, this market will resolve based on the first subsequent instance at which such a score becomes available on the lea",
+    "end": "2027-01-01",
+    "fee_rate": 0.05,
+    "liquidity": 2361,
+    "outcomes": [
+     "Yes",
+     "No"
+    ],
+    "question": "Will the next Google Gemini Pro model added to the Arena Leaderboard debut at a score of at least 1470?",
+    "slug": "will-the-next-google-gemini-pro-model-added-to-the-arena-leaderboard-debut-at-a-score-of-at-least-1470",
+    "url": "https://polymarket.com/event/next-google-gemini-pro-model-arena-debut"
+   }
+  },
+  {
+   "est_gap_before_fees": -0.073,
+   "guess_poly_outcome_for_kalshi_yes": "Yes (price-based guess; verify from the rules)",
+   "id": "KXBUNDESLIGATOP-27TOP4-VFB|will-mainz-05-finish-in-the-top-4-of-the-2026-27-bundesliga-season",
+   "kalshi": {
+    "can_close_early": true,
+    "close_time": "2027-06-06T02:00:00Z",
+    "event_ticker": "KXBUNDESLIGATOP-27TOP4",
+    "no_ask": 0.93,
+    "no_sub_title": "Stuttgart",
+    "rules_primary": "If Stuttgart is a top 4 finisher in the 2026-27 Bundesliga season, then the market resolves to Yes.",
+    "rules_secondary": "Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+    "ticker": "KXBUNDESLIGATOP-27TOP4-VFB",
+    "title": "Will Stuttgart finish in the top 4 in the Bundesliga season?",
+    "volume": 200195.63,
+    "yes_ask": 0.08,
+    "yes_sub_title": "Stuttgart"
+   },
+   "match_score": 0.505,
+   "polymarket": {
+    "best_ask_yes": 0.185,
+    "best_bid_yes": 0.007,
+    "description": "This market will resolve to \"Yes\" if the listed club finishes in the top 4 (positions 1 through 4) of the final standings of the 2026-27 Bundesliga season. Otherwise, this market will resolve to \"No\".\n\nIf at any point it becomes impossible for the listed club to finish in the top 4 of the 2026-27 Bundesliga season (e.g., they are mathematically unable to achieve enough points), this market will resolve to \"No\".\n\nIn the event of a tie for the final top-4 position, this market will resolve based on the clubs officially recognized by the Bundesliga as finishing in the top 4 of the final standings.\n\nIf the 2026-27 Bundesliga season is cancelled, postponed after June 5, 2027, 11:59 PM ET, or there are otherwise no final standings declared within that timeframe, this market will resolve to \"No\".\n\nThe primary resolution source will be official information from the Bundesliga; however, a consensus of credible reporting may also be used.",
+    "end": "2027-06-06",
+    "fee_rate": 0.05,
+    "liquidity": 5034,
+    "outcomes": [
+     "Yes",
+     "No"
+    ],
+    "question": "Will Mainz 05 finish in the top 4 of the 2026-27 Bundesliga season?",
+    "slug": "will-mainz-05-finish-in-the-top-4-of-the-2026-27-bundesliga-season",
+    "url": "https://polymarket.com/event/bundesliga-top-4-finishers-2026-27"
    }
   }
  ],
- "generated": "2026-12-26T07:23:19Z",
+ "generated": "2026-12-27T05:12:16Z",
  "how_to_review": "Compare kalshi.rules_* with polymarket.description. Approve only true twins into arb_pairs.json (see 'about' there).",
- "kalshi_kept": 8238,
- "kalshi_scanned": 119755,
- "matched_unreviewed": 3,
- "poly_markets": 9590,
- "review_first": 1
+ "kalshi_kept": 8608,
+ "kalshi_scanned": 113004,
+ "matched_unreviewed": 14,
+ "poly_markets": 9371,
+ "review_first": 2
 }
