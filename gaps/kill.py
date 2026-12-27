@@ -90,4 +90,5 @@ if __name__ == '__main__':
     elif a[0] == 'fresh': [fresh(s) for s in a[1:]]
     elif a[0] == 'rungs': more(a[1], int(a[2]), int(a[3]))
     elif a[0] == 'lag': import kill_live; kill_live.lag()
+    elif a[0] == 'calendar': import kill_live; kill_live.calendar()
     elif a[0] == 'live': import kill_live; kill_live.run(float(a[1]), 'demo' in a)

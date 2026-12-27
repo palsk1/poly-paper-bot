@@ -122,6 +122,15 @@ def score(files, usd=25):
                 tot['bought'] += got > 0; tot['outbid within a minute'] += over
                 print(f'  {k} left {left/60:.1f} lead {lead} z {z:.1f} bid {bid} x {b[3][0][1]} ask {ask} x {b[4][0][1]} ours {p}, ahead of us {ahead}, sold {sold:.0f}, we get {min(got, usd/p*100):.0f}{", outbid" if over else ""}')
         print(dict(tot))
+def calendar(days=8):
+    """How many games ESPN lists per league, day and 4-hour block (UTC), to pick the evenings worth recording. Probe gap_kill_calendar"""
+    now = dt.datetime.now(dt.timezone.utc)
+    for n in range(days):
+        d = (now+dt.timedelta(days=n)).strftime('%Y%m%d'); c = collections.Counter(); tot = collections.Counter()
+        for L, path, more in (('nba', 'nba', ''), ('men', 'mens-college-basketball', '&groups=50&limit=400'), ('women', 'womens-college-basketball', '&groups=50&limit=400')):
+            for e in stages.ejson(f'{stages.ESPN}basketball/{path}/scoreboard?dates={d}{more}').get('events') or []:
+                tot[L] += 1; h = int(e['date'][11:13]); c[f'{e["date"][8:10]}. {h//4*4:02d}-{h//4*4+4:02d}'] += 1
+        print(d, dict(tot), dict(sorted(c.items())), flush=True)
 def lag():
     """Mark 1 of ringer_rule.md: seconds from a play (ESPN's own time stamp) to the moment we read the new score from Kalshi. Runs on GitHub: probe gap_kill_lag"""
     P = collections.defaultdict(list)
