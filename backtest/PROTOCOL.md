@@ -174,7 +174,12 @@ bets at real offers can settle it.
   really fits.
 - **Anything else:** not proven, keep it on paper.
 
-## 5i. Proposed live test: tennis_set_w + tennis_set (written 2026-11-23, NOT locked: waiting for Jan's OK)
+## 5i. Live test: tennis_set_w + tennis_set (written 2026-11-23, LOCKED 2026-12-25, Jan's OK)
+
+**Locked 25 Dec 2026** (Jan picked the option "lock the tennis test's rules before January"). The text below is word for word
+what was written on 23 Nov. Honest note: it was locked after a look on 22 Dec, when `tennis_set` stood at +$2.10 per
+$100 on 259 bets. No bar was moved because of that. `tennis_set_w` had no finished bets yet. From now on neither the bars nor the two
+tracks' rules change before their one scoring.
 
 Written before the first live bet (`tennis.py`, `backtest/tennis.md`). The history says +$6.96 per $100 on 1,402
 women's main tour bets and +$2.45 per $100 on 6,469 bets on all four tours, "Promising, needs more bets". Found by
