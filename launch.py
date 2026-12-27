@@ -74,8 +74,7 @@ def peek():
         s = int(bot.parse_iso(m.get("acceptingOrdersTimestamp") or m.get("startDate")).timestamp())
         for fid in (1, 5, 60):
             show(f"{tag} prices-history start..+2d fidelity {fid}", lambda: (lambda h: {"n": len(h), "first": h[:6], "last": h[-2:]})(
-                bot.envelope_rows(bot.http_json(f"{C}/prices-history", {"market": tok, "startTs": s - 3600, "endTs": s + 2 * DAY,
-                                                                        "fidelity": fid}), "history")), 800)
+                bt.v2_window(tok, s - 3600, s + 2 * DAY, fid * 60)), 800)
         cid = m.get("conditionId")
         for p in ({"condition_id": cid, "limit": 5}, {"condition_id": cid, "limit": 5, "sortDirection": "ASC"},
                   {"condition_id": cid, "limit": 5, "start": s, "end": s + 3600},
@@ -323,10 +322,8 @@ def poly_one(mk):
     t0 = mk["t0"]
     h = {}
     try:
-        h["l"] = bt.squeeze(bt.hist_points(bot.http_json(f"{C}/prices-history", {"market": tok, "startTs": t0 - 600,
-                                                                                    "endTs": t0 + 2 * DAY, "fidelity": 5})), 0)
-        h["w"] = bt.squeeze(bt.hist_points(bot.http_json(f"{C}/prices-history", {"market": tok, "interval": "max",
-                                                                                    "fidelity": 60})), 0)
+        h["l"] = bt.squeeze(bt.v2_window(tok, t0 - 600, t0 + 2 * DAY, 300), 0)
+        h["w"] = bt.squeeze(bt.v2_history(tok, interval="max", bucket_seconds=3600), 0)
     except Exception as e:
         print(f"  history failed {mk['id']}: {e}")
         return mk["id"], None

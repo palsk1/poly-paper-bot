@@ -37,6 +37,8 @@ import bot
 import kcrypto as kc
 import yesno
 
+import trackstore
+
 UTC = dt.timezone.utc
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CACHE = os.path.join(ROOT, "bt_cache", "nf", "k15x")
@@ -798,7 +800,7 @@ def skips(arg=None):
     if not hist:
         print("no data; pull bt_cache/nf/k15x first")
         return
-    tr = json.load(open("state/tracks.json"))
+    tr = trackstore.load("state")
     tr = tr.get("tracks", tr)
     live = [{"s": c["series"], "z": c["kalshi_z"], "m": c["minutes_left"], "price": c["entry"], "won": c["pnl"] > 0,
              "pnl": c["pnl"], "cost": c["cost"],
@@ -1187,7 +1189,7 @@ def metals(arg=None):
               f"{got} contracts, -${got * r['price']:.2f}")
     # the live paper card
     try:
-        tr = json.load(open("state/tracks.json"))
+        tr = trackstore.load("state")
         tr = tr.get("tracks", tr)
         live = tr["kc_maker_fxmetal"]["closed"]
         P("\nLive paper card kc_maker_fxmetal (since 28 Nov):\n")

@@ -199,6 +199,17 @@ def v2_history(tok, **prm):
     return out
 
 
+def v2_window(tok, start, end, bucket=3600):
+    """Price points between two times (seconds), any length: /v2/prices-history takes at most 15 days at a time.
+    bucket = seconds between points; if no such grid is kept, the densest points are used."""
+    out, s = [], int(start)
+    while s < end:
+        e = min(s + 14 * 86400, int(end))
+        out += v2_history(tok, start=s, end=e, bucket_seconds=bucket) or v2_history(tok, start=s, end=e)
+        s = e
+    return out
+
+
 def fetch_history(mk):
     """Price of outcome 0: twice a day over its life, hourly from 2 days before the end date to 12 days after."""
     tok = mk["toks"][0]

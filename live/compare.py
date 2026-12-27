@@ -51,7 +51,8 @@ def per100(pnl, cost):
 
 def main():
     files = assets()
-    tracks = json.load(open(os.path.join(ROOT, "state", "tracks.json")))
+    import trackstore                                     # assets() put ROOT on the path
+    tracks = trackstore.load(os.path.join(ROOT, "state"))
 
     # ---- Kalshi
     real = {r["key"]: r for r in rows(files, "kalshi") if r["k"] == "settled"}

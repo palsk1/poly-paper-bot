@@ -48,6 +48,19 @@ off) and writes each sold parlay's leg prices from our quote to the sale into it
 never touch the prices we would have quoted. Score: `python3 combolosses.py pull` (probe `cl_fetch`, then `cl_pull`).
 Needs one restart after the merge: `sudo systemctl restart quoter`.
 
+## Ask-only parlay test (25 Dec 2026, `asker.py`)
+
+Jan: "Ja bygg det". A second small service on the same box, `asker`. It asks what a parlay costs and what a pro pays for the same
+parlay, writes both down and buys nothing (`backtest/combomiss.md`, pass rule in `backtest/combomiss_prereg.md`). No code in it
+signs an order. It needs an API login of an ordinary Polymarket account (Polymarket refuses the listener's empty wallet here).
+The private key is typed hidden, on the server only, once, and not saved.
+
+Start (Jan, on the box "combo-check-24plan", after the merge):
+`cd ~/poly-paper-bot && git fetch -q --depth 1 origin main && git reset -q --hard FETCH_HEAD && bash quoter/asker_setup.sh`
+It asks for the key, the wallet address and how you log in, asks for one price, and only starts the service if that worked.
+Stop: `sudo systemctl disable --now asker`. It stops asking by itself after 8 days. Answers go hourly to the release `asker-data`;
+`python3 quoter/asker.py score` prints the result.
+
 ## Rules written down before the first request (PROTOCOL.md 5c)
 
 | Rule | What we'd quote | Which requests |
@@ -111,7 +124,7 @@ GITHUB_TOKEN as the quoter. Score: `gh release download speed-data -p '*.gz'` th
 
 Jan asked for a restart from the phone. The listening boxes have no phone channel, so instead they look after
 themselves: `quoter/autoupdate.py`, every 10 minutes, checks GitHub for new code under `quoter/`, tests it in a
-side folder first, switches, restarts the listeners that are switched on (`quoter`, `speedcheck`), and goes back
+side folder first, switches, restarts the listeners that are switched on (`quoter`, `speedcheck`, `copywatch`), and goes back
 to the old code if one is not running 90 seconds later. Commits that touch nothing under `quoter/` never restart
 anything. It also removes the `git pull` from the services' start (the cause of the 28 Nov and 1-2 Dec silences).
 
@@ -121,3 +134,11 @@ Turn it on once per listening box (not on the real-money box, which has `live/au
 
 What it did last: `~/qenv/bin/python ~/poly-paper-bot/quoter/autoupdate.py status`, or
 `journalctl -u quoter-update -n 20 --no-pager`. Turn it off: `sudo systemctl disable --now quoter-update.timer`.
+
+## Fast copy test (24 Dec 2026)
+
+A third service, `copywatch`, on the combo box next to the combo listener: `quoter/copywatch.py` hears every fill of one
+wallet (ZaiZoiBele) from free public Polygon nodes and writes down the offers left afterwards. No key, no orders.
+Set up with one line: `curl -fsSL https://raw.githubusercontent.com/palsk1/poly-paper-bot/main/quoter/copy_setup.sh | bash`.
+Watch: `journalctl -u copywatch -f`. Stop for good: `sudo systemctl disable --now copywatch`. Logs: `~/copy-data`, and
+every half hour the release `copy-data`. Scored once a day by `copyscore.py`.

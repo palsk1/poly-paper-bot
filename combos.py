@@ -204,9 +204,9 @@ _dbg = [0]
 
 def price_at(tok, t):
     """Last chart price of a single-leg token at or before t (1-minute points, up to 3 h back)."""
-    res = get(CLOB + "/prices-history", {"market": tok, "startTs": t - 3 * 3600, "endTs": t + 60, "fidelity": 1})
-    pts = [(bot.fnum(x.get("t"), 0), bot.fnum(x.get("p"), None)) for x in bot.envelope_rows(res, "history", "data") if isinstance(x, dict)]
-    pts = [x for x in pts if x[1] is not None and x[0] <= t + 60]
+    import backtest as bt
+    res = bt.v2_window(tok, t - 3 * 3600, t + 60, 60)
+    pts = sorted(x for x in res if x[1] is not None and x[0] <= t + 60)
     if _dbg[0] < 0:
         _dbg[0] += 1
         print("debug hist", tok[:12], t, str(res)[:300])
@@ -430,26 +430,64 @@ def replay(n_seed=700, n_buyers=500, cap_combos=3000):
 
 
 # ---------------------------------------------------------------- live paper quoter results (quoter/quoter.py on Jan's server)
-def q_logs(local=None):
-    """Every line the paper quoter wrote: from a local folder, or the public release `quoter-data`."""
+def q_logs(local=None, sold_only=False):
+    """Every line the paper quoter wrote: from a local folder, or the public release `quoter-data`.
+    sold_only (bug fix, 27 Dec): the first six days hold ~4.5 million requests nobody bought, and reading them all made
+    qstate hit its 5-minute limit in most watch runs. The scoring only ever looks at requests that sold, so the unsold
+    ones are counted, not kept: returns (lines, number of all requests). The scores are the same."""
     import gzip
     import io
+    import re
     import urllib.request
+
+    def texts():
+        if local:
+            for fn in sorted(os.listdir(local)):
+                if fn.endswith(".jsonl"):
+                    yield open(os.path.join(local, fn)).read()
+            return
+        rel = get("https://api.github.com/repos/palsk1/poly-paper-bot/releases/tags/quoter-data")
+        if not isinstance(rel, dict) or rel.get("error"):
+            print("no quoter data yet:", rel)
+            return
+        for a in sorted(rel.get("assets") or [], key=lambda a: a["name"]) if sold_only else rel.get("assets") or []:
+            if a["name"].endswith(".jsonl.gz"):
+                raw = urllib.request.urlopen(urllib.request.Request(a["browser_download_url"], headers={"User-Agent": "poly-paper-bot"}), timeout=60).read()
+                yield gzip.open(io.BytesIO(raw)).read().decode()
     out = []
-    if local:
-        for fn in sorted(os.listdir(local)):
-            if fn.endswith(".jsonl"):
-                out += [json.loads(x) for x in open(os.path.join(local, fn)) if x.strip()]
+    if not sold_only:
+        for text in texts():
+            out += [json.loads(x) for x in text.splitlines() if x.strip()]
         return out
-    rel = get("https://api.github.com/repos/palsk1/poly-paper-bot/releases/tags/quoter-data")
-    if not isinstance(rel, dict) or rel.get("error"):
-        print("no quoter data yet:", rel)
-        return out
-    for a in rel.get("assets") or []:
-        if a["name"].endswith(".jsonl.gz"):
-            raw = urllib.request.urlopen(urllib.request.Request(a["browser_download_url"], headers={"User-Agent": "poly-paper-bot"}), timeout=60).read()
-            out += [json.loads(x) for x in gzip.open(io.BytesIO(raw)).read().decode().splitlines() if x.strip()]
-    return out
+    is_req, rfq = re.compile(r'"k": ?"req"'), re.compile(r'"rfq": ?"([^"]*)"')
+    sold, last, n = set(), [], 0            # last = the newest file's unsold requests, tried once more after the next file
+
+    def keep(waiting):
+        left = []
+        for x in waiting:
+            m = rfq.search(x)
+            if m is None or m.group(1) in sold:
+                r = json.loads(x)
+                out.append(r)
+            else:
+                left.append(x)
+        return left
+    for text in texts():
+        new = []
+        for x in text.splitlines():
+            if not x.strip():
+                continue
+            if is_req.search(x):
+                new.append(x)
+                n += 1
+            else:
+                r = json.loads(x)
+                out.append(r)
+                if r.get("k") == "trade" and r.get("rfq"):
+                    sold.add(r["rfq"])
+        keep(last)                          # a request just before midnight can sell just after it
+        last = keep(new)
+    return out, n
 
 
 _leg_cache = {}
@@ -894,7 +932,7 @@ def qstate(path="state/quoter.json", min_age=1500, max_lookups=300):
     if old.get("generated_ts") and time.time() - old["generated_ts"] < min_age:
         print("quoter state is fresh, skipped")
         return
-    lines = q_logs(os.environ.get("QUOTER_DIR"))
+    lines, asked_n = q_logs(os.environ.get("QUOTER_DIR"), sold_only=True)
     if not lines:
         return
     cache = {k: v for k, v in (old.get("leg_results") or {}).items()}
@@ -964,7 +1002,7 @@ def qstate(path="state/quoter.json", min_age=1500, max_lookups=300):
     every = [[round(b_.get("t") or 0), round(b_["cost"], 2), round(b_["pay"], 2)] for b_ in sorted(bets, key=lambda b_: b_.get("t") or 0)]
     out = {"generated_ts": time.time(), "last_seen": last / 1000 if last else None,
            "days": sorted({time.strftime("%Y-%m-%d", time.gmtime((x.get("t") or 0) / 1000)) for x in lines if x.get("t")}),
-           "heard": heard, "priced": len(reqs), "trades": len(trades), "would_win": len(won), "settled": len(bets),
+           "heard": heard, "priced": asked_n, "trades": len(trades), "would_win": len(won), "settled": len(bets),
            "waiting": pending, "won_by_house": sum(1 for b in bets if b["pay"] > 0),
            "pnl": round(back - paid, 2), "at_risk": round(paid, 2), "all": every, "per100": c.get("per100"), "lo100": c.get("lo100"), "hi100": c.get("hi100"),
            "verdict": c.get("verdict") if bets else "Too early to tell",

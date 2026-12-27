@@ -138,12 +138,12 @@ def peek():
         if mm:
             tok = jl(mm[0].get("clobTokenIds"))[0]
             st = its(mm[0].get("gameStartTime") or ev.get("startTime"))
-            for prm in ({"market": tok, "fidelity": 1, "startTs": st - 6 * 3600, "endTs": st + 4 * 3600},
-                        {"market": tok, "interval": "max", "fidelity": 1}, {"market": tok, "interval": "1d", "fidelity": 1}):
+            for prm in ({"token_id": tok, "bucket_seconds": 60, "start": st - 6 * 3600, "end": st + 4 * 3600},
+                        {"token_id": tok, "interval": "max"}, {"token_id": tok, "interval": "1d"}):
                 try:
-                    h = bot.http_json(f"{CLOB}/prices-history", prm)
-                    hh = h.get("history") or []
-                    print("  prices-history", {k: v for k, v in prm.items() if k != "market"}, len(hh), short(hh[:3], 300), short(hh[-2:], 300))
+                    h = bot.http_json(f"{D}/v2/prices-history", prm)
+                    hh = bot.envelope_rows(h, "data", "history")
+                    print("  prices-history", {k: v for k, v in prm.items() if k != "token_id"}, len(hh), short(hh[:3], 300), short(hh[-2:], 300))
                 except Exception as e:
                     print("  prices-history failed", prm.get("interval"), e)
             rows, more = [], None

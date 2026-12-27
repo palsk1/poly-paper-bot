@@ -269,8 +269,7 @@ def fetch_poly():
         tok = m["toks"][0]
         s, e = m["end"] - 9 * DAY, min(m["closed_t"] or m["end"] + DAY, m["end"] + 2 * DAY)
         try:
-            return m["id"], bt.hist_points(bot.http_json(f"{bt.C}/prices-history",
-                                                         {"market": tok, "startTs": s, "endTs": e, "fidelity": 60}))
+            return m["id"], bt.v2_window(tok, s, e)
         except Exception as ex:
             return m["id"], []
     with ThreadPoolExecutor(8) as ex:
@@ -382,8 +381,7 @@ def fetch_poly2():
     def one(m):
         s_, e_ = m["end"] - 9 * DAY, min(m["closed_t"] or m["end"] + DAY, m["end"] + 2 * DAY)
         try:
-            return m["id"], bt.hist_points(bot.http_json(f"{bt.C}/prices-history",
-                                                         {"market": m["toks"][0], "startTs": s_, "endTs": e_, "fidelity": 60}))
+            return m["id"], bt.v2_window(m["toks"][0], s_, e_)
         except Exception:
             return m["id"], []
     with ThreadPoolExecutor(8) as ex:

@@ -177,8 +177,7 @@ def fetch_small(vmin=1000, vmax=20000):
     def h_one(mk):
         s0, e0 = mk["end"] - 4 * DAY, min(mk["closed_t"], mk["end"] + 8 * DAY)
         try:
-            res = bot.http_json(f"{bt.C}/prices-history", {"market": mk["toks"][0], "startTs": s0, "endTs": e0, "fidelity": 60})
-            return mk["id"], bt.squeeze(bt.hist_points(res), 0)
+            return mk["id"], bt.squeeze(bt.v2_window(mk["toks"][0], s0, e0), 0)
         except Exception:
             return mk["id"], None
 

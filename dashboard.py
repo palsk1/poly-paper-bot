@@ -600,14 +600,20 @@ def kraken_rows():
 
 # ---------------------------------------------------------------- Bitcoin 5-minute seller (Jan, 9 Dec: "Yes to bitcoin")
 BTC5_POT = 100.0
+NOTE_AVG = "History, paper fills: ahead on all 11 check days (28 Nov-8 Dec, +$1,621), then +$1,034 on 9-23 Dec, but the last four of those days lost $213 together."
 
 
 def btc5_rows():
     """Paper card btc5_seller (state/btc5_seller.json, written once a day by `btc5seller.py paper` from the speed box's
-    own recordings). One bet = one 5-minute window that traded. Listen only, nothing is sent to Polymarket."""
+    own recordings) and its twin btc5_avg (Jan, 25 Dec: "Both"; same rule, fair price on the 60-second average).
+    One bet = one 5-minute window that traded. Listen only, nothing is sent to Polymarket."""
+    return _btc5_row("btc5_seller") + _btc5_row("btc5_avg")
+
+
+def _btc5_row(card):
     try:
         import btc5seller as b5
-        st = b5.load()
+        st = b5.load(card)
     except Exception as e:
         print(f"dashboard: Bitcoin seller card not read ({e})")
         return []
@@ -630,7 +636,13 @@ def btc5_rows():
              "It can't know if someone else's offer stood in front of ours, so treat it as a best case until a real test.",
              f"Each 5-minute round counts as a ${b5.ROUND_BANK:.0f} bet, the most it can have out in one round. "
              f"Money really out so far: ${t['cost']:,.2f} in all, ${t['per100']:+.2f} per $100 of that.",
-             "The 8 Dec history check said \"Looks real\", but 3 of 11 days made almost all the money."]
+             "The 8 Dec history check said \"Looks real\", but 3 of 11 days made almost all the money."
+             if card == "btc5_seller" else NOTE_AVG]
+    if card == "btc5_avg":
+        return [ext_row(card, "Bitcoin 5-minute seller, 60-second average (practice, listens only, no account): the same rule as "
+                        "btc5_seller, but its fair price knows that these bets end on Bitcoin's average price over the last "
+                        "60 seconds, not on one last price. Fixed rule, not to be changed.",
+                        bets, BTC5_POT, extra=extra, notes=notes, recent=recent)]
     return [ext_row("btc5_seller", "Bitcoin 5-minute seller (practice, listens only, no account): on Polymarket's Bitcoin "
                     "5-minute bets it waits as the seller on both sides, 5 shares at a time, but only at prices at least 4c "
                     "better than Bitcoin's own price says is fair, and holds to the end. Fixed rule, not to be changed.",
@@ -671,6 +683,40 @@ def sportbid_rows():
                     "and tennis games, it waits on Polymarket with a buy offer 1c under Kalshi's price, on either team, "
                     "$10 a bid, held to the end. Fixed rule, not to be changed.",
                     real, sb.POT, extra=extra, notes=notes, recent=recent)]
+
+
+# ---------------------------------------------------------------- copy one good wallet fast (Jan, 24 Dec: "Go")
+def copy_rows():
+    """Paper card copy_fast (state/copy_fast.json, written once a day by `copyscore.py paper` from what the listener
+    on the combo box wrote down). One bet = one game (its copies win and lose together). Listen only."""
+    try:
+        import copyscore as cs
+        st = cs.load()
+    except Exception as e:
+        print(f"dashboard: copy test card not read ({e})")
+        return []
+    if not st.get("days"):
+        return []
+    t = cs.totals(st)
+    done = sorted((s for s in st["sigs"].values() if s.get("pay") is not None and s.get("rule")), key=lambda s: -s["r"])
+    recent = [{"t": s.get("q") or s["slug"], "o": "", "e": s["rule"][0], "x": None, "pnl": r2(cs.money(s, "rule")[1]),
+               "c": r2(cs.money(s, "rule")[0]), "n": s["rule"][1], "why": f"the wallet paid {100 * s['p']:.1f}c, held to the end",
+               "at": iso_s(s["r"] / 1000)[:16]} for s in done[:12]]
+    sec = lambda ms: "not known yet" if ms is None else f"{ms / 1000:.1f} s"
+    extra = [[f"{t['sigs']:,}", "bets of the wallet we heard"], [f"{t['nothing_left']:,}", "of those, nothing left within 1c of its price"],
+             [sec(t["match_ms"]), "usual time from its bet until we heard of it"],
+             ["-" if t["above_c"] is None else f"{t['above_c']:+.1f}c", "cheapest offer left against its own price, usually"],
+             [f"${t['any']['per100']:+.2f}", f"per $100 if we paid any price ({t['any']['games']} games)"],
+             [f"${t['slow']['per100']:+.2f}", f"per $100 if we were one second slower ({t['slow']['games']} games)"],
+             [f"${t['own_per100']:+.2f}", "per $100 the wallet itself made on the same bets, before fees"]]
+    notes = ["Scored once a day from what our box really saw on offer when our order would have landed. Our order is not "
+             "really there, so another fast buyer could still have taken it first: treat it as a best case.",
+             "History (guessed from the trade list): +$2.70 per $100 when 2 seconds late, about $1 with 1c worse prices. "
+             "Could be luck. First real look about two weeks after the start."]
+    return [ext_row("copy_fast", "Copy one good soccer bettor fast (practice, listens only, no account): when the Polymarket "
+                    "wallet ZaiZoiBele buys $100 or more, buy $10 of the same side at the offers left a moment later, at most "
+                    "1c above its price, held to the end. Fixed rule, not to be changed.",
+                    cs.bets(st), cs.POT, tied=t["tied"], waiting=t["waiting"], extra=extra, notes=notes, recent=recent)]
 
 
 # ---------------------------------------------------------------- the two REAL-MONEY bots (live/, Jan's server)
@@ -1052,7 +1098,7 @@ def build(offline=False):
             quoter = {k: v for k, v in json.load(fh).items() if k != "leg_results"}
     except (OSError, ValueError):
         quoter = None
-    ext = [r for r in [combo_row(quoter), combo_legs_row(quoter), combo_pulled_row(quoter), combo_pot_row(quoter), combo_pre_row(quoter)] + kfast_rows() + kraken_rows() + btc5_rows() + sportbid_rows() if r]
+    ext = [r for r in [combo_row(quoter), combo_legs_row(quoter), combo_pulled_row(quoter), combo_pot_row(quoter), combo_pre_row(quoter)] + kfast_rows() + kraken_rows() + btc5_rows() + sportbid_rows() + copy_rows() if r]
     order = bot.ranked(stats)
     rows += ext
     plain_words(rows)

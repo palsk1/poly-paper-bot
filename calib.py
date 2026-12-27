@@ -158,8 +158,7 @@ def fetch_small(days_step=3, per_day=150, vmin=1000, vmax=20000):
 
     def hist_one(mk):
         try:
-            res = bot.http_json(f"{bt.C}/prices-history", {"market": mk["toks"][0], "interval": "max", "fidelity": 720})
-            pts = bt.hist_points(res)
+            pts = bt.v2_history(mk["toks"][0], interval="max", bucket_seconds=43200)
         except Exception as e:
             return mk["id"], None
         return mk["id"], bt.squeeze(pts, 0)

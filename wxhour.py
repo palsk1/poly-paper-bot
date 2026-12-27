@@ -23,6 +23,8 @@ import k15x
 import kcrypto as kc
 import yesno
 
+import trackstore
+
 kget = yesno.kget
 
 
@@ -604,7 +606,7 @@ def livecheck(arg=None):
         p = os.path.join(CACHE, f"table3_{s}.pkl")
         if os.path.exists(p):
             os.remove(p)
-    tracks = json.load(open(os.path.join(k15x.ROOT, "state", "tracks.json")))
+    tracks = trackstore.load(os.path.join(k15x.ROOT, "state"))
     import calendar
     t0 = calendar.timegm((2026, 12, 7, 13, 0, 0))     # the cards' first live look
     t1 = int(time.time()) - 3 * 3600

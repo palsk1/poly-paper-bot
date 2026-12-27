@@ -290,6 +290,10 @@ the release `speed-data` and replays the rule on it with `maker5m.py` (fills onl
 shares in line ahead of us). It is a day behind, our offer is not really in the line, and the seller reward is
 shown apart and not counted. A 0.25 s copy is scored as a warning light. State `state/btc5_seller.json`.
 
+`btc5_avg` (added 2026-12-25, Jan: "Both", UNTESTED live): the same rule scored on the same recordings, but its fair price
+knows that the rounds start and end on Bitcoin's average price over 60 seconds, not on one last price
+(`backtest/btc5_avg.md`). Days from 25 Dec, state `state/btc5_avg.json`. `btc5_seller` is unchanged.
+
 ## Pre-game sports bid (added 2026-12-14, `sportbid.py`, UNTESTED live)
 
 `sport_bid`: before NBA, NFL, NHL, college football and basketball, ATP and WTA games listed on both Kalshi and
@@ -300,6 +304,18 @@ leads and Polymarket follows within the minute, so Polymarket dips under Kalshi 
 account. Once a day `daily.yml` replays every game finished since 14 Dec from both sites' public history; a bid
 counts only for the shares that really traded under our price in that minute (the "filled whole" best case is shown
 beside it). It still can't see other offers standing in front of ours. State `state/sport_bid.json`.
+
+## Fast copy test (added 2026-12-24, `quoter/copywatch.py` + `copyscore.py`, UNTESTED live)
+
+`copy_fast`: copy one Polymarket wallet that really looks skilled (ZaiZoiBele, live soccer, `backtest/topwallets.md`)
+as fast as a small bot can. An always-on listener on the combo box hears each of its fills from free public Polygon
+nodes the moment they are written on the blockchain, then writes down every change in the offers for 90 seconds.
+Once a day `copyscore.py` turns that into paper bets with a rule fixed before the first bet: a bet counts when the
+wallet buys $100+ on one side within 5 seconds (one per side per 5 minutes); our order lands 0.15 s after we heard,
+plus the time Polymarket holds bets in that market; $10, never more than 1c above its price, at least 5 shares; fee
+paid; held to the end; all copies in one game are one bet. Shown beside it: any price, and one second slower.
+No key, no orders. Someone faster could still take the same offers, so it is a best case. Logs: release `copy-data`,
+state `state/copy_fast.json`.
 
 ## Maker: get paid to quote (added 2026-11-08)
 
@@ -384,7 +400,7 @@ A book is saved only when it changed. One gzipped JSON-lines file per UTC hour i
 ## Files
 
 - `state/summary.md`: human-readable daily report (start here)
-- `state/tracks.json`: every paper position, arb, every-horse set and closed trade
+- `state/tracks.json` + `state/archive/`: every paper position, arb, every-horse set and closed trade (finished bets older than about 3 days sit in the archive files; `trackstore.py` / `bot.load_tracks()` puts them back together, so never read tracks.json alone)
 - `state/events.jsonl`: everything that happened, one line per event
 - `state/history.csv`: daily P&L per track
 - `state/candidates.json`: what the rule tracks were choosing from

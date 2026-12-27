@@ -27,6 +27,8 @@ from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from statistics import NormalDist
 
+import trackstore
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(ROOT, "state")
 with open(os.path.join(ROOT, "config.json")) as _fh:
@@ -137,6 +139,8 @@ def cents(p):
 # ================================================================ state
 
 def load(name, default):
+    if name == "tracks.json":   # old finished bets live in state/archive/ and are put back here (trackstore.py)
+        return trackstore.load(STATE, default)
     p = os.path.join(STATE, name)
     if os.path.exists(p):
         with open(p) as fh:
@@ -146,13 +150,12 @@ def load(name, default):
 
 def save(name, obj):
     os.makedirs(STATE, exist_ok=True)
+    if name == "tracks.json":   # no blank space, and old finished bets go to state/archive/ (100 MB GitHub limit)
+        return trackstore.save(STATE, obj)
     p = os.path.join(STATE, name)
     tmp = p + ".tmp"
-    # tracks.json has no spaces or line breaks (22 Dec 2026): GitHub refuses files over 100 MB and it was at 77 MB,
-    # a third of it blank space. Same content, so every reader (json.load) works as before.
-    style = {"separators": (",", ":")} if name == "tracks.json" else {"indent": 1}
     with open(tmp, "w") as fh:
-        json.dump(obj, fh, sort_keys=True, **style)
+        json.dump(obj, fh, sort_keys=True, indent=1)
         fh.write("\n")
     os.replace(tmp, p)
 
@@ -5068,18 +5071,27 @@ def mention_candidates(names):
 
 
 def week_range(token):
-    """(high - low over the last 7 days, number of points) from the CLOB price history of a token, or None."""
+    """(high - low over the last 7 days, number of points) from a token's hourly price history, or None.
+    Bug fix 2026-12-25: Polymarket closed the CLOB address on 11 Dec (HTTP 410), so quiet_no saw no history and found
+    nothing from then on. Now the Data API's /v2/prices-history, every page, one point an hour as before."""
+    px, cur, t_now = [], None, int(now().timestamp())
     try:
-        res = http_json(f"{CLOB}/prices-history", {"market": token, "interval": "1w", "fidelity": 60})
+        for _ in range(20):
+            q = {"token_id": token, "start": t_now - 7 * 86400, "end": t_now, "bucket_seconds": 3600}
+            if cur:
+                q["cursor"] = cur
+            res = http_json(f"{DATA}/v2/prices-history", q)
+            for p in envelope_rows(res, "data", "history"):
+                v = fnum(pick(p, "p", "price"), None) if isinstance(p, dict) else None
+                if v is not None:
+                    px.append(v)
+            pg = (res.get("pagination") or {}) if isinstance(res, dict) else {}
+            cur = pg.get("next_cursor") if pg.get("has_more") else None
+            if not cur:
+                break
     except Exception as e:
         print(f"week history failed for {token[:12]}...: {e}")
         return None
-    px = []
-    for p in envelope_rows(res, "history", "data"):
-        if isinstance(p, dict):
-            v = fnum(pick(p, "p", "price"), None)
-            if v is not None:
-                px.append(v)
     if len(px) < 2:
         return None
     return max(px) - min(px), len(px)
@@ -6817,7 +6829,8 @@ def run_copy_tracks(tracks):
 # ================================================================ server boxes
 
 BOX_RELEASES = {"quoter-data": ("Combo listener", "combo-check-24plan", "quoter"),
-                "speed-data": ("Speed check", "speedcheck", "speedcheck")}
+                "speed-data": ("Speed check", "speedcheck", "speedcheck"),
+                "copy-data": ("Copy test", "combo-check-24plan", "copywatch")}
 BOX_QUIET_H = 2.0
 
 

@@ -139,7 +139,7 @@ def fetch_chart(m):
     while s < e_all:
         e = min(s + 14 * 86400, e_all)
         try:
-            pts += bt.hist_points(bot.http_json(f"{CLOB}/prices-history", {"market": m["tok"], "startTs": s, "endTs": e, "fidelity": 60}))
+            pts += bt.v2_window(m["tok"], s, e)
         except Exception as ex:
             if "400" not in str(ex):
                 return m["id"], None

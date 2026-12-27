@@ -290,9 +290,8 @@ def poly_hist_one(job):
     t0 = s - HOURS_BEFORE * 3600
     n = HOURS_BEFORE + HOURS_AFTER + 1
     try:
-        res = bot.http_json(C + "/prices-history", {"market": tok, "startTs": t0 - 4 * 3600, "endTs": t0 + n * 3600, "fidelity": 60})
-        pts = [(bot.pick(x, "t", "timestamp"), bot.fnum(bot.pick(x, "p", "price"), None))
-               for x in bot.envelope_rows(res, "history", "data") if isinstance(x, dict)]
+        import backtest as bt
+        pts = bt.v2_window(tok, t0 - 4 * 3600, t0 + n * 3600)
         return mid, hourly_grid(pts, t0, n)
     except Exception as e:
         return mid, None
