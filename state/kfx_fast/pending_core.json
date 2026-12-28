@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-28T00:29:08Z",
- "last_window": "2026-12-28T00:30:00Z",
- "looks": 50043,
+ "last_look": "2026-12-28T00:44:13Z",
+ "last_window": "2026-12-28T00:45:00Z",
+ "looks": 50069,
  "orders": {
   "KXAUDUSD15M-26DEC271915-30": {
    "ask": 0.99,
@@ -107,6 +107,27 @@
    "strike": 1.27978,
    "ticker": "KXGBPUSD15M-26DEC271815-30",
    "title": "GBP/USD price up in next 15 mins? (Target price: 1.27978)"
+  },
+  "KXGBPUSD15M-26DEC271945-30": {
+   "ask": 0.99,
+   "bid": 0.98,
+   "close": "2026-12-28T00:45:00Z",
+   "cost": 9.8,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.32,
+   "minutes_left": 2.54,
+   "outcome": "no",
+   "placed": "2026-12-28T00:42:38Z",
+   "price": 0.98,
+   "queue": 250.0,
+   "series": "KXGBPUSD15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 1.27903,
+   "ticker": "KXGBPUSD15M-26DEC271945-30",
+   "title": "GBP/USD price up in next 15 mins? (Target price: 1.27903)"
   },
   "KXGOLD15M-26DEC271845-45": {
    "ask": 0.997,
