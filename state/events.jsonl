@@ -172338,3 +172338,9 @@
 {"kind": "other", "price": 0.92, "shares": 10, "side": "no", "ticker": "KX5YRDIRHM-26DEC31H-T4.94", "track": "kalshi_patient", "ts": "2026-12-28T15:03:09Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXCHICKENWINGM-26DEC31-T115", "track": "kalshi_patient", "ts": "2026-12-28T15:03:09Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXTFWORLDRECORD-26MEN-5KM", "track": "kalshi_patient", "ts": "2026-12-28T15:03:09Z", "type": "kpatient_order"}
+{"fee": 0.0073, "outcome": "No", "price": 0.97, "shares": 5, "title": "Will Microsoft (MSFT) close above $470 on December 28?", "token": "578553696964328304096007394217032493963511217011480708746434543335166181377", "track": "endgame_sell98", "ts": "2026-12-28T15:07:26Z", "type": "paper_buy"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXTEMPLAXHS-26DEC2810-T52.99", "track": "kc_maker_temp", "ts": "2026-12-28T15:07:37Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXTEMPMIAH-26DEC2810-T61.99", "track": "kc_maker_temp", "ts": "2026-12-28T15:07:40Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXTEMPNYCHS-26DEC2810-T43.99", "track": "kc_maker_temp", "ts": "2026-12-28T15:07:43Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.1, "price": 0.99, "side": "no", "through": true, "ticker": "KXTEMPMIAH-26DEC2810-T61.99", "track": "kc_maker_temp_slow", "ts": "2026-12-28T15:07:45Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXTEMPNYCHS-26DEC2810-T43.99", "track": "kc_maker_temp_slow", "ts": "2026-12-28T15:07:45Z", "type": "kmaker_fill"}
