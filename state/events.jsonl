@@ -173035,3 +173035,6 @@
 {"price": 0.17, "shares": 58, "ticker": "KXOPENSHARE-27JAN04-17.7", "track": "openrouter_week", "ts": "2026-12-28T18:39:41Z", "type": "kshare_buy"}
 {"price": 0.22, "shares": 45, "ticker": "KXOPENSHARE-27JAN04-17.3", "track": "openrouter_week", "ts": "2026-12-28T18:39:42Z", "type": "kshare_buy"}
 {"price": 0.28, "shares": 35, "ticker": "KXOPENSHARE-27JAN04-16.8", "track": "openrouter_week", "ts": "2026-12-28T18:39:42Z", "type": "kshare_buy"}
+{"fee": 0.0019, "outcome": "No", "price": 0.96, "shares": 5, "title": "Will Ethereum reach $1,600 on December 28?", "token": "819592387454673157156340671456365322758201150844605518556806919017054863361", "track": "endgame_sell98", "ts": "2026-12-28T18:41:39Z", "type": "paper_buy"}
+{"minutes_left": 3.34, "price": 0.991, "queue": 1141.22, "shares": 10, "side": "no", "ticker": "KXETH15M-26DEC281345-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-28T18:41:43Z", "type": "kmaker_order"}
+{"minutes_left": 3.34, "price": 0.995, "queue": 209.28, "shares": 10, "side": "no", "ticker": "KXSOL15M-26DEC281345-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-28T18:41:45Z", "type": "kmaker_order"}
