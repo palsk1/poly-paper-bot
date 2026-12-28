@@ -172866,3 +172866,4 @@
 {"kind": "other", "price": 0.93, "shares": 10, "side": "yes", "ticker": "KXNATGASW-26DEC3117-T2.399", "track": "kalshi_patient", "ts": "2026-12-28T18:03:00Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.94, "shares": 10, "side": "yes", "ticker": "KXOPENSOURCESHARE-28DEC26-T62P2", "track": "kalshi_patient", "ts": "2026-12-28T18:03:00Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXNASDAQ100Y-26DEC31H1600-B28750", "track": "kalshi_patient", "ts": "2026-12-28T18:03:00Z", "type": "kpatient_order"}
+{"filled": 10.0, "pnl": 0.3, "price": 0.97, "side": "no", "through": false, "ticker": "KXTEMPMIAH-26DEC2813-T65.99", "track": "kc_maker_temp", "ts": "2026-12-28T18:06:43Z", "type": "kmaker_fill"}
