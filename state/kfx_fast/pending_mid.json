@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-28T17:44:19Z",
- "last_window": "2026-12-28T17:45:00Z",
- "looks": 68427,
+ "last_look": "2026-12-28T17:58:59Z",
+ "last_window": "2026-12-28T18:00:00Z",
+ "looks": 68452,
  "orders": {
   "KXBNB15M-26DEC281015-15": {
    "ask": 0.98,
@@ -486,27 +486,6 @@
    "ticker": "KXETH15M-26DEC281145-45",
    "title": "ETH price up in next 15 mins? (Target Price: $1,533.41)"
   },
-  "KXHYPE15M-26DEC281000-00": {
-   "ask": 0.997,
-   "bid": 0.996,
-   "close": "2026-12-28T15:00:00Z",
-   "cost": 9.96,
-   "fast": true,
-   "front": false,
-   "minutes_left": 2.36,
-   "outcome": "no",
-   "placed": "2026-12-28T14:58:08Z",
-   "price": 0.996,
-   "queue": 177.29,
-   "series": "KXHYPE15M",
-   "shares": 10,
-   "side": "no",
-   "spot_z": null,
-   "spot_z_usd": 1.76,
-   "strike": 68.5648,
-   "ticker": "KXHYPE15M-26DEC281000-00",
-   "title": "HYPE price up in next 15 mins? (Target Price: $68.5648)"
-  },
   "KXHYPE15M-26DEC281015-15": {
    "ask": 0.986,
    "bid": 0.985,
@@ -654,6 +633,27 @@
    "ticker": "KXHYPE15M-26DEC281245-45",
    "title": "HYPE price up in next 15 mins? (Target Price: $68.4728)"
   },
+  "KXHYPE15M-26DEC281300-00": {
+   "ask": 0.983,
+   "bid": 0.981,
+   "close": "2026-12-28T18:00:00Z",
+   "cost": 9.82,
+   "fast": true,
+   "front": true,
+   "minutes_left": 2.99,
+   "outcome": "no",
+   "placed": "2026-12-28T17:57:27Z",
+   "price": 0.982,
+   "queue": 0,
+   "series": "KXHYPE15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "spot_z_usd": 1.56,
+   "strike": 68.2227,
+   "ticker": "KXHYPE15M-26DEC281300-00",
+   "title": "HYPE price up in next 15 mins? (Target Price: $68.2227)"
+  },
   "KXSOL15M-26DEC281045-45": {
    "ask": 0.983,
    "bid": 0.982,
@@ -758,6 +758,27 @@
    "strike": 58.698,
    "ticker": "KXSOL15M-26DEC281200-00",
    "title": "SOL price up in next 15 mins? (Target Price: $58.6980)"
+  },
+  "KXSOL15M-26DEC281300-00": {
+   "ask": 0.965,
+   "bid": 0.964,
+   "close": "2026-12-28T18:00:00Z",
+   "cost": 9.64,
+   "fast": true,
+   "front": false,
+   "minutes_left": 4.9,
+   "outcome": "yes",
+   "placed": "2026-12-28T17:55:15Z",
+   "price": 0.964,
+   "queue": 53.92,
+   "series": "KXSOL15M",
+   "shares": 10,
+   "side": "yes",
+   "spot_z": null,
+   "spot_z_usd": 1.94,
+   "strike": 59.0248,
+   "ticker": "KXSOL15M-26DEC281300-00",
+   "title": "SOL price up in next 15 mins? (Target Price: $59.0248)"
   },
   "KXXRP15M-26DEC281015-15": {
    "ask": 0.986,

@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-28T17:44:07Z",
- "last_window": "2026-12-28T17:45:00Z",
- "looks": 67990,
+ "last_look": "2026-12-28T17:59:23Z",
+ "last_window": "2026-12-28T18:00:00Z",
+ "looks": 68015,
  "orders": {
   "KXAUDUSD15M-26DEC281015-30": {
    "ask": 0.99,
@@ -66,26 +66,26 @@
    "ticker": "KXEURUSD15M-26DEC281100-30",
    "title": "EUR/USD price up in next 15 mins? (Target price: 1.06714)"
   },
-  "KXGBPUSD15M-26DEC281000-30": {
+  "KXEURUSD15M-26DEC281300-30": {
    "ask": 0.99,
    "bid": 0.98,
-   "close": "2026-12-28T15:00:00Z",
+   "close": "2026-12-28T18:00:00Z",
    "cost": 9.8,
    "fast": true,
    "front": false,
-   "kalshi_z": 2.71,
-   "minutes_left": 5.46,
-   "outcome": "no",
-   "placed": "2026-12-28T14:54:41Z",
+   "kalshi_z": 2.48,
+   "minutes_left": 2.99,
+   "outcome": "yes",
+   "placed": "2026-12-28T17:57:17Z",
    "price": 0.98,
-   "queue": 694.94,
-   "series": "KXGBPUSD15M",
+   "queue": 3268.89,
+   "series": "KXEURUSD15M",
    "shares": 10,
-   "side": "no",
+   "side": "yes",
    "spot_z": null,
-   "strike": 1.27809,
-   "ticker": "KXGBPUSD15M-26DEC281000-30",
-   "title": "GBP/USD price up in next 15 mins? (Target price: 1.27809)"
+   "strike": 1.06664,
+   "ticker": "KXEURUSD15M-26DEC281300-30",
+   "title": "EUR/USD price up in next 15 mins? (Target price: 1.06664)"
   },
   "KXGBPUSD15M-26DEC281115-30": {
    "ask": 0.99,
@@ -107,6 +107,27 @@
    "strike": 1.27771,
    "ticker": "KXGBPUSD15M-26DEC281115-30",
    "title": "GBP/USD price up in next 15 mins? (Target price: 1.27771)"
+  },
+  "KXGBPUSD15M-26DEC281300-30": {
+   "ask": 0.99,
+   "bid": 0.98,
+   "close": "2026-12-28T18:00:00Z",
+   "cost": 9.8,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.65,
+   "minutes_left": 5.49,
+   "outcome": "yes",
+   "placed": "2026-12-28T17:54:50Z",
+   "price": 0.98,
+   "queue": 862.41,
+   "series": "KXGBPUSD15M",
+   "shares": 10,
+   "side": "yes",
+   "spot_z": null,
+   "strike": 1.27559,
+   "ticker": "KXGBPUSD15M-26DEC281300-30",
+   "title": "GBP/USD price up in next 15 mins? (Target price: 1.27559)"
   },
   "KXGOLD15M-26DEC281045-45": {
    "ask": 0.999,
