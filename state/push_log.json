@@ -147,41 +147,11 @@
   },
   "2026-12-28": {
    "failed": 0,
-   "muted": 36,
-   "sent": 1
+   "muted": 37,
+   "sent": 6
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[kc_maker_mid_fast] FLIP: a late favorite lost ($-9.69)",
-   "track": "kc_maker_mid_fast",
-   "ts": "2026-12-15T15:02:41Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker_fxmetal] FLIP: a late favorite lost ($-9.60)",
-   "track": "kc_maker_fxmetal",
-   "ts": "2026-12-15T16:32:17Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker_fxmetal_nolast] FLIP: a late favorite lost ($-9.60)",
-   "track": "kc_maker_fxmetal_nolast",
-   "ts": "2026-12-15T16:32:18Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker_mid_fast] FLIP: a late favorite lost ($-9.71)",
-   "track": "kc_maker_mid_fast",
-   "ts": "2026-12-15T16:32:39Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker_mid_fast] FLIP: a late favorite lost ($-9.67)",
-   "track": "kc_maker_mid_fast",
-   "ts": "2026-12-15T16:32:39Z"
-  },
   {
    "result": "sent",
    "title": "[kc_maker_mid_fast] FLIP: a late favorite lost ($-9.91)",
@@ -1351,6 +1321,36 @@
    "title": "Paper top 10",
    "track": null,
    "ts": "2026-12-28T05:07:07Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.57)",
+   "track": "kc_maker",
+   "ts": "2026-12-28T05:46:47Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.82)",
+   "track": "kc_maker",
+   "ts": "2026-12-28T05:46:48Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.91)",
+   "track": "kc_maker",
+   "ts": "2026-12-28T05:46:49Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_safe_kprice] FLIP: a late favorite lost ($-9.82)",
+   "track": "kc_maker_safe_kprice",
+   "ts": "2026-12-28T05:47:03Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_safe_kprice] FLIP: a late favorite lost ($-9.91)",
+   "track": "kc_maker_safe_kprice",
+   "ts": "2026-12-28T05:47:03Z"
   }
  ]
 }
