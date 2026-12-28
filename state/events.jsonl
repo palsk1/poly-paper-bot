@@ -169202,3 +169202,18 @@
 {"fee": 0.0124, "outcome": "No", "price": 0.45, "shares": 5, "title": "Will Elon Musk post 65-89 tweets from December 26 to December 28, 2026?", "token": "1200564509764411523066930741978657157532024997536498347793645778936849760769", "track": "postcount_no", "ts": "2026-12-28T00:36:46Z", "type": "paper_buy"}
 {"filled": 10.0, "price": 0.92, "side": "no", "through": true, "ticker": "KXGPT-SOL63-26DEC31", "track": "kalshi_patient", "ts": "2026-12-28T00:36:55Z", "type": "kpatient_fill"}
 {"filled": 9.67, "price": 0.91, "side": "no", "through": true, "ticker": "KXHIGHTEWR-26DEC27-B47.5", "track": "kalshi_patient", "ts": "2026-12-28T00:36:55Z", "type": "kpatient_fill"}
+{"minutes_left": 2.71, "price": 0.994, "queue": 0, "shares": 10, "side": "no", "ticker": "KXBNB15M-26DEC271945-45", "track": "kc_maker", "ts": "2026-12-28T00:42:17Z", "type": "kmaker_order"}
+{"minutes_left": 2.71, "price": 0.994, "queue": 0, "shares": 10, "side": "no", "ticker": "KXBNB15M-26DEC271945-45", "track": "kc_maker_mid", "ts": "2026-12-28T00:42:18Z", "type": "kmaker_order"}
+{"minutes_left": 2.71, "price": 0.994, "queue": 0, "shares": 3, "side": "no", "ticker": "KXBNB15M-26DEC271945-45", "track": "kc_maker_pct", "ts": "2026-12-28T00:42:18Z", "type": "kmaker_order"}
+{"minutes_left": 2.71, "price": 0.978, "queue": 1339.74, "shares": 10, "side": "no", "ticker": "KXBTC15M-26DEC271945-45", "track": "kc_maker", "ts": "2026-12-28T00:42:19Z", "type": "kmaker_order"}
+{"minutes_left": 2.71, "price": 0.978, "queue": 1339.74, "shares": 3, "side": "no", "ticker": "KXBTC15M-26DEC271945-45", "track": "kc_maker_pct", "ts": "2026-12-28T00:42:19Z", "type": "kmaker_order"}
+{"minutes_left": 2.71, "price": 0.991, "queue": 44.25, "shares": 10, "side": "no", "ticker": "KXDOGE15M-26DEC271945-45", "track": "kc_maker", "ts": "2026-12-28T00:42:20Z", "type": "kmaker_order"}
+{"minutes_left": 2.71, "price": 0.991, "queue": 44.25, "shares": 10, "side": "no", "ticker": "KXDOGE15M-26DEC271945-45", "track": "kc_maker_mid", "ts": "2026-12-28T00:42:20Z", "type": "kmaker_order"}
+{"minutes_left": 2.71, "price": 0.991, "queue": 44.25, "shares": 3, "side": "no", "ticker": "KXDOGE15M-26DEC271945-45", "track": "kc_maker_pct", "ts": "2026-12-28T00:42:20Z", "type": "kmaker_order"}
+{"minutes_left": 2.71, "price": 0.991, "queue": 44.25, "shares": 10, "side": "no", "ticker": "KXDOGE15M-26DEC271945-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-28T00:42:21Z", "type": "kmaker_order"}
+{"minutes_left": 2.71, "price": 0.995, "queue": 0, "shares": 10, "side": "no", "ticker": "KXETH15M-26DEC271945-45", "track": "kc_maker", "ts": "2026-12-28T00:42:21Z", "type": "kmaker_order"}
+{"minutes_left": 2.71, "price": 0.995, "queue": 0, "shares": 10, "side": "no", "ticker": "KXETH15M-26DEC271945-45", "track": "kc_maker_mid", "ts": "2026-12-28T00:42:21Z", "type": "kmaker_order"}
+{"minutes_left": 2.71, "price": 0.995, "queue": 0, "shares": 3, "side": "no", "ticker": "KXETH15M-26DEC271945-45", "track": "kc_maker_pct", "ts": "2026-12-28T00:42:21Z", "type": "kmaker_order"}
+{"minutes_left": 2.71, "price": 0.995, "queue": 0, "shares": 10, "side": "no", "ticker": "KXETH15M-26DEC271945-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-28T00:42:22Z", "type": "kmaker_order"}
+{"minutes_left": 2.71, "price": 0.988, "queue": 0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC271945-45", "track": "kc_maker", "ts": "2026-12-28T00:42:22Z", "type": "kmaker_order"}
+{"minutes_left": 2.71, "price": 0.988, "queue": 0, "shares": 3, "side": "no", "ticker": "KXHYPE15M-26DEC271945-45", "track": "kc_maker_pct", "ts": "2026-12-28T00:42:23Z", "type": "kmaker_order"}
