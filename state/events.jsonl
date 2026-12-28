@@ -172237,3 +172237,4 @@
 {"filled": 10.0, "price": 0.97, "side": "no", "through": true, "ticker": "KXINXU-26DEC28H1000-T7434.9999", "track": "kalshi_patient", "ts": "2026-12-28T14:26:23Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.92, "side": "no", "through": true, "ticker": "KXLOWTHOU-26DEC28-B38.5", "track": "kalshi_patient", "ts": "2026-12-28T14:26:23Z", "type": "kpatient_fill"}
 {"filled": 10.0, "price": 0.96, "side": "yes", "through": true, "ticker": "KXSOLD26-27JAN0100-T49.99", "track": "kalshi_patient", "ts": "2026-12-28T14:26:26Z", "type": "kpatient_fill"}
+{"minutes_left": 2.28, "price": 0.996, "queue": 0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC280930-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-28T14:27:45Z", "type": "kmaker_order"}
