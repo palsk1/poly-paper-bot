@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-28T05:29:03Z",
- "last_window": "2026-12-28T05:30:00Z",
- "looks": 66728,
+ "last_look": "2026-12-28T05:44:08Z",
+ "last_window": "2026-12-28T05:45:00Z",
+ "looks": 66754,
  "orders": {
   "KXAUDUSD15M-26DEC280030-30": {
    "ask": 0.99,
@@ -24,26 +24,26 @@
    "ticker": "KXAUDUSD15M-26DEC280030-30",
    "title": "AUD/USD price up in next 15 mins? (Target price: 0.64986)"
   },
-  "KXCOPPER15M-26DEC272145-45": {
-   "ask": 0.97,
-   "bid": 0.96,
-   "close": "2026-12-28T02:45:00Z",
-   "cost": 9.6,
+  "KXAUDUSD15M-26DEC280045-30": {
+   "ask": 0.99,
+   "bid": 0.97,
+   "close": "2026-12-28T05:45:00Z",
+   "cost": 9.8,
    "fast": true,
-   "front": false,
-   "kalshi_z": 2.5,
-   "minutes_left": 2.02,
-   "outcome": "yes",
-   "placed": "2026-12-28T02:43:08Z",
-   "price": 0.96,
-   "queue": 7398.77,
-   "series": "KXCOPPER15M",
+   "front": true,
+   "kalshi_z": 2.49,
+   "minutes_left": 4.93,
+   "outcome": "no",
+   "placed": "2026-12-28T05:40:06Z",
+   "price": 0.98,
+   "queue": 0,
+   "series": "KXAUDUSD15M",
    "shares": 10,
-   "side": "yes",
+   "side": "no",
    "spot_z": null,
-   "strike": 5.481,
-   "ticker": "KXCOPPER15M-26DEC272145-45",
-   "title": "Copper price up in next 15 mins? (Target Price: $5.48100)"
+   "strike": 0.64963,
+   "ticker": "KXAUDUSD15M-26DEC280045-30",
+   "title": "AUD/USD price up in next 15 mins? (Target price: 0.64963)"
   },
   "KXEURUSD15M-26DEC272300-30": {
    "ask": 0.99,
@@ -86,6 +86,27 @@
    "strike": 1.27636,
    "ticker": "KXGBPUSD15M-26DEC272315-30",
    "title": "GBP/USD price up in next 15 mins? (Target price: 1.27636)"
+  },
+  "KXGBPUSD15M-26DEC280045-30": {
+   "ask": 0.99,
+   "bid": 0.98,
+   "close": "2026-12-28T05:45:00Z",
+   "cost": 9.8,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.4,
+   "minutes_left": 4.93,
+   "outcome": "no",
+   "placed": "2026-12-28T05:40:25Z",
+   "price": 0.98,
+   "queue": 100.0,
+   "series": "KXGBPUSD15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 1.27679,
+   "ticker": "KXGBPUSD15M-26DEC280045-30",
+   "title": "GBP/USD price up in next 15 mins? (Target price: 1.27679)"
   },
   "KXGOLD15M-26DEC272200-00": {
    "ask": 0.994,
