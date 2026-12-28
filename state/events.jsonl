@@ -170838,3 +170838,13 @@
 {"filled": 10.0, "pnl": 0.07, "price": 0.993, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC280230-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-28T07:33:10Z", "type": "kmaker_fill"}
 {"filled": 6.0, "pnl": 0.042, "price": 0.993, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC280230-30", "track": "kc_filter_reference", "ts": "2026-12-28T07:33:10Z", "type": "kmaker_fill"}
 {"cost": 3.8091, "title": "Will Bitcoin reach $52,000 December 28-January 3?", "token": "723080331077756658531226132995242720032066747402037952638831249858588835841", "track": "crypto_no", "ts": "2026-12-28T07:46:49Z", "type": "skip_no_cash"}
+{"fee": 0.0077, "outcome": "Shihomi Li Xuan Leong", "price": 0.968, "shares": 5, "title": "W35 Pune: Shihomi Li Xuan Leong vs Lakshmi Gowda", "token": "474582102507744148761186918669057998977455712240102662344159763204457627648", "track": "w_cigarettes", "ts": "2026-12-28T07:47:40Z", "type": "paper_buy"}
+{"filled": 6.15, "pnl": 0.123, "price": 0.98, "side": "yes", "through": true, "ticker": "KXUSDJPY15M-26DEC280245-30", "track": "kc_maker_fxmetal", "ts": "2026-12-28T07:48:31Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.06, "price": 0.994, "side": "no", "through": true, "ticker": "KXGOLD15M-26DEC280245-45", "track": "kc_maker_fxmetal", "ts": "2026-12-28T07:48:31Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "yes", "through": true, "ticker": "KXWTI15M-26DEC280245-45", "track": "kc_maker_oil", "ts": "2026-12-28T07:48:31Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "no", "through": true, "ticker": "KXGOLD15M-26DEC280245-45", "track": "kc_maker_fxmetal_nosmall", "ts": "2026-12-28T07:48:31Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": false, "ticker": "KXUSDJPY15M-26DEC280245-30", "track": "kc_maker_fxmetal_core", "ts": "2026-12-28T07:48:31Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "no", "through": true, "ticker": "KXGOLD15M-26DEC280245-45", "track": "kc_maker_fxmetal_core", "ts": "2026-12-28T07:48:31Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.09, "price": 0.99, "side": "no", "through": false, "ticker": "KXNATGAS15M-26DEC280245-45", "track": "kc_take_natgas", "ts": "2026-12-28T07:48:31Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.36, "price": 0.964, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC280245-45", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-28T07:48:31Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.52, "price": 0.948, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC280245-45", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-28T07:48:31Z", "type": "kmaker_fill"}
