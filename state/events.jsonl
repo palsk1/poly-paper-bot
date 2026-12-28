@@ -169327,3 +169327,7 @@
 {"minutes_left": 3.98, "price": 0.959, "queue": 201.24, "shares": 3, "side": "yes", "ticker": "KXXRP15M-26DEC272015-15", "track": "kc_maker_pct", "ts": "2026-12-28T01:11:05Z", "type": "kmaker_order"}
 {"minutes_left": 3.98, "price": 0.994, "queue": 10.1, "shares": 10, "side": "yes", "ticker": "KXZEC15M-26DEC272015-15", "track": "kc_maker_safe_usd_new", "ts": "2026-12-28T01:11:06Z", "type": "kmaker_order"}
 {"pnl": 0.1998, "price": 0.97, "shares": 6.66, "side": "no", "ticker": "KXBTC-26DEC2720-B49550", "track": "kalshi_patient", "ts": "2026-12-28T01:11:08Z", "type": "kpatient_result"}
+{"fee": 0.0013, "outcome": "No", "price": 0.974, "shares": 5, "title": "Will 26+ ships transit the Strait of Hormuz week of December 21?", "token": "738607449329430286128059529025871006310268064098352643726064386365542367233", "track": "endgame_sell98", "ts": "2026-12-28T01:12:46Z", "type": "paper_buy"}
+{"minutes_left": 2.22, "price": 0.99, "queue": 20.1, "shares": 10, "side": "yes", "ticker": "KXBNB15M-26DEC272015-15", "track": "kc_maker_mid", "ts": "2026-12-28T01:12:47Z", "type": "kmaker_order"}
+{"minutes_left": 2.22, "price": 0.995, "queue": 24.0, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC272015-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-28T01:12:49Z", "type": "kmaker_order"}
+{"minutes_left": 2.22, "price": 0.988, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC272015-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-28T01:12:50Z", "type": "kmaker_order"}
