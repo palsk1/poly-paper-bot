@@ -170132,3 +170132,4 @@
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": false, "ticker": "KXBNB15M-26DEC272345-45", "track": "kc_maker_mid_fast", "ts": "2026-12-28T04:47:14Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "no", "through": true, "ticker": "KXNEAR15M-26DEC272345-45", "track": "kc_maker_safe_usd_new", "ts": "2026-12-28T04:47:14Z", "type": "kmaker_fill"}
 {"filled": 3.0, "pnl": 0.045, "price": 0.985, "side": "yes", "through": true, "ticker": "KXBNB15M-26DEC272345-45", "track": "kc_maker_pct", "ts": "2026-12-28T04:47:14Z", "type": "kmaker_fill"}
+{"outcome": "No", "pnl": 0.0584, "price": 0.99, "reason": "take profit (now 99c), book", "title": "Will the highest temperature in Milan be 13\u00b0C on December 28?", "token": "1344373715404048395850931170808668596045446528336628941034460315563761600769", "track": "endgame_sell98", "ts": "2026-12-28T04:50:50Z", "type": "paper_close"}
