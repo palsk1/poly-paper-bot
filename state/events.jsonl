@@ -172427,3 +172427,5 @@
 {"filled": 3.0, "pnl": 0.081, "price": 0.973, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC281030-30", "track": "kc_maker_pct", "ts": "2026-12-28T15:32:49Z", "type": "kmaker_fill"}
 {"pnl": 0.3, "price": 0.97, "shares": 10.0, "side": "no", "ticker": "KXRT-ANG-35", "track": "kalshi_patient", "ts": "2026-12-28T15:32:50Z", "type": "kpatient_result"}
 {"pnl": 0.5, "price": 0.95, "shares": 10.0, "side": "yes", "ticker": "KXRT-JUM-40", "track": "kalshi_patient", "ts": "2026-12-28T15:32:50Z", "type": "kpatient_result"}
+{"fee": 0.0, "outcome": "No", "price": 0.97, "shares": 5, "title": "Cuba leader Miguel Diaz-Canel in US custody by December 31?", "token": "58247240979403237618314688702885888884207256859174848614635010009007499321539", "track": "w_blondbeast", "ts": "2026-12-28T15:35:40Z", "type": "paper_buy"}
+{"fee": 0.0, "outcome": "No", "price": 0.97, "shares": 5, "title": "Cuba leader Miguel Diaz-Canel in US custody by December 31?", "token": "58247240979403237618314688702885888884207256859174848614635010009007499321539", "track": "wb_blondbeast", "ts": "2026-12-28T15:35:40Z", "type": "paper_buy"}
