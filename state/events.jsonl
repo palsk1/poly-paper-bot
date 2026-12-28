@@ -171323,3 +171323,4 @@
 {"minutes_left": 2.61, "price": 0.986, "queue": 554.11, "shares": 10, "side": "no", "ticker": "KXSOL15M-26DEC280530-30", "track": "kc_maker_mid", "ts": "2026-12-28T10:27:28Z", "type": "kmaker_order"}
 {"minutes_left": 2.61, "price": 0.986, "queue": 554.11, "shares": 2, "side": "no", "ticker": "KXSOL15M-26DEC280530-30", "track": "kc_maker_pct", "ts": "2026-12-28T10:27:28Z", "type": "kmaker_order"}
 {"minutes_left": 2.61, "price": 0.986, "queue": 554.11, "shares": 10, "side": "no", "ticker": "KXSOL15M-26DEC280530-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-28T10:27:28Z", "type": "kmaker_order"}
+{"outcome": "Draw", "pnl": 3.6519, "price": 1.0, "reason": "resolved", "title": "Will Sydney FC vs. Macarthur FC end in a draw?", "token": "1151252846320064313192052735739752141328140960359416151738368149384532590848", "track": "soccer_draw", "ts": "2026-12-28T10:29:47Z", "type": "paper_close"}
