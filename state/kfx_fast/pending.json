@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-28T21:14:17Z",
- "last_window": "2026-12-28T21:15:00Z",
- "looks": 70971,
+ "last_look": "2026-12-28T21:29:30Z",
+ "last_window": "2026-12-28T21:30:00Z",
+ "looks": 70997,
  "orders": {
   "KXAUDUSD15M-26DEC281345-30": {
    "ask": 0.99,
@@ -107,6 +107,27 @@
    "strike": 1.06681,
    "ticker": "KXEURUSD15M-26DEC281415-30",
    "title": "EUR/USD price up in next 15 mins? (Target price: 1.06681)"
+  },
+  "KXEURUSD15M-26DEC281630-30": {
+   "ask": 0.99,
+   "bid": 0.98,
+   "close": "2026-12-28T21:30:00Z",
+   "cost": 9.8,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.57,
+   "minutes_left": 5.45,
+   "outcome": "yes",
+   "placed": "2026-12-28T21:24:37Z",
+   "price": 0.98,
+   "queue": 30.1,
+   "series": "KXEURUSD15M",
+   "shares": 10,
+   "side": "yes",
+   "spot_z": null,
+   "strike": 1.06677,
+   "ticker": "KXEURUSD15M-26DEC281630-30",
+   "title": "EUR/USD price up in next 15 mins? (Target price: 1.06677)"
   },
   "KXGBPUSD15M-26DEC281445-30": {
    "ask": 0.99,
@@ -401,6 +422,27 @@
    "strike": 1.43573,
    "ticker": "KXUSDCAD15M-26DEC281615-30",
    "title": "USD/CAD price up in next 15 mins? (Target price: 1.43573)"
+  },
+  "KXUSDCAD15M-26DEC281630-30": {
+   "ask": 0.98,
+   "bid": 0.97,
+   "close": "2026-12-28T21:30:00Z",
+   "cost": 9.7,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.31,
+   "minutes_left": 4.32,
+   "outcome": "no",
+   "placed": "2026-12-28T21:25:50Z",
+   "price": 0.97,
+   "queue": 343.0,
+   "series": "KXUSDCAD15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 1.43559,
+   "ticker": "KXUSDCAD15M-26DEC281630-30",
+   "title": "USD/CAD price up in next 15 mins? (Target price: 1.43559)"
   },
   "KXUSDJPY15M-26DEC281400-30": {
    "ask": 0.99,
