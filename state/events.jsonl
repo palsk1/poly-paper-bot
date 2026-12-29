@@ -178735,3 +178735,4 @@
 {"kind": "sports", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXNFLRACE-26DEC31BALCIN-21-NONE", "track": "kalshi_patient", "ts": "2026-12-29T23:49:12Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.95, "shares": 10, "side": "yes", "ticker": "KXPOKEMON-26DEC30TCELPO-265.31", "track": "kalshi_patient", "ts": "2026-12-29T23:49:12Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXNCAAFSPREAD-27JAN01BYUUGA-BYU4", "track": "kalshi_patient", "ts": "2026-12-29T23:49:12Z", "type": "kpatient_order"}
+{"outcome": "No", "pnl": 0.0975, "price": 0.984, "reason": "take profit (now 99c), book", "title": "Will Bitcoin dip to $46,000 on December 29?", "token": "735654575991473191051002129236443930236729802559871686693309621226400907265", "track": "endgame_sell98", "ts": "2026-12-29T23:55:47Z", "type": "paper_close"}
