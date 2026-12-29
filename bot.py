@@ -249,7 +249,7 @@ def load_tracks():
         if tc["source"] in ("econ", "ktrump", "ktennis", "kshare"):
             for k, v in (("orders", {}), ("done", []), ("last_check", {})):
                 tracks[name].setdefault(k, v)
-        if tc["source"] in ("kpatient", "kpump"):
+        if tc["source"] in ("kpatient", "kpump", "kball"):
             for k, v in (("orders", {}), ("done", []), ("unfilled", 0), ("last_check", {})):
                 tracks[name].setdefault(k, v)
     return tracks
@@ -743,7 +743,7 @@ COPY_SOURCES = ("leader", "wallet", "consensus")
 def manage_exits(tracks, lab=True):
     """Take-profit / stop-loss / settlement for the rule-based tracks (not the copy tracks).
     lab=False skips the ~20 lab rule tracks (they are checked every lab_exit_minutes, not every 5 minutes)."""
-    todo = [n for n in tracks if CFG["tracks"][n]["source"] not in COPY_SOURCES + ("arb", "fullset", "ladder", "maker", "kmaker", "econ", "ktrump", "ktennis", "kshare", "kpatient", "kpump")
+    todo = [n for n in tracks if CFG["tracks"][n]["source"] not in COPY_SOURCES + ("arb", "fullset", "ladder", "maker", "kmaker", "econ", "ktrump", "ktennis", "kshare", "kpatient", "kpump", "kball")
             and (lab or not is_lab(n))]
     prefetch_markets(p.get("slug") for n in todo for p in tracks[n]["positions"].values())
     for name in todo:
@@ -3949,7 +3949,7 @@ def kpatient_summary(name, tr):
              "skipped_no_cash": tr["skipped_no_cash"], "unfilled": tr.get("unfilled", 0)}
     orders_all = len(closed) + len(held) + tr.get("unfilled", 0)
     row = (f"| {name} | {tr['realized']:+.2f} | {len(held)} bought, {resting} waiting | {len(closed)} ({wins}/{len(closed) - wins}) "
-           f"| ${tr['cash']:.2f} | {len(closed) + len(held)} of {orders_all} hourly orders got sold to |")
+           f"| ${tr['cash']:.2f} | {len(closed) + len(held)} of {orders_all} {'one-minute bids' if CFG['tracks'][name]['source'] == 'kball' else 'hourly orders'} got sold to |")
     lines = [f"\n## {name}\n{CFG['tracks'][name].get('label', '')}\n"]
     if closed:
         losses = [c for c in closed if c["pnl"] < 0]
@@ -3964,7 +3964,9 @@ def kpatient_summary(name, tr):
             by[c.get("kind", "other")].append(c)
         lines.append("By kind: " + "; ".join(f"{k} {len(v)} bets ${sum(c['pnl'] for c in v):+.2f}" for k, v in sorted(by.items())))
     lc = tr.get("last_check") or {}
-    if lc:
+    if "bids" in lc:
+        lines.append(f"\nLast look {str(lc.get('ts', ''))[:16]} UTC. Bids left since the start: {lc['bids']}, nobody sold to {lc['nobody_sold']} of them.")
+    elif lc:
         lines.append(f"\nLast look {str(lc.get('ts', ''))[:16]} UTC: {lc.get('markets')} open markets, {lc.get('fit')} fit the rule, "
                      f"{lc.get('placed')} orders placed. Skipped: {lc.get('why_not')}")
     return row, stats, lines
@@ -4083,6 +4085,58 @@ def kpump_cycle(tracks):
     live = [n for n in names if not CFG["tracks"][n].get("stopped")]
     if live:
         kpump_place(tracks, live)
+
+
+# ================================================================ kball_late: the late basketball bid (29 Dec 2026, UNTESTED live)
+#
+# Kalshi's NBA and college winner markets, last 12 minutes: a 60-second bid on the leader when the lead is big for the time
+# left. The rule and the looking live in kball.py, a thread in the fast loop's job (kfxfast.py), because this bot only looks
+# every 5 minutes. That loop also reads the trade list, so its file only holds bids that really got contracts. Here they
+# are booked (every bid on one game is one bet) and paid at the result.
+
+KBALL_FILE = os.path.join(STATE, "kfx_fast", "pending_ball.json")
+
+
+def kball_book(tracks, name, pend):
+    tr = tracks[name]
+    for key, o in sorted((pend.get("filled") or {}).items(), key=lambda kv: kv[1]["placed"]):
+        if key in tr["done"]:
+            continue
+        tr["done"] = (tr["done"] + [key])[-1000:]
+        if o["cost"] > tr["cash"] + EPS:
+            tr["skipped_no_cash"] += 1
+            continue
+        tr["cash"] = round(tr["cash"] - o["cost"], 6)
+        held = tr["orders"].get(o["ticker"])
+        if held:
+            sh = held["shares"] + o["shares"]
+            held["price"] = round((held["price"] * held["shares"] + o["price"] * o["shares"]) / sh, 6)
+            held["shares"] = held["filled"] = round(sh, 4)
+            for k in ("cost", "entry_fee"):
+                held[k] = round(held[k] + o[k], 6)
+            held["rs_fill"] = {u: round(q + o["rs_fill"].get(u, 0.0), 4) for u, q in held["rs_fill"].items()}
+            held["through"], held["chance"], held["close"] = held["through"] or o["through"], held["price"], o["close"]
+        else:
+            tr["orders"][o["ticker"]] = {**o, "chance": o["price"], "what": f"bought {o['outcome']} to win, waiting for the final score"}
+        tr["peak_open_cost"] = round(max(tr["peak_open_cost"], sum(x["cost"] for x in tr["orders"].values())), 6)
+        log_event({"type": "kball_fill", "track": name, "ticker": o["ticker"], "price": o["price"], "filled": o["shares"], "lead": o["lead"], "minutes_left": o["minutes_left"]})
+        print(f"{name}: {o['title']} {o['price'] * 100:.0f}c x{o['shares']:.0f}")
+
+
+def kball_cycle(tracks):
+    names = [n for n, tc in CFG["tracks"].items() if tc["source"] == "kball"]
+    if not names:
+        return
+    kpatient_settle(tracks, names)          # money from finished games is free again before new bets are booked
+    try:
+        with open(KBALL_FILE) as fh:
+            pend = json.load(fh)
+    except (OSError, ValueError):
+        return
+    for n in names:
+        kball_book(tracks, n, pend)
+        tracks[n]["unfilled"] = pend.get("nobody_sold", 0)
+        tracks[n]["last_check"] = {"ts": pend.get("last_look"), "bids": pend.get("bids", 0), "nobody_sold": pend.get("nobody_sold", 0)}
 
 
 # ================================================================ econ_fav: forecast backs the favorite (added 2026-11-09)
@@ -6650,7 +6704,7 @@ def _track_open_cost(tr, src):
         return sum(a["cost"] for a in tr.get("arbs", {}).values())
     if src in ("fullset", "ladder"):
         return sum(x["cost"] for x in tr.get("sets", {}).values())
-    if src in ("kmaker", "econ", "ktrump", "ktennis", "kshare", "kpatient", "kpump"):
+    if src in ("kmaker", "econ", "ktrump", "ktennis", "kshare", "kpatient", "kpump", "kball"):
         return sum(o["cost"] for o in tr.get("orders", {}).values())
     return open_cost(tr)
 
@@ -6890,7 +6944,7 @@ def watch():
         st = load("scan_state.json", {})
         st["last_lab_exits"] = iso()
         save("scan_state.json", st)
-    for step in (arb_settle, arb_check, fullset_settle, ladder_settle, ladder_check, run_endgame, run_fast, maker_cycle, kmaker_cycle, econ_cycle, ktrump_cycle, ktennis_cycle, kshare_cycle, kpatient_cycle, kpump_cycle):
+    for step in (arb_settle, arb_check, fullset_settle, ladder_settle, ladder_check, run_endgame, run_fast, maker_cycle, kmaker_cycle, econ_cycle, ktrump_cycle, ktennis_cycle, kshare_cycle, kpatient_cycle, kpump_cycle, kball_cycle):
         try:
             step(tracks)
         except Exception as e:
@@ -7012,10 +7066,10 @@ def write_summary(tracks):
     lab_rows = []
     for name, tr in tracks.items():
         src = CFG["tracks"].get(name, {}).get("source")
-        if src in ("arb", "fullset", "ladder", "maker", "kmaker", "econ", "ktrump", "ktennis", "kshare", "kpatient", "kpump"):
+        if src in ("arb", "fullset", "ladder", "maker", "kmaker", "econ", "ktrump", "ktennis", "kshare", "kpatient", "kpump", "kball"):
             row, stats[name], lines = {"arb": arb_summary, "fullset": fullset_summary, "ladder": ladder_summary,
                                        "maker": maker_summary, "kmaker": kmaker_summary, "econ": econ_summary, "ktrump": econ_summary, "ktennis": econ_summary, "kshare": econ_summary,
-                                       "kpatient": kpatient_summary, "kpump": kpatient_summary}[src](name, tr)
+                                       "kpatient": kpatient_summary, "kpump": kpatient_summary, "kball": kpatient_summary}[src](name, tr)
             md.append(row)
             detail += lines
             continue
@@ -7555,4 +7609,4 @@ if __name__ == "__main__":
     {"watch": watch, "daily": daily, "summary": lambda: write_summary(load_tracks()),
      "selftest": selftest, "arbtest": arbtest, "dryrun": dryrun, "discover": discover, "copytest": copytest,
      "depthtest": depthtest, "fasttest": fasttest, "makertest": makertest,
-     "kmakertest": kmakertest, "econtest": econtest, "kpatienttest": kpatienttest, "ktrumptest": ktrumptest, "ktennistest": ktennistest, "ksharetest": ksharetest, "kpumptest": kpumptest}[cmd]()
+     "kmakertest": kmakertest, "econtest": econtest, "kpatienttest": kpatienttest, "ktrumptest": ktrumptest, "ktennistest": ktennistest, "ksharetest": ksharetest, "kpumptest": kpumptest, "kballtest": lambda: __import__("kball").once()}[cmd]()

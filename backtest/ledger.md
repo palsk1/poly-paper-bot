@@ -421,7 +421,7 @@ Why count: if you test 433 ideas that are all worthless, the luckiest one still 
 | 2026-12-24 | Copy all of ZaiZoiBele's $100+ buys, 1 min late + 1c, fresh markets | 30 | 2628 | +$0.44 | Ahead, but could be luck | dropped | topwallets.py, backtest/topwallets.md |
 | 2026-12-24 | Copy the future.news 7-day top 20, first buy per bet, 5 min late (bets before the list week) | 12 | 719 | -$5.42 | Behind, but could be bad luck | dropped | topwallets.py, backtest/topwallets.md |
 | 2026-12-24 | Copy ZaiZoiBele's live soccer buys at 60-80c, 1 min late + 1c, fresh markets (rule written down first) | 30 | 888 | -$1.03 | Behind, but could be bad luck | dropped | topwallets.py, backtest/topwallets_prereg.md |
-| 2026-12-24 | late basketball bid, everything bad at once (2 min old score, late bid, last in line) | 250 |  | +$1.11 | Ahead, but could be luck | open (live recording 25 Dec) | gaps/ringer.py |
+| 2026-12-24 | late basketball bid, everything bad at once (2 min old score, late bid, last in line) | 250 |  | +$1.11 | Ahead, but could be luck | paper card kball_late (29 Dec) | gaps/ringer.py |
 | 2026-12-24 | "will the coin launch by" markets, buy No, Polymarket (unseen events) | 40 | 22 | +$19.91 | Ahead, but could be luck | open | gaps/launch*.py |
 | 2026-12-24 | Kalshi daily closing-price ladders (metals, oil, gas), wait near the close (unseen days) | 150 |  | +$0.89 | Ahead, but could be luck | dropped (faded) | gaps/closes*.py |
 | 2026-12-24 | daily high and low temperature on Kalshi, wait on the settled side (unseen days) | 80 |  | +$0.38 | Ahead, but could be luck | dropped (faded) | gaps/temp*.py |
