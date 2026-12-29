@@ -177498,3 +177498,4 @@
 {"filled": 10.0, "pnl": 0.07, "price": 0.993, "side": "no", "through": true, "ticker": "KXSOL15M-26DEC291115-15", "track": "kc_maker_mid_fast", "ts": "2026-12-29T16:17:08Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "no", "through": true, "ticker": "KXXRP15M-26DEC291115-15", "track": "kc_maker_mid_fast", "ts": "2026-12-29T16:17:08Z", "type": "kmaker_fill"}
 {"filled": 3.0, "pnl": 0.105, "price": 0.965, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC291115-15", "track": "kc_maker_pct", "ts": "2026-12-29T16:17:08Z", "type": "kmaker_fill"}
+{"fee": 0.0073, "outcome": "No", "price": 0.97, "shares": 5, "title": "WTI Crude Oil (WTI) closes above $81 on December 29?", "token": "593592678089625906904811241192741871490539272183592135761121459179106598913", "track": "endgame_sell98", "ts": "2026-12-29T16:21:43Z", "type": "paper_buy"}
