@@ -11,8 +11,8 @@ and kc_maker_mid_10m_fast (Jan, 8 Dec: kc_maker_mid_fast's 1.5 bar with the same
 the loop's looking stretch starts 10 minutes before each close instead of 5.5; every card still checks its own window).
 and kc_maker_jump (Jan, 24 Dec: the real bot's bid with the cushion measured on the jumpier of the last 10 minutes and
 the last hour, bar 1.8, backtest/kjump.md)
-and kc_maker_fxmetal_jump (Jan, 29 Dec: the same idea on currencies, gold and silver: kc_maker_fxmetal_core's bid, bar
-2.3 kept, backtest/fxjump.md).
+and kc_maker_fx_hold (29 Dec, Jan asked for "earns more, loses less": currency pairs, the cushion must have held for
+30 seconds, backtest/fxhold.md).
 Both ride in the same job, each with its own file and its own thread, so nothing new runs on GitHub.
 
 The main paper bot only looks every 5 minutes, so on Kalshi's 15-minute currency and metals windows it sees each

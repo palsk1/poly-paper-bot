@@ -283,11 +283,11 @@
       "loses": "The price swings back to or across the start price before the close. One loss eats about 50 wins.",
       "group": "kcmaker"
     },
-    "kc_maker_fxmetal_jump": {
-      "say": "The same currency, gold and silver bet as kc_maker_fxmetal_core with a smarter safety bar. Core asks how much the price moved in the last hour. This one also looks at the last 10 minutes and uses whichever was jumpier, so a calm hour can't make a bet look safe when the price has just started jumping.",
-      "example": "Gold started the 15 minutes at $2,650.00. With 3 minutes left it is $2.40 clear. The last hour was calm, so core bids 98c. But the last 10 minutes were wild, so this card sits it out.",
-      "wins": "The price stays on the winning side to the end, which it almost always does when it is that far clear.",
-      "loses": "The price swings back to or across the start price before the close. One loss eats about 50 wins or more. In old rounds it lost about 1 bid in 160, core 1 in 100.",
+    "kc_maker_fx_hold": {
+      "say": "The same bet as kc_maker_fxmetal_core on the five currency pairs, but it doesn't trust a price that has only just jumped. The price must have looked safe for 30 seconds in a row. It can also buy a bit cheaper, from 85c, and wants more room before it pays 98c or more.",
+      "example": "EUR/USD jumps up with 4 minutes left and suddenly looks safe. Core bids 97c at once. This card waits. If the price falls back 20 seconds later, it never bid. If it is still safe after 30 seconds, it bids.",
+      "wins": "The price stays on the winning side to the end, which it almost always does when it has held for a while.",
+      "loses": "The price swings back across the start price before the close. One loss eats about 50 wins. In old rounds it lost about 1 bid in 120, core 1 in 47.",
       "group": "kcmaker"
     },
     "kc_maker_fxmetal_core": {

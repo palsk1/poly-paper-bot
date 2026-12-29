@@ -1003,8 +1003,9 @@ def safety_bar(tc):
         if ku is not None:
             checks.append(f"{f(ku)} on Binance moved onto Kalshi's price")
     if r.get("min_kalshi_z") is not None:
-        checks.append(f"{f(r['min_kalshi_z'])} on Kalshi's own price" + (f", where a usual move is the bigger of the last {r['kalshi_jump_minutes']} minutes' and the last hour's"
-                                                                         if r.get("kalshi_jump_minutes") else ""))
+        checks.append(f"{f(r['min_kalshi_z'])} on Kalshi's own price" + (f" ({f(r['min_kalshi_z_98'])} at 98c+)" if r.get("min_kalshi_z_98") else "")
+                      + (f" for {r['kalshi_hold_s']} seconds in a row" if r.get("kalshi_hold_s") else "")
+                      + (f", where a usual move is the bigger of the last hour's and the last {r['kalshi_slow_hours']} hours'" if r.get("kalshi_slow_hours") else ""))
     if r.get("min_jump_z") is not None:
         checks.append(f"{f(r['min_jump_z'])} on Binance, both on its own price and moved onto Kalshi's, where a usual move is the bigger of the last {r.get('jump_minutes', 10)} minutes' and the last hour's")
     if r.get("min_wx_z") is not None:

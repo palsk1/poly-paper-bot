@@ -75,12 +75,12 @@
       "rules": "kc_maker_fxmetal_core",
       "fast_only": true
     },
-    "kc_maker_fxmetal_jump": {
-      "label": "kc_maker_fxmetal_core with a safety bar that notices when the price has just started jumping (29 Dec, Jan's ask, the fx twin of kc_maker_jump): the same bid on the 5 currency pairs, gold and silver, 95c+, 5.5 to 1.5 minutes left, $10, looks every 15 seconds, cushion 2.3 on Kalshi's own number, but a 'usual move' is the bigger of the last 10 minutes' and the last hour's (core uses only the last hour). The bar stays at 2.3: with kc_maker_jump's lower 1.8 the old rounds made less money than core. Old rounds 24 Sep-18 Dec: about the same money as core with 35 lost bids instead of 62 (backtest/fxjump.md). Found by looking. $100 paper",
+    "kc_maker_fx_hold": {
+      "label": "The fx bid that waits 30 seconds (29 Dec, Jan: 'Hitta någon strategi där vi helt enkelt tjänar mer och förlorar mindre'): the five currency pairs only, 6 to 1.5 minutes left, 1c in front of the best bid on the winning side, 85c+, $10, looks every 15 seconds. The cushion on Kalshi's own number must be 2.3 (2.6 when the best bid is 98c+) now AND 15 and 30 seconds ago, and a usual move is the bigger of the last hour's and the last 4 hours'. Old rounds 24 Sep-18 Dec: +$261 with 16 lost, against +$79 with 83 lost for kc_maker_fxmetal_core's rule; rounds nobody had looked at, 19-29 Dec: +$20.53 with 0 lost, against -$56 with 14 lost (backtest/fxhold.md). Compare with kc_maker_fxmetal_core's currency bets on the same days. $100 paper",
       "start_cash": 100,
       "refill": true,
       "source": "kmaker",
-      "rules": "kc_maker_fxmetal_jump",
+      "rules": "kc_maker_fx_hold",
       "fast_only": true
     },
     "kc_take_natgas": {
@@ -1463,10 +1463,22 @@
       "why": "11 Dec, Jan: 'Do a new card with that rule' (backtest/fxcompare.md). kc_maker_fxmetal_nosmall's coins plus kc_maker_fxmetal_nolast's 1.5-minute stop; the other fx cards are untouched. Found by looking. Paper only. Claude's track, rule changes reported.",
       "min_minutes_left": 1.5
     },
-    "kc_maker_fxmetal_jump": {
+    "kc_maker_fx_hold": {
       "inherit": "kc_maker_fxmetal_core",
-      "why": "29 Dec, Jan asked for kc_maker_jump's idea on fx and metals (backtest/fxjump.md). kc_maker_fxmetal_core with one change: a usual move is the larger of the last 10 minutes' and the last hour's. The other fx cards and the live fx bot are untouched. Found by looking (16 versions). Paper only. Claude's track, rule changes reported.",
-      "kalshi_jump_minutes": 10
+      "why": "29 Dec, Jan asked for a strategy that earns more and loses less (backtest/fxhold.md). Rule written down before the rounds from 19 Dec were read, then passed on them. Gold and silver left out: they earned less with it. The other fx cards and the live fx bot are untouched. Paper only. Claude's track, rule changes reported.",
+      "series": [
+        "KXEURUSD15M",
+        "KXGBPUSD15M",
+        "KXUSDJPY15M",
+        "KXUSDCAD15M",
+        "KXAUDUSD15M"
+      ],
+      "max_minutes_left": 6,
+      "level": 0.85,
+      "min_kalshi_z": 2.3,
+      "min_kalshi_z_98": 2.6,
+      "kalshi_slow_hours": 4,
+      "kalshi_hold_s": 30
     },
     "kc_maker_fxmetal_nosmall": {
       "inherit": "kc_maker_fxmetal",
