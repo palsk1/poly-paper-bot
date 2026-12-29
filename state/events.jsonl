@@ -176456,3 +176456,9 @@
 {"kind": "other", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXSNOWNYE-31DEC26-PVD", "track": "kalshi_patient", "ts": "2026-12-29T10:37:20Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXBOARDNVDA-01JAN27-MSTE", "track": "kalshi_patient", "ts": "2026-12-29T10:37:20Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXBBSINGLE-27JAN09ALL-3T4", "track": "kalshi_patient", "ts": "2026-12-29T10:37:20Z", "type": "kpatient_order"}
+{"fee": 0.0019, "outcome": "No", "price": 0.96, "shares": 5, "title": "Will the price of Bitcoin be between $50,000 and $52,000 on December 29?", "token": "1251318401687746407532986001193523329524815196304517860155649733139722405889", "track": "endgame_sell98", "ts": "2026-12-29T10:42:43Z", "type": "paper_buy"}
+{"minutes_left": 1.93, "price": 0.998, "queue": 298.0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC290545-45", "track": "kc_maker", "ts": "2026-12-29T10:43:06Z", "type": "kmaker_order"}
+{"minutes_left": 1.93, "price": 0.998, "queue": 298.0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC290545-45", "track": "kc_maker_mid", "ts": "2026-12-29T10:43:06Z", "type": "kmaker_order"}
+{"minutes_left": 1.93, "price": 0.998, "queue": 298.0, "shares": 2, "side": "no", "ticker": "KXHYPE15M-26DEC290545-45", "track": "kc_maker_pct", "ts": "2026-12-29T10:43:06Z", "type": "kmaker_order"}
+{"minutes_left": 1.93, "price": 0.998, "queue": 298.0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC290545-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-29T10:43:06Z", "type": "kmaker_order"}
+{"minutes_left": 1.93, "price": 0.998, "queue": 1312.87, "shares": 10, "side": "no", "ticker": "KXNEAR15M-26DEC290545-45", "track": "kc_maker_safe_usd_new", "ts": "2026-12-29T10:43:07Z", "type": "kmaker_order"}
