@@ -1,6 +1,28 @@
 {
- "last_look": "2026-12-29T23:14:07Z",
- "last_window": "2026-12-29T23:15:00Z",
- "looks": 61075,
- "orders": {}
+ "last_look": "2026-12-29T23:29:03Z",
+ "last_window": "2026-12-29T23:30:00Z",
+ "looks": 61100,
+ "orders": {
+  "KXHYPE15M-26DEC291830-30": {
+   "ask": 0.998,
+   "bid": 0.996,
+   "close": "2026-12-29T23:30:00Z",
+   "cost": 9.97,
+   "fast": true,
+   "front": true,
+   "minutes_left": 3.02,
+   "outcome": "no",
+   "placed": "2026-12-29T23:27:26Z",
+   "price": 0.997,
+   "queue": 0,
+   "series": "KXHYPE15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": 2.37,
+   "spot_z_usd": 2.68,
+   "strike": 64.9807,
+   "ticker": "KXHYPE15M-26DEC291830-30",
+   "title": "HYPE price up in next 15 mins? (Target Price: $64.9807)"
+  }
+ }
 }
