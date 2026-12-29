@@ -177267,3 +177267,4 @@
 {"filled": 10.0, "pnl": 0.15, "price": 0.985, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC290945-45", "track": "kc_maker_mid_fast", "ts": "2026-12-29T14:47:53Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXZEC15M-26DEC290945-45", "track": "kc_maker_safe_usd_new", "ts": "2026-12-29T14:47:54Z", "type": "kmaker_fill"}
 {"filled": 3.0, "pnl": 0.072, "price": 0.976, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC290945-45", "track": "kc_maker_pct", "ts": "2026-12-29T14:47:54Z", "type": "kmaker_fill"}
+{"fee": 0.0059, "outcome": "No", "price": 0.976, "shares": 5, "title": "Will Meta (META) close above $740 on December 29?", "token": "594356507403394563114767518437020349648738033471818920964672489916339322881", "track": "endgame_sell98", "ts": "2026-12-29T14:52:14Z", "type": "paper_buy"}
