@@ -176429,3 +176429,4 @@
 {"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC290515-15", "track": "kc_maker_mid_fast", "ts": "2026-12-29T10:17:13Z", "type": "kmaker_fill"}
 {"filled": 2.0, "pnl": 0.01, "price": 0.995, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC290515-15", "track": "kc_maker_pct", "ts": "2026-12-29T10:17:13Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC290515-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-29T10:17:13Z", "type": "kmaker_fill"}
+{"fee": 0.0609, "outcome": "Egor Khotchenkov", "price": 0.58, "shares": 5, "title": "M25 Marrakech: Gioele Cerelli vs Egor Khotchenkov", "token": "651661882383802746111477381124006208441360020106813678207560807978830397441", "track": "w_cigarettes", "ts": "2026-12-29T10:20:45Z", "type": "paper_buy"}
