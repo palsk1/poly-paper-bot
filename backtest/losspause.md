@@ -26,6 +26,8 @@ wants: 2 lost bids inside 2 hours = 4 hours off, otherwise keep going. His hunch
   shows fewer bids than the real bot would have made. The real crypto bot's own bids have holes where it was paused. The
   crypto history overlaps the real bot's weeks.
 
+**Jan's pick (29 Dec): no pause at all, only the $20 total stop, on both real bots.**
+
 Rebuild: `losspause.py` (TOOLS.md).
 
 <!-- tables -->
