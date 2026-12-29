@@ -2,9 +2,9 @@
 
 Kept by `exam.py`. One line per idea. A new line is added every time an idea sits the exam (`exam.score`). Rebuild this page with `python3 exam.py ledger`.
 
-**431 ideas examined, in about 197,728 versions.** 319 dropped, 112 still being tested or waiting. **Looks real: 29.**
+**433 ideas examined, in about 198,879 versions.** 319 dropped, 114 still being tested or waiting. **Looks real: 30.**
 
-Why count: if you test 431 ideas that are all worthless, the luckiest one still looks good. With 431 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
+Why count: if you test 433 ideas that are all worthless, the luckiest one still looks good. With 433 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
 
 | Date | Idea | Versions tried | Separate bets | Per $100 | Verdict | Now | Where |
 |---|---|---|---|---|---|---|---|
@@ -439,5 +439,7 @@ Why count: if you test 431 ideas that are all worthless, the luckiest one still 
 | 2026-12-27 | SSRN 11 turn of the month, indices, years after the paper, $300 costs | 13 | 219 | -$0.14 | Behind, but could be bad luck | dropped | outside/ssrn.py |
 | 2026-12-27 | SSRN 13 dual momentum (3 funds), over cash, years after the paper | 13 | 178 | +$0.48 | Ahead, but could be luck | dropped | outside/ssrn.py |
 | 2026-12-27 | SSRN 1 momentum 12 months, years after the paper, $300 costs | 13 | 171 | +$0.00 | Behind, but could be bad luck | dropped | outside/ssrn.py |
+| 2026-12-29 | fx pairs bid, cushion held 30 s + last 4 hours + 85c+ (fresh rounds) | 1 | 83 | +$2.15 | Ahead, but could be luck | open | fxhold.py, backtest/fxhold.md |
+| 2026-12-29 | fx pairs bid, cushion held 30 s + last 4 hours + 85c+ (old rounds) | 1,150 | 1402 | +$1.39 | Looks real | open | fxhold.py, backtest/fxhold.md |
 
 "Per $100" is the strictest number the dig reported (real or pessimistic prices). Lines from before 2026-11-10 were filled in by hand from the reports: their verdicts are the dig's own words put into the exam's five verdicts, and their version counts are estimates.

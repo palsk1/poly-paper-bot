@@ -15,6 +15,42 @@ passed 15 and 30 seconds earlier. Gold and silver keep today's rule.
 **Passes if**, on the currency pairs from 19 Dec, with the replay in `fxhold.py` as committed here, it makes more
 dollars than today's rule AND loses fewer bids. One try. Ten days are few, so a pass is a good sign and not proof.
 
+## Result (29 Dec, one try, rule unchanged): passed
+
+- **Rounds nobody had seen, 19-29 Dec: +$20.53 with 0 lost of 102 bids.** Today's rule on the same days: -$56.16 with
+  14 lost of 366. More dollars and fewer lost bids, so it passes.
+- **Old rounds, 74 days:** +$261 with 16 lost, against +$79 with 83 lost. Better in October, November and December, and on
+  all five pairs. Ahead in 12 of 13 weeks.
+- **What does the work:** the 30 seconds. Added alone to today's rule it cuts the lost bids from 83 to 38 and lifts
+  the profit from +$79 to +$210. A price that has only just jumped past the bar often jumps back, and that is when
+  others are glad to sell to us.
+- **It also held where it was not chosen:** oil +$147 against +$58, small metals +$54 against +$18, gas +$20 against +$2.
+- **Not for gold and silver:** +$38 against +$185. They keep today's rule.
+- **The paper cards' own bets agree since 11 Dec** (real 15-second looks): in the currency rounds the new rule also
+  buys, `kc_maker_fxmetal` made +$22 with 1 lost of 126; in the rounds it skips, -$72 with 15 lost of 334.
+
+## What speaks against it
+
+- About 1,150 versions were tried first, so part of the old profit is luck.
+- The fresh test is 8 trading days, and they were bad days for today's rule. In a calm week the new rule earns less:
+  on 3-10 Dec the card's bets in rounds the new rule skips made +$69 with none lost. (That week looks too kind: the
+  replay finds about 8 lost bids in rounds the card never bid on, probably because its loop was being turned away by
+  Kalshi for asking too often, fixed 10 Dec.)
+- The book between two minute marks is rebuilt from trades, not seen.
+
+## Ceiling (rough, from old rounds)
+
+| Bid | An average day | Money needed | Worst day seen |
+|---|---|---|---|
+| $10 | about $3.50 | $50 | -$14 |
+| $50 | about $14 | $250 | -$74 |
+| $100 | about $21 | $500 | -$155 |
+
+Past $50 a bid the sellers start to run out. Count on half of these.
+
+Paper card `kc_maker_fx_hold` (currency pairs only). Compare with `kc_maker_fxmetal_core`'s currency bets on the same
+days, first look about 26 Jan. The live fx bot is unchanged.
+
 <!-- tables -->
 
 Each cell: bought bids / lost, P&L at $10 a bid.
