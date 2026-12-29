@@ -46,6 +46,8 @@ import statistics
 import sys
 from statistics import NormalDist
 
+import trackstore
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "backtest")
 LEDGER = os.path.join(OUT, "ledger.json")
@@ -439,8 +441,7 @@ def track_bets(tr, size="25"):
 
 
 def tracks(path=None, out=None, now=None):
-    with open(path or os.path.join(ROOT, "state", "tracks.json")) as f:
-        T = json.load(f)
+    T = trackstore.load(os.path.dirname(path) if path else os.path.join(ROOT, "state"))
     now = now or dt.datetime.now(dt.timezone.utc).timestamp()
     left = max(0.0, (ts(DEADLINE) - now) / DAY)
     n_tr = len(T)

@@ -129,7 +129,7 @@ def calendar(now):
 def paper_recent(now):
     """Per series: [bids, lost, $] on the paper twins over the last 24 h (fx: kc_maker_fxmetal, coins: kc_maker_safe_usd)."""
     try:
-        t = json.load(open("state/tracks.json"))
+        t = bot.load("tracks.json", {})
         t = t.get("tracks", t)
     except Exception:
         return {}
@@ -193,7 +193,7 @@ def check():
 
 def score(path):
     """What the suggested series did on the paper twins on each suggested day (UTC), split by Jan's answer."""
-    t = json.load(open("state/tracks.json"))
+    t = bot.load("tracks.json", {})
     t = t.get("tracks", t)
     pnl = {}
     for card in ("kc_maker_fxmetal", "kc_maker_safe_usd"):

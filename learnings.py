@@ -18,6 +18,8 @@ import re
 import sys
 import time
 
+import trackstore
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
 PAGE = os.path.join(ROOT, "LEARNINGS.md")
 WEEKS = os.path.join(ROOT, "state", "learnings_weeks.json")
@@ -215,7 +217,7 @@ def build(today, summary, tracks, kfast, ledger, weeks, combo=None):
 def refresh(page=PAGE, today=None, root=ROOT, weeks_path=WEEKS):
     today = today or dt.datetime.now(dt.timezone.utc).date()
     summary = load(os.path.join(root, "state", "summary.json"), {})
-    tracks = load(os.path.join(root, "state", "tracks.json"), {})
+    tracks = trackstore.load(os.path.join(root, "state"), {})
     kfast = kfast_line(os.path.join(root, "state", "kfast_live", "report.md"))
     ledger = ledger_counts(os.path.join(root, "backtest", "ledger.json"))
     combo = combo_line(load(os.path.join(root, "state", "quoter.json"), {}), time.time())

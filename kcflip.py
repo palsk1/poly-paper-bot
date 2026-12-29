@@ -335,7 +335,7 @@ def live_check(track="kc_maker", bars=(None, 1.0, 1.5, 2.0, 2.3)):
     the cached Binance minutes. These bets were never used to pick a rule."""
     import json
     W = {w["t"]: w for w in kc.load_windows()}
-    T = json.load(open(os.path.join(bot.ROOT, "state", "tracks.json")))
+    T = bot.load("tracks.json", {})
     T = T.get("tracks", T)
     cl = (T.get(track) or {}).get("closed") or []
     rows = []

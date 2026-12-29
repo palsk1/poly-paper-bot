@@ -23,6 +23,8 @@ import time
 import backtest as bt
 import bot
 
+import trackstore
+
 CUT = int(dt.datetime(2026, 11, 10, tzinfo=dt.timezone.utc).timestamp())
 TAPES_HO = os.path.join(bt.CACHE, "inf_tapes_ho.json.gz")
 TOPICS = ("other", "crypto price")
@@ -410,7 +412,7 @@ def diag():
     d0 = os.path.join(bt.CACHE, census.SP_DIR)
     ms = (bt.rjson(os.path.join(d0, "markets.json.gz"), {}) or {}).get("markets", {})
     by_slug = {m.get("slug"): m for m in ms.values() if m.get("slug")}
-    tr = json.load(open(os.path.join(bt.ROOT, "state", "tracks.json")))["soccer_draw"]["closed"]
+    tr = trackstore.load(os.path.join(bt.ROOT, "state"))["soccer_draw"]["closed"]
     g = collections.defaultdict(lambda: [0, 0.0, 0.0, 0.0])      # bets, won, due (sum of prices), profit per $1 staked
     for c in tr:
         if (c.get("opened") or "") < "2026-11-09" or c.get("reason") != "resolved":

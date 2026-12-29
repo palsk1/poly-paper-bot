@@ -439,6 +439,595 @@
     }
    ],
    "usable": 61
+  },
+  "2026-12-24": {
+   "covered": 86,
+   "digest": "sha256:27d9ce10940f2ceb2b49c24be50f5afa7593301cd5eb696eee8dda169aa0dab8",
+   "expected": 87,
+   "orders": [
+    {
+     "limit": 0.79,
+     "prices": {
+      "1": 0.77,
+      "2": 0.77
+     },
+     "probability": 0.89096573,
+     "result": "yes",
+     "side": "no",
+     "ticker": "KXBTC15M-26DEC240300-00",
+     "time": 1798099140
+    },
+    {
+     "at_quote": {
+      "1000": 26.12,
+      "250": 26.12
+     },
+     "limit": 0.27,
+     "prices": {
+      "1": 0.26,
+      "2": 0.2,
+      "3": 0.11,
+      "5": 0.23
+     },
+     "probability": 0.35202492,
+     "result": "no",
+     "side": "no",
+     "ticker": "KXBTC15M-26DEC240615-15",
+     "time": 1798110840,
+     "volume": {
+      "1000": 3437.19,
+      "250": 410.75
+     }
+    },
+    {
+     "at_quote": {
+      "1000": 2283.92,
+      "250": 567.09
+     },
+     "limit": 0.3,
+     "prices": {
+      "2": 0.29,
+      "3": 0.21,
+      "5": 0.13
+     },
+     "probability": 0.39875389,
+     "result": "no",
+     "side": "yes",
+     "ticker": "KXBTC15M-26DEC240630-30",
+     "time": 1798111740,
+     "volume": {
+      "1000": 3556.03,
+      "250": 567.09
+     }
+    },
+    {
+     "at_quote": {
+      "1000": 664.4,
+      "250": 36.4
+     },
+     "limit": 0.23,
+     "prices": {
+      "1": 0.18,
+      "2": 0.15,
+      "3": 0.12,
+      "5": 0.2
+     },
+     "probability": 0.30841121,
+     "result": "no",
+     "side": "no",
+     "ticker": "KXBTC15M-26DEC241130-30",
+     "time": 1798129740,
+     "volume": {
+      "1000": 711.21,
+      "250": 130.19
+     }
+    },
+    {
+     "at_quote": {
+      "1000": 2650.14,
+      "250": 1781.73
+     },
+     "limit": 0.19,
+     "prices": {
+      "1": 0.12,
+      "2": 0.097,
+      "3": 0.072,
+      "5": 0.051
+     },
+     "probability": 0.23442368,
+     "result": "yes",
+     "side": "no",
+     "ticker": "KXBTC15M-26DEC241430-30",
+     "time": 1798140540,
+     "volume": {
+      "1000": 9916.71,
+      "250": 1781.73
+     }
+    }
+   ],
+   "usable": 48
+  },
+  "2026-12-25": {
+   "covered": 93,
+   "digest": "sha256:d8e00b0afbb822644048ff0fe2facb6b73ae53ded4a26c0fc25cba9b2303e568",
+   "expected": 95,
+   "orders": [
+    {
+     "limit": 0.78,
+     "prices": {
+      "1": 0.76,
+      "2": 0.76
+     },
+     "probability": 0.90109034,
+     "result": "no",
+     "side": "no",
+     "ticker": "KXBTC15M-26DEC242145-45",
+     "time": 1798166640
+    },
+    {
+     "at_quote": {
+      "1000": 0,
+      "250": 0
+     },
+     "limit": 0.82,
+     "prices": {
+      "5": 0.68
+     },
+     "probability": 0.85358255,
+     "result": "no",
+     "side": "no",
+     "ticker": "KXBTC15M-26DEC242230-30",
+     "time": 1798169340,
+     "volume": {
+      "1000": 8814.32,
+      "250": 1624.81
+     }
+    },
+    {
+     "at_quote": {
+      "1000": 1843.74,
+      "250": 270.23
+     },
+     "limit": 0.32,
+     "prices": {
+      "1": 0.28,
+      "2": 0.32,
+      "3": 0.32,
+      "5": 0.29
+     },
+     "probability": 0.45794393,
+     "result": "yes",
+     "side": "no",
+     "ticker": "KXBTC15M-26DEC250245-45",
+     "time": 1798184640,
+     "volume": {
+      "1000": 2704.74,
+      "250": 437.99
+     }
+    },
+    {
+     "limit": 0.82,
+     "prices": {
+      "2": 0.8,
+      "3": 0.81
+     },
+     "probability": 0.91744548,
+     "result": "yes",
+     "side": "yes",
+     "ticker": "KXBTC15M-26DEC251500-00",
+     "time": 1798228740
+    },
+    {
+     "at_quote": {
+      "1000": 8483.74,
+      "250": 453.52
+     },
+     "limit": 0.86,
+     "prices": {
+      "1": 0.73,
+      "2": 0.69,
+      "3": 0.52,
+      "5": 0.53
+     },
+     "probability": 0.98676012,
+     "result": "no",
+     "side": "yes",
+     "ticker": "KXBTC15M-26DEC251530-30",
+     "time": 1798230540,
+     "volume": {
+      "1000": 17097.65,
+      "250": 4648.38
+     }
+    },
+    {
+     "limit": 0.59,
+     "prices": {},
+     "probability": 0.84423676,
+     "result": "yes",
+     "side": "yes",
+     "ticker": "KXBTC15M-26DEC251700-00",
+     "time": 1798235940
+    },
+    {
+     "at_quote": {
+      "1000": 3626.44,
+      "250": 549.28
+     },
+     "limit": 0.38,
+     "prices": {
+      "1": 0.29,
+      "2": 0.29,
+      "3": 0.27,
+      "5": 0.27
+     },
+     "probability": 0.42912773,
+     "result": "yes",
+     "side": "no",
+     "ticker": "KXBTC15M-26DEC251800-00",
+     "time": 1798239540,
+     "volume": {
+      "1000": 4463.03,
+      "250": 994.22
+     }
+    }
+   ],
+   "usable": 58
+  },
+  "2026-12-26": {
+   "covered": 93,
+   "digest": "sha256:b5f5254efb0d4417c1e5ee61af675d39757491fb0b366d1c1cdf8d9e8863dc6d",
+   "expected": 95,
+   "orders": [
+    {
+     "at_quote": {
+      "1000": 2966.06,
+      "250": 696.56
+     },
+     "limit": 0.18,
+     "prices": {
+      "1": 0.16,
+      "2": 0.16,
+      "3": 0.14,
+      "5": 0.15
+     },
+     "probability": 0.2258567,
+     "result": "no",
+     "side": "yes",
+     "ticker": "KXBTC15M-26DEC252000-00",
+     "time": 1798246740,
+     "volume": {
+      "1000": 4027.78,
+      "250": 696.56
+     }
+    },
+    {
+     "limit": 0.67,
+     "prices": {
+      "1": 0.65
+     },
+     "probability": 0.88629283,
+     "result": "yes",
+     "side": "yes",
+     "ticker": "KXBTC15M-26DEC252045-45",
+     "time": 1798249440
+    },
+    {
+     "limit": 0.78,
+     "prices": {},
+     "probability": 0.89875389,
+     "result": "yes",
+     "side": "no",
+     "ticker": "KXBTC15M-26DEC260200-00",
+     "time": 1798268340
+    },
+    {
+     "at_quote": {
+      "1000": 1297.88,
+      "250": 281.27
+     },
+     "limit": 0.16,
+     "prices": {
+      "1": 0.16,
+      "2": 0.14,
+      "3": 0.12,
+      "5": 0.095
+     },
+     "probability": 0.22196262,
+     "result": "yes",
+     "side": "no",
+     "ticker": "KXBTC15M-26DEC260315-15",
+     "time": 1798272840,
+     "volume": {
+      "1000": 2229.58,
+      "250": 281.27
+     }
+    },
+    {
+     "at_quote": {
+      "1000": 2197.06,
+      "250": 292.02
+     },
+     "limit": 0.48,
+     "prices": {
+      "3": 0.47,
+      "5": 0.29
+     },
+     "probability": 0.52647975,
+     "result": "no",
+     "side": "yes",
+     "ticker": "KXBTC15M-26DEC260615-15",
+     "time": 1798283640,
+     "volume": {
+      "1000": 2438.47,
+      "250": 292.02
+     }
+    },
+    {
+     "limit": 0.8,
+     "prices": {},
+     "probability": 0.90809969,
+     "result": "no",
+     "side": "no",
+     "ticker": "KXBTC15M-26DEC260645-45",
+     "time": 1798285440
+    },
+    {
+     "limit": 0.47,
+     "prices": {},
+     "probability": 0.55685358,
+     "result": "no",
+     "side": "no",
+     "ticker": "KXBTC15M-26DEC260745-45",
+     "time": 1798289040
+    },
+    {
+     "limit": 0.21,
+     "prices": {},
+     "probability": 0.49688474,
+     "result": "no",
+     "side": "yes",
+     "ticker": "KXBTC15M-26DEC261145-45",
+     "time": 1798303440
+    },
+    {
+     "limit": 0.19,
+     "prices": {
+      "2": 0.17
+     },
+     "probability": 0.28738318,
+     "result": "no",
+     "side": "yes",
+     "ticker": "KXBTC15M-26DEC261230-30",
+     "time": 1798306140
+    },
+    {
+     "limit": 0.71,
+     "prices": {
+      "1": 0.7
+     },
+     "probability": 0.8894081,
+     "result": "no",
+     "side": "yes",
+     "ticker": "KXBTC15M-26DEC261430-30",
+     "time": 1798313340
+    },
+    {
+     "at_quote": {
+      "1000": 5685.52,
+      "250": 0
+     },
+     "limit": 0.18,
+     "prices": {
+      "1": 0.14,
+      "2": 0.13,
+      "3": 0.094,
+      "5": 0.11
+     },
+     "probability": 0.38707165,
+     "result": "no",
+     "side": "yes",
+     "ticker": "KXBTC15M-26DEC261815-15",
+     "time": 1798326840,
+     "volume": {
+      "1000": 6162.93,
+      "250": 1891.33
+     }
+    }
+   ],
+   "usable": 68
+  },
+  "2026-12-27": {
+   "covered": 93,
+   "digest": "sha256:f30784f2dfc09f769a5921e6c125f8ee39e3f7629f20cb4f57a885d936182b8e",
+   "expected": 95,
+   "orders": [
+    {
+     "limit": 0.84,
+     "prices": {},
+     "probability": 0.87227414,
+     "result": "yes",
+     "side": "yes",
+     "ticker": "KXBTC15M-26DEC261930-30",
+     "time": 1798331340
+    },
+    {
+     "at_quote": {
+      "1000": 1260.83,
+      "250": 0
+     },
+     "limit": 0.12,
+     "prices": {
+      "1": 0.084,
+      "2": 0.071,
+      "3": 0.074,
+      "5": 0.048
+     },
+     "probability": 0.22507788,
+     "result": "no",
+     "side": "yes",
+     "ticker": "KXBTC15M-26DEC262045-45",
+     "time": 1798335840,
+     "volume": {
+      "1000": 10664.41,
+      "250": 2499.61
+     }
+    },
+    {
+     "limit": 0.64,
+     "prices": {},
+     "probability": 0.73442368,
+     "result": "no",
+     "side": "yes",
+     "ticker": "KXBTC15M-26DEC262230-30",
+     "time": 1798342140
+    },
+    {
+     "limit": 0.7,
+     "prices": {
+      "1": 0.69
+     },
+     "probability": 0.78816199,
+     "result": "yes",
+     "side": "no",
+     "ticker": "KXBTC15M-26DEC270015-15",
+     "time": 1798348440
+    },
+    {
+     "limit": 0.41,
+     "prices": {},
+     "probability": 0.48831776,
+     "result": "yes",
+     "side": "no",
+     "ticker": "KXBTC15M-26DEC270115-15",
+     "time": 1798352040
+    },
+    {
+     "limit": 0.78,
+     "prices": {
+      "1": 0.77,
+      "3": 0.76
+     },
+     "probability": 0.8894081,
+     "result": "yes",
+     "side": "yes",
+     "ticker": "KXBTC15M-26DEC270130-30",
+     "time": 1798352940
+    },
+    {
+     "limit": 0.47,
+     "prices": {},
+     "probability": 0.65809969,
+     "result": "no",
+     "side": "yes",
+     "ticker": "KXBTC15M-26DEC270230-30",
+     "time": 1798356540
+    },
+    {
+     "limit": 0.79,
+     "prices": {},
+     "probability": 0.95093458,
+     "result": "yes",
+     "side": "yes",
+     "ticker": "KXBTC15M-26DEC270315-15",
+     "time": 1798359240
+    },
+    {
+     "limit": 0.8,
+     "prices": {},
+     "probability": 0.9135514,
+     "result": "yes",
+     "side": "yes",
+     "ticker": "KXBTC15M-26DEC270345-45",
+     "time": 1798361040
+    },
+    {
+     "limit": 0.16,
+     "prices": {
+      "1": 0.12,
+      "2": 0.12,
+      "3": 0.16
+     },
+     "probability": 0.24376947,
+     "result": "no",
+     "side": "no",
+     "ticker": "KXBTC15M-26DEC270830-30",
+     "time": 1798378140
+    },
+    {
+     "limit": 0.88,
+     "prices": {},
+     "probability": 0.90809969,
+     "result": "no",
+     "side": "no",
+     "ticker": "KXBTC15M-26DEC271015-15",
+     "time": 1798384440
+    },
+    {
+     "at_quote": {
+      "1000": 964.9,
+      "250": 354.57
+     },
+     "limit": 0.36,
+     "prices": {
+      "1": 0.32,
+      "2": 0.31,
+      "3": 0.27,
+      "5": 0.23
+     },
+     "probability": 0.71417445,
+     "result": "no",
+     "side": "yes",
+     "ticker": "KXBTC15M-26DEC271200-00",
+     "time": 1798390740,
+     "volume": {
+      "1000": 5013.57,
+      "250": 761.17
+     }
+    },
+    {
+     "limit": 0.76,
+     "prices": {
+      "1": 0.25,
+      "2": 0.65
+     },
+     "probability": 0.93925234,
+     "result": "no",
+     "side": "yes",
+     "ticker": "KXBTC15M-26DEC271230-30",
+     "time": 1798392540
+    },
+    {
+     "limit": 0.5,
+     "prices": {},
+     "probability": 0.64797508,
+     "result": "yes",
+     "side": "yes",
+     "ticker": "KXBTC15M-26DEC271315-15",
+     "time": 1798395240
+    },
+    {
+     "at_quote": {
+      "1000": 458.61,
+      "250": 0
+     },
+     "limit": 0.11,
+     "prices": {
+      "2": 0.056,
+      "3": 0.041,
+      "5": 0.03
+     },
+     "probability": 0.22196262,
+     "result": "no",
+     "side": "yes",
+     "ticker": "KXBTC15M-26DEC271345-45",
+     "time": 1798397040,
+     "volume": {
+      "1000": 10853.06,
+      "250": 1685.69
+     }
+    }
+   ],
+   "usable": 58
   }
  },
  "version": "btc60-usd-v1"

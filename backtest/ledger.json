@@ -5478,6 +5478,97 @@
    "verdict": "Looks real",
    "status": "paper",
    "src": "btc5seller.py, backtest/btc5_avg.md"
+  },
+  {
+   "id": "copy_the_future_news_7_day_top_20_first_buy_per_bet_5_min_la",
+   "date": "2026-12-24",
+   "what": "Copy the future.news 7-day top 20, first buy per bet, 5 min late (bets before the list week)",
+   "tries": 12,
+   "bets": 1078,
+   "groups": 719,
+   "per100": -5.42,
+   "floor100": -17.4,
+   "verdict": "Behind, but could be bad luck",
+   "status": "dropped",
+   "src": "topwallets.py, backtest/topwallets.md"
+  },
+  {
+   "id": "copy_zaizoibele_s_live_soccer_buys_at_60_80c_1_min_late_1c_f",
+   "date": "2026-12-24",
+   "what": "Copy ZaiZoiBele's live soccer buys at 60-80c, 1 min late + 1c, fresh markets (rule written down first)",
+   "tries": 30,
+   "bets": 1230,
+   "groups": 888,
+   "per100": -1.03,
+   "floor100": -8.8,
+   "verdict": "Behind, but could be bad luck",
+   "status": "dropped",
+   "src": "topwallets.py, backtest/topwallets_prereg.md"
+  },
+  {
+   "id": "copy_all_of_zaizoibele_s_100_buys_1_min_late_1c_fresh_market",
+   "date": "2026-12-24",
+   "what": "Copy all of ZaiZoiBele's $100+ buys, 1 min late + 1c, fresh markets",
+   "tries": 30,
+   "bets": 5637,
+   "groups": 2628,
+   "per100": 0.44,
+   "floor100": -6.54,
+   "verdict": "Ahead, but could be luck",
+   "status": "dropped",
+   "src": "topwallets.py, backtest/topwallets.md"
+  },
+  {
+   "id": "combo_house_3_6_legs_only_tickets_of_100_11_24_dec_check",
+   "date": "2026-12-25",
+   "what": "Combo house, 3-6 legs, only tickets of $100+ (11-24 Dec check)",
+   "tries": 2,
+   "bets": 1335,
+   "groups": 14,
+   "per100": -3.74,
+   "floor100": -23.28,
+   "verdict": "Behind, but could be bad luck",
+   "status": "dropped",
+   "src": "combomiss.py"
+  },
+  {
+   "id": "ssrn_1_momentum_12_months_years_after_the_paper_300_costs",
+   "date": "2026-12-27",
+   "what": "SSRN 1 momentum 12 months, years after the paper, $300 costs",
+   "tries": 13,
+   "bets": 171,
+   "groups": 171,
+   "per100": -0.0,
+   "floor100": -2.44,
+   "verdict": "Behind, but could be bad luck",
+   "status": "dropped",
+   "src": "outside/ssrn.py"
+  },
+  {
+   "id": "ssrn_11_turn_of_the_month_indices_years_after_the_paper_300_",
+   "date": "2026-12-27",
+   "what": "SSRN 11 turn of the month, indices, years after the paper, $300 costs",
+   "tries": 13,
+   "bets": 219,
+   "groups": 219,
+   "per100": -0.14,
+   "floor100": -3.19,
+   "verdict": "Behind, but could be bad luck",
+   "status": "dropped",
+   "src": "outside/ssrn.py"
+  },
+  {
+   "id": "ssrn_13_dual_momentum_3_funds_over_cash_years_after_the_pape",
+   "date": "2026-12-27",
+   "what": "SSRN 13 dual momentum (3 funds), over cash, years after the paper",
+   "tries": 13,
+   "bets": 178,
+   "groups": 178,
+   "per100": 0.48,
+   "floor100": -2.26,
+   "verdict": "Ahead, but could be luck",
+   "status": "dropped",
+   "src": "outside/ssrn.py"
   }
  ]
 }

@@ -1,0 +1,52 @@
+name: metaculus
+# Forecasting bot for Metaculus' bot tournaments (metaculus/README.md). No bets; the only cost is the AI bill, capped in
+# metaculus/config.json. Needs the repo secrets METACULUS_TOKEN and ANTHROPIC_API_KEY.
+#
+# Going live (after a good test run): set "live": true in metaculus/config.json and add this trigger below "on:". It runs
+# after every watch run (about every 5 min), because GitHub's own timer only fires every few hours and a question can be
+# open for just 3 hours:
+#   workflow_run:
+#     workflows: [watch]
+#     types: [completed]
+on:
+  workflow_dispatch:
+    inputs:
+      what:
+        description: "list = show open questions (free); test = answer in the test area; run = the real tournaments"
+        type: choice
+        options: [list, test, run]
+        default: list
+      count:
+        description: "test: how many questions"
+        default: "2"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: metaculus
+  cancel-in-progress: false
+
+jobs:
+  forecast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r metaculus/requirements.txt
+      - run: python3 metaculus/selftest.py
+      - name: Forecast
+        env:
+          METACULUS_TOKEN: ${{ secrets.METACULUS_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          WHAT: ${{ inputs.what || 'run' }}
+          COUNT: ${{ inputs.count || '2' }}
+        run: |
+          git config user.name "poly-paper-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ "$WHAT" = "test" ]; then python3 -u metaculus/forecastbot.py test "$COUNT"; else python3 -u metaculus/forecastbot.py "$WHAT"; fi
