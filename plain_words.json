@@ -73,7 +73,7 @@
       "loses": "Bitcoin rockets (or crashes) to that price. Then the 80c is gone, about 4 wins' worth."
     },
     "soccer_draw": {
-      "say": "Bets on soccer games ending in a draw. In the history, draws happened a bit more often than their price said.",
+      "say": "Bets on soccer games ending in a draw. We thought draws were a bit too cheap. A new check on every game (24 Dec) says no, so this card is most likely running on luck.",
       "example": "Lazio vs Torino tomorrow. 'Will it be a draw?' costs 28c. The bot buys Yes. If it's a draw, it gets $1.00: a 72c win. If anyone wins, the 28c is lost.",
       "wins": "The game ends level. That's about 1 game in 4, but each win is big.",
       "loses": "Someone wins the game. It loses most bets, so expect long losing streaks."
@@ -178,6 +178,13 @@
       "wins": "The set winner goes on to win the match.",
       "loses": "The other player comes back. In the history the men's matches only broke even, so this one is here to compare with the women-only version.",
       "status": "New since 23 Nov, not tested live yet. It never pays more than the price it saw; if the price has moved up, it skips the bet. About 10 to 17 bets a day when the tours are playing, each done in about an hour."
+    },
+    "kball_late": {
+      "say": "Near the end of a basketball game, when one team has a lead that is hard to lose in the time left, it offers to buy that team a little cheaper and waits for someone who wants out early.",
+      "example": "A team leads by 11 points with 4 minutes left. Its price is about 97c. The bot offers 97c for one minute. If someone sells to it and the team wins, it gets $1.00: a 3c win.",
+      "wins": "Someone sells to it and the leading team holds on, as it nearly always does.",
+      "loses": "A big comeback: up to $25 gone, which takes about 30 won bets to earn back.",
+      "status": "New, not tested live yet. NBA and college games only, so it is quiet in summer. In the history it made about $2 a day on $300. A bad day cost about $45."
     },
     "pump_wait": {
       "say": "Every evening on Kalshi you can bet on tomorrow's average US pump price. Late at night, when the answer is nearly settled, it offers to buy the likely side a little cheaper and waits for someone who wants their money back early.",

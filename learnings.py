@@ -57,6 +57,8 @@ CANDIDATES = [
      "first look only: ahead, and ahead in most weeks (count weeks, not bets; no pass bar yet)"),
     ("pump_wait", "Waiting late in the evening on US pump price ladders, Kalshi (untested)", dt.date(2027, 2, 8),
      "first look only: ahead after 40 nights with a bet (count nights, not bets; no pass bar yet)"),
+    ("kball_late", "Late basketball bid, NBA and college, Kalshi (untested)", dt.date(2027, 2, 15),
+     "first look only: ahead after 100 games with a bet (no pass bar yet)"),
     ("arb", "Same question on Kalshi and Polymarket", DECISION_DAY, "pays out on 1 Jan"),
 ]
 KC_TARGET, KC_BAR, KC_START = 2500, 0.22, "2026-11-09T19:00"
