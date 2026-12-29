@@ -9718,6 +9718,91 @@
    "id": "KXCABLEAVE-26DEC05-27JAN|will-5-people-leave-the-trump-cabinet-by-december-31-2026",
    "reason": "Kalshi is any one departure since Dec 5; Polymarket is 5 people, with a different cabinet list.",
    "date": "2026-12-28"
+  },
+  {
+   "id": "KXPAHLAVIVISITA-27JUL01|will-reza-pahlavi-visit-iran-by-june-30-2027",
+   "reason": "Airport and embassy rules differ: stepping off a plane or an airport layover can count on Kalshi but not on Polymarket, an embassy-only visit the other way round.",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "KXENGAGEMENTSWEENEYBRUAN-26|scooter-braun-and-sydney-sweeney-engaged-in-2026",
+   "reason": "Kalshi ends before Dec 31, Polymarket includes Dec 31; Polymarket also counts a marriage.",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "KXMOVIEDELAY-27JUL01|will-shrek-5-be-delayed-20260721153901310",
+   "reason": "Kalshi: the release slips past Jun 30 2027; Polymarket: a later date officially announced by Jun 29. Different events.",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "KXWHRTOP5-27MAR20-CRI|will-costa-rica-be-top-5-in-the-world-happiness-report-2027",
+   "reason": "Ties differ: Kalshi pays $1/(number tied) on a shared rank, Polymarket breaks ties by score then alphabet; Polymarket says No if no report by Jun 30 2027.",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "KXBABELMANDEBWEEKLY-27JAN03-T185|will-185-ships-transit-the-bab-el-mandeb-strait-week-of-december-28",
+   "reason": "Kalshi needs strictly ABOVE the number, Polymarket AT LEAST it: an exact hit splits them.",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "KXSERIEATOP-27TOP4-LAZ|will-frosinone-finish-in-the-top-4-of-the-2026-27-serie-a-season",
+   "reason": "Different clubs: Lazio vs Frosinone.",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "KXPANAMAWEEKLY-27JAN03-T190|will-190-ships-transit-the-panama-canal-week-of-december-28",
+   "reason": "Kalshi needs strictly ABOVE the number, Polymarket AT LEAST it: an exact hit splits them.",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "KX2YRDIRHM-26DEC31H-T4.94|will-the-30-year-treasury-yield-dip-below-4pt95-before-2027",
+   "reason": "Different bonds and question: 2-year yield above 4.94% vs 30-year yield below 4.95%.",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "KXPANAMAWEEKLY-27JAN03-T185|will-185-ships-transit-the-panama-canal-week-of-december-28",
+   "reason": "Kalshi needs strictly ABOVE the number, Polymarket AT LEAST it: an exact hit splits them.",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "KXKRCPIYOY-26DEC30-T2.6|will-south-koreas-2026-annual-inflation-be-between-2pt4-and-2pt6",
+   "reason": "Different outcomes: above 2.6% vs between 2.4% and 2.6%.",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "KXARMOMINF-27JAN14-T1.4|will-argentinas-monthly-inflation-in-december-2026-be-between-1pt4-and-1pt6",
+   "reason": "Different outcomes: above 1.4% vs between 1.4% and 1.6%.",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "KXREDCROSSHQ-28-01APR27|red-cross-headquarters-sale-closes-by-march-31-2027",
+   "reason": "Buyer and title rules differ: Kalshi needs the Foundation or a wholly owned subsidiary, Polymarket also counts affiliates and others acting for it, and needs the federal government's sale to close.",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "KXHORMUZZERO-28JAN01-B270101|will-6-ships-transit-the-strait-of-hormuz-on-any-day-week-of-december-28",
+   "reason": "Different questions: a zero-ship day before Jan 1 vs a day with 6+ ships that week.",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "KXHORMUZWEEKLY-27JAN03-T18|will-18-ships-transit-the-strait-of-hormuz-week-of-december-28",
+   "reason": "Kalshi needs strictly ABOVE the number, Polymarket AT LEAST it: an exact hit splits them.",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "KXHORMUZWEEKLY-27JAN03-T14|will-14-ships-transit-the-strait-of-hormuz-week-of-december-28",
+   "reason": "Kalshi needs strictly ABOVE the number, Polymarket AT LEAST it: an exact hit splits them.",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "KXUSAIRANAGREEMENT-27-27JUL|us-russia-nuclear-deal-by-june-30-2027",
+   "reason": "Different deals: US-Iran vs US-Russia.",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "KXCLAUDE-CLAUDE6-27JUN30|claude-6-released-by-june-30-2027",
+   "reason": "Kalshi ends before Jun 30, Polymarket includes Jun 30; beta and waitlist rules differ too.",
+   "date": "2026-12-29"
   }
  ],
  "rejected_events": [
@@ -10055,6 +10140,21 @@
    "event": "KXTRUTHSOCIAL-27JAN02",
    "reason": "Different weeks (Kalshi 27 Dec-2 Jan ET midnights, Polymarket noon to noon on other days) and different counters (Roll Call vs xtracker).",
    "date": "2026-12-28"
+  },
+  {
+   "event": "KXBABELMANDEBWEEKLY-27JAN03",
+   "reason": "Kalshi needs strictly ABOVE the number, Polymarket AT LEAST it: an exact hit splits them.",
+   "date": "2026-12-29"
+  },
+  {
+   "event": "KXHORMUZWEEKLY-27JAN03",
+   "reason": "Kalshi needs strictly ABOVE the number, Polymarket AT LEAST it: an exact hit splits them.",
+   "date": "2026-12-29"
+  },
+  {
+   "event": "KXPANAMAWEEKLY-27JAN03",
+   "reason": "Kalshi needs strictly ABOVE the number, Polymarket AT LEAST it: an exact hit splits them.",
+   "date": "2026-12-29"
   }
  ]
 }
