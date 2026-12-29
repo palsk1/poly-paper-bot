@@ -3069,12 +3069,14 @@ def kmaker_jump_z(series, z, zu, minutes=10):
 _kmaker_kidx = {}
 
 
-def kmaker_kz(event_ticker, strike, minutes_left, side, fix=1.5):
+def kmaker_kz(event_ticker, strike, minutes_left, side, fix=1.5, jump_minutes=0):
     """kc_maker_safe's check on Kalshi's OWN settle number instead of Binance (kc_maker_safe_kprice, 19 Nov, Jan:
     "make a paper twin no matter the result"). GET /live_data/events/{event} (public, no key) gives the CF
     Benchmarks 60-second average Kalshi settles on, one value a second for the last hour. Same formula as
     kmaker_z: last hour's 1-minute moves, scaled to the minutes left, times sqrt(1.5) because a 60-second average
-    moves only about 2/3 as much per minute as the raw price. Rule fixed before the re-test (kdocs.zk_minute)."""
+    moves only about 2/3 as much per minute as the raw price. Rule fixed before the re-test (kdocs.zk_minute).
+    jump_minutes: a usual move is then the larger of the last hour's and the last that-many minutes' (paper card
+    kc_maker_fxmetal_jump, 29 Dec, Jan's ask, backtest/fxjump.md), so it can only make the cushion smaller."""
     if not event_ticker or not strike:
         return None
     if event_ticker not in _kmaker_kidx:
@@ -3092,16 +3094,19 @@ def kmaker_kz(event_ticker, strike, minutes_left, side, fix=1.5):
     last = max(kv)
     px = kv[last]
     t0 = last - last % 60
-    rets = []
+    rets, short = [], []
     for i in range(60):
         a, b = kv.get(t0 - 60 * (i + 1)), kv.get(t0 - 60 * i)
         if a and b:
             rets.append(math.log(b / a))
-    if len(rets) < 30 or not px:
+            if i < jump_minutes:
+                short.append(rets[-1])
+    if len(rets) < 30 or not px or len(short) < jump_minutes / 2:
         return None
     # fix: the crypto windows settle on a 60-second average (1.5); the non-crypto ones (kc_maker_fxmetal, 28 Nov,
     # backtest/k15x.md) settle on one price at the close, so their rule passes kalshi_z_fix 1.0
-    sd = math.sqrt(sum(r * r for r in rets) / len(rets)) * math.sqrt(fix) * px * math.sqrt(max(minutes_left, 0.5))
+    usual = max(math.sqrt(sum(r * r for r in v) / len(v)) for v in (rets, short) if v)
+    sd = usual * math.sqrt(fix) * px * math.sqrt(max(minutes_left, 0.5))
     if sd <= 0:
         return None
     z = (px - strike) / sd
@@ -3318,7 +3323,7 @@ def kmaker_place(tracks, names):
                 zk = None
                 if r.get("min_kalshi_z") is not None:   # the check on Kalshi's own number (kc_maker_safe_kprice)
                     zk = kmaker_kz(m.get("event_ticker"), fnum(m.get("floor_strike"), None), left, side,
-                                   fix=r.get("kalshi_z_fix", 1.5))
+                                   fix=r.get("kalshi_z_fix", 1.5), jump_minutes=r.get("kalshi_jump_minutes", 0))
                     if zk is None or zk < r["min_kalshi_z"]:
                         tr.setdefault("last_check", {})[series] = {"ts": iso(), "left": round(left, 1), "side": side,
                                                                    "bid": bid, "ask": ask, "placed": False,
@@ -3537,6 +3542,7 @@ KMAKER_FAST = {"kc_maker_fxmetal": os.path.join(STATE, "kfx_fast", "pending.json
                "kc_maker_oil_26": os.path.join(STATE, "kfx_fast", "pending_oil26.json"),   # 7 Dec, Jan: twin at 2.6, backtest/oilskip.md
                "kc_maker_fxmetal_nosmall": os.path.join(STATE, "kfx_fast", "pending_nosmall.json"),
                "kc_maker_fxmetal_core": os.path.join(STATE, "kfx_fast", "pending_core.json"),   # 11 Dec, Jan: both cuts, backtest/fxcompare.md
+               "kc_maker_fxmetal_jump": os.path.join(STATE, "kfx_fast", "pending_fxjump.json"),   # 29 Dec, Jan's ask, backtest/fxjump.md
                "kc_take_natgas": os.path.join(STATE, "kfx_fast", "pending_natgas.json"),
                # 7 Dec, Jan: "Build both paper cards" (hourly temperature rounds, backtest/wxhour.md)
                "kc_maker_temp": os.path.join(STATE, "kfx_fast", "pending_temp.json"),

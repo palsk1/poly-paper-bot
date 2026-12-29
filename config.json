@@ -75,6 +75,14 @@
       "rules": "kc_maker_fxmetal_core",
       "fast_only": true
     },
+    "kc_maker_fxmetal_jump": {
+      "label": "kc_maker_fxmetal_core with a safety bar that notices when the price has just started jumping (29 Dec, Jan's ask, the fx twin of kc_maker_jump): the same bid on the 5 currency pairs, gold and silver, 95c+, 5.5 to 1.5 minutes left, $10, looks every 15 seconds, cushion 2.3 on Kalshi's own number, but a 'usual move' is the bigger of the last 10 minutes' and the last hour's (core uses only the last hour). The bar stays at 2.3: with kc_maker_jump's lower 1.8 the old rounds made less money than core. Old rounds 24 Sep-18 Dec: about the same money as core with 35 lost bids instead of 62 (backtest/fxjump.md). Found by looking. $100 paper",
+      "start_cash": 100,
+      "refill": true,
+      "source": "kmaker",
+      "rules": "kc_maker_fxmetal_jump",
+      "fast_only": true
+    },
     "kc_take_natgas": {
       "label": "Natural gas, buy now (7 Dec, Jan: 'All three'): Kalshi's 15-minute natural gas rounds. From 6 minutes to 1 minute before the end, when the winning side's best bid is 85c or more and Kalshi's own number is 1.5+ usual moves past the start price, it BUYS about $10 from the sellers really in the book (at most 99c, at most 1c above the cheapest seller) and pays Kalshi's fee. No waiting in line, so every bet is filled. Looks every 15 seconds (fast loop only). History: 2,617 bets, 78 lost, +$2.88 a day at $10; on the fresh half +$2.10 a day, 'Ahead, but could be luck', found by looking through 840 settings (backtest/kstocks.md). $100 paper",
       "start_cash": 100,
@@ -1454,6 +1462,11 @@
       "inherit": "kc_maker_fxmetal_nosmall",
       "why": "11 Dec, Jan: 'Do a new card with that rule' (backtest/fxcompare.md). kc_maker_fxmetal_nosmall's coins plus kc_maker_fxmetal_nolast's 1.5-minute stop; the other fx cards are untouched. Found by looking. Paper only. Claude's track, rule changes reported.",
       "min_minutes_left": 1.5
+    },
+    "kc_maker_fxmetal_jump": {
+      "inherit": "kc_maker_fxmetal_core",
+      "why": "29 Dec, Jan asked for kc_maker_jump's idea on fx and metals (backtest/fxjump.md). kc_maker_fxmetal_core with one change: a usual move is the larger of the last 10 minutes' and the last hour's. The other fx cards and the live fx bot are untouched. Found by looking (16 versions). Paper only. Claude's track, rule changes reported.",
+      "kalshi_jump_minutes": 10
     },
     "kc_maker_fxmetal_nosmall": {
       "inherit": "kc_maker_fxmetal",
