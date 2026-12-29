@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-29T11:44:08Z",
- "last_window": "2026-12-29T11:45:00Z",
- "looks": 53670,
+ "last_look": "2026-12-29T11:59:07Z",
+ "last_window": "2026-12-29T12:00:00Z",
+ "looks": 53695,
  "orders": {
   "KXAUDUSD15M-26DEC290430-30": {
    "ask": 0.98,
@@ -129,27 +129,6 @@
    "ticker": "KXGBPUSD15M-26DEC290645-30",
    "title": "GBP/USD price up in next 15 mins? (Target price: 1.27954)"
   },
-  "KXGOLD15M-26DEC290400-00": {
-   "ask": 0.997,
-   "bid": 0.996,
-   "close": "2026-12-29T09:00:00Z",
-   "cost": 9.96,
-   "fast": true,
-   "front": false,
-   "kalshi_z": 2.48,
-   "minutes_left": 3.57,
-   "outcome": "no",
-   "placed": "2026-12-29T08:56:56Z",
-   "price": 0.996,
-   "queue": 7670.27,
-   "series": "KXGOLD15M",
-   "shares": 10,
-   "side": "no",
-   "spot_z": null,
-   "strike": 3621.28,
-   "ticker": "KXGOLD15M-26DEC290400-00",
-   "title": "Gold price up in next 15 mins? (Target Price: $3,621.28)"
-  },
   "KXGOLD15M-26DEC290445-45": {
    "ask": 0.993,
    "bid": 0.992,
@@ -234,26 +213,26 @@
    "ticker": "KXGOLD15M-26DEC290545-45",
    "title": "Gold price up in next 15 mins? (Target Price: $3,600.93)"
   },
-  "KXSILVER15M-26DEC290400-00": {
+  "KXGOLD15M-26DEC290700-00": {
    "ask": 0.998,
    "bid": 0.997,
-   "close": "2026-12-29T09:00:00Z",
+   "close": "2026-12-29T12:00:00Z",
    "cost": 9.97,
    "fast": true,
    "front": false,
-   "kalshi_z": 2.7,
-   "minutes_left": 3.57,
+   "kalshi_z": 3.33,
+   "minutes_left": 5.49,
    "outcome": "no",
-   "placed": "2026-12-29T08:56:58Z",
+   "placed": "2026-12-29T11:55:01Z",
    "price": 0.997,
-   "queue": 2149.7,
-   "series": "KXSILVER15M",
+   "queue": 6189.3,
+   "series": "KXGOLD15M",
    "shares": 10,
    "side": "no",
    "spot_z": null,
-   "strike": 42.9,
-   "ticker": "KXSILVER15M-26DEC290400-00",
-   "title": "Silver price up in next 15 mins? (Target Price: $42.900)"
+   "strike": 3595.1,
+   "ticker": "KXGOLD15M-26DEC290700-00",
+   "title": "Gold price up in next 15 mins? (Target Price: $3,595.10)"
   },
   "KXSILVER15M-26DEC290445-45": {
    "ask": 0.998,
@@ -317,6 +296,48 @@
    "strike": 42.45,
    "ticker": "KXSILVER15M-26DEC290645-45",
    "title": "Silver price up in next 15 mins? (Target Price: $42.450)"
+  },
+  "KXSILVER15M-26DEC290700-00": {
+   "ask": 0.998,
+   "bid": 0.997,
+   "close": "2026-12-29T12:00:00Z",
+   "cost": 9.97,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 3.72,
+   "minutes_left": 5.49,
+   "outcome": "no",
+   "placed": "2026-12-29T11:55:01Z",
+   "price": 0.997,
+   "queue": 2157.3,
+   "series": "KXSILVER15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 42.61,
+   "ticker": "KXSILVER15M-26DEC290700-00",
+   "title": "Silver price up in next 15 mins? (Target Price: $42.610)"
+  },
+  "KXUSDCAD15M-26DEC290700-30": {
+   "ask": 0.99,
+   "bid": 0.98,
+   "close": "2026-12-29T12:00:00Z",
+   "cost": 9.8,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.42,
+   "minutes_left": 3.64,
+   "outcome": "yes",
+   "placed": "2026-12-29T11:56:30Z",
+   "price": 0.98,
+   "queue": 711.44,
+   "series": "KXUSDCAD15M",
+   "shares": 10,
+   "side": "yes",
+   "spot_z": null,
+   "strike": 1.4365,
+   "ticker": "KXUSDCAD15M-26DEC290700-30",
+   "title": "USD/CAD price up in next 15 mins? (Target price: 1.43650)"
   },
   "KXUSDJPY15M-26DEC290515-30": {
    "ask": 0.99,
@@ -401,6 +422,27 @@
    "strike": 162.701,
    "ticker": "KXUSDJPY15M-26DEC290645-30",
    "title": "USD/JPY price up in next 15 mins? (Target price: 162.701)"
+  },
+  "KXUSDJPY15M-26DEC290700-30": {
+   "ask": 0.99,
+   "bid": 0.97,
+   "close": "2026-12-29T12:00:00Z",
+   "cost": 9.8,
+   "fast": true,
+   "front": true,
+   "kalshi_z": 2.37,
+   "minutes_left": 4.85,
+   "outcome": "yes",
+   "placed": "2026-12-29T11:55:19Z",
+   "price": 0.98,
+   "queue": 0,
+   "series": "KXUSDJPY15M",
+   "shares": 10,
+   "side": "yes",
+   "spot_z": null,
+   "strike": 162.737,
+   "ticker": "KXUSDJPY15M-26DEC290700-30",
+   "title": "USD/JPY price up in next 15 mins? (Target price: 162.737)"
   }
  }
 }
