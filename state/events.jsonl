@@ -175228,3 +175228,4 @@
 {"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXANTHROPICRESCIND-26JUN-27JAN01", "track": "kalshi_patient", "ts": "2026-12-29T03:47:31Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXPALLADIUMH-26DEC2823-T950.49", "track": "kalshi_patient", "ts": "2026-12-29T03:47:31Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXRAINPVDM-26DEC-12", "track": "kalshi_patient", "ts": "2026-12-29T03:47:31Z", "type": "kpatient_order"}
+{"minutes_left": 8.17, "price": 0.985, "queue": 52.0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-26DEC282300-00", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-29T03:51:51Z", "type": "kmaker_order"}
