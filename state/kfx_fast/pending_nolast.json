@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-29T22:29:28Z",
- "last_window": "2026-12-29T22:30:00Z",
- "looks": 70893,
+ "last_look": "2026-12-29T22:44:08Z",
+ "last_window": "2026-12-29T22:45:00Z",
+ "looks": 70919,
  "orders": {
   "KXAUDUSD15M-26DEC291515-30": {
    "ask": 0.98,
@@ -107,27 +107,6 @@
    "strike": 5.43723,
    "ticker": "KXCOPPER15M-26DEC291700-00",
    "title": "Copper price up in next 15 mins? (Target Price: $5.43723)"
-  },
-  "KXEURUSD15M-26DEC291445-30": {
-   "ask": 0.99,
-   "bid": 0.98,
-   "close": "2026-12-29T19:45:00Z",
-   "cost": 9.8,
-   "fast": true,
-   "front": false,
-   "kalshi_z": 2.82,
-   "minutes_left": 4.7,
-   "outcome": "no",
-   "placed": "2026-12-29T19:40:33Z",
-   "price": 0.98,
-   "queue": 153.54,
-   "series": "KXEURUSD15M",
-   "shares": 10,
-   "side": "no",
-   "spot_z": null,
-   "strike": 1.0627,
-   "ticker": "KXEURUSD15M-26DEC291445-30",
-   "title": "EUR/USD price up in next 15 mins? (Target price: 1.06270)"
   },
   "KXEURUSD15M-26DEC291600-30": {
    "ask": 0.99,
@@ -444,26 +423,26 @@
    "ticker": "KXUSDCAD15M-26DEC291715-30",
    "title": "USD/CAD price up in next 15 mins? (Target price: 1.44095)"
   },
-  "KXUSDJPY15M-26DEC291445-30": {
+  "KXUSDCAD15M-26DEC291745-30": {
    "ask": 0.99,
    "bid": 0.98,
-   "close": "2026-12-29T19:45:00Z",
+   "close": "2026-12-29T22:45:00Z",
    "cost": 9.8,
    "fast": true,
    "front": false,
-   "kalshi_z": 2.39,
-   "minutes_left": 2.63,
+   "kalshi_z": 2.9,
+   "minutes_left": 2.04,
    "outcome": "yes",
-   "placed": "2026-12-29T19:43:07Z",
+   "placed": "2026-12-29T22:43:34Z",
    "price": 0.98,
-   "queue": 162.53,
-   "series": "KXUSDJPY15M",
+   "queue": 168.15,
+   "series": "KXUSDCAD15M",
    "shares": 10,
    "side": "yes",
    "spot_z": null,
-   "strike": 162.718,
-   "ticker": "KXUSDJPY15M-26DEC291445-30",
-   "title": "USD/JPY price up in next 15 mins? (Target price: 162.718)"
+   "strike": 1.44045,
+   "ticker": "KXUSDCAD15M-26DEC291745-30",
+   "title": "USD/CAD price up in next 15 mins? (Target price: 1.44045)"
   },
   "KXUSDJPY15M-26DEC291600-30": {
    "ask": 0.98,
