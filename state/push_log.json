@@ -148,22 +148,10 @@
   "2026-12-29": {
    "failed": 0,
    "muted": 107,
-   "sent": 11
+   "sent": 13
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[kc_maker_mid_fast] FLIP: a late favorite lost ($-9.66)",
-   "track": "kc_maker_mid_fast",
-   "ts": "2026-12-16T16:52:22Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker] FLIP: a late favorite lost ($-9.97)",
-   "track": "kc_maker",
-   "ts": "2026-12-17T00:31:51Z"
-  },
   {
    "result": "sent",
    "title": "[kc_maker] FLIP: a late favorite lost ($-9.91)",
@@ -1351,6 +1339,18 @@
    "title": "[kc_maker_mid_fast] FLIP: a late favorite lost ($-9.63)",
    "track": "kc_maker_mid_fast",
    "ts": "2026-12-29T08:18:43Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_fxmetal] FLIP: a late favorite lost ($-9.70)",
+   "track": "kc_maker_fxmetal",
+   "ts": "2026-12-29T21:32:34Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_fxmetal_nolast] FLIP: a late favorite lost ($-9.70)",
+   "track": "kc_maker_fxmetal_nolast",
+   "ts": "2026-12-29T21:32:34Z"
   }
  ]
 }
