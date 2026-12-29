@@ -10,7 +10,9 @@ and kc_maker_safe_usd_10m_fast (Jan, 8 Dec: kc_maker_safe_usd_10m's rule, 90c+ f
 and kc_maker_mid_10m_fast (Jan, 8 Dec: kc_maker_mid_fast's 1.5 bar with the same 90c, 10-minute window); with them
 the loop's looking stretch starts 10 minutes before each close instead of 5.5; every card still checks its own window).
 and kc_maker_jump (Jan, 24 Dec: the real bot's bid with the cushion measured on the jumpier of the last 10 minutes and
-the last hour, bar 1.8, backtest/kjump.md).
+the last hour, bar 1.8, backtest/kjump.md)
+and kc_maker_fx_hold (29 Dec, Jan asked for "earns more, loses less": currency pairs, the cushion must have held for
+30 seconds, backtest/fxhold.md)
 and kball_late (Jan, 25 Dec: the late basketball bid, kball.py), which has its own clock: a thread that runs the whole time.
 All ride in the same job, each with its own file and its own thread, so nothing new runs on GitHub.
 

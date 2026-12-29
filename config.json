@@ -75,6 +75,14 @@
       "rules": "kc_maker_fxmetal_core",
       "fast_only": true
     },
+    "kc_maker_fx_hold": {
+      "label": "The fx bid that waits 30 seconds (29 Dec, Jan: 'Hitta någon strategi där vi helt enkelt tjänar mer och förlorar mindre'): the five currency pairs only, 6 to 1.5 minutes left, 1c in front of the best bid on the winning side, 85c+, $10, looks every 15 seconds. The cushion on Kalshi's own number must be 2.3 (2.6 when the best bid is 98c+) now AND 15 and 30 seconds ago, and a usual move is the bigger of the last hour's and the last 4 hours'. Old rounds 24 Sep-18 Dec: +$261 with 16 lost, against +$79 with 83 lost for kc_maker_fxmetal_core's rule; rounds nobody had looked at, 19-29 Dec: +$20.53 with 0 lost, against -$56 with 14 lost (backtest/fxhold.md). Compare with kc_maker_fxmetal_core's currency bets on the same days. $100 paper",
+      "start_cash": 100,
+      "refill": true,
+      "source": "kmaker",
+      "rules": "kc_maker_fx_hold",
+      "fast_only": true
+    },
     "kc_take_natgas": {
       "label": "Natural gas, buy now (7 Dec, Jan: 'All three'): Kalshi's 15-minute natural gas rounds. From 6 minutes to 1 minute before the end, when the winning side's best bid is 85c or more and Kalshi's own number is 1.5+ usual moves past the start price, it BUYS about $10 from the sellers really in the book (at most 99c, at most 1c above the cheapest seller) and pays Kalshi's fee. No waiting in line, so every bet is filled. Looks every 15 seconds (fast loop only). History: 2,617 bets, 78 lost, +$2.88 a day at $10; on the fresh half +$2.10 a day, 'Ahead, but could be luck', found by looking through 840 settings (backtest/kstocks.md). $100 paper",
       "start_cash": 100,
@@ -1460,6 +1468,23 @@
       "inherit": "kc_maker_fxmetal_nosmall",
       "why": "11 Dec, Jan: 'Do a new card with that rule' (backtest/fxcompare.md). kc_maker_fxmetal_nosmall's coins plus kc_maker_fxmetal_nolast's 1.5-minute stop; the other fx cards are untouched. Found by looking. Paper only. Claude's track, rule changes reported.",
       "min_minutes_left": 1.5
+    },
+    "kc_maker_fx_hold": {
+      "inherit": "kc_maker_fxmetal_core",
+      "why": "29 Dec, Jan asked for a strategy that earns more and loses less (backtest/fxhold.md). Rule written down before the rounds from 19 Dec were read, then passed on them. Gold and silver left out: they earned less with it. The other fx cards and the live fx bot are untouched. Paper only. Claude's track, rule changes reported.",
+      "series": [
+        "KXEURUSD15M",
+        "KXGBPUSD15M",
+        "KXUSDJPY15M",
+        "KXUSDCAD15M",
+        "KXAUDUSD15M"
+      ],
+      "max_minutes_left": 6,
+      "level": 0.85,
+      "min_kalshi_z": 2.3,
+      "min_kalshi_z_98": 2.6,
+      "kalshi_slow_hours": 4,
+      "kalshi_hold_s": 30
     },
     "kc_maker_fxmetal_nosmall": {
       "inherit": "kc_maker_fxmetal",

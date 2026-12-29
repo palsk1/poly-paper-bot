@@ -5569,6 +5569,32 @@
    "verdict": "Ahead, but could be luck",
    "status": "dropped",
    "src": "outside/ssrn.py"
+  },
+  {
+   "id": "fx_pairs_bid_cushion_held_30_s_last_4_hours_85c_old_rounds",
+   "date": "2026-12-29",
+   "what": "fx pairs bid, cushion held 30 s + last 4 hours + 85c+ (old rounds)",
+   "tries": 1150,
+   "bets": 1948,
+   "groups": 1402,
+   "per100": 1.39,
+   "floor100": 0.44,
+   "verdict": "Looks real",
+   "status": "open",
+   "src": "fxhold.py, backtest/fxhold.md"
+  },
+  {
+   "id": "fx_pairs_bid_cushion_held_30_s_last_4_hours_85c_fresh_rounds",
+   "date": "2026-12-29",
+   "what": "fx pairs bid, cushion held 30 s + last 4 hours + 85c+ (fresh rounds)",
+   "tries": 1,
+   "bets": 104,
+   "groups": 83,
+   "per100": 2.15,
+   "floor100": -0.18,
+   "verdict": "Ahead, but could be luck",
+   "status": "open",
+   "src": "fxhold.py, backtest/fxhold.md"
   }
  ]
 }

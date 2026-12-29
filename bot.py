@@ -3069,20 +3069,53 @@ def kmaker_jump_z(series, z, zu, minutes=10):
 _kmaker_kidx = {}
 
 
-def kmaker_kz(event_ticker, strike, minutes_left, side, fix=1.5):
+_kmaker_kmin = {}     # event -> Kalshi's number by the minute in the hour before that round closed (never changes)
+
+
+def kmaker_kfeed(event_ticker):
+    """GET /live_data/events/{event} (public, no key): Kalshi's own settle number, one value a second, last hour."""
+    res = kalshi_get(f"/live_data/events/{urllib.parse.quote(event_ticker)}")
+    ts = (((res or {}).get("live_data") or {}).get("details") or {}).get("timeseries") or []
+    return {int(fnum(p.get("t"))) // 1000: fnum(p.get("v"), None) for p in ts if p.get("v") is not None}
+
+
+def kmaker_earlier(event_ticker, hours):
+    """Kalshi's number by the minute for the hours before the last one, from the rounds that closed 1, 2, 3... hours
+    earlier (KXEURUSD15M-26DEC282130 is named after its New York closing time). A round that never ran is skipped."""
+    out = {}
+    try:
+        name, stamp = event_ticker.rsplit("-", 1)
+        end = dt.datetime.strptime(stamp, "%y%b%d%H%M")
+    except ValueError:
+        return out
+    for h in range(1, hours + 1):        # one more than asked: the oldest must reach that far back from now, not from the close
+        ev = f"{name}-{(end - dt.timedelta(hours=h)).strftime('%y%b%d%H%M').upper()}"
+        if ev not in _kmaker_kmin:
+            try:
+                _kmaker_kmin[ev] = {k: v for k, v in kmaker_kfeed(ev).items() if k % 60 == 0 and v}
+            except Exception as e:
+                print(f"kalshi live_data failed for {ev}: {e}")
+                continue                     # asked again at the next look
+        out.update(_kmaker_kmin[ev])
+    while len(_kmaker_kmin) > 400:
+        _kmaker_kmin.pop(next(iter(_kmaker_kmin)))
+    return out
+
+
+def kmaker_kz(event_ticker, strike, minutes_left, side, fix=1.5, slow_hours=1, hold_s=0):
     """kc_maker_safe's check on Kalshi's OWN settle number instead of Binance (kc_maker_safe_kprice, 19 Nov, Jan:
-    "make a paper twin no matter the result"). GET /live_data/events/{event} (public, no key) gives the CF
-    Benchmarks 60-second average Kalshi settles on, one value a second for the last hour. Same formula as
-    kmaker_z: last hour's 1-minute moves, scaled to the minutes left, times sqrt(1.5) because a 60-second average
-    moves only about 2/3 as much per minute as the raw price. Rule fixed before the re-test (kdocs.zk_minute)."""
+    "make a paper twin no matter the result"). The feed gives the CF Benchmarks 60-second average Kalshi settles on,
+    one value a second for the last hour. Same formula as kmaker_z: last hour's 1-minute moves, scaled to the minutes
+    left, times sqrt(1.5) because a 60-second average moves only about 2/3 as much per minute as the raw price. Rule
+    fixed before the re-test (kdocs.zk_minute).
+    Paper card kc_maker_fx_hold (29 Dec, backtest/fxhold.md): slow_hours = a usual move is the larger of the last
+    hour's and the last that-many hours'; hold_s = the answer is the SMALLEST cushion now and at every 15 seconds back
+    to hold_s ago, so a price that has only just jumped past the bar doesn't count. Both only make it smaller."""
     if not event_ticker or not strike:
         return None
     if event_ticker not in _kmaker_kidx:
         try:
-            res = kalshi_get(f"/live_data/events/{urllib.parse.quote(event_ticker)}")
-            ts = (((res or {}).get("live_data") or {}).get("details") or {}).get("timeseries") or []
-            kv = {int(fnum(p.get("t"))) // 1000: fnum(p.get("v"), None) for p in ts if p.get("v") is not None}
-            _kmaker_kidx[event_ticker] = kv or None
+            _kmaker_kidx[event_ticker] = kmaker_kfeed(event_ticker) or None
         except Exception as e:
             print(f"kalshi live_data failed for {event_ticker}: {e}")
             _kmaker_kidx[event_ticker] = None
@@ -3090,22 +3123,26 @@ def kmaker_kz(event_ticker, strike, minutes_left, side, fix=1.5):
     if not kv:
         return None
     last = max(kv)
-    px = kv[last]
     t0 = last - last % 60
-    rets = []
-    for i in range(60):
-        a, b = kv.get(t0 - 60 * (i + 1)), kv.get(t0 - 60 * i)
-        if a and b:
-            rets.append(math.log(b / a))
-    if len(rets) < 30 or not px:
+
+    def usual(mins, n):
+        rets = [math.log(b / a) for a, b in ((mins.get(t0 - 60 * (i + 1)), mins.get(t0 - 60 * i)) for i in range(n)) if a and b]
+        return math.sqrt(sum(r * r for r in rets) / len(rets)) if len(rets) >= n / 2 else None
+
+    move = usual(kv, 60)
+    if not move or not kv[last]:
         return None
-    # fix: the crypto windows settle on a 60-second average (1.5); the non-crypto ones (kc_maker_fxmetal, 28 Nov,
-    # backtest/k15x.md) settle on one price at the close, so their rule passes kalshi_z_fix 1.0
-    sd = math.sqrt(sum(r * r for r in rets) / len(rets)) * math.sqrt(fix) * px * math.sqrt(max(minutes_left, 0.5))
-    if sd <= 0:
-        return None
-    z = (px - strike) / sd
-    return z if side == "yes" else -z
+    if slow_hours > 1:
+        move = max(move, usual({**kmaker_earlier(event_ticker, slow_hours), **kv}, 60 * slow_hours) or 0)
+    zs = []
+    for back in range(0, hold_s + 1, 15):
+        px = kv.get(last - back) or kv.get(last - back - 1)
+        if not px:
+            return None
+        # fix: the crypto windows settle on a 60-second average (1.5); the non-crypto ones (kc_maker_fxmetal, 28 Nov,
+        # backtest/k15x.md) settle on one price at the close, so their rule passes kalshi_z_fix 1.0
+        zs.append((px - strike) / (move * math.sqrt(fix) * px * math.sqrt(max(minutes_left + back / 60, 0.5))))
+    return min(z if side == "yes" else -z for z in zs)
 
 
 KMAKER_WX_CITY = {"KXTEMPNYCHS": "nyc", "KXTEMPMIAH": "miami", "KXTEMPLAXHS": "la-coastal", "KXTEMPCHIHS": "chicago"}
@@ -3318,8 +3355,10 @@ def kmaker_place(tracks, names):
                 zk = None
                 if r.get("min_kalshi_z") is not None:   # the check on Kalshi's own number (kc_maker_safe_kprice)
                     zk = kmaker_kz(m.get("event_ticker"), fnum(m.get("floor_strike"), None), left, side,
-                                   fix=r.get("kalshi_z_fix", 1.5))
-                    if zk is None or zk < r["min_kalshi_z"]:
+                                   fix=r.get("kalshi_z_fix", 1.5), slow_hours=r.get("kalshi_slow_hours", 1),
+                                   hold_s=r.get("kalshi_hold_s", 0))
+                    # a dearer bid can ask for a bigger cushion (kc_maker_fx_hold: 2.6 when the best bid is 98c+)
+                    if zk is None or zk < (r.get("min_kalshi_z_98", r["min_kalshi_z"]) if bid >= 0.98 - EPS else r["min_kalshi_z"]):
                         tr.setdefault("last_check", {})[series] = {"ts": iso(), "left": round(left, 1), "side": side,
                                                                    "bid": bid, "ask": ask, "placed": False,
                                                                    "z_kalshi": None if zk is None else round(zk, 2)}
@@ -3537,6 +3576,7 @@ KMAKER_FAST = {"kc_maker_fxmetal": os.path.join(STATE, "kfx_fast", "pending.json
                "kc_maker_oil_26": os.path.join(STATE, "kfx_fast", "pending_oil26.json"),   # 7 Dec, Jan: twin at 2.6, backtest/oilskip.md
                "kc_maker_fxmetal_nosmall": os.path.join(STATE, "kfx_fast", "pending_nosmall.json"),
                "kc_maker_fxmetal_core": os.path.join(STATE, "kfx_fast", "pending_core.json"),   # 11 Dec, Jan: both cuts, backtest/fxcompare.md
+               "kc_maker_fx_hold": os.path.join(STATE, "kfx_fast", "pending_fxhold.json"),   # 29 Dec, backtest/fxhold.md
                "kc_take_natgas": os.path.join(STATE, "kfx_fast", "pending_natgas.json"),
                # 7 Dec, Jan: "Build both paper cards" (hourly temperature rounds, backtest/wxhour.md)
                "kc_maker_temp": os.path.join(STATE, "kfx_fast", "pending_temp.json"),
