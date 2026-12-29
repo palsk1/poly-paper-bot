@@ -175381,3 +175381,7 @@
 {"kind": "other", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXFRAGRANCE-27-100", "track": "kalshi_patient", "ts": "2026-12-29T04:48:11Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXFEDGOVNOM-27-LLOG", "track": "kalshi_patient", "ts": "2026-12-29T04:48:11Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXUST10AM-26DEC31-T5.16", "track": "kalshi_patient", "ts": "2026-12-29T04:48:11Z", "type": "kpatient_order"}
+{"outcome": "Over", "pnl": -2.6624, "price": 0.0, "reason": "resolved", "title": "Warriors vs. Suns: O/U 219.5", "token": "685003718795319667704557989531423588791449281145755495810388522928078585856", "track": "w_rabbitfoot1", "ts": "2026-12-29T04:55:41Z", "type": "paper_close"}
+{"outcome": "Over", "pnl": -2.6624, "price": 0.0, "reason": "resolved", "title": "Warriors vs. Suns: O/U 219.5", "token": "685003718795319667704557989531423588791449281145755495810388522928078585856", "track": "wb_rabbitfoot1", "ts": "2026-12-29T04:55:41Z", "type": "paper_close"}
+{"filled": 10.0, "price": 0.95, "side": "no", "through": true, "ticker": "KXLOWTNYC-26DEC28-T39", "track": "kalshi_patient", "ts": "2026-12-29T04:57:12Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.94, "side": "no", "through": true, "ticker": "KXPRESRUN-27JAN01-JMCE", "track": "kalshi_patient", "ts": "2026-12-29T04:57:14Z", "type": "kpatient_fill"}
