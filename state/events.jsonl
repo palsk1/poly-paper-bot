@@ -178625,3 +178625,14 @@
 {"kind": "other", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXSOLD-27JAN0117-T64.9999", "track": "kalshi_patient", "ts": "2026-12-29T22:48:45Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXTARIFFRATEBR-27JAN01-20", "track": "kalshi_patient", "ts": "2026-12-29T22:48:45Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXNBA2DPROT-26DEC29MILOKC-MILODIENG21", "track": "kalshi_patient", "ts": "2026-12-29T22:48:45Z", "type": "kpatient_order"}
+{"minutes_left": 1.97, "price": 0.995, "queue": 0, "shares": 10, "side": "no", "ticker": "KXBNB15M-26DEC291800-00", "track": "kc_maker", "ts": "2026-12-29T22:58:02Z", "type": "kmaker_order"}
+{"minutes_left": 1.97, "price": 0.995, "queue": 0, "shares": 10, "side": "no", "ticker": "KXBNB15M-26DEC291800-00", "track": "kc_maker_mid", "ts": "2026-12-29T22:58:02Z", "type": "kmaker_order"}
+{"minutes_left": 1.97, "price": 0.995, "queue": 0, "shares": 3, "side": "no", "ticker": "KXBNB15M-26DEC291800-00", "track": "kc_maker_pct", "ts": "2026-12-29T22:58:02Z", "type": "kmaker_order"}
+{"minutes_left": 1.97, "price": 0.962, "queue": 0, "shares": 10, "side": "no", "ticker": "KXDOGE15M-26DEC291800-00", "track": "kc_maker", "ts": "2026-12-29T22:58:03Z", "type": "kmaker_order"}
+{"minutes_left": 1.97, "price": 0.962, "queue": 0, "shares": 3, "side": "no", "ticker": "KXDOGE15M-26DEC291800-00", "track": "kc_maker_pct", "ts": "2026-12-29T22:58:04Z", "type": "kmaker_order"}
+{"filled": 3.77, "price": 0.97, "side": "no", "through": true, "ticker": "KXETHMINY-27JAN01-1250", "track": "kalshi_patient", "ts": "2026-12-29T22:58:10Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.97, "side": "no", "through": true, "ticker": "KXNHLFIRSTGOAL-26DEC29STLCOL-COLTHUGHES13", "track": "kalshi_patient", "ts": "2026-12-29T22:58:18Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.97, "side": "no", "through": true, "ticker": "KXNHLGOAL-26DEC29DALOTT-DALLBICHSEL6-1", "track": "kalshi_patient", "ts": "2026-12-29T22:58:19Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.96, "side": "no", "through": false, "ticker": "KXNHLGOAL-26DEC29NJUTA-UTAAPEEKE20-1", "track": "kalshi_patient", "ts": "2026-12-29T22:58:19Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.94, "side": "no", "through": true, "ticker": "KXNHLGOAL-26DEC29SJCGY-CGYJMIDDLETON55-1", "track": "kalshi_patient", "ts": "2026-12-29T22:58:19Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXNHLGOAL-26DEC29VGKCHI-CHIAVLASIC72-1", "track": "kalshi_patient", "ts": "2026-12-29T22:58:19Z", "type": "kpatient_fill"}
