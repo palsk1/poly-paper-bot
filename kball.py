@@ -290,8 +290,8 @@ def once():
             if s:
                 o = b.look(t, ev)
                 print("   bid:", o and {k: o[k] for k in ("ticker", "price", "front", "queue", "bid", "ask")})
-    if rows and b.ids:                                                    # the book reader, whatever the score
-        ev = next(iter(b.ids.values()))
+    on = [b.ids[x[0]] for x in rows if x[1] == "inprogress"]
+    for ev in on[:3]:                                                     # the book reader, whatever the score
         for m in b.site.markets(ev):
             y, n = b.site.book(m[0])
             print("book check", m, "best bid", y[:1], "best offer", [(round(100 - p, 1), q) for p, q in n[:1]])
