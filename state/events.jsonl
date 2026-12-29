@@ -175056,3 +175056,4 @@
 {"filled": 27.0, "price": 0.9, "side": "yes", "through": true, "ticker": "KXDIESELD-26DEC29-T4.910", "track": "pump_wait", "ts": "2026-12-29T03:02:52Z", "type": "kpatient_fill"}
 {"filled": 26.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXDIESELD-26DEC29-T4.915", "track": "pump_wait", "ts": "2026-12-29T03:02:52Z", "type": "kpatient_fill"}
 {"ask": 0.97, "price": 0.96, "shares": 26, "side": "no", "ticker": "KXAAAGASD-26DEC29-3.3300", "track": "pump_wait", "ts": "2026-12-29T03:02:54Z", "type": "kpump_order"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXTEMPNYCHS-26DEC2822-T42.99", "track": "kc_maker_temp", "ts": "2026-12-29T03:07:56Z", "type": "kmaker_fill"}
