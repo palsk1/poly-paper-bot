@@ -5943,7 +5943,7 @@
   },
   "2026-12-27": {
    "coverage": 286,
-   "digest": "sha256:f30784f2dfc09f769a5921e6c125f8ee39e3f7629f20cb4f57a885d936182b8e",
+   "digest": "sha256:6de350e522ea95b5f32e20c5a09a0d3979c644634dbd4f35f858809858663b72",
    "orders": [
     {
      "cap": 0.83,
@@ -6534,6 +6534,866 @@
      "sec": 151,
      "up": true,
      "w": 1798415100
+    }
+   ],
+   "rounds": 288
+  },
+  "2026-12-28": {
+   "coverage": 286,
+   "digest": "sha256:df84ab4f912028c3cb800b0ad5956740b7d1853124d067865557dad3105bf518",
+   "orders": [
+    {
+     "cap": 0.58,
+     "depth": 46.76,
+     "direct": 0,
+     "fills": {
+      "10": {
+       "depth": 20,
+       "price": 0.228,
+       "volume": 0
+      },
+      "5": {
+       "depth": 20,
+       "price": 0.25,
+       "volume": 6.016598
+      },
+      "7": {
+       "depth": 75,
+       "price": 0.249,
+       "volume": 14.92
+      }
+     },
+     "lag": 17,
+     "prior": 13.24,
+     "result": true,
+     "sec": 199,
+     "up": false,
+     "w": 1798417200
+    },
+    {
+     "cap": 0.88,
+     "depth": 470.25,
+     "direct": 10,
+     "fills": {
+      "5": {
+       "depth": 119.844544,
+       "price": 0.88,
+       "volume": 5
+      }
+     },
+     "lag": 20,
+     "prior": 10,
+     "result": false,
+     "sec": 122,
+     "up": false,
+     "w": 1798420200
+    },
+    {
+     "cap": 0.82,
+     "depth": 348.75,
+     "direct": 46.25,
+     "fills": {
+      "10": {
+       "depth": 336.301369,
+       "price": 0.74,
+       "volume": 23.397565
+      },
+      "5": {
+       "depth": 469,
+       "price": 0.8,
+       "volume": 0
+      },
+      "7": {
+       "depth": 225,
+       "price": 0.77,
+       "volume": 0
+      }
+     },
+     "lag": 18,
+     "prior": 46.25,
+     "result": false,
+     "sec": 93,
+     "up": false,
+     "w": 1798422000
+    },
+    {
+     "cap": 0.88,
+     "depth": 652.86,
+     "direct": 56.52324900000001,
+     "fills": {
+      "10": {
+       "depth": 796.15,
+       "price": 0.82,
+       "volume": 24.691351
+      },
+      "5": {
+       "depth": 1264.161463,
+       "price": 0.83,
+       "volume": 70.97560999999999
+      },
+      "7": {
+       "depth": 75,
+       "price": 0.83,
+       "volume": 24.528044
+      }
+     },
+     "lag": 18,
+     "prior": 56.52324900000001,
+     "result": false,
+     "sec": 123,
+     "up": false,
+     "w": 1798422300
+    },
+    {
+     "cap": 0.65,
+     "depth": 667.54746,
+     "direct": 39.68254,
+     "fills": {
+      "10": {
+       "depth": 503.26,
+       "price": 0.63,
+       "volume": 0
+      },
+      "5": {
+       "depth": 214.71,
+       "price": 0.61,
+       "volume": 3.333332
+      },
+      "7": {
+       "depth": 327.33,
+       "price": 0.65,
+       "volume": 0
+      }
+     },
+     "lag": 18,
+     "prior": 39.68254,
+     "result": true,
+     "sec": 115,
+     "up": false,
+     "w": 1798422600
+    },
+    {
+     "cap": 0.8,
+     "depth": 133.41,
+     "direct": 30,
+     "fills": {
+      "5": {
+       "depth": 479.9575,
+       "price": 0.8,
+       "volume": 112.9125
+      }
+     },
+     "lag": 18,
+     "prior": 30,
+     "result": false,
+     "sec": 140,
+     "up": false,
+     "w": 1798423500
+    },
+    {
+     "cap": 0.88,
+     "depth": 233.6,
+     "direct": 0,
+     "fills": {
+      "10": {
+       "depth": 156,
+       "price": 0.77,
+       "volume": 4.894737
+      },
+      "5": {
+       "depth": 929.16,
+       "price": 0.75,
+       "volume": 7.1899999999999995
+      },
+      "7": {
+       "depth": 1374.496842,
+       "price": 0.77,
+       "volume": 15.89762
+      }
+     },
+     "lag": 17,
+     "prior": 208.333331,
+     "result": true,
+     "sec": 170,
+     "up": true,
+     "w": 1798426200
+    },
+    {
+     "cap": 0.81,
+     "depth": 170,
+     "direct": 46.83544199999999,
+     "fills": {
+      "10": {
+       "depth": 60,
+       "price": 0.72,
+       "volume": 0
+      },
+      "5": {
+       "depth": 90,
+       "price": 0.77,
+       "volume": 0
+      },
+      "7": {
+       "depth": 397.09,
+       "price": 0.75,
+       "volume": 0
+      }
+     },
+     "lag": 18,
+     "prior": 46.83544199999999,
+     "result": true,
+     "sec": 95,
+     "up": false,
+     "w": 1798427400
+    },
+    {
+     "cap": 0.77,
+     "depth": 410,
+     "direct": 0,
+     "fills": {
+      "5": {
+       "depth": 105.94,
+       "price": 0.77,
+       "volume": 0
+      },
+      "7": {
+       "depth": 1270.813242,
+       "price": 0.72,
+       "volume": 29.859154
+      }
+     },
+     "lag": 18,
+     "prior": 40,
+     "result": false,
+     "sec": 100,
+     "up": true,
+     "w": 1798428600
+    },
+    {
+     "cap": 0.77,
+     "depth": 459.22,
+     "direct": 0,
+     "fills": {
+      "5": {
+       "depth": 45,
+       "price": 0.53,
+       "volume": 0
+      },
+      "7": {
+       "depth": 45,
+       "price": 0.4,
+       "volume": 0
+      }
+     },
+     "lag": 19,
+     "prior": 141.173331,
+     "result": false,
+     "sec": 171,
+     "up": true,
+     "w": 1798428900
+    },
+    {
+     "cap": 0.77,
+     "depth": 77.333336,
+     "direct": 0,
+     "fills": {
+      "10": {
+       "depth": 1344.94,
+       "price": 0.73,
+       "volume": 138.888889
+      },
+      "5": {
+       "depth": 2134.46,
+       "price": 0.7,
+       "volume": 6.8100000000000005
+      },
+      "7": {
+       "depth": 345.94,
+       "price": 0.71,
+       "volume": 7
+      }
+     },
+     "lag": 19,
+     "prior": 31.666664,
+     "result": true,
+     "sec": 116,
+     "up": true,
+     "w": 1798430100
+    },
+    {
+     "cap": 0.81,
+     "depth": 568.23,
+     "direct": 15.772152,
+     "fills": {},
+     "lag": 26,
+     "prior": 15.772152,
+     "result": false,
+     "sec": 123,
+     "up": false,
+     "w": 1798431000
+    },
+    {
+     "cap": 0.81,
+     "depth": 294.673548,
+     "direct": 0,
+     "fills": {},
+     "lag": 19,
+     "prior": 31.406451999999998,
+     "result": true,
+     "sec": 115,
+     "up": true,
+     "w": 1798432800
+    },
+    {
+     "cap": 0.8,
+     "depth": 538.258464,
+     "direct": 38.461536,
+     "fills": {
+      "10": {
+       "depth": 115,
+       "price": 0.63,
+       "volume": 10
+      },
+      "5": {
+       "depth": 95,
+       "price": 0.55,
+       "volume": 0
+      },
+      "7": {
+       "depth": 40,
+       "price": 0.57,
+       "volume": 0
+      }
+     },
+     "lag": 18,
+     "prior": 54.361535,
+     "result": true,
+     "sec": 95,
+     "up": false,
+     "w": 1798434900
+    },
+    {
+     "cap": 0.83,
+     "depth": 207,
+     "direct": 21.25,
+     "fills": {
+      "5": {
+       "depth": 924.659273,
+       "price": 0.83,
+       "volume": 1.224817
+      }
+     },
+     "lag": 19,
+     "prior": 21.25,
+     "result": false,
+     "sec": 93,
+     "up": false,
+     "w": 1798435800
+    },
+    {
+     "cap": 0.69,
+     "depth": 371.473134,
+     "direct": 0,
+     "fills": {},
+     "lag": 18,
+     "prior": 74.626866,
+     "result": true,
+     "sec": 101,
+     "up": true,
+     "w": 1798436100
+    },
+    {
+     "cap": 0.73,
+     "depth": 46.22,
+     "direct": 0,
+     "fills": {},
+     "lag": 18,
+     "prior": 107.48831600000001,
+     "result": true,
+     "sec": 178,
+     "up": true,
+     "w": 1798437900
+    },
+    {
+     "cap": 0.86,
+     "depth": 3618.63,
+     "direct": 13.095237,
+     "fills": {},
+     "lag": 20,
+     "prior": 14.725237,
+     "result": false,
+     "sec": 93,
+     "up": false,
+     "w": 1798443300
+    },
+    {
+     "cap": 0.77,
+     "depth": 2329.416668,
+     "direct": 13.333332,
+     "fills": {
+      "10": {
+       "depth": 46.365788,
+       "price": 0.77,
+       "volume": 18.684210999999998
+      },
+      "5": {
+       "depth": 1805.83,
+       "price": 0.73,
+       "volume": 0
+      },
+      "7": {
+       "depth": 2533.22,
+       "price": 0.74,
+       "volume": 15
+      }
+     },
+     "lag": 17,
+     "prior": 13.333332,
+     "result": true,
+     "sec": 97,
+     "up": false,
+     "w": 1798445700
+    },
+    {
+     "cap": 0.74,
+     "depth": 628.60889,
+     "direct": 0,
+     "fills": {
+      "10": {
+       "depth": 64.89,
+       "price": 0.7,
+       "volume": 86.95652100000001
+      },
+      "5": {
+       "depth": 761.05,
+       "price": 0.72,
+       "volume": 0
+      },
+      "7": {
+       "depth": 1069.625555,
+       "price": 0.73,
+       "volume": 165.81240699999998
+      }
+     },
+     "lag": 17,
+     "prior": 14.999998999999999,
+     "result": false,
+     "sec": 123,
+     "up": true,
+     "w": 1798450200
+    },
+    {
+     "cap": 0.88,
+     "depth": 1655.314665,
+     "direct": 29.395334999999996,
+     "fills": {
+      "5": {
+       "depth": 576.9481,
+       "price": 0.85,
+       "volume": 37.71285
+      },
+      "7": {
+       "depth": 2186.45,
+       "price": 0.87,
+       "volume": 0
+      }
+     },
+     "lag": 21,
+     "prior": 29.395334999999996,
+     "result": false,
+     "sec": 99,
+     "up": false,
+     "w": 1798454100
+    },
+    {
+     "cap": 0.65,
+     "depth": 750.8,
+     "direct": 0,
+     "fills": {
+      "10": {
+       "depth": 350,
+       "price": 0.61,
+       "volume": 0
+      },
+      "5": {
+       "depth": 31.08,
+       "price": 0.64,
+       "volume": 39.68254
+      },
+      "7": {
+       "depth": 736.89,
+       "price": 0.59,
+       "volume": 0
+      }
+     },
+     "lag": 17,
+     "prior": 30.28125,
+     "result": true,
+     "sec": 124,
+     "up": true,
+     "w": 1798455600
+    },
+    {
+     "cap": 0.75,
+     "depth": 1140.43,
+     "direct": 0,
+     "fills": {
+      "5": {
+       "depth": 1281.831893,
+       "price": 0.75,
+       "volume": 8.108107
+      },
+      "7": {
+       "depth": 999.94,
+       "price": 0.74,
+       "volume": 0
+      }
+     },
+     "lag": 18,
+     "prior": 100,
+     "result": false,
+     "sec": 199,
+     "up": true,
+     "w": 1798458000
+    },
+    {
+     "cap": 0.86,
+     "depth": 1139.91,
+     "direct": 37.5,
+     "fills": {
+      "10": {
+       "depth": 307.5,
+       "price": 0.69,
+       "volume": 175.239125
+      },
+      "5": {
+       "depth": 64,
+       "price": 0.85,
+       "volume": 12.343128
+      },
+      "7": {
+       "depth": 68,
+       "price": 0.74,
+       "volume": 326.81
+      }
+     },
+     "lag": 19,
+     "prior": 37.52,
+     "result": true,
+     "sec": 125,
+     "up": false,
+     "w": 1798459200
+    },
+    {
+     "cap": 0.81,
+     "depth": 1018.04,
+     "direct": 80,
+     "fills": {
+      "10": {
+       "depth": 77.1519,
+       "price": 0.8,
+       "volume": 0
+      },
+      "5": {
+       "depth": 241.05,
+       "price": 0.79,
+       "volume": 20
+      },
+      "7": {
+       "depth": 279.047597,
+       "price": 0.8,
+       "volume": 17.900031
+      }
+     },
+     "lag": 17,
+     "prior": 80,
+     "result": true,
+     "sec": 96,
+     "up": false,
+     "w": 1798459800
+    },
+    {
+     "cap": 0.74,
+     "depth": 444.32,
+     "direct": 0,
+     "fills": {
+      "10": {
+       "depth": 60,
+       "price": 0.74,
+       "volume": 59.999999
+      },
+      "5": {
+       "depth": 125.05,
+       "price": 0.74,
+       "volume": 0
+      },
+      "7": {
+       "depth": 560.15,
+       "price": 0.74,
+       "volume": 0
+      }
+     },
+     "lag": 17,
+     "prior": 45.605635,
+     "result": false,
+     "sec": 134,
+     "up": true,
+     "w": 1798460700
+    },
+    {
+     "cap": 0.85,
+     "depth": 292.08,
+     "direct": 0,
+     "fills": {},
+     "lag": 17,
+     "prior": 12.048188,
+     "result": true,
+     "sec": 177,
+     "up": true,
+     "w": 1798463400
+    },
+    {
+     "cap": 0.82,
+     "depth": 750,
+     "direct": 37.316456,
+     "fills": {
+      "7": {
+       "depth": 1573.19,
+       "price": 0.82,
+       "volume": 0
+      }
+     },
+     "lag": 18,
+     "prior": 37.316456,
+     "result": true,
+     "sec": 104,
+     "up": false,
+     "w": 1798465200
+    },
+    {
+     "cap": 0.86,
+     "depth": 600.078571,
+     "direct": 0,
+     "fills": {
+      "5": {
+       "depth": 912.562558,
+       "price": 0.86,
+       "volume": 0
+      }
+     },
+     "lag": 18,
+     "prior": 14.58,
+     "result": false,
+     "sec": 94,
+     "up": false,
+     "w": 1798465500
+    },
+    {
+     "cap": 0.88,
+     "depth": 1409.41,
+     "direct": 10,
+     "fills": {
+      "10": {
+       "depth": 433.508575,
+       "price": 0.85,
+       "volume": 0
+      },
+      "5": {
+       "depth": 1002.115238,
+       "price": 0.85,
+       "volume": 7.25
+      },
+      "7": {
+       "depth": 1424.693529,
+       "price": 0.86,
+       "volume": 3.505872
+      }
+     },
+     "lag": 17,
+     "prior": 10,
+     "result": false,
+     "sec": 95,
+     "up": false,
+     "w": 1798466100
+    },
+    {
+     "cap": 0.73,
+     "depth": 1014.048594,
+     "direct": 26.760561,
+     "fills": {
+      "5": {
+       "depth": 682.682857,
+       "price": 0.71,
+       "volume": 138.565699
+      },
+      "7": {
+       "depth": 422.269444,
+       "price": 0.73,
+       "volume": 61.847215
+      }
+     },
+     "lag": 17,
+     "prior": 36.370560999999995,
+     "result": true,
+     "sec": 112,
+     "up": false,
+     "w": 1798466400
+    },
+    {
+     "cap": 0.69,
+     "depth": 149.935226,
+     "direct": 72.044774,
+     "fills": {},
+     "lag": 17,
+     "prior": 72.064774,
+     "result": false,
+     "sec": 102,
+     "up": false,
+     "w": 1798474500
+    },
+    {
+     "cap": 0.87,
+     "depth": 1759.24,
+     "direct": 0,
+     "fills": {
+      "5": {
+       "depth": 30,
+       "price": 0.83,
+       "volume": 1.47561
+      }
+     },
+     "lag": 19,
+     "prior": 117.647053,
+     "result": true,
+     "sec": 114,
+     "up": true,
+     "w": 1798481400
+    },
+    {
+     "cap": 0.79,
+     "depth": 701.315974,
+     "direct": 25.974026,
+     "fills": {
+      "10": {
+       "depth": 1286.29,
+       "price": 0.73,
+       "volume": 4.166667
+      },
+      "5": {
+       "depth": 706.38,
+       "price": 0.7,
+       "volume": 0
+      },
+      "7": {
+       "depth": 490.057646,
+       "price": 0.69,
+       "volume": 4.411765
+      }
+     },
+     "lag": 17,
+     "prior": 25.974026,
+     "result": true,
+     "sec": 118,
+     "up": false,
+     "w": 1798485600
+    },
+    {
+     "cap": 0.8,
+     "depth": 459.05,
+     "direct": 163,
+     "fills": {
+      "10": {
+       "depth": 512.317749,
+       "price": 0.72,
+       "volume": 0
+      },
+      "5": {
+       "depth": 440.27,
+       "price": 0.77,
+       "volume": 59.744051999999996
+      },
+      "7": {
+       "depth": 546.612633,
+       "price": 0.77,
+       "volume": 9.210527
+      }
+     },
+     "lag": 17,
+     "prior": 163,
+     "result": false,
+     "sec": 145,
+     "up": false,
+     "w": 1798488300
+    },
+    {
+     "cap": 0.83,
+     "depth": 30.666669,
+     "direct": 0,
+     "fills": {
+      "10": {
+       "depth": 339.837839,
+       "price": 0.75,
+       "volume": 13.513511
+      },
+      "5": {
+       "depth": 315.06,
+       "price": 0.75,
+       "volume": 243.37986400000003
+      },
+      "7": {
+       "depth": 105,
+       "price": 0.77,
+       "volume": 66.23287400000001
+      }
+     },
+     "lag": 17,
+     "prior": 19.333331,
+     "result": true,
+     "sec": 95,
+     "up": true,
+     "w": 1798489200
+    },
+    {
+     "cap": 0.81,
+     "depth": 182.79,
+     "direct": 0,
+     "fills": {
+      "7": {
+       "depth": 886.82309,
+       "price": 0.81,
+       "volume": 6.24691
+      }
+     },
+     "lag": 18,
+     "prior": 10,
+     "result": true,
+     "sec": 121,
+     "up": true,
+     "w": 1798491600
+    },
+    {
+     "cap": 0.573,
+     "depth": 126.42,
+     "direct": 0,
+     "fills": {},
+     "lag": 17,
+     "prior": 30.579965,
+     "result": false,
+     "sec": 191,
+     "up": true,
+     "w": 1798496700
+    },
+    {
+     "cap": 0.62,
+     "depth": 591.210015,
+     "direct": 650.2666669999999,
+     "fills": {},
+     "lag": 16,
+     "prior": 650.2666669999999,
+     "result": true,
+     "sec": 102,
+     "up": false,
+     "w": 1798500300
     }
    ],
    "rounds": 288

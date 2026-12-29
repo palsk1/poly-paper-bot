@@ -12,8 +12,9 @@ the loop's looking stretch starts 10 minutes before each close instead of 5.5; e
 and kc_maker_jump (Jan, 24 Dec: the real bot's bid with the cushion measured on the jumpier of the last 10 minutes and
 the last hour, bar 1.8, backtest/kjump.md)
 and kc_maker_fx_hold (29 Dec, Jan asked for "earns more, loses less": currency pairs, the cushion must have held for
-30 seconds, backtest/fxhold.md).
-Both ride in the same job, each with its own file and its own thread, so nothing new runs on GitHub.
+30 seconds, backtest/fxhold.md)
+and kball_late (Jan, 25 Dec: the late basketball bid, kball.py), which has its own clock: a thread that runs the whole time.
+All ride in the same job, each with its own file and its own thread, so nothing new runs on GitHub.
 
 The main paper bot only looks every 5 minutes, so on Kalshi's 15-minute currency and metals windows it sees each
 window's last 5.5 minutes once and misses most chances. The real Kalshi bot looks every 15 seconds. This loop runs
@@ -37,6 +38,7 @@ import sys
 import time
 
 import bot
+import kball
 
 TRACK = "kc_maker_fxmetal"
 DIR = os.path.join(bot.STATE, "kfx_fast")
@@ -135,6 +137,7 @@ def loop(minutes=340):
     hi = max(r.get("max_minutes_left", 5.5) for r in rs)
     end = time.time() + float(minutes) * 60
     ds = {n: load(TRACKS[n]) for n in names}
+    ball = kball.start(end - 30)             # basketball runs on its own clock in its own thread
     while time.time() < end - 60:
         close = (int(time.time()) // 900 + 1) * 900          # every series closes on the quarter hour
         start, stop = close - hi * 60, close - lo * 60
@@ -159,9 +162,13 @@ def loop(minutes=340):
             save(d, TRACKS[name])
         print(f"{last}: {n} new bid(s), {looks} looks, slowest {slow:.1f} s, in the files: "
               + ", ".join(f"{name} {len(d.get('orders', {}))}" for name, d in ds.items()))
+        if ball:
+            save(ball.snapshot(), kball.PATH)
         git_save()                     # once a window, so watch books them within ~20 minutes
     for name, d in ds.items():
         save(d, TRACKS[name])
+    if ball:
+        save(ball.snapshot(), kball.PATH)
     git_save()
 
 

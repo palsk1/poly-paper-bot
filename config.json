@@ -355,6 +355,12 @@
       "source": "econ",
       "rules": "econ_fav"
     },
+    "kball_late": {
+      "label": "UNTESTED, added 2026-12-29 (Jan: \"Yes if recording looks good then buidl it\"). Late basketball on Kalshi, NBA and college: once a minute in the last 12 minutes, when the lead is big for the time left and buyers of the leader stand at 85c to under 98c, it leaves a bid for one minute, 1c in front when there is room, else at the back of the line. Counts only contracts really sold to it on Kalshi's trade list. Up to $25 a game, held to the final score. History: +$1.59 per $100 on games it had never seen, +$1.11 with everything made worse at once, about $2 a day (backtest/gaps/ringer.md). Bids come only from the fast loop (kball.py). $300 paper, no refills",
+      "start_cash": 300,
+      "source": "kball",
+      "rules": "kball_late"
+    },
     "pump_wait": {
       "label": "UNTESTED, added 2026-12-24. Pump prices, waiting late: Kalshi's ladders on the US average gas and diesel price (AAA) stop trading at 23:59 New York time and the number is printed about 4 hours later. At 9, 10 and 11 pm New York it leaves a free waiting order on every rung whose likely side stands at 85c to under 98c, 1c in front of the best buy order when there is room. Counts only contracts really sold to it on Kalshi's trade list. Held to the result. History: +$4.57 per $100 on 298 nights, sealed nights +$5.54; about $2 a day lately (backtest/gaps/killg.md). $300 paper, no refills",
       "start_cash": 300,
@@ -2411,6 +2417,30 @@
       "min_edge": 0.03,
       "usd_per_bet": 5,
       "scan_minutes": 55
+    },
+    "kball_late": {
+      "why": "2026-12-24 gap hunt (backtest/gaps/late_rule.md, late.md, kill.md, ringer.md): rule W was written before its sealed games were scored (+$1.59 per $100), was rebuilt from the rule text by a second helper and survived six more attacks. Live recording 25-28 Dec, marks written beforehand: score seen within 11 s in 9 of 10 cases, 5 games with a bid, 2 of them got shares behind the real line. Weak spots: 1c worse on everything eats nearly all of it, about 40 losses in 2,216 bets, April to June loses. Claude's track, rule frozen (changing it resets the test).",
+      "series": [
+        "KXNBAGAME",
+        "KXNCAAMBGAME",
+        "KXNCAAWBGAME"
+      ],
+      "swing": {
+        "KXNBAGAME": 2.0,
+        "KXNCAAMBGAME": 1.75,
+        "KXNCAAWBGAME": 1.9
+      },
+      "min_cushion": 3.0,
+      "max_minutes_left": 12,
+      "score_age_s": 60,
+      "max_score_silence_s": 900,
+      "look_every_s": 60,
+      "bid_starts_after_s": 3,
+      "bid_stands_s": 60,
+      "min_bid": 0.85,
+      "max_bid": 0.98,
+      "max_gap": 0.1,
+      "usd_per_game": 25
     },
     "pump_wait": {
       "why": "2026-12-24 gap hunt (backtest/gaps/counts.md, killg.md): rule G was written before its sealed dates and passed all six marks (+$5.60 per $100 on 115 sealed nights); a second helper rebuilt it from the rule text (+$4.57 on all 298 nights, 28 of 1,267 bets lost) and could not break it. Buying at the real offer with the fee was ahead too (+$2.49), so it does not rest on our place in line alone. Three looks a night, never more: looking every 5 minutes on our recorded order books made only +$0.61. Weak spots: 37 nights on real books are few (-$2.90 to +$6.70), and if AAA repeats an old number a night can cost $50 or more. Claude's track, rule changes reported.",

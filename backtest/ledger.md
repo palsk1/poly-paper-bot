@@ -2,9 +2,9 @@
 
 Kept by `exam.py`. One line per idea. A new line is added every time an idea sits the exam (`exam.score`). Rebuild this page with `python3 exam.py ledger`.
 
-**433 ideas examined, in about 198,879 versions.** 319 dropped, 114 still being tested or waiting. **Looks real: 30.**
+**435 ideas examined, in about 199,139 versions.** 320 dropped, 115 still being tested or waiting. **Looks real: 30.**
 
-Why count: if you test 433 ideas that are all worthless, the luckiest one still looks good. With 433 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
+Why count: if you test 435 ideas that are all worthless, the luckiest one still looks good. With 435 tries, a result has to beat about 3.5 "luck steps" instead of the usual 1.6 before the exam calls it real. Every new try raises that bar a little for everyone.
 
 | Date | Idea | Versions tried | Separate bets | Per $100 | Verdict | Now | Where |
 |---|---|---|---|---|---|---|---|
@@ -421,6 +421,7 @@ Why count: if you test 433 ideas that are all worthless, the luckiest one still 
 | 2026-12-24 | Copy all of ZaiZoiBele's $100+ buys, 1 min late + 1c, fresh markets | 30 | 2628 | +$0.44 | Ahead, but could be luck | dropped | topwallets.py, backtest/topwallets.md |
 | 2026-12-24 | Copy the future.news 7-day top 20, first buy per bet, 5 min late (bets before the list week) | 12 | 719 | -$5.42 | Behind, but could be bad luck | dropped | topwallets.py, backtest/topwallets.md |
 | 2026-12-24 | Copy ZaiZoiBele's live soccer buys at 60-80c, 1 min late + 1c, fresh markets (rule written down first) | 30 | 888 | -$1.03 | Behind, but could be bad luck | dropped | topwallets.py, backtest/topwallets_prereg.md |
+| 2026-12-24 | late basketball bid, everything bad at once (2 min old score, late bid, last in line) | 250 |  | +$1.11 | Ahead, but could be luck | paper card kball_late (29 Dec) | gaps/ringer.py |
 | 2026-12-24 | "will the coin launch by" markets, buy No, Polymarket (unseen events) | 40 | 22 | +$19.91 | Ahead, but could be luck | open | gaps/launch*.py |
 | 2026-12-24 | Kalshi daily closing-price ladders (metals, oil, gas), wait near the close (unseen days) | 150 |  | +$0.89 | Ahead, but could be luck | dropped (faded) | gaps/closes*.py |
 | 2026-12-24 | daily high and low temperature on Kalshi, wait on the settled side (unseen days) | 80 |  | +$0.38 | Ahead, but could be luck | dropped (faded) | gaps/temp*.py |
@@ -431,6 +432,7 @@ Why count: if you test 433 ideas that are all worthless, the luckiest one still 
 | 2026-12-24 | same evening bid on state pump prices, airport passengers, Trump posts; ship counts | 100 |  |  | Losing | dropped | backtest/gaps/counts.md |
 | 2026-12-24 | US pump price ladders on Kalshi, wait late in the evening (paper card pump_wait since 24 Dec) | 90 | 298 | +$4.57 | Looks real | open | gaps/counts*.py, gaps/killg*.py |
 | 2026-12-24 | daily rain on Kalshi, wait on No (unseen days) | 80 | 99 | +$1.27 | Ahead, but could be luck | open | gaps/temp_rain*.py |
+| 2026-12-24 | soccer draw at 15-50c a day before, every Polymarket game (24,104 bets, 2c extra) | 10 | 24104 | -$10.17 | Losing | dropped (old list leaked the result) | gaps/draws.py |
 | 2026-12-24 | soccer during the game on Kalshi, wait on the safe side late (unseen games) | 420 | 287 | -$1.70 | Behind, but could be bad luck | dropped | gaps/soccer*.py |
 | 2026-12-24 | Rotten Tomatoes film scores, wait at 90-98c in the last 36 hours, Kalshi (unseen films +$2.83) | 215 | 204 | +$3.95 | Looks real | open | gaps/tomato*.py |
 | 2026-12-24 | The Reddit $23-an-hour Bitcoin 5-minute wallet, its own bets 22 Nov-14 Dec (not copyable) | 1 | 6031 | +$2.09 | Looks real | dropped | wallet5m.py, backtest/wallet5m_23hour.md |
