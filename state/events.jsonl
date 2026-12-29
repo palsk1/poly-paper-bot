@@ -177544,3 +177544,7 @@
 {"filled": 10.0, "pnl": 0.07, "price": 0.993, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC291130-30", "track": "kc_maker_mid_fast", "ts": "2026-12-29T16:34:34Z", "type": "kmaker_fill"}
 {"filled": 10.0, "price": 0.93, "side": "no", "through": true, "ticker": "KXSNOW-26DEC29-DCA", "track": "kalshi_patient", "ts": "2026-12-29T16:34:40Z", "type": "kpatient_fill"}
 {"outcome": "Yes", "pnl": 0.17, "price": 0.987, "reason": "take profit (now 99c), book", "title": "US x Cuba effective ceasefire continues through December 29, 2026?", "token": "666039277457323823855197567581320944013865155845107981601584736995773513728", "track": "endgame_sell98", "ts": "2026-12-29T16:35:55Z", "type": "paper_close"}
+{"minutes_left": 2.15, "price": 0.992, "queue": 7.0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC291145-45", "track": "kc_maker", "ts": "2026-12-29T16:42:54Z", "type": "kmaker_order"}
+{"minutes_left": 2.15, "price": 0.992, "queue": 7.0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC291145-45", "track": "kc_maker_safe", "ts": "2026-12-29T16:42:54Z", "type": "kmaker_order"}
+{"minutes_left": 2.15, "price": 0.992, "queue": 7.0, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC291145-45", "track": "kc_maker_mid", "ts": "2026-12-29T16:42:54Z", "type": "kmaker_order"}
+{"minutes_left": 2.15, "price": 0.992, "queue": 7.0, "shares": 3, "side": "yes", "ticker": "KXXRP15M-26DEC291145-45", "track": "kc_maker_pct", "ts": "2026-12-29T16:42:54Z", "type": "kmaker_order"}
