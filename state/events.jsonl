@@ -181760,3 +181760,8 @@
 {"kind": "other", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXARTISTSTREAMSY-DTLVR26DEC31-9.0B", "track": "kalshi_patient", "ts": "2026-12-30T12:33:56Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXEPLSCORE-26DEC30CRYBOU-CRY0BOU0", "track": "kalshi_patient", "ts": "2026-12-30T12:33:56Z", "type": "kpatient_order"}
 {"fee": 0.0011, "outcome": "No", "price": 0.977, "shares": 5, "title": "Will Ethereum reach $1,700 on December 30?", "token": "895897199693233603009499398709877483794623111330043299360438236527336620033", "track": "endgame_sell98", "ts": "2026-12-30T12:37:31Z", "type": "paper_buy"}
+{"minutes_left": 2.98, "price": 0.953, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC300745-45", "track": "kc_maker", "ts": "2026-12-30T12:42:02Z", "type": "kmaker_order"}
+{"minutes_left": 2.98, "price": 0.953, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC300745-45", "track": "kc_maker_safe", "ts": "2026-12-30T12:42:02Z", "type": "kmaker_order"}
+{"minutes_left": 2.98, "price": 0.953, "queue": 0, "shares": 1, "side": "yes", "ticker": "KXHYPE15M-26DEC300745-45", "track": "kc_maker_pct", "ts": "2026-12-30T12:42:02Z", "type": "kmaker_order"}
+{"minutes_left": 2.98, "price": 0.998, "queue": 1785.41, "shares": 10, "side": "yes", "ticker": "KXNEAR15M-26DEC300745-45", "track": "kc_maker_safe_usd_new", "ts": "2026-12-30T12:42:03Z", "type": "kmaker_order"}
+{"minutes_left": 2.98, "price": 0.998, "queue": 7292.48, "shares": 10, "side": "yes", "ticker": "KXZEC15M-26DEC300745-45", "track": "kc_maker_safe_usd_new", "ts": "2026-12-30T12:42:04Z", "type": "kmaker_order"}
