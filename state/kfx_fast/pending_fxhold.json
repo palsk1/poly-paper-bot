@@ -1,8 +1,29 @@
 {
- "last_look": "2026-12-30T06:44:14Z",
- "last_window": "2026-12-30T06:45:00Z",
- "looks": 775,
+ "last_look": "2026-12-30T06:59:14Z",
+ "last_window": "2026-12-30T07:00:00Z",
+ "looks": 800,
  "orders": {
+  "KXEURUSD15M-26DEC300200-30": {
+   "ask": 0.98,
+   "bid": 0.97,
+   "close": "2026-12-30T07:00:00Z",
+   "cost": 9.7,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.35,
+   "minutes_left": 4.79,
+   "outcome": "no",
+   "placed": "2026-12-30T06:55:17Z",
+   "price": 0.97,
+   "queue": 237.0,
+   "series": "KXEURUSD15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 1.06257,
+   "ticker": "KXEURUSD15M-26DEC300200-30",
+   "title": "EUR/USD price up in next 15 mins? (Target price: 1.06257)"
+  },
   "KXUSDCAD15M-26DEC300115-30": {
    "ask": 0.99,
    "bid": 0.98,
