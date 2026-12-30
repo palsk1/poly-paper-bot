@@ -183215,3 +183215,7 @@
 {"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC301500-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-30T20:02:18Z", "type": "kmaker_fill"}
 {"outcome": "No", "pnl": 0.1831, "price": 0.999, "reason": "take profit (now 100c), book", "title": "Will the highest temperature in Austin be between 64\u00b0F and 65\u00b0F on December 30?", "token": "1148642212586088525019327060525636485164676709061658669764907389061829755649", "track": "endgame_sell98", "ts": "2026-12-30T20:05:43Z", "type": "paper_close"}
 {"filled": 10.0, "pnl": 0.3, "price": 0.97, "side": "no", "through": true, "ticker": "KXTEMPMIAH-26DEC3015-T64.99", "track": "kc_maker_temp_slow", "ts": "2026-12-30T20:06:49Z", "type": "kmaker_fill"}
+{"minutes_left": 3.17, "price": 0.982, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC301515-15", "track": "kc_maker", "ts": "2026-12-30T20:11:52Z", "type": "kmaker_order"}
+{"minutes_left": 3.17, "price": 0.982, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC301515-15", "track": "kc_maker_safe", "ts": "2026-12-30T20:11:53Z", "type": "kmaker_order"}
+{"minutes_left": 3.17, "price": 0.982, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC301515-15", "track": "kc_maker_mid", "ts": "2026-12-30T20:11:53Z", "type": "kmaker_order"}
+{"minutes_left": 3.17, "price": 0.982, "queue": 0, "shares": 1, "side": "yes", "ticker": "KXSOL15M-26DEC301515-15", "track": "kc_maker_pct", "ts": "2026-12-30T20:11:53Z", "type": "kmaker_order"}
