@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-30T17:29:29Z",
- "last_window": "2026-12-30T17:30:00Z",
- "looks": 75004,
+ "last_look": "2026-12-30T17:44:15Z",
+ "last_window": "2026-12-30T17:45:00Z",
+ "looks": 75029,
  "orders": {
   "KXCOPPER15M-26DEC301045-45": {
    "ask": 0.99,
@@ -23,27 +23,6 @@
    "strike": 5.5185,
    "ticker": "KXCOPPER15M-26DEC301045-45",
    "title": "Copper price up in next 15 mins? (Target Price: $5.51850)"
-  },
-  "KXGBPUSD15M-26DEC300945-30": {
-   "ask": 0.99,
-   "bid": 0.98,
-   "close": "2026-12-30T14:45:00Z",
-   "cost": 9.8,
-   "fast": true,
-   "front": false,
-   "kalshi_z": 2.65,
-   "minutes_left": 4.86,
-   "outcome": "yes",
-   "placed": "2026-12-30T14:40:33Z",
-   "price": 0.98,
-   "queue": 965.0,
-   "series": "KXGBPUSD15M",
-   "shares": 10,
-   "side": "yes",
-   "spot_z": null,
-   "strike": 1.2718,
-   "ticker": "KXGBPUSD15M-26DEC300945-30",
-   "title": "GBP/USD price up in next 15 mins? (Target price: 1.27180)"
   },
   "KXGBPUSD15M-26DEC301000-30": {
    "ask": 0.99,
@@ -86,6 +65,27 @@
    "strike": 1.27149,
    "ticker": "KXGBPUSD15M-26DEC301030-30",
    "title": "GBP/USD price up in next 15 mins? (Target price: 1.27149)"
+  },
+  "KXGBPUSD15M-26DEC301245-30": {
+   "ask": 0.99,
+   "bid": 0.98,
+   "close": "2026-12-30T17:45:00Z",
+   "cost": 9.8,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.37,
+   "minutes_left": 3.07,
+   "outcome": "yes",
+   "placed": "2026-12-30T17:42:05Z",
+   "price": 0.98,
+   "queue": 1211.49,
+   "series": "KXGBPUSD15M",
+   "shares": 10,
+   "side": "yes",
+   "spot_z": null,
+   "strike": 1.27055,
+   "ticker": "KXGBPUSD15M-26DEC301245-30",
+   "title": "GBP/USD price up in next 15 mins? (Target price: 1.27055)"
   },
   "KXGOLD15M-26DEC301000-00": {
    "ask": 0.996,
