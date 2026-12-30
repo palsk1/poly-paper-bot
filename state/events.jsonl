@@ -181562,3 +181562,6 @@
 {"kind": "sports", "price": 0.95, "shares": 10, "side": "yes", "ticker": "KXNCAAMBSPREAD-26DEC30CVSTWIU-WIU7", "track": "kalshi_patient", "ts": "2026-12-30T11:37:24Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXNFLTOTAL-27JAN03DETCHI-67", "track": "kalshi_patient", "ts": "2026-12-30T11:37:24Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.94, "shares": 10, "side": "yes", "ticker": "KXLAUNCHES-27JAN-12", "track": "kalshi_patient", "ts": "2026-12-30T11:37:24Z", "type": "kpatient_order"}
+{"cost": 3.6101, "title": "Will the price of Bitcoin be above $50,000 on January 2?", "token": "754024262729735051719683576757734993988599144245159918000907407329798914049", "track": "crypto_no", "ts": "2026-12-30T11:46:03Z", "type": "skip_no_cash"}
+{"fee": 0.0469, "outcome": "Draw", "price": 0.25, "shares": 5, "title": "Will Al Kholood Saudi Club vs. Al Hazem SC end in a draw?", "token": "1223834787703903848025656740481490609436415756999097993367733824489162539264", "track": "soccer_draw", "ts": "2026-12-30T11:46:10Z", "type": "paper_buy"}
+{"filled": 10.0, "price": 0.91, "side": "no", "through": false, "ticker": "KXNBATEAMTOTAL-26DEC30HOUGSW-HOU129", "track": "kalshi_patient", "ts": "2026-12-30T11:46:21Z", "type": "kpatient_fill"}
