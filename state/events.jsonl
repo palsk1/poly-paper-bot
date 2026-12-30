@@ -183230,3 +183230,4 @@
 {"filled": 10.0, "pnl": 0.13, "price": 0.987, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC301515-15", "track": "kc_maker_mid_fast", "ts": "2026-12-30T20:16:59Z", "type": "kmaker_fill"}
 {"filled": 1.0, "pnl": 0.018, "price": 0.982, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC301515-15", "track": "kc_maker_pct", "ts": "2026-12-30T20:16:59Z", "type": "kmaker_fill"}
 {"filled": 26.0, "lead": 6, "minutes_left": 0.4, "price": 0.96, "ticker": "KXNCAAWBGAME-26DEC30CHARTEM-CHAR", "track": "kball_late", "ts": "2026-12-30T20:16:59Z", "type": "kball_fill"}
+{"pnl": 1.04, "price": 0.96, "shares": 26.0, "side": "yes", "ticker": "KXNCAAWBGAME-26DEC30CHARTEM-CHAR", "track": "kball_late", "ts": "2026-12-30T20:21:49Z", "type": "kpatient_result"}
