@@ -181219,3 +181219,12 @@
 {"minutes_left": 3.31, "price": 0.996, "queue": 546.91, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC300545-45", "track": "kc_maker_mid", "ts": "2026-12-30T10:41:46Z", "type": "kmaker_order"}
 {"minutes_left": 3.31, "price": 0.996, "queue": 546.91, "shares": 2, "side": "no", "ticker": "KXXRP15M-26DEC300545-45", "track": "kc_maker_pct", "ts": "2026-12-30T10:41:46Z", "type": "kmaker_order"}
 {"minutes_left": 3.31, "price": 0.996, "queue": 546.91, "shares": 10, "side": "no", "ticker": "KXXRP15M-26DEC300545-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-30T10:41:46Z", "type": "kmaker_order"}
+{"minutes_left": 1.07, "price": 0.984, "queue": 91.0, "shares": 10, "side": "yes", "ticker": "KXBNB15M-26DEC300545-45", "track": "kc_maker", "ts": "2026-12-30T10:43:55Z", "type": "kmaker_order"}
+{"minutes_left": 1.07, "price": 0.984, "queue": 91.0, "shares": 10, "side": "yes", "ticker": "KXBNB15M-26DEC300545-45", "track": "kc_maker_safe", "ts": "2026-12-30T10:43:56Z", "type": "kmaker_order"}
+{"minutes_left": 1.07, "price": 0.984, "queue": 91.0, "shares": 10, "side": "yes", "ticker": "KXBNB15M-26DEC300545-45", "track": "kc_maker_mid", "ts": "2026-12-30T10:43:56Z", "type": "kmaker_order"}
+{"minutes_left": 1.07, "price": 0.984, "queue": 91.0, "shares": 2, "side": "yes", "ticker": "KXBNB15M-26DEC300545-45", "track": "kc_maker_pct", "ts": "2026-12-30T10:43:56Z", "type": "kmaker_order"}
+{"minutes_left": 1.07, "price": 0.994, "queue": 3181.29, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC300545-45", "track": "kc_maker_safe", "ts": "2026-12-30T10:43:57Z", "type": "kmaker_order"}
+{"minutes_left": 1.07, "price": 0.994, "queue": 3181.29, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC300545-45", "track": "kc_maker_safe_usd", "ts": "2026-12-30T10:43:57Z", "type": "kmaker_order"}
+{"minutes_left": 1.07, "price": 0.994, "queue": 3181.29, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC300545-45", "track": "kc_maker_safe_usd_10m", "ts": "2026-12-30T10:43:57Z", "type": "kmaker_order"}
+{"minutes_left": 1.07, "price": 0.994, "queue": 3181.29, "shares": 6, "side": "yes", "ticker": "KXBTC15M-26DEC300545-45", "track": "kc_filter_reference", "ts": "2026-12-30T10:43:57Z", "type": "kmaker_order"}
+{"minutes_left": 1.07, "price": 0.979, "queue": 477.08, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC300545-45", "track": "kc_maker_safe", "ts": "2026-12-30T10:43:58Z", "type": "kmaker_order"}
