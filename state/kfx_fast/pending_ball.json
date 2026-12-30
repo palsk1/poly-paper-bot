@@ -1,8 +1,54 @@
 {
- "bids": 7,
- "filled": {},
- "games": {},
- "last_look": "2026-12-30T18:44:24Z",
+ "bids": 8,
+ "filled": {
+  "KXNCAAWBGAME-26DEC30DAYGMU-DAY@1798656904": {
+   "ask": 0.96,
+   "bid": 0.95,
+   "close": "2026-12-30T19:06:07Z",
+   "cost": 24.7,
+   "entry_fee": 0.0,
+   "event": "KXNCAAWBGAME-26DEC30DAYGMU",
+   "expires": "2026-12-30T18:56:07Z",
+   "filled": 26.0,
+   "filled_at": "2026-12-30T18:56:24Z",
+   "front": false,
+   "kind": "KXNCAAWBGAME",
+   "lead": 11,
+   "minutes_left": 3.15,
+   "outcome": "Dayton",
+   "placed": "2026-12-30T18:55:07Z",
+   "price": 0.95,
+   "queue": 8.95,
+   "rs_fill": {
+    "10": 10.5263,
+    "100": 105.2632,
+    "25": 26.3158,
+    "50": 52.6316
+   },
+   "series": "KXNCAAWBGAME",
+   "shares": 26.0,
+   "side": "yes",
+   "tape_complete": true,
+   "through": true,
+   "ticker": "KXNCAAWBGAME-26DEC30DAYGMU-DAY",
+   "title": "Dayton wins (Dayton)",
+   "z": 3.14
+  }
+ },
+ "games": {
+  "KXNCAAWBGAME-26DEC30DAYGMU": {
+   "rs": {
+    "10": 10.0,
+    "100": 100.0,
+    "25": 25.0,
+    "50": 50.0
+   },
+   "t": 1798656984.923257,
+   "ticker": "KXNCAAWBGAME-26DEC30DAYGMU-DAY",
+   "used": 24.7
+  }
+ },
+ "last_look": "2026-12-30T18:59:34Z",
  "nobody_sold": 3,
  "open": {}
 }
