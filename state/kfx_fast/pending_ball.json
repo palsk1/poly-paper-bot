@@ -1,6 +1,39 @@
 {
- "bids": 8,
+ "bids": 9,
  "filled": {
+  "KXNCAAWBGAME-26DEC30CHARTEM-CHAR@1798661224": {
+   "ask": 0.97,
+   "bid": 0.96,
+   "close": "2026-12-30T20:18:07Z",
+   "cost": 24.96,
+   "entry_fee": 0.0,
+   "event": "KXNCAAWBGAME-26DEC30CHARTEM",
+   "expires": "2026-12-30T20:08:07Z",
+   "filled": 26.0,
+   "filled_at": "2026-12-30T20:08:24Z",
+   "front": false,
+   "kind": "KXNCAAWBGAME",
+   "lead": 6,
+   "minutes_left": 0.4,
+   "outcome": "Charlotte",
+   "placed": "2026-12-30T20:07:07Z",
+   "price": 0.96,
+   "queue": 214.87,
+   "rs_fill": {
+    "10": 10.4167,
+    "100": 104.1667,
+    "25": 26.0417,
+    "50": 52.0833
+   },
+   "series": "KXNCAAWBGAME",
+   "shares": 26.0,
+   "side": "yes",
+   "tape_complete": true,
+   "through": true,
+   "ticker": "KXNCAAWBGAME-26DEC30CHARTEM-CHAR",
+   "title": "Charlotte wins (Charlotte)",
+   "z": 3.92
+  },
   "KXNCAAWBGAME-26DEC30DAYGMU-DAY@1798656904": {
    "ask": 0.96,
    "bid": 0.95,
@@ -36,6 +69,17 @@
   }
  },
  "games": {
+  "KXNCAAWBGAME-26DEC30CHARTEM": {
+   "rs": {
+    "10": 10.0,
+    "100": 100.0,
+    "25": 25.0,
+    "50": 50.0
+   },
+   "t": 1798661304.9867764,
+   "ticker": "KXNCAAWBGAME-26DEC30CHARTEM-CHAR",
+   "used": 24.96
+  },
   "KXNCAAWBGAME-26DEC30DAYGMU": {
    "rs": {
     "10": 10.0,
@@ -48,7 +92,7 @@
    "used": 24.7
   }
  },
- "last_look": "2026-12-30T19:59:34Z",
+ "last_look": "2026-12-30T20:14:24Z",
  "nobody_sold": 3,
  "open": {}
 }
