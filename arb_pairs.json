@@ -536,6 +536,22 @@
    "poly_outcome_for_kalshi_yes": "Yes",
    "note": "Same McEntee 2028 run announcement by him or his official campaign, before Jan 1 2027 ET on Kalshi = by Dec 31 2026 11:59 PM ET on Polymarket; paperwork or exploratory talk isn't an announcement on either; same pattern as the approved KX...RUN-28 pairs. Kalshi lists it a second time beside KXPRESRUN-27JAN01-JMCE.",
    "approved": "2026-12-26"
+  },
+  {
+   "id": "KXTRUMPELSAYEDMEET-27FEB01-FEB01|will-trump-meet-with-abdul-el-sayed-by-january-31-2027",
+   "kalshi": "KXTRUMPELSAYEDMEET-27FEB01-FEB01",
+   "poly_slug": "will-trump-meet-with-abdul-el-sayed-by-january-31-2027",
+   "poly_outcome_for_kalshi_yes": "Yes",
+   "note": "Both need Trump and Abdul El-Sayed to meet and interact in person (calls, letters, co-attendance don't count on either), by Jan 31 2027 11:59 PM ET on both (Kalshi before Feb 1 ET); same template as the approved Eisenkot and Huang December pairs. Start dates differ slightly (issuance vs market creation), but both sites still price it as open.",
+   "approved": "2026-12-30"
+  },
+  {
+   "id": "KXTRUMPHUANGMEET-27JAN01-27FEB01|will-trump-meet-with-jensen-huang-by-january-31-2027",
+   "kalshi": "KXTRUMPHUANGMEET-27JAN01-27FEB01",
+   "poly_slug": "will-trump-meet-with-jensen-huang-by-january-31-2027",
+   "poly_outcome_for_kalshi_yes": "Yes",
+   "note": "Both need Trump and Jensen Huang to meet and interact in person (calls, letters, co-attendance don't count on either), by Jan 31 2027 11:59 PM ET on both (Kalshi before Feb 1 ET); same template as the approved Eisenkot and Huang December pairs. Start dates differ slightly (issuance vs market creation), but both sites still price it as open.",
+   "approved": "2026-12-30"
   }
  ],
  "rejected": [
@@ -9803,6 +9819,126 @@
    "id": "KXCLAUDE-CLAUDE6-27JUN30|claude-6-released-by-june-30-2027",
    "reason": "Kalshi ends before Jun 30, Polymarket includes Jun 30; beta and waitlist rules differ too.",
    "date": "2026-12-29"
+  },
+  {
+   "id": "KXFEAR-26DEC31-FEAR|will-the-fear-greed-index-be-76-100-on-january-8-2027",
+   "reason": "Different days (Dec 31 vs Jan 8) and different ranges (Fear vs Extreme Greed).",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "KXHEGSETHOUT-26APR-27FEB01|pete-hegseth-out-as-secretary-of-defense-by-january-31-2027",
+   "reason": "Polymarket pays on an announcement, Kalshi needs him to have really left; Kalshi's death clause pays the last fair price.",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "KXRT-CHI-75|children-of-blood-and-bone-rotten-tomatoes-score-20270118-threshold-75",
+   "reason": "Kalshi needs strictly ABOVE the number, Polymarket AT LEAST it: an exact hit splits them.",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "KXRT-CHI-55|children-of-blood-and-bone-rotten-tomatoes-score-20270118-threshold-55",
+   "reason": "Kalshi needs strictly ABOVE the number, Polymarket AT LEAST it: an exact hit splits them.",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "KXU3-26DEC-T4.0|will-the-december-2026-unemployment-rate-be-4pt0",
+   "reason": "Different questions: above 4.0 vs exactly 4.0.",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "KXPCECORE-26DEC-T0.1|will-core-pce-mom-be-0pt1-in-december",
+   "reason": "Different questions: above 0.1 vs exactly 0.1; Kalshi No also covers 0.0 and below.",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "KXNFLNEXTTEAM-27ARODGERS8-NYG|will-aaron-rodgers-sign-with-the-new-york-giants-by-january-11-2027",
+   "reason": "Kalshi ends before Jan 11, Polymarket includes Jan 11; 'remains on his team' and no-team rules differ too.",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "KXBUNDESLIGATEAMPOINTS-27-RBL60|will-rb-leipzig-finish-in-the-top-4-of-the-2026-27-bundesliga-season",
+   "reason": "Different questions: 60+ points vs a top-4 finish.",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "KX2YRDIRHM-26DEC31H-T4.90|will-the-2-year-treasury-yield-hit-4pt90-before-2027",
+   "reason": "Kalshi needs strictly ABOVE the number, Polymarket AT LEAST it: an exact hit splits them.",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "KXCHIPEXPORTLAW-26NOV-27JAN02|will-export-control-chip-security-become-law-this-year",
+   "reason": "Kalshi counts any chip export restriction law through Jan 1, Polymarket only location-verification security, by Dec 31.",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "KXEPLTEAMPOINTS-27-AVL65|will-aston-villa-finish-in-the-top-6-of-the-2026-27-english-premier-league-season",
+   "reason": "Different questions: 65+ points vs a top-6 finish.",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "KXSUEZWEEKLY-27JAN03-T300|will-300-ships-transit-the-suez-canal-week-of-december-28",
+   "reason": "Kalshi needs strictly ABOVE the number, Polymarket AT LEAST it: an exact hit splits them.",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "KXHORMUZPEAK-27JAN03-T7|will-7-ships-transit-the-strait-of-hormuz-on-any-day-week-of-december-28",
+   "reason": "Kalshi needs strictly ABOVE the number, Polymarket AT LEAST it: an exact hit splits them.",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "KXHORMUZPEAK-27JAN03-T4|will-4-ships-transit-the-strait-of-hormuz-on-any-day-week-of-december-28",
+   "reason": "Kalshi needs strictly ABOVE the number, Polymarket AT LEAST it: an exact hit splits them.",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "KXNBAESCALATORPTS-26DEC29PHISAC-PHILJAMES23|will-lebron-james-announce-a-presidential-run-before-2027",
+   "reason": "Different questions: LeBron's points in one game vs a presidential run.",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "KXUST10AM-26DEC31-T5.00|will-the-5-year-treasury-yield-hit-5pt00-before-2027-readd",
+   "reason": "Different bonds: 10-year on Dec 31 only vs 5-year on any day.",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "KXAPRPOTUS-27JAN01-37.6|will-trumps-approval-rating-be-between-37pt5-and-37pt9-on-january-1-2027",
+   "reason": "Different ranges (37.5-37.7 vs 37.5-37.9) and different hours of the day.",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "KXUST10AM-26DEC31-T5.14|will-the-5-year-treasury-yield-hit-5pt15-before-2027",
+   "reason": "Different bonds: 10-year on Dec 31 only vs 5-year on any day.",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "KXFIRSTSUPERBOWLSONG-JAYZ27FEB15-NIP|will-jay-z-appear-at-the-2027-big-game-halftime-show",
+   "reason": "Different questions: Jay-Z's first song vs whether he appears.",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "KXLLM1-26DEC31-OAI|chatgpt-outage-by-december-31-2026-20261201",
+   "reason": "Different questions: best AI model vs a ChatGPT outage.",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "KXYTVIEWSHIGH-KEN27JAN-8.0M|will-kendrick-lamar-release-an-album-in-2026",
+   "reason": "Different questions: YouTube views vs an album release.",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "KXTOUR-27-TRA|will-travis-scott-release-an-album-in-2026",
+   "reason": "Different questions: a new tour vs an album release.",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "KXDOJEPSTEINLIST-27JUL-BCLI|will-bill-clinton-testify-to-congress-about-epstein-20261217",
+   "reason": "Different questions: named in released files vs testifying to Congress.",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "KXHORMUZZERO-28JAN01-B270101|will-5-ships-transit-the-strait-of-hormuz-on-any-day-week-of-december-28",
+   "reason": "Different questions: a zero-ship day before Jan 1 vs a day with 5+ ships that week.",
+   "date": "2026-12-30"
   }
  ],
  "rejected_events": [
@@ -10155,6 +10291,21 @@
    "event": "KXPANAMAWEEKLY-27JAN03",
    "reason": "Kalshi needs strictly ABOVE the number, Polymarket AT LEAST it: an exact hit splits them.",
    "date": "2026-12-29"
+  },
+  {
+   "event": "KXRT-CHI",
+   "reason": "Kalshi needs strictly ABOVE the number, Polymarket AT LEAST it: an exact hit splits them.",
+   "date": "2026-12-30"
+  },
+  {
+   "event": "KXSUEZWEEKLY-27JAN03",
+   "reason": "Kalshi needs strictly ABOVE the number, Polymarket AT LEAST it: an exact hit splits them.",
+   "date": "2026-12-30"
+  },
+  {
+   "event": "KXHORMUZPEAK-27JAN03",
+   "reason": "Kalshi needs strictly ABOVE the number, Polymarket AT LEAST it: an exact hit splits them.",
+   "date": "2026-12-30"
   }
  ]
 }
