@@ -1,5 +1,5 @@
 {
- "bids": 10,
+ "bids": 11,
  "filled": {
   "KXNCAAWBGAME-26DEC30CHARTEM-CHAR@1798661224": {
    "ask": 0.97,
@@ -69,6 +69,12 @@
   }
  },
  "games": {
+  "KXNCAAMBGAME-26DEC30AMERLEH": {
+   "rs": {},
+   "t": 1798672327.4206495,
+   "ticker": "KXNCAAMBGAME-26DEC30AMERLEH-AMER",
+   "used": 0.0
+  },
   "KXNCAAMBGAME-26DEC30LAFNAVY": {
    "rs": {},
    "t": 1798671187.4003403,
@@ -98,7 +104,7 @@
    "used": 24.7
   }
  },
- "last_look": "2026-12-30T22:59:27Z",
- "nobody_sold": 4,
+ "last_look": "2026-12-30T23:14:17Z",
+ "nobody_sold": 5,
  "open": {}
 }
