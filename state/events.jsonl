@@ -178942,3 +178942,7 @@
 {"minutes_left": 2.47, "price": 0.981, "queue": 431.14, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC291945-45", "track": "kc_maker_mid", "ts": "2026-12-30T00:42:37Z", "type": "kmaker_order"}
 {"minutes_left": 2.47, "price": 0.981, "queue": 431.14, "shares": 2, "side": "yes", "ticker": "KXSOL15M-26DEC291945-45", "track": "kc_maker_pct", "ts": "2026-12-30T00:42:37Z", "type": "kmaker_order"}
 {"minutes_left": 2.47, "price": 0.994, "queue": 455.57, "shares": 10, "side": "yes", "ticker": "KXZEC15M-26DEC291945-45", "track": "kc_maker_safe_usd_new", "ts": "2026-12-30T00:42:39Z", "type": "kmaker_order"}
+{"kind": "other", "price": 0.974, "shares": 10, "side": "no", "ticker": "KXWHPRESSBRIEFING-TGAB", "track": "kalshi_patient", "ts": "2026-12-30T00:45:15Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXARTISTSTREAMSY-CARLIT26DEC31-65.0M", "track": "kalshi_patient", "ts": "2026-12-30T00:45:15Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXNHLGOAL-26DEC29STLCOL-STLATOROPCHENKO13-1", "track": "kalshi_patient", "ts": "2026-12-30T00:45:15Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXYTVIEWSHIGH-FUT27JAN-11.0M", "track": "kalshi_patient", "ts": "2026-12-30T00:45:15Z", "type": "kpatient_order"}
