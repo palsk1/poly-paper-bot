@@ -183840,3 +183840,4 @@
 {"minutes_left": 2.75, "price": 0.997, "queue": 1274.21, "shares": 1, "side": "no", "ticker": "KXETH15M-26DEC301800-00", "track": "kc_maker_pct", "ts": "2026-12-30T22:57:18Z", "type": "kmaker_order"}
 {"minutes_left": 2.75, "price": 0.995, "queue": 0, "shares": 10, "side": "no", "ticker": "KXSOL15M-26DEC301800-00", "track": "kc_maker", "ts": "2026-12-30T22:57:19Z", "type": "kmaker_order"}
 {"minutes_left": 2.75, "price": 0.995, "queue": 0, "shares": 1, "side": "no", "ticker": "KXSOL15M-26DEC301800-00", "track": "kc_maker_pct", "ts": "2026-12-30T22:57:19Z", "type": "kmaker_order"}
+{"fee": 0.0, "outcome": "Yes", "price": 0.67, "shares": 5, "title": "Israel x Iran ceasefire continues through January 31, 2027?", "token": "754374424392616270594892668883244087444001169638084084792576752757770289152", "track": "panic_fade_10c", "ts": "2026-12-30T23:01:51Z", "type": "paper_buy"}
