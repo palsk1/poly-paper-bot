@@ -1,5 +1,5 @@
 {
- "bids": 6,
+ "bids": 7,
  "filled": {
   "KXNBAGAME-26DEC29CHIATL-ATL@1798597539": {
    "ask": 0.97,
@@ -148,7 +148,27 @@
    "used": 24.25
   }
  },
- "last_look": "2026-12-30T02:29:19Z",
+ "last_look": "2026-12-30T02:44:09Z",
  "nobody_sold": 2,
- "open": {}
+ "open": {
+  "KXNCAAMBGAME-26DEC29NWSTSFA-NWST@1798598609": {
+   "ask": 0.98,
+   "bid": 0.97,
+   "event": "KXNCAAMBGAME-26DEC29NWSTSFA",
+   "expires": "2026-12-30T02:44:32Z",
+   "front": false,
+   "kind": "KXNCAAMBGAME",
+   "lead": 4,
+   "minutes_left": 0.13,
+   "outcome": "Northwestern St.",
+   "placed": "2026-12-30T02:43:32Z",
+   "price": 0.97,
+   "queue": 4069.16,
+   "series": "KXNCAAMBGAME",
+   "side": "yes",
+   "ticker": "KXNCAAMBGAME-26DEC29NWSTSFA-NWST",
+   "title": "Northwestern St. wins (Northwestern St.)",
+   "z": 3.69
+  }
+ }
 }
