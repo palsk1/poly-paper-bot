@@ -1,6 +1,72 @@
 {
- "bids": 2,
+ "bids": 6,
  "filled": {
+  "KXNBAGAME-26DEC29CHIATL-ATL@1798597539": {
+   "ask": 0.97,
+   "bid": 0.96,
+   "close": "2026-12-30T02:36:42Z",
+   "cost": 24.98,
+   "entry_fee": 0.02,
+   "event": "KXNBAGAME-26DEC29CHIATL",
+   "expires": "2026-12-30T02:26:42Z",
+   "filled": 26.0,
+   "filled_at": "2026-12-30T02:26:59Z",
+   "front": false,
+   "kind": "KXNBAGAME",
+   "lead": 5,
+   "minutes_left": 0.23,
+   "outcome": "Atlanta",
+   "placed": "2026-12-30T02:25:42Z",
+   "price": 0.96,
+   "queue": 198.03,
+   "rs_fill": {
+    "10": 10.4167,
+    "100": 104.1667,
+    "25": 26.0417,
+    "50": 52.0833
+   },
+   "series": "KXNBAGAME",
+   "shares": 26.0,
+   "side": "yes",
+   "tape_complete": true,
+   "through": true,
+   "ticker": "KXNBAGAME-26DEC29CHIATL-ATL",
+   "title": "Atlanta wins (Atlanta)",
+   "z": 3.6
+  },
+  "KXNBAGAME-26DEC29LACIND-LAC@1798597169": {
+   "ask": 0.98,
+   "bid": 0.97,
+   "close": "2026-12-30T02:36:44Z",
+   "cost": 24.27,
+   "entry_fee": 0.02,
+   "event": "KXNBAGAME-26DEC29LACIND",
+   "expires": "2026-12-30T02:20:32Z",
+   "filled": 25.0,
+   "filled_at": "2026-12-30T02:20:49Z",
+   "front": false,
+   "kind": "KXNBAGAME",
+   "lead": 16,
+   "minutes_left": 6.48,
+   "outcome": "Los Angeles C",
+   "placed": "2026-12-30T02:19:32Z",
+   "price": 0.97,
+   "queue": 12420.37,
+   "rs_fill": {
+    "10": 10.3093,
+    "100": 103.0928,
+    "25": 25.7732,
+    "50": 51.5464
+   },
+   "series": "KXNBAGAME",
+   "shares": 25.0,
+   "side": "yes",
+   "tape_complete": true,
+   "through": true,
+   "ticker": "KXNBAGAME-26DEC29LACIND-LAC",
+   "title": "Los Angeles C wins (Los Angeles C)",
+   "z": 3.08
+  },
   "KXNCAAWBGAME-26DEC29FURUNCG-UNCG@1798596579": {
    "ask": 0.98,
    "bid": 0.97,
@@ -36,6 +102,34 @@
   }
  },
  "games": {
+  "KXNBAGAME-26DEC29CHIATL": {
+   "rs": {
+    "10": 10.0,
+    "100": 100.0,
+    "25": 25.0,
+    "50": 50.0
+   },
+   "t": 1798597619.3369474,
+   "ticker": "KXNBAGAME-26DEC29CHIATL-ATL",
+   "used": 24.96
+  },
+  "KXNBAGAME-26DEC29LACIND": {
+   "rs": {
+    "10": 10.0,
+    "100": 100.0,
+    "25": 25.0,
+    "50": 50.0
+   },
+   "t": 1798597249.3445954,
+   "ticker": "KXNBAGAME-26DEC29LACIND-LAC",
+   "used": 24.25
+  },
+  "KXNCAAMBGAME-26DEC29IONAMRMK": {
+   "rs": {},
+   "t": 1798597759.337254,
+   "ticker": "KXNCAAMBGAME-26DEC29IONAMRMK-MRMK",
+   "used": 0.0
+  },
   "KXNCAAMBGAME-26DEC29MRSTMSM": {
    "rs": {},
    "t": 1798596329.3216388,
@@ -54,7 +148,7 @@
    "used": 24.25
   }
  },
- "last_look": "2026-12-30T02:14:19Z",
- "nobody_sold": 1,
+ "last_look": "2026-12-30T02:29:19Z",
+ "nobody_sold": 2,
  "open": {}
 }
