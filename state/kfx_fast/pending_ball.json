@@ -66,39 +66,6 @@
    "ticker": "KXNBAGAME-26DEC29LACIND-LAC",
    "title": "Los Angeles C wins (Los Angeles C)",
    "z": 3.08
-  },
-  "KXNCAAWBGAME-26DEC29FURUNCG-UNCG@1798596579": {
-   "ask": 0.98,
-   "bid": 0.97,
-   "close": "2026-12-30T02:20:42Z",
-   "cost": 24.25,
-   "entry_fee": 0.0,
-   "event": "KXNCAAWBGAME-26DEC29FURUNCG",
-   "expires": "2026-12-30T02:10:42Z",
-   "filled": 25.0,
-   "filled_at": "2026-12-30T02:10:59Z",
-   "front": false,
-   "kind": "KXNCAAWBGAME",
-   "lead": 4,
-   "minutes_left": 0.1,
-   "outcome": "UNC Greensboro",
-   "placed": "2026-12-30T02:09:42Z",
-   "price": 0.97,
-   "queue": 0.01,
-   "rs_fill": {
-    "10": 10.3093,
-    "100": 103.0928,
-    "25": 25.7732,
-    "50": 51.5464
-   },
-   "series": "KXNCAAWBGAME",
-   "shares": 25.0,
-   "side": "yes",
-   "tape_complete": true,
-   "through": true,
-   "ticker": "KXNCAAWBGAME-26DEC29FURUNCG-UNCG",
-   "title": "UNC Greensboro wins (UNC Greensboro)",
-   "z": 3.56
   }
  },
  "games": {
@@ -130,31 +97,14 @@
    "ticker": "KXNCAAMBGAME-26DEC29IONAMRMK-MRMK",
    "used": 0.0
   },
-  "KXNCAAMBGAME-26DEC29MRSTMSM": {
-   "rs": {},
-   "t": 1798596329.3216388,
-   "ticker": "KXNCAAMBGAME-26DEC29MRSTMSM-MSM",
-   "used": 0.0
-  },
   "KXNCAAMBGAME-26DEC29NWSTSFA": {
    "rs": {},
    "t": 1798598689.4069366,
    "ticker": "KXNCAAMBGAME-26DEC29NWSTSFA-NWST",
    "used": 0.0
-  },
-  "KXNCAAWBGAME-26DEC29FURUNCG": {
-   "rs": {
-    "10": 10.0,
-    "100": 100.0,
-    "25": 25.0,
-    "50": 50.0
-   },
-   "t": 1798596659.3188162,
-   "ticker": "KXNCAAWBGAME-26DEC29FURUNCG-UNCG",
-   "used": 24.25
   }
  },
- "last_look": "2026-12-30T13:59:24Z",
+ "last_look": "2026-12-30T14:14:14Z",
  "nobody_sold": 3,
  "open": {}
 }
