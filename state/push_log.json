@@ -148,40 +148,10 @@
   "2026-12-30": {
    "failed": 0,
    "muted": 2,
-   "sent": 0
+   "sent": 5
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[kc_maker] FLIP: a late favorite lost ($-9.54)",
-   "track": "kc_maker",
-   "ts": "2026-12-17T00:32:03Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker] FLIP: a late favorite lost ($-9.89)",
-   "track": "kc_maker",
-   "ts": "2026-12-17T00:32:04Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker] FLIP: a late favorite lost ($-9.85)",
-   "track": "kc_maker",
-   "ts": "2026-12-17T00:32:04Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker_safe] FLIP: a late favorite lost ($-9.97)",
-   "track": "kc_maker_safe",
-   "ts": "2026-12-17T00:32:04Z"
-  },
-  {
-   "result": "sent",
-   "title": "[kc_maker_safe_usd] FLIP: a late favorite lost ($-9.97)",
-   "track": "kc_maker_safe_usd",
-   "ts": "2026-12-17T00:32:05Z"
-  },
   {
    "result": "sent",
    "title": "[kc_maker_mid_fast] FLIP: a late favorite lost ($-9.76)",
@@ -1351,6 +1321,36 @@
    "title": "[kc_maker] FLIP: a late favorite lost ($-9.62)",
    "track": "kc_maker",
    "ts": "2026-12-29T23:02:14Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.55)",
+   "track": "kc_maker",
+   "ts": "2026-12-30T00:17:03Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_safe] FLIP: a late favorite lost ($-9.55)",
+   "track": "kc_maker_safe",
+   "ts": "2026-12-30T00:17:07Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_safe_usd_10m_fast] FLIP: a late favorite lost ($-9.82)",
+   "track": "kc_maker_safe_usd_10m_fast",
+   "ts": "2026-12-30T00:17:08Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_safe_usd_10m_fast] FLIP: a late favorite lost ($-9.83)",
+   "track": "kc_maker_safe_usd_10m_fast",
+   "ts": "2026-12-30T00:17:08Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_safe_kprice] FLIP: a late favorite lost ($-9.55)",
+   "track": "kc_maker_safe_kprice",
+   "ts": "2026-12-30T00:17:09Z"
   }
  ]
 }
