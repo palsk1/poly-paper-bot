@@ -136,6 +136,12 @@
    "ticker": "KXNCAAMBGAME-26DEC29MRSTMSM-MSM",
    "used": 0.0
   },
+  "KXNCAAMBGAME-26DEC29NWSTSFA": {
+   "rs": {},
+   "t": 1798598689.4069366,
+   "ticker": "KXNCAAMBGAME-26DEC29NWSTSFA-NWST",
+   "used": 0.0
+  },
   "KXNCAAWBGAME-26DEC29FURUNCG": {
    "rs": {
     "10": 10.0,
@@ -148,27 +154,7 @@
    "used": 24.25
   }
  },
- "last_look": "2026-12-30T02:44:09Z",
- "nobody_sold": 2,
- "open": {
-  "KXNCAAMBGAME-26DEC29NWSTSFA-NWST@1798598609": {
-   "ask": 0.98,
-   "bid": 0.97,
-   "event": "KXNCAAMBGAME-26DEC29NWSTSFA",
-   "expires": "2026-12-30T02:44:32Z",
-   "front": false,
-   "kind": "KXNCAAMBGAME",
-   "lead": 4,
-   "minutes_left": 0.13,
-   "outcome": "Northwestern St.",
-   "placed": "2026-12-30T02:43:32Z",
-   "price": 0.97,
-   "queue": 4069.16,
-   "series": "KXNCAAMBGAME",
-   "side": "yes",
-   "ticker": "KXNCAAMBGAME-26DEC29NWSTSFA-NWST",
-   "title": "Northwestern St. wins (Northwestern St.)",
-   "z": 3.69
-  }
- }
+ "last_look": "2026-12-30T02:59:39Z",
+ "nobody_sold": 3,
+ "open": {}
 }
