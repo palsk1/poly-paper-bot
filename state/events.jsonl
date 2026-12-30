@@ -182922,3 +182922,4 @@
 {"minutes_left": 5.26, "price": 0.992, "queue": 441.53, "shares": 10, "side": "yes", "ticker": "KXXRP15M-26DEC301330-30", "track": "kc_maker_safe_kprice", "ts": "2026-12-30T18:24:51Z", "type": "kmaker_order"}
 {"minutes_left": 5.26, "price": 0.992, "queue": 441.53, "shares": 6, "side": "yes", "ticker": "KXXRP15M-26DEC301330-30", "track": "kc_filter_reference", "ts": "2026-12-30T18:24:51Z", "type": "kmaker_order"}
 {"minutes_left": 5.26, "price": 0.988, "queue": 94.12, "shares": 10, "side": "yes", "ticker": "KXZEC15M-26DEC301330-30", "track": "kc_maker_safe_usd_new", "ts": "2026-12-30T18:24:52Z", "type": "kmaker_order"}
+{"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXNBAREBPROT-26DEC30PHIPHX-PHXDBOOKER15-8", "track": "kalshi_patient", "ts": "2026-12-30T18:29:57Z", "type": "kpatient_order"}
