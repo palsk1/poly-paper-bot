@@ -181906,3 +181906,13 @@
 {"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXRAINLAXM-26DEC-8", "track": "kalshi_patient", "ts": "2026-12-30T13:34:05Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXNYCBILLIONAIRES-26-115", "track": "kalshi_patient", "ts": "2026-12-30T13:34:05Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXAUCPIYOY-27JAN05-T4.9", "track": "kalshi_patient", "ts": "2026-12-30T13:34:05Z", "type": "kpatient_order"}
+{"minutes_left": 3.21, "price": 0.971, "queue": 4405.77, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC300845-45", "track": "kc_maker", "ts": "2026-12-30T13:41:47Z", "type": "kmaker_order"}
+{"minutes_left": 3.21, "price": 0.971, "queue": 4405.77, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC300845-45", "track": "kc_maker_safe", "ts": "2026-12-30T13:41:48Z", "type": "kmaker_order"}
+{"minutes_left": 3.21, "price": 0.971, "queue": 4405.77, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC300845-45", "track": "kc_maker_mid", "ts": "2026-12-30T13:41:48Z", "type": "kmaker_order"}
+{"minutes_left": 3.21, "price": 0.971, "queue": 4405.77, "shares": 1, "side": "yes", "ticker": "KXBTC15M-26DEC300845-45", "track": "kc_maker_pct", "ts": "2026-12-30T13:41:48Z", "type": "kmaker_order"}
+{"minutes_left": 3.21, "price": 0.971, "queue": 4405.77, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC300845-45", "track": "kc_maker_safe_kprice", "ts": "2026-12-30T13:41:48Z", "type": "kmaker_order"}
+{"minutes_left": 3.21, "price": 0.95, "queue": 242.0, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC300845-45", "track": "kc_maker", "ts": "2026-12-30T13:41:49Z", "type": "kmaker_order"}
+{"minutes_left": 3.21, "price": 0.95, "queue": 242.0, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC300845-45", "track": "kc_maker_safe", "ts": "2026-12-30T13:41:49Z", "type": "kmaker_order"}
+{"minutes_left": 3.21, "price": 0.95, "queue": 242.0, "shares": 1, "side": "yes", "ticker": "KXETH15M-26DEC300845-45", "track": "kc_maker_pct", "ts": "2026-12-30T13:41:49Z", "type": "kmaker_order"}
+{"filled": 10.0, "price": 0.94, "side": "no", "through": true, "ticker": "KXGOLDD-26DEC3017-T3586", "track": "kalshi_patient", "ts": "2026-12-30T13:41:54Z", "type": "kpatient_fill"}
+{"filled": 10.0, "price": 0.91, "side": "no", "through": true, "ticker": "KXNFLTD-27JAN03DETCHI-CHICHIDST-1", "track": "kalshi_patient", "ts": "2026-12-30T13:41:54Z", "type": "kpatient_fill"}
