@@ -180503,3 +180503,4 @@
 {"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC300130-30", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-30T06:32:15Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC300130-30", "track": "kc_maker_mid_fast", "ts": "2026-12-30T06:32:16Z", "type": "kmaker_fill"}
 {"filled": 2.0, "pnl": 0.064, "price": 0.968, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC300130-30", "track": "kc_maker_pct", "ts": "2026-12-30T06:32:16Z", "type": "kmaker_fill"}
+{"outcome": "Rockets", "pnl": -2.6125, "price": 0.0, "reason": "resolved", "title": "Rockets vs. Lakers", "token": "705806764822382159278267446607751995896520032610117215030073916803858300928", "track": "sharp_pinnacle", "ts": "2026-12-30T06:35:43Z", "type": "paper_close"}
