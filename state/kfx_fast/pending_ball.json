@@ -1,5 +1,5 @@
 {
- "bids": 32,
+ "bids": 33,
  "filled": {
   "KXNCAAMBGAME-26DEC31ARSTJMU-JMU@1798752005": {
    "ask": 0.95,
@@ -146,6 +146,12 @@
    "ticker": "KXNCAAMBGAME-26DEC31ARSTJMU-JMU",
    "used": 24.44
   },
+  "KXNCAAMBGAME-26DEC31FIUNMSU": {
+   "rs": {},
+   "t": 1798758235.4785507,
+   "ticker": "KXNCAAMBGAME-26DEC31FIUNMSU-FIU",
+   "used": 0.0
+  },
   "KXNCAAMBGAME-26DEC31MOSUSHSU": {
    "rs": {
     "10": 10.0,
@@ -204,27 +210,7 @@
    "used": 0.0
   }
  },
- "last_look": "2026-12-31T22:59:35Z",
- "nobody_sold": 15,
- "open": {
-  "KXNCAAMBGAME-26DEC31USAMRSH-USA@1798757915": {
-   "ask": 0.9,
-   "bid": 0.89,
-   "event": "KXNCAAMBGAME-26DEC31USAMRSH",
-   "expires": "2026-12-31T22:59:38Z",
-   "front": false,
-   "kind": "KXNCAAMBGAME",
-   "lead": 4,
-   "minutes_left": 0.23,
-   "outcome": "South Alabama",
-   "placed": "2026-12-31T22:58:38Z",
-   "price": 0.89,
-   "queue": 0.01,
-   "series": "KXNCAAMBGAME",
-   "side": "yes",
-   "ticker": "KXNCAAMBGAME-26DEC31USAMRSH-USA",
-   "title": "South Alabama wins (South Alabama)",
-   "z": 3.29
-  }
- }
+ "last_look": "2026-12-31T23:14:15Z",
+ "nobody_sold": 16,
+ "open": {}
 }
