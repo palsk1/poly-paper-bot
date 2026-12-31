@@ -1,6 +1,39 @@
 {
- "bids": 14,
+ "bids": 15,
  "filled": {
+  "KXNCAAMBGAME-26DEC30FURVMI-FUR@1798679117": {
+   "ask": 0.98,
+   "bid": 0.97,
+   "close": "2026-12-31T01:16:20Z",
+   "cost": 24.27,
+   "entry_fee": 0.02,
+   "event": "KXNCAAMBGAME-26DEC30FURVMI",
+   "expires": "2026-12-31T01:06:20Z",
+   "filled": 25.0,
+   "filled_at": "2026-12-31T01:06:37Z",
+   "front": false,
+   "kind": "KXNCAAMBGAME",
+   "lead": 7,
+   "minutes_left": 1.07,
+   "outcome": "Furman",
+   "placed": "2026-12-31T01:05:20Z",
+   "price": 0.97,
+   "queue": 967.44,
+   "rs_fill": {
+    "10": 10.3093,
+    "100": 103.0928,
+    "25": 25.7732,
+    "50": 51.5464
+   },
+   "series": "KXNCAAMBGAME",
+   "shares": 25.0,
+   "side": "yes",
+   "tape_complete": true,
+   "through": true,
+   "ticker": "KXNCAAMBGAME-26DEC30FURVMI-FUR",
+   "title": "Furman wins (Furman)",
+   "z": 3.49
+  },
   "KXNCAAMBGAME-26DEC30SJUPROV-PROV@1798677957": {
    "ask": 0.98,
    "bid": 0.97,
@@ -141,6 +174,17 @@
    "ticker": "KXNCAAMBGAME-26DEC30AMERLEH-AMER",
    "used": 0.0
   },
+  "KXNCAAMBGAME-26DEC30FURVMI": {
+   "rs": {
+    "10": 10.0,
+    "100": 100.0,
+    "25": 25.0,
+    "50": 50.0
+   },
+   "t": 1798679197.7002382,
+   "ticker": "KXNCAAMBGAME-26DEC30FURVMI-FUR",
+   "used": 24.25
+  },
   "KXNCAAMBGAME-26DEC30LAFNAVY": {
    "rs": {},
    "t": 1798671187.4003403,
@@ -198,7 +242,7 @@
    "used": 24.25
   }
  },
- "last_look": "2026-12-31T00:59:17Z",
+ "last_look": "2026-12-31T01:14:17Z",
  "nobody_sold": 6,
  "open": {}
 }
