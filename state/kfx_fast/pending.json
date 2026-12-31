@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-31T05:29:08Z",
- "last_window": "2026-12-31T05:30:00Z",
- "looks": 76203,
+ "last_look": "2026-12-31T05:44:18Z",
+ "last_window": "2026-12-31T05:45:00Z",
+ "looks": 76228,
  "orders": {
   "KXEURUSD15M-26DEC310030-30": {
    "ask": 0.98,
@@ -86,27 +86,6 @@
    "strike": 1.2697,
    "ticker": "KXGBPUSD15M-26DEC310030-30",
    "title": "GBP/USD price up in next 15 mins? (Target price: 1.26970)"
-  },
-  "KXGOLD15M-26DEC302145-45": {
-   "ask": 0.999,
-   "bid": 0.998,
-   "close": "2026-12-31T02:45:00Z",
-   "cost": 9.98,
-   "fast": true,
-   "front": false,
-   "kalshi_z": 2.46,
-   "minutes_left": 1.12,
-   "outcome": "yes",
-   "placed": "2026-12-31T02:44:16Z",
-   "price": 0.998,
-   "queue": 12233.77,
-   "series": "KXGOLD15M",
-   "shares": 10,
-   "side": "yes",
-   "spot_z": null,
-   "strike": 3537.61,
-   "ticker": "KXGOLD15M-26DEC302145-45",
-   "title": "Gold price up in next 15 mins? (Target Price: $3,537.61)"
   },
   "KXGOLD15M-26DEC302200-00": {
    "ask": 0.998,
@@ -276,26 +255,26 @@
    "ticker": "KXPLATINUM15M-26DEC310030-30",
    "title": "Platinum price up in next 15 mins? (Target Price: $1,436.713)"
   },
-  "KXSILVER15M-26DEC302145-45": {
-   "ask": 0.997,
-   "bid": 0.996,
-   "close": "2026-12-31T02:45:00Z",
-   "cost": 9.96,
+  "KXPLATINUM15M-26DEC310045-45": {
+   "ask": 0.99,
+   "bid": 0.98,
+   "close": "2026-12-31T05:45:00Z",
+   "cost": 9.8,
    "fast": true,
    "front": false,
-   "kalshi_z": 2.31,
-   "minutes_left": 2.34,
-   "outcome": "yes",
-   "placed": "2026-12-31T02:43:03Z",
-   "price": 0.996,
-   "queue": 75.11,
-   "series": "KXSILVER15M",
+   "kalshi_z": 2.32,
+   "minutes_left": 2.42,
+   "outcome": "no",
+   "placed": "2026-12-31T05:42:47Z",
+   "price": 0.98,
+   "queue": 1069.26,
+   "series": "KXPLATINUM15M",
    "shares": 10,
-   "side": "yes",
+   "side": "no",
    "spot_z": null,
-   "strike": 40.562,
-   "ticker": "KXSILVER15M-26DEC302145-45",
-   "title": "Silver price up in next 15 mins? (Target Price: $40.562)"
+   "strike": 1427.833,
+   "ticker": "KXPLATINUM15M-26DEC310045-45",
+   "title": "Platinum price up in next 15 mins? (Target Price: $1,427.833)"
   },
   "KXSILVER15M-26DEC302200-00": {
    "ask": 0.998,
