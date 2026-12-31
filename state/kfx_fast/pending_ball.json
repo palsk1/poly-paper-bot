@@ -1,39 +1,6 @@
 {
  "bids": 21,
  "filled": {
-  "KXNCAAMBGAME-26DEC30MILWDET-MILW@1798682097": {
-   "ask": 0.97,
-   "bid": 0.96,
-   "close": "2026-12-31T02:06:00Z",
-   "cost": 24.98,
-   "entry_fee": 0.02,
-   "event": "KXNCAAMBGAME-26DEC30MILWDET",
-   "expires": "2026-12-31T01:56:00Z",
-   "filled": 26.0,
-   "filled_at": "2026-12-31T01:56:17Z",
-   "front": false,
-   "kind": "KXNCAAMBGAME",
-   "lead": 6,
-   "minutes_left": 0.68,
-   "outcome": "Milwaukee",
-   "placed": "2026-12-31T01:55:00Z",
-   "price": 0.96,
-   "queue": 155.03,
-   "rs_fill": {
-    "10": 10.4167,
-    "100": 104.1667,
-    "25": 26.0417,
-    "50": 52.0833
-   },
-   "series": "KXNCAAMBGAME",
-   "shares": 26.0,
-   "side": "yes",
-   "tape_complete": true,
-   "through": true,
-   "ticker": "KXNCAAMBGAME-26DEC30MILWDET-MILW",
-   "title": "Milwaukee wins (Milwaukee)",
-   "z": 3.55
-  },
   "KXNCAAMBGAME-26DEC30SLUFOR-FOR@1798682907": {
    "ask": 0.95,
    "bid": 0.93,
@@ -102,23 +69,6 @@
   }
  },
  "games": {
-  "KXNCAAMBGAME-26DEC30CITUNCG": {
-   "rs": {},
-   "t": 1798681627.5226727,
-   "ticker": "KXNCAAMBGAME-26DEC30CITUNCG-UNCG",
-   "used": 0.0
-  },
-  "KXNCAAMBGAME-26DEC30MILWDET": {
-   "rs": {
-    "10": 10.0,
-    "100": 100.0,
-    "25": 25.0,
-    "50": 50.0
-   },
-   "t": 1798682177.5157397,
-   "ticker": "KXNCAAMBGAME-26DEC30MILWDET-MILW",
-   "used": 24.96
-  },
   "KXNCAAMBGAME-26DEC30SLUFOR": {
    "rs": {
     "10": 10.0,
@@ -142,7 +92,7 @@
    "used": 24.25
   }
  },
- "last_look": "2026-12-31T13:44:14Z",
+ "last_look": "2026-12-31T13:59:34Z",
  "nobody_sold": 9,
  "open": {}
 }
