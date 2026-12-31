@@ -184991,3 +184991,5 @@
 {"filled": 1.0, "pnl": 0.021, "price": 0.979, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC302315-15", "track": "kc_maker_pct", "ts": "2026-12-31T04:16:47Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC302315-15", "track": "kc_maker_safe_kprice", "ts": "2026-12-31T04:16:47Z", "type": "kmaker_fill"}
 {"filled": 6.0, "pnl": 0.03, "price": 0.995, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC302315-15", "track": "kc_filter_reference", "ts": "2026-12-31T04:16:47Z", "type": "kmaker_fill"}
+{"cost": 4.0577, "title": "Will the price of Bitcoin be above $54,000 on January 5?", "token": "762809942609097449035620049659330381200480657096560339278341723046992150529", "track": "crypto_no", "ts": "2026-12-31T04:30:59Z", "type": "skip_no_cash"}
+{"fee": 0.0415, "outcome": "Draw", "price": 0.21, "shares": 5, "title": "Will Western Sydney Wanderers FC vs. Macarthur FC end in a draw?", "token": "1008452395117990983983843468479822237232921056592181931386131968271734276352", "track": "soccer_draw", "ts": "2026-12-31T04:31:05Z", "type": "paper_buy"}
