@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-31T08:29:25Z",
- "last_window": "2026-12-31T08:30:00Z",
- "looks": 76505,
+ "last_look": "2026-12-31T08:44:28Z",
+ "last_window": "2026-12-31T08:45:00Z",
+ "looks": 76531,
  "orders": {
   "KXAUDUSD15M-26DEC310100-30": {
    "ask": 0.99,
@@ -254,27 +254,6 @@
    "strike": 927.374,
    "ticker": "KXPALLADIUM15M-26DEC310230-30",
    "title": "Palladium price up in next 15 mins? (Target Price: $927.374)"
-  },
-  "KXPLATINUM15M-26DEC310045-45": {
-   "ask": 0.99,
-   "bid": 0.98,
-   "close": "2026-12-31T05:45:00Z",
-   "cost": 9.8,
-   "fast": true,
-   "front": false,
-   "kalshi_z": 2.32,
-   "minutes_left": 2.42,
-   "outcome": "no",
-   "placed": "2026-12-31T05:42:47Z",
-   "price": 0.98,
-   "queue": 1069.26,
-   "series": "KXPLATINUM15M",
-   "shares": 10,
-   "side": "no",
-   "spot_z": null,
-   "strike": 1427.833,
-   "ticker": "KXPLATINUM15M-26DEC310045-45",
-   "title": "Platinum price up in next 15 mins? (Target Price: $1,427.833)"
   },
   "KXSILVER15M-26DEC310145-45": {
    "ask": 0.999,
