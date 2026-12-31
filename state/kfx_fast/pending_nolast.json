@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-31T15:44:22Z",
- "last_window": "2026-12-31T15:45:00Z",
- "looks": 74614,
+ "last_look": "2026-12-31T15:59:10Z",
+ "last_window": "2026-12-31T16:00:00Z",
+ "looks": 74639,
  "orders": {
   "KXAUDUSD15M-26DEC310815-30": {
    "ask": 0.99,
@@ -360,6 +360,27 @@
    "ticker": "KXSILVER15M-26DEC311000-00",
    "title": "Silver price up in next 15 mins? (Target Price: $43.041)"
   },
+  "KXSILVER15M-26DEC311100-00": {
+   "ask": 0.997,
+   "bid": 0.996,
+   "close": "2026-12-31T16:00:00Z",
+   "cost": 9.96,
+   "fast": true,
+   "front": false,
+   "kalshi_z": 2.45,
+   "minutes_left": 3.53,
+   "outcome": "no",
+   "placed": "2026-12-31T15:57:04Z",
+   "price": 0.996,
+   "queue": 411.63,
+   "series": "KXSILVER15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "strike": 42.639,
+   "ticker": "KXSILVER15M-26DEC311100-00",
+   "title": "Silver price up in next 15 mins? (Target Price: $42.639)"
+  },
   "KXUSDCAD15M-26DEC310915-30": {
    "ask": 0.99,
    "bid": 0.98,
@@ -380,27 +401,6 @@
    "strike": 1.44369,
    "ticker": "KXUSDCAD15M-26DEC310915-30",
    "title": "USD/CAD price up in next 15 mins? (Target price: 1.44369)"
-  },
-  "KXUSDJPY15M-26DEC310800-30": {
-   "ask": 0.98,
-   "bid": 0.97,
-   "close": "2026-12-31T13:00:00Z",
-   "cost": 9.7,
-   "fast": true,
-   "front": false,
-   "kalshi_z": 2.66,
-   "minutes_left": 2.05,
-   "outcome": "yes",
-   "placed": "2026-12-31T12:58:27Z",
-   "price": 0.97,
-   "queue": 45.75,
-   "series": "KXUSDJPY15M",
-   "shares": 10,
-   "side": "yes",
-   "spot_z": null,
-   "strike": 162.548,
-   "ticker": "KXUSDJPY15M-26DEC310800-30",
-   "title": "USD/JPY price up in next 15 mins? (Target price: 162.548)"
   },
   "KXUSDJPY15M-26DEC310815-30": {
    "ask": 0.96,
