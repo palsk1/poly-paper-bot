@@ -1,39 +1,6 @@
 {
  "bids": 21,
  "filled": {
-  "KXNCAAMBGAME-26DEC30SLUFOR-FOR@1798682907": {
-   "ask": 0.95,
-   "bid": 0.93,
-   "close": "2026-12-31T02:19:30Z",
-   "cost": 24.47,
-   "entry_fee": 0.03,
-   "event": "KXNCAAMBGAME-26DEC30SLUFOR",
-   "expires": "2026-12-31T02:09:30Z",
-   "filled": 26.0,
-   "filled_at": "2026-12-31T02:09:47Z",
-   "front": true,
-   "kind": "KXNCAAMBGAME",
-   "lead": 12,
-   "minutes_left": 3.82,
-   "outcome": "Fordham",
-   "placed": "2026-12-31T02:08:30Z",
-   "price": 0.94,
-   "queue": 0.0,
-   "rs_fill": {
-    "10": 10.6383,
-    "100": 106.383,
-    "25": 26.5957,
-    "50": 53.1915
-   },
-   "series": "KXNCAAMBGAME",
-   "shares": 26.0,
-   "side": "yes",
-   "tape_complete": true,
-   "through": true,
-   "ticker": "KXNCAAMBGAME-26DEC30SLUFOR-FOR",
-   "title": "Fordham wins (Fordham)",
-   "z": 3.4
-  },
   "KXNCAAMBGAME-26DEC30VCUSBON-SBON@1798685237": {
    "ask": 0.98,
    "bid": 0.97,
@@ -69,17 +36,6 @@
   }
  },
  "games": {
-  "KXNCAAMBGAME-26DEC30SLUFOR": {
-   "rs": {
-    "10": 10.0,
-    "100": 100.0,
-    "25": 25.0,
-    "50": 50.0
-   },
-   "t": 1798682987.5474136,
-   "ticker": "KXNCAAMBGAME-26DEC30SLUFOR-FOR",
-   "used": 24.44
-  },
   "KXNCAAMBGAME-26DEC30VCUSBON": {
    "rs": {
     "10": 10.0,
@@ -92,7 +48,7 @@
    "used": 24.25
   }
  },
- "last_look": "2026-12-31T13:59:34Z",
+ "last_look": "2026-12-31T14:14:14Z",
  "nobody_sold": 9,
  "open": {}
 }
