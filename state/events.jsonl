@@ -185861,3 +185861,4 @@
 {"kind": "sports", "price": 0.91, "shares": 10, "side": "yes", "ticker": "KXNFL1HTOTAL-26DEC31BALCIN-15", "track": "kalshi_patient", "ts": "2026-12-31T09:13:30Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXNBA1QSPREAD-26DEC31SASCHA-SAS16", "track": "kalshi_patient", "ts": "2026-12-31T09:13:30Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.91, "shares": 10, "side": "yes", "ticker": "KXBTCD-27JAN0117-T46999.99", "track": "kalshi_patient", "ts": "2026-12-31T09:13:30Z", "type": "kpatient_order"}
+{"fee": 0.0223, "outcome": "Portland State Vikings", "price": 0.099, "shares": 5, "title": "Montana State Bobcats vs. Portland State Vikings (W)", "token": "511852430863435893689244988494273607320532648519261142397655311861204123649", "track": "sharp_pinnacle", "ts": "2026-12-31T09:26:36Z", "type": "paper_buy"}
