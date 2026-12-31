@@ -187571,3 +187571,12 @@
 {"kind": "sports", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXNFLSPREAD-27JAN02WASJAC-WAS10", "track": "kalshi_patient", "ts": "2026-12-31T18:59:28Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXRAINLAXM-26DEC-7", "track": "kalshi_patient", "ts": "2026-12-31T18:59:28Z", "type": "kpatient_order"}
 {"kind": "other", "price": 0.971, "shares": 10, "side": "no", "ticker": "KXFEDGOVNOM-27-JBUL", "track": "kalshi_patient", "ts": "2026-12-31T18:59:28Z", "type": "kpatient_order"}
+{"cost": 4.0577, "title": "Will the price of Bitcoin be between $46,000 and $48,000 on January 5?", "token": "1297719857090812183696161042507480224006669668733277696757209099109578834945", "track": "crypto_no", "ts": "2026-12-31T19:08:09Z", "type": "skip_no_cash"}
+{"filled": 10.0, "pnl": 0.46, "price": 0.95, "side": "yes", "through": false, "ticker": "KXNATGAS15M-26DEC311400-00", "track": "kc_take_natgas", "ts": "2026-12-31T19:08:34Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.32, "price": 0.968, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC311400-00", "track": "kc_maker", "ts": "2026-12-31T19:08:42Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.32, "price": 0.968, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC311400-00", "track": "kc_maker_safe", "ts": "2026-12-31T19:08:42Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.27, "price": 0.973, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC311400-00", "track": "kc_maker_jump", "ts": "2026-12-31T19:08:42Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.67, "price": 0.933, "side": "yes", "through": true, "ticker": "KXBTC15M-26DEC311400-00", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-31T19:08:47Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.13, "price": 0.987, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC311400-00", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-31T19:08:47Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.17, "price": 0.983, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC311400-00", "track": "kc_maker_mid_fast", "ts": "2026-12-31T19:08:47Z", "type": "kmaker_fill"}
+{"filled": 1.0, "pnl": 0.032, "price": 0.968, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC311400-00", "track": "kc_maker_pct", "ts": "2026-12-31T19:08:47Z", "type": "kmaker_fill"}
