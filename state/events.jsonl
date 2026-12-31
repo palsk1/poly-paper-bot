@@ -184461,3 +184461,11 @@
 {"minutes_left": 3.34, "price": 0.996, "queue": 780.63, "shares": 1, "side": "yes", "ticker": "KXHYPE15M-26DEC302100-00", "track": "kc_maker_pct", "ts": "2026-12-31T01:56:43Z", "type": "kmaker_order"}
 {"minutes_left": 3.34, "price": 0.996, "queue": 780.63, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-26DEC302100-00", "track": "kc_maker_safe_kprice", "ts": "2026-12-31T01:56:44Z", "type": "kmaker_order"}
 {"pnl": 0.73, "price": 0.97, "shares": 25.0, "side": "yes", "ticker": "KXNCAAMBGAME-26DEC30FURVMI-FUR", "track": "kball_late", "ts": "2026-12-31T01:56:47Z", "type": "kpatient_result"}
+{"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC302100-00", "track": "kc_maker", "ts": "2026-12-31T02:03:13Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC302100-00", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-31T02:03:13Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC302100-00", "track": "kc_maker_mid_fast", "ts": "2026-12-31T02:03:13Z", "type": "kmaker_fill"}
+{"filled": 1.0, "pnl": 0.003, "price": 0.997, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC302100-00", "track": "kc_maker_pct", "ts": "2026-12-31T02:03:13Z", "type": "kmaker_fill"}
+{"ask": 0.91, "price": 0.9, "shares": 27, "side": "no", "ticker": "KXAAAGASD-26DEC31-3.3400", "track": "pump_wait", "ts": "2026-12-31T02:03:16Z", "type": "kpump_order"}
+{"ask": 0.92, "price": 0.91, "shares": 27, "side": "yes", "ticker": "KXDIESELD-26DEC31-T4.875", "track": "pump_wait", "ts": "2026-12-31T02:03:16Z", "type": "kpump_order"}
+{"ask": 0.99, "price": 0.98, "shares": 25, "side": "no", "ticker": "KXDIESELD-26DEC31-T4.880", "track": "pump_wait", "ts": "2026-12-31T02:03:16Z", "type": "kpump_order"}
+{"filled": 26.0, "lead": 6, "minutes_left": 0.68, "price": 0.96, "ticker": "KXNCAAMBGAME-26DEC30MILWDET-MILW", "track": "kball_late", "ts": "2026-12-31T02:03:16Z", "type": "kball_fill"}
