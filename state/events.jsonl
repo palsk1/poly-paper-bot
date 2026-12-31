@@ -184527,3 +184527,9 @@
 {"filled": 1.0, "pnl": 0.008, "price": 0.992, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC302130-30", "track": "kc_maker_pct", "ts": "2026-12-31T02:32:36Z", "type": "kmaker_fill"}
 {"filled": 1.0, "pnl": 0.035, "price": 0.965, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC302130-30", "track": "kc_maker_pct", "ts": "2026-12-31T02:32:36Z", "type": "kmaker_fill"}
 {"fee": 0.0075, "outcome": "No", "price": 0.969, "shares": 5, "title": "Will Gold (XAUUSD) hit (LOW) $3,400 in December?", "token": "110306193913203261984551950965633224635101069922495530664215367154365211853190", "track": "endgame_sell98", "ts": "2026-12-31T02:41:44Z", "type": "paper_buy"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXSILVER15M-26DEC302145-45", "track": "kc_maker_fxmetal", "ts": "2026-12-31T02:47:51Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "yes", "through": true, "ticker": "KXSILVER15M-26DEC302145-45", "track": "kc_maker_fxmetal_nolast", "ts": "2026-12-31T02:47:52Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "yes", "through": true, "ticker": "KXSILVER15M-26DEC302145-45", "track": "kc_maker_fxmetal_nosmall", "ts": "2026-12-31T02:47:52Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.06, "price": 0.994, "side": "yes", "through": true, "ticker": "KXSILVER15M-26DEC302145-45", "track": "kc_maker_fxmetal_core", "ts": "2026-12-31T02:47:52Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.24, "price": 0.976, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC302145-45", "track": "kc_maker_mid_10m_fast", "ts": "2026-12-31T02:47:57Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.28, "price": 0.972, "side": "no", "through": true, "ticker": "KXBTC15M-26DEC302145-45", "track": "kc_maker_mid_fast", "ts": "2026-12-31T02:47:57Z", "type": "kmaker_fill"}
