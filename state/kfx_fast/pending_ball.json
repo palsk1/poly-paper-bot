@@ -240,29 +240,15 @@
    "t": 1798678637.6603408,
    "ticker": "KXNCAAWBGAME-26DEC30LMDBU-BU",
    "used": 24.25
+  },
+  "KXNCAAWBGAME-26DEC30UNCASCUS": {
+   "rs": {},
+   "t": 1798680597.5105739,
+   "ticker": "KXNCAAWBGAME-26DEC30UNCASCUS-UNCA",
+   "used": 0.0
   }
  },
- "last_look": "2026-12-31T01:29:27Z",
- "nobody_sold": 6,
- "open": {
-  "KXNCAAWBGAME-26DEC30UNCASCUS-UNCA@1798680517": {
-   "ask": 0.97,
-   "bid": 0.96,
-   "event": "KXNCAAWBGAME-26DEC30UNCASCUS",
-   "expires": "2026-12-31T01:29:40Z",
-   "front": false,
-   "kind": "KXNCAAWBGAME",
-   "lead": 7,
-   "minutes_left": 1.17,
-   "outcome": "UNC Asheville",
-   "placed": "2026-12-31T01:28:40Z",
-   "price": 0.96,
-   "queue": 497.65,
-   "series": "KXNCAAWBGAME",
-   "side": "yes",
-   "ticker": "KXNCAAWBGAME-26DEC30UNCASCUS-UNCA",
-   "title": "UNC Asheville wins (UNC Asheville)",
-   "z": 3.1
-  }
- }
+ "last_look": "2026-12-31T01:44:17Z",
+ "nobody_sold": 7,
+ "open": {}
 }
