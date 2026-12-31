@@ -9939,6 +9939,96 @@
    "id": "KXHORMUZZERO-28JAN01-B270101|will-5-ships-transit-the-strait-of-hormuz-on-any-day-week-of-december-28",
    "reason": "Different questions: a zero-ship day before Jan 1 vs a day with 5+ ships that week.",
    "date": "2026-12-30"
+  },
+  {
+   "id": "KXNETFLIXRANKMOVIEGLOBAL-27JAN04-THE|will-the-further-mis-adventures-of-cliff-booth-be-the-2-global-netflix-movie-this-week-20270105",
+   "reason": "Different place: Kalshi #1 global movie vs Polymarket #2.",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "KXNETFLIXRANKSHOWGLOBAL2-27JAN04-RAI|will-raising-the-cannons-season-1-be-the-top-global-netflix-show-this-week-20270105",
+   "reason": "Different place: Kalshi #2 global show vs Polymarket #1.",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "KXNETFLIXRANKMOVIE-27JAN04-SPID|will-spider-man-brand-new-day-be-the-top-grossing-movie-of-2026",
+   "reason": "Different questions: #1 on Netflix US this week vs top grossing movie of 2026 in cinemas.",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "KXNETFLIXRANKSHOWGLOBAL2-27JAN04-EMI|will-emily-in-paris-season-6-be-the-2-global-netflix-show-this-week-20270105",
+   "reason": "Kalshi doesn't say English or non-English list; Polymarket uses English only, ties alphabetical, 'Other' if late (as earlier Netflix rejects).",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "KXTOPSONG-27JAN09-ALL|will-all-i-want-for-christmas-is-you-mariah-carey-be-the-billboard-hot-100-1-song-for-the-week-of-january-9",
+   "reason": "Same #1 song, but Kalshi splits the payout on a tie while Polymarket goes alphabetical and resolves 'Other' if the chart is late.",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "KXNETFLIXRANKSHOWRUNNERUP-27JAN04-GOL|will-goliath-season-1-be-the-2-us-netflix-show-this-week-20270105",
+   "reason": "Same #2 US show, but Polymarket tie-break and late-chart 'Other' rule; Kalshi has neither (as earlier Netflix rejects).",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "KXNFLDRAFTPICK-27-2-CCAR|will-cj-carr-be-the-first-overall-pick-in-the-2027-pro-football-draft",
+   "reason": "Different pick: Kalshi 2nd overall vs Polymarket 1st overall.",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "KXTRDBAN-25DEC31-27JUL01|us-enacts-congressional-stock-trading-ban-by-june-30-2027",
+   "reason": "Different bar: Kalshi needs a trading ban; Polymarket also counts partial purchase restrictions.",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "KXNFLCOACHOUT-27MAR01-AREI|will-andy-reid-win-the-2026-nfl-coach-of-the-year-award-for-the-2026-27-nfl-season-20260716005217096",
+   "reason": "Different questions: Andy Reid leaving vs winning Coach of the Year.",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "KXNFLDRAFTPICK-27-2-LMOO|will-leonard-moore-be-the-first-overall-pick-in-the-2027-pro-football-draft",
+   "reason": "Different pick: Kalshi 2nd overall vs Polymarket 1st overall.",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "KXZELENSKYPUTIN-29-27JUL01|will-putin-meet-with-zelenskyy-by-june-30-2027",
+   "reason": "Kalshi counts phone and video calls, Polymarket only in-person meetings.",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "KXBBSINGLE-27JAN09THE-7T10|will-last-christmas-wham-be-the-billboard-hot-100-1-song-for-the-week-of-january-9",
+   "reason": "Different songs and places: The Christmas Song at 7-10 vs Last Christmas at #1.",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "KXBUNDESLIGATOP-27TOP4-VFB|will-bayer-leverkusen-finish-in-the-top-4-of-the-2026-27-bundesliga-season",
+   "reason": "Different teams: Stuttgart vs Bayer Leverkusen.",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "KXJPNCPIYOY-27JAN21-T2.2|will-the-eurozones-2026-annual-inflation-be-between-2pt4-and-2pt5",
+   "reason": "Different places: Japan inflation vs Eurozone inflation.",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "KXCLAUDE-CLAUDE6-27MAR31|claude-6-released-by-march-31-2027",
+   "reason": "Kalshi ends before Mar 31, Polymarket includes Mar 31; access rules differ too.",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "KXVENEZUELAELECTIONCALL-27APR01-27APR01|venezuela-election-scheduled-by-march-31-2027",
+   "reason": "Kalshi needs a formal decision by the electoral council that sets the date; Polymarket accepts any official or widely reported scheduling.",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "KXHORMUZZERO-28JAN01-B270201|will-at-least-10-ships-transit-the-strait-of-hormuz-on-any-day-by-january-31-2027",
+   "reason": "Different questions: a zero-ship day vs a day with 10+ ships.",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "KXPERFORMSUPERBOWL-27B-KAN|will-kanye-west-appear-at-the-2027-big-game-halftime-show",
+   "reason": "Kalshi needs a performance (or its announcement); Polymarket counts any on-field appearance.",
+   "date": "2026-12-31"
   }
  ],
  "rejected_events": [
@@ -10306,6 +10396,21 @@
    "event": "KXHORMUZPEAK-27JAN03",
    "reason": "Kalshi needs strictly ABOVE the number, Polymarket AT LEAST it: an exact hit splits them.",
    "date": "2026-12-30"
+  },
+  {
+   "event": "KXNETFLIXRANKSHOWGLOBAL2-27JAN04",
+   "reason": "Kalshi doesn't say English or non-English list; Polymarket breaks ties alphabetically and resolves 'Other' if the chart is late; Kalshi has neither.",
+   "date": "2026-12-31"
+  },
+  {
+   "event": "KXNETFLIXRANKSHOWRUNNERUP-27JAN04",
+   "reason": "Polymarket breaks ties alphabetically and resolves 'Other' if the chart is late; Kalshi has neither.",
+   "date": "2026-12-31"
+  },
+  {
+   "event": "KXTOPSONG-27JAN09",
+   "reason": "Kalshi splits the payout on a tie; Polymarket breaks ties alphabetically and resolves 'Other' if the chart is late.",
+   "date": "2026-12-31"
   }
  ]
 }
