@@ -166,39 +166,6 @@
    "title": "St. Bonaventure wins (St. Bonaventure)",
    "z": 3.08
   },
-  "KXNCAAWBGAME-26DEC30CHARTEM-CHAR@1798661224": {
-   "ask": 0.97,
-   "bid": 0.96,
-   "close": "2026-12-30T20:18:07Z",
-   "cost": 24.96,
-   "entry_fee": 0.0,
-   "event": "KXNCAAWBGAME-26DEC30CHARTEM",
-   "expires": "2026-12-30T20:08:07Z",
-   "filled": 26.0,
-   "filled_at": "2026-12-30T20:08:24Z",
-   "front": false,
-   "kind": "KXNCAAWBGAME",
-   "lead": 6,
-   "minutes_left": 0.4,
-   "outcome": "Charlotte",
-   "placed": "2026-12-30T20:07:07Z",
-   "price": 0.96,
-   "queue": 214.87,
-   "rs_fill": {
-    "10": 10.4167,
-    "100": 104.1667,
-    "25": 26.0417,
-    "50": 52.0833
-   },
-   "series": "KXNCAAWBGAME",
-   "shares": 26.0,
-   "side": "yes",
-   "tape_complete": true,
-   "through": true,
-   "ticker": "KXNCAAWBGAME-26DEC30CHARTEM-CHAR",
-   "title": "Charlotte wins (Charlotte)",
-   "z": 3.92
-  },
   "KXNCAAWBGAME-26DEC30LMDBU-BU@1798678557": {
    "ask": 0.99,
    "bid": 0.96,
@@ -313,17 +280,6 @@
    "ticker": "KXNCAAMBGAME-26DEC30VCUSBON-SBON",
    "used": 24.25
   },
-  "KXNCAAWBGAME-26DEC30CHARTEM": {
-   "rs": {
-    "10": 10.0,
-    "100": 100.0,
-    "25": 25.0,
-    "50": 50.0
-   },
-   "t": 1798661304.9867764,
-   "ticker": "KXNCAAWBGAME-26DEC30CHARTEM-CHAR",
-   "used": 24.96
-  },
   "KXNCAAWBGAME-26DEC30LMDBU": {
    "rs": {
     "10": 10.0,
@@ -342,7 +298,7 @@
    "used": 0.0
   }
  },
- "last_look": "2026-12-31T07:59:39Z",
+ "last_look": "2026-12-31T08:14:29Z",
  "nobody_sold": 9,
  "open": {}
 }
