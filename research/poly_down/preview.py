@@ -67,7 +67,11 @@ def refresh(today,path=PREVIEW):
         return
     day=today.isoformat()
     old=json.loads(path.read_bytes()) if path.exists() else {}
-    info=asset(day)
+    try:
+        info=asset(day)
+    except StopIteration:
+        print(f"No recording for {day} yet, nothing to preview")  # just after midnight UTC
+        return
     if info["digest"]==old.get("digest"):
         return
     with tempfile.TemporaryDirectory() as td:
