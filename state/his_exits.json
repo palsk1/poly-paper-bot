@@ -1222,5 +1222,25 @@
   "title": "Will the average Ornn B200 rental price in December 2026 be above $8.40?",
   "token": "13394696100182000159316053576482363237755253341615031461653020046207420190222",
   "ts": "2026-12-26T03:09:22Z"
+ },
+ {
+  "days_left": 0.2,
+  "early": false,
+  "end": "2027-01-01",
+  "event_slug": "venezuela-leader-end-of-2026",
+  "exit_price": 1.0,
+  "first_seen": null,
+  "his_avg": 0.837,
+  "kind": "redeemed",
+  "left_on_table_per_share": 0.0,
+  "outcome": "Yes",
+  "price_source": "settled price",
+  "profit_per_share": 0.163,
+  "profit_usd": 168.0,
+  "shares": 1030.7,
+  "slug": "will-nicols-maduro-be-the-leader-of-venezuela-end-of-2026",
+  "title": "Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
+  "token": "37090128566507509913630589460372620352013766554886380785463533062224343545231",
+  "ts": "2026-12-31T20:21:16Z"
  }
 ]
