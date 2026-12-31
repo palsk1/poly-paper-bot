@@ -1,5 +1,5 @@
 {
- "bids": 19,
+ "bids": 20,
  "filled": {
   "KXNCAAMBGAME-26DEC30FURVMI-FUR@1798679117": {
    "ask": 0.98,
@@ -99,6 +99,39 @@
    "ticker": "KXNCAAMBGAME-26DEC30SJUPROV-PROV",
    "title": "Providence wins (Providence)",
    "z": 3.09
+  },
+  "KXNCAAMBGAME-26DEC30SLUFOR-FOR@1798682907": {
+   "ask": 0.95,
+   "bid": 0.93,
+   "close": "2026-12-31T02:19:30Z",
+   "cost": 24.47,
+   "entry_fee": 0.03,
+   "event": "KXNCAAMBGAME-26DEC30SLUFOR",
+   "expires": "2026-12-31T02:09:30Z",
+   "filled": 26.0,
+   "filled_at": "2026-12-31T02:09:47Z",
+   "front": true,
+   "kind": "KXNCAAMBGAME",
+   "lead": 12,
+   "minutes_left": 3.82,
+   "outcome": "Fordham",
+   "placed": "2026-12-31T02:08:30Z",
+   "price": 0.94,
+   "queue": 0.0,
+   "rs_fill": {
+    "10": 10.6383,
+    "100": 106.383,
+    "25": 26.5957,
+    "50": 53.1915
+   },
+   "series": "KXNCAAMBGAME",
+   "shares": 26.0,
+   "side": "yes",
+   "tape_complete": true,
+   "through": true,
+   "ticker": "KXNCAAMBGAME-26DEC30SLUFOR-FOR",
+   "title": "Fordham wins (Fordham)",
+   "z": 3.4
   },
   "KXNCAAWBGAME-26DEC30CHARTEM-CHAR@1798661224": {
    "ask": 0.97,
@@ -258,6 +291,17 @@
    "ticker": "KXNCAAMBGAME-26DEC30SJUPROV-PROV",
    "used": 24.25
   },
+  "KXNCAAMBGAME-26DEC30SLUFOR": {
+   "rs": {
+    "10": 10.0,
+    "100": 100.0,
+    "25": 25.0,
+    "50": 50.0
+   },
+   "t": 1798682987.5474136,
+   "ticker": "KXNCAAMBGAME-26DEC30SLUFOR-FOR",
+   "used": 24.44
+  },
   "KXNCAAWBGAME-26DEC30CHARTEM": {
    "rs": {
     "10": 10.0,
@@ -298,7 +342,7 @@
    "used": 0.0
   }
  },
- "last_look": "2026-12-31T01:59:37Z",
+ "last_look": "2026-12-31T02:14:27Z",
  "nobody_sold": 9,
  "open": {}
 }
