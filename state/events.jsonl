@@ -183988,3 +183988,5 @@
 {"filled": 10.0, "pnl": 0.21, "price": 0.979, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC301845-45", "track": "kc_maker_mid_fast", "ts": "2026-12-30T23:47:51Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.19, "price": 0.981, "side": "no", "through": true, "ticker": "KXHYPE15M-26DEC301845-45", "track": "kc_maker_mid_fast", "ts": "2026-12-30T23:47:51Z", "type": "kmaker_fill"}
 {"filled": 1.0, "pnl": 0.005, "price": 0.995, "side": "yes", "through": true, "ticker": "KXETH15M-26DEC301845-45", "track": "kc_maker_pct", "ts": "2026-12-30T23:47:51Z", "type": "kmaker_fill"}
+{"cost": 4.4053, "title": "Will the price of Bitcoin be above $54,000 on January 5?", "token": "762809942609097449035620049659330381200480657096560339278341723046992150529", "track": "crypto_no", "ts": "2026-12-31T00:01:09Z", "type": "skip_no_cash"}
+{"fee": 0.0469, "outcome": "Draw", "price": 0.25, "shares": 5, "title": "Will Auckland FC vs. Adelaide United FC end in a draw?", "token": "929015604533545792471197734197768697561380629334816085047552910803339313408", "track": "soccer_draw", "ts": "2026-12-31T00:01:17Z", "type": "paper_buy"}
