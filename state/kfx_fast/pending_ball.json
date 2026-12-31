@@ -1,7 +1,13 @@
 {
- "bids": 23,
+ "bids": 24,
  "filled": {},
  "games": {
+  "KXNCAAMBGAME-26DEC31NCATELON": {
+   "rs": {},
+   "t": 1798750197.1527605,
+   "ticker": "KXNCAAMBGAME-26DEC31NCATELON-NCAT",
+   "used": 0.0
+  },
   "KXNCAAWBGAME-26DEC31RMUDET": {
    "rs": {},
    "t": 1798747047.277209,
@@ -15,7 +21,7 @@
    "used": 0.0
   }
  },
- "last_look": "2026-12-31T20:44:17Z",
- "nobody_sold": 11,
+ "last_look": "2026-12-31T20:54:17Z",
+ "nobody_sold": 12,
  "open": {}
 }
