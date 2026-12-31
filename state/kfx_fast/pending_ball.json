@@ -1,8 +1,21 @@
 {
- "bids": 21,
+ "bids": 23,
  "filled": {},
- "games": {},
- "last_look": "2026-12-31T19:44:17Z",
- "nobody_sold": 9,
+ "games": {
+  "KXNCAAWBGAME-26DEC31RMUDET": {
+   "rs": {},
+   "t": 1798747047.277209,
+   "ticker": "KXNCAAWBGAME-26DEC31RMUDET-RMU",
+   "used": 0.0
+  },
+  "KXNCAAWBGAME-26DEC31UVMME": {
+   "rs": {},
+   "t": 1798746747.1281974,
+   "ticker": "KXNCAAWBGAME-26DEC31UVMME-ME",
+   "used": 0.0
+  }
+ },
+ "last_look": "2026-12-31T19:59:37Z",
+ "nobody_sold": 11,
  "open": {}
 }
