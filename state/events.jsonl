@@ -188155,3 +188155,4 @@
 {"minutes_left": 4.13, "price": 0.994, "queue": 296.18, "shares": 6, "side": "yes", "ticker": "KXXRP15M-26DEC311630-30", "track": "kc_filter_reference", "ts": "2026-12-31T21:25:59Z", "type": "kmaker_order"}
 {"minutes_left": 4.13, "price": 0.994, "queue": 1592.12, "shares": 10, "side": "yes", "ticker": "KXZEC15M-26DEC311630-30", "track": "kc_maker_safe_usd_new", "ts": "2026-12-31T21:26:00Z", "type": "kmaker_order"}
 {"pnl": 0.75, "price": 0.97, "shares": 25.0, "side": "yes", "ticker": "KXNCAAWBGAME-26DEC31SFAMCNS-MCNS", "track": "kball_late", "ts": "2026-12-31T21:26:00Z", "type": "kpatient_result"}
+{"outcome": "No", "pnl": 0.3337, "price": 1.0, "reason": "resolved", "title": "Will Palantir (PLTR) finish week of December 28 above $211?", "token": "797646837349503946651972197257541318686986406248373828084079681535467323393", "track": "stock_no", "ts": "2026-12-31T21:26:38Z", "type": "paper_close"}
