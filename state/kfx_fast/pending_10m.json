@@ -1,7 +1,7 @@
 {
- "last_look": "2026-12-31T04:59:28Z",
- "last_window": "2026-12-31T05:00:00Z",
- "looks": 64051,
+ "last_look": "2026-12-31T05:14:23Z",
+ "last_window": "2026-12-31T05:15:00Z",
+ "looks": 64076,
  "orders": {
   "KXBNB15M-26DEC302200-00": {
    "ask": 0.993,
@@ -296,27 +296,6 @@
    "strike": 1643.4,
    "ticker": "KXETH15M-26DEC310000-00",
    "title": "ETH price up in next 15 mins? (Target Price: $1,643.40)"
-  },
-  "KXHYPE15M-26DEC302115-15": {
-   "ask": 0.997,
-   "bid": 0.996,
-   "close": "2026-12-31T02:15:00Z",
-   "cost": 9.96,
-   "fast": true,
-   "front": false,
-   "minutes_left": 1.72,
-   "outcome": "yes",
-   "placed": "2026-12-31T02:13:29Z",
-   "price": 0.996,
-   "queue": 58.72,
-   "series": "KXHYPE15M",
-   "shares": 10,
-   "side": "yes",
-   "spot_z": 2.86,
-   "spot_z_usd": 2.34,
-   "strike": 68.261,
-   "ticker": "KXHYPE15M-26DEC302115-15",
-   "title": "HYPE price up in next 15 mins? (Target Price: $68.2610)"
   },
   "KXHYPE15M-26DEC302230-30": {
    "ask": 0.998,
