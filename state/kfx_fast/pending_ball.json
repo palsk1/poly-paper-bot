@@ -1,6 +1,39 @@
 {
- "bids": 25,
+ "bids": 27,
  "filled": {
+  "KXNCAAMBGAME-26DEC31ARSTJMU-JMU@1798752005": {
+   "ask": 0.95,
+   "bid": 0.94,
+   "close": "2026-12-31T21:31:08Z",
+   "cost": 24.47,
+   "entry_fee": 0.03,
+   "event": "KXNCAAMBGAME-26DEC31ARSTJMU",
+   "expires": "2026-12-31T21:21:08Z",
+   "filled": 26.0,
+   "filled_at": "2026-12-31T21:21:25Z",
+   "front": false,
+   "kind": "KXNCAAMBGAME",
+   "lead": 4,
+   "minutes_left": 0.08,
+   "outcome": "James Madison",
+   "placed": "2026-12-31T21:20:08Z",
+   "price": 0.94,
+   "queue": 1768.22,
+   "rs_fill": {
+    "10": 10.6383,
+    "100": 106.383,
+    "25": 26.5957,
+    "50": 53.1915
+   },
+   "series": "KXNCAAMBGAME",
+   "shares": 26.0,
+   "side": "yes",
+   "tape_complete": true,
+   "through": true,
+   "ticker": "KXNCAAMBGAME-26DEC31ARSTJMU-JMU",
+   "title": "James Madison wins (James Madison)",
+   "z": 3.96
+  },
   "KXNCAAWBGAME-26DEC31SFAMCNS-MCNS@1798751045": {
    "ask": 0.98,
    "bid": 0.97,
@@ -36,6 +69,17 @@
   }
  },
  "games": {
+  "KXNCAAMBGAME-26DEC31ARSTJMU": {
+   "rs": {
+    "10": 10.0,
+    "100": 100.0,
+    "25": 25.0,
+    "50": 50.0
+   },
+   "t": 1798751905.405917,
+   "ticker": "KXNCAAMBGAME-26DEC31ARSTJMU-JMU",
+   "used": 24.44
+  },
   "KXNCAAMBGAME-26DEC31NCATELON": {
    "rs": {},
    "t": 1798750197.1527605,
@@ -66,7 +110,7 @@
    "used": 0.0
   }
  },
- "last_look": "2026-12-31T21:14:15Z",
- "nobody_sold": 12,
+ "last_look": "2026-12-31T21:29:15Z",
+ "nobody_sold": 13,
  "open": {}
 }
