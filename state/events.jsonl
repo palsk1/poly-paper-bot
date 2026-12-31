@@ -185842,3 +185842,4 @@
 {"kind": "sports", "price": 0.93, "shares": 10, "side": "yes", "ticker": "KXNBATOTAL-26DEC31ORLIND-191", "track": "kalshi_patient", "ts": "2026-12-31T08:12:36Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXNBASPREAD-26DEC31SASCHA-SAS27", "track": "kalshi_patient", "ts": "2026-12-31T08:12:36Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXSAUDIPLSPREAD-26DEC31ITJALT-ALT2", "track": "kalshi_patient", "ts": "2026-12-31T08:12:36Z", "type": "kpatient_order"}
+{"filled": 10.0, "price": 0.92, "side": "no", "through": true, "ticker": "KXNFLTDPROT-26DEC31BALCIN-BALJCUEVAS85-1", "track": "kalshi_patient", "ts": "2026-12-31T08:23:20Z", "type": "kpatient_fill"}
