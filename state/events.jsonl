@@ -184469,3 +184469,5 @@
 {"ask": 0.92, "price": 0.91, "shares": 27, "side": "yes", "ticker": "KXDIESELD-26DEC31-T4.875", "track": "pump_wait", "ts": "2026-12-31T02:03:16Z", "type": "kpump_order"}
 {"ask": 0.99, "price": 0.98, "shares": 25, "side": "no", "ticker": "KXDIESELD-26DEC31-T4.880", "track": "pump_wait", "ts": "2026-12-31T02:03:16Z", "type": "kpump_order"}
 {"filled": 26.0, "lead": 6, "minutes_left": 0.68, "price": 0.96, "ticker": "KXNCAAMBGAME-26DEC30MILWDET-MILW", "track": "kball_late", "ts": "2026-12-31T02:03:16Z", "type": "kball_fill"}
+{"filled": 10.0, "pnl": 0.1, "price": 0.99, "side": "yes", "through": false, "ticker": "KXTEMPMIAH-26DEC3021-T62.99", "track": "kc_maker_temp", "ts": "2026-12-31T02:07:20Z", "type": "kmaker_fill"}
+{"pnl": 1.02, "price": 0.96, "shares": 26.0, "side": "yes", "ticker": "KXNCAAMBGAME-26DEC30MILWDET-MILW", "track": "kball_late", "ts": "2026-12-31T02:07:29Z", "type": "kpatient_result"}
