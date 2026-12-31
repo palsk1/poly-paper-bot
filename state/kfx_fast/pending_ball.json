@@ -1,6 +1,39 @@
 {
- "bids": 11,
+ "bids": 14,
  "filled": {
+  "KXNCAAMBGAME-26DEC30SJUPROV-PROV@1798677957": {
+   "ask": 0.98,
+   "bid": 0.97,
+   "close": "2026-12-31T01:11:03Z",
+   "cost": 24.27,
+   "entry_fee": 0.02,
+   "event": "KXNCAAMBGAME-26DEC30SJUPROV",
+   "expires": "2026-12-31T00:47:00Z",
+   "filled": 25.0,
+   "filled_at": "2026-12-31T00:47:17Z",
+   "front": false,
+   "kind": "KXNCAAMBGAME",
+   "lead": 17,
+   "minutes_left": 9.62,
+   "outcome": "Providence",
+   "placed": "2026-12-31T00:46:00Z",
+   "price": 0.97,
+   "queue": 3266.16,
+   "rs_fill": {
+    "10": 10.3093,
+    "100": 103.0928,
+    "25": 25.7732,
+    "50": 51.5464
+   },
+   "series": "KXNCAAMBGAME",
+   "shares": 25.0,
+   "side": "yes",
+   "tape_complete": true,
+   "through": false,
+   "ticker": "KXNCAAMBGAME-26DEC30SJUPROV-PROV",
+   "title": "Providence wins (Providence)",
+   "z": 3.09
+  },
   "KXNCAAWBGAME-26DEC30CHARTEM-CHAR@1798661224": {
    "ask": 0.97,
    "bid": 0.96,
@@ -66,6 +99,39 @@
    "ticker": "KXNCAAWBGAME-26DEC30DAYGMU-DAY",
    "title": "Dayton wins (Dayton)",
    "z": 3.14
+  },
+  "KXNCAAWBGAME-26DEC30LMDBU-BU@1798678557": {
+   "ask": 0.99,
+   "bid": 0.96,
+   "close": "2026-12-31T01:07:00Z",
+   "cost": 24.25,
+   "entry_fee": 0.0,
+   "event": "KXNCAAWBGAME-26DEC30LMDBU",
+   "expires": "2026-12-31T00:57:00Z",
+   "filled": 25.0,
+   "filled_at": "2026-12-31T00:57:17Z",
+   "front": true,
+   "kind": "KXNCAAWBGAME",
+   "lead": 5,
+   "minutes_left": 0.33,
+   "outcome": "Boston University",
+   "placed": "2026-12-31T00:56:00Z",
+   "price": 0.97,
+   "queue": 0.0,
+   "rs_fill": {
+    "10": 10.3093,
+    "100": 27.45,
+    "25": 25.7732,
+    "50": 27.45
+   },
+   "series": "KXNCAAWBGAME",
+   "shares": 25.0,
+   "side": "yes",
+   "tape_complete": true,
+   "through": true,
+   "ticker": "KXNCAAWBGAME-26DEC30LMDBU-BU",
+   "title": "Boston University wins (Boston University)",
+   "z": 3.45
   }
  },
  "games": {
@@ -80,6 +146,23 @@
    "t": 1798671187.4003403,
    "ticker": "KXNCAAMBGAME-26DEC30LAFNAVY-NAVY",
    "used": 0.0
+  },
+  "KXNCAAMBGAME-26DEC30NIUYSU": {
+   "rs": {},
+   "t": 1798678607.6776288,
+   "ticker": "KXNCAAMBGAME-26DEC30NIUYSU-NIU",
+   "used": 0.0
+  },
+  "KXNCAAMBGAME-26DEC30SJUPROV": {
+   "rs": {
+    "10": 10.0,
+    "100": 100.0,
+    "25": 25.0,
+    "50": 50.0
+   },
+   "t": 1798678037.495912,
+   "ticker": "KXNCAAMBGAME-26DEC30SJUPROV-PROV",
+   "used": 24.25
   },
   "KXNCAAWBGAME-26DEC30CHARTEM": {
    "rs": {
@@ -102,9 +185,20 @@
    "t": 1798656984.923257,
    "ticker": "KXNCAAWBGAME-26DEC30DAYGMU-DAY",
    "used": 24.7
+  },
+  "KXNCAAWBGAME-26DEC30LMDBU": {
+   "rs": {
+    "10": 10.0,
+    "100": 26.6265,
+    "25": 25.0,
+    "50": 26.6265
+   },
+   "t": 1798678637.6603408,
+   "ticker": "KXNCAAWBGAME-26DEC30LMDBU-BU",
+   "used": 24.25
   }
  },
- "last_look": "2026-12-31T00:44:17Z",
- "nobody_sold": 5,
+ "last_look": "2026-12-31T00:59:17Z",
+ "nobody_sold": 6,
  "open": {}
 }
