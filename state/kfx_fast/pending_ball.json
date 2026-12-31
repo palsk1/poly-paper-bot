@@ -1,5 +1,5 @@
 {
- "bids": 27,
+ "bids": 29,
  "filled": {
   "KXNCAAMBGAME-26DEC31ARSTJMU-JMU@1798752005": {
    "ask": 0.95,
@@ -86,6 +86,12 @@
    "ticker": "KXNCAAMBGAME-26DEC31NCATELON-NCAT",
    "used": 0.0
   },
+  "KXNCAAWBGAME-26DEC31MEMTLSA": {
+   "rs": {},
+   "t": 1798753225.4111722,
+   "ticker": "KXNCAAWBGAME-26DEC31MEMTLSA-MEM",
+   "used": 0.0
+  },
   "KXNCAAWBGAME-26DEC31RMUDET": {
    "rs": {},
    "t": 1798747047.277209,
@@ -110,7 +116,7 @@
    "used": 0.0
   }
  },
- "last_look": "2026-12-31T21:29:15Z",
- "nobody_sold": 13,
+ "last_look": "2026-12-31T21:44:25Z",
+ "nobody_sold": 15,
  "open": {}
 }
