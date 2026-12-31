@@ -148,16 +148,10 @@
   "2026-12-31": {
    "failed": 0,
    "muted": 9,
-   "sent": 1
+   "sent": 2
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[endgame_sell98] FLIP: a 'sure thing' lost ($-4.85)",
-   "track": null,
-   "ts": "2026-12-17T14:10:26Z"
-  },
   {
    "result": "failed: <urlopen error [Errno 101] Network is unreachable>",
    "title": "[endgame_sell98] FLIP: a 'sure thing' lost ($-4.80)",
@@ -1351,6 +1345,12 @@
    "title": "[endgame_sell98] FLIP: a 'sure thing' lost ($-4.77)",
    "track": null,
    "ts": "2026-12-31T00:10:51Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker_fxmetal] FLIP: a late favorite lost ($-9.70)",
+   "track": "kc_maker_fxmetal",
+   "ts": "2026-12-31T01:10:01Z"
   }
  ]
 }
