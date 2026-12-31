@@ -187250,3 +187250,4 @@
 {"filled": 10.0, "pnl": 0.08, "price": 0.992, "side": "no", "through": true, "ticker": "KXXRP15M-26DEC311145-45", "track": "kc_maker_mid", "ts": "2026-12-31T16:51:50Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.41, "price": 0.959, "side": "no", "through": true, "ticker": "KXXRP15M-26DEC311145-45", "track": "kc_maker_mid_fast", "ts": "2026-12-31T16:51:50Z", "type": "kmaker_fill"}
 {"filled": 1.0, "pnl": 0.008, "price": 0.992, "side": "no", "through": true, "ticker": "KXXRP15M-26DEC311145-45", "track": "kc_maker_pct", "ts": "2026-12-31T16:51:50Z", "type": "kmaker_fill"}
+{"fee": 0.0613, "outcome": "Crewe Alexandra FC: No", "price": 0.57, "shares": 5, "title": "Will Crewe Alexandra FC win on 2027-01-01?", "token": "1124034792671796767410930288763010473979752289259134141561340585612249399297", "track": "sharp_pinnacle", "ts": "2026-12-31T16:54:41Z", "type": "paper_buy"}
