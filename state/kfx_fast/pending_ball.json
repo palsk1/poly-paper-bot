@@ -1,5 +1,5 @@
 {
- "bids": 20,
+ "bids": 21,
  "filled": {
   "KXNCAAMBGAME-26DEC30FURVMI-FUR@1798679117": {
    "ask": 0.98,
@@ -132,6 +132,39 @@
    "ticker": "KXNCAAMBGAME-26DEC30SLUFOR-FOR",
    "title": "Fordham wins (Fordham)",
    "z": 3.4
+  },
+  "KXNCAAMBGAME-26DEC30VCUSBON-SBON@1798685237": {
+   "ask": 0.98,
+   "bid": 0.97,
+   "close": "2026-12-31T03:02:17Z",
+   "cost": 24.27,
+   "entry_fee": 0.02,
+   "event": "KXNCAAMBGAME-26DEC30VCUSBON",
+   "expires": "2026-12-31T02:48:20Z",
+   "filled": 25.0,
+   "filled_at": "2026-12-31T02:48:37Z",
+   "front": false,
+   "kind": "KXNCAAMBGAME",
+   "lead": 13,
+   "minutes_left": 5.58,
+   "outcome": "St. Bonaventure",
+   "placed": "2026-12-31T02:47:20Z",
+   "price": 0.97,
+   "queue": 3234.29,
+   "rs_fill": {
+    "10": 10.3093,
+    "100": 103.0928,
+    "25": 25.7732,
+    "50": 51.5464
+   },
+   "series": "KXNCAAMBGAME",
+   "shares": 25.0,
+   "side": "yes",
+   "tape_complete": true,
+   "through": true,
+   "ticker": "KXNCAAMBGAME-26DEC30VCUSBON-SBON",
+   "title": "St. Bonaventure wins (St. Bonaventure)",
+   "z": 3.08
   },
   "KXNCAAWBGAME-26DEC30CHARTEM-CHAR@1798661224": {
    "ask": 0.97,
@@ -302,6 +335,17 @@
    "ticker": "KXNCAAMBGAME-26DEC30SLUFOR-FOR",
    "used": 24.44
   },
+  "KXNCAAMBGAME-26DEC30VCUSBON": {
+   "rs": {
+    "10": 10.0,
+    "100": 100.0,
+    "25": 25.0,
+    "50": 50.0
+   },
+   "t": 1798685317.5557382,
+   "ticker": "KXNCAAMBGAME-26DEC30VCUSBON-SBON",
+   "used": 24.25
+  },
   "KXNCAAWBGAME-26DEC30CHARTEM": {
    "rs": {
     "10": 10.0,
@@ -342,7 +386,7 @@
    "used": 0.0
   }
  },
- "last_look": "2026-12-31T02:44:27Z",
+ "last_look": "2026-12-31T02:59:27Z",
  "nobody_sold": 9,
  "open": {}
 }
