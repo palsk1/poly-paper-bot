@@ -165,39 +165,6 @@
    "ticker": "KXNCAAMBGAME-26DEC31WKUKENN-WKU",
    "title": "Western Kentucky wins (Western Kentucky)",
    "z": 3.6
-  },
-  "KXNCAAWBGAME-26DEC31SFAMCNS-MCNS@1798751045": {
-   "ask": 0.98,
-   "bid": 0.97,
-   "close": "2026-12-31T21:15:08Z",
-   "cost": 24.25,
-   "entry_fee": 0.0,
-   "event": "KXNCAAWBGAME-26DEC31SFAMCNS",
-   "expires": "2026-12-31T21:05:08Z",
-   "filled": 25.0,
-   "filled_at": "2026-12-31T21:05:25Z",
-   "front": false,
-   "kind": "KXNCAAWBGAME",
-   "lead": 5,
-   "minutes_left": 0.45,
-   "outcome": "McNeese",
-   "placed": "2026-12-31T21:04:08Z",
-   "price": 0.97,
-   "queue": 1570.58,
-   "rs_fill": {
-    "10": 10.3093,
-    "100": 103.0928,
-    "25": 25.7732,
-    "50": 51.5464
-   },
-   "series": "KXNCAAWBGAME",
-   "shares": 25.0,
-   "side": "yes",
-   "tape_complete": true,
-   "through": true,
-   "ticker": "KXNCAAWBGAME-26DEC31SFAMCNS-MCNS",
-   "title": "McNeese wins (McNeese)",
-   "z": 3.15
   }
  },
  "games": {
@@ -267,20 +234,9 @@
    "t": 1798753225.4111722,
    "ticker": "KXNCAAWBGAME-26DEC31MEMTLSA-MEM",
    "used": 0.0
-  },
-  "KXNCAAWBGAME-26DEC31SFAMCNS": {
-   "rs": {
-    "10": 10.0,
-    "100": 100.0,
-    "25": 25.0,
-    "50": 50.0
-   },
-   "t": 1798751125.3962314,
-   "ticker": "KXNCAAWBGAME-26DEC31SFAMCNS-MCNS",
-   "used": 24.25
   }
  },
- "last_look": "2027-01-01T08:59:28Z",
+ "last_look": "2027-01-01T09:14:28Z",
  "nobody_sold": 17,
  "open": {}
 }
