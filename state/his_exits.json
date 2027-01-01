@@ -1528,5 +1528,43 @@
   "title": "Will C3.ai announce bankruptcy before 2027?",
   "token": "75456607043732794219059106581238849324790125612206555490847983483098014836433",
   "ts": "2027-01-01T07:15:32Z"
+ },
+ {
+  "days_held": 33.3,
+  "days_left": -0.3,
+  "early": true,
+  "end": "2027-01-01",
+  "event_slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
+  "exit_price": null,
+  "first_seen": "2026-11-29T01:18:19Z",
+  "his_avg": 0.934,
+  "kind": "redeemed",
+  "outcome": "No",
+  "price_source": "his activity",
+  "shares": 1600.0,
+  "slug": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
+  "title": "Jensen Huang announced resignation or removal again by December 31, 2026?",
+  "token": "31974660829317869547552665064188378890255329823905672028246249390064124452340",
+  "ts": "2027-01-01T07:20:39Z"
+ },
+ {
+  "days_left": -0.3,
+  "early": false,
+  "end": "2027-01-01",
+  "event_slug": "which-companies-announce-bankruptcy-before-2027",
+  "exit_price": 1.0,
+  "first_seen": null,
+  "his_avg": 0.9517,
+  "kind": "redeemed",
+  "left_on_table_per_share": 0.0,
+  "outcome": "No",
+  "price_source": "settled price",
+  "profit_per_share": 0.0483,
+  "profit_usd": 6.52,
+  "shares": 134.89,
+  "slug": "will-lovable-announce-bankruptcy-before-2027-725-658",
+  "title": "Will Lovable announce bankruptcy before 2027?",
+  "token": "88413850173759293611476512232432108451832652893324397952363137965664523235004",
+  "ts": "2027-01-01T07:20:40Z"
  }
 ]
