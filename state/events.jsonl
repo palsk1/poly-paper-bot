@@ -192385,3 +192385,22 @@
 {"minutes_left": 2.73, "price": 0.996, "queue": 0, "shares": 1, "side": "no", "ticker": "KXHYPE15M-27JAN011000-00", "track": "kc_maker_pct", "ts": "2027-01-01T14:57:18Z", "type": "kmaker_order"}
 {"minutes_left": 2.73, "price": 0.996, "queue": 0, "shares": 10, "side": "no", "ticker": "KXHYPE15M-27JAN011000-00", "track": "kc_maker_safe_kprice", "ts": "2027-01-01T14:57:19Z", "type": "kmaker_order"}
 {"minutes_left": 2.73, "price": 0.996, "queue": 0, "shares": 6, "side": "no", "ticker": "KXHYPE15M-27JAN011000-00", "track": "kc_filter_reference", "ts": "2027-01-01T14:57:19Z", "type": "kmaker_order"}
+{"outcome": "Draw", "pnl": -1.3993, "price": 0.0, "reason": "resolved", "title": "Will Millwall FC vs. Wolverhampton Wanderers FC end in a draw?", "token": "1297083646027991532001454142410749804585635597136995471391008864217560252672", "track": "soccer_draw", "ts": "2027-01-01T15:01:00Z", "type": "paper_close"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "no", "through": true, "ticker": "KXHYPE15M-27JAN011000-00", "track": "kc_maker", "ts": "2027-01-01T15:01:55Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "no", "through": true, "ticker": "KXHYPE15M-27JAN011000-00", "track": "kc_maker_safe", "ts": "2027-01-01T15:01:55Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "no", "through": true, "ticker": "KXHYPE15M-27JAN011000-00", "track": "kc_maker_safe_usd", "ts": "2027-01-01T15:01:55Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "no", "through": true, "ticker": "KXHYPE15M-27JAN011000-00", "track": "kc_maker_safe_usd_10m_fast", "ts": "2027-01-01T15:01:55Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "no", "through": true, "ticker": "KXHYPE15M-27JAN011000-00", "track": "kc_maker_jump", "ts": "2027-01-01T15:01:55Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.35, "price": 0.965, "side": "no", "through": true, "ticker": "KXHYPE15M-27JAN011000-00", "track": "kc_maker_mid_10m_fast", "ts": "2027-01-01T15:01:55Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "no", "through": true, "ticker": "KXHYPE15M-27JAN011000-00", "track": "kc_maker_mid", "ts": "2027-01-01T15:01:55Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.14, "price": 0.986, "side": "no", "through": true, "ticker": "KXHYPE15M-27JAN011000-00", "track": "kc_maker_mid_fast", "ts": "2027-01-01T15:01:55Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "no", "through": true, "ticker": "KXHYPE15M-27JAN011000-00", "track": "kc_maker_safe_usd_nobtc", "ts": "2027-01-01T15:01:55Z", "type": "kmaker_fill"}
+{"filled": 1.0, "pnl": 0.004, "price": 0.996, "side": "no", "through": true, "ticker": "KXHYPE15M-27JAN011000-00", "track": "kc_maker_pct", "ts": "2027-01-01T15:01:55Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "no", "through": true, "ticker": "KXHYPE15M-27JAN011000-00", "track": "kc_maker_safe_kprice", "ts": "2027-01-01T15:01:55Z", "type": "kmaker_fill"}
+{"filled": 6.0, "pnl": 0.024, "price": 0.996, "side": "no", "through": true, "ticker": "KXHYPE15M-27JAN011000-00", "track": "kc_filter_reference", "ts": "2027-01-01T15:01:55Z", "type": "kmaker_fill"}
+{"pnl": 0.4, "price": 0.96, "shares": 10.0, "side": "no", "ticker": "KXFEATURETRAVISSCOTT-27-DON", "track": "kalshi_patient", "ts": "2027-01-01T15:01:56Z", "type": "kpatient_result"}
+{"pnl": 0.0742, "price": 0.93, "shares": 1.06, "side": "no", "ticker": "KXPODCASTGUESTCALLHERDADDY-27JAN-JENN", "track": "kalshi_patient", "ts": "2027-01-01T15:01:56Z", "type": "kpatient_result"}
+{"pnl": 0.6, "price": 0.94, "shares": 10.0, "side": "no", "ticker": "KXPRESRUN-27JAN01-JMCE", "track": "kalshi_patient", "ts": "2027-01-01T15:01:56Z", "type": "kpatient_result"}
+{"pnl": 0.8, "price": 0.92, "shares": 10.0, "side": "no", "ticker": "KXROLLINGSTONECOVER-27-TAY", "track": "kalshi_patient", "ts": "2027-01-01T15:01:56Z", "type": "kpatient_result"}
+{"pnl": 0.34, "price": 0.966, "shares": 10.0, "side": "no", "ticker": "KXSCOTUSAICOPYRIGHT-27JAN-AICOPYRIGHT", "track": "kalshi_patient", "ts": "2027-01-01T15:01:56Z", "type": "kpatient_result"}
+{"pnl": 0.25, "price": 0.975, "shares": 10.0, "side": "no", "ticker": "KXSECSTATEVISIT-27-MEX", "track": "kalshi_patient", "ts": "2027-01-01T15:01:56Z", "type": "kpatient_result"}
