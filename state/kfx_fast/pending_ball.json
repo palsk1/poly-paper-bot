@@ -34,39 +34,6 @@
    "title": "Florida Atlantic wins (Florida Atlantic)",
    "z": 3.27
   },
-  "KXNCAAMBGAME-26DEC31USAMRSH-USA@1798757855": {
-   "ask": 0.95,
-   "bid": 0.94,
-   "close": "2026-12-31T23:08:38Z",
-   "cost": 24.47,
-   "entry_fee": 0.03,
-   "event": "KXNCAAMBGAME-26DEC31USAMRSH",
-   "expires": "2026-12-31T22:58:38Z",
-   "filled": 26.0,
-   "filled_at": "2026-12-31T22:58:55Z",
-   "front": false,
-   "kind": "KXNCAAMBGAME",
-   "lead": 4,
-   "minutes_left": 0.25,
-   "outcome": "South Alabama",
-   "placed": "2026-12-31T22:57:38Z",
-   "price": 0.94,
-   "queue": 8058.0,
-   "rs_fill": {
-    "10": 10.6383,
-    "100": 106.383,
-    "25": 26.5957,
-    "50": 53.1915
-   },
-   "series": "KXNCAAMBGAME",
-   "shares": 26.0,
-   "side": "yes",
-   "tape_complete": true,
-   "through": true,
-   "ticker": "KXNCAAMBGAME-26DEC31USAMRSH-USA",
-   "title": "South Alabama wins (South Alabama)",
-   "z": 3.23
-  },
   "KXNCAAMBGAME-26DEC31WKUKENN-WKU@1798764981": {
    "ask": 0.98,
    "bid": 0.97,
@@ -119,17 +86,6 @@
    "ticker": "KXNCAAMBGAME-26DEC31FIUNMSU-FIU",
    "used": 0.0
   },
-  "KXNCAAMBGAME-26DEC31USAMRSH": {
-   "rs": {
-    "10": 10.0,
-    "100": 100.0,
-    "25": 25.0,
-    "50": 50.0
-   },
-   "t": 1798757935.4797893,
-   "ticker": "KXNCAAMBGAME-26DEC31USAMRSH-USA",
-   "used": 24.44
-  },
   "KXNCAAMBGAME-26DEC31WKUKENN": {
    "rs": {
     "10": 10.0,
@@ -142,7 +98,7 @@
    "used": 24.25
   }
  },
- "last_look": "2027-01-01T10:44:28Z",
+ "last_look": "2027-01-01T10:59:28Z",
  "nobody_sold": 17,
  "open": {}
 }
