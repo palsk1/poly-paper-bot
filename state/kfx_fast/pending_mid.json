@@ -1,7 +1,7 @@
 {
- "last_look": "2027-01-01T06:44:23Z",
- "last_window": "2027-01-01T06:45:00Z",
- "looks": 76566,
+ "last_look": "2027-01-01T06:59:23Z",
+ "last_window": "2027-01-01T07:00:00Z",
+ "looks": 76591,
  "orders": {
   "KXBNB15M-26DEC312345-45": {
    "ask": 0.99,
@@ -149,27 +149,6 @@
    "strike": 462.73,
    "ticker": "KXBNB15M-27JAN010145-45",
    "title": "BNB price up in next 15 mins? (Target Price: $462.73)"
-  },
-  "KXBTC15M-26DEC312300-00": {
-   "ask": 0.986,
-   "bid": 0.985,
-   "close": "2027-01-01T04:00:00Z",
-   "cost": 9.85,
-   "fast": true,
-   "front": false,
-   "minutes_left": 3.52,
-   "outcome": "no",
-   "placed": "2027-01-01T03:56:51Z",
-   "price": 0.985,
-   "queue": 701.39,
-   "series": "KXBTC15M",
-   "shares": 10,
-   "side": "no",
-   "spot_z": null,
-   "spot_z_usd": 1.62,
-   "strike": 49221.73,
-   "ticker": "KXBTC15M-26DEC312300-00",
-   "title": "BTC price up in next 15 mins? (Target Price: $49,221.73)"
   },
   "KXBTC15M-26DEC312345-45": {
    "ask": 0.983,
@@ -780,26 +759,26 @@
    "ticker": "KXHYPE15M-27JAN010145-45",
    "title": "HYPE price up in next 15 mins? (Target Price: $70.4563)"
   },
-  "KXSOL15M-26DEC312300-00": {
-   "ask": 0.999,
-   "bid": 0.998,
-   "close": "2027-01-01T04:00:00Z",
-   "cost": 9.98,
+  "KXHYPE15M-27JAN010200-00": {
+   "ask": 0.996,
+   "bid": 0.994,
+   "close": "2027-01-01T07:00:00Z",
+   "cost": 9.95,
    "fast": true,
-   "front": false,
-   "minutes_left": 2.88,
+   "front": true,
+   "minutes_left": 3.5,
    "outcome": "no",
-   "placed": "2027-01-01T03:57:30Z",
-   "price": 0.998,
-   "queue": 1403.0,
-   "series": "KXSOL15M",
+   "placed": "2027-01-01T06:57:04Z",
+   "price": 0.995,
+   "queue": 0,
+   "series": "KXHYPE15M",
    "shares": 10,
    "side": "no",
    "spot_z": null,
-   "spot_z_usd": 2.12,
-   "strike": 60.0145,
-   "ticker": "KXSOL15M-26DEC312300-00",
-   "title": "SOL price up in next 15 mins? (Target Price: $60.0145)"
+   "spot_z_usd": 3.81,
+   "strike": 70.692,
+   "ticker": "KXHYPE15M-27JAN010200-00",
+   "title": "HYPE price up in next 15 mins? (Target Price: $70.6920)"
   },
   "KXSOL15M-26DEC312315-15": {
    "ask": 0.99,
