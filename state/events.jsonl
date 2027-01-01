@@ -189719,3 +189719,36 @@
 {"minutes_left": 3.32, "price": 0.992, "queue": 351.94, "shares": 10, "side": "no", "ticker": "KXSOL15M-27JAN010030-30", "track": "kc_maker", "ts": "2027-01-01T05:26:45Z", "type": "kmaker_order"}
 {"minutes_left": 3.32, "price": 0.992, "queue": 351.94, "shares": 10, "side": "no", "ticker": "KXSOL15M-27JAN010030-30", "track": "kc_maker_mid", "ts": "2027-01-01T05:26:46Z", "type": "kmaker_order"}
 {"minutes_left": 3.32, "price": 0.992, "queue": 351.94, "shares": 1, "side": "no", "ticker": "KXSOL15M-27JAN010030-30", "track": "kc_maker_pct", "ts": "2027-01-01T05:26:46Z", "type": "kmaker_order"}
+{"kalshi_done": true, "poly_done": false, "title": "Will Andy Beshear announce a Presidential run before 2027?", "track": "arb", "ts": "2027-01-01T05:30:53Z", "type": "arb_half_settled"}
+{"kalshi_done": true, "poly_done": false, "title": "Will Andy Beshear announce a Presidential run before 2027?", "track": "arb", "ts": "2027-01-01T05:30:53Z", "type": "arb_half_settled"}
+{"kalshi_done": true, "poly_done": false, "title": "Will Andy Beshear announce a Presidential run before 2027?", "track": "arb", "ts": "2027-01-01T05:30:53Z", "type": "arb_half_settled"}
+{"kalshi_done": true, "poly_done": false, "title": "Will Andy Beshear announce a Presidential run before 2027?", "track": "arb", "ts": "2027-01-01T05:30:53Z", "type": "arb_half_settled"}
+{"kalshi_done": true, "poly_done": false, "title": "Will Ron DeSantis announce a presidential run before 2027?", "track": "arb", "ts": "2027-01-01T05:30:53Z", "type": "arb_half_settled"}
+{"kalshi_done": true, "poly_done": false, "title": "Will Ron DeSantis announce a presidential run before 2027?", "track": "arb", "ts": "2027-01-01T05:30:53Z", "type": "arb_half_settled"}
+{"kalshi_done": true, "poly_done": false, "title": "Will Ron DeSantis announce a presidential run before 2027?", "track": "arb", "ts": "2027-01-01T05:30:53Z", "type": "arb_half_settled"}
+{"kalshi_done": true, "poly_done": false, "title": "Will Ron DeSantis announce a presidential run before 2027?", "track": "arb", "ts": "2027-01-01T05:30:53Z", "type": "arb_half_settled"}
+{"filled": 10.0, "pnl": 0.84, "price": 0.91, "side": "no", "through": false, "ticker": "KXNATGAS15M-27JAN010030-30", "track": "kc_take_natgas", "ts": "2027-01-01T05:31:54Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.39, "price": 0.961, "side": "no", "through": true, "ticker": "KXBNB15M-27JAN010030-30", "track": "kc_maker", "ts": "2027-01-01T05:31:54Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.23, "price": 0.977, "side": "no", "through": true, "ticker": "KXBTC15M-27JAN010030-30", "track": "kc_maker", "ts": "2027-01-01T05:31:58Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXDOGE15M-27JAN010030-30", "track": "kc_maker", "ts": "2027-01-01T05:31:58Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.31, "price": 0.969, "side": "no", "through": true, "ticker": "KXHYPE15M-27JAN010030-30", "track": "kc_maker", "ts": "2027-01-01T05:32:01Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.08, "price": 0.992, "side": "no", "through": true, "ticker": "KXSOL15M-27JAN010030-30", "track": "kc_maker", "ts": "2027-01-01T05:32:01Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.38, "price": 0.962, "side": "no", "through": true, "ticker": "KXBTC15M-27JAN010030-30", "track": "kc_maker_mid_10m_fast", "ts": "2027-01-01T05:32:01Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.32, "price": 0.968, "side": "no", "through": true, "ticker": "KXSOL15M-27JAN010030-30", "track": "kc_maker_mid_10m_fast", "ts": "2027-01-01T05:32:01Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.1, "price": 0.99, "side": "no", "through": true, "ticker": "KXDOGE15M-27JAN010030-30", "track": "kc_maker_mid_10m_fast", "ts": "2027-01-01T05:32:01Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.05, "price": 0.995, "side": "no", "through": true, "ticker": "KXHYPE15M-27JAN010030-30", "track": "kc_maker_mid_10m_fast", "ts": "2027-01-01T05:32:01Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.58, "price": 0.942, "side": "no", "through": true, "ticker": "KXETH15M-27JAN010030-30", "track": "kc_maker_mid_10m_fast", "ts": "2027-01-01T05:32:01Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.23, "price": 0.977, "side": "no", "through": true, "ticker": "KXBTC15M-27JAN010030-30", "track": "kc_maker_mid", "ts": "2027-01-01T05:32:01Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.2, "price": 0.98, "side": "no", "through": true, "ticker": "KXDOGE15M-27JAN010030-30", "track": "kc_maker_mid", "ts": "2027-01-01T05:32:01Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.31, "price": 0.969, "side": "no", "through": false, "ticker": "KXHYPE15M-27JAN010030-30", "track": "kc_maker_mid", "ts": "2027-01-01T05:32:01Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.08, "price": 0.992, "side": "no", "through": true, "ticker": "KXSOL15M-27JAN010030-30", "track": "kc_maker_mid", "ts": "2027-01-01T05:32:01Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.34, "price": 0.966, "side": "no", "through": true, "ticker": "KXSOL15M-27JAN010030-30", "track": "kc_maker_mid_fast", "ts": "2027-01-01T05:32:01Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.36, "price": 0.964, "side": "no", "through": true, "ticker": "KXBTC15M-27JAN010030-30", "track": "kc_maker_mid_fast", "ts": "2027-01-01T05:32:01Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.23, "price": 0.977, "side": "no", "through": true, "ticker": "KXBNB15M-27JAN010030-30", "track": "kc_maker_mid_fast", "ts": "2027-01-01T05:32:01Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.14, "price": 0.986, "side": "no", "through": true, "ticker": "KXDOGE15M-27JAN010030-30", "track": "kc_maker_mid_fast", "ts": "2027-01-01T05:32:01Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.07, "price": 0.993, "side": "no", "through": true, "ticker": "KXHYPE15M-27JAN010030-30", "track": "kc_maker_mid_fast", "ts": "2027-01-01T05:32:01Z", "type": "kmaker_fill"}
+{"filled": 1.0, "pnl": 0.039, "price": 0.961, "side": "no", "through": true, "ticker": "KXBNB15M-27JAN010030-30", "track": "kc_maker_pct", "ts": "2027-01-01T05:32:01Z", "type": "kmaker_fill"}
+{"filled": 1.0, "pnl": 0.023, "price": 0.977, "side": "no", "through": true, "ticker": "KXBTC15M-27JAN010030-30", "track": "kc_maker_pct", "ts": "2027-01-01T05:32:01Z", "type": "kmaker_fill"}
+{"filled": 1.0, "pnl": 0.02, "price": 0.98, "side": "no", "through": true, "ticker": "KXDOGE15M-27JAN010030-30", "track": "kc_maker_pct", "ts": "2027-01-01T05:32:01Z", "type": "kmaker_fill"}
+{"filled": 1.0, "pnl": 0.031, "price": 0.969, "side": "no", "through": false, "ticker": "KXHYPE15M-27JAN010030-30", "track": "kc_maker_pct", "ts": "2027-01-01T05:32:01Z", "type": "kmaker_fill"}
+{"filled": 1.0, "pnl": 0.008, "price": 0.992, "side": "no", "through": true, "ticker": "KXSOL15M-27JAN010030-30", "track": "kc_maker_pct", "ts": "2027-01-01T05:32:01Z", "type": "kmaker_fill"}
