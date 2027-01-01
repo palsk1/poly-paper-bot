@@ -193332,3 +193332,4 @@
 {"filled": 10.0, "pnl": 0.08, "price": 0.992, "side": "yes", "through": true, "ticker": "KXHYPE15M-27JAN011430-30", "track": "kc_maker_mid_fast", "ts": "2027-01-01T19:32:58Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "yes", "through": true, "ticker": "KXSOL15M-27JAN011430-30", "track": "kc_maker_mid_fast", "ts": "2027-01-01T19:32:58Z", "type": "kmaker_fill"}
 {"filled": 10.0, "price": 0.92, "side": "no", "through": true, "ticker": "KXETH-27JAN0117-B1570", "track": "kalshi_patient", "ts": "2027-01-01T19:33:00Z", "type": "kpatient_fill"}
+{"outcome": "No", "pnl": 0.5496, "price": 1.0, "reason": "resolved", "title": "Will Max Martin attend Taylor Swift's wedding?", "token": "84757069138724396818581274701074784361163393091931604367444695649588726494517", "track": "wb_the_joker", "ts": "2027-01-01T19:35:39Z", "type": "paper_close"}
