@@ -274,12 +274,6 @@
    "ticker": "KXNCAAWBGAME-26DEC31MEMTLSA-MEM",
    "used": 0.0
   },
-  "KXNCAAWBGAME-26DEC31RMUDET": {
-   "rs": {},
-   "t": 1798747047.277209,
-   "ticker": "KXNCAAWBGAME-26DEC31RMUDET-RMU",
-   "used": 0.0
-  },
   "KXNCAAWBGAME-26DEC31SFAMCNS": {
    "rs": {
     "10": 10.0,
@@ -290,15 +284,9 @@
    "t": 1798751125.3962314,
    "ticker": "KXNCAAWBGAME-26DEC31SFAMCNS-MCNS",
    "used": 24.25
-  },
-  "KXNCAAWBGAME-26DEC31UVMME": {
-   "rs": {},
-   "t": 1798746747.1281974,
-   "ticker": "KXNCAAWBGAME-26DEC31UVMME-ME",
-   "used": 0.0
   }
  },
- "last_look": "2027-01-01T07:44:38Z",
+ "last_look": "2027-01-01T07:59:28Z",
  "nobody_sold": 17,
  "open": {}
 }
