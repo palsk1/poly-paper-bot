@@ -191941,3 +191941,5 @@
 {"minutes_left": 5.24, "price": 0.991, "queue": 522.93, "shares": 10, "side": "yes", "ticker": "KXXRP15M-27JAN010815-15", "track": "kc_maker_safe_usd_nobtc", "ts": "2027-01-01T13:09:53Z", "type": "kmaker_order"}
 {"minutes_left": 5.24, "price": 0.991, "queue": 522.93, "shares": 1, "side": "yes", "ticker": "KXXRP15M-27JAN010815-15", "track": "kc_maker_pct", "ts": "2027-01-01T13:09:53Z", "type": "kmaker_order"}
 {"minutes_left": 5.24, "price": 0.991, "queue": 522.93, "shares": 6, "side": "yes", "ticker": "KXXRP15M-27JAN010815-15", "track": "kc_filter_reference", "ts": "2027-01-01T13:09:54Z", "type": "kmaker_order"}
+{"outcome": "No", "pnl": 0.35, "price": 1.0, "reason": "resolved", "title": "Will Iran sabotage undersea internet cables by December 31?", "token": "82454918401601666526356122406737788620280406602910176456533134154135434934135", "track": "boring_no", "ts": "2027-01-01T13:11:54Z", "type": "paper_close"}
+{"minutes_left": 1.96, "price": 0.998, "queue": 4081.99, "shares": 10, "side": "yes", "ticker": "KXNEAR15M-27JAN010815-15", "track": "kc_maker_safe_usd_new", "ts": "2027-01-01T13:13:03Z", "type": "kmaker_order"}
