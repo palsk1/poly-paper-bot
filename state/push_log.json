@@ -147,17 +147,11 @@
   },
   "2027-01-01": {
    "failed": 0,
-   "muted": 61,
-   "sent": 3
+   "muted": 62,
+   "sent": 4
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[kc_maker] FLIP: a late favorite lost ($-9.57)",
-   "track": "kc_maker",
-   "ts": "2026-12-18T16:47:08Z"
-  },
   {
    "result": "sent",
    "title": "[kc_maker] FLIP: a late favorite lost ($-9.74)",
@@ -1351,6 +1345,12 @@
    "title": "Paper top 10",
    "track": null,
    "ts": "2027-01-01T05:15:32Z"
+  },
+  {
+   "result": "sent",
+   "title": "[arb] locked in 2.4c a share",
+   "track": null,
+   "ts": "2027-01-01T06:37:04Z"
   }
  ]
 }
