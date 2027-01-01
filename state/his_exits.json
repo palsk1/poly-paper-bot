@@ -1263,5 +1263,26 @@
   "title": "Will Nvidia\u2019s market capitalization be between $5.00T and $5.50T at the end of 2026?",
   "token": "94999309675150782197360875347364494946666490116845224820822380283298799799668",
   "ts": "2026-12-31T23:05:29Z"
+ },
+ {
+  "days_held": 51.5,
+  "days_left": -0.0,
+  "early": false,
+  "end": "2027-01-01",
+  "event_slug": "largest-company-end-of-december-2026",
+  "exit_price": 1.0,
+  "first_seen": "2026-11-10T11:15:33Z",
+  "his_avg": 0.7132,
+  "kind": "redeemed",
+  "left_on_table_per_share": 0.0,
+  "outcome": "Yes",
+  "price_source": "settled price",
+  "profit_per_share": 0.2868,
+  "profit_usd": 238.61,
+  "shares": 831.99,
+  "slug": "will-apple-be-the-largest-company-in-the-world-by-market-cap-on-december-31-291",
+  "title": "Will Apple be the largest company in the world by market cap on December 31?",
+  "token": "9875273331604434310973374077817381730908757452538191940842519381772366848",
+  "ts": "2027-01-01T00:05:29Z"
  }
 ]
