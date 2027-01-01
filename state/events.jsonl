@@ -192113,3 +192113,7 @@
 {"kind": "sports", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXEPL1HSCORE-27JAN01LEEEVE-LEE2EVE1", "track": "kalshi_patient", "ts": "2027-01-01T13:33:19Z", "type": "kpatient_order"}
 {"kind": "sports", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXNFLFIRSTTD-27JAN03PHISF-SFKJUSZCZYK44", "track": "kalshi_patient", "ts": "2027-01-01T13:33:19Z", "type": "kpatient_order"}
 {"fee": 0.0015, "outcome": "No", "price": 0.97, "shares": 5, "title": "Will the highest temperature in Hong Kong be 19\u00b0C on January 2?", "token": "1322333744243010388761923057382649195671780866227866772254221793329699358721", "track": "endgame_sell98", "ts": "2027-01-01T13:37:22Z", "type": "paper_buy"}
+{"filled": 10.0, "pnl": 0.22, "price": 0.978, "side": "no", "through": true, "ticker": "KXHYPE15M-27JAN010845-45", "track": "kc_maker_mid_10m_fast", "ts": "2027-01-01T13:48:30Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.06, "price": 0.994, "side": "yes", "through": true, "ticker": "KXSOL15M-27JAN010845-45", "track": "kc_maker_mid_10m_fast", "ts": "2027-01-01T13:48:31Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "yes", "through": true, "ticker": "KXSOL15M-27JAN010845-45", "track": "kc_maker_mid_fast", "ts": "2027-01-01T13:48:31Z", "type": "kmaker_fill"}
+{"filled": 6.9, "price": 0.92, "side": "yes", "through": true, "ticker": "KXNCAAWBGAME-27JAN02SOUTXSO-SOU", "track": "kalshi_patient", "ts": "2027-01-01T13:48:34Z", "type": "kpatient_fill"}
