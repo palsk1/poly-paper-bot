@@ -552,6 +552,14 @@
    "poly_outcome_for_kalshi_yes": "Yes",
    "note": "Both need Trump and Jensen Huang to meet and interact in person (calls, letters, co-attendance don't count on either), by Jan 31 2027 11:59 PM ET on both (Kalshi before Feb 1 ET); same template as the approved Eisenkot and Huang December pairs. Start dates differ slightly (issuance vs market creation), but both sites still price it as open.",
    "approved": "2026-12-30"
+  },
+  {
+   "id": "KXSATOSHIBTCYEAR-28|will-satoshi-move-any-bitcoin-by-december-31-2027",
+   "kalshi": "KXSATOSHIBTCYEAR-28",
+   "poly_slug": "will-satoshi-move-any-bitcoin-by-december-31-2027",
+   "poly_outcome_for_kalshi_yes": "Yes",
+   "note": "Same source (Arkham Satoshi entity, Outflow or Swaps), same end Dec 31 2027 11:59 PM ET; same template as the approved 2026 pair. Small risk: only Polymarket has a fallback if Arkham goes offline.",
+   "approved": "2027-01-01"
   }
  ],
  "rejected": [
@@ -10029,6 +10037,76 @@
    "id": "KXPERFORMSUPERBOWL-27B-KAN|will-kanye-west-appear-at-the-2027-big-game-halftime-show",
    "reason": "Kalshi needs a performance (or its announcement); Polymarket counts any on-field appearance.",
    "date": "2026-12-31"
+  },
+  {
+   "id": "KXFACTORP-35-28JAN01|polynomial-time-classical-factoring-algorithm-found-by-december-31-2027",
+   "reason": "Different proof bar: Kalshi takes news confirmation; Polymarket needs a peer-reviewed journal or named institution.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "KXLUTNICKOUT-26SEP-28JAN01|howard-lutnick-out-as-secretary-of-commerce-by-december-31-2027",
+   "reason": "Kalshi needs an actual departure; Polymarket pays Yes on an announcement alone.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "KXNETFLIXRANKMOVIEGLOBAL-27JAN04-SPI|will-spider-man-brand-new-day-be-the-top-grossing-movie-of-2026",
+   "reason": "Different questions: #1 on Netflix vs top domestic box office of 2026.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "KXCBDCHILE-27JAN26-H25|will-the-central-bank-of-colombia-increase-the-monetary-policy-interest-rate-by-25-bps-at-the-january-2027-meeting",
+   "reason": "Different central banks: Chile vs Colombia.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "KXTRDBAN-25DEC31-28|us-enacts-congressional-stock-trading-ban-by-december-31-2027",
+   "reason": "Different bar: Polymarket also counts partial purchase restrictions; Kalshi needs a trading ban and points to examples in its full rules.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "KXGOOGAGI-GOOGLE-01JAN28|google-announces-it-has-achieved-agi-before-2028",
+   "reason": "Kalshi gives no test for what counts as an announcement; Polymarket needs an official channel and clear wording.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "KXFEDERALCHARGE-28JAN01-BOBA|will-barack-obama-be-arrested-before-2028",
+   "reason": "Different events: charged with a federal crime vs arrested.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "KXANTAGI-ANTHROPIC-01JAN28|anthropic-announces-it-has-achieved-agi-before-2028",
+   "reason": "Kalshi gives no test for what counts as an announcement; Polymarket needs an official channel and clear wording.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "KXMULLINANNOUNCEOUT-26NOV-28JAN01|will-markwayne-mullin-leave-the-trump-administration-before-2028",
+   "reason": "Out as Homeland Security Secretary vs leaving the administration: a move to another post splits them.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "KXNETFLIXRANKMOVIERUNNERUP-27JAN04-THE|will-the-further-mis-adventures-of-cliff-booth-be-the-2-global-netflix-movie-this-week-20270105",
+   "reason": "Different lists: US chart vs global chart.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "KXMTGSWITCH-28JAN-LMURK|lisa-murkowski-leaves-the-republican-party-by-december-31-2027",
+   "reason": "Kalshi also counts expulsion or switching caucus; Polymarket counts only leaving the party.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "KXDCMORATORIUMSTATES-28-IN|will-indiana-enact-a-data-center-moratorium-by-december-31-2027",
+   "reason": "Kalshi counts orders and narrow classes of data centers; Polymarket needs a broad law or policy covering all large new ones.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "KXNETFLIXRANKSHOWGLOBAL-27JAN04-EMI|will-emily-in-paris-season-6-be-the-2-global-netflix-show-this-week-20270105",
+   "reason": "Different spots: #1 vs #2 on the chart.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "KXLIGUE1TEAMPOINTS-27-MAN20|will-le-mans-finish-in-the-top-4-of-the-2026-27-ligue-1-season",
+   "reason": "Different questions: 20+ points vs a top-4 finish.",
+   "date": "2027-01-01"
   }
  ],
  "rejected_events": [
@@ -10411,6 +10489,41 @@
    "event": "KXTOPSONG-27JAN09",
    "reason": "Kalshi splits the payout on a tie; Polymarket breaks ties alphabetically and resolves 'Other' if the chart is late.",
    "date": "2026-12-31"
+  },
+  {
+   "event": "KXTIME-27",
+   "reason": "Kalshi's listed close is Dec 30 2027 11:59 PM ET, Polymarket runs to Dec 31, and Kalshi's rule text was cut off in the snapshot. Same template paid cleanly in 2026, so worth re-reading in full later in 2027 (remove this line to reopen).",
+   "date": "2027-01-01"
+  },
+  {
+   "event": "KXBALLONDOR-27",
+   "reason": "Polymarket pays 'Other' on a shared win or if there is no winner by March 31 2028; Kalshi has neither rule and closes Dec 30 2027.",
+   "date": "2027-01-01"
+  },
+  {
+   "event": "KXTRUMPADMINLEAVE-28JAN01",
+   "reason": "Kalshi needs a named official announcement and treats a move to the Fed or courts, or a new post announced afterward, its own way; Polymarket pays on any announced resignation or removal and accepts credible reporting.",
+   "date": "2027-01-01"
+  },
+  {
+   "event": "KXUKCABOUT-BURNN28JAN01",
+   "reason": "Kalshi splits the payout when two leave the same day and has its own rule if the PM leaves; Polymarket picks the first announced departure among the listed names.",
+   "date": "2027-01-01"
+  },
+  {
+   "event": "KXSEXYMAN-27",
+   "reason": "Polymarket breaks a shared win alphabetically and pays 'Other' if nobody is named by Dec 31; Kalshi has neither rule.",
+   "date": "2027-01-01"
+  },
+  {
+   "event": "KXFEDFUNDSYEAR-28JAN01",
+   "reason": "Kalshi asks 'above X' at Dec 31 2027; Polymarket asks for one exact rate after the December meeting.",
+   "date": "2027-01-01"
+  },
+  {
+   "event": "KXIPO-27",
+   "reason": "Kalshi pays once an IPO is 'confirmed' (S-1 effective, priced or ticker); Polymarket needs it priced or actually trading, and can exclude direct listings.",
+   "date": "2027-01-01"
   }
  ]
 }
