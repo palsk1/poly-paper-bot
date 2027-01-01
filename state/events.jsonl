@@ -192510,3 +192510,5 @@
 {"filled": 1.0, "pnl": 0.033, "price": 0.967, "side": "yes", "through": true, "ticker": "KXXRP15M-27JAN011045-45", "track": "kc_maker_pct", "ts": "2027-01-01T15:47:19Z", "type": "kmaker_fill"}
 {"pnl": 0.7, "price": 0.93, "shares": 10.0, "side": "no", "ticker": "KXSNOWNYE-31DEC26-PIT", "track": "kalshi_patient", "ts": "2027-01-01T15:47:23Z", "type": "kpatient_result"}
 {"pnl": 0.7, "price": 0.93, "shares": 10.0, "side": "no", "ticker": "KXWAYMOCITY-26DEC-DEN", "track": "kalshi_patient", "ts": "2027-01-01T15:47:23Z", "type": "kpatient_result"}
+{"minutes_left": 3.15, "price": 0.968, "queue": 64.0, "shares": 10, "side": "yes", "ticker": "KXBNB15M-27JAN011100-00", "track": "kc_maker", "ts": "2027-01-01T15:56:51Z", "type": "kmaker_order"}
+{"minutes_left": 3.15, "price": 0.968, "queue": 64.0, "shares": 1, "side": "yes", "ticker": "KXBNB15M-27JAN011100-00", "track": "kc_maker_pct", "ts": "2027-01-01T15:56:52Z", "type": "kmaker_order"}
