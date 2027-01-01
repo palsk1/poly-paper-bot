@@ -1866,5 +1866,25 @@
   "title": "Russia military action against an EU country by December 31, 2026?",
   "token": "51698214404532449352833914053067171075562539196210705780429668172498799481236",
   "ts": "2027-01-01T11:50:44Z"
+ },
+ {
+  "days_left": -0.7,
+  "early": false,
+  "end": "2027-01-01",
+  "event_slug": "crude-oil-all-time-high-by",
+  "exit_price": 1.0,
+  "first_seen": null,
+  "his_avg": 0.8276,
+  "kind": "redeemed",
+  "left_on_table_per_share": 0.0,
+  "outcome": "No",
+  "price_source": "settled price",
+  "profit_per_share": 0.1724,
+  "profit_usd": 121.3,
+  "shares": 703.59,
+  "slug": "will-crude-oil-reach-a-new-all-time-high-by-december-31",
+  "title": "Will Crude Oil reach a new all-time high by December 31?",
+  "token": "5513378025159191337704316460710043026668901636204511402381351948151562535480",
+  "ts": "2027-01-01T16:18:03Z"
  }
 ]
