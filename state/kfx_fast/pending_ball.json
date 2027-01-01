@@ -1,54 +1,8 @@
 {
  "bids": 37,
- "filled": {
-  "KXNCAAMBGAME-26DEC31CHARFAU-FAU@1798765721": {
-   "ask": 0.98,
-   "bid": 0.97,
-   "close": "2027-01-01T01:19:44Z",
-   "cost": 24.27,
-   "entry_fee": 0.02,
-   "event": "KXNCAAMBGAME-26DEC31CHARFAU",
-   "expires": "2027-01-01T01:09:44Z",
-   "filled": 25.0,
-   "filled_at": "2027-01-01T01:10:01Z",
-   "front": false,
-   "kind": "KXNCAAMBGAME",
-   "lead": 7,
-   "minutes_left": 1.25,
-   "outcome": "Florida Atlantic",
-   "placed": "2027-01-01T01:08:44Z",
-   "price": 0.97,
-   "queue": 23839.56,
-   "rs_fill": {
-    "10": 10.3093,
-    "100": 103.0928,
-    "25": 25.7732,
-    "50": 51.5464
-   },
-   "series": "KXNCAAMBGAME",
-   "shares": 25.0,
-   "side": "yes",
-   "tape_complete": true,
-   "through": true,
-   "ticker": "KXNCAAMBGAME-26DEC31CHARFAU-FAU",
-   "title": "Florida Atlantic wins (Florida Atlantic)",
-   "z": 3.27
-  }
- },
- "games": {
-  "KXNCAAMBGAME-26DEC31CHARFAU": {
-   "rs": {
-    "10": 10.0,
-    "100": 100.0,
-    "25": 25.0,
-    "50": 50.0
-   },
-   "t": 1798765681.3487532,
-   "ticker": "KXNCAAMBGAME-26DEC31CHARFAU-FAU",
-   "used": 24.25
-  }
- },
- "last_look": "2027-01-01T12:59:18Z",
+ "filled": {},
+ "games": {},
+ "last_look": "2027-01-01T13:14:28Z",
  "nobody_sold": 17,
  "open": {}
 }
