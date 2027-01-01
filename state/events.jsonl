@@ -189298,3 +189298,10 @@
 {"filled": 1.0, "pnl": 0.017, "price": 0.983, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC312200-00", "track": "kc_maker_pct", "ts": "2027-01-01T03:01:48Z", "type": "kmaker_fill"}
 {"filled": 25.0, "price": 0.98, "side": "yes", "through": true, "ticker": "KXDIESELD-27JAN01-T4.850", "track": "pump_wait", "ts": "2027-01-01T03:01:50Z", "type": "kpatient_fill"}
 {"ask": 0.96, "price": 0.95, "shares": 26, "side": "no", "ticker": "KXAAAGASD-27JAN01-3.3400", "track": "pump_wait", "ts": "2027-01-01T03:01:51Z", "type": "kpump_order"}
+{"outcome": "Ravens", "pnl": 0.2205, "price": 0.23, "reason": "wallet exit (book)", "title": "Ravens vs. Bengals", "token": "642444766772106838207450338882128378839939441617103581085086801194490265600", "track": "w_0x448861", "ts": "2027-01-01T03:02:25Z", "type": "paper_close"}
+{"outcome": "Ravens", "pnl": 0.2205, "price": 0.23, "reason": "wallet exit (book)", "title": "Ravens vs. Bengals", "token": "642444766772106838207450338882128378839939441617103581085086801194490265600", "track": "wb_0x448861", "ts": "2027-01-01T03:02:25Z", "type": "paper_close"}
+{"filled": 10.0, "pnl": 0.4, "price": 0.96, "side": "yes", "through": false, "ticker": "KXBRENT15M-26DEC312200-00", "track": "kc_maker_oil_26", "ts": "2027-01-01T03:03:47Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC312200-00", "track": "kc_maker_jump", "ts": "2027-01-01T03:03:50Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.03, "price": 0.997, "side": "yes", "through": true, "ticker": "KXSOL15M-26DEC312200-00", "track": "kc_maker_jump", "ts": "2027-01-01T03:03:50Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.41, "price": 0.959, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC312200-00", "track": "kc_maker_mid_10m_fast", "ts": "2027-01-01T03:03:50Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.31, "price": 0.969, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC312200-00", "track": "kc_maker_mid_fast", "ts": "2027-01-01T03:03:50Z", "type": "kmaker_fill"}
