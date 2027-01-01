@@ -189844,3 +189844,20 @@
 {"minutes_left": 3.13, "price": 0.996, "queue": 1336.0, "shares": 1, "side": "yes", "ticker": "KXHYPE15M-27JAN010100-00", "track": "kc_maker_pct", "ts": "2027-01-01T05:56:53Z", "type": "kmaker_order"}
 {"minutes_left": 3.13, "price": 0.996, "queue": 1336.0, "shares": 10, "side": "yes", "ticker": "KXHYPE15M-27JAN010100-00", "track": "kc_maker_safe_kprice", "ts": "2027-01-01T05:56:53Z", "type": "kmaker_order"}
 {"minutes_left": 3.13, "price": 0.996, "queue": 1336.0, "shares": 6, "side": "yes", "ticker": "KXHYPE15M-27JAN010100-00", "track": "kc_filter_reference", "ts": "2027-01-01T05:56:53Z", "type": "kmaker_order"}
+{"fee": 0.0, "outcome": "Yes", "price": 0.991, "shares": 5, "title": "Will the US strike 9 countries in 2026?", "token": "83709243548896147834018257536806470793694018836347842521025792293632537250727", "track": "endgame", "ts": "2027-01-01T06:02:46Z", "type": "paper_buy"}
+{"filled": 10.0, "pnl": -9.6, "price": 0.96, "side": "yes", "through": true, "ticker": "KXBRENT15M-27JAN010100-00", "track": "kc_maker_oil", "ts": "2027-01-01T06:03:11Z", "type": "kmaker_fill"}
+{"filled": 11.0, "pnl": 1.33, "price": 0.870909, "side": "yes", "through": false, "ticker": "KXNATGAS15M-27JAN010100-00", "track": "kc_take_natgas", "ts": "2027-01-01T06:03:11Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXHYPE15M-27JAN010100-00", "track": "kc_maker", "ts": "2027-01-01T06:03:17Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXHYPE15M-27JAN010100-00", "track": "kc_maker_safe", "ts": "2027-01-01T06:03:17Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXHYPE15M-27JAN010100-00", "track": "kc_maker_safe_usd", "ts": "2027-01-01T06:03:17Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXHYPE15M-27JAN010100-00", "track": "kc_maker_safe_usd_10m", "ts": "2027-01-01T06:03:17Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.06, "price": 0.994, "side": "yes", "through": true, "ticker": "KXHYPE15M-27JAN010100-00", "track": "kc_maker_safe_usd_10m_fast", "ts": "2027-01-01T06:03:17Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.27, "price": 0.973, "side": "yes", "through": true, "ticker": "KXHYPE15M-27JAN010100-00", "track": "kc_maker_jump", "ts": "2027-01-01T06:03:17Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.89, "price": 0.911, "side": "yes", "through": true, "ticker": "KXHYPE15M-27JAN010100-00", "track": "kc_maker_mid_10m_fast", "ts": "2027-01-01T06:03:17Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXHYPE15M-27JAN010100-00", "track": "kc_maker_mid", "ts": "2027-01-01T06:03:17Z", "type": "kmaker_fill"}
+{"filled": 4.95, "pnl": 0.1584, "price": 0.968, "side": "yes", "through": true, "ticker": "KXHYPE15M-27JAN010100-00", "track": "kc_maker_mid_fast", "ts": "2027-01-01T06:03:17Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "no", "through": true, "ticker": "KXDOGE15M-27JAN010100-00", "track": "kc_maker_mid_fast", "ts": "2027-01-01T06:03:17Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXHYPE15M-27JAN010100-00", "track": "kc_maker_safe_usd_nobtc", "ts": "2027-01-01T06:03:17Z", "type": "kmaker_fill"}
+{"filled": 1.0, "pnl": 0.004, "price": 0.996, "side": "yes", "through": true, "ticker": "KXHYPE15M-27JAN010100-00", "track": "kc_maker_pct", "ts": "2027-01-01T06:03:17Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.04, "price": 0.996, "side": "yes", "through": true, "ticker": "KXHYPE15M-27JAN010100-00", "track": "kc_maker_safe_kprice", "ts": "2027-01-01T06:03:17Z", "type": "kmaker_fill"}
+{"filled": 6.0, "pnl": 0.024, "price": 0.996, "side": "yes", "through": true, "ticker": "KXHYPE15M-27JAN010100-00", "track": "kc_filter_reference", "ts": "2027-01-01T06:03:17Z", "type": "kmaker_fill"}
