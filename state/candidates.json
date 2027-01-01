@@ -1,93 +1,163 @@
 {
  "claude": [
   {
-   "days": 32.0,
-   "fee_rate": 0.0,
-   "liquidity": 63237,
+   "days": 59.0,
+   "fee_rate": 0.05,
+   "liquidity": 37209,
    "outcome": "No",
-   "price": 0.9575,
-   "slug": "us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
-   "theme": "middle east",
-   "title": "US x Iran effective ceasefire continues through January 31, 2027?"
+   "price": 0.9415,
+   "slug": "tesla-and-spacex-merger-officially-announced-by-february-28-2027",
+   "theme": null,
+   "title": "Tesla and SpaceX merger officially announced by February 28, 2027?"
   },
   {
-   "days": 32.0,
+   "days": 31.0,
    "fee_rate": 0.0,
-   "liquidity": 154182,
+   "liquidity": 153155,
    "outcome": "No",
-   "price": 0.9535,
+   "price": 0.905,
+   "slug": "us-announces-end-of-iranian-blockade-by-january-31-2027",
+   "theme": "middle east",
+   "title": "US announces end of Iranian blockade by January 31, 2027?"
+  },
+  {
+   "days": 31.0,
+   "fee_rate": 0.0,
+   "liquidity": 205548,
+   "outcome": "No",
+   "price": 0.948,
    "slug": "cuban-regime-falls-by-january-31-2027",
    "theme": null,
    "title": "Cuban regime falls by January 31, 2027?"
   },
   {
-   "days": 60.0,
+   "days": 59.0,
    "fee_rate": 0.05,
-   "liquidity": 33324,
+   "liquidity": 16717,
    "outcome": "No",
-   "price": 0.9435,
-   "slug": "tesla-and-spacex-merger-officially-announced-by-february-28-2027",
+   "price": 0.962,
+   "slug": "will-joe-burrow-win-the-2026-nfl-mvp",
    "theme": null,
-   "title": "Tesla and SpaceX merger officially announced by February 28, 2027?"
+   "title": "Will Joe Burrow win the 2026 NFL MVP?"
+  },
+  {
+   "days": 59.0,
+   "fee_rate": 0.05,
+   "liquidity": 17950,
+   "outcome": "Yes",
+   "price": 0.94,
+   "slug": "how-many-tesla-deliveries-in-q4-2026-500k-to-525k",
+   "theme": null,
+   "title": "Will Tesla deliver between 500000 and 525000 vehicles in Q4 2026"
   }
  ],
  "control_longshot": [
   {
-   "days": 5.5,
+   "days": 27.0,
    "fee_rate": 0.01,
-   "liquidity": 17028,
+   "liquidity": 1537005,
    "outcome": "No",
-   "price": 0.09,
-   "slug": "ethereum-above-1500-on-january-5-2027",
+   "price": 0.095,
+   "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
+   "theme": "us economy",
+   "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?"
+  },
+  {
+   "days": 26.8,
+   "fee_rate": 0.01,
+   "liquidity": 96667,
+   "outcome": "No",
+   "price": 0.096,
+   "slug": "will-the-fed-pausehikehike-in-the-next-three-decisions-octdecjan",
+   "theme": "us economy",
+   "title": "Will the Fed Pause-Hike-Hike in the next three decisions (Oct-Dec-Jan)?"
+  },
+  {
+   "days": 3.5,
+   "fee_rate": 0.01,
+   "liquidity": 15846,
+   "outcome": "No",
+   "price": 0.044,
+   "slug": "ethereum-above-1400-on-january-4-2027",
    "theme": null,
-   "title": "Will the price of Ethereum be above $1,500 on January 5?"
+   "title": "Will the price of Ethereum be above $1,400 on January 4?"
   },
   {
    "days": 6.5,
    "fee_rate": 0.01,
-   "liquidity": 16912,
+   "liquidity": 12560,
    "outcome": "No",
    "price": 0.035,
+   "slug": "ethereum-above-1300-on-january-7-2027",
+   "theme": null,
+   "title": "Will the price of Ethereum be above $1,300 on January 7?"
+  },
+  {
+   "days": 6.5,
+   "fee_rate": 0.01,
+   "liquidity": 12515,
+   "outcome": "No",
+   "price": 0.07,
+   "slug": "ethereum-above-1400-on-january-7-2027",
+   "theme": null,
+   "title": "Will the price of Ethereum be above $1,400 on January 7?"
+  },
+  {
+   "days": 5.5,
+   "fee_rate": 0.01,
+   "liquidity": 12135,
+   "outcome": "No",
+   "price": 0.03,
+   "slug": "ethereum-above-1300-on-january-6-2027",
+   "theme": null,
+   "title": "Will the price of Ethereum be above $1,300 on January 6?"
+  },
+  {
+   "days": 5.5,
+   "fee_rate": 0.01,
+   "liquidity": 11349,
+   "outcome": "No",
+   "price": 0.061,
    "slug": "ethereum-above-1400-on-january-6-2027",
    "theme": null,
    "title": "Will the price of Ethereum be above $1,400 on January 6?"
   },
   {
-   "days": 9.0,
+   "days": 12.0,
    "fee_rate": 0.01,
-   "liquidity": 16119,
+   "liquidity": 6431,
    "outcome": "No",
-   "price": 0.0335,
-   "slug": "will-trump-not-sign-the-chip-export-bill-by-january-8",
-   "theme": "us politics",
-   "title": "Will Trump not sign the chip export bill by January 8?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 10585,
-   "outcome": "No",
-   "price": 0.095,
-   "slug": "solana-above-55-on-january-5-2027",
-   "theme": null,
-   "title": "Will the price of Solana be above $55 on January 5?"
-  },
-  {
-   "days": 13.0,
-   "fee_rate": 0.01,
-   "liquidity": 5298,
-   "outcome": "No",
-   "price": 0.033,
+   "price": 0.0325,
    "slug": "will-brazils-annual-inflation-in-2026-be-between-5pt00-and-5pt49",
    "theme": "us economy",
    "title": "Will Brazil\u2019s Annual Inflation in 2026 be between 5.00% and 5.49%?"
   },
   {
-   "days": 24.8,
-   "fee_rate": 0.05,
-   "liquidity": 58468,
+   "days": 27.0,
+   "fee_rate": 0.01,
+   "liquidity": 1092226,
    "outcome": "Yes",
-   "price": 0.0565,
+   "price": 0.08,
+   "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
+   "theme": "us economy",
+   "title": "Will there be no change in Fed interest rates after the January 2027 meeting?"
+  },
+  {
+   "days": 26.8,
+   "fee_rate": 0.01,
+   "liquidity": 119299,
+   "outcome": "Yes",
+   "price": 0.085,
+   "slug": "will-the-fed-pausehikepause-in-the-next-three-decisions-octdecjan",
+   "theme": "us economy",
+   "title": "Will the Fed Pause-Hike-Pause in the next three decisions (Oct-Dec-Jan)?"
+  },
+  {
+   "days": 23.8,
+   "fee_rate": 0.05,
+   "liquidity": 56574,
+   "outcome": "Yes",
+   "price": 0.0545,
    "slug": "will-carolina-panthers-win-the-2027-nfl-nfc-championship-793",
    "theme": null,
    "title": "Will Carolina Panthers win the 2027 NFL NFC Championship?"
@@ -95,27 +165,27 @@
   {
    "days": 24.8,
    "fee_rate": 0.05,
-   "liquidity": 51980,
+   "liquidity": 55390,
    "outcome": "Yes",
-   "price": 0.0935,
+   "price": 0.0985,
+   "slug": "will-texas-longhorns-win-the-2027-cfp-national-championship",
+   "theme": null,
+   "title": "Will Texas Longhorns win the 2027 CFP National Championship?"
+  },
+  {
+   "days": 23.8,
+   "fee_rate": 0.05,
+   "liquidity": 22123,
+   "outcome": "Yes",
+   "price": 0.0995,
    "slug": "will-detroit-lions-win-the-2027-nfl-nfc-championship-721",
    "theme": null,
    "title": "Will Detroit Lions win the 2027 NFL NFC Championship?"
   },
   {
-   "days": 16.0,
-   "fee_rate": 0.0,
-   "liquidity": 44347,
-   "outcome": "Yes",
-   "price": 0.06,
-   "slug": "us-x-iran-effective-ceasefire-continues-through-january-15-2027-20261130",
-   "theme": "middle east",
-   "title": "US x Iran effective ceasefire continues through January 15, 2027?"
-  },
-  {
-   "days": 24.8,
+   "days": 23.8,
    "fee_rate": 0.05,
-   "liquidity": 40167,
+   "liquidity": 19375,
    "outcome": "Yes",
    "price": 0.0505,
    "slug": "will-minnesota-vikings-win-the-2027-nfl-nfc-championship-884",
@@ -123,61 +193,21 @@
    "title": "Will Minnesota Vikings win the 2027 NFL NFC Championship?"
   },
   {
-   "days": 4.0,
-   "fee_rate": 0.01,
-   "liquidity": 39349,
-   "outcome": "Yes",
-   "price": 0.085,
-   "slug": "will-bitcoin-dip-to-46k-december-28-january-3-2027",
-   "theme": null,
-   "title": "Will Bitcoin dip to $46,000 December 28-January 3?"
-  },
-  {
-   "days": 25.8,
-   "fee_rate": 0.05,
-   "liquidity": 35344,
-   "outcome": "Yes",
-   "price": 0.0995,
-   "slug": "will-texas-longhorns-win-the-2027-cfp-national-championship",
-   "theme": null,
-   "title": "Will Texas Longhorns win the 2027 CFP National Championship?"
-  },
-  {
-   "days": 25.8,
-   "fee_rate": 0.05,
-   "liquidity": 29721,
-   "outcome": "Yes",
-   "price": 0.098,
-   "slug": "will-utah-utes-win-the-2027-cfp-national-championship",
-   "theme": null,
-   "title": "Will Utah Utes win the 2027 CFP National Championship?"
-  },
-  {
    "days": 6.5,
    "fee_rate": 0.01,
-   "liquidity": 22897,
+   "liquidity": 18236,
    "outcome": "Yes",
-   "price": 0.0625,
-   "slug": "bitcoin-above-58k-on-january-6-2027",
+   "price": 0.0335,
+   "slug": "will-the-price-of-bitcoin-be-between-40000-42000-on-january-7-2027",
    "theme": null,
-   "title": "Will the price of Bitcoin be above $58,000 on January 6?"
+   "title": "Will the price of Bitcoin be between $40,000 and $42,000 on January 7?"
   },
   {
-   "days": 3.5,
+   "days": 5.5,
    "fee_rate": 0.01,
-   "liquidity": 18256,
+   "liquidity": 18078,
    "outcome": "Yes",
-   "price": 0.097,
-   "slug": "will-the-price-of-bitcoin-be-between-54000-56000-on-january-3-2027",
-   "theme": null,
-   "title": "Will the price of Bitcoin be between $54,000 and $56,000 on January 3?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 17165,
-   "outcome": "Yes",
-   "price": 0.0305,
+   "price": 0.0455,
    "slug": "will-the-price-of-bitcoin-be-between-42000-44000-on-january-6-2027",
    "theme": null,
    "title": "Will the price of Bitcoin be between $42,000 and $44,000 on January 6?"
@@ -185,77 +215,77 @@
   {
    "days": 6.5,
    "fee_rate": 0.01,
-   "liquidity": 17073,
+   "liquidity": 17897,
    "outcome": "Yes",
-   "price": 0.1,
-   "slug": "will-the-price-of-bitcoin-be-between-46000-48000-on-january-6-2027",
+   "price": 0.06,
+   "slug": "will-the-price-of-bitcoin-be-between-54000-56000-on-january-7-2027",
    "theme": null,
-   "title": "Will the price of Bitcoin be between $46,000 and $48,000 on January 6?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 17008,
-   "outcome": "Yes",
-   "price": 0.0335,
-   "slug": "ethereum-above-1900-on-january-5-2027",
-   "theme": null,
-   "title": "Will the price of Ethereum be above $1,900 on January 5?"
+   "title": "Will the price of Bitcoin be between $54,000 and $56,000 on January 7?"
   },
   {
    "days": 6.5,
    "fee_rate": 0.01,
-   "liquidity": 16865,
+   "liquidity": 17719,
    "outcome": "Yes",
-   "price": 0.041,
-   "slug": "ethereum-above-1900-on-january-6-2027",
+   "price": 0.045,
+   "slug": "bitcoin-above-56k-on-january-7-2027",
    "theme": null,
-   "title": "Will the price of Ethereum be above $1,900 on January 6?"
+   "title": "Will the price of Bitcoin be above $56,000 on January 7?"
   },
   {
    "days": 6.5,
    "fee_rate": 0.01,
-   "liquidity": 16719,
+   "liquidity": 17675,
    "outcome": "Yes",
-   "price": 0.065,
-   "slug": "will-the-price-of-bitcoin-be-between-56000-58000-on-january-6-2027",
+   "price": 0.032,
+   "slug": "will-the-price-of-bitcoin-be-between-56000-58000-on-january-7-2027",
    "theme": null,
-   "title": "Will the price of Bitcoin be between $56,000 and $58,000 on January 6?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 16676,
-   "outcome": "Yes",
-   "price": 0.05,
-   "slug": "will-the-price-of-bitcoin-be-between-44000-46000-on-january-6-2027",
-   "theme": null,
-   "title": "Will the price of Bitcoin be between $44,000 and $46,000 on January 6?"
+   "title": "Will the price of Bitcoin be between $56,000 and $58,000 on January 7?"
   },
   {
    "days": 4.5,
    "fee_rate": 0.01,
-   "liquidity": 16651,
+   "liquidity": 17336,
    "outcome": "Yes",
-   "price": 0.084,
-   "slug": "ethereum-above-1800-on-january-4-2027",
+   "price": 0.0415,
+   "slug": "will-the-price-of-bitcoin-be-between-54000-56000-on-january-5-2027",
    "theme": null,
-   "title": "Will the price of Ethereum be above $1,800 on January 4?"
+   "title": "Will the price of Bitcoin be between $54,000 and $56,000 on January 5?"
+  },
+  {
+   "days": 5.5,
+   "fee_rate": 0.01,
+   "liquidity": 17064,
+   "outcome": "Yes",
+   "price": 0.053,
+   "slug": "will-the-price-of-bitcoin-be-between-54000-56000-on-january-6-2027",
+   "theme": null,
+   "title": "Will the price of Bitcoin be between $54,000 and $56,000 on January 6?"
   },
   {
    "days": 6.5,
    "fee_rate": 0.01,
-   "liquidity": 16504,
+   "liquidity": 16609,
    "outcome": "Yes",
-   "price": 0.0615,
-   "slug": "will-the-price-of-bitcoin-be-greater-than-58000-on-january-6-2027",
+   "price": 0.1,
+   "slug": "will-the-price-of-bitcoin-be-between-44000-46000-on-january-7-2027",
    "theme": null,
-   "title": "Will the price of Bitcoin be greater than $58,000 on January 6?"
+   "title": "Will the price of Bitcoin be between $44,000 and $46,000 on January 7?"
   },
   {
-   "days": 10.0,
+   "days": 6.5,
+   "fee_rate": 0.01,
+   "liquidity": 16547,
+   "outcome": "Yes",
+   "price": 0.0475,
+   "slug": "will-the-price-of-bitcoin-be-between-42000-44000-on-january-7-2027",
+   "theme": null,
+   "title": "Will the price of Bitcoin be between $42,000 and $44,000 on January 7?"
+  },
+  {
+   "days": 9.0,
    "fee_rate": 0.05,
-   "liquidity": 16381,
+   "liquidity": 16335,
    "outcome": "Yes",
    "price": 0.0995,
    "slug": "will-m0nesy-be-named-hltv-player-of-the-year-2026",
@@ -263,11 +293,21 @@
    "title": "Will m0NESY be named HLTV Player of the Year 2026?"
   },
   {
-   "days": 4.8,
-   "fee_rate": 0.05,
-   "liquidity": 15178,
+   "days": 3.5,
+   "fee_rate": 0.01,
+   "liquidity": 11784,
    "outcome": "Yes",
-   "price": 0.041,
+   "price": 0.08,
+   "slug": "will-the-price-of-ethereum-be-between-1700-1800-on-january-4-2027",
+   "theme": null,
+   "title": "Will the price of Ethereum be between $1,700 and $1,800 on January 4?"
+  },
+  {
+   "days": 3.8,
+   "fee_rate": 0.05,
+   "liquidity": 11683,
+   "outcome": "Yes",
+   "price": 0.0455,
    "slug": "will-the-los-angeles-rams-make-the-2027-nfl-playoffs",
    "theme": null,
    "title": "Will the Los Angeles Rams make the 2027 NFL Playoffs?"
@@ -275,29 +315,9 @@
   {
    "days": 5.5,
    "fee_rate": 0.01,
-   "liquidity": 12350,
+   "liquidity": 11665,
    "outcome": "Yes",
-   "price": 0.069,
-   "slug": "will-the-price-of-ethereum-be-between-1800-1900-on-january-5-2027",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,800 and $1,900 on January 5?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 12206,
-   "outcome": "Yes",
-   "price": 0.07,
-   "slug": "will-the-price-of-ethereum-be-between-1400-1500-on-january-5-2027",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,400 and $1,500 on January 5?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 11599,
-   "outcome": "Yes",
-   "price": 0.074,
+   "price": 0.038,
    "slug": "will-the-price-of-ethereum-be-between-1800-1900-on-january-6-2027",
    "theme": null,
    "title": "Will the price of Ethereum be between $1,800 and $1,900 on January 6?"
@@ -305,79 +325,199 @@
   {
    "days": 4.5,
    "fee_rate": 0.01,
-   "liquidity": 11598,
+   "liquidity": 11641,
    "outcome": "Yes",
-   "price": 0.0595,
-   "slug": "will-the-price-of-ethereum-be-between-1800-1900-on-january-4-2027",
+   "price": 0.1,
+   "slug": "will-the-price-of-ethereum-be-between-1700-1800-on-january-5-2027",
    "theme": null,
-   "title": "Will the price of Ethereum be between $1,800 and $1,900 on January 4?"
+   "title": "Will the price of Ethereum be between $1,700 and $1,800 on January 5?"
   },
   {
    "days": 6.5,
    "fee_rate": 0.01,
-   "liquidity": 11586,
+   "liquidity": 11530,
    "outcome": "Yes",
-   "price": 0.08,
-   "slug": "will-the-price-of-ethereum-be-between-1400-1500-on-january-6-2027",
+   "price": 0.041,
+   "slug": "will-the-price-of-ethereum-be-between-1300-1400-on-january-7-2027",
    "theme": null,
-   "title": "Will the price of Ethereum be between $1,400 and $1,500 on January 6?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 11355,
-   "outcome": "Yes",
-   "price": 0.033,
-   "slug": "will-the-price-of-ethereum-be-between-1900-2000-on-january-6-2027",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,900 and $2,000 on January 6?"
-  }
- ],
- "control_random": [
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 13356,
-   "outcome": "Yes",
-   "price": 0.335,
-   "slug": "will-the-price-of-ethereum-be-between-1600-1700-on-january-6-2027",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,600 and $1,700 on January 6?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 6149,
-   "outcome": "No",
-   "price": 0.61,
-   "slug": "will-the-price-of-solana-be-between-50-60-on-january-5-2027",
-   "theme": null,
-   "title": "Will the price of Solana be between $50 and $60 on January 5?"
+   "title": "Will the price of Ethereum be between $1,300 and $1,400 on January 7?"
   },
   {
    "days": 4.5,
    "fee_rate": 0.01,
-   "liquidity": 12386,
-   "outcome": "No",
-   "price": 0.8,
-   "slug": "will-the-price-of-ethereum-be-between-1700-1800-on-january-4-2027",
+   "liquidity": 11460,
+   "outcome": "Yes",
+   "price": 0.0325,
+   "slug": "will-the-price-of-ethereum-be-between-1800-1900-on-january-5-2027",
    "theme": null,
-   "title": "Will the price of Ethereum be between $1,700 and $1,800 on January 4?"
+   "title": "Will the price of Ethereum be between $1,800 and $1,900 on January 5?"
+  }
+ ],
+ "control_random": [
+  {
+   "days": 17.0,
+   "fee_rate": 0.05,
+   "liquidity": 21968,
+   "outcome": "Yes",
+   "price": 0.695,
+   "slug": "will-chicago-bears-win-the-2026-nfc-north",
+   "theme": null,
+   "title": "Will Chicago Bears win the 2026 NFC North?"
   },
   {
-   "days": 29.7,
+   "days": 4.5,
+   "fee_rate": 0.01,
+   "liquidity": 12908,
+   "outcome": "No",
+   "price": 0.675,
+   "slug": "will-the-price-of-ethereum-be-between-1600-1700-on-january-5-2027",
+   "theme": null,
+   "title": "Will the price of Ethereum be between $1,600 and $1,700 on January 5?"
+  },
+  {
+   "days": 4.0,
+   "fee_rate": 0.0,
+   "liquidity": 26602,
+   "outcome": "No",
+   "price": 0.215,
+   "slug": "israel-x-iran-ceasefire-continues-through-january-4-2027",
+   "theme": "middle east",
+   "title": "Israel x Iran ceasefire continues through January 4, 2027?"
+  },
+  {
+   "days": 24.8,
    "fee_rate": 0.05,
-   "liquidity": 8209,
+   "liquidity": 298090,
    "outcome": "Yes",
-   "price": 0.755,
+   "price": 0.4955,
+   "slug": "will-georgia-bulldogs-win-the-2027-cfp-national-championship",
+   "theme": null,
+   "title": "Will Georgia Bulldogs win the 2027 CFP National Championship?"
+  },
+  {
+   "days": 6.5,
+   "fee_rate": 0.01,
+   "liquidity": 11703,
+   "outcome": "No",
+   "price": 0.705,
+   "slug": "will-the-price-of-ethereum-be-between-1600-1700-on-january-7-2027",
+   "theme": null,
+   "title": "Will the price of Ethereum be between $1,600 and $1,700 on January 7?"
+  },
+  {
+   "days": 4.5,
+   "fee_rate": 0.01,
+   "liquidity": 12759,
+   "outcome": "Yes",
+   "price": 0.39,
+   "slug": "will-the-price-of-ethereum-be-between-1500-1600-on-january-5-2027",
+   "theme": null,
+   "title": "Will the price of Ethereum be between $1,500 and $1,600 on January 5?"
+  },
+  {
+   "days": 6.5,
+   "fee_rate": 0.01,
+   "liquidity": 5661,
+   "outcome": "Yes",
+   "price": 0.74,
+   "slug": "xrp-above-0pt7-on-january-7-2027",
+   "theme": null,
+   "title": "Will the price of XRP be above $0.70 on January 7?"
+  },
+  {
+   "days": 5.5,
+   "fee_rate": 0.01,
+   "liquidity": 11700,
+   "outcome": "Yes",
+   "price": 0.35,
+   "slug": "will-the-price-of-ethereum-be-between-1500-1600-on-january-6-2027",
+   "theme": null,
+   "title": "Will the price of Ethereum be between $1,500 and $1,600 on January 6?"
+  },
+  {
+   "days": 6.5,
+   "fee_rate": 0.01,
+   "liquidity": 14697,
+   "outcome": "Yes",
+   "price": 0.465,
+   "slug": "ethereum-above-1600-on-january-7-2027",
+   "theme": null,
+   "title": "Will the price of Ethereum be above $1,600 on January 7?"
+  },
+  {
+   "days": 8.8,
+   "fee_rate": 0.01,
+   "liquidity": 11902,
+   "outcome": "Yes",
+   "price": 0.6895,
+   "slug": "will-chinas-annual-inflation-in-2026-be-between-0pt1-and-0pt5",
+   "theme": "china",
+   "title": "Will China's annual inflation in 2026 be between 0.1% and 0.5%?"
+  },
+  {
+   "days": 8.0,
+   "fee_rate": 0.0,
+   "liquidity": 18575,
+   "outcome": "No",
+   "price": 0.265,
+   "slug": "us-x-cuba-effective-ceasefire-continues-through-january-8-2027",
+   "theme": null,
+   "title": "US x Cuba effective ceasefire continues through January 8, 2027?"
+  },
+  {
+   "days": 6.5,
+   "fee_rate": 0.01,
+   "liquidity": 17680,
+   "outcome": "Yes",
+   "price": 0.21,
+   "slug": "will-the-price-of-bitcoin-be-between-46000-48000-on-january-7-2027",
+   "theme": null,
+   "title": "Will the price of Bitcoin be between $46,000 and $48,000 on January 7?"
+  },
+  {
+   "days": 15.0,
+   "fee_rate": 0.0,
+   "liquidity": 24813,
+   "outcome": "Yes",
+   "price": 0.675,
+   "slug": "us-x-cuba-effective-ceasefire-continues-through-january-15-2027",
+   "theme": null,
+   "title": "US x Cuba effective ceasefire continues through January 15, 2027?"
+  },
+  {
+   "days": 5.0,
+   "fee_rate": 0.0,
+   "liquidity": 15955,
+   "outcome": "No",
+   "price": 0.215,
+   "slug": "us-x-cuba-effective-ceasefire-continues-through-january-5-2027",
+   "theme": null,
+   "title": "US x Cuba effective ceasefire continues through January 5, 2027?"
+  },
+  {
+   "days": 28.7,
+   "fee_rate": 0.05,
+   "liquidity": 8401,
+   "outcome": "No",
+   "price": 0.245,
    "slug": "will-wti-dip-to-80-in-january-2027",
    "theme": null,
    "title": "Will WTI Crude Oil (WTI) hit (LOW) $80 in January?"
   },
   {
-   "days": 24.8,
+   "days": 22.0,
+   "fee_rate": 0.0,
+   "liquidity": 112667,
+   "outcome": "No",
+   "price": 0.34,
+   "slug": "us-x-cuba-effective-ceasefire-continues-through-january-22-2027",
+   "theme": null,
+   "title": "US x Cuba effective ceasefire continues through January 22, 2027?"
+  },
+  {
+   "days": 23.8,
    "fee_rate": 0.05,
-   "liquidity": 92062,
+   "liquidity": 90694,
    "outcome": "Yes",
    "price": 0.465,
    "slug": "will-san-francisco-49ers-win-the-2027-nfl-nfc-championship-832",
@@ -385,201 +525,91 @@
    "title": "Will San Francisco 49ers win the 2027 NFL NFC Championship?"
   },
   {
-   "days": 3.8,
-   "fee_rate": 0.05,
-   "liquidity": 11032,
-   "outcome": "No",
-   "price": 0.205,
-   "slug": "will-new-york-giants-win-the-2026-nfc-east",
-   "theme": null,
-   "title": "Will New York Giants win the 2026 NFC East?"
-  },
-  {
-   "days": 25.8,
-   "fee_rate": 0.05,
-   "liquidity": 65245,
-   "outcome": "No",
-   "price": 0.79,
-   "slug": "will-notre-dame-fighting-irish-win-the-2027-cfp-national-championship",
-   "theme": null,
-   "title": "Will Notre Dame Fighting Irish win the 2027 CFP National Championship?"
-  },
-  {
-   "days": 6.0,
+   "days": 15.0,
    "fee_rate": 0.0,
-   "liquidity": 17679,
-   "outcome": "No",
-   "price": 0.315,
-   "slug": "us-x-cuba-effective-ceasefire-continues-through-january-5-2027",
-   "theme": null,
-   "title": "US x Cuba effective ceasefire continues through January 5, 2027?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 12266,
-   "outcome": "No",
-   "price": 0.79,
-   "slug": "will-the-price-of-ethereum-be-between-1700-1800-on-january-6-2027",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,700 and $1,800 on January 6?"
-  },
-  {
-   "days": 9.8,
-   "fee_rate": 0.01,
-   "liquidity": 8578,
+   "liquidity": 32455,
    "outcome": "Yes",
-   "price": 0.3,
+   "price": 0.615,
+   "slug": "israel-x-iran-ceasefire-continues-through-january-15-2027",
+   "theme": "middle east",
+   "title": "Israel x Iran ceasefire continues through January 15, 2027?"
+  },
+  {
+   "days": 8.8,
+   "fee_rate": 0.01,
+   "liquidity": 6476,
+   "outcome": "Yes",
+   "price": 0.29,
    "slug": "will-chinas-annual-inflation-in-2026-be-between-0pt6-and-1pt0",
    "theme": "china",
    "title": "Will China's annual inflation in 2026 be between 0.6% and 1.0%?"
   },
   {
-   "days": 3.5,
+   "days": 30.0,
    "fee_rate": 0.01,
-   "liquidity": 12703,
-   "outcome": "No",
-   "price": 0.78,
-   "slug": "will-the-price-of-ethereum-be-between-1500-1600-on-january-3-2027",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,500 and $1,600 on January 3?"
-  },
-  {
-   "days": 4.0,
-   "fee_rate": 0.01,
-   "liquidity": 37949,
+   "liquidity": 6037,
    "outcome": "Yes",
-   "price": 0.375,
-   "slug": "will-bitcoin-reach-54k-december-28-january-3-2027",
+   "price": 0.625,
+   "slug": "will-germany-gdp-growth-in-q4-2026-be-at-least-1pt9",
    "theme": null,
-   "title": "Will Bitcoin reach $54,000 December 28-January 3?"
+   "title": "Will Germany GDP growth in Q4 2026 be at least 1.9%?"
   },
   {
-   "days": 25.8,
-   "fee_rate": 0.05,
-   "liquidity": 292502,
+   "days": 8.0,
+   "fee_rate": 0.0,
+   "liquidity": 30396,
    "outcome": "Yes",
-   "price": 0.4945,
-   "slug": "will-georgia-bulldogs-win-the-2027-cfp-national-championship",
-   "theme": null,
-   "title": "Will Georgia Bulldogs win the 2027 CFP National Championship?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 11982,
-   "outcome": "Yes",
-   "price": 0.235,
-   "slug": "will-the-price-of-ethereum-be-between-1500-1600-on-january-5-2027",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,500 and $1,600 on January 5?"
-  },
-  {
-   "days": 16.0,
-   "fee_rate": 0.0,
-   "liquidity": 22863,
-   "outcome": "No",
-   "price": 0.425,
-   "slug": "us-x-cuba-effective-ceasefire-continues-through-january-15-2027",
-   "theme": null,
-   "title": "US x Cuba effective ceasefire continues through January 15, 2027?"
-  },
-  {
-   "days": 6.0,
-   "fee_rate": 0.0,
-   "liquidity": 21138,
-   "outcome": "No",
-   "price": 0.28,
-   "slug": "israel-x-iran-ceasefire-continues-through-january-5-2027",
-   "theme": "middle east",
-   "title": "Israel x Iran ceasefire continues through January 5, 2027?"
-  },
-  {
-   "days": 29.7,
-   "fee_rate": 0.05,
-   "liquidity": 8412,
-   "outcome": "No",
-   "price": 0.76,
-   "slug": "will-wti-dip-to-65-in-january-2027",
-   "theme": null,
-   "title": "Will WTI Crude Oil (WTI) hit (LOW) $65 in January?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 12445,
-   "outcome": "No",
-   "price": 0.77,
-   "slug": "will-the-price-of-ethereum-be-between-1500-1600-on-january-6-2027",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,500 and $1,600 on January 6?"
-  },
-  {
-   "days": 21.0,
-   "fee_rate": 0.01,
-   "liquidity": 11586,
-   "outcome": "No",
-   "price": 0.697,
-   "slug": "will-the-uks-2026-inflation-be-between-3pt5-and-3pt9",
-   "theme": "us economy",
-   "title": "Will the UK\u2019s 2026 inflation be between 3.5% and 3.9%?"
-  },
-  {
-   "days": 4.0,
-   "fee_rate": 0.0,
-   "liquidity": 29656,
-   "outcome": "No",
-   "price": 0.225,
-   "slug": "israel-x-iran-ceasefire-continues-through-january-3-2027",
-   "theme": "middle east",
-   "title": "Israel x Iran ceasefire continues through January 3, 2027?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 15423,
-   "outcome": "No",
-   "price": 0.635,
-   "slug": "will-the-price-of-ethereum-be-between-1600-1700-on-january-5-2027",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,600 and $1,700 on January 5?"
-  },
-  {
-   "days": 9.8,
-   "fee_rate": 0.01,
-   "liquidity": 11282,
-   "outcome": "No",
-   "price": 0.317,
-   "slug": "will-chinas-annual-inflation-in-2026-be-between-0pt1-and-0pt5",
-   "theme": "china",
-   "title": "Will China's annual inflation in 2026 be between 0.1% and 0.5%?"
-  },
-  {
-   "days": 4.5,
-   "fee_rate": 0.01,
-   "liquidity": 12346,
-   "outcome": "Yes",
-   "price": 0.24,
-   "slug": "will-the-price-of-ethereum-be-between-1500-1600-on-january-4-2027",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,500 and $1,600 on January 4?"
-  },
-  {
-   "days": 9.0,
-   "fee_rate": 0.0,
-   "liquidity": 27351,
-   "outcome": "No",
-   "price": 0.285,
+   "price": 0.695,
    "slug": "israel-x-iran-ceasefire-continues-through-january-8-2027",
    "theme": "middle east",
    "title": "Israel x Iran ceasefire continues through January 8, 2027?"
   },
   {
-   "days": 4.5,
-   "fee_rate": 0.01,
-   "liquidity": 14529,
+   "days": 24.8,
+   "fee_rate": 0.05,
+   "liquidity": 133058,
    "outcome": "No",
-   "price": 0.58,
+   "price": 0.78,
+   "slug": "will-notre-dame-fighting-irish-win-the-2027-cfp-national-championship",
+   "theme": null,
+   "title": "Will Notre Dame Fighting Irish win the 2027 CFP National Championship?"
+  },
+  {
+   "days": 6.5,
+   "fee_rate": 0.01,
+   "liquidity": 17359,
+   "outcome": "Yes",
+   "price": 0.245,
+   "slug": "will-the-price-of-bitcoin-be-between-48000-50000-on-january-7-2027",
+   "theme": null,
+   "title": "Will the price of Bitcoin be between $48,000 and $50,000 on January 7?"
+  },
+  {
+   "days": 3.5,
+   "fee_rate": 0.01,
+   "liquidity": 14530,
+   "outcome": "No",
+   "price": 0.575,
+   "slug": "will-the-price-of-ethereum-be-between-1500-1600-on-january-4-2027",
+   "theme": null,
+   "title": "Will the price of Ethereum be between $1,500 and $1,600 on January 4?"
+  },
+  {
+   "days": 6.5,
+   "fee_rate": 0.01,
+   "liquidity": 7102,
+   "outcome": "No",
+   "price": 0.525,
+   "slug": "solana-above-60-on-january-7-2027",
+   "theme": null,
+   "title": "Will the price of Solana be above $60 on January 7?"
+  },
+  {
+   "days": 3.5,
+   "fee_rate": 0.01,
+   "liquidity": 11235,
+   "outcome": "No",
+   "price": 0.65,
    "slug": "will-the-price-of-ethereum-be-between-1600-1700-on-january-4-2027",
    "theme": null,
    "title": "Will the price of Ethereum be between $1,600 and $1,700 on January 4?"
@@ -587,133 +617,93 @@
   {
    "days": 6.5,
    "fee_rate": 0.01,
-   "liquidity": 17123,
-   "outcome": "No",
-   "price": 0.795,
-   "slug": "will-the-price-of-bitcoin-be-between-50000-52000-on-january-6-2027",
-   "theme": null,
-   "title": "Will the price of Bitcoin be between $50,000 and $52,000 on January 6?"
-  },
-  {
-   "days": 18.0,
-   "fee_rate": 0.05,
-   "liquidity": 27430,
+   "liquidity": 12191,
    "outcome": "Yes",
-   "price": 0.675,
-   "slug": "will-chicago-bears-win-the-2026-nfc-north",
+   "price": 0.325,
+   "slug": "will-the-price-of-ethereum-be-between-1500-1600-on-january-7-2027",
    "theme": null,
-   "title": "Will Chicago Bears win the 2026 NFC North?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 12311,
-   "outcome": "No",
-   "price": 0.79,
-   "slug": "will-the-price-of-ethereum-be-between-1700-1800-on-january-5-2027",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,700 and $1,800 on January 5?"
-  },
-  {
-   "days": 4.0,
-   "fee_rate": 0.05,
-   "liquidity": 8824,
-   "outcome": "No",
-   "price": 0.435,
-   "slug": "will-luke-littler-win-the-2027-pdc-world-darts-championship",
-   "theme": null,
-   "title": "Will Luke Littler win the 2027 PDC World Darts Championship?"
+   "title": "Will the price of Ethereum be between $1,500 and $1,600 on January 7?"
   },
   {
    "days": 6.5,
    "fee_rate": 0.01,
-   "liquidity": 9630,
-   "outcome": "Yes",
-   "price": 0.305,
-   "slug": "xrp-above-0pt8-on-january-6-2027",
+   "liquidity": 17167,
+   "outcome": "No",
+   "price": 0.8,
+   "slug": "will-the-price-of-bitcoin-be-between-50000-52000-on-january-7-2027",
    "theme": null,
-   "title": "Will the price of XRP be above $0.80 on January 6?"
+   "title": "Will the price of Bitcoin be between $50,000 and $52,000 on January 7?"
+  },
+  {
+   "days": 5.0,
+   "fee_rate": 0.0,
+   "liquidity": 20486,
+   "outcome": "No",
+   "price": 0.235,
+   "slug": "israel-x-iran-ceasefire-continues-through-january-5-2027",
+   "theme": "middle east",
+   "title": "Israel x Iran ceasefire continues through January 5, 2027?"
+  },
+  {
+   "days": 6.5,
+   "fee_rate": 0.01,
+   "liquidity": 11975,
+   "outcome": "No",
+   "price": 0.21,
+   "slug": "ethereum-above-1500-on-january-7-2027",
+   "theme": null,
+   "title": "Will the price of Ethereum be above $1,500 on January 7?"
   }
  ],
  "fade_rally": [
   {
-   "days": 60.0,
+   "days": 31.0,
    "fee_rate": 0.0,
-   "liquidity": 75323,
+   "liquidity": 68775,
    "outcome": "Yes",
-   "price": 0.5,
-   "slug": "israel-x-iran-ceasefire-continues-through-february-28-2027",
-   "theme": "middle east",
-   "title": "Israel x Iran ceasefire continues through February 28, 2027?"
-  },
-  {
-   "days": 32.0,
-   "fee_rate": 0.0,
-   "liquidity": 66742,
-   "outcome": "Yes",
-   "price": 0.605,
+   "price": 0.51,
    "slug": "israel-x-iran-ceasefire-continues-through-january-31-2027",
    "theme": "middle east",
    "title": "Israel x Iran ceasefire continues through January 31, 2027?"
   },
   {
-   "days": 45.8,
-   "fee_rate": 0.05,
-   "liquidity": 16791,
+   "days": 59.0,
+   "fee_rate": 0.0,
+   "liquidity": 55242,
    "outcome": "Yes",
-   "price": 0.6315,
+   "price": 0.47,
+   "slug": "israel-x-iran-ceasefire-continues-through-february-28-2027",
+   "theme": "middle east",
+   "title": "Israel x Iran ceasefire continues through February 28, 2027?"
+  },
+  {
+   "days": 44.8,
+   "fee_rate": 0.05,
+   "liquidity": 18326,
+   "outcome": "Yes",
+   "price": 0.648,
    "slug": "will-brock-purdy-win-the-2026-nfl-mvp",
    "theme": null,
    "title": "Will Brock Purdy win the 2026 NFL MVP?"
-  },
-  {
-   "days": 32.0,
-   "fee_rate": 0.0,
-   "liquidity": 58575,
-   "outcome": "No",
-   "price": 0.435,
-   "slug": "houthis-capture-taiz-city-by-january-31-2027",
-   "theme": "middle east",
-   "title": "Houthis capture Taiz city by January 31, 2027?"
-  },
-  {
-   "days": 60.0,
-   "fee_rate": 0.05,
-   "liquidity": 27902,
-   "outcome": "No",
-   "price": 0.7895,
-   "slug": "will-josh-allen-win-the-2026-nfl-mvp",
-   "theme": null,
-   "title": "Will Josh Allen win the 2026 NFL MVP?"
-  },
-  {
-   "days": 21.0,
-   "fee_rate": 0.01,
-   "liquidity": 11586,
-   "outcome": "No",
-   "price": 0.697,
-   "slug": "will-the-uks-2026-inflation-be-between-3pt5-and-3pt9",
-   "theme": "us economy",
-   "title": "Will the UK\u2019s 2026 inflation be between 3.5% and 3.9%?"
   }
  ],
  "fav_bigvol_85_95": [
   {
-   "days": 28.0,
+   "days": 27.0,
    "fee_rate": 0.01,
-   "liquidity": 1149428,
+   "liquidity": 1092226,
    "outcome": "No",
-   "price": 0.885,
+   "price": 0.92,
    "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
    "theme": "us economy",
    "title": "Will there be no change in Fed interest rates after the January 2027 meeting?"
   },
   {
-   "days": 28.0,
+   "days": 27.0,
    "fee_rate": 0.01,
-   "liquidity": 1394041,
+   "liquidity": 1537005,
    "outcome": "Yes",
-   "price": 0.885,
+   "price": 0.905,
    "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
    "theme": "us economy",
    "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?"
@@ -721,49 +711,49 @@
  ],
  "fav_cut_losses": [
   {
-   "days": 28.0,
+   "days": 27.0,
    "fee_rate": 0.01,
-   "liquidity": 1149428,
+   "liquidity": 1092226,
    "outcome": "No",
-   "price": 0.885,
+   "price": 0.92,
    "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
    "theme": "us economy",
    "title": "Will there be no change in Fed interest rates after the January 2027 meeting?"
   },
   {
-   "days": 32.0,
-   "fee_rate": 0.01,
-   "liquidity": 168134,
-   "outcome": "No",
-   "price": 0.9,
-   "slug": "howard-lutnick-out-as-secretary-of-commerce-by-january-31-2027",
-   "theme": null,
-   "title": "Howard Lutnick out as Secretary of Commerce by January 31, 2027?"
-  },
-  {
-   "days": 32.0,
+   "days": 31.0,
    "fee_rate": 0.0,
-   "liquidity": 157899,
+   "liquidity": 153155,
    "outcome": "No",
-   "price": 0.885,
+   "price": 0.905,
    "slug": "us-announces-end-of-iranian-blockade-by-january-31-2027",
    "theme": "middle east",
    "title": "US announces end of Iranian blockade by January 31, 2027?"
   },
   {
-   "days": 27.8,
+   "days": 26.8,
    "fee_rate": 0.01,
-   "liquidity": 132710,
+   "liquidity": 119299,
    "outcome": "No",
-   "price": 0.885,
+   "price": 0.915,
    "slug": "will-the-fed-pausehikepause-in-the-next-three-decisions-octdecjan",
    "theme": "us economy",
    "title": "Will the Fed Pause-Hike-Pause in the next three decisions (Oct-Dec-Jan)?"
   },
   {
-   "days": 32.0,
+   "days": 31.0,
+   "fee_rate": 0.01,
+   "liquidity": 113435,
+   "outcome": "No",
+   "price": 0.925,
+   "slug": "howard-lutnick-out-as-secretary-of-commerce-by-january-31-2027",
+   "theme": null,
+   "title": "Howard Lutnick out as Secretary of Commerce by January 31, 2027?"
+  },
+  {
+   "days": 31.0,
    "fee_rate": 0.0,
-   "liquidity": 115890,
+   "liquidity": 111562,
    "outcome": "No",
    "price": 0.905,
    "slug": "b300-average-rental-price-in-january-2027-above-11pt00",
@@ -771,29 +761,19 @@
    "title": "Will the average Ornn B300 rental price in January 2027 be above $11.00?"
   },
   {
-   "days": 17.0,
-   "fee_rate": 0.05,
-   "liquidity": 84402,
+   "days": 31.0,
+   "fee_rate": 0.0,
+   "liquidity": 98023,
    "outcome": "No",
-   "price": 0.895,
-   "slug": "will-peter-obi-win-the-2027-nigerian-presidential-election-20260602163030948",
-   "theme": "us politics",
-   "title": "Will Peter Obi win the 2027 Nigerian Presidential Election?"
+   "price": 0.9135,
+   "slug": "iran-leadership-change-by-january-31-2027",
+   "theme": "middle east",
+   "title": "Iran leadership change by January 31, 2027?"
   },
   {
-   "days": 32.0,
+   "days": 59.0,
    "fee_rate": 0.0,
-   "liquidity": 79800,
-   "outcome": "No",
-   "price": 0.855,
-   "slug": "miguel-diaz-canel-out-as-leader-of-cuba-by-january-31-2027",
-   "theme": null,
-   "title": "Miguel D\u00edaz-Canel out as leader of Cuba by January 31, 2027?"
-  },
-  {
-   "days": 60.0,
-   "fee_rate": 0.0,
-   "liquidity": 57478,
+   "liquidity": 81852,
    "outcome": "No",
    "price": 0.875,
    "slug": "b200-average-rental-price-in-february-2027-above-9pt50",
@@ -801,9 +781,49 @@
    "title": "Will the average Ornn B200 rental price in February 2027 be above $9.50?"
   },
   {
-   "days": 60.0,
+   "days": 31.0,
+   "fee_rate": 0.0,
+   "liquidity": 64228,
+   "outcome": "No",
+   "price": 0.895,
+   "slug": "miguel-diaz-canel-out-as-leader-of-cuba-by-january-31-2027",
+   "theme": null,
+   "title": "Miguel D\u00edaz-Canel out as leader of Cuba by January 31, 2027?"
+  },
+  {
+   "days": 24.8,
+   "fee_rate": 0.05,
+   "liquidity": 57954,
+   "outcome": "No",
+   "price": 0.8925,
+   "slug": "will-utah-utes-win-the-2027-cfp-national-championship",
+   "theme": null,
+   "title": "Will Utah Utes win the 2027 CFP National Championship?"
+  },
+  {
+   "days": 24.8,
+   "fee_rate": 0.05,
+   "liquidity": 55390,
+   "outcome": "No",
+   "price": 0.9015,
+   "slug": "will-texas-longhorns-win-the-2027-cfp-national-championship",
+   "theme": null,
+   "title": "Will Texas Longhorns win the 2027 CFP National Championship?"
+  },
+  {
+   "days": 16.0,
+   "fee_rate": 0.05,
+   "liquidity": 44057,
+   "outcome": "No",
+   "price": 0.895,
+   "slug": "will-peter-obi-win-the-2027-nigerian-presidential-election-20260602163030948",
+   "theme": "us politics",
+   "title": "Will Peter Obi win the 2027 Nigerian Presidential Election?"
+  },
+  {
+   "days": 59.0,
    "fee_rate": 0.01,
-   "liquidity": 55711,
+   "liquidity": 35776,
    "outcome": "No",
    "price": 0.88,
    "slug": "marco-rubio-out-as-secretary-of-state-by-february-28-2027",
@@ -811,79 +831,19 @@
    "title": "Marco Rubio out as Secretary of State by February 28, 2027?"
   },
   {
-   "days": 24.8,
-   "fee_rate": 0.05,
-   "liquidity": 51980,
-   "outcome": "No",
-   "price": 0.9065,
-   "slug": "will-detroit-lions-win-the-2027-nfl-nfc-championship-721",
-   "theme": null,
-   "title": "Will Detroit Lions win the 2027 NFL NFC Championship?"
-  },
-  {
-   "days": 60.0,
+   "days": 59.0,
    "fee_rate": 0.0,
-   "liquidity": 39546,
+   "liquidity": 26750,
    "outcome": "No",
-   "price": 0.895,
+   "price": 0.905,
    "slug": "b300-average-rental-price-in-february-2027-above-12pt00",
    "theme": null,
    "title": "Will the average Ornn B300 rental price in February 2027 be above $12.00?"
   },
   {
-   "days": 25.8,
-   "fee_rate": 0.05,
-   "liquidity": 35344,
-   "outcome": "No",
-   "price": 0.9005,
-   "slug": "will-texas-longhorns-win-the-2027-cfp-national-championship",
-   "theme": null,
-   "title": "Will Texas Longhorns win the 2027 CFP National Championship?"
-  },
-  {
-   "days": 60.0,
-   "fee_rate": 0.05,
-   "liquidity": 33485,
-   "outcome": "No",
-   "price": 0.872,
-   "slug": "will-jaxson-smith-njigba-win-the-2026-nfl-mvp",
-   "theme": null,
-   "title": "Will Jaxson Smith-Njigba win the 2026 NFL MVP?"
-  },
-  {
-   "days": 32.0,
-   "fee_rate": 0.0,
-   "liquidity": 30924,
-   "outcome": "No",
-   "price": 0.905,
-   "slug": "b200-average-rental-price-in-january-2027-above-9pt00",
-   "theme": null,
-   "title": "Will the average Ornn B200 rental price in January 2027 be above $9.00?"
-  },
-  {
-   "days": 25.8,
-   "fee_rate": 0.05,
-   "liquidity": 29721,
-   "outcome": "No",
-   "price": 0.902,
-   "slug": "will-utah-utes-win-the-2027-cfp-national-championship",
-   "theme": null,
-   "title": "Will Utah Utes win the 2027 CFP National Championship?"
-  },
-  {
-   "days": 60.0,
-   "fee_rate": 0.0,
-   "liquidity": 25524,
-   "outcome": "No",
-   "price": 0.905,
-   "slug": "h100-average-rental-price-in-february-2027-above-3pt40",
-   "theme": null,
-   "title": "Will the average Ornn H100 rental price in February 2027 be above $3.40?"
-  },
-  {
-   "days": 32.0,
+   "days": 31.0,
    "fee_rate": 0.01,
-   "liquidity": 20161,
+   "liquidity": 25817,
    "outcome": "No",
    "price": 0.908,
    "slug": "will-the-us-economy-be-overheating-at-the-end-of-2026",
@@ -891,69 +851,39 @@
    "title": "Will the US economy be overheating at the end of 2026?"
   },
   {
-   "days": 60.0,
+   "days": 59.0,
    "fee_rate": 0.0,
-   "liquidity": 18521,
-   "outcome": "No",
-   "price": 0.855,
-   "slug": "h100-average-rental-price-in-february-2027-above-3pt20",
-   "theme": null,
-   "title": "Will the average Ornn H100 rental price in February 2027 be above $3.20?"
-  },
-  {
-   "days": 10.0,
-   "fee_rate": 0.05,
-   "liquidity": 16381,
-   "outcome": "No",
-   "price": 0.9005,
-   "slug": "will-m0nesy-be-named-hltv-player-of-the-year-2026",
-   "theme": null,
-   "title": "Will m0NESY be named HLTV Player of the Year 2026?"
-  },
-  {
-   "days": 32.0,
-   "fee_rate": 0.0,
-   "liquidity": 11794,
-   "outcome": "No",
-   "price": 0.885,
-   "slug": "h100-average-rental-price-in-january-2027-above-3pt00",
-   "theme": null,
-   "title": "Will the average Ornn H100 rental price in January 2027 be above $3.00?"
-  },
-  {
-   "days": 60.0,
-   "fee_rate": 0.0,
-   "liquidity": 11513,
-   "outcome": "No",
-   "price": 0.915,
-   "slug": "b300-average-rental-price-in-february-2027-above-13pt00",
-   "theme": null,
-   "title": "Will the average Ornn B300 rental price in February 2027 be above $13.00?"
-  },
-  {
-   "days": 60.0,
-   "fee_rate": 0.0,
-   "liquidity": 10876,
+   "liquidity": 25486,
    "outcome": "No",
    "price": 0.905,
-   "slug": "b200-average-rental-price-in-february-2027-above-10pt00",
+   "slug": "h100-average-rental-price-in-february-2027-above-3pt40",
    "theme": null,
-   "title": "Will the average Ornn B200 rental price in February 2027 be above $10.00?"
+   "title": "Will the average Ornn H100 rental price in February 2027 be above $3.40?"
   },
   {
-   "days": 9.0,
-   "fee_rate": 0.01,
-   "liquidity": 9783,
-   "outcome": "No",
-   "price": 0.867,
-   "slug": "will-mexicos-2026-annual-inflation-be-between-4pt00-and-4pt49",
-   "theme": "us economy",
-   "title": "Will Mexico\u2019s 2026 Annual Inflation be between 4.00% and 4.49%?"
-  },
-  {
-   "days": 32.0,
+   "days": 31.0,
    "fee_rate": 0.0,
-   "liquidity": 8990,
+   "liquidity": 24550,
+   "outcome": "No",
+   "price": 0.895,
+   "slug": "b200-average-rental-price-in-january-2027-above-8pt50",
+   "theme": null,
+   "title": "Will the average Ornn B200 rental price in January 2027 be above $8.50?"
+  },
+  {
+   "days": 23.8,
+   "fee_rate": 0.05,
+   "liquidity": 22123,
+   "outcome": "No",
+   "price": 0.9005,
+   "slug": "will-detroit-lions-win-the-2027-nfl-nfc-championship-721",
+   "theme": null,
+   "title": "Will Detroit Lions win the 2027 NFL NFC Championship?"
+  },
+  {
+   "days": 31.0,
+   "fee_rate": 0.0,
+   "liquidity": 21474,
    "outcome": "No",
    "price": 0.925,
    "slug": "h200-average-rental-price-in-january-2027-above-6pt00",
@@ -961,9 +891,89 @@
    "title": "Will the average Ornn H200 rental price in January 2027 be above $6.00?"
   },
   {
-   "days": 60.0,
+   "days": 31.0,
    "fee_rate": 0.0,
-   "liquidity": 8145,
+   "liquidity": 21159,
+   "outcome": "No",
+   "price": 0.905,
+   "slug": "h100-average-rental-price-in-january-2027-above-2pt90",
+   "theme": null,
+   "title": "Will the average Ornn H100 rental price in January 2027 be above $2.90?"
+  },
+  {
+   "days": 59.0,
+   "fee_rate": 0.05,
+   "liquidity": 18719,
+   "outcome": "No",
+   "price": 0.8775,
+   "slug": "will-jaxson-smith-njigba-win-the-2026-nfl-mvp",
+   "theme": null,
+   "title": "Will Jaxson Smith-Njigba win the 2026 NFL MVP?"
+  },
+  {
+   "days": 59.0,
+   "fee_rate": 0.0,
+   "liquidity": 17734,
+   "outcome": "No",
+   "price": 0.875,
+   "slug": "h100-average-rental-price-in-february-2027-above-3pt20",
+   "theme": null,
+   "title": "Will the average Ornn H100 rental price in February 2027 be above $3.20?"
+  },
+  {
+   "days": 9.0,
+   "fee_rate": 0.05,
+   "liquidity": 16335,
+   "outcome": "No",
+   "price": 0.9005,
+   "slug": "will-m0nesy-be-named-hltv-player-of-the-year-2026",
+   "theme": null,
+   "title": "Will m0NESY be named HLTV Player of the Year 2026?"
+  },
+  {
+   "days": 59.0,
+   "fee_rate": 0.0,
+   "liquidity": 16075,
+   "outcome": "No",
+   "price": 0.925,
+   "slug": "b300-average-rental-price-in-february-2027-above-13pt00",
+   "theme": null,
+   "title": "Will the average Ornn B300 rental price in February 2027 be above $13.00?"
+  },
+  {
+   "days": 8.0,
+   "fee_rate": 0.01,
+   "liquidity": 13591,
+   "outcome": "No",
+   "price": 0.887,
+   "slug": "will-mexicos-2026-annual-inflation-be-between-4pt00-and-4pt49",
+   "theme": "us economy",
+   "title": "Will Mexico\u2019s 2026 Annual Inflation be between 4.00% and 4.49%?"
+  },
+  {
+   "days": 56.7,
+   "fee_rate": 0.0,
+   "liquidity": 13567,
+   "outcome": "No",
+   "price": 0.865,
+   "slug": "will-anthropic-ant-q4-revenue-be-above-23b",
+   "theme": null,
+   "title": "Will Anthropic (ANT) Q4 revenue be above $23B?"
+  },
+  {
+   "days": 20.0,
+   "fee_rate": 0.01,
+   "liquidity": 12820,
+   "outcome": "No",
+   "price": 0.883,
+   "slug": "will-south-african-inflation-be-greater-than-5pt0-in-2026",
+   "theme": "us economy",
+   "title": "Will South African inflation be greater than 5.0% in 2026?"
+  },
+  {
+   "days": 59.0,
+   "fee_rate": 0.0,
+   "liquidity": 11034,
    "outcome": "No",
    "price": 0.895,
    "slug": "h200-average-rental-price-in-february-2027-above-7pt00",
@@ -971,125 +981,44 @@
    "title": "Will the average Ornn H200 rental price in February 2027 be above $7.00?"
   },
   {
-   "days": 38.8,
-   "fee_rate": 0.01,
-   "liquidity": 6763,
+   "days": 59.0,
+   "fee_rate": 0.0,
+   "liquidity": 9308,
    "outcome": "No",
-   "price": 0.88,
+   "price": 0.895,
+   "slug": "b200-average-rental-price-in-february-2027-above-10pt00",
+   "theme": null,
+   "title": "Will the average Ornn B200 rental price in February 2027 be above $10.00?"
+  },
+  {
+   "days": 31.0,
+   "fee_rate": 0.05,
+   "liquidity": 7782,
+   "outcome": "No",
+   "price": 0.91,
+   "slug": "next-claude-haiku-5pt6-released-by-january-31-2027",
+   "theme": null,
+   "title": "Next Claude Haiku (5.6+) released by January 31, 2027?"
+  },
+  {
+   "days": 37.8,
+   "fee_rate": 0.01,
+   "liquidity": 6372,
+   "outcome": "No",
+   "price": 0.875,
    "slug": "will-my-old-ways-tame-impala-win-best-dance-electronic-recording-at-the-69th-annual-grammy-awards-20261109",
    "theme": null,
    "title": "Will My Old Ways - Tame Impala win Best Dance/Electronic Recording at the 69th Annual GRAMMY Awards?"
-  },
-  {
-   "days": 28.0,
-   "fee_rate": 0.01,
-   "liquidity": 1394041,
-   "outcome": "Yes",
-   "price": 0.885,
-   "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
-   "theme": "us economy",
-   "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?"
-  },
-  {
-   "days": 27.8,
-   "fee_rate": 0.01,
-   "liquidity": 129391,
-   "outcome": "Yes",
-   "price": 0.8795,
-   "slug": "will-the-fed-pausehikehike-in-the-next-three-decisions-octdecjan",
-   "theme": "us economy",
-   "title": "Will the Fed Pause-Hike-Hike in the next three decisions (Oct-Dec-Jan)?"
-  },
-  {
-   "days": 17.0,
-   "fee_rate": 0.05,
-   "liquidity": 88245,
-   "outcome": "Yes",
-   "price": 0.855,
-   "slug": "will-bola-tinubu-win-the-2027-nigerian-presidential-election-20260602163030949",
-   "theme": "us politics",
-   "title": "Will Bola Tinubu win the 2027 Nigerian Presidential Election?"
-  },
-  {
-   "days": 32.0,
-   "fee_rate": 0.0,
-   "liquidity": 87336,
-   "outcome": "Yes",
-   "price": 0.8695,
-   "slug": "b200-average-rental-price-in-january-2027-above-7pt00",
-   "theme": null,
-   "title": "Will the average Ornn B200 rental price in January 2027 be above $7.00?"
   }
  ],
- "fav_fee_free": [
-  {
-   "days": 16.0,
-   "fee_rate": 0.0,
-   "liquidity": 44347,
-   "outcome": "No",
-   "price": 0.94,
-   "slug": "us-x-iran-effective-ceasefire-continues-through-january-15-2027-20261130",
-   "theme": "middle east",
-   "title": "US x Iran effective ceasefire continues through January 15, 2027?"
-  }
- ],
+ "fav_fee_free": [],
  "fav_mid_80_90": [
   {
-   "days": 28.0,
-   "fee_rate": 0.01,
-   "liquidity": 1149428,
-   "outcome": "No",
-   "price": 0.885,
-   "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
-   "theme": "us economy",
-   "title": "Will there be no change in Fed interest rates after the January 2027 meeting?"
-  },
-  {
-   "days": 32.0,
-   "fee_rate": 0.01,
-   "liquidity": 168134,
-   "outcome": "No",
-   "price": 0.9,
-   "slug": "howard-lutnick-out-as-secretary-of-commerce-by-january-31-2027",
-   "theme": null,
-   "title": "Howard Lutnick out as Secretary of Commerce by January 31, 2027?"
-  },
-  {
-   "days": 32.0,
+   "days": 31.0,
    "fee_rate": 0.0,
-   "liquidity": 157899,
-   "outcome": "No",
-   "price": 0.885,
-   "slug": "us-announces-end-of-iranian-blockade-by-january-31-2027",
-   "theme": "middle east",
-   "title": "US announces end of Iranian blockade by January 31, 2027?"
-  },
-  {
-   "days": 27.8,
-   "fee_rate": 0.01,
-   "liquidity": 132710,
-   "outcome": "No",
-   "price": 0.885,
-   "slug": "will-the-fed-pausehikepause-in-the-next-three-decisions-octdecjan",
-   "theme": "us economy",
-   "title": "Will the Fed Pause-Hike-Pause in the next three decisions (Oct-Dec-Jan)?"
-  },
-  {
-   "days": 17.0,
-   "fee_rate": 0.05,
-   "liquidity": 84402,
+   "liquidity": 64228,
    "outcome": "No",
    "price": 0.895,
-   "slug": "will-peter-obi-win-the-2027-nigerian-presidential-election-20260602163030948",
-   "theme": "us politics",
-   "title": "Will Peter Obi win the 2027 Nigerian Presidential Election?"
-  },
-  {
-   "days": 32.0,
-   "fee_rate": 0.0,
-   "liquidity": 79800,
-   "outcome": "No",
-   "price": 0.855,
    "slug": "miguel-diaz-canel-out-as-leader-of-cuba-by-january-31-2027",
    "theme": null,
    "title": "Miguel D\u00edaz-Canel out as leader of Cuba by January 31, 2027?"
@@ -1097,7 +1026,37 @@
   {
    "days": 24.8,
    "fee_rate": 0.05,
-   "liquidity": 48291,
+   "liquidity": 57954,
+   "outcome": "No",
+   "price": 0.8925,
+   "slug": "will-utah-utes-win-the-2027-cfp-national-championship",
+   "theme": null,
+   "title": "Will Utah Utes win the 2027 CFP National Championship?"
+  },
+  {
+   "days": 16.0,
+   "fee_rate": 0.05,
+   "liquidity": 44057,
+   "outcome": "No",
+   "price": 0.895,
+   "slug": "will-peter-obi-win-the-2027-nigerian-presidential-election-20260602163030948",
+   "theme": "us politics",
+   "title": "Will Peter Obi win the 2027 Nigerian Presidential Election?"
+  },
+  {
+   "days": 31.0,
+   "fee_rate": 0.0,
+   "liquidity": 33338,
+   "outcome": "No",
+   "price": 0.845,
+   "slug": "b300-average-rental-price-in-january-2027-above-10pt50",
+   "theme": null,
+   "title": "Will the average Ornn B300 rental price in January 2027 be above $10.50?"
+  },
+  {
+   "days": 23.8,
+   "fee_rate": 0.05,
+   "liquidity": 27763,
    "outcome": "No",
    "price": 0.835,
    "slug": "will-chicago-bears-win-the-2027-nfl-nfc-championship-449",
@@ -1105,251 +1064,151 @@
    "title": "Will Chicago Bears win the 2027 NFL NFC Championship?"
   },
   {
-   "days": 32.0,
+   "days": 31.0,
    "fee_rate": 0.0,
-   "liquidity": 42358,
+   "liquidity": 24550,
    "outcome": "No",
-   "price": 0.835,
-   "slug": "b300-average-rental-price-in-january-2027-above-10pt50",
-   "theme": null,
-   "title": "Will the average Ornn B300 rental price in January 2027 be above $10.50?"
-  },
-  {
-   "days": 32.0,
-   "fee_rate": 0.0,
-   "liquidity": 34531,
-   "outcome": "No",
-   "price": 0.815,
-   "slug": "h200-average-rental-price-in-january-2027-above-5pt50",
-   "theme": null,
-   "title": "Will the average Ornn H200 rental price in January 2027 be above $5.50?"
-  },
-  {
-   "days": 32.0,
-   "fee_rate": 0.0,
-   "liquidity": 33103,
-   "outcome": "No",
-   "price": 0.825,
+   "price": 0.895,
    "slug": "b200-average-rental-price-in-january-2027-above-8pt50",
    "theme": null,
    "title": "Will the average Ornn B200 rental price in January 2027 be above $8.50?"
   },
   {
-   "days": 32.0,
-   "fee_rate": 0.0,
-   "liquidity": 18861,
-   "outcome": "No",
-   "price": 0.825,
-   "slug": "h100-average-rental-price-in-january-2027-above-2pt90",
-   "theme": null,
-   "title": "Will the average Ornn H100 rental price in January 2027 be above $2.90?"
-  },
-  {
-   "days": 32.0,
-   "fee_rate": 0.0,
-   "liquidity": 11794,
-   "outcome": "No",
-   "price": 0.885,
-   "slug": "h100-average-rental-price-in-january-2027-above-3pt00",
-   "theme": null,
-   "title": "Will the average Ornn H100 rental price in January 2027 be above $3.00?"
-  },
-  {
-   "days": 9.0,
+   "days": 8.0,
    "fee_rate": 0.01,
-   "liquidity": 9783,
+   "liquidity": 13591,
    "outcome": "No",
-   "price": 0.867,
+   "price": 0.887,
    "slug": "will-mexicos-2026-annual-inflation-be-between-4pt00-and-4pt49",
    "theme": "us economy",
    "title": "Will Mexico\u2019s 2026 Annual Inflation be between 4.00% and 4.49%?"
   },
   {
-   "days": 21.0,
-   "fee_rate": 0.01,
-   "liquidity": 7249,
+   "days": 31.0,
+   "fee_rate": 0.0,
+   "liquidity": 13352,
    "outcome": "No",
-   "price": 0.84,
+   "price": 0.825,
+   "slug": "h200-average-rental-price-in-january-2027-above-5pt50",
+   "theme": null,
+   "title": "Will the average Ornn H200 rental price in January 2027 be above $5.50?"
+  },
+  {
+   "days": 20.0,
+   "fee_rate": 0.01,
+   "liquidity": 12820,
+   "outcome": "No",
+   "price": 0.883,
    "slug": "will-south-african-inflation-be-greater-than-5pt0-in-2026",
    "theme": "us economy",
    "title": "Will South African inflation be greater than 5.0% in 2026?"
   },
   {
-   "days": 38.8,
+   "days": 37.8,
    "fee_rate": 0.01,
-   "liquidity": 6763,
+   "liquidity": 6372,
    "outcome": "No",
-   "price": 0.88,
+   "price": 0.875,
    "slug": "will-my-old-ways-tame-impala-win-best-dance-electronic-recording-at-the-69th-annual-grammy-awards-20261109",
    "theme": null,
    "title": "Will My Old Ways - Tame Impala win Best Dance/Electronic Recording at the 69th Annual GRAMMY Awards?"
   },
   {
-   "days": 28.0,
-   "fee_rate": 0.01,
-   "liquidity": 1394041,
-   "outcome": "Yes",
-   "price": 0.885,
-   "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
-   "theme": "us economy",
-   "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?"
-  },
-  {
-   "days": 27.8,
-   "fee_rate": 0.01,
-   "liquidity": 129391,
-   "outcome": "Yes",
-   "price": 0.8795,
-   "slug": "will-the-fed-pausehikehike-in-the-next-three-decisions-octdecjan",
-   "theme": "us economy",
-   "title": "Will the Fed Pause-Hike-Hike in the next three decisions (Oct-Dec-Jan)?"
-  },
-  {
-   "days": 17.0,
+   "days": 16.0,
    "fee_rate": 0.05,
-   "liquidity": 88245,
+   "liquidity": 86248,
    "outcome": "Yes",
-   "price": 0.855,
+   "price": 0.86,
    "slug": "will-bola-tinubu-win-the-2027-nigerian-presidential-election-20260602163030949",
    "theme": "us politics",
    "title": "Will Bola Tinubu win the 2027 Nigerian Presidential Election?"
   },
   {
-   "days": 32.0,
+   "days": 31.0,
    "fee_rate": 0.0,
-   "liquidity": 87336,
+   "liquidity": 27799,
    "outcome": "Yes",
-   "price": 0.8695,
-   "slug": "b200-average-rental-price-in-january-2027-above-7pt00",
-   "theme": null,
-   "title": "Will the average Ornn B200 rental price in January 2027 be above $7.00?"
-  },
-  {
-   "days": 32.0,
-   "fee_rate": 0.0,
-   "liquidity": 46724,
-   "outcome": "Yes",
-   "price": 0.887,
-   "slug": "h200-average-rental-price-in-january-2027-above-4pt00",
-   "theme": null,
-   "title": "Will the average Ornn H200 rental price in January 2027 be above $4.00?"
-  },
-  {
-   "days": 32.0,
-   "fee_rate": 0.0,
-   "liquidity": 29257,
-   "outcome": "Yes",
-   "price": 0.885,
+   "price": 0.835,
    "slug": "h100-average-rental-price-in-january-2027-above-2pt40",
    "theme": null,
    "title": "Will the average Ornn H100 rental price in January 2027 be above $2.40?"
   },
   {
-   "days": 35.8,
-   "fee_rate": 0.01,
-   "liquidity": 22407,
+   "days": 31.0,
+   "fee_rate": 0.0,
+   "liquidity": 18285,
    "outcome": "Yes",
-   "price": 0.875,
-   "slug": "will-the-ecb-make-no-change-to-the-deposit-facility-rate-at-the-february-2027-meeting",
+   "price": 0.82,
+   "slug": "b200-average-rental-price-in-january-2027-above-7pt00",
    "theme": null,
-   "title": "Will the ECB make no change to the deposit facility rate at the February meeting?"
+   "title": "Will the average Ornn B200 rental price in January 2027 be above $7.00?"
   },
   {
-   "days": 40.8,
+   "days": 31.0,
    "fee_rate": 0.01,
-   "liquidity": 11379,
+   "liquidity": 13030,
    "outcome": "Yes",
-   "price": 0.875,
-   "slug": "will-the-reserve-bank-of-australia-make-no-change-to-the-cash-rate-target-at-the-february-2027-meeting",
+   "price": 0.8845,
+   "slug": "will-the-us-economy-be-in-a-soft-landing-at-the-end-of-2026",
    "theme": null,
-   "title": "Will the Reserve Bank of Australia make no change to the cash rate target at the February meeting?"
+   "title": "Will the US economy be in a soft landing at the end of 2026?"
+  },
+  {
+   "days": 10.0,
+   "fee_rate": 0.01,
+   "liquidity": 12585,
+   "outcome": "Yes",
+   "price": 0.879,
+   "slug": "will-argentinas-annual-inflation-in-2026-be-between-30-and-34pt9",
+   "theme": "us economy",
+   "title": "Will Argentina\u2019s annual inflation in 2026 be between 30% and 34.9%?"
   }
  ],
  "fav_short_90_95": [
   {
-   "days": 4.0,
+   "days": 3.0,
    "fee_rate": 0.01,
-   "liquidity": 39349,
+   "liquidity": 41428,
    "outcome": "No",
-   "price": 0.915,
-   "slug": "will-bitcoin-dip-to-46k-december-28-january-3-2027",
+   "price": 0.945,
+   "slug": "will-bitcoin-reach-54k-december-28-january-3-2027",
    "theme": null,
-   "title": "Will Bitcoin dip to $46,000 December 28-January 3?"
+   "title": "Will Bitcoin reach $54,000 December 28-January 3?"
   },
   {
    "days": 6.5,
    "fee_rate": 0.01,
-   "liquidity": 22897,
+   "liquidity": 17897,
    "outcome": "No",
-   "price": 0.9375,
-   "slug": "bitcoin-above-58k-on-january-6-2027",
+   "price": 0.94,
+   "slug": "will-the-price-of-bitcoin-be-between-54000-56000-on-january-7-2027",
    "theme": null,
-   "title": "Will the price of Bitcoin be above $58,000 on January 6?"
+   "title": "Will the price of Bitcoin be between $54,000 and $56,000 on January 7?"
   },
   {
-   "days": 3.5,
+   "days": 5.5,
    "fee_rate": 0.01,
-   "liquidity": 18256,
+   "liquidity": 17064,
    "outcome": "No",
-   "price": 0.903,
-   "slug": "will-the-price-of-bitcoin-be-between-54000-56000-on-january-3-2027",
+   "price": 0.947,
+   "slug": "will-the-price-of-bitcoin-be-between-54000-56000-on-january-6-2027",
    "theme": null,
-   "title": "Will the price of Bitcoin be between $54,000 and $56,000 on January 3?"
+   "title": "Will the price of Bitcoin be between $54,000 and $56,000 on January 6?"
   },
   {
    "days": 6.5,
    "fee_rate": 0.01,
-   "liquidity": 17073,
+   "liquidity": 16609,
    "outcome": "No",
    "price": 0.9,
-   "slug": "will-the-price-of-bitcoin-be-between-46000-48000-on-january-6-2027",
+   "slug": "will-the-price-of-bitcoin-be-between-44000-46000-on-january-7-2027",
    "theme": null,
-   "title": "Will the price of Bitcoin be between $46,000 and $48,000 on January 6?"
+   "title": "Will the price of Bitcoin be between $44,000 and $46,000 on January 7?"
   },
   {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 16719,
-   "outcome": "No",
-   "price": 0.935,
-   "slug": "will-the-price-of-bitcoin-be-between-56000-58000-on-january-6-2027",
-   "theme": null,
-   "title": "Will the price of Bitcoin be between $56,000 and $58,000 on January 6?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 16676,
-   "outcome": "No",
-   "price": 0.95,
-   "slug": "will-the-price-of-bitcoin-be-between-44000-46000-on-january-6-2027",
-   "theme": null,
-   "title": "Will the price of Bitcoin be between $44,000 and $46,000 on January 6?"
-  },
-  {
-   "days": 4.5,
-   "fee_rate": 0.01,
-   "liquidity": 16651,
-   "outcome": "No",
-   "price": 0.916,
-   "slug": "ethereum-above-1800-on-january-4-2027",
-   "theme": null,
-   "title": "Will the price of Ethereum be above $1,800 on January 4?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 16504,
-   "outcome": "No",
-   "price": 0.9385,
-   "slug": "will-the-price-of-bitcoin-be-greater-than-58000-on-january-6-2027",
-   "theme": null,
-   "title": "Will the price of Bitcoin be greater than $58,000 on January 6?"
-  },
-  {
-   "days": 10.0,
+   "days": 9.0,
    "fee_rate": 0.05,
-   "liquidity": 16381,
+   "liquidity": 16335,
    "outcome": "No",
    "price": 0.9005,
    "slug": "will-m0nesy-be-named-hltv-player-of-the-year-2026",
@@ -1357,438 +1216,388 @@
    "title": "Will m0NESY be named HLTV Player of the Year 2026?"
   },
   {
-   "days": 5.5,
+   "days": 3.5,
    "fee_rate": 0.01,
-   "liquidity": 12350,
+   "liquidity": 11784,
    "outcome": "No",
-   "price": 0.931,
-   "slug": "will-the-price-of-ethereum-be-between-1800-1900-on-january-5-2027",
+   "price": 0.92,
+   "slug": "will-the-price-of-ethereum-be-between-1700-1800-on-january-4-2027",
    "theme": null,
-   "title": "Will the price of Ethereum be between $1,800 and $1,900 on January 5?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 12206,
-   "outcome": "No",
-   "price": 0.93,
-   "slug": "will-the-price-of-ethereum-be-between-1400-1500-on-january-5-2027",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,400 and $1,500 on January 5?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 11599,
-   "outcome": "No",
-   "price": 0.926,
-   "slug": "will-the-price-of-ethereum-be-between-1800-1900-on-january-6-2027",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,800 and $1,900 on January 6?"
+   "title": "Will the price of Ethereum be between $1,700 and $1,800 on January 4?"
   },
   {
    "days": 4.5,
    "fee_rate": 0.01,
-   "liquidity": 11598,
+   "liquidity": 11641,
    "outcome": "No",
-   "price": 0.9405,
-   "slug": "will-the-price-of-ethereum-be-between-1800-1900-on-january-4-2027",
+   "price": 0.9,
+   "slug": "will-the-price-of-ethereum-be-between-1700-1800-on-january-5-2027",
    "theme": null,
-   "title": "Will the price of Ethereum be between $1,800 and $1,900 on January 4?"
+   "title": "Will the price of Ethereum be between $1,700 and $1,800 on January 5?"
   },
   {
    "days": 6.5,
    "fee_rate": 0.01,
-   "liquidity": 11586,
-   "outcome": "No",
-   "price": 0.92,
-   "slug": "will-the-price-of-ethereum-be-between-1400-1500-on-january-6-2027",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,400 and $1,500 on January 6?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 9625,
-   "outcome": "No",
-   "price": 0.94,
-   "slug": "solana-above-70-on-january-6-2027",
-   "theme": null,
-   "title": "Will the price of Solana be above $70 on January 6?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 6571,
-   "outcome": "No",
-   "price": 0.95,
-   "slug": "will-the-price-of-solana-be-between-70-80-on-january-5-2027",
-   "theme": null,
-   "title": "Will the price of Solana be between $70 and $80 on January 5?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 17028,
+   "liquidity": 12515,
    "outcome": "Yes",
-   "price": 0.91,
-   "slug": "ethereum-above-1500-on-january-5-2027",
+   "price": 0.93,
+   "slug": "ethereum-above-1400-on-january-7-2027",
    "theme": null,
-   "title": "Will the price of Ethereum be above $1,500 on January 5?"
+   "title": "Will the price of Ethereum be above $1,400 on January 7?"
   },
   {
    "days": 5.5,
    "fee_rate": 0.01,
-   "liquidity": 10585,
+   "liquidity": 11349,
    "outcome": "Yes",
-   "price": 0.905,
-   "slug": "solana-above-55-on-january-5-2027",
+   "price": 0.939,
+   "slug": "ethereum-above-1400-on-january-6-2027",
    "theme": null,
-   "title": "Will the price of Solana be above $55 on January 5?"
+   "title": "Will the price of Ethereum be above $1,400 on January 6?"
   }
  ],
  "fav_short_95_98": [
   {
-   "days": 5.0,
-   "fee_rate": 0.05,
-   "liquidity": 47327,
-   "outcome": "No",
-   "price": 0.9785,
-   "slug": "will-anthropics-valuation-hit-high-2pt25t-by-december-31",
-   "theme": null,
-   "title": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31?"
-  },
-  {
-   "days": 4.0,
+   "days": 5.5,
    "fee_rate": 0.01,
-   "liquidity": 36404,
+   "liquidity": 18857,
    "outcome": "No",
-   "price": 0.977,
-   "slug": "will-bitcoin-reach-60k-december-28-january-3-2027",
+   "price": 0.976,
+   "slug": "bitcoin-above-58k-on-january-6-2027",
    "theme": null,
-   "title": "Will Bitcoin reach $60,000 December 28-January 3?"
+   "title": "Will the price of Bitcoin be above $58,000 on January 6?"
   },
   {
    "days": 6.5,
    "fee_rate": 0.01,
-   "liquidity": 17332,
+   "liquidity": 18405,
    "outcome": "No",
-   "price": 0.975,
-   "slug": "will-the-price-of-bitcoin-be-less-than-40000-on-january-6-2027",
+   "price": 0.98,
+   "slug": "bitcoin-above-60k-on-january-7-2027",
    "theme": null,
-   "title": "Will the price of Bitcoin be less than $40,000 on January 6?"
+   "title": "Will the price of Bitcoin be above $60,000 on January 7?"
+  },
+  {
+   "days": 5.5,
+   "fee_rate": 0.01,
+   "liquidity": 18374,
+   "outcome": "No",
+   "price": 0.972,
+   "slug": "will-the-price-of-bitcoin-be-between-56000-58000-on-january-6-2027",
+   "theme": null,
+   "title": "Will the price of Bitcoin be between $56,000 and $58,000 on January 6?"
   },
   {
    "days": 6.5,
    "fee_rate": 0.01,
-   "liquidity": 17194,
+   "liquidity": 18236,
    "outcome": "No",
-   "price": 0.978,
-   "slug": "will-the-price-of-bitcoin-be-between-40000-42000-on-january-6-2027",
+   "price": 0.9665,
+   "slug": "will-the-price-of-bitcoin-be-between-40000-42000-on-january-7-2027",
    "theme": null,
-   "title": "Will the price of Bitcoin be between $40,000 and $42,000 on January 6?"
+   "title": "Will the price of Bitcoin be between $40,000 and $42,000 on January 7?"
   },
   {
-   "days": 6.5,
+   "days": 5.5,
    "fee_rate": 0.01,
-   "liquidity": 17165,
+   "liquidity": 18078,
    "outcome": "No",
-   "price": 0.9695,
+   "price": 0.9545,
    "slug": "will-the-price-of-bitcoin-be-between-42000-44000-on-january-6-2027",
    "theme": null,
    "title": "Will the price of Bitcoin be between $42,000 and $44,000 on January 6?"
   },
   {
-   "days": 5.5,
+   "days": 6.5,
    "fee_rate": 0.01,
-   "liquidity": 17008,
+   "liquidity": 17810,
    "outcome": "No",
-   "price": 0.9665,
-   "slug": "ethereum-above-1900-on-january-5-2027",
+   "price": 0.9705,
+   "slug": "will-the-price-of-bitcoin-be-greater-than-58000-on-january-7-2027",
    "theme": null,
-   "title": "Will the price of Ethereum be above $1,900 on January 5?"
+   "title": "Will the price of Bitcoin be greater than $58,000 on January 7?"
   },
   {
    "days": 6.5,
    "fee_rate": 0.01,
-   "liquidity": 16865,
+   "liquidity": 17719,
    "outcome": "No",
-   "price": 0.959,
+   "price": 0.955,
+   "slug": "bitcoin-above-56k-on-january-7-2027",
+   "theme": null,
+   "title": "Will the price of Bitcoin be above $56,000 on January 7?"
+  },
+  {
+   "days": 6.5,
+   "fee_rate": 0.01,
+   "liquidity": 17675,
+   "outcome": "No",
+   "price": 0.968,
+   "slug": "will-the-price-of-bitcoin-be-between-56000-58000-on-january-7-2027",
+   "theme": null,
+   "title": "Will the price of Bitcoin be between $56,000 and $58,000 on January 7?"
+  },
+  {
+   "days": 4.5,
+   "fee_rate": 0.01,
+   "liquidity": 17336,
+   "outcome": "No",
+   "price": 0.9585,
+   "slug": "will-the-price-of-bitcoin-be-between-54000-56000-on-january-5-2027",
+   "theme": null,
+   "title": "Will the price of Bitcoin be between $54,000 and $56,000 on January 5?"
+  },
+  {
+   "days": 6.5,
+   "fee_rate": 0.01,
+   "liquidity": 16547,
+   "outcome": "No",
+   "price": 0.9525,
+   "slug": "will-the-price-of-bitcoin-be-between-42000-44000-on-january-7-2027",
+   "theme": null,
+   "title": "Will the price of Bitcoin be between $42,000 and $44,000 on January 7?"
+  },
+  {
+   "days": 5.5,
+   "fee_rate": 0.01,
+   "liquidity": 12432,
+   "outcome": "No",
+   "price": 0.9745,
    "slug": "ethereum-above-1900-on-january-6-2027",
    "theme": null,
    "title": "Will the price of Ethereum be above $1,900 on January 6?"
   },
   {
-   "days": 6.5,
+   "days": 4.5,
    "fee_rate": 0.01,
-   "liquidity": 16676,
+   "liquidity": 12017,
    "outcome": "No",
-   "price": 0.95,
-   "slug": "will-the-price-of-bitcoin-be-between-44000-46000-on-january-6-2027",
+   "price": 0.98,
+   "slug": "will-the-price-of-ethereum-be-between-1200-1300-on-january-5-2027",
    "theme": null,
-   "title": "Will the price of Bitcoin be between $44,000 and $46,000 on January 6?"
+   "title": "Will the price of Ethereum be between $1,200 and $1,300 on January 5?"
   },
   {
-   "days": 4.8,
+   "days": 3.8,
    "fee_rate": 0.05,
-   "liquidity": 15178,
+   "liquidity": 11683,
    "outcome": "No",
-   "price": 0.959,
+   "price": 0.9545,
    "slug": "will-the-los-angeles-rams-make-the-2027-nfl-playoffs",
    "theme": null,
    "title": "Will the Los Angeles Rams make the 2027 NFL Playoffs?"
   },
   {
-   "days": 4.5,
-   "fee_rate": 0.01,
-   "liquidity": 14763,
-   "outcome": "No",
-   "price": 0.9795,
-   "slug": "will-trumps-approval-rating-hit-35-in-2026",
-   "theme": "us politics",
-   "title": "Will Trump's approval rating hit 35% in 2026?"
-  },
-  {
-   "days": 1.5,
-   "fee_rate": 0.01,
-   "liquidity": 12896,
-   "outcome": "No",
-   "price": 0.9765,
-   "slug": "elon-musk-of-tweets-december-25-january-1-2027-340-359",
-   "theme": null,
-   "title": "Will Elon Musk post 340-359 tweets from December 25 to January 1, 2027?"
-  },
-  {
    "days": 5.5,
    "fee_rate": 0.01,
-   "liquidity": 12310,
+   "liquidity": 11665,
    "outcome": "No",
-   "price": 0.9715,
-   "slug": "will-the-price-of-ethereum-be-between-1900-2000-on-january-5-2027",
+   "price": 0.962,
+   "slug": "will-the-price-of-ethereum-be-between-1800-1900-on-january-6-2027",
    "theme": null,
-   "title": "Will the price of Ethereum be between $1,900 and $2,000 on January 5?"
-  },
-  {
-   "days": 4.5,
-   "fee_rate": 0.01,
-   "liquidity": 12259,
-   "outcome": "No",
-   "price": 0.9745,
-   "slug": "will-the-price-of-ethereum-be-between-1900-2000-on-january-4-2027",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,900 and $2,000 on January 4?"
-  },
-  {
-   "days": 3.5,
-   "fee_rate": 0.01,
-   "liquidity": 12144,
-   "outcome": "No",
-   "price": 0.98,
-   "slug": "will-the-price-of-ethereum-be-between-1300-1400-on-january-3-2027",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,300 and $1,400 on January 3?"
-  },
-  {
-   "days": 4.5,
-   "fee_rate": 0.01,
-   "liquidity": 11851,
-   "outcome": "No",
-   "price": 0.978,
-   "slug": "will-the-price-of-ethereum-be-between-1300-1400-on-january-4-2027",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,300 and $1,400 on January 4?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 11737,
-   "outcome": "No",
-   "price": 0.974,
-   "slug": "will-the-price-of-ethereum-be-between-1300-1400-on-january-5-2027",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,300 and $1,400 on January 5?"
+   "title": "Will the price of Ethereum be between $1,800 and $1,900 on January 6?"
   },
   {
    "days": 6.5,
    "fee_rate": 0.01,
-   "liquidity": 11355,
+   "liquidity": 11530,
    "outcome": "No",
-   "price": 0.967,
+   "price": 0.959,
+   "slug": "will-the-price-of-ethereum-be-between-1300-1400-on-january-7-2027",
+   "theme": null,
+   "title": "Will the price of Ethereum be between $1,300 and $1,400 on January 7?"
+  },
+  {
+   "days": 4.5,
+   "fee_rate": 0.01,
+   "liquidity": 11460,
+   "outcome": "No",
+   "price": 0.9675,
+   "slug": "will-the-price-of-ethereum-be-between-1800-1900-on-january-5-2027",
+   "theme": null,
+   "title": "Will the price of Ethereum be between $1,800 and $1,900 on January 5?"
+  },
+  {
+   "days": 6.5,
+   "fee_rate": 0.01,
+   "liquidity": 11366,
+   "outcome": "No",
+   "price": 0.9565,
+   "slug": "will-the-price-of-ethereum-be-between-1800-1900-on-january-7-2027",
+   "theme": null,
+   "title": "Will the price of Ethereum be between $1,800 and $1,900 on January 7?"
+  },
+  {
+   "days": 5.5,
+   "fee_rate": 0.01,
+   "liquidity": 11339,
+   "outcome": "No",
+   "price": 0.959,
+   "slug": "will-the-price-of-ethereum-be-between-1300-1400-on-january-6-2027",
+   "theme": null,
+   "title": "Will the price of Ethereum be between $1,300 and $1,400 on January 6?"
+  },
+  {
+   "days": 5.5,
+   "fee_rate": 0.01,
+   "liquidity": 11258,
+   "outcome": "No",
+   "price": 0.978,
+   "slug": "will-the-price-of-ethereum-be-between-1200-1300-on-january-6-2027",
+   "theme": null,
+   "title": "Will the price of Ethereum be between $1,200 and $1,300 on January 6?"
+  },
+  {
+   "days": 2.5,
+   "fee_rate": 0.01,
+   "liquidity": 10977,
+   "outcome": "No",
+   "price": 0.9505,
+   "slug": "will-the-price-of-ethereum-be-between-1700-1800-on-january-3-2027",
+   "theme": null,
+   "title": "Will the price of Ethereum be between $1,700 and $1,800 on January 3?"
+  },
+  {
+   "days": 5.5,
+   "fee_rate": 0.01,
+   "liquidity": 10190,
+   "outcome": "No",
+   "price": 0.979,
    "slug": "will-the-price-of-ethereum-be-between-1900-2000-on-january-6-2027",
    "theme": null,
    "title": "Will the price of Ethereum be between $1,900 and $2,000 on January 6?"
   },
   {
-   "days": 4.5,
-   "fee_rate": 0.01,
-   "liquidity": 10781,
-   "outcome": "No",
-   "price": 0.9795,
-   "slug": "xrp-above-0pt9-on-january-4-2027",
-   "theme": null,
-   "title": "Will the price of XRP be above $0.90 on January 4?"
-  },
-  {
    "days": 3.5,
    "fee_rate": 0.01,
-   "liquidity": 10482,
-   "outcome": "No",
-   "price": 0.9755,
-   "slug": "solana-above-70-on-january-3-2027",
-   "theme": null,
-   "title": "Will the price of Solana be above $70 on January 3?"
-  },
-  {
-   "days": 4.5,
-   "fee_rate": 0.01,
-   "liquidity": 10464,
-   "outcome": "No",
-   "price": 0.961,
-   "slug": "solana-above-70-on-january-4-2027",
-   "theme": null,
-   "title": "Will the price of Solana be above $70 on January 4?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 10353,
-   "outcome": "No",
-   "price": 0.974,
-   "slug": "xrp-above-0pt9-on-january-5-2027",
-   "theme": null,
-   "title": "Will the price of XRP be above $0.90 on January 5?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 10049,
-   "outcome": "No",
-   "price": 0.953,
-   "slug": "solana-above-70-on-january-5-2027",
-   "theme": null,
-   "title": "Will the price of Solana be above $70 on January 5?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 9704,
-   "outcome": "No",
-   "price": 0.964,
-   "slug": "xrp-above-0pt9-on-january-6-2027",
-   "theme": null,
-   "title": "Will the price of XRP be above $0.90 on January 6?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 9528,
-   "outcome": "No",
-   "price": 0.9785,
-   "slug": "solana-above-75-on-january-6-2027",
-   "theme": null,
-   "title": "Will the price of Solana be above $75 on January 6?"
-  },
-  {
-   "days": 4.0,
-   "fee_rate": 0.01,
-   "liquidity": 8845,
-   "outcome": "No",
-   "price": 0.9795,
-   "slug": "will-xrp-reach-0pt9-december-28-january-3-2027",
-   "theme": null,
-   "title": "Will XRP reach $0.90 December 28-January 3?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 7492,
-   "outcome": "No",
-   "price": 0.9765,
-   "slug": "will-the-price-of-ethereum-be-greater-than-2000-on-january-5-2027",
-   "theme": null,
-   "title": "Will the price of Ethereum be greater than $2,000 on January 5?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 7395,
+   "liquidity": 8355,
    "outcome": "No",
    "price": 0.9735,
-   "slug": "will-the-price-of-ethereum-be-greater-than-2000-on-january-6-2027",
+   "slug": "will-the-price-of-ethereum-be-between-1800-1900-on-january-4-2027",
    "theme": null,
-   "title": "Will the price of Ethereum be greater than $2,000 on January 6?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 6571,
-   "outcome": "No",
-   "price": 0.95,
-   "slug": "will-the-price-of-solana-be-between-70-80-on-january-5-2027",
-   "theme": null,
-   "title": "Will the price of Solana be between $70 and $80 on January 5?"
-  },
-  {
-   "days": 3.5,
-   "fee_rate": 0.01,
-   "liquidity": 6151,
-   "outcome": "No",
-   "price": 0.976,
-   "slug": "will-the-price-of-solana-be-between-70-80-on-january-3-2027",
-   "theme": null,
-   "title": "Will the price of Solana be between $70 and $80 on January 3?"
+   "title": "Will the price of Ethereum be between $1,800 and $1,900 on January 4?"
   },
   {
    "days": 4.5,
    "fee_rate": 0.01,
-   "liquidity": 6131,
+   "liquidity": 8268,
    "outcome": "No",
-   "price": 0.96,
-   "slug": "will-the-price-of-solana-be-between-70-80-on-january-4-2027",
+   "price": 0.979,
+   "slug": "ethereum-above-1900-on-january-5-2027",
    "theme": null,
-   "title": "Will the price of Solana be between $70 and $80 on January 4?"
+   "title": "Will the price of Ethereum be above $1,900 on January 5?"
+  },
+  {
+   "days": 5.5,
+   "fee_rate": 0.01,
+   "liquidity": 7905,
+   "outcome": "No",
+   "price": 0.98,
+   "slug": "ethereum-above-2000-on-january-6-2027",
+   "theme": null,
+   "title": "Will the price of Ethereum be above $2,000 on January 6?"
+  },
+  {
+   "days": 2.5,
+   "fee_rate": 0.01,
+   "liquidity": 7684,
+   "outcome": "No",
+   "price": 0.9775,
+   "slug": "will-the-price-of-ethereum-be-between-1300-1400-on-january-3-2027",
+   "theme": null,
+   "title": "Will the price of Ethereum be between $1,300 and $1,400 on January 3?"
+  },
+  {
+   "days": 6.5,
+   "fee_rate": 0.01,
+   "liquidity": 7514,
+   "outcome": "No",
+   "price": 0.9765,
+   "slug": "will-the-price-of-ethereum-be-less-than-1100-on-january-7-2027",
+   "theme": null,
+   "title": "Will the price of Ethereum be less than $1,100 on January 7?"
+  },
+  {
+   "days": 6.5,
+   "fee_rate": 0.01,
+   "liquidity": 7363,
+   "outcome": "No",
+   "price": 0.974,
+   "slug": "will-the-price-of-ethereum-be-between-1900-2000-on-january-7-2027",
+   "theme": null,
+   "title": "Will the price of Ethereum be between $1,900 and $2,000 on January 7?"
+  },
+  {
+   "days": 1.5,
+   "fee_rate": 0.01,
+   "liquidity": 7128,
+   "outcome": "No",
+   "price": 0.9785,
+   "slug": "solana-above-65-on-january-2-2027",
+   "theme": null,
+   "title": "Will the price of Solana be above $65 on January 2?"
+  },
+  {
+   "days": 6.5,
+   "fee_rate": 0.01,
+   "liquidity": 7115,
+   "outcome": "No",
+   "price": 0.973,
+   "slug": "will-the-price-of-ethereum-be-between-1200-1300-on-january-7-2027",
+   "theme": null,
+   "title": "Will the price of Ethereum be between $1,200 and $1,300 on January 7?"
+  },
+  {
+   "days": 6.5,
+   "fee_rate": 0.01,
+   "liquidity": 7083,
+   "outcome": "No",
+   "price": 0.977,
+   "slug": "will-the-price-of-ethereum-be-between-1100-1200-on-january-7-2027",
+   "theme": null,
+   "title": "Will the price of Ethereum be between $1,100 and $1,200 on January 7?"
   }
  ],
- "generated": "2026-12-31T05:05:27Z",
+ "generated": "2027-01-01T05:11:13Z",
  "momentum_week": [
   {
-   "days": 18.0,
+   "days": 17.0,
    "fee_rate": 0.05,
-   "liquidity": 27430,
+   "liquidity": 21968,
    "outcome": "Yes",
-   "price": 0.675,
+   "price": 0.695,
    "slug": "will-chicago-bears-win-the-2026-nfc-north",
    "theme": null,
    "title": "Will Chicago Bears win the 2026 NFC North?"
-  },
-  {
-   "days": 9.0,
-   "fee_rate": 0.0,
-   "liquidity": 37870,
-   "outcome": "No",
-   "price": 0.61,
-   "slug": "us-x-iran-effective-ceasefire-continues-through-january-8-2027-20261130",
-   "theme": "middle east",
-   "title": "US x Iran effective ceasefire continues through January 8, 2027?"
-  },
-  {
-   "days": 32.0,
-   "fee_rate": 0.0,
-   "liquidity": 58575,
-   "outcome": "Yes",
-   "price": 0.565,
-   "slug": "houthis-capture-taiz-city-by-january-31-2027",
-   "theme": "middle east",
-   "title": "Houthis capture Taiz city by January 31, 2027?"
   }
  ],
  "no_only_90_97": [
   {
-   "days": 24.8,
-   "fee_rate": 0.05,
-   "liquidity": 58468,
+   "days": 27.0,
+   "fee_rate": 0.01,
+   "liquidity": 1092226,
    "outcome": "No",
-   "price": 0.9435,
+   "price": 0.92,
+   "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
+   "theme": "us economy",
+   "title": "Will there be no change in Fed interest rates after the January 2027 meeting?"
+  },
+  {
+   "days": 26.8,
+   "fee_rate": 0.01,
+   "liquidity": 119299,
+   "outcome": "No",
+   "price": 0.915,
+   "slug": "will-the-fed-pausehikepause-in-the-next-three-decisions-octdecjan",
+   "theme": "us economy",
+   "title": "Will the Fed Pause-Hike-Pause in the next three decisions (Oct-Dec-Jan)?"
+  },
+  {
+   "days": 23.8,
+   "fee_rate": 0.05,
+   "liquidity": 56574,
+   "outcome": "No",
+   "price": 0.9455,
    "slug": "will-carolina-panthers-win-the-2027-nfl-nfc-championship-793",
    "theme": null,
    "title": "Will Carolina Panthers win the 2027 NFL NFC Championship?"
@@ -1796,27 +1605,27 @@
   {
    "days": 24.8,
    "fee_rate": 0.05,
-   "liquidity": 51980,
+   "liquidity": 55390,
    "outcome": "No",
-   "price": 0.9065,
+   "price": 0.9015,
+   "slug": "will-texas-longhorns-win-the-2027-cfp-national-championship",
+   "theme": null,
+   "title": "Will Texas Longhorns win the 2027 CFP National Championship?"
+  },
+  {
+   "days": 23.8,
+   "fee_rate": 0.05,
+   "liquidity": 22123,
+   "outcome": "No",
+   "price": 0.9005,
    "slug": "will-detroit-lions-win-the-2027-nfl-nfc-championship-721",
    "theme": null,
    "title": "Will Detroit Lions win the 2027 NFL NFC Championship?"
   },
   {
-   "days": 16.0,
-   "fee_rate": 0.0,
-   "liquidity": 44347,
-   "outcome": "No",
-   "price": 0.94,
-   "slug": "us-x-iran-effective-ceasefire-continues-through-january-15-2027-20261130",
-   "theme": "middle east",
-   "title": "US x Iran effective ceasefire continues through January 15, 2027?"
-  },
-  {
-   "days": 24.8,
+   "days": 23.8,
    "fee_rate": 0.05,
-   "liquidity": 40167,
+   "liquidity": 19375,
    "outcome": "No",
    "price": 0.9495,
    "slug": "will-minnesota-vikings-win-the-2027-nfl-nfc-championship-884",
@@ -1824,61 +1633,21 @@
    "title": "Will Minnesota Vikings win the 2027 NFL NFC Championship?"
   },
   {
-   "days": 4.0,
-   "fee_rate": 0.01,
-   "liquidity": 39349,
-   "outcome": "No",
-   "price": 0.915,
-   "slug": "will-bitcoin-dip-to-46k-december-28-january-3-2027",
-   "theme": null,
-   "title": "Will Bitcoin dip to $46,000 December 28-January 3?"
-  },
-  {
-   "days": 25.8,
-   "fee_rate": 0.05,
-   "liquidity": 35344,
-   "outcome": "No",
-   "price": 0.9005,
-   "slug": "will-texas-longhorns-win-the-2027-cfp-national-championship",
-   "theme": null,
-   "title": "Will Texas Longhorns win the 2027 CFP National Championship?"
-  },
-  {
-   "days": 25.8,
-   "fee_rate": 0.05,
-   "liquidity": 29721,
-   "outcome": "No",
-   "price": 0.902,
-   "slug": "will-utah-utes-win-the-2027-cfp-national-championship",
-   "theme": null,
-   "title": "Will Utah Utes win the 2027 CFP National Championship?"
-  },
-  {
    "days": 6.5,
    "fee_rate": 0.01,
-   "liquidity": 22897,
+   "liquidity": 18236,
    "outcome": "No",
-   "price": 0.9375,
-   "slug": "bitcoin-above-58k-on-january-6-2027",
+   "price": 0.9665,
+   "slug": "will-the-price-of-bitcoin-be-between-40000-42000-on-january-7-2027",
    "theme": null,
-   "title": "Will the price of Bitcoin be above $58,000 on January 6?"
+   "title": "Will the price of Bitcoin be between $40,000 and $42,000 on January 7?"
   },
   {
-   "days": 3.5,
+   "days": 5.5,
    "fee_rate": 0.01,
-   "liquidity": 18256,
+   "liquidity": 18078,
    "outcome": "No",
-   "price": 0.903,
-   "slug": "will-the-price-of-bitcoin-be-between-54000-56000-on-january-3-2027",
-   "theme": null,
-   "title": "Will the price of Bitcoin be between $54,000 and $56,000 on January 3?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 17165,
-   "outcome": "No",
-   "price": 0.9695,
+   "price": 0.9545,
    "slug": "will-the-price-of-bitcoin-be-between-42000-44000-on-january-6-2027",
    "theme": null,
    "title": "Will the price of Bitcoin be between $42,000 and $44,000 on January 6?"
@@ -1886,77 +1655,77 @@
   {
    "days": 6.5,
    "fee_rate": 0.01,
-   "liquidity": 17073,
+   "liquidity": 17897,
    "outcome": "No",
-   "price": 0.9,
-   "slug": "will-the-price-of-bitcoin-be-between-46000-48000-on-january-6-2027",
+   "price": 0.94,
+   "slug": "will-the-price-of-bitcoin-be-between-54000-56000-on-january-7-2027",
    "theme": null,
-   "title": "Will the price of Bitcoin be between $46,000 and $48,000 on January 6?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 17008,
-   "outcome": "No",
-   "price": 0.9665,
-   "slug": "ethereum-above-1900-on-january-5-2027",
-   "theme": null,
-   "title": "Will the price of Ethereum be above $1,900 on January 5?"
+   "title": "Will the price of Bitcoin be between $54,000 and $56,000 on January 7?"
   },
   {
    "days": 6.5,
    "fee_rate": 0.01,
-   "liquidity": 16865,
+   "liquidity": 17719,
    "outcome": "No",
-   "price": 0.959,
-   "slug": "ethereum-above-1900-on-january-6-2027",
+   "price": 0.955,
+   "slug": "bitcoin-above-56k-on-january-7-2027",
    "theme": null,
-   "title": "Will the price of Ethereum be above $1,900 on January 6?"
+   "title": "Will the price of Bitcoin be above $56,000 on January 7?"
   },
   {
    "days": 6.5,
    "fee_rate": 0.01,
-   "liquidity": 16719,
+   "liquidity": 17675,
    "outcome": "No",
-   "price": 0.935,
-   "slug": "will-the-price-of-bitcoin-be-between-56000-58000-on-january-6-2027",
+   "price": 0.968,
+   "slug": "will-the-price-of-bitcoin-be-between-56000-58000-on-january-7-2027",
    "theme": null,
-   "title": "Will the price of Bitcoin be between $56,000 and $58,000 on January 6?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 16676,
-   "outcome": "No",
-   "price": 0.95,
-   "slug": "will-the-price-of-bitcoin-be-between-44000-46000-on-january-6-2027",
-   "theme": null,
-   "title": "Will the price of Bitcoin be between $44,000 and $46,000 on January 6?"
+   "title": "Will the price of Bitcoin be between $56,000 and $58,000 on January 7?"
   },
   {
    "days": 4.5,
    "fee_rate": 0.01,
-   "liquidity": 16651,
+   "liquidity": 17336,
    "outcome": "No",
-   "price": 0.916,
-   "slug": "ethereum-above-1800-on-january-4-2027",
+   "price": 0.9585,
+   "slug": "will-the-price-of-bitcoin-be-between-54000-56000-on-january-5-2027",
    "theme": null,
-   "title": "Will the price of Ethereum be above $1,800 on January 4?"
+   "title": "Will the price of Bitcoin be between $54,000 and $56,000 on January 5?"
+  },
+  {
+   "days": 5.5,
+   "fee_rate": 0.01,
+   "liquidity": 17064,
+   "outcome": "No",
+   "price": 0.947,
+   "slug": "will-the-price-of-bitcoin-be-between-54000-56000-on-january-6-2027",
+   "theme": null,
+   "title": "Will the price of Bitcoin be between $54,000 and $56,000 on January 6?"
   },
   {
    "days": 6.5,
    "fee_rate": 0.01,
-   "liquidity": 16504,
+   "liquidity": 16609,
    "outcome": "No",
-   "price": 0.9385,
-   "slug": "will-the-price-of-bitcoin-be-greater-than-58000-on-january-6-2027",
+   "price": 0.9,
+   "slug": "will-the-price-of-bitcoin-be-between-44000-46000-on-january-7-2027",
    "theme": null,
-   "title": "Will the price of Bitcoin be greater than $58,000 on January 6?"
+   "title": "Will the price of Bitcoin be between $44,000 and $46,000 on January 7?"
   },
   {
-   "days": 10.0,
+   "days": 6.5,
+   "fee_rate": 0.01,
+   "liquidity": 16547,
+   "outcome": "No",
+   "price": 0.9525,
+   "slug": "will-the-price-of-bitcoin-be-between-42000-44000-on-january-7-2027",
+   "theme": null,
+   "title": "Will the price of Bitcoin be between $42,000 and $44,000 on January 7?"
+  },
+  {
+   "days": 9.0,
    "fee_rate": 0.05,
-   "liquidity": 16381,
+   "liquidity": 16335,
    "outcome": "No",
    "price": 0.9005,
    "slug": "will-m0nesy-be-named-hltv-player-of-the-year-2026",
@@ -1964,11 +1733,21 @@
    "title": "Will m0NESY be named HLTV Player of the Year 2026?"
   },
   {
-   "days": 4.8,
-   "fee_rate": 0.05,
-   "liquidity": 15178,
+   "days": 3.5,
+   "fee_rate": 0.01,
+   "liquidity": 11784,
    "outcome": "No",
-   "price": 0.959,
+   "price": 0.92,
+   "slug": "will-the-price-of-ethereum-be-between-1700-1800-on-january-4-2027",
+   "theme": null,
+   "title": "Will the price of Ethereum be between $1,700 and $1,800 on January 4?"
+  },
+  {
+   "days": 3.8,
+   "fee_rate": 0.05,
+   "liquidity": 11683,
+   "outcome": "No",
+   "price": 0.9545,
    "slug": "will-the-los-angeles-rams-make-the-2027-nfl-playoffs",
    "theme": null,
    "title": "Will the Los Angeles Rams make the 2027 NFL Playoffs?"
@@ -1976,29 +1755,9 @@
   {
    "days": 5.5,
    "fee_rate": 0.01,
-   "liquidity": 12350,
+   "liquidity": 11665,
    "outcome": "No",
-   "price": 0.931,
-   "slug": "will-the-price-of-ethereum-be-between-1800-1900-on-january-5-2027",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,800 and $1,900 on January 5?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 12206,
-   "outcome": "No",
-   "price": 0.93,
-   "slug": "will-the-price-of-ethereum-be-between-1400-1500-on-january-5-2027",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,400 and $1,500 on January 5?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 11599,
-   "outcome": "No",
-   "price": 0.926,
+   "price": 0.962,
    "slug": "will-the-price-of-ethereum-be-between-1800-1900-on-january-6-2027",
    "theme": null,
    "title": "Will the price of Ethereum be between $1,800 and $1,900 on January 6?"
@@ -2006,57 +1765,57 @@
   {
    "days": 4.5,
    "fee_rate": 0.01,
-   "liquidity": 11598,
+   "liquidity": 11641,
    "outcome": "No",
-   "price": 0.9405,
-   "slug": "will-the-price-of-ethereum-be-between-1800-1900-on-january-4-2027",
+   "price": 0.9,
+   "slug": "will-the-price-of-ethereum-be-between-1700-1800-on-january-5-2027",
    "theme": null,
-   "title": "Will the price of Ethereum be between $1,800 and $1,900 on January 4?"
+   "title": "Will the price of Ethereum be between $1,700 and $1,800 on January 5?"
   },
   {
    "days": 6.5,
    "fee_rate": 0.01,
-   "liquidity": 11586,
+   "liquidity": 11530,
    "outcome": "No",
-   "price": 0.92,
-   "slug": "will-the-price-of-ethereum-be-between-1400-1500-on-january-6-2027",
+   "price": 0.959,
+   "slug": "will-the-price-of-ethereum-be-between-1300-1400-on-january-7-2027",
    "theme": null,
-   "title": "Will the price of Ethereum be between $1,400 and $1,500 on January 6?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 11355,
-   "outcome": "No",
-   "price": 0.967,
-   "slug": "will-the-price-of-ethereum-be-between-1900-2000-on-january-6-2027",
-   "theme": null,
-   "title": "Will the price of Ethereum be between $1,900 and $2,000 on January 6?"
+   "title": "Will the price of Ethereum be between $1,300 and $1,400 on January 7?"
   },
   {
    "days": 4.5,
    "fee_rate": 0.01,
-   "liquidity": 10464,
+   "liquidity": 11460,
    "outcome": "No",
-   "price": 0.961,
-   "slug": "solana-above-70-on-january-4-2027",
+   "price": 0.9675,
+   "slug": "will-the-price-of-ethereum-be-between-1800-1900-on-january-5-2027",
    "theme": null,
-   "title": "Will the price of Solana be above $70 on January 4?"
+   "title": "Will the price of Ethereum be between $1,800 and $1,900 on January 5?"
+  },
+  {
+   "days": 6.5,
+   "fee_rate": 0.01,
+   "liquidity": 11366,
+   "outcome": "No",
+   "price": 0.9565,
+   "slug": "will-the-price-of-ethereum-be-between-1800-1900-on-january-7-2027",
+   "theme": null,
+   "title": "Will the price of Ethereum be between $1,800 and $1,900 on January 7?"
   },
   {
    "days": 5.5,
    "fee_rate": 0.01,
-   "liquidity": 10049,
+   "liquidity": 11339,
    "outcome": "No",
-   "price": 0.953,
-   "slug": "solana-above-70-on-january-5-2027",
+   "price": 0.959,
+   "slug": "will-the-price-of-ethereum-be-between-1300-1400-on-january-6-2027",
    "theme": null,
-   "title": "Will the price of Solana be above $70 on January 5?"
+   "title": "Will the price of Ethereum be between $1,300 and $1,400 on January 6?"
   },
   {
-   "days": 25.8,
+   "days": 24.8,
    "fee_rate": 0.05,
-   "liquidity": 9773,
+   "liquidity": 7380,
    "outcome": "No",
    "price": 0.968,
    "slug": "will-wake-forest-demon-deacons-win-the-2027-cfp-national-championship",
@@ -2064,107 +1823,84 @@
    "title": "Will Wake Forest Demon Deacons win the 2027 CFP National Championship?"
   },
   {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 9704,
-   "outcome": "No",
-   "price": 0.964,
-   "slug": "xrp-above-0pt9-on-january-6-2027",
-   "theme": null,
-   "title": "Will the price of XRP be above $0.90 on January 6?"
-  },
-  {
-   "days": 6.5,
-   "fee_rate": 0.01,
-   "liquidity": 9625,
-   "outcome": "No",
-   "price": 0.94,
-   "slug": "solana-above-70-on-january-6-2027",
-   "theme": null,
-   "title": "Will the price of Solana be above $70 on January 6?"
-  }
- ],
- "panic_fade": [
-  {
-   "days": 21.0,
-   "drop": 0.1415,
-   "fee_rate": 0.01,
-   "liquidity": 11586,
-   "outcome": "No",
-   "price": 0.697,
-   "slug": "will-the-uks-2026-inflation-be-between-3pt5-and-3pt9",
-   "target": 0.8385,
-   "theme": "us economy",
-   "title": "Will the UK\u2019s 2026 inflation be between 3.5% and 3.9%?"
-  }
- ],
- "panic_fade_10c": [
-  {
-   "days": 21.0,
-   "drop": 0.1415,
-   "fee_rate": 0.01,
-   "liquidity": 11586,
-   "outcome": "No",
-   "price": 0.697,
-   "slug": "will-the-uks-2026-inflation-be-between-3pt5-and-3pt9",
-   "target": 0.8385,
-   "theme": "us economy",
-   "title": "Will the UK\u2019s 2026 inflation be between 3.5% and 3.9%?"
-  },
-  {
-   "days": 32.0,
-   "drop": 0.19,
-   "fee_rate": 0.0,
-   "liquidity": 66742,
-   "outcome": "Yes",
-   "price": 0.605,
-   "slug": "israel-x-iran-ceasefire-continues-through-january-31-2027",
-   "target": 0.795,
-   "theme": "middle east",
-   "title": "Israel x Iran ceasefire continues through January 31, 2027?"
-  }
- ],
- "panic_fade_4c": [
-  {
-   "days": 21.0,
-   "drop": 0.1415,
-   "fee_rate": 0.01,
-   "liquidity": 11586,
-   "outcome": "No",
-   "price": 0.697,
-   "slug": "will-the-uks-2026-inflation-be-between-3pt5-and-3pt9",
-   "target": 0.8385,
-   "theme": "us economy",
-   "title": "Will the UK\u2019s 2026 inflation be between 3.5% and 3.9%?"
-  },
-  {
-   "days": 60.0,
-   "drop": 0.042,
+   "days": 9.8,
    "fee_rate": 0.05,
-   "liquidity": 27902,
+   "liquidity": 6186,
    "outcome": "No",
-   "price": 0.7895,
-   "slug": "will-josh-allen-win-the-2026-nfl-mvp",
-   "target": 0.8315,
+   "price": 0.951,
+   "slug": "will-the-detroit-lions-be-the-nfc-1-seed-for-the-2027-nfl-playoffs",
    "theme": null,
-   "title": "Will Josh Allen win the 2026 NFL MVP?"
+   "title": "Will the Detroit Lions be the NFC #1 seed for the 2027 NFL Playoffs?"
   }
  ],
+ "panic_fade": [],
+ "panic_fade_10c": [],
+ "panic_fade_4c": [],
  "screener": [
   {
-   "days": 28.0,
+   "days": 27.0,
    "fee_rate": 0.01,
-   "liquidity": 1149428,
+   "liquidity": 1092226,
    "outcome": "No",
-   "price": 0.885,
+   "price": 0.92,
    "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
    "theme": "us economy",
    "title": "Will there be no change in Fed interest rates after the January 2027 meeting?"
   },
   {
-   "days": 60.0,
+   "days": 89.9,
+   "fee_rate": 0.0,
+   "liquidity": 241760,
+   "outcome": "No",
+   "price": 0.905,
+   "slug": "russia-x-ukraine-ceasefire-by-march-31-2027",
+   "theme": "russia-ukraine",
+   "title": "Russia x Ukraine ceasefire by March 31, 2027?"
+  },
+  {
+   "days": 89.9,
+   "fee_rate": 0.0,
+   "liquidity": 241697,
+   "outcome": "No",
+   "price": 0.9365,
+   "slug": "will-the-iranian-regime-fall-by-march-31-2027",
+   "theme": "middle east",
+   "title": "Will the Iranian regime fall by March 31, 2027?"
+  },
+  {
+   "days": 89.9,
+   "fee_rate": 0.05,
+   "liquidity": 216213,
+   "outcome": "No",
+   "price": 0.865,
+   "slug": "jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
+   "theme": null,
+   "title": "Jensen Huang announced resignation or removal again by March 31, 2027?"
+  },
+  {
+   "days": 31.0,
+   "fee_rate": 0.0,
+   "liquidity": 205548,
+   "outcome": "No",
+   "price": 0.948,
+   "slug": "cuban-regime-falls-by-january-31-2027",
+   "theme": null,
+   "title": "Cuban regime falls by January 31, 2027?"
+  },
+  {
+   "days": 89.9,
+   "fee_rate": 0.05,
+   "liquidity": 205526,
+   "outcome": "No",
+   "price": 0.9285,
+   "slug": "will-the-kansas-city-chiefs-win-the-2027-nfl-league-championship",
+   "theme": null,
+   "title": "Will the Kansas City Chiefs win the 2027 NFL league championship?"
+  },
+  {
+   "days": 59.0,
    "fee_rate": 0.01,
-   "liquidity": 195975,
+   "liquidity": 189637,
    "outcome": "No",
    "price": 0.815,
    "slug": "howard-lutnick-out-as-secretary-of-commerce-by-february-28-2027",
@@ -2172,49 +1908,49 @@
    "title": "Howard Lutnick out as Secretary of Commerce by February 28, 2027?"
   },
   {
-   "days": 32.0,
-   "fee_rate": 0.01,
-   "liquidity": 168134,
+   "days": 89.9,
+   "fee_rate": 0.05,
+   "liquidity": 169448,
    "outcome": "No",
-   "price": 0.9,
-   "slug": "howard-lutnick-out-as-secretary-of-commerce-by-january-31-2027",
+   "price": 0.8,
+   "slug": "will-jacksonville-jaguars-win-the-2027-nfl-afc-championship-539",
    "theme": null,
-   "title": "Howard Lutnick out as Secretary of Commerce by January 31, 2027?"
+   "title": "Will Jacksonville Jaguars win the 2027 NFL AFC Championship?"
   },
   {
-   "days": 32.0,
+   "days": 31.0,
    "fee_rate": 0.0,
-   "liquidity": 157899,
+   "liquidity": 153155,
    "outcome": "No",
-   "price": 0.885,
+   "price": 0.905,
    "slug": "us-announces-end-of-iranian-blockade-by-january-31-2027",
    "theme": "middle east",
    "title": "US announces end of Iranian blockade by January 31, 2027?"
   },
   {
-   "days": 60.0,
-   "fee_rate": 0.0,
-   "liquidity": 135489,
-   "outcome": "No",
-   "price": 0.815,
-   "slug": "us-announces-end-of-iranian-blockade-by-february-28-2027",
-   "theme": "middle east",
-   "title": "US announces end of Iranian blockade by February 28, 2027?"
-  },
-  {
-   "days": 27.8,
+   "days": 26.8,
    "fee_rate": 0.01,
-   "liquidity": 132710,
+   "liquidity": 119299,
    "outcome": "No",
-   "price": 0.885,
+   "price": 0.915,
    "slug": "will-the-fed-pausehikepause-in-the-next-three-decisions-octdecjan",
    "theme": "us economy",
    "title": "Will the Fed Pause-Hike-Pause in the next three decisions (Oct-Dec-Jan)?"
   },
   {
-   "days": 32.0,
+   "days": 31.0,
+   "fee_rate": 0.01,
+   "liquidity": 113435,
+   "outcome": "No",
+   "price": 0.925,
+   "slug": "howard-lutnick-out-as-secretary-of-commerce-by-january-31-2027",
+   "theme": null,
+   "title": "Howard Lutnick out as Secretary of Commerce by January 31, 2027?"
+  },
+  {
+   "days": 31.0,
    "fee_rate": 0.0,
-   "liquidity": 115890,
+   "liquidity": 111562,
    "outcome": "No",
    "price": 0.905,
    "slug": "b300-average-rental-price-in-january-2027-above-11pt00",
@@ -2222,59 +1958,79 @@
    "title": "Will the average Ornn B300 rental price in January 2027 be above $11.00?"
   },
   {
-   "days": 17.0,
+   "days": 89.9,
    "fee_rate": 0.05,
-   "liquidity": 84402,
+   "liquidity": 111015,
    "outcome": "No",
-   "price": 0.895,
-   "slug": "will-peter-obi-win-the-2027-nigerian-presidential-election-20260602163030948",
+   "price": 0.935,
+   "slug": "will-crude-oil-reach-a-new-all-time-high-by-march-31-2027",
+   "theme": null,
+   "title": "Will Crude Oil reach a new all-time high by March 31, 2027?"
+  },
+  {
+   "days": 89.9,
+   "fee_rate": 0.0,
+   "liquidity": 103939,
+   "outcome": "No",
+   "price": 0.919,
+   "slug": "ex-cuba-leader-raul-castro-in-us-custody-by-march-31-2027",
+   "theme": null,
+   "title": "Ex-Cuba leader Raul Castro in US custody by March 31, 2027?"
+  },
+  {
+   "days": 89.9,
+   "fee_rate": 0.05,
+   "liquidity": 101262,
+   "outcome": "No",
+   "price": 0.9265,
+   "slug": "will-the-seattle-seahawks-win-the-2027-nfl-league-championship",
+   "theme": null,
+   "title": "Will the Seattle Seahawks win the 2027 NFL league championship?"
+  },
+  {
+   "days": 31.0,
+   "fee_rate": 0.0,
+   "liquidity": 98023,
+   "outcome": "No",
+   "price": 0.9135,
+   "slug": "iran-leadership-change-by-january-31-2027",
+   "theme": "middle east",
+   "title": "Iran leadership change by January 31, 2027?"
+  },
+  {
+   "days": 89.9,
+   "fee_rate": 0.05,
+   "liquidity": 96874,
+   "outcome": "No",
+   "price": 0.907,
+   "slug": "will-the-chicago-bears-win-the-2027-nfl-league-championship",
+   "theme": null,
+   "title": "Will the Chicago Bears win the 2027 NFL league championship?"
+  },
+  {
+   "days": 89.5,
+   "fee_rate": 0.01,
+   "liquidity": 93199,
+   "outcome": "No",
+   "price": 0.842,
+   "slug": "marco-rubio-republican-nomination-odds-leader-on-march-31",
    "theme": "us politics",
-   "title": "Will Peter Obi win the 2027 Nigerian Presidential Election?"
+   "title": "Marco Rubio Republican nomination odds leader on March 31?"
   },
   {
-   "days": 32.0,
-   "fee_rate": 0.0,
-   "liquidity": 79800,
-   "outcome": "No",
-   "price": 0.855,
-   "slug": "miguel-diaz-canel-out-as-leader-of-cuba-by-january-31-2027",
-   "theme": null,
-   "title": "Miguel D\u00edaz-Canel out as leader of Cuba by January 31, 2027?"
-  },
-  {
-   "days": 73.8,
+   "days": 89.9,
    "fee_rate": 0.01,
-   "liquidity": 64796,
+   "liquidity": 87874,
    "outcome": "No",
-   "price": 0.945,
-   "slug": "will-la-bola-negra-win-best-picture-at-the-99th-academy-awards-20260727174029860",
+   "price": 0.943,
+   "slug": "friedrich-merz-out-as-chancellor-of-germany-before-march-31-2027",
    "theme": null,
-   "title": "Will La Bola Negra win Best Picture at the 99th Academy Awards?"
+   "title": "Friedrich Merz out as Chancellor of Germany before March 31, 2027?"
   },
   {
-   "days": 32.0,
-   "fee_rate": 0.01,
-   "liquidity": 58974,
-   "outcome": "No",
-   "price": 0.945,
-   "slug": "marco-rubio-out-as-secretary-of-state-by-january-31-2027",
-   "theme": null,
-   "title": "Marco Rubio out as Secretary of State by January 31, 2027?"
-  },
-  {
-   "days": 24.8,
-   "fee_rate": 0.05,
-   "liquidity": 58468,
-   "outcome": "No",
-   "price": 0.9435,
-   "slug": "will-carolina-panthers-win-the-2027-nfl-nfc-championship-793",
-   "theme": null,
-   "title": "Will Carolina Panthers win the 2027 NFL NFC Championship?"
-  },
-  {
-   "days": 60.0,
+   "days": 59.0,
    "fee_rate": 0.0,
-   "liquidity": 57478,
+   "liquidity": 81852,
    "outcome": "No",
    "price": 0.875,
    "slug": "b200-average-rental-price-in-february-2027-above-9pt50",
@@ -2282,236 +2038,166 @@
    "title": "Will the average Ornn B200 rental price in February 2027 be above $9.50?"
   },
   {
-   "days": 60.0,
+   "days": 89.9,
    "fee_rate": 0.01,
-   "liquidity": 55711,
+   "liquidity": 81747,
    "outcome": "No",
-   "price": 0.88,
-   "slug": "marco-rubio-out-as-secretary-of-state-by-february-28-2027",
-   "theme": null,
-   "title": "Marco Rubio out as Secretary of State by February 28, 2027?"
-  },
-  {
-   "days": 24.8,
-   "fee_rate": 0.05,
-   "liquidity": 51980,
-   "outcome": "No",
-   "price": 0.9065,
-   "slug": "will-detroit-lions-win-the-2027-nfl-nfc-championship-721",
-   "theme": null,
-   "title": "Will Detroit Lions win the 2027 NFL NFC Championship?"
-  },
-  {
-   "days": 24.8,
-   "fee_rate": 0.05,
-   "liquidity": 48291,
-   "outcome": "No",
-   "price": 0.835,
-   "slug": "will-chicago-bears-win-the-2027-nfl-nfc-championship-449",
-   "theme": null,
-   "title": "Will Chicago Bears win the 2027 NFL NFC Championship?"
-  },
-  {
-   "days": 60.0,
-   "fee_rate": 0.0,
-   "liquidity": 46050,
-   "outcome": "No",
-   "price": 0.835,
-   "slug": "b200-average-rental-price-in-february-2027-above-9pt00",
-   "theme": null,
-   "title": "Will the average Ornn B200 rental price in February 2027 be above $9.00?"
-  },
-  {
-   "days": 16.0,
-   "fee_rate": 0.0,
-   "liquidity": 44347,
-   "outcome": "No",
-   "price": 0.94,
-   "slug": "us-x-iran-effective-ceasefire-continues-through-january-15-2027-20261130",
+   "price": 0.935,
+   "slug": "strait-of-hormuz-traffic-returns-to-normal-by-march-31-2027",
    "theme": "middle east",
-   "title": "US x Iran effective ceasefire continues through January 15, 2027?"
+   "title": "Strait of Hormuz traffic returns to normal by March 31, 2027?"
   },
   {
-   "days": 32.0,
-   "fee_rate": 0.0,
-   "liquidity": 42358,
-   "outcome": "No",
-   "price": 0.835,
-   "slug": "b300-average-rental-price-in-january-2027-above-10pt50",
-   "theme": null,
-   "title": "Will the average Ornn B300 rental price in January 2027 be above $10.50?"
-  },
-  {
-   "days": 31.8,
+   "days": 89.9,
    "fee_rate": 0.05,
-   "liquidity": 41400,
+   "liquidity": 73554,
    "outcome": "No",
-   "price": 0.947,
-   "slug": "will-novak-djokovic-win-the-2027-australian-open",
+   "price": 0.9175,
+   "slug": "will-the-jacksonville-jaguars-win-the-2027-nfl-league-championship",
    "theme": null,
-   "title": "Will Novak Djokovic win the 2027 Australian Open?"
+   "title": "Will the Jacksonville Jaguars win the 2027 NFL league championship?"
   },
   {
-   "days": 24.8,
+   "days": 89.9,
    "fee_rate": 0.05,
-   "liquidity": 40167,
+   "liquidity": 65621,
    "outcome": "No",
-   "price": 0.9495,
-   "slug": "will-minnesota-vikings-win-the-2027-nfl-nfc-championship-884",
+   "price": 0.9,
+   "slug": "will-denver-broncos-win-the-2027-nfl-afc-championship-938",
    "theme": null,
-   "title": "Will Minnesota Vikings win the 2027 NFL NFC Championship?"
+   "title": "Will Denver Broncos win the 2027 NFL AFC Championship?"
   },
   {
-   "days": 60.0,
+   "days": 31.0,
    "fee_rate": 0.0,
-   "liquidity": 39546,
+   "liquidity": 64228,
    "outcome": "No",
    "price": 0.895,
-   "slug": "b300-average-rental-price-in-february-2027-above-12pt00",
+   "slug": "miguel-diaz-canel-out-as-leader-of-cuba-by-january-31-2027",
    "theme": null,
-   "title": "Will the average Ornn B300 rental price in February 2027 be above $12.00?"
+   "title": "Miguel D\u00edaz-Canel out as leader of Cuba by January 31, 2027?"
   },
   {
-   "days": 25.8,
-   "fee_rate": 0.05,
-   "liquidity": 35344,
+   "days": 89.9,
+   "fee_rate": 0.0,
+   "liquidity": 62755,
    "outcome": "No",
-   "price": 0.9005,
+   "price": 0.89,
+   "slug": "cuba-leader-miguel-diaz-canel-in-us-custody-by-march-31-2027",
+   "theme": null,
+   "title": "Cuba leader Miguel Diaz-Canel in US custody by March 31, 2027?"
+  },
+  {
+   "days": 24.8,
+   "fee_rate": 0.05,
+   "liquidity": 57954,
+   "outcome": "No",
+   "price": 0.8925,
+   "slug": "will-utah-utes-win-the-2027-cfp-national-championship",
+   "theme": null,
+   "title": "Will Utah Utes win the 2027 CFP National Championship?"
+  },
+  {
+   "days": 23.8,
+   "fee_rate": 0.05,
+   "liquidity": 56574,
+   "outcome": "No",
+   "price": 0.9455,
+   "slug": "will-carolina-panthers-win-the-2027-nfl-nfc-championship-793",
+   "theme": null,
+   "title": "Will Carolina Panthers win the 2027 NFL NFC Championship?"
+  },
+  {
+   "days": 59.0,
+   "fee_rate": 0.0,
+   "liquidity": 55533,
+   "outcome": "No",
+   "price": 0.815,
+   "slug": "us-announces-end-of-iranian-blockade-by-february-28-2027",
+   "theme": "middle east",
+   "title": "US announces end of Iranian blockade by February 28, 2027?"
+  },
+  {
+   "days": 24.8,
+   "fee_rate": 0.05,
+   "liquidity": 55390,
+   "outcome": "No",
+   "price": 0.9015,
    "slug": "will-texas-longhorns-win-the-2027-cfp-national-championship",
    "theme": null,
    "title": "Will Texas Longhorns win the 2027 CFP National Championship?"
   },
   {
-   "days": 32.0,
-   "fee_rate": 0.0,
-   "liquidity": 34531,
+   "days": 89.9,
+   "fee_rate": 0.01,
+   "liquidity": 50136,
    "outcome": "No",
-   "price": 0.815,
-   "slug": "h200-average-rental-price-in-january-2027-above-5pt50",
+   "price": 0.9495,
+   "slug": "bitcoin-quantum-resistant-upgrade-activated-by-march-31-2027",
    "theme": null,
-   "title": "Will the average Ornn H200 rental price in January 2027 be above $5.50?"
-  },
-  {
-   "days": 32.0,
-   "fee_rate": 0.0,
-   "liquidity": 34267,
-   "outcome": "No",
-   "price": 0.94,
-   "slug": "us-iran-hormuz-agreement-by-january-31-2027",
-   "theme": "middle east",
-   "title": "US-Iran Hormuz Agreement by January 31, 2027?"
-  },
-  {
-   "days": 60.0,
-   "fee_rate": 0.05,
-   "liquidity": 33485,
-   "outcome": "No",
-   "price": 0.872,
-   "slug": "will-jaxson-smith-njigba-win-the-2026-nfl-mvp",
-   "theme": null,
-   "title": "Will Jaxson Smith-Njigba win the 2026 NFL MVP?"
-  },
-  {
-   "days": 60.0,
-   "fee_rate": 0.05,
-   "liquidity": 33324,
-   "outcome": "No",
-   "price": 0.9435,
-   "slug": "tesla-and-spacex-merger-officially-announced-by-february-28-2027",
-   "theme": null,
-   "title": "Tesla and SpaceX merger officially announced by February 28, 2027?"
-  },
-  {
-   "days": 32.0,
-   "fee_rate": 0.0,
-   "liquidity": 33103,
-   "outcome": "No",
-   "price": 0.825,
-   "slug": "b200-average-rental-price-in-january-2027-above-8pt50",
-   "theme": null,
-   "title": "Will the average Ornn B200 rental price in January 2027 be above $8.50?"
-  },
-  {
-   "days": 32.0,
-   "fee_rate": 0.0,
-   "liquidity": 30924,
-   "outcome": "No",
-   "price": 0.905,
-   "slug": "b200-average-rental-price-in-january-2027-above-9pt00",
-   "theme": null,
-   "title": "Will the average Ornn B200 rental price in January 2027 be above $9.00?"
-  },
-  {
-   "days": 25.8,
-   "fee_rate": 0.05,
-   "liquidity": 29721,
-   "outcome": "No",
-   "price": 0.902,
-   "slug": "will-utah-utes-win-the-2027-cfp-national-championship",
-   "theme": null,
-   "title": "Will Utah Utes win the 2027 CFP National Championship?"
+   "title": "Bitcoin quantum-resistant upgrade activated by March 31, 2027?"
   }
  ],
  "yes_fav_85_95": [
   {
-   "days": 28.0,
+   "days": 27.0,
    "fee_rate": 0.01,
-   "liquidity": 1394041,
+   "liquidity": 1537005,
    "outcome": "Yes",
-   "price": 0.885,
+   "price": 0.905,
    "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
    "theme": "us economy",
    "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?"
   },
   {
-   "days": 27.8,
+   "days": 26.8,
    "fee_rate": 0.01,
-   "liquidity": 129391,
+   "liquidity": 96667,
    "outcome": "Yes",
-   "price": 0.8795,
+   "price": 0.904,
    "slug": "will-the-fed-pausehikehike-in-the-next-three-decisions-octdecjan",
    "theme": "us economy",
    "title": "Will the Fed Pause-Hike-Hike in the next three decisions (Oct-Dec-Jan)?"
   },
   {
-   "days": 17.0,
+   "days": 16.0,
    "fee_rate": 0.05,
-   "liquidity": 88245,
+   "liquidity": 86248,
    "outcome": "Yes",
-   "price": 0.855,
+   "price": 0.86,
    "slug": "will-bola-tinubu-win-the-2027-nigerian-presidential-election-20260602163030949",
    "theme": "us politics",
    "title": "Will Bola Tinubu win the 2027 Nigerian Presidential Election?"
   },
   {
+   "days": 10.0,
+   "fee_rate": 0.01,
+   "liquidity": 12585,
+   "outcome": "Yes",
+   "price": 0.879,
+   "slug": "will-argentinas-annual-inflation-in-2026-be-between-30-and-34pt9",
+   "theme": "us economy",
+   "title": "Will Argentina\u2019s annual inflation in 2026 be between 30% and 34.9%?"
+  },
+  {
    "days": 6.5,
    "fee_rate": 0.01,
-   "liquidity": 17128,
+   "liquidity": 12515,
    "outcome": "Yes",
-   "price": 0.89,
-   "slug": "ethereum-above-1500-on-january-6-2027",
+   "price": 0.93,
+   "slug": "ethereum-above-1400-on-january-7-2027",
    "theme": null,
-   "title": "Will the price of Ethereum be above $1,500 on January 6?"
+   "title": "Will the price of Ethereum be above $1,400 on January 7?"
   },
   {
    "days": 5.5,
    "fee_rate": 0.01,
-   "liquidity": 17028,
+   "liquidity": 11349,
    "outcome": "Yes",
-   "price": 0.91,
-   "slug": "ethereum-above-1500-on-january-5-2027",
+   "price": 0.939,
+   "slug": "ethereum-above-1400-on-january-6-2027",
    "theme": null,
-   "title": "Will the price of Ethereum be above $1,500 on January 5?"
-  },
-  {
-   "days": 5.5,
-   "fee_rate": 0.01,
-   "liquidity": 10585,
-   "outcome": "Yes",
-   "price": 0.905,
-   "slug": "solana-above-55-on-january-5-2027",
-   "theme": null,
-   "title": "Will the price of Solana be above $55 on January 5?"
+   "title": "Will the price of Ethereum be above $1,400 on January 6?"
   }
  ]
 }
