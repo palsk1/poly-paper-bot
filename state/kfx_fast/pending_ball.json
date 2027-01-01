@@ -1,28 +1,15 @@
 {
  "bids": 38,
  "filled": {},
- "games": {},
- "last_look": "2027-01-01T19:54:14Z",
- "nobody_sold": 17,
- "open": {
-  "KXNCAAWBGAME-27JAN01MRSTCAN-CAN@1798833234": {
-   "ask": 0.98,
-   "bid": 0.97,
-   "event": "KXNCAAWBGAME-27JAN01MRSTCAN",
-   "expires": "2027-01-01T19:54:57Z",
-   "front": false,
-   "kind": "KXNCAAWBGAME",
-   "lead": 4,
-   "minutes_left": 0.08,
-   "outcome": "Canisius",
-   "placed": "2027-01-01T19:53:57Z",
-   "price": 0.97,
-   "queue": 957.51,
-   "series": "KXNCAAWBGAME",
-   "side": "yes",
+ "games": {
+  "KXNCAAWBGAME-27JAN01MRSTCAN": {
+   "rs": {},
+   "t": 1798833593.0088782,
    "ticker": "KXNCAAWBGAME-27JAN01MRSTCAN-CAN",
-   "title": "Canisius wins (Canisius)",
-   "z": 3.65
+   "used": 0.0
   }
- }
+ },
+ "last_look": "2027-01-01T20:14:32Z",
+ "nobody_sold": 18,
+ "open": {}
 }
