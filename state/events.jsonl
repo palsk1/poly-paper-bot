@@ -189526,3 +189526,4 @@
 {"filled": 6.0, "pnl": 0.012, "price": 0.998, "side": "no", "through": false, "ticker": "KXBNB15M-26DEC312345-45", "track": "kc_filter_reference", "ts": "2027-01-01T04:47:00Z", "type": "kmaker_fill"}
 {"pnl": 0.7, "price": 0.93, "shares": 10.0, "side": "no", "ticker": "KXNFLRSHYDS-26DEC31BALCIN-BALJHILL43-90", "track": "kalshi_patient", "ts": "2027-01-01T04:47:02Z", "type": "kpatient_result"}
 {"pnl": 0.8, "price": 0.92, "shares": 10.0, "side": "no", "ticker": "KXNFLTDPROT-26DEC31BALCIN-BALJCUEVAS85-1", "track": "kalshi_patient", "ts": "2027-01-01T04:47:02Z", "type": "kpatient_result"}
+{"filled": 10.0, "price": 0.96, "side": "no", "through": true, "ticker": "KXNCAAF1HFT-27JAN01TEXWAKE-TIETEX", "track": "kalshi_patient", "ts": "2027-01-01T04:52:16Z", "type": "kpatient_fill"}
