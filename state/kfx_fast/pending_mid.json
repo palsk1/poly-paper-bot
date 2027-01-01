@@ -1,7 +1,7 @@
 {
- "last_look": "2027-01-01T18:44:11Z",
- "last_window": "2027-01-01T18:45:00Z",
- "looks": 77795,
+ "last_look": "2027-01-01T18:59:28Z",
+ "last_window": "2027-01-01T19:00:00Z",
+ "looks": 77820,
  "orders": {
   "KXBNB15M-27JAN011115-15": {
    "ask": 0.977,
@@ -129,26 +129,26 @@
    "ticker": "KXBNB15M-27JAN011315-15",
    "title": "BNB price up in next 15 mins? (Target Price: $464.94)"
   },
-  "KXBTC15M-27JAN011100-00": {
-   "ask": 0.999,
-   "bid": 0.998,
-   "close": "2027-01-01T16:00:00Z",
-   "cost": 9.98,
+  "KXBNB15M-27JAN011400-00": {
+   "ask": 0.996,
+   "bid": 0.995,
+   "close": "2027-01-01T19:00:00Z",
+   "cost": 9.95,
    "fast": true,
    "front": false,
-   "minutes_left": 1.68,
-   "outcome": "yes",
-   "placed": "2027-01-01T15:58:23Z",
-   "price": 0.998,
-   "queue": 219112.6,
-   "series": "KXBTC15M",
+   "minutes_left": 1.66,
+   "outcome": "no",
+   "placed": "2027-01-01T18:58:27Z",
+   "price": 0.995,
+   "queue": 1498.0,
+   "series": "KXBNB15M",
    "shares": 10,
-   "side": "yes",
+   "side": "no",
    "spot_z": null,
-   "spot_z_usd": 2.46,
-   "strike": 48945.77,
-   "ticker": "KXBTC15M-27JAN011100-00",
-   "title": "BTC price up in next 15 mins? (Target Price: $48,945.77)"
+   "spot_z_usd": 1.98,
+   "strike": 463.77,
+   "ticker": "KXBNB15M-27JAN011400-00",
+   "title": "BNB price up in next 15 mins? (Target Price: $463.77)"
   },
   "KXBTC15M-27JAN011115-15": {
    "ask": 0.996,
@@ -779,6 +779,27 @@
    "strike": 73.1178,
    "ticker": "KXHYPE15M-27JAN011345-45",
    "title": "HYPE price up in next 15 mins? (Target Price: $73.1178)"
+  },
+  "KXHYPE15M-27JAN011400-00": {
+   "ask": 0.995,
+   "bid": 0.994,
+   "close": "2027-01-01T19:00:00Z",
+   "cost": 9.94,
+   "fast": true,
+   "front": false,
+   "minutes_left": 2.94,
+   "outcome": "no",
+   "placed": "2027-01-01T18:57:15Z",
+   "price": 0.994,
+   "queue": 558.5,
+   "series": "KXHYPE15M",
+   "shares": 10,
+   "side": "no",
+   "spot_z": null,
+   "spot_z_usd": 2.25,
+   "strike": 73.2042,
+   "ticker": "KXHYPE15M-27JAN011400-00",
+   "title": "HYPE price up in next 15 mins? (Target Price: $73.2042)"
   },
   "KXSOL15M-27JAN011115-15": {
    "ask": 0.986,
