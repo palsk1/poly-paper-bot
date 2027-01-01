@@ -189059,3 +189059,20 @@
 {"filled": 10.0, "price": 0.97, "side": "yes", "through": true, "ticker": "KXLOWTNYC-26DEC31-B32.5", "track": "kalshi_patient", "ts": "2027-01-01T01:52:35Z", "type": "kpatient_fill"}
 {"filled": 1.34, "price": 0.94, "side": "no", "through": true, "ticker": "KXPJMAEPDAYW-25DEC26-T35", "track": "kalshi_patient", "ts": "2027-01-01T01:52:36Z", "type": "kpatient_fill"}
 {"pnl": 0.73, "price": 0.97, "shares": 25.0, "side": "yes", "ticker": "KXNCAAMBGAME-26DEC31CHARFAU-FAU", "track": "kball_late", "ts": "2027-01-01T01:52:38Z", "type": "kpatient_result"}
+{"fee": 0.0, "outcome": "Yes", "price": 0.973, "shares": 5, "title": "Will the Ornn H100 Index be between $2.50 and $2.75 on December 31, 2026?", "token": "19324784984333571870492676425802435751542386399210421886927812416646196795430", "track": "endgame_sell98", "ts": "2027-01-01T01:57:46Z", "type": "paper_buy"}
+{"minutes_left": 2.09, "price": 0.967, "queue": 769.72, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC312100-00", "track": "kc_maker", "ts": "2027-01-01T01:57:55Z", "type": "kmaker_order"}
+{"minutes_left": 2.09, "price": 0.967, "queue": 769.72, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC312100-00", "track": "kc_maker_safe", "ts": "2027-01-01T01:57:56Z", "type": "kmaker_order"}
+{"minutes_left": 2.09, "price": 0.967, "queue": 769.72, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC312100-00", "track": "kc_maker_mid", "ts": "2027-01-01T01:57:56Z", "type": "kmaker_order"}
+{"minutes_left": 2.09, "price": 0.967, "queue": 769.72, "shares": 1, "side": "yes", "ticker": "KXBTC15M-26DEC312100-00", "track": "kc_maker_pct", "ts": "2027-01-01T01:57:56Z", "type": "kmaker_order"}
+{"minutes_left": 2.09, "price": 0.967, "queue": 769.72, "shares": 10, "side": "yes", "ticker": "KXBTC15M-26DEC312100-00", "track": "kc_maker_safe_kprice", "ts": "2027-01-01T01:57:56Z", "type": "kmaker_order"}
+{"minutes_left": 2.09, "price": 0.963, "queue": 45.0, "shares": 10, "side": "yes", "ticker": "KXDOGE15M-26DEC312100-00", "track": "kc_maker", "ts": "2027-01-01T01:57:56Z", "type": "kmaker_order"}
+{"minutes_left": 2.09, "price": 0.963, "queue": 45.0, "shares": 10, "side": "yes", "ticker": "KXDOGE15M-26DEC312100-00", "track": "kc_maker_safe", "ts": "2027-01-01T01:57:57Z", "type": "kmaker_order"}
+{"minutes_left": 2.09, "price": 0.963, "queue": 45.0, "shares": 1, "side": "yes", "ticker": "KXDOGE15M-26DEC312100-00", "track": "kc_maker_pct", "ts": "2027-01-01T01:57:57Z", "type": "kmaker_order"}
+{"minutes_left": 2.09, "price": 0.998, "queue": 11841.39, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC312100-00", "track": "kc_maker", "ts": "2027-01-01T01:57:57Z", "type": "kmaker_order"}
+{"minutes_left": 2.09, "price": 0.998, "queue": 11841.39, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC312100-00", "track": "kc_maker_safe", "ts": "2027-01-01T01:57:58Z", "type": "kmaker_order"}
+{"minutes_left": 2.09, "price": 0.998, "queue": 11841.39, "shares": 1, "side": "yes", "ticker": "KXETH15M-26DEC312100-00", "track": "kc_maker_pct", "ts": "2027-01-01T01:57:58Z", "type": "kmaker_order"}
+{"minutes_left": 2.09, "price": 0.998, "queue": 11841.39, "shares": 10, "side": "yes", "ticker": "KXETH15M-26DEC312100-00", "track": "kc_maker_safe_kprice", "ts": "2027-01-01T01:57:58Z", "type": "kmaker_order"}
+{"minutes_left": 2.09, "price": 0.989, "queue": 140.0, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC312100-00", "track": "kc_maker", "ts": "2027-01-01T01:57:59Z", "type": "kmaker_order"}
+{"minutes_left": 2.09, "price": 0.989, "queue": 140.0, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC312100-00", "track": "kc_maker_safe", "ts": "2027-01-01T01:57:59Z", "type": "kmaker_order"}
+{"minutes_left": 2.09, "price": 0.989, "queue": 140.0, "shares": 10, "side": "yes", "ticker": "KXSOL15M-26DEC312100-00", "track": "kc_maker_mid", "ts": "2027-01-01T01:57:59Z", "type": "kmaker_order"}
+{"minutes_left": 2.09, "price": 0.989, "queue": 140.0, "shares": 1, "side": "yes", "ticker": "KXSOL15M-26DEC312100-00", "track": "kc_maker_pct", "ts": "2027-01-01T01:57:59Z", "type": "kmaker_order"}
