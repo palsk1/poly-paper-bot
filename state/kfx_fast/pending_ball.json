@@ -33,39 +33,6 @@
    "ticker": "KXNCAAMBGAME-26DEC31CHARFAU-FAU",
    "title": "Florida Atlantic wins (Florida Atlantic)",
    "z": 3.27
-  },
-  "KXNCAAMBGAME-26DEC31WKUKENN-WKU@1798764981": {
-   "ask": 0.98,
-   "bid": 0.97,
-   "close": "2027-01-01T01:07:24Z",
-   "cost": 24.27,
-   "entry_fee": 0.02,
-   "event": "KXNCAAMBGAME-26DEC31WKUKENN",
-   "expires": "2027-01-01T00:57:24Z",
-   "filled": 25.0,
-   "filled_at": "2027-01-01T00:57:41Z",
-   "front": false,
-   "kind": "KXNCAAMBGAME",
-   "lead": 7,
-   "minutes_left": 0.98,
-   "outcome": "Western Kentucky",
-   "placed": "2027-01-01T00:56:24Z",
-   "price": 0.97,
-   "queue": 1575.22,
-   "rs_fill": {
-    "10": 10.3093,
-    "100": 103.0928,
-    "25": 25.7732,
-    "50": 51.5464
-   },
-   "series": "KXNCAAMBGAME",
-   "shares": 25.0,
-   "side": "yes",
-   "tape_complete": true,
-   "through": true,
-   "ticker": "KXNCAAMBGAME-26DEC31WKUKENN-WKU",
-   "title": "Western Kentucky wins (Western Kentucky)",
-   "z": 3.6
   }
  },
  "games": {
@@ -79,20 +46,9 @@
    "t": 1798765681.3487532,
    "ticker": "KXNCAAMBGAME-26DEC31CHARFAU-FAU",
    "used": 24.25
-  },
-  "KXNCAAMBGAME-26DEC31WKUKENN": {
-   "rs": {
-    "10": 10.0,
-    "100": 100.0,
-    "25": 25.0,
-    "50": 50.0
-   },
-   "t": 1798765061.3486466,
-   "ticker": "KXNCAAMBGAME-26DEC31WKUKENN-WKU",
-   "used": 24.25
   }
  },
- "last_look": "2027-01-01T12:44:28Z",
+ "last_look": "2027-01-01T12:59:18Z",
  "nobody_sold": 17,
  "open": {}
 }
