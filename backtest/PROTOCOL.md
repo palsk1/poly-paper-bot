@@ -113,6 +113,8 @@ Written before the first live bet (`khouse.py`, `backtest/khouse.md`). The histo
 - **Anything else:** not proven, keep it on paper.
 - A pass still leaves a tiny real-money test (paper can't see other robots stepping in front of our order) and
   Jan's check that he may trade on Kalshi from Sweden.
+- **Result (read once, 1 Jan 2027): FAILED.** 2,402 finished bets on 1,058 events, -$0.62 per $100 at $25 a bet, luck range
+  -$1.55 to +$0.31. Not proven, stays on paper.
 
 ## 5e. Proposed live test: postcount_no (written 2026-11-12, NOT locked: waiting for Jan's OK)
 
