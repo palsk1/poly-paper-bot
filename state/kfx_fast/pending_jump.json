@@ -1,7 +1,7 @@
 {
- "last_look": "2027-01-01T08:29:37Z",
- "last_window": "2027-01-01T08:30:00Z",
- "looks": 19543,
+ "last_look": "2027-01-01T08:44:02Z",
+ "last_window": "2027-01-01T08:45:00Z",
+ "looks": 19568,
  "orders": {
   "KXBNB15M-27JAN010130-30": {
    "ask": 0.999,
@@ -288,28 +288,6 @@
    "strike": 0.046326,
    "ticker": "KXDOGE15M-27JAN010300-00",
    "title": "DOGE price up in next 15 mins? (Target Price: $0.0463262)"
-  },
-  "KXETH15M-27JAN010045-45": {
-   "ask": 0.996,
-   "bid": 0.995,
-   "close": "2027-01-01T05:45:00Z",
-   "cost": 9.95,
-   "fast": true,
-   "front": false,
-   "jump_z": 2.3,
-   "minutes_left": 2.41,
-   "outcome": "yes",
-   "placed": "2027-01-01T05:42:58Z",
-   "price": 0.995,
-   "queue": 1818.91,
-   "series": "KXETH15M",
-   "shares": 10,
-   "side": "yes",
-   "spot_z": 4.93,
-   "spot_z_usd": 2.3,
-   "strike": 1590.37,
-   "ticker": "KXETH15M-27JAN010045-45",
-   "title": "ETH price up in next 15 mins? (Target Price: $1,590.37)"
   },
   "KXETH15M-27JAN010115-15": {
    "ask": 0.994,
@@ -619,27 +597,27 @@
    "ticker": "KXSOL15M-27JAN010300-00",
    "title": "SOL price up in next 15 mins? (Target Price: $60.0478)"
   },
-  "KXXRP15M-27JAN010045-45": {
-   "ask": 0.992,
-   "bid": 0.991,
-   "close": "2027-01-01T05:45:00Z",
-   "cost": 9.91,
+  "KXSOL15M-27JAN010345-45": {
+   "ask": 0.997,
+   "bid": 0.996,
+   "close": "2027-01-01T08:45:00Z",
+   "cost": 9.96,
    "fast": true,
    "front": false,
-   "jump_z": 1.87,
-   "minutes_left": 3.07,
+   "jump_z": 2.63,
+   "minutes_left": 3.01,
    "outcome": "yes",
-   "placed": "2027-01-01T05:42:32Z",
-   "price": 0.991,
-   "queue": 82.0,
-   "series": "KXXRP15M",
+   "placed": "2027-01-01T08:42:08Z",
+   "price": 0.996,
+   "queue": 1274.18,
+   "series": "KXSOL15M",
    "shares": 10,
    "side": "yes",
-   "spot_z": 4.2,
-   "spot_z_usd": 1.87,
-   "strike": 0.7393,
-   "ticker": "KXXRP15M-27JAN010045-45",
-   "title": "XRP price up in next 15 mins? (Target Price: $0.7393)"
+   "spot_z": 4.47,
+   "spot_z_usd": 2.63,
+   "strike": 60.133,
+   "ticker": "KXSOL15M-27JAN010345-45",
+   "title": "SOL price up in next 15 mins? (Target Price: $60.1330)"
   },
   "KXXRP15M-27JAN010115-15": {
    "ask": 0.996,
