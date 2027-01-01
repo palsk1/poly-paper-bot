@@ -189037,3 +189037,16 @@
 {"filled": 10.0, "pnl": 0.1, "price": 0.99, "side": "no", "through": true, "ticker": "KXXRP15M-26DEC312030-30", "track": "kc_maker_safe_kprice", "ts": "2027-01-01T01:32:20Z", "type": "kmaker_fill"}
 {"player": "Jodie Burrage", "price": 0.64, "set1": "7-6", "set2_games": 0, "shares": 39, "ticker": "KXWTAMATCH-26DEC31BURDAY-BUR", "track": "tennis_set_w", "ts": "2027-01-01T01:32:23Z", "type": "ktennis_buy"}
 {"player": "Jodie Burrage", "price": 0.64, "set1": "7-6", "set2_games": 0, "shares": 39, "ticker": "KXWTAMATCH-26DEC31BURDAY-BUR", "track": "tennis_set", "ts": "2027-01-01T01:32:23Z", "type": "ktennis_buy"}
+{"outcome": "No", "pnl": 0.5947, "price": 1.0, "reason": "resolved", "title": "Will Elon Musk post 40-64 tweets from December 31 to January 2, 2027?", "token": "1179575737379463097706041213960392375383800505624173290803359828924941992193", "track": "postcount_no", "ts": "2027-01-01T01:35:45Z", "type": "paper_close"}
+{"fee": 0.0, "outcome": "No", "price": 0.964, "shares": 5, "title": "Next Russia-Ukraine senior diplomatic meeting by December 31, 2026?", "token": "59474591514363473106906618272670408137892599272308865115732202538465271725997", "track": "endgame_sell98", "ts": "2027-01-01T01:37:46Z", "type": "paper_buy"}
+{"cost": 4.5541, "title": "Will the price of Bitcoin be between $52,000 and $54,000 on January 5?", "token": "1297719857090812183696161042507480224006669668733277696757209099109578835713", "track": "crypto_no", "ts": "2027-01-01T01:44:50Z", "type": "skip_no_cash"}
+{"kind": "other", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXEDMHOME-27JAN05-T440", "track": "kalshi_patient", "ts": "2027-01-01T01:46:11Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXNFLSPREAD-27JAN03BUFMIA-MIA4", "track": "kalshi_patient", "ts": "2027-01-01T01:46:11Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXTRUMPAPPROVE-27JAN01-E37.7", "track": "kalshi_patient", "ts": "2027-01-01T01:46:11Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXBARRELS-26-14.00", "track": "kalshi_patient", "ts": "2027-01-01T01:46:11Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXNFLFIRSTTD-27JAN02WASJAC-JACBSTRANGE85", "track": "kalshi_patient", "ts": "2027-01-01T01:46:11Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.95, "shares": 10, "side": "yes", "ticker": "KXERCOTHOUW-25DEC26-T10", "track": "kalshi_patient", "ts": "2027-01-01T01:46:11Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXYTVIEWSHIGH-YE27JAN-7.5M", "track": "kalshi_patient", "ts": "2027-01-01T01:46:11Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXEPLSPREAD-27JAN02BRECRY-CRY2", "track": "kalshi_patient", "ts": "2027-01-01T01:46:11Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXRAINSEAM-26DEC-7", "track": "kalshi_patient", "ts": "2027-01-01T01:46:11Z", "type": "kpatient_order"}
+{"pnl": 0.73, "price": 0.97, "shares": 25.0, "side": "yes", "ticker": "KXNCAAMBGAME-26DEC31WKUKENN-WKU", "track": "kball_late", "ts": "2027-01-01T01:46:11Z", "type": "kpatient_result"}
