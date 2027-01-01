@@ -189441,3 +189441,18 @@
 {"filled": 1.0, "pnl": 0.021, "price": 0.979, "side": "no", "through": true, "ticker": "KXDOGE15M-26DEC312330-30", "track": "kc_maker_pct", "ts": "2027-01-01T04:32:56Z", "type": "kmaker_fill"}
 {"filled": 1.0, "pnl": 0.023, "price": 0.977, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC312330-30", "track": "kc_maker_pct", "ts": "2027-01-01T04:32:56Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.23, "price": 0.977, "side": "yes", "through": true, "ticker": "KXHYPE15M-26DEC312330-30", "track": "kc_maker_safe_kprice", "ts": "2027-01-01T04:32:56Z", "type": "kmaker_fill"}
+{"outcome": "No", "pnl": 0.095, "price": 0.99, "reason": "take profit (now 99c), book", "title": "Next Z.ai GLM (5.5+) released by December 31, 2026?", "token": "17747841475037383551442622340201840374251792960884786912136393317388503138882", "track": "endgame_sell98", "ts": "2027-01-01T04:35:41Z", "type": "paper_close"}
+{"outcome": "No", "pnl": -0.0021, "price": 0.979, "reason": "take profit (now 99c), book", "title": "Will Lana Del Rey release a new album by December 31?", "token": "45446399890635146732737368779780629418560588301661228846050327759578930993070", "track": "endgame_sell98", "ts": "2027-01-01T04:35:41Z", "type": "paper_close"}
+{"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXEFLCHAMPIONSHIPTOTAL-27JAN01DERBLA-6", "track": "kalshi_patient", "ts": "2027-01-01T04:37:54Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXLOWTDAL-27JAN01-B50.5", "track": "kalshi_patient", "ts": "2027-01-01T04:37:54Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXARTISTSTREAMSY-MICHAE26DEC31-40.0M", "track": "kalshi_patient", "ts": "2027-01-01T04:37:54Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.97, "shares": 10, "side": "yes", "ticker": "KXLOWTSAN-26DEC31-B59.5", "track": "kalshi_patient", "ts": "2027-01-01T04:37:54Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXENDORSEAOCSEN-27JAN01-CVHO", "track": "kalshi_patient", "ts": "2027-01-01T04:37:54Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.95, "shares": 10, "side": "yes", "ticker": "KXNCAAWBGAME-27JAN03BELEVAN-BEL", "track": "kalshi_patient", "ts": "2027-01-01T04:37:54Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXMCDSBIGMAC-27JAN02-T6.29", "track": "kalshi_patient", "ts": "2027-01-01T04:37:54Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXODIMATCH-27JAN030330ZIMIND-ZIM", "track": "kalshi_patient", "ts": "2027-01-01T04:37:54Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXNFL1HFT-27JAN03PHISF-TIESF", "track": "kalshi_patient", "ts": "2027-01-01T04:37:54Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXCHINADATACENTER-26AUG-27JAN01", "track": "kalshi_patient", "ts": "2027-01-01T04:37:54Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.95, "shares": 10, "side": "yes", "ticker": "KXMXCPICOREYOY-27JAN07-T3.5", "track": "kalshi_patient", "ts": "2027-01-01T04:37:54Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXNFLFIRSTTD-27JAN03NYGDAL-DALKTURPIN9", "track": "kalshi_patient", "ts": "2027-01-01T04:37:54Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXNBIGAME-27JAN021200OSESZO-OSE", "track": "kalshi_patient", "ts": "2027-01-01T04:37:54Z", "type": "kpatient_order"}
