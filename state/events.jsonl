@@ -189107,3 +189107,4 @@
 {"ask": 0.95, "price": 0.94, "shares": 26, "side": "no", "ticker": "KXAAAGASD-27JAN01-3.3400", "track": "pump_wait", "ts": "2027-01-01T02:02:41Z", "type": "kpump_order"}
 {"ask": 0.99, "price": 0.98, "shares": 25, "side": "yes", "ticker": "KXDIESELD-27JAN01-T4.850", "track": "pump_wait", "ts": "2027-01-01T02:02:41Z", "type": "kpump_order"}
 {"ask": 0.98, "price": 0.97, "shares": 25, "side": "no", "ticker": "KXDIESELD-27JAN01-T4.855", "track": "pump_wait", "ts": "2027-01-01T02:02:41Z", "type": "kpump_order"}
+{"filled": 10.0, "pnl": 0.1, "price": 0.99, "side": "yes", "through": true, "ticker": "KXTEMPNYCHS-26DEC3121-T33.99", "track": "kc_maker_temp", "ts": "2027-01-01T02:07:27Z", "type": "kmaker_fill"}
