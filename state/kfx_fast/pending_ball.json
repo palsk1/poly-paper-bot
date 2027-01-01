@@ -34,39 +34,6 @@
    "title": "Florida Atlantic wins (Florida Atlantic)",
    "z": 3.27
   },
-  "KXNCAAMBGAME-26DEC31MOSUSHSU-MOSU@1798755725": {
-   "ask": 0.97,
-   "bid": 0.96,
-   "close": "2026-12-31T22:33:08Z",
-   "cost": 24.98,
-   "entry_fee": 0.02,
-   "event": "KXNCAAMBGAME-26DEC31MOSUSHSU",
-   "expires": "2026-12-31T22:23:08Z",
-   "filled": 26.0,
-   "filled_at": "2026-12-31T22:23:25Z",
-   "front": false,
-   "kind": "KXNCAAMBGAME",
-   "lead": 9,
-   "minutes_left": 2.17,
-   "outcome": "Missouri St.",
-   "placed": "2026-12-31T22:22:08Z",
-   "price": 0.96,
-   "queue": 26281.55,
-   "rs_fill": {
-    "10": 10.4167,
-    "100": 104.1667,
-    "25": 26.0417,
-    "50": 52.0833
-   },
-   "series": "KXNCAAMBGAME",
-   "shares": 26.0,
-   "side": "yes",
-   "tape_complete": true,
-   "through": true,
-   "ticker": "KXNCAAMBGAME-26DEC31MOSUSHSU-MOSU",
-   "title": "Missouri St. wins (Missouri St.)",
-   "z": 3.31
-  },
   "KXNCAAMBGAME-26DEC31USAMRSH-USA@1798757855": {
    "ask": 0.95,
    "bid": 0.94,
@@ -152,17 +119,6 @@
    "ticker": "KXNCAAMBGAME-26DEC31FIUNMSU-FIU",
    "used": 0.0
   },
-  "KXNCAAMBGAME-26DEC31MOSUSHSU": {
-   "rs": {
-    "10": 10.0,
-    "100": 100.0,
-    "25": 25.0,
-    "50": 50.0
-   },
-   "t": 1798755805.4454799,
-   "ticker": "KXNCAAMBGAME-26DEC31MOSUSHSU-MOSU",
-   "used": 24.96
-  },
   "KXNCAAMBGAME-26DEC31USAMRSH": {
    "rs": {
     "10": 10.0,
@@ -186,7 +142,7 @@
    "used": 24.25
   }
  },
- "last_look": "2027-01-01T10:14:28Z",
+ "last_look": "2027-01-01T10:29:28Z",
  "nobody_sold": 17,
  "open": {}
 }
