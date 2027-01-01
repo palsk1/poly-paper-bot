@@ -1,7 +1,7 @@
 {
  "day": "2027-01-01",
- "digest": "sha256:7d67b976651a1ed4b9a94fe27e5bd943a86c91d98b31e62b005d3c54475efcd6",
- "latest": 1798818696982,
+ "digest": "sha256:b8dfc4f0668fa5fa7d56d6ef4c0655b12bf9ace56b0b8834d929281bf289b9dd",
+ "latest": 1798840482636,
  "rows": {
   "ML": {
    "buys": 4,
@@ -15,21 +15,21 @@
    "cost": 6.75,
    "net": 3.25,
    "pending": 0,
-   "signals": 9
+   "signals": 10
   },
   "down": {
    "buys": 6,
    "cost": 44.48365,
    "net": 5.51635,
    "pending": 0,
-   "signals": 12
+   "signals": 15
   },
   "gaussian": {
-   "buys": 13,
-   "cost": 65.9047,
-   "net": -15.9047,
+   "buys": 19,
+   "cost": 87.4324,
+   "net": -7.4324,
    "pending": 0,
-   "signals": 27
+   "signals": 34
   }
  }
 }
