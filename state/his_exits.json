@@ -1627,5 +1627,26 @@
   "title": "Will Russia enter Sloviansk by December 31, 2026?",
   "token": "83204149385279752284819391054474788827727496660660767254052334861340107835088",
   "ts": "2027-01-01T07:40:33Z"
+ },
+ {
+  "days_held": 30.4,
+  "days_left": -0.3,
+  "early": false,
+  "end": "2027-01-01",
+  "event_slug": "nvidia-vp-kimberly-powell-announced-resignation-or-removal-byptptpt",
+  "exit_price": 1.0,
+  "first_seen": "2026-12-01T23:10:39Z",
+  "his_avg": 0.6501,
+  "kind": "redeemed",
+  "left_on_table_per_share": 0.0,
+  "outcome": "No",
+  "price_source": "settled price",
+  "profit_per_share": 0.3499,
+  "profit_usd": 42.29,
+  "shares": 120.86,
+  "slug": "kimberly-powell-announced-resignation-or-removal-by-december-31-2026",
+  "title": "Kimberly Powell announced resignation or removal by December 31, 2026?",
+  "token": "92126017584026924417071928155596625205295431927138362857860836566692054843999",
+  "ts": "2027-01-01T07:50:33Z"
  }
 ]
