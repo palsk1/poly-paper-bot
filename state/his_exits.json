@@ -1745,5 +1745,25 @@
   "title": "UBS announces move out of Switzerland by December 31?",
   "token": "70503190433484334149968507013440143727025284387305298117131738088465654100756",
   "ts": "2027-01-01T09:05:28Z"
+ },
+ {
+  "days_left": -0.4,
+  "early": false,
+  "end": "2027-01-01",
+  "event_slug": "will-the-unsc-adopt-a-resolution-endorsing-the-final-us-iran-deal-by-date",
+  "exit_price": 1.0,
+  "first_seen": null,
+  "his_avg": 0.8687,
+  "kind": "redeemed",
+  "left_on_table_per_share": 0.0,
+  "outcome": "No",
+  "price_source": "settled price",
+  "profit_per_share": 0.1313,
+  "profit_usd": 952.63,
+  "shares": 7255.38,
+  "slug": "will-the-unsc-adopt-a-resolution-endorsing-the-final-us-iran-deal-by-date",
+  "title": "UNSC Resolution Endorsing Final U.S.-Iran Deal by December 31?",
+  "token": "52971557021122043608903206836621385506212442144752938847391758469563893937255",
+  "ts": "2027-01-01T09:10:33Z"
  }
 ]
