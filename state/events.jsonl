@@ -196774,3 +196774,12 @@
 {"minutes_left": 5.21, "price": 0.98, "queue": 263.97, "shares": 10, "side": "no", "ticker": "KXHYPE15M-27JAN020845-45", "track": "kc_maker", "ts": "2027-01-02T13:39:48Z", "type": "kmaker_order"}
 {"minutes_left": 5.21, "price": 0.98, "queue": 263.97, "shares": 10, "side": "no", "ticker": "KXHYPE15M-27JAN020845-45", "track": "kc_maker_mid", "ts": "2027-01-02T13:39:49Z", "type": "kmaker_order"}
 {"minutes_left": 5.21, "price": 0.98, "queue": 263.97, "shares": 1, "side": "no", "ticker": "KXHYPE15M-27JAN020845-45", "track": "kc_maker_pct", "ts": "2027-01-02T13:39:49Z", "type": "kmaker_order"}
+{"outcome": "Yes", "pnl": 0.0719, "price": 0.975, "reason": "take profit (now 99c), book", "title": "Will the price of Solana be between $50 and $60 on January 2?", "token": "1084279477336731548010487638057985711637209497398078032195436895427847259136", "track": "endgame_sell98", "ts": "2027-01-02T13:40:54Z", "type": "paper_close"}
+{"minutes_left": 1.17, "price": 0.998, "queue": 3225.91, "shares": 10, "side": "no", "ticker": "KXHYPE15M-27JAN020845-45", "track": "kc_maker_safe_kprice", "ts": "2027-01-02T13:43:52Z", "type": "kmaker_order"}
+{"minutes_left": 1.17, "price": 0.998, "queue": 7866.11, "shares": 10, "side": "yes", "ticker": "KXXRP15M-27JAN020845-45", "track": "kc_maker", "ts": "2027-01-02T13:43:53Z", "type": "kmaker_order"}
+{"minutes_left": 1.17, "price": 0.998, "queue": 7866.11, "shares": 10, "side": "yes", "ticker": "KXXRP15M-27JAN020845-45", "track": "kc_maker_safe", "ts": "2027-01-02T13:43:54Z", "type": "kmaker_order"}
+{"minutes_left": 1.17, "price": 0.998, "queue": 7866.11, "shares": 10, "side": "yes", "ticker": "KXXRP15M-27JAN020845-45", "track": "kc_maker_mid", "ts": "2027-01-02T13:43:54Z", "type": "kmaker_order"}
+{"minutes_left": 1.17, "price": 0.998, "queue": 7866.11, "shares": 1, "side": "yes", "ticker": "KXXRP15M-27JAN020845-45", "track": "kc_maker_pct", "ts": "2027-01-02T13:43:54Z", "type": "kmaker_order"}
+{"minutes_left": 1.17, "price": 0.998, "queue": 7866.11, "shares": 10, "side": "yes", "ticker": "KXXRP15M-27JAN020845-45", "track": "kc_maker_safe_kprice", "ts": "2027-01-02T13:43:54Z", "type": "kmaker_order"}
+{"minutes_left": 1.17, "price": 0.997, "queue": 0, "shares": 10, "side": "yes", "ticker": "KXZEC15M-27JAN020845-45", "track": "kc_maker_safe_usd_new", "ts": "2027-01-02T13:43:55Z", "type": "kmaker_order"}
+{"filled": 10.0, "price": 0.94, "side": "no", "through": true, "ticker": "KXNFLTDPROT-27JAN02KCLAC-LACKVIDAL28-1", "track": "kalshi_patient", "ts": "2027-01-02T13:43:59Z", "type": "kpatient_fill"}
