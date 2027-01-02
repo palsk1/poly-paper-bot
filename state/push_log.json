@@ -1,10 +1,5 @@
 {
  "days": {
-  "2026-12-03": {
-   "failed": 1,
-   "muted": 134,
-   "sent": 22
-  },
   "2026-12-04": {
    "failed": 0,
    "muted": 165,
@@ -149,15 +144,14 @@
    "failed": 0,
    "muted": 163,
    "sent": 4
+  },
+  "2027-01-02": {
+   "failed": 0,
+   "muted": 3,
+   "sent": 1
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[kc_maker] FLIP: a late favorite lost ($-9.74)",
-   "track": "kc_maker",
-   "ts": "2026-12-18T16:47:08Z"
-  },
   {
    "result": "sent",
    "title": "[kc_maker] FLIP: a late favorite lost ($-9.52)",
@@ -1351,6 +1345,12 @@
    "title": "[arb] locked in 2.4c a share",
    "track": null,
    "ts": "2027-01-01T06:37:04Z"
+  },
+  {
+   "result": "sent",
+   "title": "[endgame_sell98] FLIP: a 'sure thing' lost ($-4.84)",
+   "track": null,
+   "ts": "2027-01-02T00:00:18Z"
   }
  ]
 }
