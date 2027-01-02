@@ -194410,3 +194410,5 @@
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "no", "through": false, "ticker": "KXXRP15M-27JAN011945-45", "track": "kc_maker_safe_kprice", "ts": "2027-01-02T00:48:38Z", "type": "kmaker_fill"}
 {"filled": 6.0, "pnl": 0.024, "price": 0.996, "side": "no", "through": true, "ticker": "KXHYPE15M-27JAN011945-45", "track": "kc_filter_reference", "ts": "2027-01-02T00:48:38Z", "type": "kmaker_fill"}
 {"filled": 6.0, "pnl": 0.012, "price": 0.998, "side": "no", "through": false, "ticker": "KXXRP15M-27JAN011945-45", "track": "kc_filter_reference", "ts": "2027-01-02T00:48:38Z", "type": "kmaker_fill"}
+{"fee": 0.0, "outcome": "Yes", "price": 0.81, "shares": 5, "title": "Iran leadership change by December 31, 2027?", "token": "26782927908127828855180743172852545735437613003684059992941351249404200580574", "track": "w_jjo", "ts": "2027-01-02T00:51:06Z", "type": "paper_buy"}
+{"fee": 0.0, "outcome": "Yes", "price": 0.81, "shares": 5, "title": "Iran leadership change by December 31, 2027?", "token": "26782927908127828855180743172852545735437613003684059992941351249404200580574", "track": "wb_jjo", "ts": "2027-01-02T00:51:07Z", "type": "paper_buy"}
