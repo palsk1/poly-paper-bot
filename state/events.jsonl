@@ -196696,3 +196696,12 @@
 {"minutes_left": 1.08, "price": 0.998, "queue": 579.05, "shares": 10, "side": "yes", "ticker": "KXSOL15M-27JAN020800-00", "track": "kc_maker", "ts": "2027-01-02T12:59:00Z", "type": "kmaker_order"}
 {"minutes_left": 1.08, "price": 0.998, "queue": 579.05, "shares": 10, "side": "yes", "ticker": "KXSOL15M-27JAN020800-00", "track": "kc_maker_safe", "ts": "2027-01-02T12:59:00Z", "type": "kmaker_order"}
 {"minutes_left": 1.08, "price": 0.998, "queue": 579.05, "shares": 1, "side": "yes", "ticker": "KXSOL15M-27JAN020800-00", "track": "kc_maker_pct", "ts": "2027-01-02T12:59:00Z", "type": "kmaker_order"}
+{"fee": 0.0019, "outcome": "No", "price": 0.96, "shares": 5, "title": "Will the highest temperature in London be 7\u00b0C on January 3?", "token": "917771443475600586629015797074792552834890256470992211084833316773625333761", "track": "endgame_sell98", "ts": "2027-01-02T13:03:47Z", "type": "paper_buy"}
+{"filled": 10.0, "pnl": 0.13, "price": 0.987, "side": "yes", "through": true, "ticker": "KXBTC15M-27JAN020800-00", "track": "kc_maker", "ts": "2027-01-02T13:03:58Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": false, "ticker": "KXSOL15M-27JAN020800-00", "track": "kc_maker", "ts": "2027-01-02T13:03:59Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.13, "price": 0.987, "side": "yes", "through": true, "ticker": "KXBTC15M-27JAN020800-00", "track": "kc_maker_safe", "ts": "2027-01-02T13:03:59Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": false, "ticker": "KXSOL15M-27JAN020800-00", "track": "kc_maker_safe", "ts": "2027-01-02T13:03:59Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.29, "price": 0.971, "side": "yes", "through": true, "ticker": "KXDOGE15M-27JAN020800-00", "track": "kc_maker_mid_10m_fast", "ts": "2027-01-02T13:04:00Z", "type": "kmaker_fill"}
+{"filled": 10.0, "pnl": 0.17, "price": 0.983, "side": "yes", "through": true, "ticker": "KXDOGE15M-27JAN020800-00", "track": "kc_maker_mid_fast", "ts": "2027-01-02T13:04:00Z", "type": "kmaker_fill"}
+{"filled": 1.0, "pnl": 0.013, "price": 0.987, "side": "yes", "through": true, "ticker": "KXBTC15M-27JAN020800-00", "track": "kc_maker_pct", "ts": "2027-01-02T13:04:00Z", "type": "kmaker_fill"}
+{"filled": 1.0, "pnl": 0.002, "price": 0.998, "side": "yes", "through": false, "ticker": "KXSOL15M-27JAN020800-00", "track": "kc_maker_pct", "ts": "2027-01-02T13:04:00Z", "type": "kmaker_fill"}
