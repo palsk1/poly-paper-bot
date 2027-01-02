@@ -560,6 +560,14 @@
    "poly_outcome_for_kalshi_yes": "Yes",
    "note": "Same source (Arkham Satoshi entity, Outflow or Swaps), same end Dec 31 2027 11:59 PM ET; same template as the approved 2026 pair. Small risk: only Polymarket has a fallback if Arkham goes offline.",
    "approved": "2027-01-01"
+  },
+  {
+   "id": "KXMCENTEERUN-28-28JAN01|will-john-mcentee-announce-a-presidential-run-before-2028",
+   "kalshi": "KXMCENTEERUN-28-28JAN01",
+   "poly_slug": "will-john-mcentee-announce-a-presidential-run-before-2028",
+   "poly_outcome_for_kalshi_yes": "Yes",
+   "note": "Same McEntee 2028 run announcement by him or his official campaign, before Jan 1 2028 ET on Kalshi = by Dec 31 2027 11:59 PM ET on Polymarket; any party or independent counts on both; paperwork or exploratory talk isn't an announcement. Same pattern as the approved McEntee Jan 1 2027 pair. Risk: an announcement made as a joke (only Polymarket spells that out). He had not announced as of Dec 29 2026.",
+   "approved": "2027-01-02"
   }
  ],
  "rejected": [
@@ -10107,6 +10115,251 @@
    "id": "KXLIGUE1TEAMPOINTS-27-MAN20|will-le-mans-finish-in-the-top-4-of-the-2026-27-ligue-1-season",
    "reason": "Different questions: 20+ points vs a top-4 finish.",
    "date": "2027-01-01"
+  },
+  {
+   "id": "KXTRUMPCOUNTRIES-28JAN01-SWI|will-donald-trump-visit-switzerland-in-2027",
+   "reason": "Kalshi doesn't count embassy-only presence, Polymarket does; Polymarket also pays the last fair price if he dies, Kalshi shows no such rule.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KXTRUMPCOUNTRIES-28JAN01-CHI|will-donald-trump-visit-china-in-2027",
+   "reason": "Kalshi doesn't count embassy-only presence, Polymarket does; Polymarket also pays the last fair price if he dies, Kalshi shows no such rule.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KXTRUMPCOUNTRIES-28JAN01-GER|will-donald-trump-visit-germany-in-2027",
+   "reason": "Kalshi doesn't count embassy-only presence, Polymarket does; Polymarket also pays the last fair price if he dies, Kalshi shows no such rule.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KXTRUMPCOUNTRIES-28JAN01-VIE|will-donald-trump-visit-vietnam-in-2027",
+   "reason": "Kalshi doesn't count embassy-only presence, Polymarket does; Polymarket also pays the last fair price if he dies, Kalshi shows no such rule.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KX2028DRUN-28-CHOL|will-chris-van-hollen-announce-a-presidential-run-before-2028",
+   "reason": "Kalshi needs a run for the Democratic nomination; Polymarket counts any presidential run, so an independent bid splits them.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KX2028RRUN-28-VRAM|will-vivek-ramaswamy-announce-a-presidential-run-before-2028-20260803143241652",
+   "reason": "Kalshi needs a run for the Republican nomination; Polymarket counts any presidential run, so an independent bid splits them.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KXGOVTSHUTLENGTH-27JAN01|government-shutdown-by-december-31-2027",
+   "reason": "Kalshi needs the shutdown in effect at 10:00 AM ET on two days in a row; Polymarket counts any shutdown that suspends work, however short.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KX2028RRUN-28-BKEM|will-brian-kemp-announce-a-presidential-run-before-2028-20260803143241655",
+   "reason": "Kalshi needs a run for the Republican nomination; Polymarket counts any presidential run, so an independent bid splits them.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KX2028RRUN-28-JVAN|will-jptdpt-vance-announce-a-presidential-run-before-2028-20260803143241645",
+   "reason": "Kalshi needs a run for the Republican nomination; Polymarket counts any presidential run, so an independent bid splits them.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KX2028RRUN-28-GYOU|will-glenn-youngkin-announce-a-presidential-run-before-2028-20260803143241648",
+   "reason": "Kalshi needs a run for the Republican nomination; Polymarket counts any presidential run, so an independent bid splits them.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KX2028DRUN-28-SFAI|will-shawn-fain-announce-a-presidential-run-before-2028",
+   "reason": "Kalshi needs a run for the Democratic nomination; Polymarket counts any presidential run, so an independent bid splits them.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KX2028DRUN-28-REMA|will-rahm-emanuel-announce-a-presidential-run-before-2028-20260803143241622",
+   "reason": "Kalshi needs a run for the Democratic nomination; Polymarket counts any presidential run, so an independent bid splits them.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KX2028DRUN-28-MKEL|will-mark-kelly-announce-a-presidential-run-before-2028-20260803143241621",
+   "reason": "Kalshi needs a run for the Democratic nomination; Polymarket counts any presidential run, so an independent bid splits them.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KX2028DRUN-28-JPOL|will-jared-polis-announce-a-presidential-run-before-2028-20260803143241627",
+   "reason": "Kalshi needs a run for the Democratic nomination; Polymarket counts any presidential run, so an independent bid splits them.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KX2028DRUN-28-ESLO|will-elissa-slotkin-announce-a-presidential-run-before-2028",
+   "reason": "Kalshi needs a run for the Democratic nomination; Polymarket counts any presidential run, so an independent bid splits them.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KXJOINJENSENHUANG-28JAN-SPACEX|will-jensen-huang-join-spacex-by-december-31-2027",
+   "reason": "Kalshi has no definition of 'joins'; Polymarket needs a formal role and excludes informal advising.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KXHEGSETHIMPEACH-27JUL01-28JAN01|pete-hegseth-impeached-by-december-31-2027",
+   "reason": "Polymarket resolves No if Hegseth leaves office before being impeached; Kalshi has no such clause.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KXBESSENTANNOUNCEOUT-26OCT-28JAN01|will-scott-bessent-leave-the-trump-administration-before-2028",
+   "reason": "Out as Treasury Secretary vs leaving the administration: a move to another post splits them.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KXRFKIMPEACH-28JAN01-28JAN01|will-robert-f-kennedy-jr-leave-the-trump-administration-before-2028",
+   "reason": "Different events: impeached vs leaving the administration.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KX2028RRUN-28-TUC|will-tucker-carlson-be-arrested-before-2028",
+   "reason": "Different events: running for president vs being arrested.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KXTRUMPCOUNTRIES-28JAN01-CUB|will-donald-trump-visit-russia-in-2027",
+   "reason": "Different countries: Cuba vs Russia.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KXRUBIOANNOUNCEOUT-26OCT-28JAN01|will-marco-rubio-leave-the-trump-administration-before-2028",
+   "reason": "Out as Secretary of State vs leaving the administration: a move to another post splits them.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KXTRUMPCOUNTRIES-28JAN01-IND|will-donald-trump-visit-india-in-2027",
+   "reason": "Kalshi doesn't count embassy-only presence, Polymarket does; Polymarket also pays the last fair price if he dies, Kalshi shows no such rule.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KXTRUMPCOUNTRIES-28JAN01-SIN|will-donald-trump-visit-singapore-in-2027",
+   "reason": "Kalshi doesn't count embassy-only presence, Polymarket does; Polymarket also pays the last fair price if he dies, Kalshi shows no such rule.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KXTRUMPCOUNTRIES-28JAN01-IRL|will-donald-trump-visit-ireland-in-2027",
+   "reason": "Kalshi doesn't count embassy-only presence, Polymarket does; Polymarket also pays the last fair price if he dies, Kalshi shows no such rule.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KXTRUMPSTATES-28JAN01-NV|will-donald-trump-visit-nevada-in-2027",
+   "reason": "Polymarket pays the last fair price if he dies before a visit; Kalshi shows no such rule and its text is cut short.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KXSTARSHIPDOCK-28|will-two-spacex-starships-dock-together-by-december-31-2027",
+   "reason": "Polymarket needs 60 seconds docked, 100+ km and no passive placement; Kalshi only says 'successfully execute a docking maneuver'.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KXARRESTNETANYAHU-28JAN01-28JAN01|will-benjamin-netanyahu-be-arrested-before-2028",
+   "reason": "Kalshi's list of what does not count is cut short, so house arrest and brief detention can't be compared.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KX2028RRUN-28-SHS|will-sarah-huckabee-sanders-announce-a-presidential-run-before-2028-20260803143241653",
+   "reason": "Kalshi needs a run for the Republican nomination; Polymarket counts any presidential run, so an independent bid splits them.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KXNETFLIXRANKSHOW-27JAN04-EMI|will-emily-in-paris-season-6-be-the-top-us-netflix-show-this-week-20270105",
+   "reason": "Polymarket breaks ties alphabetically and resolves 'Other' if the chart is late; Kalshi has neither.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KXRUBIOCOUNTRIES-28JAN01-CUB|will-marco-rubio-visit-cuba-by-december-31-2027",
+   "reason": "Polymarket excludes a Guantanamo Bay visit and pays the last fair price on death; Kalshi shows neither and excludes embassy-only visits.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KXSCOTUSN-25DEC31-28|supreme-court-justice-confirmed-by-december-31-2027-copy",
+   "reason": "Polymarket says moving a sitting justice up to Chief Justice doesn't count; Kalshi has no fine print on that.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KXNETFLIXRANKMOVIEGLOBAL2-27JAN04-DRS|will-dr-seuss-the-grinch-be-the-2-global-netflix-movie-this-week-20270105",
+   "reason": "Kalshi doesn't say English or non-English list; Polymarket uses the English list, alphabetical ties and an 'Other' rule if late.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KX2028DRUN-28-JPRI|will-jptbpt-pritzker-announce-a-presidential-run-before-2028-20260803143241616",
+   "reason": "Kalshi needs a run for the Democratic nomination; Polymarket counts any presidential run, so an independent bid splits them.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KX2028RRUN-28-BDON|will-byron-donalds-announce-a-presidential-run-before-2028-20260803143241656",
+   "reason": "Kalshi needs a run for the Republican nomination; Polymarket counts any presidential run, so an independent bid splits them.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KX2028DRUN-28-MOBA|will-michelle-obama-announce-a-presidential-run-before-2028-20260803143241620",
+   "reason": "Kalshi needs a run for the Democratic nomination; Polymarket counts any presidential run, so an independent bid splits them.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KX2028DRUN-28-HBID|will-hunter-biden-announce-a-presidential-run-before-2028-20260803143241635",
+   "reason": "Kalshi needs a run for the Democratic nomination; Polymarket counts any presidential run, so an independent bid splits them.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KX2028DRUN-28-JFET|will-john-fetterman-announce-a-presidential-run-before-2028-20260803143241626",
+   "reason": "Kalshi needs a run for the Democratic nomination; Polymarket counts any presidential run, so an independent bid splits them.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KX2028DRUN-28-WMOO|will-wes-moore-announce-a-presidential-run-before-2028-20260803143241609",
+   "reason": "Kalshi needs a run for the Democratic nomination; Polymarket counts any presidential run, so an independent bid splits them.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KX2028DRUN-28-JTAL|will-james-talarico-announce-a-presidential-run-before-2028",
+   "reason": "Kalshi needs a run for the Democratic nomination; Polymarket counts any presidential run, so an independent bid splits them.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KX2028DRUN-28-JCRO|will-jasmine-crockett-announce-a-presidential-run-before-2028",
+   "reason": "Kalshi needs a run for the Democratic nomination; Polymarket counts any presidential run, so an independent bid splits them.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KX2028DRUN-28-CBOOK|will-cory-booker-announce-a-presidential-run-before-2028-20260803143241618",
+   "reason": "Kalshi needs a run for the Democratic nomination; Polymarket counts any presidential run, so an independent bid splits them.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KX2028RRUN-28-EKIR|will-erika-kirk-announce-a-presidential-run-before-2028-20260803143241672",
+   "reason": "Kalshi needs a run for the Republican nomination; Polymarket counts any presidential run, so an independent bid splits them.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KX2028DRUN-28-RCOO|will-roy-cooper-announce-a-presidential-run-before-2028-20260803143241625",
+   "reason": "Kalshi needs a run for the Democratic nomination; Polymarket counts any presidential run, so an independent bid splits them.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KX2028DRUN-28-HCLI|will-hillary-clinton-announce-a-presidential-run-before-2028-20260803143241630",
+   "reason": "Kalshi needs a run for the Democratic nomination; Polymarket counts any presidential run, so an independent bid splits them.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KXPAHLAVIVISITA-28JAN01|will-reza-pahlavi-visit-iran-by-december-31-2027",
+   "reason": "Embassy-only visits count on Polymarket but not Kalshi; an airport layover can count on Kalshi but not Polymarket.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KXALIENS-27-28|will-the-us-confirm-that-aliens-exist-by-december-31-2027",
+   "reason": "The two sites may count different people: Kalshi lists who is in the Cabinet and the Vice President isn't on it; Polymarket just says any Cabinet member.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KX2028RRUN-28-RDES|will-ron-desantis-announce-a-presidential-run-before-2028-20260803143241650",
+   "reason": "Kalshi needs a run for the Republican nomination; Polymarket counts any presidential run, so an independent bid splits them.",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "KXNEWOUTBREAK-P-30-28|new-pandemic-before-2028",
+   "reason": "Kalshi says WHO 'identifies' a disease as a pandemic, Polymarket says 'declares': calling an existing disease a pandemic could split them.",
+   "date": "2027-01-02"
   }
  ],
  "rejected_events": [
@@ -10524,6 +10777,36 @@
    "event": "KXIPO-27",
    "reason": "Kalshi pays once an IPO is 'confirmed' (S-1 effective, priced or ticker); Polymarket needs it priced or actually trading, and can exclude direct listings.",
    "date": "2027-01-01"
+  },
+  {
+   "event": "KX2028DRUN-28",
+   "reason": "Kalshi needs a run for the Democratic nomination; Polymarket counts any presidential run, so an independent bid splits them.",
+   "date": "2027-01-02"
+  },
+  {
+   "event": "KX2028RRUN-28",
+   "reason": "Kalshi needs a run for the Republican nomination; Polymarket counts any presidential run, so an independent bid splits them.",
+   "date": "2027-01-02"
+  },
+  {
+   "event": "KXTRUMPCOUNTRIES-28JAN01",
+   "reason": "Kalshi doesn't count embassy-only presence, Polymarket does; Polymarket also pays the last fair price if he dies, Kalshi shows no such rule.",
+   "date": "2027-01-02"
+  },
+  {
+   "event": "KXTRUMPSTATES-28JAN01",
+   "reason": "Polymarket pays the last fair price if he dies before a visit; Kalshi shows no such rule and its text is cut short.",
+   "date": "2027-01-02"
+  },
+  {
+   "event": "KXNETFLIXRANKSHOW-27JAN04",
+   "reason": "Polymarket breaks ties alphabetically and resolves 'Other' if the chart is late; Kalshi has neither.",
+   "date": "2027-01-02"
+  },
+  {
+   "event": "KXNETFLIXRANKMOVIEGLOBAL2-27JAN04",
+   "reason": "Kalshi doesn't say English or non-English list; Polymarket uses the English list, alphabetical ties and an 'Other' rule if late.",
+   "date": "2027-01-02"
   }
  ]
 }
