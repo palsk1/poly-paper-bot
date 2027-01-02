@@ -1,7 +1,13 @@
 {
- "bids": 41,
+ "bids": 42,
  "filled": {},
  "games": {
+  "KXNBAGAME-27JAN01DALHOU": {
+   "rs": {},
+   "t": 1798861198.8375883,
+   "ticker": "KXNBAGAME-27JAN01DALHOU-DAL",
+   "used": 0.0
+  },
   "KXNCAAMBGAME-27JAN01MRMKMAN": {
    "rs": {},
    "t": 1798836622.5437057,
@@ -21,7 +27,7 @@
    "used": 0.0
   }
  },
- "last_look": "2027-01-02T03:29:28Z",
- "nobody_sold": 21,
+ "last_look": "2027-01-02T03:44:28Z",
+ "nobody_sold": 22,
  "open": {}
 }
