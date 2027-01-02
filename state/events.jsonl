@@ -194594,3 +194594,18 @@
 {"filled": 1.0, "pnl": 0.003, "price": 0.997, "side": "yes", "through": true, "ticker": "KXXRP15M-27JAN012045-45", "track": "kc_maker_pct", "ts": "2027-01-02T01:48:05Z", "type": "kmaker_fill"}
 {"pnl": 10.62, "side": "yes", "ticker": "KXWTAMATCH-27JAN01GADNOH-NOH", "track": "tennis_set_w", "ts": "2027-01-02T01:57:49Z", "type": "econ_settle"}
 {"pnl": 10.62, "side": "yes", "ticker": "KXWTAMATCH-27JAN01GADNOH-NOH", "track": "tennis_set", "ts": "2027-01-02T01:57:49Z", "type": "econ_settle"}
+{"outcome": "Yes", "pnl": -1.75, "price": 0.44, "reason": "stop loss (now 45c), book", "title": "Houthis capture Taiz city by January 31, 2027?", "token": "11970986922994015226187497805761829291530410946263635096929745507538736805676", "track": "panic_fade", "ts": "2027-01-02T02:01:06Z", "type": "paper_close"}
+{"outcome": "Yes", "pnl": -2.0, "price": 0.44, "reason": "stop loss (now 45c), book", "title": "Houthis capture Taiz city by January 31, 2027?", "token": "11970986922994015226187497805761829291530410946263635096929745507538736805676", "track": "panic_fade_10c", "ts": "2027-01-02T02:01:06Z", "type": "paper_close"}
+{"outcome": "Yes", "pnl": -1.75, "price": 0.44, "reason": "stop loss (now 45c), book", "title": "Houthis capture Taiz city by January 31, 2027?", "token": "11970986922994015226187497805761829291530410946263635096929745507538736805676", "track": "panic_fade_4c", "ts": "2027-01-02T02:01:06Z", "type": "paper_close"}
+{"filled": 10.0, "price": 0.97, "side": "no", "through": true, "ticker": "KXBTC-27JAN0121-B46450", "track": "kalshi_patient", "ts": "2027-01-02T02:03:03Z", "type": "kpatient_fill"}
+{"kind": "sports", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXNCAAFTEAMRSHYDS-27JAN01TEXWAKE-TEX250", "track": "kalshi_patient", "ts": "2027-01-02T02:03:39Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXNFLTD-27JAN03DENNE-NETDEVITO16-1", "track": "kalshi_patient", "ts": "2027-01-02T02:03:39Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.97, "shares": 10, "side": "no", "ticker": "KXEMPLOYMENTCOMBO-26DEC-4.2-25-99K", "track": "kalshi_patient", "ts": "2027-01-02T02:03:39Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.94, "shares": 10, "side": "yes", "ticker": "KXNBATOTAL-27JAN02NYKDEN-196", "track": "kalshi_patient", "ts": "2027-01-02T02:03:39Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXNBASPREAD-27JAN02LALCHI-LAL26", "track": "kalshi_patient", "ts": "2027-01-02T02:03:39Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.91, "shares": 10, "side": "no", "ticker": "KXNCAAF1HSPREAD-27JAN01TEXWAKE-TEX18", "track": "kalshi_patient", "ts": "2027-01-02T02:03:39Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXHIGHTPHX-27JAN02-B62.5", "track": "kalshi_patient", "ts": "2027-01-02T02:03:39Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXRAIN-27JAN02-DAL", "track": "kalshi_patient", "ts": "2027-01-02T02:03:39Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.92, "shares": 10, "side": "no", "ticker": "KXNFLRECYDSPROT-27JAN02WASJAC-WASBSINNOTT82-40", "track": "kalshi_patient", "ts": "2027-01-02T02:03:39Z", "type": "kpatient_order"}
+{"ask": 0.96, "price": 0.95, "shares": 26, "side": "no", "ticker": "KXAAAGASD-27JAN02-3.3400", "track": "pump_wait", "ts": "2027-01-02T02:03:39Z", "type": "kpump_order"}
+{"ask": 0.96, "price": 0.95, "shares": 26, "side": "no", "ticker": "KXDIESELD-27JAN02-T4.840", "track": "pump_wait", "ts": "2027-01-02T02:03:39Z", "type": "kpump_order"}
