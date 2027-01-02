@@ -194947,3 +194947,11 @@
 {"filled": 1.0, "pnl": 0.002, "price": 0.998, "side": "yes", "through": true, "ticker": "KXSOL15M-27JAN012245-45", "track": "kc_maker_pct", "ts": "2027-01-02T03:47:26Z", "type": "kmaker_fill"}
 {"filled": 10.0, "pnl": 0.02, "price": 0.998, "side": "yes", "through": true, "ticker": "KXSOL15M-27JAN012245-45", "track": "kc_maker_safe_kprice", "ts": "2027-01-02T03:47:26Z", "type": "kmaker_fill"}
 {"filled": 6.0, "pnl": 0.012, "price": 0.998, "side": "yes", "through": true, "ticker": "KXSOL15M-27JAN012245-45", "track": "kc_filter_reference", "ts": "2027-01-02T03:47:26Z", "type": "kmaker_fill"}
+{"kind": "other", "price": 0.95, "shares": 10, "side": "yes", "ticker": "KXETHD-27JAN0817-T1319.99", "track": "kalshi_patient", "ts": "2027-01-02T03:54:20Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXBTC-27JAN0817-B50250", "track": "kalshi_patient", "ts": "2027-01-02T03:54:20Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXLOWTLAX-27JAN01-B55.5", "track": "kalshi_patient", "ts": "2027-01-02T03:54:20Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.96, "shares": 10, "side": "no", "ticker": "KXHORMUZWEEKLY-27JAN03-T22", "track": "kalshi_patient", "ts": "2027-01-02T03:54:20Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.94, "shares": 10, "side": "no", "ticker": "KXNFL1HTD-27JAN02WASJAC-JACCRODRIGUEZ24-1", "track": "kalshi_patient", "ts": "2027-01-02T03:54:20Z", "type": "kpatient_order"}
+{"kind": "other", "price": 0.93, "shares": 10, "side": "yes", "ticker": "KXTGAW-27JAN04-T875", "track": "kalshi_patient", "ts": "2027-01-02T03:54:20Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.93, "shares": 10, "side": "no", "ticker": "KXNFLRECYDS-27JAN03PITTEN-PITGBERNARD17-90", "track": "kalshi_patient", "ts": "2027-01-02T03:54:20Z", "type": "kpatient_order"}
+{"kind": "sports", "price": 0.95, "shares": 10, "side": "no", "ticker": "KXNFLFIRSTTD-27JAN02WASJAC-JACJCAMERON19", "track": "kalshi_patient", "ts": "2027-01-02T03:54:20Z", "type": "kpatient_order"}
