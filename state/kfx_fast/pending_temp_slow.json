@@ -1,7 +1,7 @@
 {
- "last_look": "2027-01-02T01:59:13Z",
- "last_window": "2027-01-02T02:00:00Z",
- "looks": 70886,
+ "last_look": "2027-01-02T02:13:42Z",
+ "last_window": "2027-01-02T02:15:00Z",
+ "looks": 70911,
  "orders": {
   "KXTEMPCHIHS-27JAN0119-T32.99": {
    "ask": 1.0,
@@ -369,7 +369,7 @@
    "queue": 8274.65,
    "series": "KXTEMPCHIHS",
    "shares": 10,
-   "side": "yes",
+   "side": "no",
    "spot_z": null,
    "strike": 38.99,
    "ticker": "KXTEMPCHIHS-27JAN0121-T38.99",
@@ -391,7 +391,7 @@
    "queue": 7772.65,
    "series": "KXTEMPCHIHS",
    "shares": 10,
-   "side": "yes",
+   "side": "no",
    "spot_z": null,
    "strike": 39.99,
    "ticker": "KXTEMPCHIHS-27JAN0121-T39.99",
