@@ -195739,3 +195739,22 @@
 {"pnl": 12.72, "side": "yes", "ticker": "KXWTAMATCH-27JAN01TIMTEI-TEI", "track": "tennis_set_w", "ts": "2027-01-02T07:50:14Z", "type": "econ_settle"}
 {"pnl": 12.72, "side": "yes", "ticker": "KXWTAMATCH-27JAN01TIMTEI-TEI", "track": "tennis_set", "ts": "2027-01-02T07:50:14Z", "type": "econ_settle"}
 {"filled": 10.0, "price": 0.94, "side": "no", "through": false, "ticker": "KXSERIEASPREAD-27JAN02ROMFRO-FRO2", "track": "kalshi_patient", "ts": "2027-01-02T07:50:20Z", "type": "kpatient_fill"}
+{"minutes_left": 1.86, "price": 0.998, "queue": 1439.75, "shares": 10, "side": "no", "ticker": "KXBNB15M-27JAN020300-00", "track": "kc_maker", "ts": "2027-01-02T07:58:08Z", "type": "kmaker_order"}
+{"minutes_left": 1.86, "price": 0.998, "queue": 1439.75, "shares": 10, "side": "no", "ticker": "KXBNB15M-27JAN020300-00", "track": "kc_maker_mid", "ts": "2027-01-02T07:58:09Z", "type": "kmaker_order"}
+{"minutes_left": 1.86, "price": 0.998, "queue": 1439.75, "shares": 1, "side": "no", "ticker": "KXBNB15M-27JAN020300-00", "track": "kc_maker_pct", "ts": "2027-01-02T07:58:09Z", "type": "kmaker_order"}
+{"minutes_left": 1.86, "price": 0.998, "queue": 1439.75, "shares": 10, "side": "no", "ticker": "KXBNB15M-27JAN020300-00", "track": "kc_maker_safe_kprice", "ts": "2027-01-02T07:58:09Z", "type": "kmaker_order"}
+{"minutes_left": 1.86, "price": 0.996, "queue": 12949.96, "shares": 10, "side": "no", "ticker": "KXBTC15M-27JAN020300-00", "track": "kc_maker", "ts": "2027-01-02T07:58:10Z", "type": "kmaker_order"}
+{"minutes_left": 1.86, "price": 0.996, "queue": 12949.96, "shares": 10, "side": "no", "ticker": "KXBTC15M-27JAN020300-00", "track": "kc_maker_mid", "ts": "2027-01-02T07:58:10Z", "type": "kmaker_order"}
+{"minutes_left": 1.86, "price": 0.996, "queue": 12949.96, "shares": 1, "side": "no", "ticker": "KXBTC15M-27JAN020300-00", "track": "kc_maker_pct", "ts": "2027-01-02T07:58:10Z", "type": "kmaker_order"}
+{"minutes_left": 1.86, "price": 0.996, "queue": 12949.96, "shares": 10, "side": "no", "ticker": "KXBTC15M-27JAN020300-00", "track": "kc_maker_safe_kprice", "ts": "2027-01-02T07:58:10Z", "type": "kmaker_order"}
+{"minutes_left": 1.86, "price": 0.998, "queue": 2189.33, "shares": 10, "side": "no", "ticker": "KXDOGE15M-27JAN020300-00", "track": "kc_maker", "ts": "2027-01-02T07:58:11Z", "type": "kmaker_order"}
+{"minutes_left": 1.86, "price": 0.998, "queue": 2189.33, "shares": 10, "side": "no", "ticker": "KXDOGE15M-27JAN020300-00", "track": "kc_maker_mid", "ts": "2027-01-02T07:58:11Z", "type": "kmaker_order"}
+{"minutes_left": 1.86, "price": 0.998, "queue": 2189.33, "shares": 1, "side": "no", "ticker": "KXDOGE15M-27JAN020300-00", "track": "kc_maker_pct", "ts": "2027-01-02T07:58:11Z", "type": "kmaker_order"}
+{"minutes_left": 1.86, "price": 0.998, "queue": 2189.33, "shares": 10, "side": "no", "ticker": "KXDOGE15M-27JAN020300-00", "track": "kc_maker_safe_kprice", "ts": "2027-01-02T07:58:11Z", "type": "kmaker_order"}
+{"minutes_left": 1.86, "price": 0.997, "queue": 892.83, "shares": 10, "side": "no", "ticker": "KXETH15M-27JAN020300-00", "track": "kc_maker", "ts": "2027-01-02T07:58:12Z", "type": "kmaker_order"}
+{"minutes_left": 1.86, "price": 0.997, "queue": 892.83, "shares": 1, "side": "no", "ticker": "KXETH15M-27JAN020300-00", "track": "kc_maker_pct", "ts": "2027-01-02T07:58:12Z", "type": "kmaker_order"}
+{"minutes_left": 1.86, "price": 0.997, "queue": 892.83, "shares": 10, "side": "no", "ticker": "KXETH15M-27JAN020300-00", "track": "kc_maker_safe_kprice", "ts": "2027-01-02T07:58:13Z", "type": "kmaker_order"}
+{"minutes_left": 1.86, "price": 0.998, "queue": 10.0, "shares": 10, "side": "no", "ticker": "KXSOL15M-27JAN020300-00", "track": "kc_maker", "ts": "2027-01-02T07:58:14Z", "type": "kmaker_order"}
+{"minutes_left": 1.86, "price": 0.998, "queue": 10.0, "shares": 10, "side": "no", "ticker": "KXSOL15M-27JAN020300-00", "track": "kc_maker_mid", "ts": "2027-01-02T07:58:14Z", "type": "kmaker_order"}
+{"minutes_left": 1.86, "price": 0.998, "queue": 10.0, "shares": 1, "side": "no", "ticker": "KXSOL15M-27JAN020300-00", "track": "kc_maker_pct", "ts": "2027-01-02T07:58:14Z", "type": "kmaker_order"}
+{"minutes_left": 1.86, "price": 0.998, "queue": 10.0, "shares": 10, "side": "no", "ticker": "KXSOL15M-27JAN020300-00", "track": "kc_maker_safe_kprice", "ts": "2027-01-02T07:58:15Z", "type": "kmaker_order"}
