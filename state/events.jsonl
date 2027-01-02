@@ -194412,3 +194412,10 @@
 {"filled": 6.0, "pnl": 0.012, "price": 0.998, "side": "no", "through": false, "ticker": "KXXRP15M-27JAN011945-45", "track": "kc_filter_reference", "ts": "2027-01-02T00:48:38Z", "type": "kmaker_fill"}
 {"fee": 0.0, "outcome": "Yes", "price": 0.81, "shares": 5, "title": "Iran leadership change by December 31, 2027?", "token": "26782927908127828855180743172852545735437613003684059992941351249404200580574", "track": "w_jjo", "ts": "2027-01-02T00:51:06Z", "type": "paper_buy"}
 {"fee": 0.0, "outcome": "Yes", "price": 0.81, "shares": 5, "title": "Iran leadership change by December 31, 2027?", "token": "26782927908127828855180743172852545735437613003684059992941351249404200580574", "track": "wb_jjo", "ts": "2027-01-02T00:51:07Z", "type": "paper_buy"}
+{"minutes_left": 2.81, "price": 0.986, "queue": 35.01, "shares": 10, "side": "yes", "ticker": "KXBNB15M-27JAN012000-00", "track": "kc_maker", "ts": "2027-01-02T00:57:11Z", "type": "kmaker_order"}
+{"minutes_left": 2.81, "price": 0.986, "queue": 35.01, "shares": 1, "side": "yes", "ticker": "KXBNB15M-27JAN012000-00", "track": "kc_maker_pct", "ts": "2027-01-02T00:57:12Z", "type": "kmaker_order"}
+{"minutes_left": 2.81, "price": 0.988, "queue": 5700.05, "shares": 10, "side": "yes", "ticker": "KXBTC15M-27JAN012000-00", "track": "kc_maker", "ts": "2027-01-02T00:57:12Z", "type": "kmaker_order"}
+{"minutes_left": 2.81, "price": 0.988, "queue": 5700.05, "shares": 1, "side": "yes", "ticker": "KXBTC15M-27JAN012000-00", "track": "kc_maker_pct", "ts": "2027-01-02T00:57:13Z", "type": "kmaker_order"}
+{"minutes_left": 2.81, "price": 0.991, "queue": 73.0, "shares": 10, "side": "yes", "ticker": "KXETH15M-27JAN012000-00", "track": "kc_maker", "ts": "2027-01-02T00:57:13Z", "type": "kmaker_order"}
+{"minutes_left": 2.81, "price": 0.991, "queue": 73.0, "shares": 1, "side": "yes", "ticker": "KXETH15M-27JAN012000-00", "track": "kc_maker_pct", "ts": "2027-01-02T00:57:14Z", "type": "kmaker_order"}
+{"minutes_left": 2.81, "price": 0.998, "queue": 3586.77, "shares": 10, "side": "yes", "ticker": "KXNEAR15M-27JAN012000-00", "track": "kc_maker_safe_usd_new", "ts": "2027-01-02T00:57:15Z", "type": "kmaker_order"}
