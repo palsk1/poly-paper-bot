@@ -147,17 +147,11 @@
   },
   "2027-01-02": {
    "failed": 0,
-   "muted": 54,
-   "sent": 3
+   "muted": 57,
+   "sent": 4
   }
  },
  "recent": [
-  {
-   "result": "sent",
-   "title": "[kc_maker_mid_fast] FLIP: a late favorite lost ($-9.84)",
-   "track": "kc_maker_mid_fast",
-   "ts": "2026-12-18T16:47:12Z"
-  },
   {
    "result": "sent",
    "title": "[kc_maker_mid_fast] FLIP: a late favorite lost ($-9.88)",
@@ -1351,6 +1345,12 @@
    "title": "Paper top 10",
    "track": null,
    "ts": "2027-01-02T05:06:48Z"
+  },
+  {
+   "result": "sent",
+   "title": "[kc_maker] FLIP: a late favorite lost ($-9.67)",
+   "track": "kc_maker",
+   "ts": "2027-01-02T06:37:07Z"
   }
  ]
 }
