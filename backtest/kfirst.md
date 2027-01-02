@@ -1,5 +1,24 @@
 # Does bidding sooner get the real Kalshi bid more safe fills? (3 Dec 2026)
 
+## Four weeks live, 3-29 Dec (30 Dec 2026): the lower bar did not hold up
+
+Jan asked on 10 Dec to look again on 30 Dec. By window close day, real money for the real bot, paper $10 bids for the cards:
+
+| card | 3-9 Dec | 10-16 | 17-23 | 24-29 | total | lost / bought | per $100 |
+|---|---|---|---|---|---|---|---|
+| Real bot (bar 2.3, real money) | +19.16 | +12.13 | -7.12 | +17.92 | **+$42.08** | 22 / 4,089 | +16c |
+| kc_maker_mid_fast (bar 1.5, 15 s) | +112.49 | -42.23 | -70.19 | -9.58 | **-$9.51** | 183 / 9,629 | -1c |
+| same, with the 2-lost-bids pause | +73.56 | +17.52 | -98.41 | -29.85 | -$37.18 | 75 / 3,733 | |
+| kc_maker_mid (bar 1.5, 5 min) | -0.37 | -17.01 | -101.72 | +40.35 | -$78.75 | 50 / 4,110 | -19c |
+| kc_maker_mid_10m_fast (bar 1.5, 90c+, from 10 min) | -58.49 | -74.44 | +132.21 | -35.72 | -$36.45 | 286 / 7,894 | -5c |
+| kc_maker_safe_usd_10m (real bar, from 10 min, 5 min looks) | +27.85 | -20.05 | +8.82 | +19.87 | +$36.49 | 7 / 1,595 | +23c |
+| kc_maker_safe_usd_10m_fast (real bar, from 10 min, 15 s) | +5.30 | +7.03 | +13.92 | +64.77 | +$91.02 | 20 / 2,858 | +32c |
+
+- **The first week was the good one; the next three gave it all back.** Exam on mid_fast's live bets: "Behind, but could be bad luck", -1c per $100, first half +15c, second half -17c.
+- **The pause doesn't rescue it.** The pause only counts a lost bid once its window is over (15 minutes later), so bids keep going in until then. Counted that way: -$37. (Counting the loss the moment the bid is placed shows +$162, but that looks into the future and is wrong.)
+- **Verdict: drop the lower bar for the real bot.** The real bar 2.3 stays. The one card worth watching is `kc_maker_safe_usd_10m_fast` (the real bar, from 10 minutes, fast looks): +$91, 20 lost of 2,858, "Ahead, but could be luck".
+- No live card ever ran "1.5 on both checks". The replay liked it, but the Kalshi-only 1.5 bar failed live, and that is no reason to try a near twin.
+
 ## Re-test on the fresh week, 3-9 Dec (10 Dec 2026)
 
 The written-down re-test: exactly the same table, on 4,641 windows the replay had never seen (3-9 Dec, 7 coins, 6.9 days, every trade list complete, none empty). $5 bids, net a day, lost bids in the week in brackets. The real bot's own rule is the first row.
